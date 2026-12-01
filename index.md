@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-11-30 16:06:07 UTC_
+_Generated on 2026-12-01 09:09:22 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -2825,6 +2825,7 @@ _Generated on 2026-11-30 16:06:07 UTC_
       - [`🌳_the_parting_glass_of_hearth_and_hall.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🌳_the_parting_glass_of_hearth_and_hall.md)
       - [`🎶_but_was_jerusalem_builded_here.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🎶_but_was_jerusalem_builded_here.md)
       - [`🎶_poking_the_watershed.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🎶_poking_the_watershed.md)
+      - [`🎶_what_i_will_pay_£180_for.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🎶_what_i_will_pay_£180_for.md)
       - [`💣_lead_bombs_for_stephen_millers_period.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/💣_lead_bombs_for_stephen_millers_period.md)
       - [`📺_firing_squad_ppv.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/📺_firing_squad_ppv.md)
       - [`🕸️_not_fanning_two_tier_policing_flames.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🕸️_not_fanning_two_tier_policing_flames.md)
