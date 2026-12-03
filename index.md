@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-02 08:19:26 UTC_
+_Generated on 2026-12-03 02:43:30 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -3901,6 +3901,8 @@ _Generated on 2026-12-02 08:19:26 UTC_
         - [`🧮_association_leakage_and_metadata_escalation.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/✈️_World_War_Epstein/🧮_association_leakage_and_metadata_escalation.md)
         - [`🧯_what_journalists_should_check_next.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/✈️_World_War_Epstein/🧯_what_journalists_should_check_next.md)
         - [`🪱_the_estate_as_disaster_capitalism_macro.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/✈️_World_War_Epstein/🪱_the_estate_as_disaster_capitalism_macro.md)
+      - [**🇮🇪_Irish_Neutrality_Vs_Data_Centres/**](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🇮🇪_Irish_Neutrality_Vs_Data_Centres/)
+        - [`notes.txt`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🇮🇪_Irish_Neutrality_Vs_Data_Centres/notes.txt)
       - [**🇮🇷_Data_Wars_IRGC_Edition/**](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🇮🇷_Data_Wars_IRGC_Edition/)
         - [`README.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🇮🇷_Data_Wars_IRGC_Edition/README.md)
         - [`⏱️_timeline_of_essential_infrastructure_attacks.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🇮🇷_Data_Wars_IRGC_Edition/⏱️_timeline_of_essential_infrastructure_attacks.md)
