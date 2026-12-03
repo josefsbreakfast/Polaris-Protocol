@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-03 05:08:44 UTC_
+_Generated on 2026-12-03 09:55:17 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -2831,6 +2831,7 @@ _Generated on 2026-12-03 05:08:44 UTC_
       - [`🎶_what_i_will_pay_£180_for.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🎶_what_i_will_pay_£180_for.md)
       - [`💣_lead_bombs_for_stephen_millers_period.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/💣_lead_bombs_for_stephen_millers_period.md)
       - [`📺_firing_squad_ppv.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/📺_firing_squad_ppv.md)
+      - [`📻_censorship_and_chicken_nuggets.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/📻_censorship_and_chicken_nuggets.md)
       - [`🕸️_not_fanning_two_tier_policing_flames.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🕸️_not_fanning_two_tier_policing_flames.md)
       - [`🚰_utility_bargaining.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🚰_utility_bargaining.md)
       - [`🤖_the_great_plausible_deniability_machine.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🤖_the_great_plausible_deniability_machine.md)
