@@ -1,0 +1,121 @@
+notes bc as you msy have noticed from frontpage, the bbc ai token hoover is aware, but overcstegorising and now embodying the point. fisher got this spot fucking on with the over-presentation, even of "indie" works. garage and grime and punk and pop and rock almost had a moment, then huge deindexing (which is msking tye prep work hard for this and tbh seems to be becoming a widesoread issue with all work for the submarine blog tbh):  
+
+"For our 📻🏴‍☠️ “Everyone Had Radio 1 On” era, I would establish 1998–2013 as the outer boundaries, with 2008–2011 as the core period of convergence.
+
+We’re examining an entire British musical ecosystem, rather than one genre or a single chart era.
+
+1. Temporal parameters
+
+Period	Phase	Musical characteristics
+1994–1997	Prehistory	Britpop, rave, jungle, trip-hop, early UK garage, Spice Girls
+1998–2002	Foundations	Fatboy Slim, Steps, S Club 7, All Saints, Craig David, garage
+2003–2007	Diversification	Mis-Teeq, Sugababes, Girls Aloud, grime, indie revival, new rave
+2008–2009	Convergence	Bassline, commercial grime, electropop, American club rap
+2010–2011	Peak convergence	Tinie Tempah, Example, N-Dubz, Rizzle Kicks, The Saturdays
+2012–2013	Late phase	Dizzee Rascal, Rudimental, Disclosure, Jessie J, international EDM
+2014–2016	Transition to investigate	Streaming, changing discovery mechanisms and audience fragmentation
+
+2. Musical parameters
+
+We’re including all the traditions that overlapped in ordinary British listening habits:
+
+* UK garage, two-step and bassline.
+* Grime and British hip-hop.
+* British R&B and soul.
+* Girl groups, boy bands and manufactured pop.
+* Indie rock, post-punk revival and new rave.
+* Big beat, house, drum & bass and electronic dance music.
+* European dance and Eurodance.
+* American R&B, hip-hop and club music absorbed into British listening culture.
+* Novelty records, comedy music and distinctly British cultural absurdity.
+
+We are not artificially separating the indie kids from the garage kids. They could be the same people.
+
+3. Geographical parameters
+
+The project must not become exclusively London-centric.
+
+Cultural centre	Illustrative contribution
+London	Grime, garage, R&B, girl groups
+Sheffield	Bassline and indie
+Leicester	Bassline
+Manchester	Dance music, indie, Platnum
+Birmingham	R&B, garage and regional club culture
+Southampton	Craig David and UK garage
+Brighton	Big beat, alternative hip-hop
+Scotland	Indie, electronic music, Calvin Harris
+Wales	Rock, indie, Goldie Lookin Chain
+Northern Ireland	Indie, rock and electronic music
+
+These are illustrative rather than exhaustive. Irish, European and American contributions should be identified in their own right.
+
+4. Admission criteria for the playlist
+
+A track doesn’t have to satisfy every criterion.
+
+British-origin or British-led recording
+
+International recording with significant British cultural relevance
+
+Recognisable mainstream radio or chart presence
+
+Underground, pirate radio or regional club significance
+
+Festival, concert or student-night crossover
+
+Intergenerational recognition
+
+Significant musical innovation or influence
+
+Representative of a recognisable British social experience
+
+Flo Rida is welcome. Cascada is welcome. The objective is cultural autonomy, not musical isolationism.
+
+5. Distribution and infrastructure
+
+We should examine the relationship between the music and the systems through which we encountered it.
+
+Institutional	Grassroots and emerging digital
+BBC Radio 1 and 1Xtra	Pirate radio
+Commercial radio	Independent DJs
+Top of the Pops	Provincial nightclubs
+MTV and music television	Channel U
+Live Lounge	MySpace
+Official Charts	LimeWire and Napster
+Record labels	Bluetooth and MP3 sharing
+Televised talent competitions	Independent festivals and gigs
+Radio 2	Family listening and shared household culture
+
+The Peugeot 206 is also recognised as a distribution platform.
+
+6. What we’re actually investigating
+
+The larger research question is whether Britain has retained the conditions that enabled this degree of cultural productivity.
+
+Dimension	Research question
+Domestic production	How much popular music was British-led?
+Cultural exchange	How successfully did Britain absorb and transform international influences?
+Regional autonomy	Could local scenes develop independently of London?
+Editorial judgement	How did underground music reach mainstream audiences?
+Artistic freedom	What could artists produce without institutional approval?
+Social cohesion	How much musical culture was shared across generations, classes and communities?
+Digital sovereignty	How did changing platforms affect discovery and distribution?
+Political economy	What changed following the financial crisis, industry consolidation and streaming adoption?
+Cultural vitality	Can Britain still generate new movements rather than merely monetise its archive?
+
+This is a provisional research framework, not yet an empirically established periodisation. We’ll need historical chart data, airplay records, festival programmes, ownership histories and industry figures to test it. Our personal playlist is qualitative evidence of lived cultural experience, not a representative statistical sample.
+
+📻🏴‍☠️ Working definition
+
+The British millennial popular-cultural convergence, 1998–2013: a period in which regional musical innovation, domestic popular production, international cultural exchange, national broadcasting and relatively decentralised digital discovery combined to create a widely shared but musically diverse British listening culture.
+
+Peak period: 2008–2011.
+
+Foundational emotional infrastructure: S Club 7.
+
+Regional distribution infrastructure: Peugeot.
+
+Intergenerational diplomacy: Craig David.
+
+Domestic energy policy: Dizzee Rascal."  
+
