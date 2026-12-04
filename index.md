@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-04 10:26:32 UTC_
+_Generated on 2026-12-04 20:32:09 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -2771,6 +2771,8 @@ _Generated on 2026-12-04 10:26:32 UTC_
         - [`🥔_potatoes_not_bombs.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/☕️_Post_Imperial_Weather/🥔_potatoes_not_bombs.md)
         - [`🩺_the_last_private_place_in_britain.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/☕️_Post_Imperial_Weather/🩺_the_last_private_place_in_britain.md)
         - [`🪞_the_monarchy_as_emotional_infrastructure.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/☕️_Post_Imperial_Weather/🪞_the_monarchy_as_emotional_infrastructure.md)
+      - [**🌿_Mo_Theanga_Mo_Chroí/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🌿_Mo_Theanga_Mo_Chroí/)
+        - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🌿_Mo_Theanga_Mo_Chroí/notes.txt)
       - [**💔_Violence_IRL/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/💔_Violence_IRL/)
         - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/💔_Violence_IRL/README.md)
         - [`💄_the_gendered_exposure_of_voice.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/💔_Violence_IRL/💄_the_gendered_exposure_of_voice.md)
