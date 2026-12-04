@@ -610,7 +610,7 @@ But Silicon Valley should perhaps be required to show its working.
 
 Alternative products:  
 
-- [📹: The Verge, via TikTok: Remember the Rabbit R1? David is giving the Al gadget another try and found its magic recorder to be pretty useful.](https://vm.tiktok.com/ZGd4SdXgM/) – *Same pitch. Half the price. Better colours.*  
+- [📹: The Verge, via TikTok: Remember the Rabbit R1? David is giving the Al gadget another try and found its magic recorder to be pretty useful.](https://vm.tiktok.com/ZGd4SdXgM/) – *Same pitch. Better colours. Curious if Meta has plans to adopt similar recurring subscription model for its 50% more costly hardware. Investors need to ask how this will be convincing to the public if it’s just a concierge no one who doesn’t have an actual concierge can actually afford.*  
 
 ---
 
