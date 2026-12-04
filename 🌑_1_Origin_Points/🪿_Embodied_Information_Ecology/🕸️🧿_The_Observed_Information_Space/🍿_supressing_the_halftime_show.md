@@ -5,3 +5,6 @@ confirm that the suppression has happened, but you can see a lot of what looks l
 
 Sponsored by Netflix, I believe; we are talking about the TV license over here. It’s interesting that if that is a mechanism that is actively be used, the transatlantic information flow is being interrupted.  
 
+this is particularly interesting for a piece of media which is not explicit in its politics and yet is explicit in its politics (reader and context dependent).  
+
+And you know, actually trying to suppress a band which had become very commercialised and very mainstream, has just made them edgier again. Well done. Was that the point, Steve?  
