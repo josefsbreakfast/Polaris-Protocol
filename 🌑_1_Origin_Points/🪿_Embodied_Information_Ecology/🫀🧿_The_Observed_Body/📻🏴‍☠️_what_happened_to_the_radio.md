@@ -134,3 +134,17 @@ a recent related podcast:
 [Ireland’s Edge: “"Weak Become Heroes": Culture, Coalition and DIY Collectivism”](https://pca.st/episode/916d827e-5a43-47b5-ae54-259472c701c0) 
 
 - - -  
+
+and because [the critique](http://k-punk.abstractdynamics.org/archives/2005_03.html) would have obviously been taken well and in good faith:  
+
+> Blairism has consolidated and outstripped the ideological gains of Thatcherism by ensuring the apparently total victory of PR over punk, of politeness over antagonism, of middle class utility over Proletarian art. It manages the tricky ideological dodge of reducing everything to instrumentality whilst AT THE SAME TIME dedicating all resources to the production of cultural artifacts of no possible use or function. From the Mayan codices to Mission Statements.... Spin engenders a Meaninglessness which, in the mandatory banality of its corrosive nihilism, makes Gould's grand poetics of asignifying rupture seem quaintly nostalgic.  
+>  
+> Blair has made middle class security the horizon of all aspiration. In this overconscious, overlit 24 hour office of the soul, Business, preposterously, is served up to us as the closest thing to anything animated by libido. Ballard knows that a break out from this affective prison must involve the explicit de-cathexis of the 'nice house, nice family' picture that bourgeois culture is still capable of projecting as ideal.  
+>  
+> In histories of punk, much is made of the role of the middle classes, but the crucial catalytic role of that particular kind of middle class refusal remains under-thought. The middle class defection from reproductive futurism into scarification and tribalization did nothing more than state the obvious - middle class careers and the privileges they bring are empty, tedious and ennervating - but, now more than ever, it is this obviousness that cannot be stated.
+>  
+> 'The interesting thing is that they're protesting against themselves. There's no enemy out there. They know that they are the enemy.'
+
+the thick of it has some good stuff around blogs in the political space, but you’ll need to pay £180 or be American to view the episodes.  
+
+- - -  
