@@ -119,3 +119,10 @@ Intergenerational diplomacy: Craig David.
 
 Domestic energy policy: Dizzee Rascal."  
 
+rework to evade deindexing/shitty indexing issue is here: https://open.spotify.com/playlist/4P5Ydxq2DWS6sLFL3kHtV5?si=b06xzV3iQ-2ffIiJPKiIFw&utm_source=copy-link&pi=E5nQznO3TkWK4  
+
+live list is here but it’s had at least theee completely different takes so far so idk it’ll take time: https://open.spotify.com/playlist/5Kr73Ai5gPmcn7viRyq0kK?si=oDNoLelvQRaZXQgQggVkvw&utm_source=copy-link&pi=-F2zHmpwSwKG1  
+
+the whole thing looks shite bc the indexing is such a clusterfuck. going to spend some time in offline mode with kpunk and vibe it.  
+
+- - -  
