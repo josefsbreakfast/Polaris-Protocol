@@ -1,5 +1,5 @@
 # 🍓 Tamagotchis Are My Muse
-**First created:** 2026-09-28 | **Last updated:** 2026-09-30  
+**First created:** 2026-09-28 | **Last updated:** 2026-12-04  
 *Maybe the future of personal technology needs fewer universal interfaces and more kawaii little guys.*
 
 ---
@@ -606,7 +606,11 @@ But Silicon Valley should perhaps be required to show its working.
 
 *From the tech bros’ GC:*  
 
-- [📰: The Guardian: “OpenAI announces ‘dots’ agent after scrapping launch of new AI model over safety concerns“](https://www.theguardian.com/technology/2026/sep/29/openai-announces-dots-agent-safety-concerns) – *🤨🤨🤨 This is not a Tamagotchi, Samuel.*  
+- [📰: The Guardian: “OpenAI announces ‘dots’ agent after scrapping launch of new AI model over safety concerns“](https://www.theguardian.com/technology/2026/sep/29/openai-announces-dots-agent-safety-concerns) – *🤨🤨🤨 This is not a Tamagotchi, Samuel.*
+
+Alternative products:  
+
+- [📹: The Verge, via TikTok: Remember the Rabbit R1? David is giving the Al gadget another try and found its magic recorder to be pretty useful.](https://vm.tiktok.com/ZGd4SdXgM/) – *Same pitch. Half the price. Better colours.*  
 
 ---
 
@@ -636,4 +640,4 @@ It uses virtual pets and dedicated handheld devices as a design lens for asking 
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-09-30_
+_Last updated: 2026-12-04_
