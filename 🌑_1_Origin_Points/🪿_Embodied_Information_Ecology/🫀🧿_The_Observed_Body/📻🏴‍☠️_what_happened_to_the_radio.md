@@ -125,6 +125,10 @@ live list is here but it’s had at least theee completely different takes so fa
 
 the whole thing looks shite bc the indexing is such a clusterfuck. going to spend some time in offline mode with kpunk and vibe it.  
 
-see: [28/06/2004 glasto rant](https://k-punk.org/the-by-now-traditional-glasto-rant/); [05/07/2004 art pop no rly](https://k-punk.org/art-pop-no-really/); 
+see: [28/06/2004 glasto rant](https://k-punk.org/the-by-now-traditional-glasto-rant/); [05/07/2004 art pop no rly](https://k-punk.org/art-pop-no-really/); [21/11/2004 noise as anti-capital: *as the veneer of democracy starts to fade*](http://k-punk.abstractdynamics.org/archives/2004_11.html);  
+
+a recent related podcast:  
+
+[Ireland’s Edge: “"Weak Become Heroes": Culture, Coalition and DIY Collectivism”](https://pca.st/episode/916d827e-5a43-47b5-ae54-259472c701c0) 
 
 - - -  
