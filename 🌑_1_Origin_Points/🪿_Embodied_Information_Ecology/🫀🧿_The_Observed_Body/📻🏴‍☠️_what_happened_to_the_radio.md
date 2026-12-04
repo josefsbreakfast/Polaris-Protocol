@@ -155,4 +155,6 @@ Prolonged compliance with the cybernetics which impact our music and cultural sc
 
 The BBC and Labour demanded money and service and data and then the BBC spent many articles telling us we were nasty people by engaging in the speculation that the British media is actively encouraging.  
 
+And leadership can’t understand why recruitment and retention is poor and the birth rate is declining.  
+
 - - -  
