@@ -148,3 +148,11 @@ and because [the critique](http://k-punk.abstractdynamics.org/archives/2005_03.h
 the thick of it has some good stuff around blogs in the political space, but you’ll need to pay £180 or be American to view the episodes.  
 
 - - -  
+
+“The existence of the American NPA does not, by itself, explain British inaction.“ 
+
+Prolonged compliance with the cybernetics which impact our music and cultural scenes so heavily is odd and reads as protection of interests over any legal obligations.  
+
+The BBC and Labour demanded money and service and data and then the BBC spent many articles telling us we were nasty people by engaging in the speculation that the British media is actively encouraging.  
+
+- - -  
