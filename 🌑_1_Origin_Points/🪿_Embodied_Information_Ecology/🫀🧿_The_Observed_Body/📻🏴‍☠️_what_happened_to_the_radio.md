@@ -157,4 +157,8 @@ The BBC and Labour demanded money and service and data and then the BBC spent ma
 
 And leadership can’t understand why recruitment and retention is poor and the birth rate is declining.  
 
+Any lawmaker who signed off on Andrew’s NPA and used superinjunction-like vehicles to silence any other potential victims for the rest of their lives, is not a fit person to comment or influence the Lords’ chamber in respect to any proposed Hillsborough law carve-out.  
+
+ 
+
 - - -  
