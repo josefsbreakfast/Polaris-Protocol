@@ -125,6 +125,6 @@ live list is here but it’s had at least theee completely different takes so fa
 
 the whole thing looks shite bc the indexing is such a clusterfuck. going to spend some time in offline mode with kpunk and vibe it.  
 
-see: 28/06/2004 glasto rant; 05/07/2004 art pop no rly; 
+see: [28/06/2004 glasto rant](https://k-punk.org/the-by-now-traditional-glasto-rant/); [05/07/2004 art pop no rly](https://k-punk.org/art-pop-no-really/); 
 
 - - -  
