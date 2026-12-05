@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-05 19:50:04 UTC_
+_Generated on 2026-12-05 23:18:40 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -2488,6 +2488,7 @@ _Generated on 2026-12-05 19:50:04 UTC_
       - [`🌤️_old_man_yells_at_sun.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/🌤️_old_man_yells_at_sun.md)
       - [`🎶_british_political_history_audio_edition.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/🎶_british_political_history_audio_edition.md)
       - [`👾_when_disinformation_obscures_disinformation.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/👾_when_disinformation_obscures_disinformation.md)
+      - [`📖_the_kids_english_will_be_fine_actually.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/📖_the_kids_english_will_be_fine_actually.md)
       - [`📺_funding_britishness.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/📺_funding_britishness.md)
       - [`🫒_the_body_is_not_the_explanation.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/🫒_the_body_is_not_the_explanation.md)
     - [**🕸️🧿_The_Observed_Information_Space/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/)
