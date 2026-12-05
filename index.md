@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-05 19:14:45 UTC_
+_Generated on 2026-12-05 19:25:59 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -2837,6 +2837,7 @@ _Generated on 2026-12-05 19:14:45 UTC_
       - [`🎶_poking_the_watershed.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🎶_poking_the_watershed.md)
       - [`🎶_what_i_will_pay_£180_for.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🎶_what_i_will_pay_£180_for.md)
       - [`💣_lead_bombs_for_stephen_millers_period.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/💣_lead_bombs_for_stephen_millers_period.md)
+      - [`💨_pls_no_more_pop_ups_on_speed.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/💨_pls_no_more_pop_ups_on_speed.md)
       - [`📺_firing_squad_ppv.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/📺_firing_squad_ppv.md)
       - [`📻_censorship_and_chicken_nuggets.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/📻_censorship_and_chicken_nuggets.md)
       - [`🕸️_not_fanning_two_tier_policing_flames.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🕸️_not_fanning_two_tier_policing_flames.md)
