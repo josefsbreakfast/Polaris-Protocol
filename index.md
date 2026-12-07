@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-07 00:20:00 UTC_
+_Generated on 2026-12-07 12:24:39 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -5504,6 +5504,8 @@ _Generated on 2026-12-07 00:20:00 UTC_
         - [`📓_hackathon_playbook_companion.md`](🌕_5_Long_Strategies/🐝_All_In_Commons/💞_Hacking_Hope/🏆_Civil_Sec/📓_hackathon_playbook_companion.md)
         - [`🛡️_pentest_cup.md`](🌕_5_Long_Strategies/🐝_All_In_Commons/💞_Hacking_Hope/🏆_Civil_Sec/🛡️_pentest_cup.md)
       - [`README.md`](🌕_5_Long_Strategies/🐝_All_In_Commons/💞_Hacking_Hope/README.md)
+    - [**🧶_Knitting_Algorithms/**](🌕_5_Long_Strategies/🐝_All_In_Commons/🧶_Knitting_Algorithms/)
+      - [`notes.txt`](🌕_5_Long_Strategies/🐝_All_In_Commons/🧶_Knitting_Algorithms/notes.txt)
     - [`README.md`](🌕_5_Long_Strategies/🐝_All_In_Commons/README.md)
     - [`✨_how_much_to_turn_the_stars_back_on.md`](🌕_5_Long_Strategies/🐝_All_In_Commons/✨_how_much_to_turn_the_stars_back_on.md)
     - [`🌱_commons_charter_generator.md`](🌕_5_Long_Strategies/🐝_All_In_Commons/🌱_commons_charter_generator.md)
