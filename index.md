@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-07 16:40:14 UTC_
+_Generated on 2026-12-07 23:37:05 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -4914,6 +4914,7 @@ _Generated on 2026-12-07 16:40:14 UTC_
     - [**🐝_Debunking_Men/**](🌓_3_In_The_Moment/🥃_Males_Online/🐝_Debunking_Men/)
       - [`README.md`](🌓_3_In_The_Moment/🥃_Males_Online/🐝_Debunking_Men/README.md)
       - [`notes.txt`](🌓_3_In_The_Moment/🥃_Males_Online/🐝_Debunking_Men/notes.txt)
+      - [`🌽_starvation_in_the_usa.md`](🌓_3_In_The_Moment/🥃_Males_Online/🐝_Debunking_Men/🌽_starvation_in_the_usa.md)
       - [`🐕_mad_dogs_and_englishmen_but_make_it_saas.md`](🌓_3_In_The_Moment/🥃_Males_Online/🐝_Debunking_Men/🐕_mad_dogs_and_englishmen_but_make_it_saas.md)
       - [`🙄_what_if_ai_solves_the_curtis_yarvin_problem.md`](🌓_3_In_The_Moment/🥃_Males_Online/🐝_Debunking_Men/🙄_what_if_ai_solves_the_curtis_yarvin_problem.md)
       - [`🚀_rocket_science_and_brain_surgery.md`](🌓_3_In_The_Moment/🥃_Males_Online/🐝_Debunking_Men/🚀_rocket_science_and_brain_surgery.md)
