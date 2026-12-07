@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-07 12:26:47 UTC_
+_Generated on 2026-12-07 15:29:28 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -4065,6 +4065,7 @@ _Generated on 2026-12-07 12:26:47 UTC_
         - [`☘️_ballymurphy_massacre_1971.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🫀_Grieving_Charlie_Foxtrots/☘️_ballymurphy_massacre_1971.md)
         - [`☘️_bloody_sunday_1972.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🫀_Grieving_Charlie_Foxtrots/☘️_bloody_sunday_1972.md)
       - [`README.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/README.md)
+      - [`🧿_didcot_attribution_discipline.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🧿_didcot_attribution_discipline.md)
     - [**🌱_Prosocial_Roots/**](🌓_3_In_The_Moment/📲_Press_Matters/🌱_Prosocial_Roots/)
       - [**🇪🇺_Brexit_Was_A_Scam/**](🌓_3_In_The_Moment/📲_Press_Matters/🌱_Prosocial_Roots/🇪🇺_Brexit_Was_A_Scam/)
         - [`notes.txt`](🌓_3_In_The_Moment/📲_Press_Matters/🌱_Prosocial_Roots/🇪🇺_Brexit_Was_A_Scam/notes.txt)
