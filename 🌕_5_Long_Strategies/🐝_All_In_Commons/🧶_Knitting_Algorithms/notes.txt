@@ -1,1 +1,91 @@
-🧶_Knitting_Algorithms/notes.txt
+🧶_Knitting_Algorithms/notes.txt  
+
+# 🧶 Knitting Algorithms — Exploratory Notes
+
+## 🧠 Unrecognised technical capacity
+
+- Knitting is a useful example of mathematical and computational reasoning embedded within traditionally female cultural practices.
+- Women who describe themselves as being "bad at maths" may routinely demonstrate considerable practical mathematical competence through textile work.
+- The observation is grounded in personal experience of meeting hundreds of such women; it is not a quantified population estimate.
+- Relevant competencies include:
+  - Arithmetic, ratios, proportional scaling and gauge calculations.
+  - Spatial reasoning, symmetry, tessellation and pattern recognition.
+  - Sequential instructions, repetition, conditional operations and error correction.
+  - Translating two-dimensional symbolic instructions into three-dimensional objects.
+  - Designing, adapting and debugging patterns.
+- Cable knitting involves manipulating the relative positions of groups of stitches to produce interlacing structures.
+- Stranded colourwork, including Fair Isle, uses grid-based representations that can readily accommodate simplified pixel art.
+- Double knitting can produce reversible images and contrasting colour arrangements.
+- Designing a pattern requires reasoning backwards from a desired physical output to a sequence of executable operations.
+- Following a knitting chart is analogous to executing a program; designing one is analogous to authoring a program. These are transferable conceptual skills, not identical professional qualifications.
+
+## 👵 Intergenerational knowledge
+
+- Previous generations of women, including women who left formal education at fourteen, could acquire sophisticated textile skills outside formal technical education.
+- Complex patterns were often communicated through monochrome printed charts, compact symbolic notation and abbreviated written instructions.
+- Knowledge is transmitted through families, friendship groups, books, community groups and informal apprenticeships.
+- Women across the world have their own textile traditions and associated technical knowledge systems.
+- These traditions should be understood on their own terms rather than treated as interchangeable or valuable only through their resemblance to computing.
+- The absence of formal qualifications is not evidence of an absence of intellectual capacity.
+
+## 🎮 The invisible nerd infrastructure
+
+- Examples of existing intersections between textile communities and nerd culture include:
+  - Animal Crossing and Tom Nook-inspired jumpers.
+  - Tolkien and Lord of the Rings colourwork, Fellowship jumpers and Prancing Pony socks.
+  - Star Wars and Star Trek double-knit scarves.
+  - The Legend of Zelda socks and other gaming motifs.
+  - Stardew Valley seasonal socks, chicken scarves and Junimo hats.
+  - Published design books, modular motif collections and digital pattern libraries.
+- Pixel-based game graphics offer a natural starting point for colourwork charts, subject to adjustments for stitch proportions, colour limitations and float lengths.
+- Women may participate in fandom through different cultural practices and social spaces rather than being absent from fandom altogether.
+- Hostility towards women in some gaming and technical communities can discourage visible participation.
+- The perceived absence of women with shared interests may therefore partly reflect failures of recognition and inclusion.
+- Women do not owe men romantic availability, knitted garments or participation in hostile environments.
+- Make room for women to exist on their own terms.
+- "YOU HAVE FAILED TO RECOGNISE THE NERD INFRASTRUCTURE BECAUSE IT IS COVERED IN WOOL."
+
+## 📉 Misogyny and economic contradictions
+
+- Gendered assumptions about mathematical aptitude may discourage women from recognising or developing their own technical abilities.
+- Skills associated with domestic work and feminised leisure are frequently undervalued relative to formally recognised technical skills.
+- This creates a potential failure of talent recognition within education and employment.
+- Some women with relevant transferable skills might pursue computing, digital design or other technical disciplines if suitable opportunities existed.
+- The economic contradiction is that institutions can complain about technical skills shortages whilst overlooking existing communities of practical technical expertise.
+- The size of this talent pool, its interest in technical employment and any economic effects remain unquantified.
+- Knitting competence does not automatically establish programming competence; it may provide a useful foundation for learning.
+
+## 🐝 Commons, autonomy and the anticapitalist bog witch
+
+- It does not have to be accessed.
+- Recognising a person's intellectual capacity does not confer an entitlement to extract labour from them.
+- Women do not need to convert their hobbies, cultural knowledge or technical abilities into paid employment to justify their value.
+- Existing textile communities already produce useful goods, enjoyment, cultural continuity, mutual support and shared knowledge.
+- Informal teaching, freely shared patterns, collective troubleshooting and intergenerational learning are examples of commons-oriented activity.
+- Not all textile knowledge is freely available or collectively owned; respect authorship, cultural ownership and the right to charge for skilled work.
+- Economic participation should be an available choice, not a condition of recognition.
+- There is considerable humour in the knowledge economy overlooking the knowledge being exchanged in the village hall.
+- Margaret is making a cardigan. Margaret does not have to join your technology start-up.
+
+## 🌱 Possible voluntary educational bridges
+
+- Explore optional computing education through existing craft communities, libraries and community centres.
+- Begin with familiar problems rather than assuming participants have no technical knowledge.
+- Possible exercises:
+  - Convert pixel art into knitting charts.
+  - Write a simple program to calculate stitch counts and garment scaling.
+  - Generate repeating colourwork motifs algorithmically.
+  - Model cable crossings and stitch permutations.
+  - Develop accessible pattern editors and error-checking tools.
+- Support learning for pleasure, creative autonomy and community benefit as well as optional employment pathways.
+- Avoid turning existing social spaces into compulsory recruitment pipelines.
+- Preserve non-digital participation and respect people who have no interest in learning to code.
+- Any future pilot should be voluntary and evaluate participant-defined benefits, not merely labour-market conversion.
+
+## ✨ Working phrases
+
+- Nana's School of Computational Geometry. Bring your own biscuits.
+- Woman shit innit. Not maths. Nope nope nope.
+- The knowledge economy was in the village hall the entire time.
+- Cackling in anticapitalist bog witch.
+
