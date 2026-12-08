@@ -3679,35 +3679,195 @@ All levy, liquidity and reserve calculations are authorial static scenarios, not
 
 **IV.I.1 — Immediate prevention**
 
-[Insert body text — Immediate prevention.]
+The first obligation is to prevent avoidable deterioration whilst the longer-term programme is being designed. A person who cannot eat tonight cannot be asked to wait for a new agricultural strategy, a constitutional determination on taxation or the completion of a software procurement exercise. Existing appropriations and lawful emergency mechanisms should be examined first, with additional appropriations sought where necessary. The proposed levy is not a precondition for emergency action.
+
+Establish a joint implementation group involving USDA, HHS, state and Tribal authorities, local government, existing providers and people with lived experience of food insecurity. Responsibilities must be allocated according to actual statutory authority, not assumed to follow from membership of the group. Identify immediate gaps in SNAP access, school and summer meals, WIC, older-person nutrition, emergency food distribution and clinically indicated nutritional support. Preserve existing provision during transition. Prioritise households experiencing involuntary reductions in intake, children, pregnant people, older adults and people whose disabilities or illnesses make ordinary food access difficult, without excluding other people in urgent need.
+
+Provide a same-day route to emergency food where practicable, with a proposed 24-hour service objective for urgent requests, accessible delivery and a route to clinical assessment where indicated. This is a proposed operational standard, not an existing federal entitlement. A person with severe malnutrition may require specialist assessment and supervised nutritional restoration; indiscriminate distribution of high-calorie food is not a substitute for appropriate treatment. Emergency provision should not depend on a person first completing a lengthy eligibility determination for longer-term benefits.
+
+Measure the actual receipt of suitable food. An issued voucher, dispatched parcel or completed referral is an intermediate output. If 1,000 urgent requests are accepted, 950 parcels dispatched and 850 suitable parcels received within the target interval, timely fulfilment is 85%, not 95% or 100%. The remaining 150 requests require follow-up, including people whose delivery failed. Record the time from request to receipt and the reason for delay, without demanding unnecessary personal disclosure.
 
 **IV.I.2 — Short-term access and programme performance**
 
-[Insert body text — Short-term access and programme performance.]
+During the first proposed six to twelve months, establish a baseline and improve the operation of existing programmes. Map the journey from potential eligibility to actual consumption: awareness, application, determination, enrolment, benefit availability, redemption, transport, preparation and consumption. Each stage can impose costs or exclude people. Examine churn at recertification, interruptions during school holidays, administrative delays, language barriers, inaccessible premises and the availability of food appropriate to medical, cultural and religious requirements.
+
+The distinction between coverage and adequacy is essential. An enrolled household may still be hungry. A household that does not qualify under current rules may still have insufficient resources. Estimate unmet need using household survey evidence, independent outreach and local access assessments, rather than relying exclusively on the records of people who successfully applied. Do not add programme enrolments together as though they represented unique individuals.
+
+| Proposed performance measure | Numerator / denominator or definition |
+|---|---|
+| Eligible participation | Unique participating eligible units / estimated eligible units |
+| Timely urgent fulfilment | Suitable provision received within target / all urgent requests |
+| Continuity | Eligible participant-months without avoidable interruption / eligible participant-months |
+| Adequacy | Households reporting sufficient suitable food / surveyed households |
+| Administrative burden | Median and upper-tail time and out-of-pocket costs of obtaining provision |
+| Appeals | Resolved appeals, resolution time and restoration of wrongly withheld provision |
+| Equity | Absolute and relative gaps in access and outcomes across relevant groups |
+
+For example, increasing participation from 70% to 85% in an estimated eligible population of 100,000 adds 15,000 participants if the denominator is stable. At an illustrative incremental annual benefit and delivery cost of $600 each, the additional expenditure is $9m. This is not a national cost estimate and excludes any additional fixed costs. Improved take-up may increase reported expenditure precisely because a programme is becoming more effective.
+
+The first-year evaluation should examine whether additional provision closes the household resource gap described in IV.A. Use the $33.644bn modelled 2024 meal-cost shortfall as a contextual estimate, not as a measured count of missed meals or a sufficient appropriation. Reconcile actual programme costs with the illustrative $45.05bn, $53.2bn and $65.2bn envelopes before setting a statutory budget. Obtain independent costing and protect existing nutrition appropriations against displacement.
 
 **IV.I.3 — Medium-term local infrastructure**
 
-[Insert body text — Medium-term local infrastructure.]
+Over a proposed one-to-three-year period, develop local capacity through accessible community gardens, orchards, shared kitchens, cooperative procurement, storage, food rescue, transport and paid community health workers. The precise mix should be determined locally. Rural communities, urban neighbourhoods and Tribal communities face different constraints; an urban garden is not a universal answer to rural transport poverty. Existing religious and secular organisations should be eligible on fair terms without being required to surrender their identity or impose participation in religious or political activities upon recipients.
+
+Capital grants should be accompanied by operating provision, maintenance plans, appropriate tenure, food safety support and accessible design. A kitchen without staff, an orchard without water or a garden whose lease expires before its first productive season is not completed infrastructure. Apply the standing-on-someone’s-foot test before introducing new administrative requirements. Fund reasonable compliance costs where they would otherwise exclude small providers. Do not require unpaid labour as a condition of receiving food.
+
+For a hypothetical local network, an initial $2m capital investment and annual operating expenditure of $400,000 over ten years, at a 3% discount rate, imply a present resource cost of approximately $5.412m, before residual value. If it delivers 200,000 usable meals annually throughout that period, discounted meal output is approximately 1.706m and the levelised cost is $3.17 per usable meal. The calculation assumes immediate full operation, constant real costs and output, and no residual asset value. A slower ramp-up or additional maintenance changes the result. The network's wider social benefits are not included, nor are they assumed to be zero.
+
+Procurement should permit small organisations and cooperatives to compete, whilst retaining appropriate safety, financial integrity and employment protections. Evaluate paid employment, volunteer wellbeing, skill development, accessible participation and local supply-chain diversity separately from meal output. Community provision complements public entitlement; it must not become a justification for withdrawing it.
 
 **IV.I.4 — Long-term resilience**
 
-[Insert body text — Long-term resilience.]
+Over a proposed three-to-ten-year horizon, establish a durable system capable of maintaining nutritional security during recession, supply disruption, extreme weather, crop failure, technology outage and fiscal volatility. Diversification is valuable where it reduces correlated failures, not simply because there are more suppliers on a register. Assess dependence on common warehouses, transport routes, electricity, water, software and labour. Maintain tested alternatives, appropriate stocks and reciprocal assistance agreements. Perishable inventory requires rotation and safe storage; reserves are not an excuse to accumulate unusable food.
+
+A simple service stress test compares available suitable provision Q with demand D during a disruption. The gap is max(0,D−Q). A network normally supplying 100,000 meals per week against demand of 90,000 has 10,000 spare meals. If capacity falls 20% and demand rises 15%, available provision is 80,000 against demand of 103,500, leaving a weekly gap of 23,500. Four weeks of unchanged conditions produce 94,000 meal-equivalent units of unmet demand. This is a hypothetical service gap, not a count of unique people or deaths. A reserve or alternative supply agreement must be capable of delivering the appropriate food in the appropriate location and time.
+
+Fiscal resilience is equally important. Under IV.H's static proxy, a 0.7% levy with 80% cash realisation yields $42.65968bn before administration against the $53.2bn central envelope. A 20% decline in the taxable base reduces receipts to $34.127744bn. The resulting $19.072256bn gap cannot be resolved by declaring the levy sufficient. Establish a lawful general revenue backstop and evaluate a reserve calibrated to stress scenarios. A hypothetical $20bn opening reserve would cover that one-year gap before administration, leaving approximately $0.928bn; it would not guarantee a second year of provision. Reserve replenishment and recurring financing must be specified separately.
+
+Evaluate institutional recovery time as well as immediate expenditure. Preserve trained staff, supplier relationships and local knowledge. The lessons from Act III apply domestically: restoring a budget after an interruption does not retrospectively restore missed meals or missed treatment windows.
 
 **IV.I.5 — Continuous evaluation and autonomy**
 
-[Insert body text — Continuous evaluation and autonomy.]
+The programme should publish a baseline, annual outcome reports and an independent evaluation schedule. The primary outcome is sustained access to sufficient, safe, suitable nutrition. Use USDA household food security measures, including very low food security, alongside individual-level clinical and access measures where appropriate. Household classifications are not diagnoses; mortality coding is not a complete measure of nutritional deprivation. Track involuntary reductions in intake, unmet access needs, continuity, clinically assessed malnutrition where indicated, and recipient-reported dignity and autonomy. Disaggregate by age, disability, geography and other relevant characteristics where sample sizes and privacy permit.
+
+Evaluation must distinguish process, output, outcome and causal effect. A kitchen opening is a process milestone; meals received are outputs; improved nutritional security is an outcome; the portion of that improvement attributable to the intervention is a causal question. Establish pre-intervention baselines, comparison groups where ethical and feasible, and uncertainty intervals. Phased implementation may permit quasi-experimental evaluation; emergency assistance should not be withheld merely to create a control group. Register evaluation methods before inspecting results, account for concurrent policy and economic changes, and publish null or adverse findings.
+
+For illustration, if very low food security declines from 5.4% to 4.0% in comparable surveys, the absolute decline is 1.4 percentage points and the relative decline is approximately 25.9%. Neither figure alone establishes causation or elimination. Changes in survey methods, sampling uncertainty and population composition must be examined. Do not infer that all remaining households have adequate diets merely because the severe category declines.
+
+Maintain separate fiscal, household and social resource accounts as established in IV.B. Report actual expenditure, independently estimated avoided expenditure, productive effects and distributional consequences without double-counting. Do not book speculative healthcare savings as current revenue. Establish independent complaint routes, accessible non-digital access, correction and restoration procedures, data minimisation and meaningful recipient participation in governance. No compulsory monitoring of private relationships, medical disclosure unrelated to provision, or compulsory volunteering should be introduced as a condition of eating. Evaluate caregiver wellbeing alongside recipient outcomes.
+
+A proposed annual public scorecard should show baseline, target, actual result, uncertainty, distributional gaps, accountable authority and corrective action for each measure. Where targets are missed, identify the cause and fund or redesign the remedy. Avoid incentives to reject difficult cases, redefine eligibility or suppress complaints to improve headline performance. The programme must be capable of admitting failure without abandoning the people it serves.
 
 **IV.I.6 — Commemorative coin**
 
-[Insert body text — Commemorative coin.]
+And now, a rather British suggestion for an American achievement: a commemorative coin.
 
-[Insert act determination — findings, limitations and transition.]
+The proposed inscriptions are NO AMERICAN LEFT HUNGRY and PROSPERITY THROUGH NOURISHMENT. Two ears of corn represent productive abundance; an eagle may represent the United States. A community motif could acknowledge the people who grow, prepare, transport and share food. Margaret need not be depicted as a saint, nor should the design become a portrait of a wealthy donor or a political officeholder. The design is a concept, not an approved mint specification.
+
+The coin should commemorate an independently demonstrated achievement, rather than the passage of a bill or the announcement of a spending commitment. Establish the criteria in advance through public consultation: sustained reductions in severe food insecurity, reliable emergency access, independently assessed residual unmet need, credible clinical and distributional evidence, and functioning remedies. A proposed minimum of three consecutive annual evaluation cycles would test durability; it is an editorial suggestion, not a scientifically established threshold. A literal claim that no individual is hungry cannot be established by a finite sample survey. If the evidence supports substantial progress but not the inscription's absolute claim, defer issuance or revise the inscription transparently rather than declaring victory.
+
+Congressional authority, US Mint design and production requirements, denomination, mintage, costs and any surcharge or proceeds arrangements require separate examination. Do not assume coin sales finance the programme. Any commemorative expenditure should be separately accounted for and must not displace nutritional provision. No denomination or mintage is proposed here.
+
+The symbolism matters because a society chooses what it considers worthy of commemoration. The achievement would not be the existence of a trillionaire, nor the abolition of wealth, but the successful mobilisation of productive abundance so that people are not involuntarily deprived of food. The coin would belong to the farmers, cooks, drivers, clinicians, neighbours, taxpayers and recipients whose collective work made that possible.
+
+**Evidence register — Part IV.I**
+
+| ID | Source / basis | Status |
+|---|---|---|
+| IV.I.01 | IV.A and II.A; USDA ERS household food security and Feeding America Map Meal Gap | Carried forward; definitions and estimates require appendix reconciliation |
+| IV.I.02 | IV.B; preventative economics and separate resource accounts | Carried forward; no new causal estimate |
+| IV.I.03 | IV.C–IV.G; community infrastructure, autonomy, care and technology | Carried forward; implementation synthesis |
+| IV.I.04 | IV.H; levy, cash realisation and reserve scenarios | Carried forward; static arithmetic, not revenue score |
+| IV.I.05 | USDA FNS programme performance and participation data; state and Tribal implementation authorities | Retrieval and jurisdictional mapping outstanding |
+| IV.I.06 | Clinical nutrition and refeeding guidance identified in II.B | Clinical protocol verification outstanding |
+| IV.I.07 | US Mint commemorative coin programme; congressional authorisation and applicable law | Retrieval target; no legal approval asserted |
+| IV.I.08 | Implementation timelines, scorecard, stress tests and commemorative criteria | Authorial proposals and hypothetical models |
+
+**Act IV determination — findings, limitations and transition**
+
+American productive abundance creates the possibility of universal nutritional security, but does not itself deliver it. Existing federal programmes provide substantial infrastructure. Preventative investment may improve health and productive capacity, but the magnitude and distribution of those benefits depend on the intervention and cannot be assumed in advance. Community production, cultural mutual aid and relational care constitute valuable capabilities that should be supported without coercion or substitution for public obligations. Technology should be evaluated by its contribution to human outcomes, including the costs of errors and exclusion. The proposed progressive financing mechanism warrants serious examination, but its constitutional feasibility, actual taxable base, cash collection and independently scored revenue remain unresolved.
+
+The proposed implementation sequence is therefore conditional on lawful authority, reliable financing, clinical safeguards, accessible provision and independent evaluation. No claim is made that the illustrative funding envelopes are sufficient to eliminate hunger, that a particular levy will raise the required amount, or that every community intervention yields net savings. The outstanding evidence registers remain part of the manuscript's substantive limitations.
+
+The determination is nonetheless constructive: there are identifiable mechanisms through which a wealthy society can improve the distribution of food, reduce avoidable deprivation and expand the capacity of people to act for themselves. These mechanisms deserve examination on their merits rather than dismissal on the grounds that national calorie production is already sufficient.
+
+Margaret and Edna do not need to wait for the singularity. They need dinner, the freedom to decide how they live, and institutions capable of recognising when either is threatened. We return now to the price of a cabbage, before asking in Act V what prosperity is actually for.  
 
 ---
 
 ## 🎬 Interlude IV — The price of a cabbage
 
-[Insert body text — 🎬 Interlude IV — The price of a cabbage.]
+*An illustrative return to Margaret and Edna, bringing the preceding economic, clinical and institutional arguments back to the ordinary business of obtaining dinner. Prices and circumstances are fictional, not observations of a particular household or market.*
+
+### A cabbage
+
+Margaret has gone to buy a cabbage.
+
+We have spent a considerable amount of time discussing the productive capacity of the United States, the distribution of wealth, the economics of preventative medicine, the administration of federal programmes and the possibility of a future in which technological progress renders material scarcity substantially less burdensome.
+
+Margaret would quite like a cabbage.
+
+Suppose it costs two dollars. This is not a particularly interesting transaction from the perspective of the national economy. It is unlikely to prompt a meeting of the Federal Reserve. Nobody is going to appear on television to discuss the implications for American competitiveness of Margaret acquiring her cabbage.
+
+Nevertheless, quite a lot has to go right for this transaction to take place.
+
+Somebody has to have access to land, seed, water, equipment and the knowledge required to grow it. Somebody has to harvest it, store it, transport it and make it available for sale. The people performing that work need to eat too. The infrastructure that enables them to perform it has to remain functional.
+
+Margaret needs two dollars that she can actually spend. She needs to be able to get to the shop, or have the cabbage brought to her. She needs somewhere to prepare it, the energy required to cook it and the physical ability to do so, or assistance that she is willing to accept.
+
+The price is two dollars. The conditions under which the cabbage becomes dinner are rather more complicated.
+
+### Edna's two dollars
+
+Suppose Edna has two dollars left after paying for the other things she cannot reasonably go without. The cabbage is available at the same price to both women. It does not follow that it is equally affordable to both women.
+
+Margaret might have enough money for potatoes, beans, oil and the electricity required to cook them. Edna might have to choose between the cabbage and another necessity. If the shop is several miles away, the cost of getting there may exceed the price of the vegetable itself.
+
+A reduction in the price of cabbages would be welcome. It would not necessarily resolve Edna's predicament. A cabbage is also not a nutritionally complete diet. A household cannot be considered adequately nourished simply because one inexpensive vegetable is available somewhere within the national economy.
+
+This is the distinction between productive abundance and effective access that has occupied much of this manuscript.
+
+It is possible to have both a remarkably productive agricultural economy and people who cannot afford to eat adequately. There is no mathematical contradiction in this. The contradiction arises when the first observation is offered as proof that the second cannot be true.
+
+### The cabbage that did not need to be bought
+
+There are cabbages growing at the community garden.
+
+Perhaps Margaret and Edna have grown some of them themselves. Perhaps somebody else has grown more than they can use and has offered the surplus. Perhaps a local farmer has made suitable produce available to a communal kitchen.
+
+In each case something of economic value has been produced. It may not generate a retail transaction. It may reduce the amount of money that somebody needs to spend. It may also require expenditure on land, tools, water, transport and labour that must be recognised if we intend to sustain the arrangement.
+
+There is no reason to insist that the cabbage pass through a supermarket in order to acknowledge its usefulness. Nor is there any reason to insist that Edna grow her own vegetables before she is entitled to eat.
+
+If the garden has a reasonable surplus, a suitable kitchen and people who freely wish to cook together, they might make a rather good dinner. If the garden loses its land, the kitchen closes or the volunteers become exhausted, the capacity to do so may disappear.
+
+It would be a curious economic policy to obstruct that capacity unnecessarily and then complain that the people who previously benefited from it require more assistance.
+
+### The things that do not appear on the receipt
+
+Margaret and Edna might have a cup of tea whilst the cabbage cooks.
+
+Margaret might notice that Edna is feeling better. Or she might notice that she is still unwell and ask whether she has managed to obtain the medical assessment discussed in the previous interlude. Edna may wish to talk about it. She may prefer to discuss something else entirely.
+
+We have not established a diagnosis or a clinical outcome for Edna. We do not need to invent a hospital admission that Margaret has prevented in order to justify the existence of their friendship.
+
+There is nevertheless a legitimate economic question about the opportunities for earlier recognition, practical assistance and access to healthcare that ordinary relationships can create. There is a separate question about the value of companionship itself. Not every benefit needs to be translated into avoided medical expenditure.
+
+Margaret is not obliged to provide care. Edna is not obliged to disclose her medical circumstances in exchange for dinner. Neither woman is required to become a data source for a technological system in order to participate in the community.
+
+If better technology helps them arrange a delivery, access a clinician, organise the garden or spend less time completing forms, excellent. If it makes the service inaccessible to either of them, the fact that the system processes transactions more cheaply is an incomplete account of its performance.
+
+### What did we save?
+
+Suppose a programme saves one dollar on the cost of supplying a cabbage. If the same suitable food reaches the same person, with no additional costs imposed elsewhere, this may be a genuine improvement.
+
+Suppose instead that the dollar is saved by removing the delivery arrangement that enabled Edna to receive it. The programme has reduced its expenditure. It has not necessarily improved its efficiency. Edna may now incur a transport cost, rely upon somebody else's unpaid time or simply go without.
+
+These are different outcomes, even if they appear identical in the expenditure column.
+
+The same distinction applies at considerably greater scale. An appropriation is not a meal. A warehouse inventory is not a meal received. A reduction in an administrative budget is not necessarily a reduction in the resources required to achieve the public objective.
+
+And an increase in the market valuation of a company is not, by itself, evidence that Edna's circumstances have improved.
+
+### Dinner
+
+The proposed financing arrangements in Act IV are subject to considerable further work. The constitutional question is real. The revenue estimates are conditional. The costs of adequate provision require independent assessment. We cannot simply announce that a levy has solved hunger because the arithmetic appears promising on a spreadsheet.
+
+But neither should those outstanding questions obscure the objective.
+
+The purpose of financing nutritional security is not to maximise the amount of money spent on nutritional security. It is to ensure that people can obtain adequate food, including when their own resources or the ordinary arrangements upon which they rely are insufficient.
+
+The purpose of agricultural innovation is not merely to produce an impressive number of cabbages. The purpose of administrative innovation is not merely to produce an impressive number of completed transactions. Both can contribute to a society in which obtaining dinner is less difficult.
+
+There is room in that society for the farmer, the engineer, the entrepreneur, the clinician, the cook and the neighbour. There is also room for somebody who, for whatever reason, cannot presently contribute to any of those activities.
+
+Edna does not need to demonstrate her economic usefulness before she is permitted to eat.
+
+Margaret puts the cabbage on.
+
+We might now ask what all that prosperity was supposed to be for.
+
 
 ---
 
