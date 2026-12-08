@@ -1057,53 +1057,274 @@ The central clinical determination is that both quantity and quality matter, alo
 
 **II.C.1 — Household economics**
 
-[Insert body text — Household economics.]
+The supermarket may be full, the agricultural sector may be extraordinarily productive and the person standing at the checkout may still be unable to afford dinner. The relevant economic unit at this point is not the United States but the household, and sometimes the individual within it.
+
+A household does not purchase food in isolation. Rent, heating, electricity, transport, medication, childcare and debt repayments compete for the same resources. Some expenditures cannot be deferred without consequences that are more immediate than the consequences of missing a meal. A parent may therefore protect the rent payment by reducing their own intake. This is not evidence that food is unnecessary; it is evidence that the household is allocating an inadequate budget between necessities.
+
+Let monthly disposable cash income be $Y$, unrestricted cash transfers $B$, unavoidable non-food expenditure $C$, and usable restricted food assistance $S$. Let $N$ represent the cost of an adequate, accessible diet. A simplified affordability gap is:
+
+$$G=\max(0,N-[\max(0,Y+B-C)+S]).$$
+
+The model assumes that restricted assistance can purchase the required eligible foods; it does not treat SNAP as cash available for rent. Arrears and unmet non-food needs must be recorded separately. Nor does the equation establish that all household members receive an equitable share.
+
+Consider an illustrative household with $2,400 monthly cash resources, $2,050 unavoidable non-food costs, $150 usable food assistance and a $600 accessible diet requirement. Its nutritional purchasing gap is $100 per month. A $150 rise in rent increases that gap to $250, without any change in national agricultural output. Annual income alone also conceals the timing of bills, irregular pay and interruptions in benefits.
+
+The Census Bureau's official poverty measure compares pre-tax monetary income with thresholds adjusted for family composition. The Supplemental Poverty Measure incorporates a wider set of resources and expenses, including noncash assistance, taxes, work and medical expenses, and geographic housing-cost variation. In 2023 the respective national poverty rates were 11.1% and 12.9% [IIC-01]. Neither measure directly diagnoses hunger. The difference demonstrates why the accounting definition matters.
+
+For the subsequent costing exercise we require household composition, local prices, income timing, actual benefit receipt, unavoidable expenditure and accessible food costs. A national average food basket is a useful benchmark, not proof that a particular household can obtain or prepare it.
 
 **II.C.2 — Employment and working poverty**
 
-[Insert body text — Employment and working poverty.]
+Employment is an important route out of poverty. It is not a guarantee of adequate nutrition. The distinction matters when nutritional assistance is framed as an alternative to work rather than something that can enable work.
+
+The Bureau of Labor Statistics identified 6.134 million people in working poverty in 2023, representing 3.8% of the 161.076 million people who participated in the labour force for at least 27 weeks. Participation includes seeking work, not merely employment. Of these people in poverty, 5.694 million had worked during the year and 3.276 million usually worked full time [IIC-02, Table 1]. These are nested categories, not additive populations.
+
+| 2023 BLS category | People in poverty | Rate within category |
+|---|---:|---:|
+| Labour force for at least 27 weeks | 6.134 million | 3.8% |
+| Worked during year, within that group | 5.694 million | 3.6% |
+| Usually full-time workers, within that group | 3.276 million | 2.4% |
+| Usually part-time workers, within that group | 2.418 million | 9.4% |
+
+The table does not measure food insecurity or identify the effect of nutrition on employment. It establishes that participation and poverty coexist. The part-time category includes voluntary and involuntary arrangements, and differences in household circumstances, disability and earnings complicate causal interpretation.
+
+A worker's effective return from additional hours is not simply their hourly wage. Transport, childcare, work clothing, additional assistance needs and changes in benefits may absorb part of the increment. Unpredictable scheduling can make food preparation and attendance at medical appointments difficult. A household can have adequate annual earnings on paper yet face recurrent shortfalls during periods of reduced hours.
+
+The appropriate policy question is therefore whether employment provides a sustainable material basis for life, and whether assistance removes obstacles to obtaining and retaining suitable work. We must investigate wages, hours, job stability, workplace accessibility and household resources rather than assume that a job title establishes nutritional security.
 
 **II.C.3 — Nutrition and employment capacity**
 
-[Insert body text — Nutrition and employment capacity.]
+Part II.B established the mechanisms through which inadequate nutrition can impair physical and cognitive function. In employment these mechanisms may manifest as fatigue, reduced endurance, impaired concentration, slower recovery from illness and difficulties maintaining attendance. Their significance varies by occupation, underlying disease, duration and severity of deprivation.
+
+The relationship is bidirectional: illness or loss of work can reduce income and access to food; inadequate nutrition can in turn make existing illness and functional limitations harder to manage. Neither direction should be assumed from a cross-sectional association alone.
+
+A simple accounting model for paid output is:
+
+$$Q=H\times a\times q,$$
+
+where $H$ is scheduled hours, $a$ the fraction actually worked and $q$ output per worked hour. For illustration, 40 scheduled hours, 90% attendance and 10 output units per hour yield 360 units. At 95% attendance with unchanged hourly output, the result is 380 units. This is arithmetic, not an estimated treatment effect of food assistance. Output quality, safety and the ability to sustain work also matter.
+
+An intervention evaluation should measure nutritional status, attendance, work retention, functional outcomes and adverse events, using a credible comparison group and accounting for baseline health, income, job conditions and access to treatment. It should not infer productivity from body weight or assume every person can enter employment after nutritional support.
+
+The purpose of feeding someone is not to extract more labour from them. Nevertheless, if a preventable nutritional problem makes a person unable to undertake work they wish to do, preventing that deterioration is economically relevant as well as humane.
 
 **II.C.4 — Disability-related expenditure**
 
-[Insert body text — Disability-related expenditure.]
+Two people with identical cash incomes may have radically different effective purchasing power. A disabled person may need accessible transport, equipment, personal assistance, additional heating, prescribed dietary products or prepared food. These costs depend on the impairment, environment, insurance and availability of public provision; not every disabled person incurs every cost.
+
+A cheap bag of vegetables is not necessarily a cheap meal if the purchaser cannot carry it home, stand at a worktop, use a knife safely or cook without assistance. A food parcel may be nutritionally appropriate in composition but unusable in practice. Accessibility is part of the cost of delivery, not an optional embellishment.
+
+Define the incremental disability-related cost as $D=C_d-C_r$, comparing necessary expenditure for the disabled person with an appropriate reference household. If a household has $350 remaining after ordinary necessities and faces $200 in additional unreimbursed disability costs, only $150 remains for other purchases. This is an illustrative budget, not a national estimate of disability costs. Reimbursed costs must not be counted twice; some needs remain unmet and therefore do not appear in observed expenditure.
+
+The disability disparities documented in Part II.A establish a reason to investigate these mechanisms, not a causal decomposition. The Census SPM accounts for certain medical and work expenses, but that does not mean it captures the full cost of disability-related access [IIC-01].
+
+We require separate accounts for out-of-pocket expenditure, public and insurer payments, unpaid assistance, unmet need and time costs. The proposed intervention must include accessible delivery and preparation where necessary, without making receipt contingent on a person's ability to perform tasks that their disability prevents. Disability-related support is not interchangeable with ordinary food purchasing assistance.
 
 **II.C.5 — Benefit eligibility and withdrawal**
 
-[Insert body text — Benefit eligibility and withdrawal.]
+A benefit system may provide substantial protection while still creating problems at the margins of eligibility. The relevant question is what happens to total usable resources when a person's earnings or circumstances change.
+
+Let $E$ be gross earnings, $T(E)$ taxes, $B(E)$ usable benefits and $C(E)$ necessary work-related expenditure. A simplified resource schedule is:
+
+$$R(E)=E-T(E)+B(E)-C(E).$$
+
+For a positive earnings increment, the effective withdrawal rate including additional work costs is:
+
+$$w=1-\frac{R(E+\Delta E)-R(E)}{\Delta E}.$$
+
+| Illustrative monthly change | Amount |
+|---|---:|
+| Additional gross earnings | +$200 |
+| Additional tax | −$20 |
+| Reduced assistance | −$100 |
+| Additional work costs | −$50 |
+| Net resource improvement | +$30 |
+
+The effective withdrawal rate is 85%. If assistance instead falls by $180, net resources decline by $50 and the rate is 125%. These are hypothetical examples, not actual SNAP or Medicaid schedules. Restricted benefits must be valued according to their usable purpose; health insurance cannot simply be treated as equivalent to cash.
+
+Gradual withdrawal and abrupt eligibility cliffs are distinct. Administrative churn is distinct again: an eligible person may lose assistance because of delayed recertification, documentation or processing. A temporary interruption can matter clinically even if entitlement is later restored. The relevant audit includes application accessibility, notice, appeal, exemptions, processing time and continuity of food and treatment.
+
+SNAP, SSI, SSDI, Medicaid, housing assistance and tax credits have different statutory purposes, eligibility units and rules. Their combined effect must be simulated using dated federal and state provisions, including changes introduced after 2025. No current eligibility threshold or programme-specific taper is asserted here. USDA FNS eligibility guidance and the applicable state rules are retrieval targets [IIC-04].
+
+The objective is to make additional suitable work materially worthwhile without exposing people who cannot work to deprivation. A smooth resource schedule alone cannot achieve that objective if the baseline level of support is inadequate.
 
 **II.C.6 — Dependency versus interdependence**
 
-[Insert body text — Dependency versus interdependence.]
+If we are concerned about dependency, we ought to be interested in the conditions that enable people to cooperate, produce and maintain their own lives. It is a peculiar policy to remove those conditions and then complain that people require assistance.
+
+Dependency can describe reliance on a particular institution or person. Interdependence describes the reciprocal arrangements through which people meet needs that they cannot efficiently or safely meet alone. Modern economies are built on such arrangements: farmers rely on transport, transport operators rely on fuel and maintenance, and households rely on infrastructure. Reliance is not in itself a failure of character.
+
+The distinction is especially important for disability. Autonomy does not mean performing every task without help. It means having meaningful control over one's life, including the ability to choose and direct necessary assistance. Reciprocity need not be immediate, equal or compulsory. Someone who cannot contribute labour still requires food.
+
+There are also legitimate concerns about concentrated reliance on a single supplier, fragile public programmes or exploitative relationships. Diversifying provision, supporting cooperatives and mutual aid, and maintaining enforceable public entitlements may reduce those risks. Community provision cannot be assumed to replace statutory assistance, and unpaid carers must not become an invisible residual budget.
+
+Act IV will examine whether peaceful community organisation, shared kitchens, food cooperatives and local production can release productive capacity. For now, the analytical distinction is between support that preserves agency and arrangements that unnecessarily restrict it. We should test outcomes rather than assign moral significance to the mere receipt of assistance.
 
 **II.C.7 — Healthcare expenditure**
 
-[Insert body text — Healthcare expenditure.]
+The clinical consequences of nutritional insecurity do not disappear from the economy simply because they are absent from a food assistance budget. Some costs may emerge in emergency care, hospital admissions, medication management and longer-term support.
+
+Berkowitz and colleagues' 2019 study, published in CDC's *Preventing Chronic Disease*, estimated annual healthcare expenditure associated with food insecurity in 2016 at $52.9 billion (95% confidence interval $31.8–74.3 billion). The adjusted adult expenditure difference was $1,834 per year (95% CI $1,073–2,595); the child estimate was $80 (95% CI −$171 to $329), not statistically significant [IIC-03]. The analysis used linked survey data and model-based estimation with adjustment for demographic and socioeconomic characteristics.
+
+The national point estimate can be approximately reproduced from the reported population and expenditure inputs:
+
+$$28.266\text{m}\times1834+12.938\text{m}\times80\approx52.876\text{bn dollars}.$$
+
+This reproduces the arithmetic, not the underlying statistical model. The study estimates associated expenditure, not a guaranteed saving from eliminating food insecurity. Residual confounding, reverse causation and differences in access to healthcare remain relevant. Lower recorded expenditure can also reflect unmet medical need rather than good health.
+
+For an illustrative intervention costing $10 billion annually, the healthcare-only break-even fraction of that historical associated expenditure would be $10/52.9=18.9\%$. At 10%, the arithmetic yields $5.29 billion in gross avoided expenditure; at 25%, $13.225 billion. Neither percentage is an empirically established achievable reduction. The comparison is deliberately in a common illustrative price basis; a real appraisal must update prices, population, intervention scope and payer incidence.
+
+Public budgets, insurers and households may receive different shares of any benefit. We must distinguish resource savings from transfers and avoid counting a hospital payment reduction and the same underlying treatment cost twice. Act IV will examine intervention-specific evidence rather than treat the entire association as recoverable money.
 
 **II.C.8 — Preventable deterioration and productive capacity**
 
-[Insert body text — Preventable deterioration and productive capacity.]
+The economic question is not simply what it costs to provide food today. It is what happens to the person, their household and the wider economy under alternative nutritional trajectories.
+
+Consider an older person who becomes too weak to shop independently. Timely nutrition assessment, appropriate treatment and accessible meals might preserve some independence. Alternatively, their deterioration may arise primarily from progressive disease and require substantial assistance regardless of nutritional provision. The policy must accommodate both possibilities; prevention is not a promise of cure.
+
+A multi-year appraisal can distinguish the incremental programme cost $C_t$, avoided healthcare and formal care resource costs $A_t$, and additional market output $P_t$:
+
+$$NPV=\sum_{t=0}^{T}\frac{A_t+P_t-C_t}{(1+r)^t}.$$
+
+This is a partial economic account. Unpaid care, autonomy, quality of life and distributional effects require separate measurement or a carefully specified valuation framework. Additional earnings and additional output are not automatically additive. Fiscal savings and social benefits must be reported separately, with sensitivity analysis for attribution, time horizon and discount rate.
+
+For illustration, a programme costing $100 million initially and $20 million annually for five years, with $35 million annual avoided resource costs and $10 million annual additional output, has an undiscounted partial net benefit of $25 million. At 3% discounting, the corresponding value is approximately $14.5 million. These assumptions are invented solely to demonstrate the method; the result is not a forecast.
+
+We should examine hospitalisation, functional status, independent living, caregiver time, education, employment retention and quality of life. Compare actual interventions with credible alternatives, including existing care, and account for implementation costs, unmet demand and uncertainty. Some interventions will not pay for themselves in narrow fiscal terms and may still be justified by health, rights and dignity.
+
+The determination for Part II.C is therefore limited but important. Working poverty exists; household resources are not equivalent to gross income; disability can alter the cost of obtaining nutrition; and food insecurity is associated with substantial healthcare expenditure. The magnitude of preventable deterioration and recoverable economic value remains an empirical question. We now turn to the historical mechanisms through which societies have allocated access to the necessities of life.
+
+**Part II.C — Evidence and verification register**
+
+| ID | Source | Status and scope |
+|---|---|---|
+| IIC-01 | US Census Bureau, *Poverty in the United States: 2023*, P60-283, 10 September 2024. https://www.census.gov/library/publications/2024/demo/p60-283.html | Retrieved 8 December 2026; definitions and 2023 headline rates checked. Not a current-year estimate. |
+| IIC-02 | BLS, *A profile of the working poor, 2023*, Table 1. https://www.bls.gov/opub/reports/working-poor/2023/home.htm | Retrieved 8 December 2026; counts and rates checked against returned federal table. |
+| IIC-03 | Berkowitz et al., *State-Level and County-Level Estimates of Health Care Costs Associated with Food Insecurity*, 2019. https://www.cdc.gov/pcd/issues/2019/18_0549.htm | Retrieved 8 December 2026; reported estimates and confidence intervals checked; arithmetic reproduced, model not independently replicated. |
+| IIC-04 | USDA FNS, SNAP eligibility. https://www.fns.usda.gov/snap/recipient/eligibility | Retrieval target; current federal and state schedules not audited in this pass. |
+
+Outstanding: disability-specific expenditure estimates and unmet needs; current benefit interaction microsimulation; causal employment and functional outcomes; intervention-specific healthcare savings; price-year harmonisation; distributional and unpaid-care valuation. All numerical examples outside the reported federal and study estimates are illustrative. Earlier Part II.A and II.B evidence limitations remain in force.
 
 ### Part II.D — Historical mechanisms of deprivation
 
 **II.D.1 — American slavery and its aftermath**
 
-[Insert body text — American slavery and its aftermath.]
+We have established that a person can live within a productive economy and nevertheless be deprived of the means of sustaining their own body. American history supplies a particularly stark example: people whose labour produced agricultural wealth were themselves denied control over their labour, movement and subsistence.
+
+Under racial chattel slavery, food provision was embedded in a system of ownership of human beings. The enslaver's interest in maintaining labour capacity was not equivalent to a commitment to the health, dignity or autonomy of the enslaved person. A system can maintain enough of a workforce to remain profitable while imposing profound individual suffering. Profitability is not a clinical outcome measure.
+
+Frederick Douglass's *Narrative* provides testimony from within that system. In Chapter II of the 1845 edition he describes a monthly adult allowance of eight pounds of pork or equivalent fish and a bushel of cornmeal [IID-01]. In another passage he describes children receiving food communally under conditions in which physical strength and speed determined how much each could obtain [IID-02]. The distinction is important: an allocation to a group is not necessarily an adequate allocation to each member of that group.
+
+These accounts are evidence of particular lived conditions, not a representative nutritional survey of every plantation. We cannot derive a reliable daily energy intake from the ration alone: supplementary food, actual distribution, commodity composition, preparation losses, age, pregnancy, illness and labour demands are unknown. Nor should we allow a calculation of nominal calories to obscure the coercion described by the survivor.
+
+Enslaved people cultivated gardens, maintained food traditions and supported one another under severe constraints. Such agency is not evidence that the constraints were benign. The capacity to survive an abusive institution should not be entered into the accounts as a benefit conferred by that institution.
+
+Emancipation abolished legal chattel slavery, but did not automatically redistribute productive assets or establish equal bargaining power. The Freedmen's Bureau, established in 1865, provided material assistance, supported education and supervised labour arrangements. Its work reached formerly enslaved people and impoverished white Southerners. The National Archives describes its closure in 1872 and the persistence of debt-bound agricultural labour [IID-03].
+
+Sharecropping and tenancy must not simply be renamed slavery. Their legal forms, degrees of autonomy and contractual arrangements varied. National Archives scholarship emphasises the contested negotiations through which post-war labour arrangements emerged [IID-04]. Nevertheless, the interaction of limited access to land, unequal credit terms, racial violence and dependence on a landowner or merchant could severely constrain the practical freedom of a household.
+
+A stylised annual settlement illustrates one possible economic mechanism. Let $V$ denote the realised value of a crop, $s$ the tenant's contractual share, $C$ charges for advances and inputs, and $D$ prior debt due. The residual is:
+
+$$R=sV-C-D.$$
+
+For an illustrative crop worth $1,000, a half share, $400 in charges and $150 in prior debt produce a residual of minus $50. This is not an observed historical contract or a price-year estimate. It demonstrates how producing valuable goods can coexist with an inability to accumulate resources. Actual arrangements require contract-level analysis, including interest, settlement timing, disputed charges, household consumption and alternative employment.
+
+The subsequent investigation must trace specific institutional pathways: land and credit access, labour exclusions, segregation, residential disinvestment and the administration of relief. It must also examine countervailing developments, including Black mutual aid, land ownership, cooperative organisation and civil-rights reforms. We should not assume that every contemporary welfare restriction descends directly from slavery. Such a claim requires documentary evidence of transmission, not merely a resemblance between outcomes.
+
+There is a further point for contemporary white working-class Americans. An institutional assumption that subsistence should depend on economic usefulness may be applied beyond the population against whom it was historically deployed. Understanding the racial history of that assumption may help identify its later application. That is a hypothesis for Part II.E, not a claim that racial inequalities have disappeared. Black history matters independently of whether studying it also benefits white people.
 
 **II.D.2 — An Gorta Mór**
 
-[Insert body text — An Gorta Mór.]
+The Great Irish Famine, conventionally dated 1845–1852, began with the failure of the potato crop through late blight. The biological shock was real. So too were the political and economic arrangements that determined who could survive it.
+
+Ireland was governed within the United Kingdom. Many poor rural households depended heavily on potatoes grown for their own consumption. The destruction of that staple was therefore not merely a reduction in national agricultural output; it destroyed a direct means of subsistence for households with little purchasing power. A market could continue to function while those households became unable to participate in it.
+
+The distinction between production and entitlement is particularly important in the controversy over food exports. Food continued to leave Ireland during the famine. Christine Kinealy's discussion of contemporary trade records documents the issue and its contested historiography [IID-05]. However, gross exports are not the same as net exports, and different commodities cannot be treated as nutritionally interchangeable. Research by Mary E. Daly identifies a severe shortage before substantial grain imports arrived in early 1847 [IID-06]. The existence of imports does not establish that destitute households received them; equally, the existence of exports does not establish that the exported food alone could have replaced the lost potato crop.
+
+A proper reconstruction requires commodity-specific quantities, edible yields, seasonality, regional distribution, storage and transport capacity, prices and purchasing power. The counterfactual is not simply whether food could have been retained, but whether it could have been delivered to the people who needed it in time.
+
+British relief policy changed during the crisis. Public works offered wages, but rising food prices and physical exhaustion limited their effectiveness. Direct food relief under the Temporary Relief Act of 1847 subsequently reached approximately three million people daily at its peak, according to historical research [IID-07]. Later that year the burden of relief shifted towards the Irish Poor Law system and local taxation [IID-08]. This placed particular pressure on districts whose economic capacity had already been devastated.
+
+Consider the administrative logic of requiring a severely undernourished person to undertake physical labour before they can obtain food. Their energy expenditure rises precisely when their capacity to meet it has collapsed. A nominally available relief mechanism may thus become inaccessible to those most in need. The clinical mechanisms described in Part II.B make the danger intelligible without requiring us to impose modern diagnostic categories on historical records.
+
+The relief transition also raises a question of continuity. Closing one programme before its replacement is operational creates an interval in which households may have no effective provision. The relevant administrative performance measure is not merely the number of schemes established or abolished, but whether people actually received adequate support throughout the transition.
+
+The National Archives of Ireland's Distress Papers preserve material from the relief administration and offer a route to reconstructing contemporary warnings, requests and official responses [IID-09]. We should use these records to distinguish what decision-makers knew at particular dates from what subsequent historians have established. Peter Gray's analysis of British relief policy identifies the role of prejudice and economic ideology in constraining the response [IID-10]. This is a historical interpretation to be tested against the administrative record, not evidence that every British official shared an identical intention.
+
+Irish local relief committees, religious organisations and international donors also mobilised. Their work demonstrates practical capacity and solidarity, but private charity cannot retrospectively discharge the responsibility of government. The British state had powers and resources unavailable to a local soup kitchen.
+
+The complaint is therefore not that Westminster caused the pathogen. It is that the consequences of the pathogen were mediated by land relations, poverty, relief design and political decisions. The extent of avoidable mortality requires historical counterfactual analysis. Britain should be subjected to the same standard of accountability that we apply to other governments.
 
 **II.D.3 — The Holodomor**
 
-[Insert body text — The Holodomor.]
+The Holodomor of 1932–1933 in Soviet Ukraine presents a distinct historical mechanism. It occurred within the wider Soviet famine associated with forced collectivisation, agricultural disruption and state procurement. The Ukrainian experience must be understood in its own political and national context, while recognising the suffering of other affected populations, including Kazakhstan and regions of Russia.
+
+Here the evidence concerns not merely insufficient relief but affirmative state coercion. Historical scholarship documents compulsory extraction of agricultural produce, punitive restrictions on communities and constraints on movement during the famine [IID-11, IID-12]. These policies deprived people of control over their subsistence and impaired their ability to seek alternatives. The Law Library of Congress's historical legal survey identifies relevant Soviet legal instruments [IID-13].
+
+The distinction from An Gorta Mór is substantial. British famine policy involved a real crop disease, inadequate relief and political choices about markets and responsibility. The Holodomor involved state-imposed coercive measures within a centrally directed agricultural transformation. Both require scrutiny of foreseeable consequences, but their institutional structures and evidence of intent are not interchangeable.
+
+The Ukrainian National Museum of the Holodomor presents the famine as genocide [IID-14]. This interpretation is recognised by Ukraine and numerous other states. Historical debate includes the relationship between the wider Soviet famine, the specific targeting of Ukraine and the evidence required to establish genocidal intent. Recognition of the debate must not be used to deny the documented coercion or suffering. Equally, the legal and historical classification should not be inferred solely from the scale of mortality.
+
+The relevant evidential questions include the chronology of policy decisions, the information available to central authorities, regional variation, the treatment of requests for assistance and the relationship between agricultural policy and repression of Ukrainian national life. A comparative regional study provides a starting point for distinguishing common Soviet policies from the particularly severe measures imposed in Ukraine and the Kuban [IID-12].
+
+For this manuscript, the central lesson is that productive capacity and nutritional security are not synonymous. Agricultural output cannot be treated as a proxy for the welfare of the agricultural population. Nor can compliance with an administrative target be treated as evidence of a successful food system when the people subject to it are deprived of subsistence.
+
+We do not infer that contemporary American nutrition policy constitutes genocide, or that an individual contemporary policymaker shares the intentions of the Soviet leadership. The historical case establishes why the mechanisms and consequences of administrative decisions deserve independent examination. It is not a substitute for evidence about the present.
 
 **II.D.4 — Comparative evidence and distinctions**
 
-[Insert body text — Comparative evidence and distinctions.]
+These histories should be compared at the level of mechanisms, not collapsed into a single moral or legal category. The comparison is intended to improve our ability to recognise preventable deprivation, not to construct a hierarchy of suffering.
+
+| Dimension | American racial chattel slavery and aftermath | An Gorta Mór | Holodomor |
+|---|---|---|---|
+| Institutional context | Ownership of human beings; subsequently unequal post-emancipation labour and property relations | British governance of Ireland; unequal land relations and market-dependent relief | Soviet authoritarian rule and forced collectivisation |
+| Principal mechanism examined | Coercive control of labour and subsistence; later constrained economic autonomy | Staple crop failure compounded by poverty and inadequate relief | Coercive state extraction and repression amid agricultural crisis |
+| Evidence of agency | Survivor testimony, labour records, statutes and contracts | Relief correspondence, trade records, parliamentary and local administrative records | State directives, archival correspondence and regional historical studies |
+| Distinction requiring preservation | Emancipation fundamentally changed legal status; later labour arrangements varied | Crop disease was real; responsibility concerns the response and structural vulnerability | Specific evidence of coercion and national targeting is central to genocide analysis |
+
+The table is an analytical synthesis, not an exhaustive historical account. The cases differ in duration, geography, legal status, political objectives and the nature of state and private authority. None is a direct statistical comparator for contemporary USDA food insecurity prevalence.
+
+A disciplined investigation separates five questions:
+
+- **Mechanism:** what deprived people of access to adequate nutrition?
+- **Knowledge:** what did the responsible institutions know, and when?
+- **Capacity:** what lawful and practically available alternatives existed?
+- **Conduct:** what was done, omitted, continued or corrected in response?
+- **Attribution:** what evidence links that conduct to harm, and what evidence supports any claimed intention?
+
+Deliberate deprivation, knowing continuation of harmful policy, negligent administration and unforeseeable failure are not interchangeable findings. Nor does the absence of a demonstrated intention to harm establish that a policy was reasonable. Foreseeability, capacity to intervene and applicable duties require separate examination. Legal liability must be assessed under the relevant law rather than assigned by analogy.
+
+For a historical mortality reconstruction, a conceptual excess mortality measure is:
+
+$$M_{excess}=M_{observed}-M_{expected}.$$
+
+The expected value depends on the population at risk, baseline mortality, migration, births, age structure and the counterfactual period. Excess mortality is not necessarily mortality certified as starvation: infectious disease and other consequences of nutritional deterioration may contribute. Nor is excess mortality automatically the number of deaths attributable to a particular policy. We have not constructed comparable demographic series for these histories in this pass.
+
+The modern policy audit should therefore examine warning signals, actual nutritional outcomes, availability of relief, continuity during administrative changes and whether institutions corrected known failures. A programme may be financially efficient by one measure and disastrous by another. We should require the measure to correspond to the purpose of the programme.
+
+The historical lesson is not that every shortage is manufactured, or that every failure of relief is intentional. It is that societies can normalise arrangements in which people are deprived of the necessities of life while economic activity continues. The normalisation itself deserves investigation. Part II.E turns to the cultural inheritance of those arrangements, and to the value of historical literacy as a means of detecting contemporary policy errors.
+
+**Part II.D — Evidence and verification register**
+
+| ID | Source | Status and scope |
+|---|---|---|
+| IID-01 | Frederick Douglass, *Narrative of the Life of Frederick Douglass*, 1845, Chapter II. https://web.english.upenn.edu/~cavitch/pdf-library/Douglass_Narrative_1845_edition.pdf | Primary testimony; relevant excerpt retrieved. Not a population estimate. |
+| IID-02 | Library of Congress, Douglass narrative, image 45. https://www.loc.gov/resource/gdc.lhbcb-25385/?sp=45&st=text | Primary testimony; passage retrieved. Edition metadata requires reconciliation with IID-01. |
+| IID-03 | US National Archives, *The Freedmen's Bureau*. https://www.archives.gov/education/lessons/freedmen | Institutional overview retrieved. |
+| IID-04 | US National Archives, *Slave Emancipation Through the Prism of Archives Records*. https://www.archives.gov/publications/prologue/1997/summer/slave-emancipation | Historical archival synthesis; relevant excerpt retrieved. |
+| IID-05 | Christine Kinealy, *Food Exports from Ireland 1846–47*. https://historyireland.com/food-exports-from-ireland-1846-47/ | Historical discussion retrieved; underlying trade series not audited. |
+| IID-06 | Mary E. Daly, *The Cambridge Social History of Modern Ireland*, pp. 42–43. https://api.pageplace.de/preview/DT0400.9781108229555_A29962487/preview-9781108229555_A29962487.pdf | Relevant excerpts retrieved; full chapter audit pending. |
+| IID-07 | *Coping with the Great Irish Famine: the agency of Skibbereen*, Irish Historical Studies. https://www.cambridge.org/core/journals/irish-historical-studies/article/coping-with-the-great-irish-famine-the-agency-of-skibbereen/AFFF9993CF1049733C87D7798BF1B5F1 | Relevant relief discussion retrieved. |
+| IID-08 | RTÉ, *How the Great Famine changed Ireland forever*. https://www.rte.ie/history/the-great-irish-famine/2020/0629/1150367-the-great-irish-famine/ | Relief transition summary retrieved; original statutes pending. |
+| IID-09 | Elizabeth McEvoy, National Archives, *What we learn from the Distress Papers*. https://www.rte.ie/history/famine-ireland/2021/0303/1200805-what-we-learn-from-the-distress-papers-in-the-national-archives/ | Archivist's collection overview retrieved; individual records not inspected. |
+| IID-10 | Peter Gray, *A policy disaster: British famine relief measures*. https://www.rte.ie/history/famine-ireland/2020/1123/1180004-a-policy-to-disaster-british-famine-relief-measures/ | Historian's interpretation retrieved. |
+| IID-11 | Olga Andriewsky, *Towards a Decentred History*, 2015. https://ewjus.com/index.php/ewjus/article/download/Andriewsky/24/0 | Relevant historiographical excerpt retrieved. |
+| IID-12 | *Regional 1932–1933 Famine Losses: A Comparative Analysis of Ukraine and Russia*. https://doi.org/10.1017/nps.2019.55 | Relevant comparative policy evidence retrieved; demographic model not reproduced. |
+| IID-13 | Law Library of Congress, *Legal Acts Regarding the 1932–33 Starvation in Ukraine*. https://tile.loc.gov/storage-services/service/ll/llglrd/2019670044/2019670044.pdf | Executive summary retrieved; original instruments and translations pending. |
+| IID-14 | National Museum of the Holodomor, *The History of the Holodomor*. https://holodomormuseum.org.ua/en/the-history-of-the-holodomor/ | Institutional historical interpretation retrieved. |
+
+Retrieval date: 8 December 2026. Search-returned excerpts were consulted; this is not a full-text or primary archival audit. Outstanding: original relief statutes and administrative correspondence; historical trade and demographic reconstruction; representative plantation and post-emancipation records; Soviet original-language instruments; contemporary institutional transmission evidence. No comparative death toll or modern causal attribution is asserted. The settlement example is hypothetical.
+
 
 ### Part II.E — Cultural inheritance and moral error detection
 
