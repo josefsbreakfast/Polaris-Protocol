@@ -1846,23 +1846,126 @@ The evidence establishes documented disruption and subsequent corrective funding
 
 **III.C.1 — February 2025 Inspector General report**
 
-[Insert body text — February 2025 Inspector General report.]
+The first question is not whether every feared consequence materialised. It is whether the administration had sufficient warning to take reasonable precautions. On 10 February 2025 the USAID Office of Inspector General (OIG) issued an advisory concerning the effects of staffing reductions and the assistance pause on humanitarian oversight. Staff reported more than $489 million of food assistance exposed to spoilage, diversion and additional storage risks, including cargo in transit. [III.C-01]
+
+This is a contemporary warning, not a retrospective estimate of losses. The distinction matters: a risk register is not an invoice, but neither is it an irrelevant piece of paperwork. It exists precisely so that an institution can intervene before a risk becomes an invoice, or a clinical emergency.
+
+The appropriate investigation follows each warning through the administrative system. Who received it? Which officials could issue instructions, authorise payments or restore staffing? Were the risks accepted, mitigated, transferred or left unresolved? What was the response deadline, and was the response effective? Publication establishes that a warning existed; it does not establish the knowledge of every individual involved.
+
+The waiver arrangements discussed in Part III.B should be assessed against actual operational records. A written permission to distribute food is insufficient if the personnel responsible for approving its movement cannot act. Conversely, a delayed shipment that is subsequently delivered safely is not necessarily a financial loss. The audit must retain both possibilities.
 
 **III.C.2 — June 2026 food inventory reports: Djibouti, Houston and Durban**
 
-[Insert body text — June 2026 food inventory reports: Djibouti, Houston and Durban.]
+On 16 June 2026 OIG published three inspections of emergency food stocks. The inspections themselves occurred in June 2025, before food assistance administration transferred to State on 1 July. This distinction between inspection and publication dates is essential. The reports also explain that prepositioning had historically shortened delivery times by approximately three months, according to USAID. Inventory is therefore a resilience asset, not inherently an inefficiency. [III.C-02–04]
+
+| Location | Inspection date | Inventory value | Allocation and condition |
+|---|---|---:|---|
+| Djibouti | 30 June 2025 | ~$21m | More than $17m unallocated; approximately $10m at risk of passing quality dates before arrival; $2.9m already spoiled |
+| Houston | 13 June 2025 | >$18.8m | $3.4m+ allocated; $15.4m unallocated; remaining stock allocated by mid-September |
+| Durban | 20 June 2025 | >$4m | Sorghum, approximately 92% of value, initially unallocated; contractor reported distribution by September |
+
+Djibouti presents the most serious documented physical loss of the three sites. OIG attributed the spoiled stock to vendor packaging defects and reported more than $460,000 in storage costs through November 2025, dating back to arrival in January 2024. Temperature-control failures also contributed to infestation affecting an estimated $1.5 million of food. [III.C-02] These categories must not simply be added: affected stock may overlap, infestation can be remediated, and storage costs span different administrations.
+
+The underlying packaging failure predates DOGE. Any incremental loss attributable to the 2025 restructuring must therefore be established separately, including whether disposal or recovery was delayed relative to a credible alternative. The fact that a problem was inherited does not absolve a subsequent administration of responsibility for managing it; nor does inheriting a problem make that administration responsible for its origin.
+
+The Djibouti report documents a sequence of operational instructions affecting the warehouse contract: stop work on 30 January, resumption on 7 February, cancellation on 26 February and reversal on 4 March 2025. The initial interruption covered inspections, fumigation and shipments. [III.C-05] This is a concrete mechanism through which administrative decisions can affect physical assets. It is not evidence that every subsequent instance of deterioration resulted from that interruption.
+
+Houston's inspection identified pest activity, storage deficiencies and inventory discrepancies, but the unallocated stocks still had time before their quality dates. Durban generally met storage requirements, with limited exceptions involving cleanliness, packaging and storage arrangements. [III.C-03–04] Neither site should be described as a warehouse full of destroyed food. Allocation is also not proof of final receipt, and a contractor's distribution report is not independent recipient verification.
+
+A best-used-by date concerns expected quality, not automatically a determination that a product is unsafe. Food safety decisions require commodity-specific assessment. The investigation must not encourage distribution of unsafe food merely to improve the appearance of an inventory account.
+
+For each commodity, a stock reconciliation should establish:
+
+$$
+I_{close}=I_{open}+R-D-W+A
+$$
+
+where receipts R, dispatches D, verified write-offs W and signed inventory adjustments A use consistent physical units. Dispatch records should be reconciled separately with arrival and recipient records. Monetary valuation requires acquisition costs, recoveries and any additional expenditure; tonnes and dollars cannot be combined in a single balance.
+
+The detailed commodity tables, lot histories, disposal authorisations and incremental storage calculations belong in Part III.E and Appendix K. The present determination is narrower: there were documented deficiencies, physical losses and corrective allocations, with different origins and outcomes across sites.
 
 **III.C.3 — Congressional oversight**
 
-[Insert body text — Congressional oversight.]
+Congress is not merely an observer of executive expenditure. It establishes appropriations and statutory constraints, can demand information and can amend or withdraw budget authority through legislation. The distinction between executive implementation and congressional rescission established in Part III.A is necessary for attributing fiscal decisions.
+
+A particularly useful documentary connection is the OIG response of 4 December 2025 to Representatives Gregory Meeks and Gabe Amo, following their 21 November request concerning taxpayer-funded food commodities. OIG described its inspection programme and anticipated publication in 2026. [III.C-06] This establishes a specific oversight exchange, not a finding that Congress as a whole endorsed the allegations or that the requested information was complete.
+
+The Rescissions Act of 2025, Public Law 119-28, enacted on 24 July, provides a separate legal record. Among its provisions were the following reductions in unobligated budget authority. [III.C-07]
+
+| Account | Rescission | Relevant qualification |
+|---|---:|---|
+| Global Health Programs | $500m | Specified disease, nutrition and maternal/child health balances protected, subject to family planning and reproductive health exception |
+| Development Assistance | $2.5bn | Feed the Future Innovation Labs and specified other balances protected; commodity food aid administration protected |
+| International Disaster Assistance | $496m | Commodity food aid administration protected |
+| USAID operating expenses | $125m | Separate administrative account |
+
+These selected lines are not the complete Act. The statutory protections apply to the particular rescissions specified; they do not establish that all nutrition programmes were exempt from every other administrative action. Equally, the protected categories must not be counted as if Congress had explicitly rescinded them.
+
+Congressional rescission of unobligated balances is not the same transaction as termination of an existing award, and neither is automatically equivalent to a reduction in cash expenditure in the same fiscal year. Any overlap with DOGE's published estimates requires reconciliation before aggregation.
+
+The further audit should obtain committee correspondence, hearings, agency responses, appropriations notifications and any subsequent legislative changes. Political statements and committee minority reports can identify questions, but should not be treated as independently audited determinations. Earlier research concerning conflicting award termination counts remains a retrieval target rather than a resolved finding.
 
 **III.C.4 — GAO findings**
 
-[Insert body text — GAO findings.]
+Two Government Accountability Office investigations are particularly relevant. GAO-26-108607, published 30 September 2026, examined foreign assistance changes across nine agencies. GAO reported approximately 6,780 of 7,510 USAID awards terminated between January 2025 and March 2026, using State data. The associated $79.1 billion represented cumulative obligations over the awards' lives, rather than unspent balances or verified savings. Remaining active awards represented approximately $52.1 billion. [III.C-08]
+
+The resulting termination share by count is approximately 90.3%; the share of cumulative obligations associated with terminated awards is approximately 60.3%. These measures describe different properties of the award population. Neither establishes the proportion of services lost.
+
+GAO also identified deficiencies in State's workforce information and documented decision standards. Its three recommendations addressed award-status records, workforce data and agency-wide guidance. State agreed with the recommendations; the published status entries remained open at retrieval. [III.C-08] Agreement is a useful corrective step, but implementation requires evidence.
+
+GAO-26-108615 examined DOGE's published savings estimates through 7 July 2026. The headline claim was $215 billion, including $110.34 billion attributed to contracts, grants and leases. The following figures describe the audit's assessment of the published claims, not an independently calculated net fiscal saving. [III.C-09]
+
+| Category | Published claim | GAO methodological finding |
+|---|---:|---|
+| Contracts | $61.02bn | $16.8bn consistent with stated method; $37.0bn inconsistent; $7.2bn indeterminate |
+| Grants | $49.21bn | $1.89bn reproduced using alternative formulas; $47.32bn not verified |
+| Leases | $113m | GAO revised estimate $31.8m, excluding certain associated costs |
+
+Methodological consistency is not proof that expenditure would otherwise have occurred. An unverified claim is not automatically false, but cannot be represented as an independently established saving. GAO's findings provide a basis for the more detailed fiscal tests in Part III.E, rather than a substitute for them.
+
+An additional GAO investigation, GAO-26-109096, illustrates the substitution problem outside foreign assistance: DHS terminated 438 contracts and deobligated $92 million, while estimating $10.5 billion of potential cost avoidance. GAO concluded that much of the projected avoidance was unlikely to materialise because equivalent services could be purchased under other contracts. [III.C-10] This is a useful comparator, not a USAID loss estimate.
+
+An administration cannot reliably demonstrate improved efficiency if it cannot establish which awards are active, which staff remain available, which services have been delivered and which liabilities survive. Improving those records would be a perfectly sensible objective for a technology modernisation programme.
 
 **III.C.5 — Procurement and contractual accountability**
 
-[Insert body text — Procurement and contractual accountability.]
+Procurement is the mechanism by which a policy commitment becomes an enforceable obligation to obtain goods or services. It also protects the public against paying for goods that do not meet specifications. Removing unnecessary procurement delays may improve efficiency; removing inspection, acceptance and reconciliation controls may do the opposite.
+
+The Djibouti findings illustrate why supplier accountability and governmental accountability must remain distinct. A vendor may be responsible for defective packaging while an agency is responsible for enforcing inspection requirements and arranging timely disposal or recovery. Warehouse operators, monitoring contractors and authorised government officials have different duties. Responsibility must be established through the actual contract, applicable law, notices and performance records, not inferred from the mere existence of a commercial relationship.
+
+The Federal Acquisition Regulation, particularly Part 49, is a relevant legal retrieval target for termination and settlement procedures. Commercial contracts and grants may be governed by different provisions. [III.C-11] A termination for convenience does not necessarily imply contractor misconduct, and a termination for default requires its own evidential and legal basis.
+
+The award-level audit should record the identifier, instrument type, funding and obligations, delivered and accepted work, remaining options, stop-work and termination notices, authorised signatories, settlement proposals, actual payments, recoveries, reinstatements and replacement procurement. It should also establish whether a termination was partial, complete or subsequently reversed. Without that information, the public cannot distinguish an abandoned commitment from an accounting adjustment or a service purchased elsewhere.
+
+A simplified fiscal test is:
+
+$$
+S_{net}=C_{baseline}-C_{revised}-T-R+V
+$$
+
+Here baseline and revised costs refer to comparable remaining service requirements over the same period; T is incremental termination expenditure, R is additional replacement or restoration cost not already included in revised expenditure, and V is incremental recovery. The categories must be mutually exclusive. Service quality and coverage must be reported separately.
+
+For illustration, a contract with $10 million of remaining planned expenditure is terminated. Equivalent services cost $6 million elsewhere, settlement costs $2 million and additional transition costs $1 million. With no recoveries, net savings are $1 million, not $10 million. If the original $10 million was merely an unused ceiling rather than credible planned expenditure, even that result requires revision. This is a hypothetical calculation, not a finding about a particular award.
+
+The procurement audit is therefore also a clinical and humanitarian audit: a replacement contract that costs less but delivers fewer treatments is not necessarily an improvement. The next part examines the consequences for patients and distinguishes documented interruptions, observed clinical outcomes and modelled mortality.
+
+**Part III.C evidence register**
+
+| ID | Source | Status |
+|---|---|---|
+| III.C-01 | [OIG advisory, 10 February 2025](https://oig.usaid.gov/node/7439) | Fresh PDF excerpt retrieved |
+| III.C-02 | [Djibouti inspection E-000-26-004-M](https://oig.usaid.gov/node/8161) | Official findings retrieved |
+| III.C-03 | [Houston inspection E-000-26-002-M](https://oig.usaid.gov/node/8163) | Official findings retrieved |
+| III.C-04 | [Durban inspection E-000-26-003-M](https://oig.usaid.gov/node/8162) | Official findings retrieved |
+| III.C-05 | [Djibouti inspection PDF, contract chronology](https://oig.usaid.gov/sites/default/files/2026-06/OIG%20Inspection%20of%20USAID%20Emergency%20Food%20Assistance%20Warehouse%20in%20Djibouti%20City.pdf#page=7) | Relevant excerpt retrieved |
+| III.C-06 | [OIG response to Meeks and Amo, 4 December 2025](https://oig.usaid.gov/sites/default/files/2026-03/USAID%20OIG%20Response%20to%20Reps.%20Meeks%20and%20Amo.pdf) | Relevant excerpt retrieved |
+| III.C-07 | [Public Law 119-28](https://www.congress.gov/119/plaws/publ28/PLAW-119publ28.pdf) | Statutory text retrieved |
+| III.C-08 | [GAO-26-108607](https://www.gao.gov/products/gao-26-108607) | Official findings and recommendations retrieved |
+| III.C-09 | [GAO-26-108615](https://files.gao.gov/reports/GAO-26-108615/index.html) | Relevant tables and methodology excerpts retrieved |
+| III.C-10 | [GAO-26-109096](https://www.gao.gov/products/gao-26-109096) | Official summary retrieved |
+| III.C-11 | [FAR Part 49](https://www.acquisition.gov/far/part-49) | Legal retrieval target; not freshly inspected |
+
+Outstanding: complete inspection annexes and commodity reconciliation; original contracts and notices; corrective-action closure records; complete congressional correspondence; full GAO appendices; settlement and payment records; decision-specific attribution. The two equations are analytical constructions. No aggregate incremental loss or individual legal liability is determined in this part.
 
 ### Part III.D — Clinical and humanitarian consequences
 
