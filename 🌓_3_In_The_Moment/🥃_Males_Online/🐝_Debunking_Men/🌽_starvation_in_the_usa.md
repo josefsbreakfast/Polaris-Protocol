@@ -6,35 +6,153 @@
 
 ## 🛰️ Orientation
 
-[Insert body text — 🛰️ Orientation.]
+This node began with a relatively straightforward complaint about a man on the internet: the proposition that Americans are not starving, that starvation deaths are absent, and that the problem is the quality rather than the quantity of calories. The immediate context is the exchange between Lewis Hamilton and Elon Musk concerning wealth, hunger and material abundance. The proposition is a working paraphrase, not an authenticated quotation; Act I will establish the precise wording and context.
+
+There are useful premises in the argument. Modern agriculture and engineering have transformed productive capacity. Dietary quality matters. Technological progress can make essential goods more accessible. These achievements deserve recognition.
+
+**Gold star for improvement. We still have notes.**
+
+The difficulty is the inference that productive abundance establishes adequate individual access. Food can exist in extraordinary quantities while a person lacks the money, mobility, assistance or functioning institutions necessary to obtain and use it. Nor must somebody die before their nutritional deprivation becomes worthy of recognition.
+
+The investigation therefore moves beyond the original exchange into American clinical and statistical evidence, historical mechanisms of deprivation, the disruption of humanitarian infrastructure during the DOGE restructuring, and the practical possibilities of a more nourishing future.
+
+Historical literacy matters here. The study of slavery and racialised deprivation is not solely relevant to the descendants of those originally subjected to it. Economic assumptions can outlive the legal arrangements in which they were reinforced, and their contemporary consequences can extend to white working-class Americans. That possibility warrants historical and statistical investigation, without erasing continuing racial disparities or reducing the independent moral case against racism to its economic consequences for white people.
+
+The purpose is not to establish that wealthy people are inherently malicious, nor to infer private motives from public statements. It is to examine how a society can possess the resources necessary to prevent suffering while maintaining arrangements that leave those resources inaccessible to people in need. Britain and other societies are not exempt from the same scrutiny.
+
+This is a living Polaris node: part rebuttal, part clinical and economic investigation, part public accountability dossier and part constructive policy design. Its five acts follow the argument from abundance to access, from access to institutional responsibility, and from responsibility to the possibility of doing better.
 
 ## ✨ Key Features
 
-[Insert body text — ✨ Key Features.]
+- Five-act narrative with four interludes connecting public argument, clinical reality, institutional accountability and everyday life.
+- American nutritional evidence prioritising federal statistics, with explicit distinctions between food insecurity, starvation, malnutrition and recorded causes of death.
+- Clinical analysis of energy and nutrient deprivation, disability, ageing, maternal and childhood health, and preventable deterioration.
+- Comparative historical inquiry into slavery, An Gorta Mór and the Holodomor, without presuming historical or legal equivalence.
+- Examination of racialised economic assumptions and their possible contemporary consequences across racial and class boundaries.
+- DOGE authority, humanitarian disruption, oversight and eight-part economic and fiscal investigation, with questions suitable for congressional scrutiny.
+- Reproducible equations, worked examples, counterfactuals and sensitivity analysis rather than unsupported aggregate savings or loss figures.
+- Practical solarpunk policy: community agriculture, cooperatives, mutual aid, preventative healthcare, accessible technology and financing options.
+- Separate evidence, research-gap and provenance registers to preserve uncertainty and prevent repeated claims from acquiring unwarranted certainty.
 
 ## Executive summary
 
-[Insert body text — Executive summary.]
+**Provisional synthesis — to be reconciled after completion of Acts I–V and the source audit.**
+
+The central proposition of this investigation is that productive abundance and nutritional security are distinct achievements. Aggregate food availability cannot, by itself, establish that every household or individual can reliably obtain adequate nutrition. Dietary quality and quantity are not mutually exclusive problems; continuity, accessibility and physiological utilisation also matter.
+
+The American evidence investigation will examine reduced intake, involuntary weight loss, clinical malnutrition and mortality coding alongside household food insecurity. It will distinguish the absence of a particular recorded cause of death from the absence of deprivation. Particular attention will be given to older people, disabled people, children and those whose clinical deterioration may be obscured by other diagnoses.
+
+The historical inquiry examines how deprivation can become culturally or administratively acceptable. Deliberate destruction, intentional restriction, foreseeable neglect and administrative failure require different evidential and legal treatment. The absence of an explicit intention to kill does not settle whether harm was foreseeable or preventable. Historical comparison is a means of identifying mechanisms and testing continuity, not a declaration that contemporary American hunger is equivalent to historical atrocities.
+
+The DOGE investigation examines the institutions connecting food production to human need: funding, procurement, specialist manufacturing, transport, administration and clinical delivery. The working fiscal determination is that announced savings cannot be treated as net realised savings without reconciling actual expenditure avoidance, transition costs, liabilities, restoration and displaced expenditure. Earlier research identified evidence requiring further reconciliation; this front matter does not certify those figures or assign individual legal responsibility. The incoming Congress in January 2027 provides a prospective context for oversight, not a guarantee of particular investigations.
+
+The constructive policy inquiry considers how existing nutrition programmes, community production, cooperatives, mutual aid and preventative healthcare could increase autonomy and resilience. Technology should be assessed by the capabilities it enables, the errors it introduces and the outcomes it improves, rather than by an assumption that human relationships are redundant. Financing options, including a proposed levy on net wealth above a defined threshold, will be tested for fiscal, constitutional and administrative feasibility.
+
+The intended conclusion is not that progress has failed to occur. It is that progress in production creates an opportunity to achieve progress in access. The final executive summary will report the verified findings, remaining uncertainties and policy trade-offs once the technical chapters are complete.
 
 ## Reader’s guide
 
-[Insert body text — Reader’s guide.]
+The five acts are designed to be read consecutively, but specialist readers need not work through the entire narrative to locate the relevant evidence.
+
+| Reader or purpose | Suggested route |
+|---|---|
+| General reader | Acts I–V and the four interludes; use the technical appendices as needed. |
+| Clinician or public-health researcher | Act II; Act III.D; Act IV.B and IV.F; Appendices C–F, L, P and R. |
+| Economist or fiscal analyst | Act II.C; Act III.E; Act IV.B and IV.H; Appendices M, O, P, S and T. |
+| Congressional or legal researcher | Act III, particularly authority, oversight and fiscal reconciliation; Appendices I–N and U. |
+| Historian or social-policy researcher | Act II.D–E; Act IV.D–E; Appendices G–H and Q. |
+| Community organiser or local policymaker | Act IV.C–G and IV.I; Appendices Q–R. |
+| Source auditor | Evidence conventions, Appendices V–X and the individual chapter provenance records. |
+
+Each technical part should open with the story or complaint, identify the testable question, present evidence and methodology, examine counterarguments, disclose limitations and state a bounded determination. Equations are included where they clarify a relationship or permit independent reproduction. The interludes change the scale of the narrative; illustrative characters and scenarios are not presented as documented patient cases.
 
 ## Contents
 
-[Insert body text — Contents.]
+- [🎬 Act I — An argument about abundance](#section-1)
+- [🎬 Interlude I — What counts as starving?](#section-2)
+- [🎬 Act II — Starvation in the land of plenty](#section-3)
+- [🎬 Interlude II — The food already exists](#section-4)
+- [🎬 Act III — The economics of dismantling](#section-5)
+- [🎬 Interlude III — Margaret and Edna](#section-6)
+- [🎬 Act IV — What abundance could actually mean](#section-7)
+- [🎬 Interlude IV — The price of a cabbage](#section-8)
+- [🎬 Act V — What is prosperity for?](#section-9)
+- [📊 Technical appendices](#section-10)
+- [🌌 Constellations](#section-11)
+- [✨ Stardust](#section-12)
+- [🏮 Footer](#section-13)
+
+The technical appendices retain the detailed statistical, clinical, legal, fiscal and methodological material, together with the research completion register and provenance ledger.
 
 ## Evidence conventions
 
-[Insert body text — Evidence conventions.]
+Evidence is classified by what it establishes, not by how useful it would be to the argument. A primary source can establish that an institution made a claim without establishing that the claim is correct.
+
+| Label | Meaning |
+|---|---|
+| Verified finding | Original evidence inspected and the specific claim reconciled to its definitions and reporting period. |
+| Reported finding | Attributed to an identified source; underlying records or independent verification may remain unavailable. |
+| Derived calculation | Reproducible arithmetic from identified inputs; inherits their limitations. |
+| Estimate | Quantity inferred using a stated method and assumptions. |
+| Projection | Conditional future or counterfactual outcome, not an observed event. |
+| Illustrative scenario | Hypothetical inputs used to explore relationships, not an empirical estimate. |
+| Interpretation | Reasoned analysis distinguishable from the underlying evidence. |
+| Policy proposal | An option requiring evaluation, not an established outcome. |
+| Outstanding | Evidence missing, inaccessible, unreconciled or awaiting authentication. |
+
+American federal records should be preferred for American public expenditure, population statistics and programme administration: USDA, CDC/NCHS, Census, Treasury, CBO, GAO, OMB, BEA, BLS and relevant agency records. Clinical research, historical scholarship, court documents and international humanitarian sources should be selected according to the question rather than subordinated to an inappropriate source hierarchy.
+
+Record publication date, observation period, population, denominator, units, table or page, original link and verification status. Distinguish fiscal years from calendar years; nominal from real dollars; obligations from outlays; inventory value from incremental loss; absolute counts from prevalence; and underlying from contributing causes of death. Preserve conflicting estimates until their differences are explained.
+
+Every equation should identify variables, units, assumptions, inputs, worked examples and limitations. Comparisons require consistent accounting periods and defensible counterfactuals. Do not add overlapping costs, populations or mortality projections. Do not infer causation from temporal association alone, or intent from harmful outcomes alone.
+
+Earlier conversational research is a working evidence inventory, not automatic publication-level verification. Missing records should become explicit research or oversight questions. No invented citations, quotations, patient records or numerical certainty.
 
 ## Revision history
 
-[Insert body text — Revision history.]
+| Date | Edition or stage | Change |
+|---|---|---|
+| 2026-12-07 | Initial node | Established the starvation claim, clinical and economic questions, and initial policy direction. |
+| 2026-12-08 | Expanded initial edition | Extended historical, clinical, demographic and taxation analysis; retained outstanding verification requirements. |
+| 2026-12-08 | Five-act scaffold | Reorganised the planned cumulative manuscript into five acts, four interludes and Appendices A–X; retained earlier editions separately. |
+| 2026-12-08 | Front matter | Completed orientation, key features, provisional executive summary, reader routing, contents, evidence conventions and terminology. Acts and appendices remain insertion placeholders. |
+
+The cumulative edition is not yet a publication-ready report. Subsequent drafting should migrate earlier substantive material, record new evidence and preserve unresolved questions rather than silently deleting them.
 
 ## Terminology
 
-[Insert body text — Terminology.]  
+The following are working definitions for navigation. Formal clinical, statistical and legal definitions will be sourced in the relevant chapters.
+
+| Term | Working meaning |
+|---|---|
+| Hunger | Physiological experience of needing food; not identical to a survey classification. |
+| Food insecurity | Limited or uncertain access to adequate food because of insufficient resources, as operationalised by the relevant survey. |
+| Very low food security | USDA classification involving disrupted eating patterns and reduced intake due to insufficient resources. |
+| Starvation | Severe or prolonged energy deprivation; death is not a prerequisite. |
+| Undernutrition | Inadequate energy, protein or nutrient status. |
+| Malnutrition | Deficiencies, excesses or imbalances of energy or nutrients. |
+| Wasting | Low weight relative to height in the relevant anthropometric framework. |
+| Stunting | Low height relative to age in the relevant growth framework. |
+| RUTF | Ready-to-use therapeutic food used in specified treatment protocols for severe wasting. |
+| Nutritional security | Reliable access to adequate, appropriate nutrition, including the ability to prepare, consume and utilise it. |
+| Diagnostic overshadowing | Failure to adequately investigate symptoms because they are attributed to an existing diagnosis or characteristic. |
+| Underlying cause of death | Disease or injury initiating the chain of events leading to death, according to mortality coding rules. |
+| Excess mortality | Deaths above an explicitly defined expected baseline. |
+| DOGE | Department of Government Efficiency initiative; precise institutional and legal status examined in Act III. |
+| Obligation | A legally binding commitment of federal funds. |
+| Outlay | Payment or other disbursement recorded as federal expenditure. |
+| Deobligation | Reduction or cancellation of an existing obligation; not necessarily an equivalent realised cash saving. |
+| Rescission | Cancellation of budget authority through the applicable legal process. |
+| Counterfactual | Estimated outcome in the absence of the intervention being examined. |
+| Net fiscal saving | Attributable expenditure avoided and revenue effects, less incremental fiscal costs, over a defined period. |
+| Institutional capital | Accumulated skills, systems, relationships and operational capabilities enabling an institution to function. |
+| Option value | Value of retaining the ability to use a capability in future circumstances. |
+| Cost displacement | Transfer of costs to another institution, household, population or period rather than their elimination. |
+| Mutual aid | Cooperative provision through solidarity and shared capacity, not necessarily conditional on immediate reciprocity. |
+| Subtractive public policy | Examination and removal of unnecessary barriers to existing productive or civic activity. |
+| Solarpunk | A constructive vision of ecologically sustainable, technologically capable and socially cooperative futures; used here as a policy design orientation, not an empirical forecast. |
+
+---
 
 ## 🎬 Act I — An argument about abundance
 
