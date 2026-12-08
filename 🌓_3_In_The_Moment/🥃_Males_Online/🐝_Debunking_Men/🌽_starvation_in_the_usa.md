@@ -1537,33 +1537,131 @@ The food already exists. The question is what we have done with the machinery th
 
 ## 🎬 Act III — The economics of dismantling
 
-[Insert act opening — key story, complaint and central question.]
+The food already exists. The question is whether the institutions responsible for getting it to people are functioning, and whether changes to those institutions have improved their performance.
+
+There is nothing inherently objectionable about investigating public expenditure, eliminating fraud, improving software or removing unnecessary administrative burdens. Indeed, an administration capable of delivering more reliable nutrition with fewer resources would be making a useful contribution to human prosperity. But a reduction in expenditure is not, by itself, an improvement in efficiency. We must establish what has been purchased, what has been delivered, what obligations remain and what capacity has been lost.
+
+The complaint examined here is that an initiative presented as governmental efficiency may have interrupted productive humanitarian infrastructure, incurred avoidable costs and exposed vulnerable people to foreseeable harm. That is an investigative proposition, not a finding that every termination was improper or that every subsequent death is attributable to DOGE.
+
+The central question is whether the changes produced genuine net savings while preserving or improving lawful public outcomes. Before examining warehouses, contracts, clinical consequences and fiscal accounts, we must identify who was empowered to do what. The international assistance investigation is distinct from the domestic American nutritional evidence in Act II; neither population is a proxy for the other.
 
 ### Part III.A — Authority and responsibility
 
 **III.A.1 — DOGE stated objectives**
 
-[Insert body text — DOGE stated objectives.]
+Executive Order 14158, signed on 20 January 2025, established the DOGE initiative around federal technology modernisation, efficiency and productivity. It renamed the United States Digital Service as the United States DOGE Service (USDS), located within the Executive Office of the President, and provided for a temporary organisation and agency-level teams. DOGE was not thereby created as a new Cabinet department by Congress. [III.A-01]
+
+Executive Order 14222 of 26 February extended the cost-efficiency agenda to federal contracts, grants and loans. Transparency and accountability were express objectives. [III.A-02] These objectives are legitimate subjects of public administration; their announcement does not demonstrate their achievement.
+
+For comparable services of equivalent quality, define efficiency as $\eta=Q/C$, where $Q$ is delivered output and $C$ is the full relevant resource cost. If expenditure falls from $100 million to $80 million while output remains 500,000 completed services, unit cost falls from $200 to $160. If output instead falls to 300,000, unit cost rises to approximately $267. These are illustrative numbers, not DOGE results. Where output quality or population need changes, the comparison requires additional measures.
+
+The Government Accountability Office (GAO) subsequently examined DOGE's published savings claims. Its 2026 report records a headline $215 billion claim and approximately $110.3 billion associated with the listed contracts, grants and leases as of 7 July 2026. These are reported claims, not an audited net saving. [III.A-03] We reserve reconciliation for the fiscal chapters.
+
+The appropriate test is therefore not whether a programme was removed, but whether removing or redesigning it improved the use of public resources relative to a credible alternative.
 
 **III.A.2 — Musk’s formal governmental status**
 
-[Insert body text — Musk’s formal governmental status.]
+The distinction between the public description of Elon Musk as DOGE's leader and his formal governmental position is central to the inquiry.
+
+In a declaration dated 17 February 2025 in *New Mexico v. Musk*, White House official Joshua Fisher described Musk as a non-career special government employee (SGE) and senior adviser to the President, rather than the USDS Administrator. The declaration asserted that he possessed no independent authority to make governmental decisions. This is the executive branch's sworn account, not a judicial determination that his actual conduct remained within that description. The original declaration is a carried-forward retrieval target. [III.A-04]
+
+Under 18 USC § 202(a), SGE status concerns temporary duties expected not to exceed 130 days within a consecutive 365-day period. It does not itself confer contracting authority, establish an office under the Appointments Clause or exempt an individual from applicable ethics rules. The statutory definition concerns anticipated service days, not simply elapsed calendar time. [III.A-05]
+
+The Appointments Clause distinguishes officers of the United States from ordinary employees. The nature and significance of authority exercised matter to that inquiry. A job title alone cannot resolve whether an individual actually exercised powers requiring appointment. Conversely, proximity to the President does not automatically make every recommendation an exercise of sovereign authority.
+
+The evidential requirement is to obtain the appointment instrument, duties, delegations, ethics records and actual instructions. Absence of a document from our present record is not proof that it never existed.
 
 **III.A.3 — Practical influence**
 
-[Insert body text — Practical influence.]
+Practical influence can operate through recommendations, access to senior officials, control of information flows, prioritisation of reviews and coordination of personnel. Some such activities are ordinary advisory work; others may raise questions about who actually decided an administrative outcome.
+
+The district court's 18 March 2025 memorandum opinion in *Does 1–26 v. Musk* describes evidence of DOGE's prominent role in the USAID restructuring. Its preliminary assessment is materially relevant to the distinction between formal status and conduct. It is not a final merits judgment. [III.A-06]
+
+For each contested decision we should reconstruct the following chain:
+
+| Stage | Evidence required |
+|---|---|
+| Proposal | Author, date, scope and stated rationale |
+| Review | Programme evidence, legal advice and clinical risk assessment |
+| Direction | Instruction, recipient and claimed source of authority |
+| Approval | Authorised official, delegation and recorded decision |
+| Execution | Contract notice, payment record or operational instruction |
+| Consequence | Verified service interruption, expenditure or clinical outcome |
+| Correction | Waiver, reinstatement, replacement or mitigation |
+
+This is an analytical register, not a claim that every stage was documented. Where a person proposed a termination and another lawfully approved it, both roles should be recorded without collapsing them. Where an authorised signature merely implemented an instruction, the surrounding evidence becomes important to understanding the substantive decision.
+
+The counterfactual question is whether the same action would have occurred, at the same time and in the same form, absent the disputed intervention. A public endorsement may establish support for a policy; it does not independently establish that its author ordered every implementation step. The same standard applies to claims that advisers had no practical effect.
 
 **III.A.4 — Presidential and departmental authority**
 
-[Insert body text — Presidential and departmental authority.]
+The foreign assistance pause was expressly presidential policy. Executive Order 14169, also signed on 20 January 2025, instructed responsible department and agency heads to pause new obligations and disbursements of development assistance while conducting a 90-day review. It provided for review and waiver mechanisms. Musk is not named as the decision-maker in that order. [III.A-07]
+
+Executive Order 14222 assigned contract and grant review responsibilities to agency heads, working with DOGE team leads. The distinction matters: consultation does not itself transfer statutory powers to the consultant. [III.A-02]
+
+Congress retains legislative and appropriations authority. Executive discretion operates within statutory requirements, appropriations conditions and applicable administrative and procurement law. The Impoundment Control Act supplies a framework for proposed rescissions and deferrals; a proposed cancellation is not equivalent to an enacted rescission. The statutory status of USAID and the distinction between transferring functions and abolishing an establishment require separate analysis under 22 USC § 6563 and related legislation. [III.A-08]
+
+For procurement contracts, FAR 1.602-1 limits contracting officers to delegated authority. Contract termination, grant termination and suspension of payments are distinct acts with different legal instruments. A presidential directive does not dispense with every applicable statutory or contractual obligation. [III.A-09]
+
+| Actor | Relevant role to investigate |
+|---|---|
+| Congress | Statutory mandates, appropriations and enacted rescissions |
+| President | Executive policy and lawful direction of executive officers |
+| OMB and State | Review, coordination and relevant approvals or waivers |
+| Agency leadership | Programme decisions and delegated implementation |
+| Contracting or agreement officers | Operative award actions within their authority |
+| DOGE personnel and advisers | Recommendations, coordination and any demonstrated exercise of authority |
+
+This is a functional map, not a definitive allocation of liability. The question is whether each decision was taken by an authorised person, for a lawful purpose, with the required procedures and adequate consideration of relevant risks. The humanitarian consequences must then be traced separately.
 
 **III.A.5 — Appointment and departure dates**
 
-[Insert body text — Appointment and departure dates.]
+The chronology must distinguish announcement, legal establishment, appointment, actual service and departure.
+
+| Date | Event | Evidential status |
+|---|---|---|
+| 12 November 2024 | Trump announces Musk and Vivek Ramaswamy in connection with the proposed DOGE initiative | Earlier research; original announcement pending audit |
+| 20 January 2025 | EO 14158 establishes the executive initiative; EO 14169 orders the assistance review | Executive texts retrieved |
+| 3 February 2025 | Rubio announces acting USAID administrator role | Earlier research; appointment record pending |
+| 17 February 2025 | Fisher declaration describes Musk's advisory and SGE status | Original declaration pending renewed inspection |
+| 25 February 2025 | Amy Gleason publicly identified as acting USDS Administrator | Earlier research; distinguish disclosure from appointment |
+| 26 February 2025 | EO 14222 establishes cost-efficiency review arrangements | Executive text retrieved |
+| 28–30 May 2025 | Musk announces departure and participates in presidential farewell | Earlier research; personnel separation record pending |
+| 4 July 2026 | Scheduled end of USDS temporary organisation under EO 14158 | Executive-order schedule, not proof all DOGE functions ceased |
+
+The interval between January and May does not establish the number of days on which Musk performed government duties. Nor does his departure establish the cessation of every initiative with which he was associated. A later termination may implement an earlier policy, a new departmental decision or congressional legislation. Attribution requires evidence of the relevant chain rather than simply matching dates.
+
+Obtain the actual appointment and separation instruments, duty-day records where available, delegations and changes in programme leadership. The dates above are a chronology for investigation, not a completed personnel audit.
 
 **III.A.6 — Litigation outcomes**
 
-[Insert body text — Litigation outcomes.]
+**Does 1–26 v. Musk**, District of Maryland, No. 8:25-cv-00462-TDC, directly addresses the contested exercise of governmental authority in the USAID restructuring. The district court granted preliminary relief on 18 March 2025, finding a sufficient likelihood of success on constitutional claims to justify interim intervention. The Fourth Circuit stayed that relief pending appeal on 28 March. The stay did not constitute a final merits judgment. [III.A-06, III.A-10]
+
+The district court largely declined to dismiss the amended claims in August 2025 and certified a class. In January 2026 it declined interlocutory certification and an associated discovery stay. The Fourth Circuit granted mandamus in March 2026 concerning proposed senior-official depositions, requiring pursuit of alternative discovery avenues before the exceptional justification for those depositions could be established. That procedural ruling did not permanently prohibit depositions or determine the constitutional merits.
+
+The Clearinghouse chronology records a joint motion on 30 September 2026 to dissolve the stayed preliminary injunction in anticipation of final adjudication after discovery. Its latest stated case status, 21 November 2026, is ongoing. We have not independently checked subsequent docket entries. [III.A-10]
+
+Other proceedings must remain separate. *New Mexico v. Musk*, No. 1:25-cv-00429, concerns challenges by states to allegedly unauthorised executive action. *Global Health Council v. Trump*, No. 1:25-cv-00402, and *AIDS Vaccine Advocacy Coalition v. Department of State*, No. 1:25-cv-00400, concern foreign assistance restrictions and associated statutory and constitutional questions. Earlier research identified interim orders and appellate proceedings; their complete current dockets and precise dispositions remain retrieval targets. No conclusion about individual damages or criminal responsibility follows from these proceedings merely existing.
+
+The determination for Part III.A is limited but important: formal policy instruments identify presidential and departmental responsibilities; the actual exercise of authority is disputed and requires decision-level evidence. The subsequent humanitarian investigation can establish interruption and harm without prematurely resolving every contested constitutional question. Equally, a finding of operational harm cannot substitute for proof of legal responsibility.
+
+**Evidence register — Part III.A**
+
+| ID | Source | Status |
+|---|---|---|
+| III.A-01 | [EO 14158, 20 January 2025](https://www.govinfo.gov/content/pkg/DCPD-202500125/pdf/DCPD-202500125.pdf) | Official excerpt retrieved |
+| III.A-02 | [EO 14222, 26 February 2025](https://www.govinfo.gov/content/pkg/DCPD-202500305/pdf/DCPD-202500305.pdf) | Official excerpt retrieved |
+| III.A-03 | [GAO-26-108615, DOGE Wall of Receipts](https://files.gao.gov/reports/GAO-26-108615/index.html) | Relevant excerpt retrieved |
+| III.A-04 | [Fisher declaration, 17 February 2025](https://www.democracydocket.com/wp-content/uploads/2025/02/2025-02-17-Declaration-of-Joshua-Fisher.pdf) | Carried-forward retrieval target |
+| III.A-05 | 18 USC § 202(a); US Constitution art. II § 2 cl. 2 | Statutory and constitutional text audit pending |
+| III.A-06 | [Does 1–26, memorandum opinion, 18 March 2025](https://www.govinfo.gov/content/pkg/USCOURTS-mdd-8_25-cv-00462/pdf/USCOURTS-mdd-8_25-cv-00462-0.pdf) | Opening excerpt retrieved; full opinion audit pending |
+| III.A-07 | [EO 14169, 20 January 2025](https://www.govinfo.gov/content/pkg/DCPD-202500136/html/DCPD-202500136.htm) | Official excerpt retrieved |
+| III.A-08 | [CRS IN12500](https://www.everycrsreport.com/reports/IN12500.html); 22 USC § 6563; Impoundment Control Act | Carried-forward legal retrieval targets |
+| III.A-09 | FAR 1.602-1 and award-specific delegations | Text and instruments pending |
+| III.A-10 | [Civil Rights Litigation Clearinghouse, Does 1–26](https://clearinghouse.net/case/46119/) | Case chronology retrieved; latest stated status 21 November 2026 |
+
+*Verification note: retrieved excerpts and the case chronology were consulted on 8 December 2026. Earlier research is retained as leads where original documents were not freshly inspected. The efficiency example and decision-chain register are editorial analytical constructions. Full docket, appointment and delegation verification remains outstanding.*
+
 
 ### Part III.B — Humanitarian programme disruption
 
