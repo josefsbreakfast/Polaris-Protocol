@@ -869,63 +869,189 @@ Source: [USDA ERS, Prevalence of food insecurity differs by disability status in
 
 **II.B.1 — Energy deprivation and metabolic adaptation**
 
-[Insert body text — Energy deprivation and metabolic adaptation.]
+The body does not receive the USDA agricultural output accounts. It receives nutrients, or it does not. Energy balance is a physical constraint, but the biological response to a deficit is dynamic.
+
+$$\Delta E_{stores}=\int_{t_0}^{t_1}(E_{absorbed}-E_{expended})\,dt$$
+
+Energy flows are measured in kcal/day and stored energy in kcal. Expenditure includes resting metabolism, activity and the thermic effect of food. Absorption is not identical to ingestion. This accounting identity is not a weight-loss prediction: water, glycogen, fat and lean tissue change differently, and expenditure adapts.
+
+With insufficient intake, insulin signalling generally declines relative to counter-regulatory signals. Hepatic glycogen supports glucose availability initially; gluconeogenesis from lactate, glycerol and amino acids becomes increasingly important. Lipolysis supplies fatty acids, and hepatic ketogenesis provides an alternative fuel for several tissues. The brain can use ketones but retains glucose requirements; erythrocytes remain dependent on glycolysis. Protein breakdown does not cease simply because ketones become available.
+
+Adaptation may reduce resting expenditure, spontaneous activity and thermogenesis. Fatigue, cold intolerance and reduced physical performance may follow. Infection, inflammation, pregnancy, growth and disease can change requirements or interfere with adaptation. There is no universal timetable of deterioration. Intermittent resource-constrained intake is not equivalent to continuous fasting, and survey responses cannot establish an individual's metabolic state.
 
 **II.B.2 — Protein-energy malnutrition**
 
-[Insert body text — Protein-energy malnutrition.]
+Energy and protein are related but distinct requirements. Amino acids support tissue repair, enzymes, transport proteins and immune function. Insufficient intake, impaired assimilation or inflammatory catabolism can produce loss of lean tissue even where energy intake appears adequate. Severe undernutrition can present with marked wasting or nutritional oedema; oedema may conceal tissue loss. Kwashiorkor is not adequately explained by a simple isolated protein-deficiency model.
+
+Adult assessment should consider recent weight trajectory, muscle mass, intake, absorption and disease burden. The GLIM consensus framework requires a phenotypic criterion (weight loss, low BMI or reduced muscle mass) together with an aetiological criterion (reduced intake/assimilation or inflammation/disease burden). Screening precedes diagnostic assessment. See [GLIM consensus, 2019](https://doi.org/10.1016/j.clnu.2018.08.002) (reference retained for full-text audit).
+
+NICE CG32, sections 1.2–1.4, provides a UK clinical comparator for nutrition screening and support. It is not a US prevalence definition. A person with substantial unintended weight loss may require assessment despite a BMI outside the underweight range. Albumin is influenced by inflammation, fluid distribution and organ disease and cannot independently diagnose nutritional depletion.
 
 **II.B.3 — Muscle loss and sarcopenia**
 
-[Insert body text — Muscle loss and sarcopenia.]
+Skeletal muscle is not merely an aesthetic variable. It enables movement, transfers, respiratory effort and glucose disposal. Inadequate protein and energy, inactivity and inflammatory signalling can shift muscle protein balance towards loss. The consequences may include reduced grip strength, difficulty rising from a chair, falls and diminished capacity to shop or prepare meals.
+
+$$\Delta M_{protein}=\int(S_{protein}-B_{protein})\,dt$$
+
+Here synthesis and breakdown are measured in grams of muscle protein per day; this is not an equation for total body weight or a bedside estimator. A sustained negative balance depletes protein reserves.
+
+Sarcopenia concerns impaired muscle strength and muscle quantity or quality; cachexia is disease-associated wasting involving metabolic disturbance; frailty describes vulnerability to stressors. They overlap without being synonyms. The EWGSOP2 consensus prioritises strength in assessment ([2019 consensus](https://doi.org/10.1093/ageing/afy169), full-text audit pending). Reduced capacity to obtain food may reinforce muscle loss, making practical assistance a component of prevention rather than a substitute for clinical assessment.
 
 **II.B.4 — Immune dysfunction and infection**
 
-[Insert body text — Immune dysfunction and infection.]
+Undernutrition can compromise epithelial barriers, immune-cell function and tissue repair. Deficiencies of protein, zinc and other nutrients may contribute. Infection can in turn suppress appetite, increase metabolic demand and cause gastrointestinal losses or impaired absorption. The resulting feedback loop is particularly important in children with diarrhoeal disease and wasting (WHO, [child malnutrition indicators](https://www.who.int/data/nutrition/nlis/info/malnutrition-in-children)).
+
+This is not a claim that every infection in a food-insecure household is nutritionally caused. Pathogens, vaccination, sanitation, comorbidity and treatment access also matter. A death from infection may involve nutritional vulnerability without a death certificate identifying food insecurity. Conversely, infection can be the initiating cause of malnutrition. Direction and timing must be investigated.
 
 **II.B.5 — Cardiovascular and metabolic consequences**
 
-[Insert body text — Cardiovascular and metabolic consequences.]
+Severe depletion can reduce cardiac muscle mass and physiological reserve. Bradycardia, hypotension, orthostatic symptoms and electrolyte disturbances may occur. Anaemia can impair oxygen delivery; potassium and magnesium disturbances can increase arrhythmia risk. Respiratory muscle weakness can compromise ventilation. These are possible manifestations, not inevitable consequences of missing a meal.
+
+Refeeding syndrome illustrates why simply delivering calories is not always sufficient. Renewed carbohydrate metabolism increases insulin signalling, shifting phosphate, potassium and magnesium into cells while increasing thiamine demand and altering fluid balance. Depleted total-body stores may coexist with initially unremarkable serum concentrations. Severe disturbances can impair myocardial, respiratory and neurological function. Insulin-mediated glucose transport through GLUT4 and regulation of sodium-potassium ATPase are distinct processes, not interchangeable explanations of glucose and electrolyte movement.
+
+Clinical restoration in people at risk requires skilled assessment and monitoring (NICE CG32, section 1.4). This is a policy discussion, not a feeding prescription. Acute therapeutic nutrition requires an appropriate clinical pathway, not merely an increase in household food purchasing power.
 
 **II.B.6 — Micronutrient deficiencies**
 
-[Insert body text — Micronutrient deficiencies.]
+The quality argument has genuine clinical substance. Calories do not measure the availability of substrates and cofactors needed for normal physiological function. The following register preserves the earlier node's nutrient atlas for expansion in Appendix E.
+
+| Nutrient | Illustrative deficiency consequences |
+|---|---|
+| Iron | Anaemia, impaired exercise tolerance and cognitive function |
+| Thiamine (B1) | Beriberi, Wernicke encephalopathy |
+| Riboflavin (B2) | Angular cheilitis, glossitis |
+| Niacin (B3) | Pellagra |
+| Pyridoxine (B6) | Anaemia, dermatitis, neurological dysfunction |
+| Folate (B9) | Megaloblastic anaemia; inadequate periconceptional folate increases neural tube defect risk |
+| Cobalamin (B12) | Megaloblastic anaemia, neuropathy, sometimes neurological injury without anaemia |
+| Vitamin A | Impaired vision and immune function |
+| Vitamin C | Scurvy, impaired collagen formation and wound healing |
+| Vitamin D | Rickets, osteomalacia |
+| Vitamin E | Neurological and muscular dysfunction |
+| Vitamin K | Impaired coagulation |
+| Calcium | Impaired skeletal mineralisation |
+| Magnesium | Neuromuscular and metabolic dysfunction |
+| Phosphorus | Impaired cellular energy metabolism and skeletal function |
+| Potassium | Neuromuscular and cardiac dysfunction |
+| Zinc | Impaired growth, immunity and repair |
+| Iodine | Thyroid dysfunction; impaired fetal neurodevelopment in severe deficiency |
+| Selenium | Impaired selenoprotein function |
+| Copper | Anaemia, neutropenia and neurological dysfunction |
+
+Source register: [NIH Office of Dietary Supplements professional fact sheets](https://ods.od.nih.gov/factsheets/list-all/). Individual sheets require final verification, including B6, B12, E, K, magnesium and selenium carried forward from the earlier audit. Electrolyte depletion may result from losses or redistribution, not simply low dietary intake. Deficiencies can coexist, and manifestations are not diagnostic in isolation. Excess supplementation can also cause harm.
+
+Historical American pellagra provides a useful research bridge to Part II.D: a diet can supply energy while failing to provide adequate niacin equivalents. The corn has acquired historical relevance. The historical evidence and attribution require their own source pass.
 
 **II.B.7 — Malnutrition alongside obesity**
 
-[Insert body text — Malnutrition alongside obesity.]
+BMI is mass divided by height squared. It cannot distinguish fat, muscle or fluid, nor identify nutrient adequacy or recent change. A person with obesity may experience disease-related wasting, low muscle strength, micronutrient deficiency or intermittent inability to obtain enough food. Energy-dense inexpensive foods may help meet immediate energy needs without providing a balanced diet; this is one possible pathway, not a universal explanation of obesity.
+
+WHO's [malnutrition fact sheet, 2024](https://www.who.int/news-room/fact-sheets/detail/malnutrition) explicitly includes both nutritional deficits and excesses. The coexistence of these problems does not establish the prevalence of simultaneous clinical undernutrition and obesity in America. That requires joint measurement. Nor does it justify assuming that every person with obesity is malnourished.
+
+A clinician should investigate unexpected changes in weight and function rather than treating body size as a moral or diagnostic verdict. The quality argument is valid; using it to exclude quantity deprivation is not.
 
 **II.B.8 — Diabetes and nutritional instability**
 
-[Insert body text — Diabetes and nutritional instability.]
+Regular access to appropriate food matters for people managing diabetes. Insulin and certain insulin-secretagogue medications can cause hypoglycaemia when food intake is unexpectedly reduced. Conversely, inadequate access to medication, infection or other illness can precipitate severe hyperglycaemia. Food insecurity may complicate both treatment adherence and meal planning.
+
+In uncontrolled diabetes, glycosuria can cause caloric loss and osmotic diuresis. Relative or absolute insulin deficiency may promote catabolism and, in some circumstances, ketoacidosis. Severe hyperglycaemia can therefore coexist with weight loss despite apparent food availability. In type 2 diabetes, insulin resistance and progressive beta-cell dysfunction can coexist; some patients require insulin to survive acute metabolic decompensation.
+
+Impaired glucose tolerance, impaired fasting glucose and diabetes are distinct diagnostic categories. Uncomplicated impaired glucose tolerance does not ordinarily account for severe fasting hypoglycaemia. Neither diabetic emergencies nor established microvascular disease should be automatically attributed to it. HbA1c may be distorted by altered red-cell turnover; a single fasting glucose cannot describe every aspect of metabolic regulation.
+
+Earlier research identified NHANES studies of impaired glucose tolerance and food insecurity-associated prediabetes, and a small study of adult glucose regulation after childhood malnutrition. Their estimates require direct re-verification before publication. Independent prevalence figures cannot be multiplied to manufacture a prevalence of concurrent clinically diagnosed malnutrition and impaired glucose tolerance. Retrieve current [NIDDK diabetes resources](https://www.niddk.nih.gov/health-information/diabetes) and primary US studies for Appendix D.
 
 **II.B.9 — Maternal and reproductive health**
 
-[Insert body text — Maternal and reproductive health.]
+Reproduction, pregnancy and lactation create distinct nutritional demands. Sustained energy insufficiency can suppress hypothalamic reproductive signalling, disturb menstrual function and affect bone health. These effects are not specific to food insecurity and should not be used to infer an individual's fertility.
+
+Maternal iron deficiency can contribute to anaemia and reduced reserve during obstetric haemorrhage. Folate and iodine are important to fetal development. Maternal undernutrition may contribute to impaired fetal growth and adverse birth outcomes, alongside infection, placental disease, smoking, healthcare access and other determinants. Lactation also requires nutritional resources, but maternal undernutrition does not automatically imply inability to breastfeed.
+
+The policy implication is continuity of appropriate food and clinical care before conception, throughout pregnancy and after delivery. WIC and maternal nutrition interventions will be examined in Act IV; international treatment interruptions in Act III. Retrieve [CDC maternal nutrition resources](https://www.cdc.gov/nutrition/) and NIH nutrient-specific guidance for the US evidence register. No maternal attributable mortality estimate is established here.
 
 **II.B.10 — Infant and childhood development**
 
-[Insert body text — Infant and childhood development.]
+Children require nutrients for growth as well as maintenance. Acute wasting and chronic growth restriction are different anthropometric phenomena. WHO distinguishes wasting by weight relative to height and stunting by height relative to age; neither alone identifies the cause. Recurrent infection and insufficient intake may interact. Growth trajectories and developmental assessment matter more than an isolated measurement.
+
+Early nutritional deficiencies can interfere with neurodevelopment, physical growth and participation in education. Iron and iodine are particularly important examples. The first thousand days, from conception to approximately the second birthday, are a significant developmental period, not the only period in which intervention matters. Recovery is possible, but later assistance cannot be presumed to reverse every developmental injury.
+
+The earlier node recorded a US study of 14,464 children aged two to five with an adjusted odds ratio of 1.57 for developmental delay or behavioural problems associated with food insecurity. Retain this as a retrieval target, not a verified estimate in this pass. Family stress, housing, healthcare access and other confounders require attention. The economic analysis must distinguish developmental opportunity from speculative monetisation of individual lives.
 
 **II.B.11 — Older people and frailty**
 
-[Insert body text — Older people and frailty.]
+The concentration of recorded malnutrition deaths among older adults in Part II.A makes this population particularly important. Ageing may involve altered appetite, dentition, swallowing, mobility, cognition and physiological reserve. Bereavement, isolation, medication effects, poverty and inability to cook may compound these challenges. None makes unexplained deterioration an inevitable or acceptable feature of age.
+
+$$L=100\frac{W_{baseline}-W_{current}}{W_{baseline}}$$
+
+For example, a change from 70 to 65 kg represents approximately 7.1% weight loss. This is an illustrative clinical measurement, not a diagnosis. The interval, intention, fluid status and symptoms matter. NICE CG32 identifies unintended weight change and impaired intake as screening concerns. The earlier node's older-adult 5% over six to twelve months investigation trigger requires its specific source check.
+
+Margaret noticing that Edna's clothes no longer fit may provide information that a scheduled measurement has missed. The appropriate response is supportive enquiry and clinical assessment, not automatic diagnosis or compulsory monitoring. Palliative care must respect comfort, preferences and the natural dying process. The distinction between preventable deprivation and appropriate end-of-life care is essential.
 
 **II.B.12 — Disability and functional dependence**
 
-[Insert body text — Disability and functional dependence.]
+A household may possess food that an individual cannot physically access, open, prepare, chew or swallow. Visual impairment, fatigue, pain, cognitive difficulties, limited dexterity and inaccessible transport can alter the effective cost of obtaining nutrition. Dysphagia may require specialist assessment and appropriate texture modification; gastrointestinal disease may require specialised nutrition support.
+
+The relevant economic unit is not always the supermarket purchase. Delivery, assistance, accessible kitchens, refrigeration, energy costs and clinical support can be necessary inputs. A cash transfer may resolve affordability without resolving functional barriers. Conversely, practical support without adequate purchasing power may leave the household unable to obtain food.
+
+Disability is heterogeneous. Do not presume incapacity or impose assistance without consent. The survey disparities in Part II.A identify a population-level problem, not an individual diagnosis. Act IV will distinguish person-level clinical needs from shared household delivery costs and avoid counting overlapping age and disability groups twice.
 
 **II.B.13 — Diagnostic overshadowing**
 
-[Insert body text — Diagnostic overshadowing.]
+Diagnostic overshadowing occurs when an existing diagnosis or characteristic leads clinicians to inadequately investigate a new symptom. Weight loss may be attributed to age, disability, depression or a presumed desirable reduction in body size. Equally, attributing every symptom to poverty risks missing malignancy, endocrine disease, infection, malabsorption or medication effects.
+
+| Observation | Limitation |
+|---|---|
+| BMI | Does not identify recent change or muscle reserves |
+| Weight | Can be obscured by oedema or dehydration |
+| Albumin | Affected by inflammation and organ disease |
+| Serum electrolytes | May not reflect total-body reserves |
+| HbA1c | Influenced by red-cell turnover |
+| Food security survey | Measures resource-related experience, not a clinical diagnosis |
+| Dietary recall | Does not establish absorption or utilisation |
+
+Depression, bereavement, cognition and safeguarding may warrant assessment alongside physical causes. Nutritional deterioration does not establish suicidal intent. The earlier node's observational meta-analysis of malnutrition and depression in older adults is retained for verification. Identification must lead to appropriate care; screening without provision is not successful intervention. The clinical and relational evidence will be revisited in Act IV.
 
 **II.B.14 — Mortality, morbidity and life expectancy**
 
-[Insert body text — Mortality, morbidity and life expectancy.]
+A US cohort study published in JAMA Internal Medicine in 2024 linked NHANES 1999–2018 participants to mortality records through 2019. Among 57,404 adults, the adjusted hazard ratio for premature death (before age 80) comparing very low with full food security was 1.81 (95% CI 1.56–2.10). Estimated remaining life expectancy at age 50 was 32.5 versus 28.0 years, a difference of 4.5 years (95% CI 3.2–5.8). [Original study](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2814488).
+
+| Food security | Adjusted premature mortality HR | Estimated remaining years at age 50 |
+|---|---:|---:|
+| Full | 1.00 (reference) | 32.5 |
+| Marginal | 1.50 | 29.9 |
+| Low | 1.44 | 30.0 |
+| Very low | 1.81 | 28.0 |
+
+These are adjusted observational associations and modelled life expectancy estimates, not a count of starvation deaths. The middle categories are not strictly monotonic. A hazard ratio is not an absolute probability or a causal risk ratio. Residual confounding, changing exposure and reverse causation remain possible. A separate NHANES-linked study reported adjusted all-cause mortality HR 1.46 (95% CI 1.23–1.72) and cardiovascular mortality HR 1.75 (1.19–2.57) ([PubMed 32748673](https://pubmed.ncbi.nlm.nih.gov/32748673/)); overlapping survey cohorts are not independent replications.
+
+$$e_{50}=\int_0^\infty S_{50}(t)\,dt$$
+
+Remaining life expectancy is the area under the conditional survival curve from age 50, measured in years. Estimation requires age-specific mortality and modelling assumptions. Subtracting the two published estimates reproduces the 4.5-year difference but does not reproduce the survival model. Do not multiply that difference by the national food-insecure population to estimate years recoverable by a policy.
+
+Morbidity includes functional impairment, illness, hospitalisation and reduced quality of life. These outcomes deserve measurement independently of mortality. A death certificate is a rather late point at which to start taking an interest.
 
 **II.B.15 — Five dimensions of nutritional security**
 
-[Insert body text — Five dimensions of nutritional security.]
+The proposed Polaris framework integrates the preceding clinical and economic observations. It is an analytical framework, not a validated diagnostic score or a replacement for established food-security measures.
+
+| Dimension | Question | Illustrative failure |
+|---|---|---|
+| Quantity | Is sufficient energy and protein available to the person? | Meals skipped because of cost |
+| Quality | Does the diet meet relevant nutrient needs? | Micronutrient deficiency despite adequate energy |
+| Continuity | Is access reliable over time? | Repeated end-of-month shortages |
+| Accessibility | Can the person obtain and consume appropriate food? | Inaccessible transport or impaired swallowing |
+| Physiological utilisation | Can nutrients be absorbed and used? | Malabsorption or disease-associated catabolism |
+
+A household may fail several dimensions simultaneously. The framework does not assume independence, assign arbitrary numerical weights or equate clinical outcomes with survey classifications. Measure each dimension using appropriate instruments, time periods and denominators. Clinical care and social provision are complementary: one cannot always substitute for the other.
+
+The central clinical determination is that both quantity and quality matter, alongside continuity, access and utilisation. Aggregate abundance cannot exclude any of these failures. Part II.C examines how economic arrangements can create or reinforce them.
+
+**Part II.B — Evidence and verification register**
+
+- Directly retrieved in this drafting pass: NICE CG32 recommendations (adult nutrition support, screening and refeeding); WHO malnutrition fact sheet (1 March 2024) and child malnutrition indicators; JAMA Internal Medicine 2024 NHANES-linked study; PubMed 32748673 abstract. Direct links appear above. NICE is a UK comparator, WHO is global guidance, and neither supplies US prevalence.
+- Carried forward from the earlier node: GLIM, EWGSOP2, NIH ODS nutrient atlas, glucose regulation studies, childhood developmental study, older-adult weight loss and depression references. These require full-text or individual-source verification; numerical findings not freshly checked are labelled retrieval targets.
+- General clinical synthesis: metabolic pathways, diabetes, reproductive physiology, disability and differential diagnosis require dedicated primary/guideline citation expansion in Appendices D and E. No new clinical prevalence or attributable death counts are inferred.
+- Equations are accounting identities or illustrative measurements, except the published cohort estimates. They are not patient-specific clinical instructions. No mortality microdata or survival model was independently reproduced.
+
 
 ### Part II.C — Poverty, disability and economic participation
 
