@@ -603,7 +603,64 @@ The next question is not how much food America can produce. It is what happens t
 
 ## 🎬 Interlude I — What counts as starving?
 
-[Insert body text — 🎬 Interlude I — What counts as starving?.]
+*From the abundance of the economy to the requirements of the human body.*
+
+When we imagine somebody starving, we tend to imagine somebody who is already visibly very ill. We imagine the protruding ribs, the wasted muscles, the humanitarian emergency. We imagine the photographs that make it impossible to pretend that something has not gone terribly wrong.
+
+But that is not where nutritional deprivation begins. Nor should it be the point at which we first become interested in it.
+
+Consider an ordinary American household. This is an illustrative scenario, not a documented patient history. There is food in the supermarket, food in the distribution centre and food being produced on American farms. There is no war preventing the supermarket from opening. The shelves are stocked. The household nevertheless has insufficient money left after its essential expenditure to purchase enough food for the remainder of the month.
+
+Somebody begins eating smaller portions. Somebody misses meals. A parent eats less so that a child can eat more. An older person stretches the contents of a cupboard rather than asking for assistance. The next payment arrives and food consumption improves. Then the cycle begins again.
+
+None of this requires a national shortage of calories.
+
+### The body does not operate on national averages
+
+The human body requires energy, protein, essential fats, vitamins, minerals and water. It requires these resources with sufficient regularity and in forms that it can actually use. Individual requirements vary with age, activity, pregnancy, illness and other circumstances.
+
+Where energy intake is insufficient, the body draws upon its reserves. Prolonged or repeated inadequacy can contribute to weight loss, loss of muscle and impaired function. Nutritional deficiencies can also arise without an overall energy deficit. Illness may alter requirements, appetite, absorption or the ability to prepare and consume food.
+
+The person with a higher body weight is not thereby guaranteed adequate nutrition. The person who has lost weight is not thereby established to have become healthier. The person who has eaten today is not thereby established to have had adequate food throughout the preceding month.
+
+These distinctions matter because the popular image of starvation is a poor screening instrument. We cannot establish the nutritional condition of an entire population by looking for people who resemble the most advanced cases of deprivation.
+
+### What are we actually counting?
+
+There are several different questions concealed within the apparently simple question of whether Americans are starving.
+
+- **Hunger:** is somebody experiencing the physical sensation associated with insufficient food?
+- **Food insecurity:** does the household have reliable access to adequate food?
+- **Reduced intake:** has somebody actually eaten less than they need because resources are insufficient?
+- **Undernutrition:** is inadequate intake or utilisation contributing to a clinically significant nutritional deficit?
+- **Starvation:** is severe energy deprivation producing physiological consequences?
+- **Mortality:** has nutritional deprivation caused or contributed to death, and has that contribution been recognised and recorded?
+
+These are related questions, not interchangeable statistical categories. A household survey is not a clinical examination. A clinical diagnosis is not necessarily evidence of poverty. A mortality certificate is not a comprehensive record of every episode of hunger that preceded it.
+
+We will need to investigate each category on its own terms. We will also need to examine where the categories overlap, rather than adding their populations together as though they were entirely separate.
+
+### Death is not the threshold for concern
+
+Suppose, for the sake of argument, that a particular intervention successfully prevents somebody who is severely undernourished from dying. The resulting absence of a starvation death does not establish that the original deprivation never occurred. It may establish that somebody intervened.
+
+Conversely, a recorded death from malnutrition does not, without further evidence, establish that the person could not afford food. Disease, impaired absorption, swallowing difficulties, functional dependence and inadequate care are among the other mechanisms that require consideration.
+
+The distinction between the underlying cause of death and contributing conditions will therefore matter in Act II. So will the distinction between recorded mortality, observed morbidity and the risks of future deterioration.
+
+If our only measure of success is that people have not yet died, we have set the bar for nutritional security somewhere remarkably close to the floor.
+
+### From the supermarket to the person
+
+There is a considerable distance between a tonne of food being produced and a person receiving adequate nourishment. Somewhere along that distance are transport, retail, prices, income, physical accessibility, cooking facilities, time, care and the body's ability to utilise what it receives.
+
+We have already established in Act I why aggregate sufficiency cannot prove individual sufficiency. We now need to establish how that distinction manifests in the United States: how often intake is reduced, which populations experience deprivation, what clinical consequences are documented and what the available statistics can reasonably tell us about mortality.
+
+The achievement of producing enough food is not in dispute here. What we are investigating is whether the achievement extends all the way to the person who needs to eat.
+
+We need not wait until that person resembles a photograph from a famine before asking the question.
+
+*Evidence note: the household scenario is illustrative. The clinical descriptions are introductory working distinctions, not diagnostic criteria or prevalence estimates. Formal definitions, primary clinical references, USDA survey methodology and CDC mortality classifications are reserved for Act II and its technical appendices. No new empirical estimate is introduced in this interlude.*
 
 ---
 
