@@ -3002,123 +3002,420 @@ The capacity of a population to organise peacefully is a productive national ass
 
 **IV.D.1 — Religious food sharing**
 
-[Insert body text — Religious food sharing.]
+Before commissioning a technological solution to the problem of feeding one's neighbours, it might be worth establishing whether the neighbours have already developed one.
+
+Across religious and secular traditions, people have created durable arrangements for pooling resources, preparing food and supporting households during hardship. A congregation may possess a kitchen, a hall, established purchasing relationships, people who know how to cook for large numbers and a regular occasion on which those people assemble. None of these assets necessarily appears in an account of national food production. Yet each can affect whether food reaches somebody who needs it.
+
+The religious significance of these practices is not reducible to their economic utility. Worship, obligation, justice, hospitality and spiritual discipline are ends in their own right. The economic question is what becomes possible when these commitments are embodied in durable institutions.
+
+There are several distinct mechanisms: recurring donations provide predictable resources; shared facilities reduce duplication of capital; collective preparation pools skills; regular gatherings sustain relationships; and established networks can mobilise during emergencies. These mechanisms can also operate in secular associations, unions, cooperatives and neighbourhood groups. Religious affiliation is neither a prerequisite for generosity nor a guarantee of effective provision.
+
+An institution's ability to provide food must not be confused with an entitlement to its labour or property. Public authorities should offer voluntary partnerships, appropriate funding and practical support, without imposing religious participation on recipients or treating congregations as substitutes for statutory provision. A person who does not belong to a congregation, cannot attend a gathering or wishes to remain anonymous must still be able to eat.
+
+The distinction between an occasional gift and an established institution matters. A gift may meet today's need; an institution can retain the knowledge, relationships and equipment required to meet tomorrow's. Neither is inherently superior in every circumstance. The policy objective is to preserve the capacity for both.
 
 **IV.D.2 — Sikh langar and seva**
 
-[Insert body text — Sikh langar and seva.]
+Langar offers a particularly instructive example. In Sikh practice, the communal kitchen and meal embody equality and hospitality. The tradition is associated with Guru Nanak and the subsequent development of Sikh institutions. Seva, selfless service, includes the work of preparing, serving and clearing away meals. The practice sits alongside commitments to honest earning, sharing and remembrance of God.
+
+The meal is ordinarily vegetarian and open to people irrespective of religious affiliation. Eating together challenges social distinctions that might otherwise determine who sits with whom. Practical accessibility matters: a person unable to sit on the floor should not be excluded from the principle of equality through the physical arrangement of a room. Local arrangements, ingredients and accessibility should be established rather than assumed.
+
+A qualitative study of langar and health promotion in northern England examines the potential of this existing practice as a setting for health-related engagement [IV.D-01]. It is not a national effectiveness trial, a measured healthcare saving or a nutritional assessment of every langar meal. Its relevance is that an established community institution can offer opportunities for participation without requiring the creation of an entirely new social network.
+
+The kitchen is also a practical school in collective production. Ingredients must be acquired, quantities estimated, equipment maintained, food prepared safely and people served. The ability to perform these tasks repeatedly is a form of organisational capital. A person may contribute money on one occasion, time on another and receive assistance on a third. The value of the relationship is not exhausted by a calculation of who paid for whose dinner.
+
+Consider an illustrative kitchen serving 250 meals on each of 52 weekly occasions. Annual output is 13,000 meals. At an assumed ingredient cost of $2 per meal, ingredients cost $26,000. If utilities, cleaning, insurance and equipment consumption add $10,000 annually, recorded non-labour cost is $36,000, or $2.77 per meal. If each occasion also requires 40 person-hours, annual labour is 2,080 hours. At an illustrative replacement wage of $20 per hour, the imputed labour value is $41,600, bringing the expanded resource-cost illustration to $77,600, or $5.97 per meal.
+
+These are invented assumptions, not observed gurdwara accounts. Replacement wages are not necessarily the opportunity cost of voluntary time, and the social or spiritual value participants derive from service is not captured by the calculation. The exercise demonstrates why a meal can be free to its recipient without being costless to produce. It also demonstrates why the Treasury cannot simply appropriate the difference between cash expenditure and full resource cost as a saving.
 
 **IV.D.3 — Christian fasting and almsgiving**
 
-[Insert body text — Christian fasting and almsgiving.]
+Christian traditions connect feeding the hungry with obligations towards one's neighbour. Matthew 25:35–40 places feeding and welcoming others within an account of service to Christ. Isaiah 58:6–7, a text shared with Jewish scripture, connects fasting with justice and sharing food. Acts 2:44–45 describes communal sharing among early believers. These texts have different historical and theological settings; none should be treated as a modern programme evaluation.
+
+In Catholic practice, Lent brings together prayer, fasting and almsgiving. Abstinence from meat and fasting are distinct disciplines, with rules and exemptions that vary by jurisdiction and circumstance. Orthodox Christian fasting traditions have their own calendars and practices; Protestant approaches are diverse. A household may choose to donate the money saved through a simpler meal, but a universal requirement to transfer the precise difference should not be inferred.
+
+The economic mechanism is straightforward: voluntary restraint in one household can release resources for another. For example, 100 households choosing to redirect $5 weekly for six weeks would pool $3,000. If a kitchen uses $3 of incremental resources per meal, that sum could finance 1,000 meal-equivalents under the stated assumptions. Fixed costs, labour, dietary needs and existing commitments must be accounted for separately. Neither the contribution nor the output is an observed Lenten statistic.
+
+Church halls, parish kitchens and ecumenical networks may also provide durable infrastructure for meals, food banks and emergency support. Their usefulness depends on local capacity, safe facilities and the wishes of the communities involved. Christian hospitality should not be made conditional on a recipient's conversion, attendance or willingness to disclose personal hardship beyond what is genuinely necessary for a service.
+
+Voluntary fasting must remain distinct from involuntary hunger. A person with a medical contraindication or insufficient food should not be encouraged to deprive themselves in order to participate in a redistributive exercise.
 
 **IV.D.4 — Ramadan and Islamic charitable obligations**
 
-[Insert body text — Ramadan and Islamic charitable obligations.]
+Ramadan combines fasting, worship and communal life. Iftar, the meal breaking the daily fast, can provide an occasion for hospitality and shared provision. Islamic charitable obligations and practices extend beyond Ramadan and must be distinguished from one another.
+
+Zakat is an obligatory form of giving for eligible Muslims under applicable religious rules. The commonly cited rate of 2.5% applies to certain qualifying wealth under specified conditions; it is not a flat tax on all income or assets. Qur'an 9:60 identifies categories of recipients. Sadaqah encompasses voluntary charitable giving. Zakat al-fitr is a distinct obligation associated with the conclusion of Ramadan. Fidya can involve feeding a person in need in circumstances where fasting cannot be undertaken, subject to relevant jurisprudence. Qur'an 2:183–185 addresses fasting and exemptions. Details differ across schools and circumstances; this manuscript does not prescribe religious compliance or calculate individual obligations.
+
+The distinction is economically important because a recurring obligation, a voluntary gift and a festival-related contribution have different timing and eligibility characteristics. A food organisation cannot assume that every religious donation is available for unrestricted expenditure. Restricted funds require appropriate accounting and respect for donor obligations.
+
+For an illustrative fund receiving $30,000, of which $18,000 is restricted to eligible recipients under its governing rules, only $12,000 is initially unrestricted. If general operating costs are $15,000, the organisation has a $3,000 unrestricted funding gap even though total receipts exceed those costs. This is a hypothetical accounting example, not an estimate of Muslim giving. Whether particular administrative costs qualify for restricted funding must be determined under the actual rules.
+
+The policy implication is that public grants for accessible kitchens, storage or transport can complement religiously funded provision without appropriating restricted charitable resources. Equally, a public programme must ensure access for people who fall outside a particular religious fund's eligibility rules.
 
 **IV.D.5 — Jewish tzedakah and gleaning**
 
-[Insert body text — Jewish tzedakah and gleaning.]
+Tzedakah is commonly translated as charity, but its association with justice and righteousness matters. It is not merely an optional expression of personal benevolence. Jewish traditions contain obligations towards people experiencing poverty and arrangements intended to preserve their dignity. Deuteronomy 15:7–11 addresses lending and generosity towards those in need. Maimonides' Mishneh Torah, Gifts to the Poor 10:7–14, discusses degrees of giving, including assistance that enables a person to sustain themselves and forms of giving that protect anonymity.
+
+Gleaning offers an especially interesting institutional example. Leviticus 19:9–10 and 23:22 instruct agricultural producers to leave portions of the harvest for poor people and strangers. Deuteronomy 24:19–22 extends related obligations to forgotten sheaves, olives and grapes. These are scriptural provisions with developed interpretations in Jewish law, not a claim that identical rules operate in contemporary American agriculture.
+
+The significant distinction is between discretionary redistribution after production and an obligation incorporated into the arrangements for production itself. The person needing food is not necessarily required to persuade the landowner to make a personal gift. Access is recognised within the structure of the harvest. This has an affinity with the modern policy objective of reducing dependence on discretionary gatekeepers, without implying that ancient law can simply be transplanted into a contemporary legal system.
+
+Modern gleaning projects can recover produce that would otherwise remain unharvested. They require landowner agreements, safe access, transport, suitable storage and clarity about ownership and liability. People unable to undertake physical harvesting must not be excluded: supported harvesting and delivery can preserve the underlying objective. Food must also be culturally appropriate, with kosher requirements respected where relevant rather than assumed to be met by vegetarian provision alone.
+
+A hypothetical harvest of 100 tonnes, with 8 tonnes available for agreed gleaning and 75% successfully recovered in usable condition, produces 6 tonnes for distribution. This is not a prescribed religious proportion, an observed yield or an argument that every farm has recoverable surplus. The purpose is to illustrate how access arrangements and collection capacity determine the practical value of a resource already present.
 
 **IV.D.6 — Other traditions of generosity**
 
-[Insert body text — Other traditions of generosity.]
+The examples above are not an exhaustive catalogue. Hindu traditions of dana and anna dana include giving and food provision; Bhagavad Gita 17:20 describes giving without expectation of repayment. Buddhist dana includes offerings to monastic communities and other forms of generosity, with practices differing across traditions. Jain commitments to dana, non-violence and aparigraha can inform charitable activity and restraint in consumption. These concepts have distinct meanings and should not be collapsed into a single generic religious doctrine.
+
+Indigenous traditions of reciprocal provision and collective stewardship also warrant attention, but their diversity and specific relationships to land, sovereignty and kinship make sweeping generalisations inappropriate. Any American policy involving tribal nations must respect their authority and seek their participation on terms they determine. A tradition of generosity does not create a public entitlement to Indigenous land, knowledge or resources.
+
+Secular mutual aid has equally important traditions: trade unions, friendly societies, neighbourhood associations, disaster response groups and informal networks of relatives and friends. People may participate because of solidarity, reciprocity, political conviction or simple affection. No religious justification is necessary.
+
+The shared institutional question is how communities organise resources across time and across households. The differences remain important: some practices are obligatory, others voluntary; some funds have defined recipients, others are open; some activities are principally devotional, others political or economic. An inclusive public policy can support compatible practical functions without demanding theological agreement or erasing their origins.
 
 **IV.D.7 — Harvest festivals**
 
-[Insert body text — Harvest festivals.]
+Harvest celebrations make the relationship between agricultural production and collective life visible. British and Irish harvest traditions, American Thanksgiving, Jewish Sukkot and Shavuot, Punjabi Vaisakhi, Tamil Pongal, Onam in Kerala, Korean Chuseok, Mid-Autumn celebrations and New Yam festivals in parts of West Africa offer examples of observances with agricultural or seasonal associations. Their meanings are not interchangeable. Several have major religious, historical or familial significance beyond the harvest; not all entail food redistribution. American Thanksgiving also requires recognition of contested colonial histories and Indigenous perspectives.
+
+A contemporary community meal can draw upon the practical strengths of seasonal gatherings: advance planning, collective purchasing, preparation, shared facilities and a predictable occasion for participation. A harvest festival can connect gardeners, farmers, cooks, children and older residents. It can create an opportunity to exchange seeds, recipes and knowledge, provided participation remains voluntary and relevant cultural practices are respected.
+
+The policy proposal is not to manufacture a compulsory festival of civic virtue. It is to make existing celebrations easier to organise safely and inclusively, and to enable additional secular or interfaith events where communities want them. Accessible venues, transport, refrigeration, insurance and small grants may be more useful than a centrally designed programme of activities.
+
+Seasonal abundance is not annual nutritional security. If a community event serves 1,000 meals once a year, it has provided 1,000 meals, not year-round provision for 1,000 people. Its wider contribution may include relationships and organisational experience, but those benefits require separate evidence. The dinner is worth having without pretending it has solved the entire food system.
 
 **IV.D.8 — Intergenerational and intercommunity solidarity**
 
-[Insert body text — Intergenerational and intercommunity solidarity.]
+A community kitchen can bring together people whose skills and needs differ. An older resident may know how to preserve produce, a younger participant may understand digital inventory tools, a farmer may know when surplus will become available and a person with a disability may identify an accessibility failure that others have overlooked. These are examples, not age-based or disability-based assignments of competence.
+
+The economic value of such arrangements includes knowledge transmission and the capacity to coordinate across institutional boundaries. Repeated cooperation may build trust, but trust is not automatic and must not be demanded of people who have experienced exclusion. Safeguarding, consent, fair access, clear responsibilities and routes for complaints are essential. Informal relationships cannot replace professional duties.
+
+Resilience also depends on the ability to mobilise resources when ordinary income or supply fails. Consider a hypothetical network of four kitchens, each with capacity for 300 meals weekly. Normal demand is 900 meals across the network, leaving 300 meals of aggregate spare capacity. If one kitchen closes, remaining capacity is 900 meals. If demand simultaneously rises by 20%, the network faces a shortfall of 180 meals weekly. This simple calculation assumes interchangeable capacity and workable transport; actual resilience may be lower where facilities are geographically separated or dietary requirements differ.
+
+Redundancy has a cost, but capacity unused in ordinary weeks may be valuable during disruption. The lesson from Act III applies here: the ability to deliver is itself an asset. A network cannot be evaluated solely by its utilisation rate during stable conditions. Nor should reserve capacity be maintained by exhausting the same volunteers. Paid coordination, accessible facilities, training and mutual agreements can help sustain it.
+
+Cross-community solidarity is particularly valuable where economic shocks are concentrated in one locality. Resources can flow from communities not experiencing the same shock, reducing the limits of purely local reciprocity. This is a complement to national risk pooling, not a replacement for it.
 
 **IV.D.9 — Historical resilience and British mining communities**
 
-[Insert body text — Historical resilience and British mining communities.]
+The British miners' strike of 1984–85 provides a historical example of the practical importance of collective food provision during prolonged income disruption. The industrial dispute concerned pit closures, employment and the future of mining communities; its political and legal history remains contested. The narrower question here is how households were supported while the dispute continued.
+
+A contemporary Sheffield Centre Against Unemployment leaflet, preserved by the University of Warwick, requests money and non-perishable food, explicitly including infant food [IV.D-02]. Swansea University's Richard Burton Archives identifies records of women's support groups and regional food funds [IV.D-03]. These records establish that food provision was organised as part of the response to hardship, rather than merely recalled as a general atmosphere of solidarity.
+
+Robert Gildea's oral-history project collected testimony from 150 former miners, relatives and supporters between 2019 and 2021, providing the basis for his 2023 book *Backbone of the Nation* [IV.D-04]. The project documents women's organising and the provision of meals and parcels. Oral history is valuable evidence of experience and organisational practice, but retrospective testimony is not a complete contemporaneous ledger of expenditure or nutritional outcomes.
+
+The South Asian Britain research project identifies support from the Asian Youth Movement and Indian Workers' Association, alongside earlier cooperation between miners and South Asian workers resisting discriminatory conditions [IV.D-05]. Its archival references include multilingual food-donation material held at Warwick. These sources establish cross-community solidarity and identify a route for further investigation. They do not, by themselves, establish that particular Sikh gurdwaras supplied langar to particular mining communities. That specific recollection remains an open research question. Evidence of Sikh kitchens supporting striking women in a separate Birmingham industrial dispute in 1982 is a distinct historical lead, not proof of provision during the miners' strike [IV.D-06].
+
+The distinction is worth preserving precisely because the history matters. South Asian participation should not be erased, and neither should the religious identity or contribution of particular participants be inferred from ethnicity or organisational membership. Further work should inspect local gurdwara records, contemporary community newspapers, donation receipts, miners' support group correspondence and oral histories, identifying the supplying institution, receiving community, dates and form of assistance wherever possible.
+
+The economic mechanism can be expressed without claiming a historical counterfactual. If a household loses earnings, its ability to purchase food falls even when shops remain stocked. Transfers of food and money can reduce the immediate shortfall, while shared preparation can reduce some costs. They cannot necessarily replace lost wages, restore employment or resolve an industrial dispute. No estimate of deaths prevented, strike duration attributable to food aid or national fiscal savings is established here.
+
+Women who organised provision were exercising logistical, financial and political skills, not simply performing an incidental domestic function. Recognising those skills must not obscure the burden of unpaid work or the diversity of views within mining communities. The experience demonstrates how communities can develop productive capacity in response to hardship, and how networks extending beyond a locality can support that capacity.
+
+**Part IV.D — Evidence and provenance register**
+
+| ID | Source or retrieval target | Evidential use and status |
+|---|---|---|
+| IV.D-01 | [Exploring the Religious Practice of Langar as a Route to Health Promotion in the Sikh Community in Northern England](https://doi.org/10.1007/s10943-024-02077-6) | Peer-reviewed qualitative research; relevant excerpt retrieved, full methods and findings pending. |
+| IV.D-02 | [The Miners Strike: Food needed](https://wdc.contentdm.oclc.org/digital/collection/cnd/id/170/), Warwick, MSS.489/14/43 | Contemporary leaflet transcript retrieved; appeal, not delivery record. |
+| IV.D-03 | [Richard Burton Archives: Industrial Disputes and Strikes](https://libguides.swansea.ac.uk/RichardBurtonArchives/Strikes) | Archive guide retrieved; underlying receipts and correspondence pending. |
+| IV.D-04 | [Gildea, oral history of mining communities](https://eprints.whiterose.ac.uk/id/eprint/220550/1/NLS_Annual_Review_2023-24.pdf#page=28) | Project summary retrieved; individual interviews and book not inspected. |
+| IV.D-05 | [South Asian Britain: Miners' Strike](https://southasianbritain.org/events/miners-strike/) | Research summary and archival references retrieved; individual records pending, including MSS.21/1655/208/6. |
+| IV.D-06 | [Sikhs in Britain: The Making of a Community](https://www.academia.edu/116827313/Sikhs_in_Britain_The_Making_of_a_Community) | Secondary excerpt on separate 1982 dispute; original edition and supporting reference pending. |
+| IV.D-07 | [Warwick Modern Records Centre: Miners' Strike guide](https://warwick.ac.uk/services/library/mrc/collections/research_guides/miners_strike/) | Archival finding aid retrieved; further primary-source investigation. |
+| IV.D-08 | Isaiah 58:6–7; Matthew 25:35–40; Acts 2:44–45; Catholic and other denominational fasting guidance | Scriptural references and general background; editions and current denominational guidance to be reconciled. |
+| IV.D-09 | Qur'an 2:183–185, 9:60; jurisprudential guidance on zakat, sadaqah, zakat al-fitr and fidya | Textual anchors; school-specific and contemporary guidance pending. |
+| IV.D-10 | Leviticus 19:9–10, 23:22; Deuteronomy 15:7–11, 24:19–22; Mishneh Torah, Gifts to the Poor 10:7–14 | Textual anchors; editions and contemporary application pending. |
+| IV.D-11 | Bhagavad Gita 17:20; Buddhist and Jain sources; festival-specific and Indigenous-led sources | Comparative background; detailed tradition-specific verification pending. |
+
+All numerical examples in this part are hypothetical resource or capacity models. No religious community's aggregate output, volunteer contribution or fiscal return is inferred from them. The specific historical claim concerning langar provision to miners remains unverified. The source register distinguishes retrieved excerpts and finding aids from primary records not yet inspected.
+
+The determination is that cultural infrastructure can sustain productive capacity across generations and across communities. It deserves recognition on its own terms, and practical support where communities seek it. The next question is whether public policy enables this capacity or unnecessarily obstructs it.  
 
 ### Part IV.E — Autonomy, dependency and peaceful organisation
 
 **IV.E.1 — Politically induced dependency**
 
-[Insert body text — Politically induced dependency.]
+If you are worried about dependency, one should want to champion mutual aid. The ability to grow food, share equipment, organise a kitchen or negotiate collectively can reduce reliance upon a single employer, supplier, benefactor or public authority. It does not eliminate the need for public services. It changes the distribution of practical power.
+
+There is a potentially circular policy failure here. A government identifies dependency as a problem; people develop an alternative means of meeting their needs; restrictions make that alternative difficult or impossible; reliance upon the original institution increases; and the resulting reliance is then cited as evidence of the population's inability to support itself. This is a proposed causal mechanism, not a finding that every restriction has such an effect or that officials necessarily intend it.
+
+Consider an illustrative neighbourhood requiring 1,000 meals weekly. Existing public provision supplies 600 and a community kitchen supplies 300, leaving 100 unmet. If an avoidable restriction reduces kitchen output to 100, unmet demand rises to 300 unless another provider expands. The authority may subsequently need to finance 200 additional meals merely to restore the original position. At an assumed marginal public cost of $5 per meal, that is $52,000 annually. This is not a measured fiscal loss; it assumes equivalent meals, unchanged demand and full replacement. If replacement does not occur, the consequence is deprivation rather than expenditure.
+
+The relevant counterfactual is what people could have produced under a lawful, safe and reasonably accessible alternative arrangement. Dependency upon an institution is not synonymous with incapacity. Nor is interdependence a defect: farmers, hospitals and technology companies all depend upon other people. The question is whether those relationships permit meaningful choice, exit, participation and continuity of essential provision.
 
 **IV.E.2 — Restrictions on peaceful civic organisation**
 
-[Insert body text — Restrictions on peaceful civic organisation.]
+The ability to assemble, associate and communicate is part of the infrastructure of a free society. It also enables practical enterprise. A group organising a weekly meal needs a venue, a predictable timetable, permission where required, access to water and equipment, and a means of communicating with participants. Uncertain permissions can prevent investment even where permission is eventually granted.
+
+Distinguish direct prohibitions, excessive fees, unpredictable discretionary licensing, inaccessible application procedures, insecure tenure and selective enforcement. Each can have different consequences. A restriction may be entirely justified by a genuine safety issue; a superficially neutral requirement may nevertheless impose a disproportionate burden on small organisations. Neither proposition establishes discriminatory intent without further evidence.
+
+A useful audit records the legal basis, stated purpose, actual conduct, comparable activities, compliance cost, decision times, reasons for refusal, appeal mechanism and alternatives considered. Compare like with like: a commercial festival and a small outdoor meal may have different crowd sizes, equipment and risks. Where differences cannot explain divergent treatment, investigate further rather than presume a motive.
+
+Illustrative fixed compliance cost: a $1,200 annual permit and administration requirement costs $1.20 per meal for an organisation serving 1,000 meals, but $0.12 for one serving 10,000. Fixed costs can therefore favour established providers without any express preference in the rule. The appropriate response might be scaled fees, shared compliance infrastructure or simplified registration, not abolition of safety standards.
+
+Peaceful civic organisation has value independently of its economic output. A constitutional right is not conditional upon demonstrating that its exercise increases GDP.
 
 **IV.E.3 — Food Not Bombs litigation**
 
-[Insert body text — Food Not Bombs litigation.]
+Food Not Bombs provides a particularly useful American case because the activity at issue combines material provision with political expression. The Fort Lauderdale group shared vegetarian or vegan meals in a public park and communicated a critique of the allocation of resources between military expenditure and hunger relief. One need not endorse that critique to recognise the legal question.
+
+In 2014 the city adopted restrictions affecting outdoor food sharing. The plaintiffs challenged the ordinance and a park rule under 42 USC § 1983. In 2016 the district court ruled for the city. On 22 August 2018 the Eleventh Circuit reversed the finding that the group's activity was outside First Amendment protection: the particular circumstances made the food sharing expressive conduct. It remanded the remaining constitutional questions. This was an appellate ruling, not a Supreme Court judgment, and did not declare all food distribution inherently expressive. [IV.E01]
+
+The ordinance was repealed in November 2017 while the first appeal was pending. Following further district court proceedings, the Eleventh Circuit ruled on 31 August 2021 that Park Rule 2.2 violated the First Amendment as applied to the group's demonstrations. The rule required written municipal agreement for social-service use of parks without adequate standards governing permission. The court treated it as content-neutral but found it failed intermediate scrutiny; legitimate park management interests did not justify the breadth and discretion of this restriction. It reversed and remanded. [IV.E02–03]
+
+This distinction matters. The court did not find that the city was motivated by hostility to anarchism or opposition to military spending. Nor did it abolish municipal authority over food safety or public space. The case establishes a concrete example of a restriction failing constitutional scrutiny even where its purpose was treated as unrelated to the message.
+
+The economic question is additional to the legal one: what meals, relationships, organisational experience and public participation were lost or displaced during the restriction? The judgments do not quantify these outcomes. A retrospective evaluation would require event records, attendance, alternative provision, costs, enforcement records and participant accounts. The final district court disposition and current local rules remain retrieval targets; the appellate holdings should not be represented as a complete contemporary compliance guide.
 
 **IV.E.4 — Public health and municipal regulation**
 
-[Insert body text — Public health and municipal regulation.]
+The response to a food hygiene problem should ordinarily be to make food provision safe, not to make food provision disappear. This does not mean tolerating unsafe food. A kitchen handling allergens, chilled ingredients or large batches needs appropriate controls; a garden on contaminated land needs testing and remediation or an alternative growing arrangement. Recipients deserve the same standard of safety as paying customers.
+
+Municipalities can supply handwashing facilities, potable water, waste collection, accessible toilets, training, shared inspected kitchens and clear guidance. These are productive inputs. The public authority can also establish objective booking criteria, reasonable capacity limits, transparent fees and a prompt review process. Where a hazard cannot be mitigated, temporary suspension or relocation may be necessary. Where it can, a blanket prohibition may sacrifice output without a corresponding safety benefit.
+
+For each proposed intervention compare expected harm, compliance costs and service continuity. An illustrative kitchen producing 500 meals weekly faces a $4,000 equipment upgrade. A grant covering the upgrade preserves 26,000 annual meal places if all other inputs remain available; replacing those meals at $4 each would cost $104,000 annually. These figures do not prove the upgrade is sufficient or that replacement is required. They identify the scale of the decision and the information needed to choose between alternatives.
+
+Applicable state and local food codes, inspection rules, donation liability protections and disability requirements must be checked separately. The FDA Food Code is a model for adoption, not automatically binding federal law for every local kitchen. [IV.E04 — retrieval target] The principle is proportionate, enforceable regulation with practical support for compliance.
 
 **IV.E.5 — Ideological disagreement versus security threats**
 
-[Insert body text — Ideological disagreement versus security threats.]
+A society can disagree profoundly about property, taxation, defence and the proper role of government while retaining a common interest in feeding people. The fact that an organisation challenges existing arrangements does not establish that it threatens public safety. Equally, a stated humanitarian purpose does not excuse violence, coercion, exploitation or fraud.
+
+Separate the expressed ideology, the observable conduct, the evidence of harm, the legal threshold and the proposed response. Peaceful advocacy, lawful association and ordinary food provision should not be conflated with credible threats or criminal conduct. Where there is evidence of the latter, investigate the specific conduct using the applicable legal safeguards. Do not substitute political labels for evidence. Apply the same standard to organisations whose politics officials favour and those whose politics they dislike.
+
+This is especially important when an organisation's activity is economically inconvenient to an incumbent provider or politically embarrassing to an administration. Economic competition, criticism and reputational discomfort are not in themselves security threats. Conversely, a real threat should not be ignored because its perpetrator belongs to a popular movement.
+
+The First Amendment analysis in IV.E.3 illustrates a narrower legal question than this general policy principle. The proposed framework is not a universal statement of US or UK security law. It is a governance test requiring jurisdiction-specific legal review, evidence, proportionality and independent oversight. No claim is made here that peaceful food sharing necessarily reduces political violence; that would require a separate empirical investigation.
 
 **IV.E.6 — Levellers and Diggers**
 
-[Insert body text — Levellers and Diggers.]
+England has its own historical examples of the distinction between challenges to political or economic arrangements and threats of physical harm. The Levellers emerged during the English Civil Wars and advocated constitutional reform, legal equality and wider political participation. Their relationship with the New Model Army and the conflicts of the period means they should not be described collectively as an exclusively pacifist movement.
+
+The Diggers, also known as True Levellers, were a distinct agrarian movement associated with Gerrard Winstanley and William Everard. In April 1649 they began cultivating common land at St George's Hill in Surrey. Their programme challenged existing property arrangements and sought subsistence through common cultivation. They experienced harassment and legal action; their settlements did not endure. [IV.E05–06]
+
+A modern historical account hosted by UCL describes Fairfax investigating the settlement and directing landowners towards legal remedies rather than military intervention. This is secondary historical evidence, not an inspected contemporary military order. The precise exchange and its context remain to be checked against original records. [IV.E05]
+
+The analogy is not that seventeenth-century common land was legally equivalent to a modern public park, or that the Diggers' entire economic programme should be adopted. It is that a challenge to established ownership may be experienced as a threat by owners without necessarily constituting a threat of violence. Those are different questions. Property rights and competing claims to land still require adjudication.
+
+A contemporary municipality has opportunities unavailable in 1649: negotiated leases, community land trusts, allotments, cooperative ownership, planning permission and transparent dispute resolution. The constructive lesson is to provide lawful routes for productive participation rather than require every disagreement about land to become a confrontation.
 
 **IV.E.7 — Post-industrial loss of agency**
 
-[Insert body text — Post-industrial loss of agency.]
+The closure of a mine, factory or other major employer removes more than wages. It can also remove a setting for skill transmission, social relationships, collective bargaining, local purchasing and the formation of a shared identity. These effects vary between places and are not inevitable. Some communities diversify successfully; others face persistent barriers to new employment and investment.
+
+The British mining communities discussed in IV.D illustrate the capacity of people to organise under severe economic pressure. The kitchens and support networks were not evidence that those communities lacked agency. They were evidence that agency continued to exist even when access to ordinary income was disrupted.
+
+An economic strategy that treats former industrial workers exclusively as recipients of assistance risks overlooking their existing capabilities. A retired engineer may maintain equipment; a former shop steward may organise procurement; a catering worker may train volunteers; a disabled resident may contribute bookkeeping or planning without undertaking physical work. None should be required to volunteer as a condition of receiving food.
+
+A local capacity audit should identify vacant usable premises, transport links, broadband, equipment, skills, existing associations, childcare and accessible training. Distinguish lack of demand, lack of capital, ill health, discrimination and regulatory barriers rather than treating unemployment as a single behavioural problem. Community enterprise is one possible response, not a substitute for industrial policy, decent employment, income support or healthcare.
+
+Empirical work on US manufacturing displacement and British coalfield recovery should be added before quantifying the magnitude of these effects. The mechanism is plausible; the manuscript does not assign a national causal coefficient. [IV.E07 — research target]
 
 **IV.E.8 — Informal skills and human capital**
 
-[Insert body text — Informal skills and human capital.]
+A community kitchen is also a place where people can acquire procurement, stock rotation, budgeting, catering, scheduling, quality assurance, conflict resolution and governance skills. Gardens can develop horticultural knowledge, maintenance skills and practical understanding of seasonal production. These competencies are transferable to commercial employment and public services, although their acquisition and transfer must be demonstrated rather than assumed.
+
+A useful evaluation distinguishes participation hours, demonstrated competencies, recognised qualifications, subsequent employment and wider functional capacity. It should include people who do not seek paid work. A person's contribution is not worthless because it is unpaid, and a person's entitlement to nutrition does not depend upon their ability to contribute.
+
+Illustrative training model: 40 participants each receive 30 hours of supported practice, producing 1,200 participant-hours. If 24 demonstrate a specified competency and the incremental training budget is $12,000, the cost per demonstrated competency-holder is $500. This is an output measure, not proof of additional earnings or employment. A comparison group or credible baseline would be needed to estimate incremental outcomes. Count trainer time, accessibility adjustments and materials; avoid counting the same volunteer hours both as a cost saving and as additional output without reconciling the accounts.
+
+Recognition could include voluntary competency records, links to accredited training and references where participants request them. It should not turn a social activity into compulsory employability assessment. Margaret is allowed to grow tomatoes simply because she likes tomatoes.
 
 **IV.E.9 — Cross-racial and cross-ideological cooperation**
 
-[Insert body text — Cross-racial and cross-ideological cooperation.]
+The American cooperative sector examined in IV.C and the religious traditions examined in IV.D demonstrate that shared productive activity does not belong to one political ideology. A conservative farmer may value collective purchasing because it strengthens independent enterprise. A libertarian may favour voluntary association over centralised administration. A socialist may emphasise democratic ownership. A religious congregation may understand provision as an obligation to its neighbours. These are possible motivations, not descriptions of every member of those traditions.
+
+The historical racial inequalities examined in Act II must not be erased by an appeal to common interests. Cooperation requires fair access, safeguards against discrimination and meaningful participation by groups previously excluded from ownership and decision-making. Nor should communities be required to abandon their cultural identity in order to participate.
+
+A shared kitchen can establish common rules on food safety, access, governance and financial transparency without requiring agreement on foreign policy or theology. Joint procurement can reduce costs while preserving the independence of participating organisations. A common harvest celebration can provide a setting for cooperation without requiring everyone to observe the same religious festival.
+
+The relevant outcomes include whether previously excluded people can use facilities, whether decisions are accountable, whether benefits are distributed fairly and whether participation is genuinely voluntary. Do not assume that contact automatically produces trust or eliminates prejudice. Evaluate outcomes and provide mechanisms for addressing grievances. The capacity of a population to organise peacefully is a productive national asset, but its freedom to disagree is also an end in itself.
 
 **IV.E.10 — Subtractive public policy: standing-on-someone’s-foot test**
 
-[Insert body text — Subtractive public policy: standing-on-someone’s-foot test.]
+Before designing a programme to teach somebody to walk, check whether you are standing on their foot.
+
+Subtractive public policy begins with the possibility that some unmet need reflects an avoidable obstacle rather than an absence of initiative. It is not indiscriminate deregulation. It is the systematic removal or redesign of barriers whose costs are not justified by their benefits, whilst retaining necessary protections.
+
+The proposed audit asks: (1) what are people already doing or trying to do; (2) what productive capacity exists; (3) what specific rule, practice or resource constraint prevents its use; (4) what legitimate purpose does the barrier serve; (5) what evidence establishes necessity; (6) could a less burdensome arrangement achieve the same protection; (7) who benefits and who bears the costs of change; (8) what capacity would be released; and (9) how will outcomes, safety and unintended consequences be monitored?
+
+Define incremental net social value as `V = B + R − C − H`, where B is additional useful output valued consistently, R is other non-overlapping resource savings, C is implementation and continuing resource cost, and H is expected additional harm expressed in comparable units where defensible. Rights and serious safety constraints remain separate decision criteria; they cannot simply be traded away through a positive monetary result.
+
+Illustrative case: a revised permit process releases 10,000 additional usable meals annually, valued at $3 each, and saves $5,000 in administrative resources. Implementation costs $12,000 and additional expected harm costs are assumed to be $2,000. The illustrative net resource comparison is $21,000. If the meals merely displace equivalent existing provision, or the harm assumption is unsupported, the calculation must be revised. No national savings estimate follows from this example.
+
+Pilot reforms should record baseline output, waiting times, compliance costs, incidents, accessibility and participant experience. Compare against a credible counterfactual, publish the criteria and allow independent review. Stop or modify a reform if safety deteriorates. Preserve alternative provision while changes are tested.
+
+The determination is not that government should withdraw from nutritional security. It is that government should stop unnecessarily obstructing people who are already contributing to it. Public investment and civic independence can reinforce one another. A population capable of organising a large communal dinner has acquired something worth preserving, irrespective of whether its members vote alike.
+
+This leads directly to Margaret and Edna. The capacity released by peaceful organisation is not confined to meals or wages. It includes relationships through which people notice illness, exchange knowledge and sustain one another's independence.
+
+**Part IV.E — Evidence and provenance register**
+
+| ID | Source or retrieval target | Status and scope |
+|---|---|---|
+| IV.E01 | [Eleventh Circuit, 16-16808, 22 August 2018](https://media.ca11.uscourts.gov/opinions/pub/files/201616808.pdf) | Official opinion excerpt and case summary retrieved; contextual expressive conduct holding. |
+| IV.E02 | [Eleventh Circuit, 19-13604, 31 August 2021](https://media.ca11.uscourts.gov/opinions/pub/files/201913604.pdf) | Official excerpt retrieved; as-applied ruling checked against reproduced opinion. |
+| IV.E03 | [2021 reproduced appellate opinion](https://law.justia.com/cases/federal/appellate-courts/ca11/19-13604/19-13604-2021-08-31.html) | Detailed opinion excerpts retrieved; not independent corroboration of IV.E02. |
+| IV.E04 | FDA Food Code and relevant state/local adoption | Retrieval target; no current jurisdiction-specific compliance determination. |
+| IV.E05 | [History and the Climate Crisis, UCL repository, printed p. 70](https://discovery.ucl.ac.uk/id/eprint/10174668/1/History-and-the-Climate-Crisis.pdf#page=93) | Secondary historical excerpt retrieved; Fairfax account requires primary verification. |
+| IV.E06 | [Dictionary of National Biography, Winstanley](https://en.wikisource.org/wiki/Dictionary_of_National_Biography%2C_1885-1900/Winstanley%2C_Gerrard) | Historical biographical entry retrieved; original pamphlets outstanding. |
+| IV.E07 | US manufacturing displacement and British coalfield regeneration longitudinal research | Research target; no effect size asserted. |
+| IV.E08 | Parts IV.C–D cooperative and mining-community evidence | Internal synthesis; underlying provenance retained in preceding registers. |
+| IV.E09 | Final Food Not Bombs district court disposition and current municipal rules | Outstanding; do not infer present legal status from appellate decisions alone. |
+
+All numerical examples in this part are hypothetical editorial models. The standing-on-someone’s-foot test is a proposed policy framework, not an existing statutory test. Cross-reference Appendices G, I, Q, T, V and W during final reconciliation.  
 
 ### Part IV.F — Margaret, Edna and economics of care
 
 **IV.F.1 — Community participation and mental health**
 
-[Insert body text — Community participation and mental health.]
+Margaret and Edna are fictional women, but the economic question posed by their friendship is real. A garden can produce food, physical activity, companionship, opportunities to learn and a reason to get out of bed. A communal kitchen can provide a meal and a place where a person is expected, welcomed and known. None of these additional outputs requires that the participants regard themselves as patients.
+
+The mechanisms should be separated rather than compressed into a general assertion that community is good for health. Regular activity may support sleep and physical function; a manageable task may provide a sense of achievement; shared meals may improve the circumstances in which people eat; and participation in collective decisions may restore a degree of agency. These are plausible pathways, not guaranteed treatment effects. A hostile or inaccessible group may instead increase distress. Participation must be voluntary, and the availability of a garden is not a substitute for treatment of severe depression, trauma or other illness.
+
+Panțiru et al. (2024) reviewed 40 reviews of gardening and horticultural interventions. Their quantitative synthesis reported an effect size of 0.55 (95% CI 0.23–0.87), with substantial heterogeneity (I² = 88.5%). The authors cautioned about the quality and diversity of the evidence. The estimate is not a 55% reduction in psychiatric illness. A 2025 review of 23 studies involving 4,535 participants found a pooled mental-health effect of SMD −0.31 (95% CI −0.97 to 0.34), with the interval crossing zero. The evidence is promising but not uniform. [IV.F01–02]
+
+A community investment evaluation should therefore measure participation, retention, self-reported wellbeing, accessibility, adverse experiences and clinical outcomes separately. It should include people who decline or leave the activity, rather than measuring only enthusiastic participants. A waiting-list or matched comparison may help distinguish programme effects from changes that would have occurred anyway. Where feasible, randomised allocation of an offer rather than compulsory participation could reduce selection bias.
+
+The tomatoes have value. So does the afternoon spent growing them. Neither proposition requires that every afternoon be converted into a billable therapeutic encounter.
 
 **IV.F.2 — Loneliness and isolation**
 
-[Insert body text — Loneliness and isolation.]
+Loneliness is a subjective experience of insufficient connection; social isolation concerns the objective extent of social contact. Living alone is a household arrangement. The three overlap but are not interchangeable. A person may live alone happily, or experience profound loneliness in a crowded household. An intervention that merely increases the number of contacts may fail to improve the quality of relationships.
+
+Holt-Lunstad et al. (2015) reported pooled adjusted mortality odds ratios of 1.29 for social isolation, 1.26 for loneliness and 1.32 for living alone. These are associations from a meta-analysis, not three independent causal effects to be added together. Initial health status influenced the findings. [IV.F03]
+
+The UK Biobank analysis by Elovainio et al. (2017), involving 466,901 participants, illustrates the importance of adjustment: the social-isolation mortality hazard ratio declined from 1.73 to 1.26 after additional adjustment; the loneliness estimate declined from 1.38 to 0.99 (95% CI 0.93–1.06). Adjustment can remove confounding but may also remove mediating pathways. Neither analysis establishes how many deaths a particular community kitchen would prevent. [IV.F04]
+
+For scale illustration only, converting an odds ratio OR to a probability given baseline probability p0 requires:
+
+$$p_1=\frac{OR\,p_0}{1-p_0+OR\,p_0}$$
+
+With hypothetical p0 = 0.10 and OR = 1.29, p1 is approximately 0.1254, an absolute difference of 2.54 percentage points, not 29 percentage points. This is not an estimate of a programme effect or a transferable mortality forecast. Follow-up period, population and baseline risk must match before any empirical application.
+
+Isolation can also impair practical access to nutrition: nobody is available to collect shopping, assist with a journey or notice a missed meal. But the remedy is not compulsory social contact. Accessible transport, home delivery, safe housing, opportunities for meaningful relationships and independent clinical access may all be relevant. The person who prefers solitude remains entitled to food and healthcare.
 
 **IV.F.3 — Informal recognition of deterioration**
 
-[Insert body text — Informal recognition of deterioration.]
+Return to the interlude. Margaret notices Edna's clothes becoming loose, her increasing thirst and her fatigue. She does not know whether Edna has uncontrolled diabetes, malignancy, thyroid disease, malabsorption, depression, medication-related effects or inadequate food intake. She does not need to know the diagnosis to recognise that a change merits attention.
+
+In uncontrolled diabetes, urinary glucose loss, osmotic diuresis and catabolism may produce weight loss despite adequate or increased intake. Severe insulin deficiency can become life-threatening. Unintentional weight loss is not necessarily an achievement, particularly when accompanied by other symptoms. A clinician must assess the history, examination and appropriate investigations. Margaret's role is not to prescribe insulin or decide that cancer is present. Acute confusion, collapse or severe illness requires urgent professional assessment rather than waiting for a community appointment.
+
+The information generated by a relationship differs from the information already held in a database. A familiar person may recognise a change from an individual's usual functioning before a formal measurement exists. Conversely, familiarity may normalise gradual deterioration, and an unfamiliar clinician may identify something a friend misses. Informal recognition is a complementary route, not a diagnostic test.
+
+A hypothetical pathway illustrates the attrition between recognition and treatment. Among 100 people with an actionable deterioration, assume 60% are noticed, 80% of those agree to seek assessment, 75% obtain it and 90% receive an indicated intervention. Expected completed pathways = 100 × 0.60 × 0.80 × 0.75 × 0.90 = 32.4. Improving assessment access to 95% raises this to 41.04. These are expected counts under invented conditional probabilities, not clinical performance data. The remaining people may receive care through other routes; the model does not classify refusal as failure or assume all interventions succeed.
+
+Evaluation must distinguish true concerns, false alarms, missed deterioration, time to assessment, completed referrals and clinical outcomes. The purpose is to improve access, not recruit neighbours into surveillance. Margaret is allowed to notice Edna without being required to maintain a file on her.
 
 **IV.F.4 — Trusted relationships and healthcare access**
 
-[Insert body text — Trusted relationships and healthcare access.]
+A service may be technically available yet practically inaccessible. Transport, cost, language, disability, previous adverse experiences, uncertainty about eligibility and fear of disclosure can all affect whether a person seeks help. A trusted companion may assist with arranging an appointment, communicating preferences or understanding a letter. Trust cannot be presumed merely because two people share a neighbourhood, religion or family name.
+
+The relevant pathway is recognition → voluntary discussion → chosen assistance → accessible professional assessment → appropriate treatment → follow-up. A referral is not equivalent to an appointment, and an appointment is not equivalent to treatment. Each interface should have a responsible institution. If Edna cannot obtain an appointment, the failure cannot be attributed to Margaret's insufficient enthusiasm.
+
+For a hypothetical cohort of 200 consenting referrals, 70% attendance yields 140 assessments. At 85% attendance, 170 assessments occur, an increment of 30. If a navigation service costs $6,000, the incremental cost per additional assessment is $200. This is a process measure, not cost per illness prevented. Any clinical benefit, additional treatment expenditure or later avoided emergency use requires separate measurement. Increased appropriate healthcare use may initially increase expenditure and still represent a successful intervention.
+
+Independent access must remain available to people without supportive relationships. Accessible communication, interpreters, transport and confidential appointments are public-service design requirements, not favours that a patient must obtain through personal connections. The trusted person should not become a gatekeeper to treatment. Formal services must also provide a route for reporting abuse by a purported caregiver, and a means of changing or declining that person's involvement.
 
 **IV.F.5 — Community health workers**
 
-[Insert body text — Community health workers.]
+Community health workers (CHWs) offer a more formal bridge between local knowledge and healthcare institutions. Their roles may include navigation, health education, practical problem-solving, assistance with social needs and follow-up. Scope varies by jurisdiction and programme. A trained and paid worker with supervision, referral pathways and defined responsibilities is not interchangeable with an informal friend or volunteer.
+
+Kangovi et al. (2020) evaluated the economics of the IMPaCT programme using randomised trial data. From a Medicaid payer perspective, estimated annual healthcare costs were $3.852 million in the control comparison and $2.451 million in the intervention comparison. Estimated avoided expenditure of $1.401 million was compared with programme expenses of $567,951. The reported gross return was $2.47 per dollar invested, with sensitivity estimates of $1.84–$3.09. [IV.F05]
+
+The arithmetic distinguishes gross return from net return:
+
+$$BCR=1,401,308/567,951\approx2.47$$
+
+$$Net=1,401,308-567,951=833,357$$
+
+The net return per dollar is approximately $1.47. These are study-specific payer estimates, using cost assumptions applied to trial utilisation, not audited national savings. A 2026 systematic review records substantial variation in programme design, perspective and economic assumptions. [IV.F06]
+
+A programme expansion should specify recruitment, training, pay, supervision, travel, caseload, safeguarding, language access and escalation. If six workers can each support 55 people annually, nominal capacity is 330 people. At 80% effective availability it is 264; a budget based on nominal capacity alone may understate costs per completed episode. This is an illustrative staffing calculation, not a recommended caseload.
+
+The payer benefiting from fewer admissions may not be the organisation paying for navigation. A hospital may release capacity rather than realise cash savings. Funding arrangements must recognise these different incentives. No universal $2.47 multiplier is applied to the national nutrition proposal.
 
 **IV.F.6 — Social prescribing**
 
-[Insert body text — Social prescribing.]
+Social prescribing connects people, through a referral or navigation process, to non-clinical resources such as exercise, arts, gardens, advice and social groups. British experience provides a useful comparator, but the institutional arrangements cannot simply be imported into American insurance and municipal systems.
+
+A 2026 international health-economic systematic review included 18 studies: five randomised trials, one quasi-experimental study and twelve mixed-methods studies. It found limited use of established economic evaluation methods and concluded that robust economic evidence remained scarce, notwithstanding positive social-return estimates in some studies. [IV.F07]
+
+A prescription for a community activity is not itself a funded place. A link worker cannot refer somebody into a garden that has lost its lease, a kitchen without staff or a group that cannot accommodate a wheelchair. This connects directly to Parts IV.C–E: productive community capacity must exist before a referral pathway can use it.
+
+A proposed pilot should record the full costs of navigation and receiving organisations, the number of offered and accepted referrals, waiting times, sustained participation, patient-reported outcomes and healthcare utilisation. It should record unwanted referrals and displacement of existing participants. Where health utility is measured appropriately, incremental cost-effectiveness may be expressed as (C1 − C0)/(Q1 − Q0), with Q representing quality-adjusted life years. If an illustrative intervention costs $50,000 more than its comparator and generates five additional QALYs, the ratio is $10,000 per QALY. Neither input is an empirical estimate, and no commissioning threshold is asserted.
+
+Social prescribing should expand choices rather than become a mechanism for denying clinical treatment. A patient may prefer a garden, a choir, an individual activity or none of these. The community organisation must be able to decline referrals beyond its capacity without losing its independence.
 
 **IV.F.7 — Unpaid care valuation**
 
-[Insert body text — Unpaid care valuation.]
+The AARP Public Policy Institute's March 2026 report estimates that 59 million caregivers of adults provided 49.5 billion hours in 2024, valued at an average $20.41 per hour. The resulting estimated value is $1.01 trillion. The report compares this with $932 billion in total Medicaid expenditure in 2024. It uses revised valuation methods; earlier estimates cannot be treated as a directly comparable time series. [IV.F08]
+
+$$V=\sum_j H_j w_j$$
+
+Using the rounded national inputs gives $1.010295 trillion. The average is approximately 839 hours per annual caregiver, or 16.1 hours per week averaged across the year; this is a derived aggregate mean, not a description of the typical caregiver's schedule. The underlying population includes some paid family caregivers, and the valuation is not a precise unpaid-only wage bill.
+
+Replacement cost values the equivalent service; opportunity cost estimates what the caregiver forgoes. Neither measures the entire personal value of a relationship. A replacement wage may underestimate specialist tasks or overstate the alternative earnings of a particular individual. Simultaneous activities and on-call time require explicit treatment. Imputed labour value cannot simply be added to GDP or claimed as government savings. Some care would not be replaced commercially, and some is already compensated or recorded in market accounts.
+
+The 2025 AARP/NAC survey estimates 63 million caregivers of adults or children with complex health needs or disabilities over the preceding year, including 61.1 million reporting unpaid care. The November 2026 NCHS brief instead estimates 47 million adults (18.3%) providing regular assistance in the preceding 30 days. Different populations, definitions and recall periods explain why these estimates must not be treated as contradictory or added. [IV.F09–10]
+
+A care policy should account for respite, training, income support, pension consequences, accessible equipment and the caregiver's own healthcare. Recognition is not a licence to extract more labour. A person may value caring deeply and still need to stop.
 
 **IV.F.8 — Feminisation and undervaluation of care**
 
-[Insert body text — Feminisation and undervaluation of care.]
+Care has frequently been treated as a natural feminine disposition rather than work requiring time, skill and resources. This framing can obscure both unpaid labour and the expertise of paid care workers. It can also pathologise compassion, patience or attentiveness when these qualities are treated as evidence of weakness rather than competence. The issue is not that women are naturally suited to care, but that expectations and institutions distribute responsibilities unevenly.
+
+The AARP/NAC gender report (2025) describes approximately three fifths of family caregivers as women. It reports constant care among 23% of female and 15% of male caregivers, emotional strain among 41% and 33%, and employment alongside care among 56% and 65%, respectively. These are within-group survey percentages, not proof of innate differences or causal effects of sex. [IV.F11]
+
+The NCHS 2025 estimates give caregiving prevalence of 20.8% among women and 15.7% among men, a difference of 5.1 percentage points. These are prevalence estimates within the respective adult populations, not the gender composition of caregivers. [IV.F10]
+
+Consider a hypothetical worker reducing paid employment by eight hours weekly at $25 per hour for 48 weeks. Foregone gross earnings are $9,600, before taxes, pension contributions or progression effects. Valuing the care separately at a replacement wage does not make that lost income disappear. Nor should both values be added automatically as independent social costs: they represent alternative perspectives on the same time allocation.
+
+Policy should examine who coordinates care, who performs intimate tasks, who remains on call and who absorbs the financial consequences. Gender-disaggregated evaluation should include income, disability, race, household circumstances and access to formal services. It should not presume that a woman is available simply because she is related to a patient. Margaret's right to a life of her own is not contingent upon the efficiency of the care system.
 
 **IV.F.9 — Male participation in care**
 
-[Insert body text — Male participation in care.]
+Men already provide substantial care. The evidence above is incompatible with treating care as exclusively female activity. A policy intended to broaden participation should recognise existing male caregivers and remove barriers to participation rather than present men as inherently deficient or women as inherently responsible.
+
+Practical skills in cooking, feeding, communication, mobility assistance and recognising illness can be learned. They are useful in households, workplaces and emergencies. Employers can make leave and flexible working available without assuming that a male employee's caring responsibilities are less legitimate. Training should be open to all genders and should avoid assigning men only lifting, transport or technical tasks while leaving women with continuous coordination and intimate care.
+
+The possibility that masculine norms discourage help-seeking or emotional expression is a research question, not an explanation to impose on every man. Evaluation should examine actual barriers, including income loss, workplace expectations, lack of training, unsuitable services and the preferences of care recipients. It should measure distribution of hours and tasks, not simply count men enrolled in a course.
+
+A community kitchen can be a place where men and women work together without the activity being medicalised. A man cooking for his neighbours is participating in productive civic life. He need not be described as unusually virtuous for doing something women have long been expected to do without recognition.
 
 **IV.F.10 — Consent, confidentiality and autonomy**
 
-[Insert body text — Consent, confidentiality and autonomy.]
+The value of relational knowledge does not create a right to collect, circulate or monetise it. Edna may accept a meal and decline a discussion of her health. She may agree to a lift and decline Margaret's presence in the consultation. Consent to one activity is not consent to another. Where capacity is impaired or an emergency arises, applicable law and professional duties govern the response; a community organisation must not invent its own authority.
+
+A proposed governance framework distinguishes ordinary friendship, voluntary assistance, formal navigation and regulated clinical care. Information should be limited to what is necessary for the agreed purpose, shared with appropriate authorisation, protected against misuse and deleted or retained according to applicable obligations. US HIPAA rules apply to specified covered entities and business associates, not automatically to every neighbour or community group; other privacy and safeguarding rules may apply. Jurisdiction-specific legal review remains necessary.
+
+No food entitlement should depend on accepting monitoring, religious participation, political affiliation, disclosure of medical history or reciprocal labour. People must be able to refuse a digital system and retain an accessible route to assistance. Complaints, correction, withdrawal and independent safeguarding routes should be available. The limits of confidentiality, including legally required disclosures, must be explained rather than concealed.
+
+The evaluation of care should include both the recipient's autonomy and the caregiver's freedom to decline. A system that improves a patient's access by exhausting another person has displaced a cost, not necessarily eliminated it. A system that detects deterioration by indiscriminately monitoring a community has changed the nature of that community. Neither should be celebrated as efficiency without examining the consequences.
+
+The determination is that relationships, trained community workers and accessible local institutions can complement formal healthcare. The evidence supports investigation and carefully evaluated investment, not a national savings promise. The next part examines technology that can assist these functions without presuming that the human relationships generating them are redundant.
+
+Margaret is not an inefficient legacy system awaiting replacement. Edna is entitled to healthcare whether or not she has a Margaret.
+
+**Part IV.F — Evidence and provenance register**
+
+| ID | Source | Status and limitation |
+|---|---|---|
+| IV.F01 | [Panțiru et al., 2024](https://doi.org/10.1186/s13643-024-02457-9) | Abstract and discussion excerpts retrieved; heterogeneous reviews. |
+| IV.F02 | [Gardening activities and domains of health, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC11929992/) | Results excerpts retrieved; pooled confidence intervals include zero. |
+| IV.F03 | [Holt-Lunstad et al., 2015](https://pubmed.ncbi.nlm.nih.gov/25910392/) | Abstract retrieved; observational associations. |
+| IV.F04 | [Elovainio et al., 2017](https://pubmed.ncbi.nlm.nih.gov/28626828/) | Abstract results retrieved; adjustment sensitivity. |
+| IV.F05 | [Kangovi et al., 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC8564553/) | Economic results retrieved; trial-based payer model. |
+| IV.F06 | [US CHW return on investment systematic review, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13123591/) | Comparative table excerpt retrieved; full synthesis outstanding. |
+| IV.F07 | [Health economics of social prescribing, 2026](https://pmc.ncbi.nlm.nih.gov/articles/pmid/41684396/) | Results and conclusion retrieved; limited robust economic evidence. |
+| IV.F08 | [AARP, Valuing the Invaluable 2026](https://www.aarp.org/pri/topics/ltss/family-caregiving/valuing-the-invaluable-2026-update/) | Official summary and report excerpt retrieved; revised valuation methodology. |
+| IV.F09 | [AARP/NAC Caregiving in the US 2025](https://caregivingkinetics.com/wp-content/uploads/2025/08/AARP-NAC-caregiving-in-us-2025.doi_.10.26419-2fppi.00373.001.pdf#page=121) | Table B1 excerpt retrieved; hosted copy; official edition reconciliation outstanding. |
+| IV.F10 | [NCHS Data Brief 576, November 2026](https://www.cdc.gov/nchs/updates/feature-2.html) | Official summary and table retrieved; 30-day definition. |
+| IV.F11 | [AARP/NAC Family Caregiving by Gender, 2025](https://doi.org/10.26419/ppi.00373.006) | Report highlights retrieved; survey estimates. |
+| IV.F12 | Clinical recognition, trusted navigation, male participation barriers and privacy law | Further primary-source research required; proposed mechanisms and governance, no effect sizes asserted. |
+
+All pathway, staffing, opportunity-cost and cost-effectiveness illustrations are hypothetical unless explicitly derived from a cited study. No mortality odds ratio is used as a causal intervention coefficient. Cross-reference Appendices D, P, Q, R, T, V and W during final reconciliation.  
 
 ### Part IV.G — Technology that helps rather than replaces
 
