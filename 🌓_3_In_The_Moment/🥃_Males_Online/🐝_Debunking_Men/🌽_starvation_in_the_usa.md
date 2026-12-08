@@ -310,27 +310,138 @@ We need not reject technological optimism to insist upon accurate nutritional ev
 
 **I.B.1 — Agricultural productivity**
 
-[Insert body text — Agricultural productivity.]
+Before disputing the conclusion, give credit to the premise. Modern agriculture is an extraordinary collective achievement. The ability to produce more food without a proportionate expansion of agricultural inputs changes the material possibilities available to a society. It is not necessary to deny this achievement in order to examine who remains hungry.
+
+The United States Department of Agriculture (USDA) Economic Research Service (ERS) provides a particularly useful benchmark. Its 2026 update covers the national agricultural productivity accounts from 1948 to 2023. Over those 75 years, measured farm output rose approximately 210%, or to 3.1 times its initial level. [IB-01–03]
+
+| Measure | Average annual growth, 1948–2023 |
+|---|---:|
+| Agricultural output | 1.52% |
+| Aggregate inputs | 0.12% |
+| Total factor productivity (TFP) | 1.40% |
+
+In growth-accounting notation, let $Y$ represent an aggregate output index, $X$ an aggregate input index, and $A$ the corresponding productivity index. In logarithmic growth rates:
+
+$$
+\Delta\ln A=\Delta\ln Y-\Delta\ln X.
+$$
+
+Using the rounded ERS annual rates, the productivity contribution is approximately $1.52-0.12=1.40$ percentage points. The ratio $1.40/1.52\approx92.1\%$ describes the share of reported average output growth accounted for by the productivity residual; it is not an estimate of the causal contribution of any individual invention, company or public policy. The underlying ERS accounts use weighted indices rather than simply adding tonnes, acres and hours of labour. [IB-02, IB-04]
+
+This distinction matters. A tractor, an improved seed variety, a breeding programme, an irrigation system and an experienced farmer are not interchangeable physical units. Productivity accounts attempt to measure their combined economic contribution. They also distinguish changes in input quality from changes in input quantities.
+
+The composition of agricultural inputs has changed considerably. Mechanisation and purchased materials can substitute for labour and land, while improvements in genetics, management and production methods can raise output. ERS identifies public and private research, infrastructure and agricultural extension among the contributors to long-run improvement. [IB-03–04] The achievement belongs to a system of farmers, workers, scientists, engineers, businesses and institutions rather than to one technological sector alone.
+
+There are limits to the measure. Farm output includes products that are not directly eaten by people; output growth is not a measure of dietary adequacy, environmental sustainability, farm profitability or equitable distribution. Nor does the long-run national trend guarantee that every region or harvest is secure. Weather, pests, input prices and other disruptions still matter.
+
+**Determination:** The productive premise of the abundance argument is well supported. The inference that nobody experiences insufficient intake is not established by agricultural productivity accounts. Gold star for the premise. We still have notes.
 
 **I.B.2 — Technology and material abundance**
 
-[Insert body text — Technology and material abundance.]
+Agricultural productivity is only one element of the technological achievement. Refrigeration, preservation, transport, storage, sanitation, water infrastructure, communications and clinical nutrition all influence whether food reaches a person in a form that can sustain life. A harvest is a beginning, not a completed nutritional intervention.
+
+A useful distinction is between productive capacity (what can be made), deliverable supply (what can reach a destination), effective access (what a person can obtain and use), and realised nutritional outcomes (what actually sustains health). Progress at one stage can relieve a constraint without resolving the others.
+
+For a simplified physical balance over a defined period, let $P$ be domestic production, $M$ imports, $E$ exports, $\Delta S$ the increase in stocks, $U$ non-food uses and $L$ losses, all expressed in the same commodity-equivalent units. Then:
+
+$$
+F=P+M-E-\Delta S-U-L.
+$$
+
+$F$ is the remaining food supply under the stated accounting boundary. For illustration, 100 tonnes produced, 10 imported, 15 exported, 5 added to stocks, 20 allocated to non-food uses and 10 lost leave 60 tonnes. The example is hypothetical. Processing conversions, feed-to-animal-product flows and the stage at which losses are measured require explicit reconciliation in real accounts to avoid double-counting.
+
+USDA's Food Availability Data System estimates national food availability and provides a loss-adjusted series intended to approximate consumption. Its loss assumptions are themselves subject to uncertainty. These are national proxies, not direct observations of individual diets. [IB-05] Even a perfectly measured national food balance would not tell us whether a housebound person could reach a shop or prepare a meal.
+
+The technological opportunity is consequently broader than increasing production. Better storage may reduce waste; better routing may reduce delivery delays; assistive equipment may make food preparation possible; clinical tools may improve recognition of malnutrition. Each intervention should be judged against the particular constraint it addresses. A faster tractor is not a substitute for a functioning delivery route, and a functioning delivery route is not a substitute for purchasing power.
 
 **I.B.3 — Absolute and relative poverty**
 
-[Insert body text — Absolute and relative poverty.]
+It is useful to distinguish improvements in absolute living standards from a person's position within a contemporary society. The two measures answer different questions and neither invalidates the other.
+
+An absolute poverty threshold is anchored to a specified real standard of resources, with appropriate adjustments for prices. A relative threshold is defined in relation to the distribution of resources in a reference population. Neither is identical to a clinical measure of hunger.
+
+In June 2025 the World Bank revised its international extreme poverty threshold to $3 per person per day in 2021 purchasing-power-parity (PPP) international dollars, replacing $2.15 in 2017 PPP terms. The revised estimate for 2022 was approximately 838 million people, compared with 713 million under the earlier published methodology. The change in estimate must not be read as 125 million people newly becoming poor between those publications: the measurement basis changed. The Bank explicitly identifies national poverty lines as more appropriate for domestic policy design. [IB-06]
+
+For a population of $N$ people with comparable real resources $y_i$ and a threshold $z$, a simple headcount ratio is:
+
+$$
+H(z)=\frac{1}{N}\sum_{i=1}^{N}\mathbf{1}(y_i<z).
+$$
+
+The indicator equals one when resources fall below the threshold and zero otherwise. An illustrative relative threshold is $z_r=0.6\,\mathrm{median}(y)$; the coefficient is a modelling convention here, not the US official poverty definition.
+
+Consider five hypothetical people with daily real resources of 2, 4, 8, 12 and 24 units. If the absolute threshold is 3 units, one person is below it. If all resources double, nobody remains below that fixed threshold. But the relative threshold moves from 4.8 to 9.6 units and two people remain below it in both periods. Absolute improvement and unchanged relative poverty can therefore coexist. This is arithmetic, not an empirical estimate of American poverty.
+
+The depth of deprivation also matters. A headcount treats someone just below the threshold and someone with virtually no resources alike. A normalised poverty-gap measure can supplement it:
+
+$$
+G(z)=\frac{1}{N}\sum_{i=1}^{N}\max\left(\frac{z-y_i}{z},0\right).
+$$
+
+These measures require a consistent resource definition, price basis, household equivalence method and population denominator. The international poverty line is not a dollar budget for living in an American city. Housing, healthcare, disability-related costs, transport and access to public provision affect what resources can actually purchase. Act II will examine American poverty and food security using appropriate domestic evidence, rather than importing an international extreme-poverty threshold as a clinical test.
+
+**Determination:** Historical material improvement can be real and substantial while contemporary deprivation remains real and consequential. Relative poverty is not merely envy, and absolute poverty is not exhausted by a single global threshold.
 
 **I.B.4 — Scarcity versus distribution**
 
-[Insert body text — Scarcity versus distribution.]
+Scarcity can arise from insufficient production, but access can fail even when aggregate supply is sufficient. The distinction established mathematically in Part I.A is therefore central rather than incidental.
+
+Consider a household with disposable resources $Y_h$, unavoidable non-food expenditure $C_h$ and the cost $K_h$ of an adequate accessible diet over the same period. Define a simplified affordability gap:
+
+$$
+D_h=\max\{K_h-\max(Y_h-C_h,0),0\}.
+$$
+
+If a household has $1,500 monthly resources, $1,250 unavoidable non-food costs and a $350 adequate-food budget, its illustrative gap is $100 per month. A shop can be full of food throughout that month. The household can nevertheless lack the means to obtain enough. The example excludes in-kind provision, savings, borrowing and informal transfers unless included explicitly; it is not a measured household budget or a benefit eligibility formula.
+
+Other access constraints include distance, transport, physical disability, cooking facilities, time, refrigeration, medical dietary requirements and continuity of supply. A person may have money but no practical means of obtaining food. Another may have food but be unable to swallow or absorb it adequately. These are different problems requiring different interventions.
+
+Prices and markets can coordinate production and distribution effectively, but market demand is not identical to physiological need: it reflects willingness and ability to pay. Public programmes, charities, household support and mutual aid can provide additional routes to access. None should be presumed infallible. A distribution intervention cannot conjure food where physical supply has collapsed, just as increasing production alone need not resolve a household affordability gap.
+
+This is also why the interview's acknowledgement of war and severe supply disruption is useful. It recognises that productive capacity is not the entire story. Act III will examine whether administrative, financial and logistical disruption can interrupt access to existing food, without assuming that every disruption has the same cause or severity as war.
 
 **I.B.5 — Constructive developments in Musk’s stated outlook**
 
-[Insert body text — Constructive developments in Musk’s stated outlook.]
+There is something constructive in the outlook described in the interview: the prospect that technological development could reduce material constraints and make goods and services more widely available. The account recognises historical progress, distinguishes nutritional quality as a concern and acknowledges that serious supply disruption can produce starvation. Part I.A records the attribution and authentication limits of these statements. [IA-05–07]
+
+We can welcome the orientation towards greater material abundance without accepting the claim that American starvation is absent. Indeed, a future in which fewer people must endure deprivation is an objective around which the exchange could become more productive.
+
+The editorial judgement of this node is that this is a useful direction of travel. It is not a verified longitudinal finding about Musk's beliefs: that would require a dated corpus of earlier statements, comparable questions and a consistent assessment of change. Nor does a stated aspiration establish that particular business or governmental decisions have advanced it. Those questions must be assessed on their own evidence.
+
+There is also a broader human difficulty worth acknowledging. Understanding a constraint one does not personally encounter can require considerable effort. A person with secure access to food may not routinely encounter the trade-offs faced by someone choosing between rent, medication, heating and dinner. This is a general observation about differences in circumstances, not a diagnosis of either participant or an inference about private motives.
+
+The constructive response is to bring those circumstances into the analysis. Listen to people experiencing deprivation, examine the statistics, understand the physiology and test the institutional arrangements. The objective is correction rather than humiliation. One can recognise an improvement in an argument and still ask that its remaining factual errors be addressed.
 
 **I.B.6 — Technological optimism and limitations**
 
-[Insert body text — Technological optimism and limitations.]
+Technological optimism is most useful when it identifies a feasible mechanism and a measurable improvement. It is less useful when a forecast of future abundance is treated as evidence that present deprivation has already been resolved.
+
+A simplified delivery model illustrates the distinction. Let $Q$ denote available units of a suitable food or treatment, and $p_1,p_2,p_3$ denote successive conditional fractions surviving distribution, reaching intended recipients and being successfully used. Then:
+
+$$
+Q_{\mathrm{effective}}=Qp_1p_2p_3.
+$$
+
+If 10,000 units are available and the conditional fractions are 0.90, 0.80 and 0.90, effective use is 6,480 units. Doubling production with unchanged fractions gives 12,960 units, provided demand and downstream capacity permit it. Improving the middle fraction from 0.80 to 0.95 with original production gives 7,695 units. These are illustrative scenarios, not measured humanitarian coverage. Fractions must be defined conditionally on the preceding stage; they need not be statistically independent. The model does not capture fixed capacity ceilings, heterogeneous needs or treatment outcomes.
+
+The practical question is where the binding constraint lies and what it costs to relieve it. More production may be the right answer in one setting, transport or purchasing power in another, and clinical assessment or human assistance in a third. In Act IV we will examine technological augmentation alongside community and institutional capacity rather than presume that one must replace the other.
+
+Technology also has dependencies: energy, materials, maintenance, skills, reliable information, accessible interfaces and accountable operators. These are design requirements, not arguments against innovation. A system that is efficient under ordinary conditions but fails catastrophically when a dependency is interrupted may be less useful than its headline productivity suggests.
+
+The relevant performance measures should include actual nutritional access, continuity, quality, affordability, resilience and autonomy. Aggregate output and unit cost remain important, but cannot independently establish success. Forecasts should state their assumptions, timescales and uncertainty; present-day needs should not be deferred solely on the strength of an untested forecast.
+
+The conclusion of Part I.B is therefore deliberately constructive. We have developed remarkable productive capabilities. We have not thereby demonstrated that every person can access their benefits. The remaining investigation asks what stands between those two achievements.
+
+**Source register — Part I.B**
+
+- **IB-01:** USDA ERS, [Agricultural Productivity in the United States — Summary of Recent Findings](https://ers.usda.gov/data-products/agricultural-productivity-in-the-united-states/summary-of-recent-findings), updated 25 August 2026; national 1948–2023 growth rates and output change.
+- **IB-02:** USDA ERS, [Agricultural Productivity in the United States](https://www-tx.ers.usda.gov/data-products/agricultural-productivity-in-the-united-states), updated 20 July 2026; national Tables 1 and 1a, coverage and release metadata. Raw tables not independently downloaded or recalculated in this pass.
+- **IB-03:** USDA ERS, [Productivity continues to be the major driver of U.S. agricultural sector growth](https://ers.usda.gov/data-products/charts-of-note/115667), 18 November 2026; corroborating growth decomposition and innovation context. See also [Productivity Growth in U.S. Agriculture](https://www.ers.usda.gov/data-products/agricultural-productivity-in-the-united-states/productivity-growth-in-us-agriculture) for research, extension and infrastructure context.
+- **IB-04:** Wang, Nehring, Mosheim and Njuki (2024), [Measurement of Output, Inputs, and Total Factor Productivity in U.S. Agricultural Productivity Accounts](https://doi.org/10.32747/2024.8755132.ers), USDA ERS Technical Bulletin TB-1966, 27 August 2024. Earlier 1948–2021 series; methodological reference, not a substitute for the 2026 update.
+- **IB-05:** USDA ERS, [Food Availability (Per Capita) Data System](https://www.ers.usda.gov/data-products/food-availability-per-capita-data-system), updated 26 June 2025; availability and loss-adjusted proxy definitions.
+- **IB-06:** World Bank, [June 2025 Update to Global Poverty Lines](https://www.worldbank.org/en/news/factsheet/2025/06/05/june-2025-update-to-global-poverty-lines), 5 June 2025; PPP revision, thresholds and revised 2022 estimates.
+
+Source summaries and available methodological extracts checked 8 December 2026. The equations and hypothetical examples are analytical constructions for this node, not estimates published by the cited institutions. Interview attribution inherits the outstanding authentication requirements in Part I.A. No longitudinal assessment of Musk's outlook or domestic poverty prevalence extraction has been completed in this section.  
 
 ### Part I.C — The disagreement
 
