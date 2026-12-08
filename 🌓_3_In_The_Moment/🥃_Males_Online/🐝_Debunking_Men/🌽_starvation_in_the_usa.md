@@ -2720,69 +2720,283 @@ The determination is that America possesses substantial existing infrastructure 
 
 **IV.B.1 — Healthcare expenditure studies**
 
-[Insert body text — Healthcare expenditure studies.]
+The American economy already pays for nutritional insecurity. The question is not whether expenditure exists, but where it occurs, who bears it and whether a different allocation could prevent illness. A household unable to afford adequate food may subsequently require treatment financed by an insurer, a public programme or the household itself. The original shortfall and the eventual medical bill belong to different accounts, but may be connected clinically.
+
+Berkowitz and colleagues (2019) estimated the healthcare expenditure associated with food insecurity in 2016 using adjusted statistical models and nationally estimated population counts [IV.B-01]. Their estimates were:
+
+| Population | Additional annual expenditure per person | 95% confidence interval |
+|---|---:|---:|
+| Adults | $1,834 | $1,073–$2,595 |
+| Children | $80 | −$171–$329 |
+| National combined estimate | $52.9 billion | $31.8–$74.3 billion |
+
+The childhood estimate was not statistically significant. The adult-only national estimate was $51.8 billion. The arithmetic underlying the combined central estimate is approximately:
+
+`28.266 million × $1,834 + 12.938 million × $80 = $52.876 billion`.
+
+These are historical model-based associations, not a current federal expenditure total. Adjustment for measured socioeconomic characteristics does not eliminate residual confounding, reverse causation or differences in access to treatment. Illness may itself reduce income and increase food insecurity. Low expenditure may sometimes reflect unmet healthcare need rather than good health.
+
+A separate analysis of 2011–2013 data estimated an adjusted expenditure difference of approximately $1,863 per person [IV.B-02]. Its national extrapolation of $77.5 billion depended upon a causal interpretation. The two estimates must not be added: they concern overlapping mechanisms and different study periods and methods.
+
+The appropriate policy question is what proportion of expenditure a specified intervention can actually avert, over what period, at what cost. A $10 billion annual intervention would require avoidance of approximately 18.9% of the historical $52.9 billion associated expenditure to break even on healthcare expenditure alone, assuming comparable prices, populations and periods. This is a scale illustration, not an estimate of achievable savings. The relevant denominator in a real evaluation is the expenditure of the population actually reached, not the entire national association.
 
 **IV.B.2 — Medically tailored meals simulation**
 
-[Insert body text — Medically tailored meals simulation.]
+Edna may have sufficient purchasing power and still be unable to prepare a clinically appropriate meal. For patients with complex disease and functional limitations, nutrition provision can be a healthcare intervention rather than simply a retail transaction.
+
+Hager et al. (2022) modelled insurance coverage of medically tailored meals (MTMs) for approximately 6.31 million noninstitutionalised American adults with nutrition-sensitive disease and limitations in instrumental activities of daily living [IV.B-03]. The intervention assumed ten meals weekly for eight months annually. Its one-year estimates were:
+
+| Model outcome | Central estimate | 95% uncertainty interval |
+|---|---:|---:|
+| Hospitalisations averted | 1.594 million | 1.297–1.912 million |
+| Healthcare expenditure avoided | $38.7bn | $24.9–$53.9bn |
+| Intervention expenditure | $24.8bn | $23.1–$26.8bn |
+| Net healthcare savings | $13.6bn | $0.2–$28.5bn |
+
+The published net estimate should be retained rather than silently replaced with the $13.9bn difference between displayed gross central estimates. Reconciliation requires the original simulation aggregation and rounding conventions. The uncertainty interval for net savings cannot be reconstructed by subtracting independent interval endpoints.
+
+The pooled input estimates from five earlier studies were a 19.7% reduction in healthcare expenditure and a 47% reduction in hospitalisations; these are associations used to parameterise the simulation, not guaranteed treatment effects. Selection, differences in usual care, adherence and transferability to national delivery remain important limitations. The model includes patients who are not food insecure; it is not a model of feeding all food-insecure Americans.
+
+A simple independent sensitivity test holds the published $24.8bn intervention cost fixed and varies the fraction of the $38.7bn gross saving realised. Break-even occurs at 64.1%. At 50% realisation the illustrative net cost is $5.45bn; at 75% the illustrative net saving is $4.225bn. This is not a reproduction of the authors' probabilistic model.
+
+Implementation should test referral accuracy, dietetic assessment, food safety, delivery reliability, patient choice, adherence and outcomes by payer. A hospitalisation avoided is not automatically a cash saving equal to its billed price: fixed costs may remain, while released beds and staff time have productive value. A controlled evaluation should measure both resource use and actual payer expenditure.
 
 **IV.B.3 — Childhood SNAP longitudinal research**
 
-[Insert body text — Childhood SNAP longitudinal research.]
+The economic consequences of feeding a child need not become visible within the financial year in which the food was purchased. Childhood is a period in which health and developmental opportunities accumulate.
+
+Hoynes, Schanzenbach and Almond (2016) exploited the staggered introduction of the American Food Stamp Program across counties between 1961 and 1975, linking early exposure to later outcomes using the Panel Study of Income Dynamics [IV.B-04]. They found improved adult metabolic health and greater economic self-sufficiency among women exposed in childhood. This quasi-experimental design provides stronger grounds for causal inference than a simple comparison of recipients and nonrecipients, conditional on its identification assumptions.
+
+Bailey, Hoynes, Rossin-Slater and Walker (2024) extended the investigation using linked census, survey and Social Security records for 17.5 million Americans [IV.B-05]. Their treatment-on-the-treated estimates for access before age five included improvements of 0.06 standard deviations in human capital, 0.03 in economic self-sufficiency and 0.08 in neighbourhood quality, alongside 1.2 additional years of life expectancy and a 0.5 percentage-point reduction in incarceration probability.
+
+These are estimates for historical programme exposure, not promises to every contemporary recipient. County rollout timing, migration, concurrent policies, participation assumptions and cohort composition require examination. Standardised outcome indices are not percentage increases in earnings. The published sample and longevity metric must not be confused with earlier working-paper versions.
+
+The studies support evaluating early nutrition assistance over decades. They do not establish that every marginal dollar of present-day SNAP has the same return. Modern benefit design, food prices, baseline coverage and alternative interventions differ. The full replication packages and robustness tests remain to be inspected in Appendix P.
 
 **IV.B.4 — SNAP multiplier assumptions**
 
-[Insert body text — SNAP multiplier assumptions.]
+Food assistance also operates through the ordinary economy. Households purchase goods, retailers replenish inventories and suppliers employ people. Some assistance releases household money previously reserved for food, allowing expenditure on other necessities.
+
+Canning and Stacy's USDA Economic Research Service report ERR-265 (2019) estimated that an additional $1bn of SNAP benefits in a slowing economy would generate $1.54bn in GDP, support approximately 13,560 jobs and increase farm income by $32m [IV.B-06]. The social accounting matrix model assumed that $700m of household funds previously intended for food would shift to other purchases, leaving a $300m net increase in food spending.
+
+The multiplier is a short-run estimate under particular demand and capacity conditions. It is neither a tax-revenue multiplier nor a benefit-cost ratio. Near full employment, supply constraints, inflation, monetary policy and displacement of other expenditure can reduce real output effects. A wealth-financed expansion also requires modelling the spending and investment responses of those financing it; the original downturn estimate cannot simply be transferred to that scenario.
+
+For an illustrative $10bn increment, multipliers of 0.5, 1.0 and 1.54 imply $5bn, $10bn and $15.4bn of additional GDP respectively, before any separately modelled financing effects. These are sensitivity cases, not forecasts. Jobs supported are not necessarily permanent additional jobs, and farm income is part of the economic effect rather than an additional benefit to add to GDP.
 
 **IV.B.5 — Labour participation and functional capacity**
 
-[Insert body text — Labour participation and functional capacity.]
+A person who is hungry, anaemic, fatigued or managing unstable chronic disease may struggle to attend work, sustain concentration or perform physical tasks. Adequate nutrition can remove one constraint on participation; it cannot guarantee employment or eliminate disability. Accessible transport, reasonable adjustments, treatment, caring responsibilities and labour demand also matter.
+
+For a defined group already employed, a simplified output model is `Q = N × H × a × p`, where N is workers, H scheduled hours, a attendance fraction and p output per attended hour. For 1,000 workers scheduled for 1,600 annual hours, attendance of 90% and output of $30 per attended hour imply $43.2m of annual output. Raising attendance to 93% with other inputs fixed implies $44.64m, a $1.44m difference. These are invented assumptions, not a measured nutrition effect. The output measure must represent value added rather than gross turnover if used in a national account.
+
+Separate evaluation is needed for employment entry, retention, hours, productivity while present and unpaid activity. Selection effects are substantial: people with better health may be more likely to work and have sufficient income to eat. Prospective studies should compare credible controls, measure baseline functional status and distinguish nutritional improvement from concurrent treatment or income changes.
+
+The value of adequate nutrition for someone who cannot undertake paid employment is not zero. Independence, reduced pain, participation in family life and the ability to pursue one's own interests are legitimate outcomes. No nutrition entitlement should be conditional upon a predicted productivity gain.
 
 **IV.B.6 — Maternal and childhood human capital**
 
-[Insert body text — Maternal and childhood human capital.]
+The first thousand days, from conception to approximately the second birthday, are a particularly important developmental period. Maternal nutritional status, infant feeding, infection, healthcare access and the household environment interact. Prevention must include appropriate maternal care, access to food, breastfeeding support where desired and feasible, safe alternatives when needed, and timely treatment of deficiencies. It must not become a mechanism for blaming mothers for structural deprivation.
+
+The World Bank's Investment Framework for Nutrition 2024 estimates that scaling selected global interventions towards 90% coverage would require roughly $13bn additional annual investment during 2025–2034 [IV.B-07]. Its scenario projects 6.2m fewer under-five deaths, 980,000 fewer stillbirths, 27m fewer cases of stunting and 144m fewer cases of maternal anaemia. The Bank reports $2.4tn in economic benefits and a return of $23 per dollar invested in addressing undernutrition. These are global modelled outcomes, not American fiscal savings. The reported ratio should not be reconstructed by dividing headline totals with potentially different valuation conventions; full methodological reconciliation remains outstanding.
+
+For American policy, the relevant mechanisms include birth outcomes, developmental opportunities, school participation and later health. WIC, school nutrition and clinical services may address different stages of this pathway. The historical Food Stamp studies provide complementary domestic evidence, but neither they nor the global framework supply a ready-made return coefficient for a contemporary American programme.
+
+An illustrative lifetime earnings calculation for a cohort of 1,000 children assumes an incremental $500 annual real earnings gain for 30 years beginning in year 20. At a 3% real discount rate the present value is approximately $5.58m. The assumed earnings effect is not an empirical estimate. Education, health and earnings outcomes may overlap, and earnings are only one component of wellbeing. Children are not investments whose entitlement depends on future taxable income.
 
 **IV.B.7 — Cost-benefit sensitivity modelling**
 
-[Insert body text — Cost-benefit sensitivity modelling.]
+A transparent appraisal should state the intervention, eligible population, comparator, uptake, effective coverage, time horizon, price year, perspective and uncertainty before presenting a return. For annual real resource benefits B, annual resource costs C, initial investment I and discount rate r:
+
+`NPV = −I + Σ[t=1…T] (B_t − C_t)/(1+r)^t`.
+
+Consider a hypothetical programme with $100m initial investment and $20m annual resource cost for five years. Assume annual healthcare resource savings of $35m and additional non-overlapping productive value of $10m in the central case. At 3%, the five-year annuity factor is 4.5797.
+
+| Scenario | Annual healthcare savings | Annual other productive value | Annual net benefit | Five-year NPV |
+|---|---:|---:|---:|---:|
+| Conservative | $15m | $0m | −$5m | −$122.9m |
+| Central | $35m | $10m | $25m | $14.5m |
+| Favourable | $45m | $15m | $40m | $83.2m |
+
+All inputs are hypothetical. The break-even annual gross resource benefit is $20m + $100m/4.5797 = approximately $41.84m. The central case is not a federal budget forecast: productive value is not necessarily received by government. A separate fiscal model must allocate actual cash flows to the responsible payer.
+
+Sensitivity testing should vary take-up, effectiveness, food and labour prices, implementation delays, financing costs and discount rates. Correlated uncertainties require joint analysis; a favourable assumption for every variable is not a confidence interval. A pilot should establish measurable outcomes and predefined review criteria, including adverse outcomes and unequal access. Cost-effectiveness may remain favourable even where net financial savings are negative; health gains should be reported separately or valued using an explicitly justified framework.
 
 **IV.B.8 — Double-counting and fiscal displacement**
 
-[Insert body text — Double-counting and fiscal displacement.]
+The preceding evidence cannot be assembled into a single sum by adding every published estimate. The $52.9bn healthcare association, $13.6bn MTM net saving, SNAP multiplier and lifetime human-capital estimates refer to different populations, periods and accounting concepts. Some pathways overlap substantially.
+
+| Account | Include | Avoid |
+|---|---|---|
+| Federal budget | Federal programme outlays, incremental tax receipts, federal healthcare payments avoided | Treating GDP as Treasury revenue |
+| State and local budgets | Their own expenditure and receipts, net of intergovernmental transfers | Counting the same grant at both levels |
+| Healthcare payers | Actual payments and resource utilisation by payer | Adding gross avoided costs to already net savings |
+| Household | Food access, out-of-pocket costs, time and disposable income | Treating transfers as newly created national resources |
+| Social resource account | Incremental real resource use, productive output and separately valued health benefits | Adding wages to value added or overlapping health valuations |
+
+For example, a $100m federal transfer to states that spend $100m on meals is $100m consolidated public expenditure, not $200m. If the programme averts $30m of federal healthcare payments and $20m of state payments, the consolidated public net cost is $50m, assuming no other changes. If private insurers save another $10m, that is a separate payer benefit, not federal revenue. Whether these payments correspond to real resource savings requires additional evidence.
+
+A transfer can improve distribution and welfare without itself constituting a social resource cost equal to its face value; the food, labour and logistics used have opportunity costs. Financing may change behaviour and resource allocation. Similarly, a reduction in hospital demand may release capacity without immediately reducing the hospital's payroll. Fiscal displacement must be measured rather than presumed.
+
+The proposed national nutrition settlement should therefore publish a gross funding requirement, a conservative fiscal scenario without assumed future offsets, a separately evidenced healthcare scenario and a broader social appraisal. The financing proposal in later chapters must remain viable without relying upon speculative savings to pay current bills.
+
+**Evidence register — Part IV.B**
+
+| ID | Source and provenance | Status / remaining work |
+|---|---|---|
+| IV.B-01 | Berkowitz et al. (2019), [State-Level and County-Level Estimates of Health Care Costs Associated with Food Insecurity](https://www.cdc.gov/pcd/issues/2019/18_0549.htm) | Results excerpt inspected; causal and price-year reconciliation outstanding. |
+| IV.B-02 | Berkowitz et al., [Food Insecurity and Health Care Expenditures in the United States, 2011–2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC5980147/) | Results excerpt inspected; overlap and methodology audit outstanding. |
+| IV.B-03 | Hager et al. (2022), [MTM national simulation](https://doi.org/10.1001/jamanetworkopen.2022.36898) | Published results and table excerpt inspected; supplement, correction and independent reproduction outstanding. |
+| IV.B-04 | Hoynes, Schanzenbach and Almond (2016), [Long-Run Impacts of Childhood Access to the Safety Net](https://doi.org/10.1257/aer.20130375) | Published abstract inspected; full identification and replication audit outstanding. |
+| IV.B-05 | Bailey et al. (2024), [Is the Social Safety Net a Long-Term Investment?](https://pmc.ncbi.nlm.nih.gov/articles/PMC11395512/) | Published abstract inspected; full model and working-paper reconciliation outstanding. |
+| IV.B-06 | Canning and Stacy (2019), [USDA ERS ERR-265](https://www.ers.usda.gov/publications/93528) | Report summary and conclusions inspected; financing-specific contemporary multiplier outstanding. |
+| IV.B-07 | World Bank, [Investment Framework for Nutrition 2024](https://www.worldbank.org/en/topic/nutrition/publication/investment-framework-nutrition) | Official summary inspected; detailed valuation conventions outstanding. |
+| IV.B-08 | Labour and functional capacity evaluation | Proposed research; no empirical effect size asserted. |
+| IV.B-09 | Sensitivity and consolidated accounting examples | Authorial analytical illustrations; not observed outcomes. |
+
+The evidence supports serious investment appraisal of nutritional prevention, not a blanket assertion that every intervention pays for itself. The next section considers productive capacity already present in communities and how policy might enable it without imposing additional barriers.  
 
 ### Part IV.C — The productive community
 
 **IV.C.1 — Urban agriculture and accessible gardens**
 
-[Insert body text — Urban agriculture and accessible gardens.]
+Suppose Margaret and Edna live in a neighbourhood with a vacant plot, a community hall and residents who would quite like to grow vegetables. Some have horticultural experience; others have never grown anything. Some can dig, some can organise purchases, some can teach children, and some would simply like somewhere pleasant to sit. The productive opportunity is not confined to the people capable of digging.
+
+Urban agriculture includes allotments, community gardens, commercial market gardens, rooftop cultivation and controlled-environment production. These are different enterprises with different capital, energy and labour requirements. A neighbourhood garden need not become a commercial farm to justify its existence, nor should a commercial farm be expected to operate on the economics of a volunteer garden.
+
+A practical municipal programme could provide secure plots, water, accessible paths, raised beds at different heights, seating, shade, toilets, tool storage, composting facilities and access to horticultural advice. Greenhouses and season extension should be assessed against local climate and operating costs. Children can learn where food comes from; older residents can pass on knowledge; migrant communities can cultivate culturally familiar produce where growing conditions permit. Disabled residents should be able to participate in decisions and production without being required to demonstrate physical productivity as a condition of belonging.
+
+For a hypothetical 1,000 square metre site, suppose 600 square metres are cultivated, annual harvested yield is 3 kg per cultivated square metre and 80% reaches intended users in usable condition. Delivered output is 1,440 kg annually. At a comparable replacement price of $3/kg, gross food value is $4,320. Neither the yield nor the price is an empirical national estimate. The remaining land accommodates paths, storage and shared facilities; it is not necessarily wasted space.
+
+A narrow appraisal might conclude that the project is uneconomic if annual costs exceed $4,320. A broader appraisal would examine education, exercise, social participation, skills, neighbourhood amenity and resilience, alongside real resource costs. These additional benefits must be measured rather than invented to rescue an unfavourable business case. Part IV.F examines the preventative mechanisms introduced through Margaret and Edna.
+
+Community cultivation complements rather than replaces American farms, household purchasing power and specialist nutrition. A person unable to garden must still be able to eat. The point is to enlarge the available productive capacity, not to make subsistence labour compulsory.
 
 **IV.C.2 — Public orchards and yield modelling**
 
-[Insert body text — Public orchards and yield modelling.]
+A fruit tree on public land is an interesting form of productive capital. It can provide shade, amenity and edible output over multiple years. Unlike a one-off food distribution, planting establishes an asset that may continue producing after the initial expenditure. Unlike a financial asset, it requires suitable soil, water, maintenance and somebody to collect the fruit.
+
+Municipal orchards, edible landscaping and community-managed food forests can be considered alongside conventional parks. Seattle's Beacon Food Forest and the Philadelphia Orchard Project are candidate case studies for the later comparative register; their current outputs and finances have not been verified in this pass. Public access must be designed deliberately: fruit on a tree inaccessible to a wheelchair user is not equivalent to fruit delivered to that person.
+
+Define annual usable yield as:
+
+`Q = N × s × y × h`
+
+where N is trees planted, s is the proportion surviving and productive, y is annual harvested kilograms per productive tree before distribution losses, and h is the proportion reaching intended users in usable condition. All four parameters vary by species, age, climate, disease, maintenance and harvest arrangements.
+
+| Illustrative mature-year scenario | Trees planted | Productive fraction | kg/tree | Usable fraction | Usable tonnes | Gross replacement value at $3/kg |
+|---|---:|---:|---:|---:|---:|---:|
+| Conservative | 1,000 | 0.70 | 15 | 0.60 | 6.30 | $18,900 |
+| Central | 1,000 | 0.90 | 25 | 0.70 | 15.75 | $47,250 |
+| Favourable | 1,000 | 0.95 | 40 | 0.85 | 32.30 | $96,900 |
+
+The earlier simple illustration of 1,000 productive trees yielding 25 kg each with 70% usable output gives 17.5 tonnes and $52,500. The central scenario here explicitly allows for nonproductive trees. Neither is a forecast. Newly planted orchards cannot be credited with mature yields immediately.
+
+For an investment appraisal, discount annual usable food value and other independently measured benefits, subtract establishment and maintenance costs, and include replacement planting, irrigation, harvest labour, storage and land opportunity cost. Retail replacement value is not necessarily revenue, and fruit consumed in addition to existing purchases is not necessarily household cash saved. Avoid adding both values for the same fruit.
+
+Species selection should consider local ecology, allergens, invasive potential, water demand, pollination, climate resilience and maintenance. Nuts may contribute protein and fats but introduce allergy and processing considerations. Orchards cannot supply a complete diet. A diversified planting and distribution strategy is preferable to counting trees as though each were an identical machine.
 
 **IV.C.3 — Cooperative economics and ownership models**
 
-[Insert body text — Cooperative economics and ownership models.]
+If one is concerned about dependency, one should be interested in mutual aid. An independent farmer may nevertheless depend upon access to a grain elevator, a processing plant, machinery, credit, transport and a purchaser. Pooling these functions can increase the farmer's bargaining power without requiring the farmer to surrender the farm.
+
+Cooperation is not an exotic import into American economic life. USDA Rural Development's January 2026 bulletin on fiscal year 2024 agricultural cooperatives provides a useful scale check (IV.C-01 and 02).
+
+| Indicator | FY2024 |
+|---|---:|
+| Agricultural cooperatives | 1,620 |
+| Gross business volume | $275.8bn |
+| Net business volume excluding inter-cooperative transactions | $248.0bn |
+| Assets | $125.6bn |
+| Member equity | $60.0bn |
+| Net income before tax | $11.0bn |
+| Memberships | 1,735,929 |
+| Employees, full-time and part-time/seasonal | 189,764 |
+| Locations including branches | 9,260 |
+
+Memberships are not necessarily unique individuals. Business volume is not GDP, profit or the value of government support. The number of cooperatives fell from 2,047 in 2015 to 1,620 in 2024 (20.9% calculated from the endpoints; USDA reports 20.8%). USDA identifies mergers as the principal explanation for the continuing decline in numbers, not simply business failure. Consolidation may improve scale economies but also warrants examination of member control, local service access and market concentration.
+
+Different ownership structures address different problems. A producer cooperative pools marketing, processing or inputs; a consumer cooperative gives purchasers ownership and governance rights; a worker cooperative gives workers ownership and control under its rules; a multi-stakeholder cooperative may represent several constituencies. A municipal grocery store is publicly owned, not automatically a cooperative. A community land trust can hold land for long-term community purposes while another organisation operates the food enterprise. A privately owned shop can also deliver important local benefits. The relevant question is which arrangement solves the identified problem with adequate accountability.
+
+Suppose 100 farms each require access to equipment costing $20,000. Individual acquisition costs $2m. If scheduling and geography allow a cooperative to meet the same demand with 20 machines, acquisition costs $400,000. The gross capital difference is $1.6m before coordination, transport, maintenance, insurance, peak-season conflicts and financing. If demand is simultaneous, the assumed sharing ratio may be infeasible. The example illustrates the mechanism, not an estimate of actual agricultural savings.
+
+Governance matters: transparent accounts, member voting, fair access, conflict resolution, reserves, exit rights and safeguards against capture. Patronage distributions should not be confused with wages or guaranteed investment returns. Cooperative enterprise is neither inherently efficient nor inherently inefficient. It is an established ownership technology through which people can organise productive activity.
 
 **IV.C.4 — Food rescue and circular economies**
 
-[Insert body text — Food rescue and circular economies.]
+Food rescue addresses the gap between food already produced and food actually consumed. Surplus may arise from forecasting errors, cosmetic specifications, seasonal gluts, cancelled orders or retail inventory management. Not every surplus is edible or economically recoverable. Preventing avoidable surplus at source remains preferable to producing unnecessary food simply to donate it.
+
+A circular food system should distinguish prevention, redistribution for human consumption, appropriate alternative uses and safe management of unavoidable residuals. The EPA Wasted Food Scale is a relevant framework for later source inspection (IV.C-05). Food banks, gleaning groups, retailers, farmers and community kitchens can cooperate through predictable collection windows, temperature-controlled transport, inventory matching and recipient choice.
+
+A hypothetical rescue network receives offers of 100 tonnes annually. If 80% is safe and suitable, 90% of that is collected and 85% of collected food reaches users in usable condition, effective redistribution is 61.2 tonnes. At $3/kg gross replacement value is $183,600. If incremental collection, sorting, storage and delivery cost $90,000, the cost is approximately $1.47 per usable kilogram. The difference of $93,600 is a narrow illustrative value-minus-cost comparison, not measured social surplus or fiscal saving. Donated food may have alternative uses; replacement purchases may not actually occur; environmental benefits require a separate counterfactual.
+
+The recipient must not become the waste disposal mechanism. Food that cannot safely be sold is not automatically suitable for donation. Nutritional quality, cultural suitability, allergens, packaging, preparation requirements and reliable supply matter. A food rescue network should be able to decline unsuitable donations without jeopardising funding.
+
+Food Not Bombs and other mutual-aid networks illustrate a decentralised approach to preparing and sharing food. Their political and legal context is considered later; this chapter does not assume that every local group follows identical practices. The economic contribution of such networks can include logistics, cooking skills and mobilisation of otherwise unused resources. It should be evaluated without treating peaceful political association as a defect or requiring volunteers to replace public obligations.
 
 **IV.C.5 — Food deserts and geographical exclusion**
 
-[Insert body text — Food deserts and geographical exclusion.]
+A supermarket may exist within a statistically acceptable distance while remaining inaccessible to a particular resident. A household may have a car but no money for fuel; a bus route may exist but not accommodate a person's mobility needs; a nearby shop may sell food but not the ingredients required for a medically appropriate diet.
+
+USDA ERS updated its Food Access Research Atlas overview on 15 October 2026 (IV.C-03 and 04). The Atlas now distinguishes the SNAP-authorized Retailer Access Map, introduced in July 2026, from the Large Retailer Access Map, whose underlying update dates to 2021. The former includes a broader range of authorised retail formats, with specified exclusions, and offers straight-line and driving-network distance measures. Thresholds include 0.5, 1, 10 and 20 miles. The two maps should not be treated as interchangeable time-series observations.
+
+Geographical indicators help identify areas for investigation but do not measure individual nutritional adequacy. The term food desert describes limited access; food apartheid is used by some advocates to emphasise structural and historical causes. The latter framing raises questions about segregation, disinvestment and land-use decisions that require local evidence rather than an automatic inference of intent from a map.
+
+A useful household access model is `C_effective = P + T + V × H + A`, where P is basket price, T is transport expenditure, H is travel and waiting time, V is an explicitly chosen valuation of time, and A is additional accessibility expenditure not already counted. A $60 basket requiring $12 transport and two hours valued illustratively at $10/hour has an effective cost of $92 before additional access costs. A nearby $70 basket requiring neither transport expenditure nor equivalent travel time may be preferable. Time valuation is not necessarily cash expenditure; publish both separately.
+
+Policy responses include accessible transport, mobile markets, delivery, small retailers, cooperative shops, municipal retail where justified and improved purchasing power. A new supermarket alone cannot solve poverty, and cash alone cannot create a reachable shop. Assess opening hours, actual route conditions, affordability, stock, disability access and the ability to shop without dependence on another person's goodwill.
 
 **IV.C.6 — Land tenure and displacement**
 
-[Insert body text — Land tenure and displacement.]
+A community may spend years turning neglected land into a productive garden, only to lose access when the land becomes desirable. The people who created the amenity may then be displaced by rising housing costs. This is a plausible mechanism requiring site-specific evidence, not an assertion that every garden causes gentrification.
+
+Land ownership, permission to cultivate and ownership of improvements are separate questions. A short revocable licence may be appropriate for temporary annual crops but poorly suited to an orchard, permanent accessible paths or a greenhouse. Longer leases, community land trusts, public ownership with accountable management, and cooperative ownership offer different balances of security, flexibility and capital requirements.
+
+Consider a hypothetical $60,000 site improvement with a ten-year useful life and no salvage value. Straight-line capital consumption is $6,000 annually. If access ends after three years, $42,000 of that accounting value remains unconsumed. Actual economic loss depends on relocation, salvage, compensation and alternative uses. The example demonstrates why tenure risk belongs in the investment appraisal before construction.
+
+A municipal land register should identify ownership, contamination history, utilities, planning restrictions, existing users, competing housing or ecological needs and potential tenure arrangements. Agreements should specify renewal, maintenance, liability, ownership of improvements, compensation or relocation on termination, and dispute resolution. Community participation should include renters and residents without property interests.
+
+There is no presumption that every vacant parcel should become a garden. Housing, biodiversity, flood management and other uses may have greater value. Equally, a garden's contribution should not be dismissed merely because it does not maximise immediate land-sale receipts. Evaluate opportunity costs and distributional effects openly. Protecting community assets should not become an excuse to exclude newcomers or obstruct necessary housing.
 
 **IV.C.7 — Food hygiene, soil, waste and recycling**
 
-[Insert body text — Food hygiene, soil, waste and recycling.]
+A serious community food policy must take safety seriously. The appropriate response to genuine hazards is proportionate mitigation, not either blanket prohibition or blanket exemption. A small community kitchen and a large industrial processor may require different controls, but the person eating the food deserves protection in both settings.
+
+Urban soil may contain lead or other contaminants associated with historical industrial activity, traffic or building materials. Site history, appropriate sampling and qualified interpretation should precede cultivation where risks exist. Raised beds with suitable clean growing media, barriers, dust control and safe water can be useful measures, but do not automatically resolve every exposure pathway. Local environmental and public health advice is necessary. EPA urban agriculture and brownfields guidance is a retrieval target (IV.C-06).
+
+Food handling requires appropriate handwashing, safe water, cleaning, separation of raw and ready-to-eat foods, allergen management, temperature control, traceability and procedures for illness or recalls. The FDA Food Code provides a model for retail food safety; applicable requirements depend on state and local adoption and the activity concerned. Do not assume that free distribution exempts a provider from all requirements. Federal donation liability protections and their conditions require separate legal inspection (IV.C-07 and 08).
+
+Composting can return organic matter to soil, but feedstock suitability, pests, odour, contamination and local rules matter. Packaging and recycling should be planned with actual collection infrastructure. A reusable container is not automatically environmentally preferable if transport, washing and losses outweigh its advantages. Assess the whole system rather than the label.
+
+Municipal support could include shared training, affordable testing, accessible inspection guidance, collection services and technical assistance. Enforcement should respond to evidenced hazards and offer practicable routes to compliance where appropriate. This is not a claim that any particular authority has acted unlawfully. It is a design principle: remove unnecessary barriers while retaining necessary protections.
 
 **IV.C.8 — Community kitchens and shared equipment**
 
-[Insert body text — Community kitchens and shared equipment.]
+The nutritional value of a bag of vegetables depends partly on whether somebody can prepare it. A household may lack a functioning cooker, refrigeration, accessible work surfaces, time or physical capacity. Shared kitchens can convert ingredients into usable meals while pooling equipment and specialist skills.
+
+A community hall, school kitchen outside teaching hours, cooperative kitchen or purpose-built facility may provide suitable infrastructure, subject to permission, safeguarding, insurance and applicable food safety requirements. Facilities should accommodate accessible workstations, safe storage, culturally appropriate preparation, dietary requirements and paid coordination where needed. Shared use must not compromise the primary function of a school or other host institution.
+
+Consider a hypothetical kitchen with $30,000 annual fixed costs and $2 variable cost per meal. At 10,000 meals annually, average cost is $5; at 30,000 meals, it is $3. At a maximum practical capacity of 40,000 meals, average cost is $2.75. These calculations assume unchanged fixed costs and variable cost, sufficient staffing and demand, and no additional capital step. They are not observed prices. If $30,000 excludes donated premises or unpaid labour, a full resource appraisal must value those inputs separately.
+
+Shared equipment can also support preservation, catering training, small food enterprises and emergency response. Scheduling, cleaning, maintenance, booking accessibility and responsibility for damage must be clear. Commercial users and community meal providers may need different fee arrangements. Subsidised access should be transparent and should not inadvertently exclude people unable to pay or use digital booking systems.
+
+The skills developed here are transferable: purchasing, inventory management, logistics, catering, quality assurance, budgeting, governance and training. These are skills the wider economy values. Their development should be evaluated through actual participation and outcomes, not presumed from attendance alone. Volunteers retain the right to decline work; paid staff should receive appropriate conditions. Community meals should remain available without compulsory labour or ideological affiliation.
+
+The capacity of a population to organise peacefully is a productive national asset. A policy concerned with independence should ask whether it is unnecessarily obstructing that capacity before attempting to create it through another programme. The next section examines the cultural institutions through which communities have long shared food, knowledge and responsibility.
+
+**Evidence register — Part IV.C**
+
+| ID | Source and provenance | Status / remaining work |
+|---|---|---|
+| IV.C-01 | USDA Rural Development, [FY2024 agricultural cooperative survey bulletin](https://content.govdelivery.com/accounts/USDARD/bulletins/4033d4c), January 2026 | Official summary inspected; financial definitions retained. |
+| IV.C-02 | USDA, [FY2024 cooperative statistics report](https://www.rd.usda.gov/media/file/download/usda-rd-rbcs-agco-opstats-summary-01152026.pdf), tables 1–3 | Relevant excerpts inspected; table 3 difference column contains apparent inconsistencies; endpoint counts used. |
+| IV.C-03 | USDA ERS, [Food Access Research Atlas](https://www.ers.usda.gov/data-products/food-access-research-atlas), October 2026 overview | Inspected; map versions distinguished. |
+| IV.C-04 | USDA ERS, [Atlas documentation](https://www.ers.usda.gov/data-products/food-access-research-atlas/documentation) | Distance-method excerpts inspected; local data extraction outstanding. |
+| IV.C-05 | EPA, Wasted Food Scale | Retrieval target; no quantitative claim attributed. |
+| IV.C-06 | EPA urban agriculture/brownfields guidance and local soil standards | Retrieval target; site-specific assessment required. |
+| IV.C-07 | FDA Food Code and state/local adoption | Retrieval target; no jurisdiction-specific legal determination. |
+| IV.C-08 | Federal food donation liability protections and local requirements | Legal retrieval target. |
+| IV.C-09 | Beacon Food Forest, Philadelphia Orchard Project, Food Not Bombs | Candidate case studies; current outcomes, finances and governance outstanding. |
+| IV.C-10 | Garden, orchard, machinery, rescue, access, tenure and kitchen models | Authorial hypothetical illustrations; empirical calibration outstanding. |  
 
 ### Part IV.D — Cultural infrastructure of mutual aid
 
