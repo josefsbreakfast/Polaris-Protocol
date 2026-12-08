@@ -1,5 +1,5 @@
 # 🙄 What If AI Solves the Curtis Yarvin Problem?
-**First created:** 2026-10-11 | **Last updated:** 2026-10-23  
+**First created:** 2026-10-11 | **Last updated:** 2026-12-08  
 *Quantum gravity, the Dark Enlightenment, the difference between intelligence and intellectual peacocking, and the apparently radical suggestion that men explain themselves.*
 
 ---
@@ -654,7 +654,8 @@ The analytical questions remain legitimate even where an individual empirical cl
 *Follow the evidence:*  
 
 - [📹: The Reel State: “Politicians get asked about Hasan Piker a lot, can we start asking the rightn about Curtis Yarvin? This is the man whose ideas sit behind JD Vance, Trump, and many others, and this can't be ignored.”](https://vm.tiktok.com/ZN8BSfVfh/)
-- [🎶: *Good Boy*, Paris Paloma, via YouTube.](https://youtu.be/5NfyIpE4zaw?is=uLKHWOHbZTYdX9kI)  
+- [🎶: *Good Boy*, Paris Paloma, via YouTube.](https://youtu.be/5NfyIpE4zaw?is=uLKHWOHbZTYdX9kI)
+- [📹: Colten Barnaby: “And if you think being imprisoned in GTA VI doesn't sound so bad that's not an accident.”](https://vm.tiktok.com/ZGd4u5oty/) – *”Wards of the realm” sounds like a safeword. What if it doesn’t stop them from going spare, Yarvis? What if the USA just releases the bits of the DOJ filings where y’all discuss this in Jeffer’s DMs like a bunch of weirdos who fundamentally cannot lead and therefore really do not understand ethical structures of power? “Ethical alternative to genocide”; what horseshit, Curtis. (No, the rest of you are not excused from the bollocking.)*  
 
 ## ✨ Stardust
 
@@ -680,4 +681,4 @@ curtis yarvin, dark enlightenment, quantum gravity, artificial intelligence, mar
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-10-23_
+_Last updated: 2026-12-08_
