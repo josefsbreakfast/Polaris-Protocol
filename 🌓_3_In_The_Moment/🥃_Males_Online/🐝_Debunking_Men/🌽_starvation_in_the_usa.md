@@ -1971,27 +1971,140 @@ Outstanding: complete inspection annexes and commodity reconciliation; original 
 
 **III.D.1 — Nutritional treatment interruptions**
 
-[Insert body text — Nutritional treatment interruptions.]
+The patient does not experience a funding freeze as an accounting event. The patient experiences it as a clinic that is no longer open, a missed assessment, an unavailable treatment or a journey that has become unaffordable. The clinical significance depends upon the patient's condition, the duration of interruption and the availability of a suitable alternative.
+
+The treatment of severe acute malnutrition (SAM) requires more than the distribution of calories. Screening, assessment for complications, appropriate therapeutic feeding, treatment of associated disease and follow-up form a continuum. Uncomplicated severe wasting can often be managed in outpatient services; children with serious complications may require inpatient stabilisation. Infants under six months require age-specific assessment and feeding support. Ready-to-use therapeutic food (RUTF) is not an interchangeable substitute for every component of this pathway.
+
+In Afghanistan, UNICEF's end-of-year 2025 situation report records 305 nutrition facility closures in 25 provinces and loss of access affecting more than 88,000 children and women. It also records 609,325 children treated for SAM during the year, including 55,134 receiving inpatient care for complications [IIID01]. These are simultaneous findings: substantial treatment continued while access contracted. Neither should erase the other.
+
+The February 2026 Secretary-General's report independently reports the same closure and access figures, although the underlying reporting systems may overlap [IIID02]. The counts should not be added. Nor should they be represented as unique patients who died, or as losses attributable exclusively to American funding decisions.
+
+A useful treatment-interruption register would record each facility, funding instrument, stop-work date, last treatment date, stock position, staff availability, alternative referral destination, reopening date and patient follow-up. A funding interruption without a service interruption is different from a service interruption without an alternative. A patient transferred successfully is different from a patient lost to follow-up.
+
+The question is not merely whether the award was subsequently reinstated. It is whether treatment remained clinically continuous.
 
 **III.D.2 — Observed morbidity and mortality**
 
-[Insert body text — Observed morbidity and mortality.]
+In June 2026, Médecins Sans Frontières (MSF) reported that admissions of children with severe malnutrition to its supported inpatient service in southern Afghanistan during January–April were more than 30% above the corresponding three-year average. At Boost Provincial Hospital in Helmand, more than 1,500 children with complicated SAM were admitted over those four months, more than twice the comparable 2022 count. Kandahar recorded more than 570 admissions [IIID03]. MSF identified drought, border closures and diminished early-treatment capacity as relevant conditions.
+
+A subsequent MSF report in November 2026 records 8,487 admissions across supported inpatient centres in Herat, Helmand and Kandahar during January–August, 28.24% above the equivalent 2025 period. Admissions of infants under six months rose 31.5%. The report identifies its underlying hospital data as unpublished [IIID04]. These are provider-reported clinical observations, not independently audited patient-level records. The two MSF reporting periods and facilities overlap; their totals cannot be summed.
+
+In Somalia, UNICEF reported 205 health and nutrition facility closures in August 2026. It also reported a 97.6% cure rate in its supported SAM treatment programme in 2025 [IIID05]. A subsequent situation report described approximately 380 health facilities closed or operating at reduced capacity by July 2026, using a broader service definition. It noted a 12% decline in reported SAM admissions relative to the second quarter alongside deteriorating access [IIID06]. These figures are not contradictory merely because they differ: their facility definitions and reporting periods must first be reconciled.
+
+An increase in admissions can reflect worsening disease, improved case detection, referral concentration after other facilities close, or some combination. A decrease can reflect improved nutrition or the disappearance of accessible treatment. Hospital statistics are not population incidence estimates without an appropriate denominator.
+
+Mortality requires particular care. Deaths may occur at home, during displacement or after loss to follow-up. A child dying with infection and severe wasting may have multiple contributing causes. The absence of a recorded death in a closed clinic cannot establish survival. Equally, missing follow-up cannot be coded as death.
+
+An earlier research lead is the Refugees International August 2026 report on maternal, neonatal and child deaths in Afghanistan following US assistance withdrawal [IIID07]. Its reported 161 high-confidence preventable deaths require renewed examination of interview methods, case definitions, overlap and attribution. This draft does not treat that number as a verified nutritional death toll. No independently reconciled patient-level mortality series has been established in this pass.
+
+For observed mortality, the minimum useful dataset includes age, location, date, clinical diagnosis, underlying and contributing causes, treatment exposure, referral history and ascertainment method. Identifying information should remain protected. Independent review can use appropriately de-identified records rather than public disclosure of vulnerable patients' identities.
 
 **III.D.3 — Projected excess mortality**
 
-[Insert body text — Projected excess mortality.]
+A mortality forecast is an attempt to estimate what may happen under specified conditions, not an enumeration of bodies. Its usefulness depends upon the credibility of its counterfactual, funding assumptions, causal estimates and uncertainty analysis.
+
+Cavalcanti and colleagues' 2025 Lancet study combines retrospective evaluation of USAID interventions with forecasting to 2030. Under the steep-defunding scenario, the published abstract reports approximately 14.05 million additional deaths across all ages (uncertainty interval 8.48–19.66 million), including 4.54 million children under five (3.12–5.91 million) [IIID08]. The child estimate is a subset of the all-age estimate. These are all-cause projections across the studied countries, not starvation-specific deaths, not deaths already observed and not a personal death toll attributable to Musk.
+
+The general counterfactual expression is:
+
+$$
+D_{excess}=\sum_{g,t} N_{g,t}(m^{cut}_{g,t}-m^{ref}_{g,t})
+$$
+
+Here N is population exposure (or person-time when rates are used), m is the mortality probability or compatible rate, g denotes population strata and t denotes non-overlapping periods. This is an explanatory accounting identity, not a reproduction of the Lancet model. The reference scenario must specify what funding and services would otherwise have existed. Population changes and competing risks require consistent treatment.
+
+A separate illustrative calculation considers 10,000 children who would otherwise receive treatment, with a hypothetical mortality risk of 5% under treatment and 15% without it. If 40% lose treatment and no effective replacement is available, the estimated incremental deaths are 10,000 × 0.40 × (0.15 − 0.05) = 400. If half of the lost treatment is effectively replaced in time, the corresponding estimate becomes 200. These probabilities are invented for demonstration; they are not clinical estimates of SAM mortality or a forecast for any country.
+
+Earlier research identified additional modelling leads: a Nature report on therapeutic nutrition funding losses [IIID09] and a 2026 Lancet Global Health analysis of broader official development assistance reductions [IIID10]. Neither has been re-inspected in this pass. They should be independently reproduced before their numerical estimates are integrated. Their populations, funding scenarios and endpoints may overlap with the USAID model; summation would be inappropriate.
+
+Actual funding trajectories matter. Reinstatement, alternative donors, domestic provision, altered procurement, disease outbreaks and displacement may change the realised trajectory. A forecast made in June 2025 cannot simply be converted into an observed December 2026 death count by multiplying it by the fraction of elapsed time.
 
 **III.D.4 — Observed versus modelled outcomes**
 
-[Insert body text — Observed versus modelled outcomes.]
+The following evidence classes should remain distinct throughout the manuscript and its appendices.
+
+| Evidence class | What it establishes | What it does not establish alone |
+|---|---|---|
+| Administrative record | Award or facility status at a specified date | Patient outcome |
+| Service record | Treatment delivered, interrupted or missed | Unique deaths attributable to a policy |
+| Clinical observation | Recorded illness or deterioration among assessed patients | Population-wide incidence |
+| Mortality report | Death reported under a specified ascertainment method | Independent causal attribution |
+| Counterfactual estimate | Estimated difference relative to a defined alternative | Directly observed individual deaths |
+| Prospective forecast | Conditional future burden | Realised historical mortality |
+
+The appropriate causal question is what would have happened to comparable patients and communities under a feasible alternative administrative arrangement. This need not assume that all pre-existing programmes were perfect. A managed transition with continuity of essential services is a legitimate comparator to abrupt withdrawal; so is a properly specified alternative delivery mechanism.
+
+A comparative design might estimate a difference in differences:
+
+$$
+\Delta=(Y_{exposed,post}-Y_{exposed,pre})-(Y_{comparison,post}-Y_{comparison,pre})
+$$
+
+Y must use comparable outcome definitions and denominators. Parallel pre-intervention trends, changes in reporting, population displacement, seasonality, conflict, drought, disease and simultaneous donor reductions must be examined. Where exposure is staggered or effects vary over time, a simple two-period estimator may be inadequate. This is a proposed research design, not an executed causal analysis.
+
+The September 2026 MSF submission to the UK Parliament explicitly acknowledges the difficulty of isolating the consequences of British aid reductions from wider funding changes [IIID11]. The same evidential discipline applies to American decisions. It is possible to establish a credible clinical mechanism and documented service contraction without yet being able to quantify the attributable mortality burden.
+
+There is also an ethical distinction between the evidence needed to justify preventative action and the evidence needed to assign a retrospective death toll. Waiting for complete mortality ascertainment is not a reasonable prerequisite for responding to a credible threat to essential treatment. Conversely, urgency does not excuse misrepresenting the available evidence.
 
 **III.D.5 — Paediatric and maternal consequences**
 
-[Insert body text — Paediatric and maternal consequences.]
+The first thousand days, from conception to approximately the second birthday, encompass important periods of growth and development. Maternal nutritional status, antenatal care, infant feeding support, infection prevention and access to treatment are interdependent. Nutritional deprivation during these periods may have consequences extending beyond the immediate episode, although outcomes vary and recovery is possible.
+
+Maternal anaemia can reduce physiological reserve in the event of haemorrhage. Inadequate nutrition during pregnancy can contribute to adverse fetal growth and birth outcomes. These mechanisms must not be confused with proof that any particular obstetric death was caused by nutritional deprivation or funding withdrawal. Maternal undernutrition also does not automatically establish inability to breastfeed; appropriate support and assessment remain essential.
+
+In children, wasting and infection can reinforce one another. Reduced intake, impaired absorption and increased metabolic demand can worsen nutritional status, while malnutrition can impair immune function. A missed opportunity to treat uncomplicated wasting may therefore be followed by a more resource-intensive clinical presentation. This is a plausible and established clinical pathway, not a deterministic outcome for every child.
+
+The UN's February 2026 Afghanistan report records treatment during September–December 2025 for 180,000 children under five with SAM, supplementary feeding for 441,655 children with moderate acute malnutrition and support for 271,160 pregnant and breastfeeding women with moderate acute malnutrition [IIID02]. These categories describe programme activity; they should not be aggregated into a unique beneficiary count without deduplication.
+
+MSF's November 2026 report documents increasing admissions among very young infants and describes barriers to continued treatment, including distance, poverty and caregiver health [IIID04]. This illustrates why the appropriate unit of intervention may be the mother–infant pair or household rather than the individual recipient of a food ration.
+
+A nutritional programme may prevent hospitalisation, but a clinical service may also prevent the loss of nutritional gains. Safe water, vaccination, primary care, maternal support and reliable food access are complementary investments. The manuscript's subsequent economic assessment must account for these interactions without counting the same prevented illness or death repeatedly.
+
+The World Bank's Investment Framework for Nutrition 2024 is a carried-forward research lead for the economic value of maternal and childhood nutrition [IIID12]. Its intervention-specific benefits and assumptions require renewed verification before incorporation into the fiscal models. Global investment returns are not automatically equivalent to the marginal loss caused by a particular aid cancellation.
 
 **III.D.6 — Longer-term humanitarian capacity**
 
-[Insert body text — Longer-term humanitarian capacity.]
+A nutrition service is a productive institution. It contains trained people, relationships with communities, referral knowledge, supply arrangements, clinical protocols and information about emerging need. A funding reduction can remove expenditure immediately while degrading assets that took years to establish.
+
+UNICEF's Afghanistan mid-year 2026 report identifies a nutrition response funding gap of approximately $171 million against requirements of $298 million, with 43% secured. It reports a national SAM cure rate of 77.4% alongside reduced service availability [IIID13]. The later situation report identifies a 56% nutrition funding gap and a shortfall of 210,000 RUTF cartons, equivalent to 17% of annual requirements [IIID14]. The figures are dated snapshots; changing requirements and funding commitments must be reconciled before interpreting the difference as a precise deterioration.
+
+Somalia's third-quarter UNICEF report makes a particularly important distinction: loss of development-financed primary services can create additional humanitarian need where domestic replacement is unavailable [IIID06]. Removing preventative infrastructure can transfer demand into emergency services rather than eliminate it. The same principle applies to agricultural resilience, water infrastructure and disease surveillance.
+
+A simple capacity model is:
+
+$$
+K_{t+1}=(1-\delta_t)K_t+I_t
+$$
+
+K represents effective service capacity in a consistently defined unit, delta represents attrition and I represents newly established or restored capacity. This is illustrative: clinical capacity is multidimensional and cannot always be reduced to a single scalar. A clinic building without staff or supplies is not equivalent to an operational clinic.
+
+Suppose a network has capacity for 1,000 treatment episodes per month and loses 30% of effective capacity. Restoring 100 episodes per month of capacity in each of three subsequent months would recover the original nominal capacity, assuming no further attrition. During those months, the cumulative unmet volume depends on the timing of restoration and actual demand. Restoring capacity is not equivalent to recovering every missed episode, particularly where clinical windows have passed.
+
+The longer-term audit should track staff retention, supplier viability, treatment completion, geographical coverage, referral delays, surveillance completeness, replacement funding, training requirements and seasonal preparedness. It should distinguish permanent loss, temporary interruption, effective substitution and genuine improvement. It should also recognise the work of local staff and implementing partners whose knowledge cannot necessarily be purchased back immediately.
+
+**Part III.D determination.** The freshly retrieved evidence establishes substantial service contraction and worsening clinical presentations in selected humanitarian settings, alongside continuing treatment and corrective efforts. Multiple donors and concurrent shocks are implicated. The evidence supports urgent investigation of preventable harm and continuity failures; it does not establish a comprehensive observed death toll attributable to DOGE or Musk. The published USAID mortality forecast is conditional and must remain separate from observed outcomes. The fiscal investigation that follows must assess whether apparent savings were accompanied by displaced clinical costs, lost preventative capacity and additional restoration requirements.
+
+**Evidence register — Part III.D**
+
+| ID | Source and verification status |
+|---|---|
+| IIID01 | [UNICEF Afghanistan end-year 2025 situation report](https://www.unicef.org/media/178436/file/Afghanistan-Humanitarian-SitRep-No.12-%28End-of-Year%29-%2C-31-December-2025.pdf#page=12) — retrieved excerpt. |
+| IIID02 | [UN Secretary-General, Afghanistan, 27 February 2026](https://afghanmission-un.org/wp-content/uploads/2026/03/SG-Report-27-Feb-26.pdf#page=11) — retrieved excerpt. |
+| IIID03 | [MSF, southern Afghanistan, 25 June 2026](https://www.msf.org/alarming-rise-severe-malnutrition-admissions-southern-afghanistan) — retrieved report excerpt. |
+| IIID04 | [MSF South Asia, rising malnutrition admissions, November 2026](https://msfsouthasia.org/afghanistan-rising-malnutrition-admissions-as-families-struggle-to-get-enough-food/) — retrieved report excerpt; underlying clinical data unpublished. |
+| IIID05 | [UNICEF Somalia, 21 August 2026](https://www.unicef.org/press-releases/hundreds-health-and-nutrition-facilities-closed-somalias-child-crisis-deepens) — retrieved briefing excerpt. |
+| IIID06 | [UNICEF Somalia third-quarter 2026 situation report](https://www.unicef.org/media/186136/file/Somalia-Humanitarian-Situation-Report-No.3%2C-1-July-30-September-2026.pdf#page=3) — retrieved excerpt. |
+| IIID07 | [Refugees International, Afghanistan mortality investigation](https://www.refugeesinternational.org/reports-briefs/no-one-died-new-frontline-evidence-from-afghanistan-on-maternal-neonatal-and-child-deaths-following-the-withdrawal-of-u-s-assistance/) — earlier research lead; not freshly inspected. |
+| IIID08 | [Cavalcanti et al., Lancet 2025](https://pubmed.ncbi.nlm.nih.gov/40609560/) — retrieved abstract; full model and code audit outstanding. |
+| IIID09 | [Nature, nutrition funding mortality modelling](https://www.nature.com/articles/d41586-025-00898-3) — earlier research lead; not freshly inspected. |
+| IIID10 | [Lancet Global Health, broader ODA modelling](https://doi.org/10.1016/S2214-109X(26)00008-2) — earlier research lead; not freshly inspected. |
+| IIID11 | [MSF UK parliamentary written evidence, September 2026](https://committees.parliament.uk/writtenevidence/172621/html/) — retrieved excerpt. |
+| IIID12 | World Bank, Investment Framework for Nutrition 2024 — earlier research lead; renewed retrieval outstanding. |
+| IIID13 | [UNICEF Afghanistan mid-year 2026 situation report](https://www.unicef.org/media/183291/file/Afghanistan-Humanitarian-Situation-Report-No.6%28Mid-Year%29%2C30-June-2026.pdf.pdf#page=12) — retrieved excerpt. |
+| IIID14 | [UNICEF Afghanistan situation report 9, 2026](https://www.unicef.org/afghanistan/media/14111/file/Afghanistan%20Country%20Office%20SitRep_Number%209%202026.pdf.pdf#page=10) — retrieved excerpt. |
+
+Outstanding: patient-level mortality verification; facility and award linkage; Nigeria and other country clinical series; original WHO clinical guideline references; full model reproduction; actual funding and replacement trajectories; country-specific attribution; comparison of abrupt withdrawal with managed transition. All mathematical examples are editorial illustrations, not observed data.
+
 
 ### Part III.E — Economic and fiscal consequences
 
