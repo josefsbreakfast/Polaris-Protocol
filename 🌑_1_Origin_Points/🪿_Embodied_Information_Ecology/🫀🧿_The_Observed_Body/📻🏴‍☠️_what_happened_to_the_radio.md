@@ -162,3 +162,8 @@ Any lawmaker who signed off on Andrew’s NPA and used superinjunction-like vehi
  
 
 - - -  
+
+[bc it got complicated there is a second prep list; this era is badly linked and indexed.](https://open.spotify.com/playlist/4kHZDuNf0ONgIrpn9O9Jx2?si=oPHAK6I5SHqfnUHhWgdgjw&utm_source=copy-link&pi=9eBj3bP4QMay5)  
+
+- - -  
+
