@@ -2110,35 +2110,176 @@ Outstanding: patient-level mortality verification; facility and award linkage; N
 
 **III.E.1 — DOGE claimed savings**
 
-[Insert body text — DOGE claimed savings.]
+The taxpayer is entitled to know not merely that a contract has been cancelled, but what the cancellation has actually saved. There is nothing objectionable about seeking to eliminate waste, improving procurement or publishing the results. Indeed, a reliable public register of savings would be a valuable innovation. The difficulty arises when the register is treated as an audited financial result rather than a collection of estimates requiring reconciliation.
+
+GAO's August 2026 investigation, GAO-26-108615 [IIIE01], provides the principal independently retrieved evidence for this section. Its review covered the published receipts through 7 July 2026. The headline claim was $215 billion; the categories examined were as follows:
+
+| Category | Published entries | Claimed savings |
+|---|---:|---:|
+| Contracts | 13,440 | $61.02bn |
+| Grants | 15,887 | $49.21bn |
+| Leases | 264 | $113m |
+| Total | 29,591 | $110.34bn |
+
+The contract entries represented 13,476 contracts because some entries aggregated multiple awards. The three categories account for approximately 51.3% of the headline claim, leaving $104.66 billion outside this particular reconciliation. This residual is not a finding of fraud or a finding of savings. It is an outstanding audit population.
+
+GAO found that the stated calculation method did not explain most contract savings and that the information supplied was inadequate to verify the calculation of approximately 96% of grant savings. DOGE did not respond to GAO's requests for information. These limitations concern reproducibility, not necessarily the ultimate value of every individual cancellation.
+
+One particularly instructive case concerned a Defense Health Agency IT contract supporting more than 700 military treatment facilities. The register attributed $1.7 billion of savings to it, but GAO established that the contract was neither terminated nor reduced in scope, value or funding. The claimed saving was not achieved. This is a specific verified discrepancy, not a statistically representative estimate of error across the entire register.
+
+The lease headline of $113 million also exceeded the $53.5 million obtained by summing the entries. GAO identified 108 leases already undergoing termination before DOGE was established, associated with $15.3 million of the entry-level savings. A decision that would have occurred anyway cannot be credited in full as an incremental achievement of a new intervention.
+
+The proper response is to reconcile each claim to an award identifier, original baseline, dated modification, payment history and final settlement, and to publish corrections. An efficiency programme should welcome a reproducible account of its own efficiency.
 
 **III.E.2 — Actual realised federal savings**
 
-[Insert body text — Actual realised federal savings.]
+A reduction in an obligation is not necessarily a reduction in an outlay. An obligation is a legally binding commitment; an outlay is a payment. A contractual ceiling is neither necessarily an obligation nor a forecast of future payments. A rescission removes budget authority under its applicable legal terms. These events may be connected, but counting each as an independent saving would multiply the same financial effect.
+
+GAO table 1 supplies a useful aggregate comparator [IIIE01]:
+
+| Federal measure | FY2024 | FY2025 | Change |
+|---|---:|---:|---:|
+| Contract obligations | $756.18bn | $792.77bn | +$36.59bn |
+| Grant obligations | $1,209.50bn | $1,241.93bn | +$32.43bn |
+| Annual lease portfolio rent | $5.78bn | $5.75bn | −$0.03bn |
+
+These are not a DOGE impact estimate. Changes in defence requirements, inflation, legislation, award timing and unrelated administrative decisions may all affect the totals. The lease figure is annual portfolio rent, not a cumulative cash saving. The fiscal year also began before the intervention.
+
+Earlier research identified Treasury and CBO fiscal-year totals and pre-intervention projections for further reconciliation [IIIE04–05]. The working series for FY2024–26 outlays is approximately $6.735tn, $7.010tn and $7.396tn respectively; these figures are carried-forward leads, not freshly authenticated in this pass. Even if confirmed, rising expenditure would not establish that no individual saving occurred. Nor would a decline establish that DOGE caused it.
+
+For a defined programme and period, the appropriate cash comparison is:
+
+$$
+S_{cash,t}=O^{counterfactual}_t-O^{actual}_t
+$$
+
+The counterfactual must incorporate credible commitments and expected payments absent the intervention, rather than the maximum theoretical contractual value. A forecast should be dated and its subsequent legislative and economic revisions recorded. A comparison with an earlier CBO baseline is a diagnostic, not a controlled experiment.
+
+The audit should reconcile Treasury outlays, agency ledgers, award modifications and subsequent payments, including expenditure transferred to another department. Savings realised in one fiscal year must not be counted again as a new saving in the next. Future savings should be identified separately from realised cash effects. No comprehensive net federal saving attributable to DOGE has been established by the evidence inspected here.
 
 **III.E.3 — Cancelled contract valuations**
 
-[Insert body text — Cancelled contract valuations.]
+GAO's September 2026 foreign assistance investigation [IIIE02] records approximately 6,780 terminated awards out of 7,510, with cumulative obligations of $79.1 billion on terminated awards and $52.1 billion on remaining active awards. The underlying period extends back to 2015. The terminated awards therefore represent approximately 90.3% of award count but 60.3% of the combined historical obligations.
+
+The average cumulative obligation is approximately $11.67 million per terminated award and $71.37 million per remaining award. This difference illustrates why award counts cannot substitute for financial weights. It does not establish that larger awards were more efficient or that their selection was justified.
+
+Consider an illustrative $100 million contract with $70 million already paid, $10 million of completed work awaiting payment, $10 million of genuinely expected future work and $10 million of unused ceiling. Cancellation cannot save the $70 million already paid. The $10 million due for completed work remains a liability, and the unused ceiling is not an expected expense. The maximum prospective avoided work expenditure in this example is $10 million, before settlement and replacement costs.
+
+Federal Acquisition Regulation Part 49 [IIIE06] is a retrieval target for the detailed legal audit. Termination for convenience, default, partial termination and commercial-item termination must be distinguished; grants require their own applicable rules. Depending on the instrument, eligible costs may include completed work, work in progress, subcontractor settlements and settlement administration. No uniform percentage of cancelled award value can reliably estimate these liabilities.
+
+The award register should retain original and modified ceilings, obligations, disbursements, outstanding invoices, termination authority, settlement proposals, final payments, recoveries and replacement awards. A proposed settlement is not a paid settlement. A reinstatement may reverse a deobligation without restoring all operational capacity.
 
 **III.E.4 — Agricultural and manufacturing impacts**
 
-[Insert body text — Agricultural and manufacturing impacts.]
+American humanitarian procurement is also a domestic market for agricultural produce, processing, packaging, transport and specialist manufacturing. Cancelling a purchase affects both the federal purchaser and the supply chain. The domestic economic question is not whether every government purchase should continue indefinitely, but what productive activity is displaced and whether alternative markets or uses exist.
+
+Earlier research identified a congressional minority-staff comparison of approximately 1.1 million tonnes of FY2024 food purchases with 417,000 tonnes initially announced for FY2025, and a subsequent USDA announcement of 211,000 tonnes using FY2025 funding. These are research leads requiring renewed inspection [IIIE07]. If comparable and non-overlapping, the combined 628,000 tonnes would imply a 472,000-tonne reduction, or 42.9%. Announced procurement, awarded procurement and delivered food are distinct measures; the comparison must not be published as a verified delivery series.
+
+The specialist therapeutic food manufacturers MANA in Georgia and Edesia in Rhode Island warrant award-level investigation. Earlier research identified interrupted orders, subsequent reversals and new procurement. The relevant evidence is purchase orders, delivery acceptance, payroll and production records, not simply the theoretical number of children that a cancelled order might have treated. American farmers and manufacturers should receive the same evidential consideration as humanitarian recipients.
+
+For an illustrative displaced volume of 472,000 tonnes at $500 per tonne, gross sales exposure is $236 million. If 40% is recovered through alternative sales at equivalent prices, unrecovered gross sales are $141.6 million. Neither figure is a GDP loss. Intermediate inputs, imported content, inventories, alternative employment, margins and reallocation must be accounted for.
+
+$$
+\Delta VA=\Delta Output-\Delta Intermediate\ Consumption
+$$
+
+Wages and profits are components of value added and must not be added to it again. Federal procurement payments are not themselves a measure of domestic welfare. Conversely, a lost sale can impose real adjustment costs on a specialised supplier even when aggregate employment eventually recovers. A factory cannot necessarily convert therapeutic food capacity into an equally valuable alternative product overnight.
 
 **III.E.5 — Storage, spoilage and disposal costs**
 
-[Insert body text — Storage, spoilage and disposal costs.]
+Part III.C established the warehouse inspection chronology. The fiscal question now concerns incremental costs and the value of resources rendered unusable. The Djibouti, Houston and Durban reports [IIIE08–10] are carried forward from that section; their full annexes have not been reopened here.
+
+The earlier Djibouti extraction identifies $2.861 million of spoiled Super Cereal Plus associated with defective packaging predating DOGE, and more than $460,000 of estimated associated storage costs. The original defect and subsequent delay in disposal are different causal questions. The estimated storage amount must be reconciled to invoices, contractual responsibilities and the period that would have been necessary even under competent administration. A vendor recovery would reduce the government's net loss but would not restore the food to its intended recipients.
+
+The earlier Dubai investigation identifies approximately $793,000 of expired emergency biscuits and an estimated $100,000 disposal cost [IIIE11]. The original procurement history, subsequent transfers and responsibility for delays require renewed authentication. Combining the two spoiled inventory estimates yields approximately $3.654 million, but this is a mixed-origin inventory valuation, not an incremental DOGE loss. Adding estimated storage and disposal gives approximately $4.214 million of mixed accounting exposure, not a verified cash total.
+
+Unallocated stock is not necessarily wasted stock. Strategic prepositioning is productive insurance against emergencies; best-used-by dates concern quality and do not automatically establish unsafe food. Infestation exposure must not be added to spoilage without lot-level reconciliation.
+
+A sensitivity model for additional storage and physical loss is:
+
+$$
+C_{delay}=qds+q\ell v+C_{disposal}-R
+$$
+
+Here q is tonnes exposed, d additional storage days, s daily storage cost per tonne, ell the incremental loss fraction, v value per tonne and R recoveries. For 10,000 tonnes, 90 additional days, $0.50 per tonne-day, 5% incremental loss and $1,000 per tonne, the illustrative storage and inventory costs are $450,000 and $500,000 respectively, before disposal or recovery. These are assumptions, not warehouse findings. Inventory impairment and replacement purchases must be reconciled so that the same resource loss is not counted twice in a single accounting perspective.
 
 **III.E.6 — Litigation and termination costs**
 
-[Insert body text — Litigation and termination costs.]
+The most directly evidenced additional cash cost in this pass is the USAID Inspector General's 5 May 2026 advisory [IIIE03]. It records more than $8.9 million in vendor interest payments during calendar 2025. Agency finance officials associated the increase with altered payment processes, staff shortages and the prioritisation of award terminations over outstanding vendor payments. The advisory also warns of potential further claims under the Contract Disputes Act.
+
+The earlier extraction of the advisory's historical comparison records approximately $1.3 million across 2015–24, or $130,000 annually on average. This historical denominator has not been freshly inspected in the PDF. If confirmed, the 2025 figure exceeds that average by more than $8.77 million. This is a descriptive excess, not a causal estimate controlling for invoice volumes and payment conditions.
+
+Earlier research also identified an internal shutdown-cost projection exceeding $6 billion, a $344 million litigation projection, and a subsequent notification concerning up to $19.2 billion in available closeout funding. These are unverified research leads [IIIE12], not additive liabilities or payments. Available funding is not expenditure. The FY2025 financial statement litigation contingencies [IIIE13] must be reconciled separately with their probability classifications, reporting dates and scope.
+
+A proper register separates paid legal fees, staff time, interest penalties, settlements, judgments, contingent liabilities and projected closeout costs. It also distinguishes routine closeout expenditure that would have occurred anyway from incremental costs created by accelerated termination. Litigation concerning the legality of restructuring does not itself establish the amount of fiscal loss.
 
 **III.E.7 — Restoring institutional capacity**
 
-[Insert body text — Restoring institutional capacity.]
+GAO reports a substantial reduction in USAID staffing, from approximately 13,600 worldwide in January 2025 to 241 in April 2026, and identifies incomplete State Department workforce information [IIIE02]. These snapshots should not be treated as a matched workforce cohort: the underlying coverage and transferred functions require reconciliation. State agreed to GAO's recommendations on records and decision guidance.
+
+Institutional capacity includes trained personnel, local relationships, information systems, supplier accreditation, monitoring, language competence and knowledge of seasonal and clinical requirements. Removing a post may reduce payroll while also removing a capability. The appropriate restoration strategy may involve State integration, targeted recruitment, multilateral delivery, contractor provision or technological improvement rather than recreating every former organisational arrangement.
+
+Earlier research identified local staff separation costs, government-wide administrative leave payments and State OIG findings concerning transferred awards [IIIE14–16]. These require renewed inspection before quantitative attribution. Salary paid during administrative leave is not automatically incremental expenditure: the relevant comparison includes salary that would otherwise have been paid and the productive output forgone.
+
+For illustration, recruiting 5,000 personnel at $10,000 recruitment and $20,000 training cost each requires $150 million. At $90,000 annual salary, six months of 50% reduced productivity represents $112.5 million of salary-valued forgone output. Add assumed systems costs of $100 million and partnership rebuilding of $50 million: the mixed resource estimate is $412.5 million. The cash establishment components total $300 million before payroll; the productivity component is not an additional cash payment. Recurring payroll would be $450 million annually, subject to the baseline staffing comparison. These figures are scenarios, not a USAID restoration budget.
+
+Restoration should be assessed against delivered service capacity, not headcount alone. Where technology genuinely reduces administrative burden while preserving service quality and accountability, its benefit should be credited. Where it transfers work to clinicians, suppliers or recipients, that burden must be measured.
 
 **III.E.8 — Net economic and fiscal assessment**
 
-[Insert body text — Net economic and fiscal assessment.]
+The final calculation must maintain separate federal cash, domestic economic and humanitarian outcome accounts. A saving to the Treasury can coexist with a loss to a supplier or a patient. These perspectives are related but not interchangeable. A transfer between domestic actors is not necessarily a net national resource loss. Human survival is not contingent upon demonstrating a positive fiscal return.
+
+For a consistent baseline and period, define:
+
+$$
+S_{net}=A+R-(T+L+I+M+B)
+$$
+
+A is genuinely avoided expenditure before incremental costs, R additional recoveries or receipts, T termination and separation costs, L legal costs, I interest, M restoration and transition costs, and B other incremental federal expenditure including displaced costs. Each category must be mutually exclusive. If actual outlays already include a cost, it must not be subtracted again from a cash-difference estimate.
+
+A sensitivity exercise, not a finding, applies a realisation fraction f to the $215 billion headline and assumes $30 billion in mutually exclusive additional costs:
+
+| Assumed realisation | Gross avoided expenditure | Illustrative net |
+|---:|---:|---:|
+| 10% | $21.50bn | −$8.50bn |
+| 25% | $53.75bn | $23.75bn |
+| 50% | $107.50bn | $77.50bn |
+| 100% | $215.00bn | $185.00bn |
+
+The break-even realisation fraction is 30/215, approximately 14.0%. Neither the assumed cost nor any realisation fraction is empirically established. The table does not assign probabilities or imply that the headline is a valid upper bound.
+
+For a multi-year comparison, discount incremental cash flows consistently:
+
+$$
+NPV=-C_0+\sum_{t=1}^{n}\frac{A_t-C_t}{(1+r)^t}
+$$
+
+An illustrative $20 billion initial cost, $10 billion annual avoided expenditure and $3 billion annual incremental operating cost over ten years at 3% gives an NPV of approximately $39.71 billion. This assumes end-year flows, constant real amounts and no terminal value. Service quality and humanitarian consequences must be assessed separately rather than presumed equivalent.
+
+**Part III.E determination.** The inspected evidence establishes material deficiencies in the published savings register, a specific unrealised $1.7 billion claim, pre-existing lease termination activity and actual vendor interest payments exceeding $8.9 million in 2025. It also establishes substantial foreign assistance award and staffing changes. It does not establish the aggregate net fiscal effect of DOGE, still less an individual liability for that effect. The appropriate conclusion is not that every cancellation was wasteful, but that the headline is insufficient evidence of net savings. The American taxpayer deserves a reconciliation of expenditure and delivered output; the people dependent upon humanitarian services deserve an account of the consequences of the decisions made in their name.
+
+**Evidence register — Part III.E**
+
+| ID | Source and verification status |
+|---|---|
+| IIIE01 | [GAO-26-108615](https://files.gao.gov/reports/GAO-26-108615/index.html), 6 August 2026 — highlights and tables 1–2 freshly inspected; detailed annex reconciliation outstanding. |
+| IIIE02 | [GAO-26-108607](https://www.gao.gov/products/gao-26-108607), 30 September 2026 — official summary freshly inspected. |
+| IIIE03 | [USAID OIG 1-000-26-002-A](https://oig.usaid.gov/node/8119), 5 May 2026 — official summary freshly inspected; historical PDF comparison outstanding. |
+| IIIE04 | [Treasury Monthly Treasury Statement](https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/) — earlier research lead; fiscal-year reconciliation outstanding. |
+| IIIE05 | CBO January 2025 baseline and subsequent budget updates — earlier research leads; exact tables outstanding. |
+| IIIE06 | [FAR Part 49](https://www.acquisition.gov/far/part-49) — retrieval target. |
+| IIIE07 | Congressional small business minority-staff food procurement analysis and USDA February 2026 procurement announcement — earlier leads; original documents outstanding. |
+| IIIE08 | [Djibouti OIG inspection](https://oig.usaid.gov/node/8161) — carried forward from III.C. |
+| IIIE09 | [Houston OIG inspection](https://oig.usaid.gov/node/8163) — carried forward from III.C. |
+| IIIE10 | [Durban OIG inspection](https://oig.usaid.gov/node/8162) — carried forward from III.C. |
+| IIIE11 | Reuters July 2025 Dubai biscuit disposal reporting — earlier lead; original report outstanding. |
+| IIIE12 | Bloomberg June 2025 shutdown projection and Devex April 2026 closeout funding reporting — earlier leads; original documents outstanding. |
+| IIIE13 | [USAID FY2025 financial statements, note 13](https://www.oversight.gov/sites/default/files/documents/reports/2026-02/0-000-26-004-C.pdf#page=72) — earlier lead. |
+| IIIE14 | USAID OIG FY2027 management challenges — earlier lead; local staff separation costs outstanding. |
+| IIIE15 | [GAO-26-108477](https://files.gao.gov/reports/GAO-26-108477/index.html) — earlier lead; administrative leave analysis outstanding. |
+| IIIE16 | [State OIG AUD-FA-26-17](https://www.stateoig.gov/report/aud-fa-26-17) — earlier lead; transferred award and capacity analysis outstanding. |
+
+Outstanding: remaining headline categories; award-level outlays and settlements; legislative versus administrative attribution; supplier value added; storage and disposal invoices; recovery and replacement costs; workforce restoration; displaced expenditure; humanitarian counterfactuals; independent multi-year reconciliation. All sensitivity calculations are editorial illustrations, not empirical estimates.
 
 ### Part III.F — Institutional responsibility and congressional scrutiny
 
