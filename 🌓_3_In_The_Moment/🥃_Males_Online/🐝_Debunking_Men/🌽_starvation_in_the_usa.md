@@ -3421,31 +3421,133 @@ All pathway, staffing, opportunity-cost and cost-effectiveness illustrations are
 
 **IV.G.1 — Agriculture and distribution**
 
-[Insert body text — Agriculture and distribution.]
+The technological achievements discussed in Act I are not incidental to this proposal. They are among the reasons it is possible. A farmer who can identify where water is needed, a warehouse that can identify stock approaching its quality date, and a delivery coordinator who can consolidate journeys are all exercising productive capabilities that technology can improve. The question is whether those improvements reach the people for whom the system exists.
+
+USDA's 2024 *America's Farms and Ranches at a Glance*, figure 10, reports the following adoption rates among relevant crop-producing farms in 2023 [IV.G01]:
+
+| Technology | Small family | Midsize family | Large-scale family | Nonfamily |
+|---|---:|---:|---:|---:|
+| Yield monitors or yield/soil maps | 13% | 55% | 68% | 55% |
+| Guidance autosteering | 9% | 52% | 70% | 40% |
+| Variable rate technology | 5% | 32% | 45% | 35% |
+| Drones | 2% | 9% | 12% | 13% |
+
+These are farm-level adoption proportions, not shares of national acreage or measured productivity gains. GAO's 2024 technology assessment identifies both resource-management benefits and barriers including complexity and initial capital costs [IV.G02]. The cooperative equipment model in IV.C therefore has a digital counterpart: shared access to mapping, technical support and machinery may enable smaller producers to participate without each acquiring an entire technology stack. This is a proposal to evaluate, not an established saving.
+
+Distribution offers another opportunity. Inventory systems can distinguish quantities available, allocated, dispatched and received; temperature monitoring can support cold-chain management; route planning can reduce unnecessary journeys. None creates a driver, a functioning refrigerator or an accessible destination by itself. The warehouse investigations in Act III demonstrate why administrative records must be reconciled with physical stock and actual receipt.
+
+For an illustrative network, let usable output be `Q = P × s × d`, where P is production, s the usable proportion after storage and d the proportion successfully delivered. With 100,000 units, s = 0.90 and d = 0.80, output is 72,000. Raising both proportions to 0.95 produces 90,250 units without additional production: 18,250 more, or 25.35% above baseline. This is arithmetic, not an estimate of attainable technology performance. Compare the full cost of achieving those improvements against additional production, including energy, maintenance, training, connectivity and contingency arrangements.
+
+Procurement should preserve interoperability, access to farm-generated data, repair options, manual operation where feasible and the ability to change suppliers. A farm that becomes more productive but cannot operate when its subscription expires has acquired a new dependency. Evaluate both outcomes.
 
 **IV.G.2 — Clinical decision support**
 
-[Insert body text — Clinical decision support.]
+Margaret notices that Edna is thinner. A clinician may use technology to identify possible explanations, reconcile medications, calculate nutritional requirements, review laboratory trends or check whether recommended investigations have been overlooked. These are different tasks, with different evidence requirements. A validated calculator is not equivalent to a generative model producing a differential diagnosis.
+
+Goh et al. (2024) randomised 50 physicians to conventional resources with or without access to a large language model. Median diagnostic reasoning scores on simulated cases were 76% with the model and 74% without it; the adjusted difference was two percentage points (95% CI −4 to 8; p = 0.60). The exploratory standalone model comparison performed better than conventional-resource physicians, but the primary comparison did not demonstrate a significant improvement from giving clinicians access [IV.G03]. This is neither proof that models cannot help nor evidence that they can safely replace clinicians. It demonstrates that the performance of a component and that of the combined workflow are distinct.
+
+A subsequent 2026 study examining 21 models across 29 standardised clinical vignettes identified weaker performance in differential diagnosis than in final diagnosis and management [IV.G04]. Another 2026 study reports strong model performance across clinical reasoning experiments and a real-world second-opinion comparison, while calling for prospective trials [IV.G05]. These findings can coexist: task definition, information available, model version and comparator matter. Neither benchmark alone measures the safety of an autonomous nutrition service.
+
+For nutritional care, a decision-support tool could flag a documented downward weight trajectory or a potential drug interaction. It cannot assume that absent measurements establish stable weight. It must distinguish patient-reported information, measured observations, clinical interpretation and generated suggestions. The clinician must be able to inspect the source, reject the suggestion and record the reason without being penalised for disagreement.
+
+Evaluation should include diagnostic delay, missed serious illness, inappropriate referrals, treatment access, subgroup performance and patient outcomes, not merely agreement with a benchmark answer. Clinical examination, investigations, professional responsibility and the patient's preferences remain essential where indicated. No model output should automatically determine eligibility for food or override an individual clinical assessment.
 
 **IV.G.3 — Community coordination and accessibility**
 
-[Insert body text — Community coordination and accessibility.]
+A community kitchen might benefit from a shared inventory, accessible booking, translation, allergen records and delivery scheduling. A garden might benefit from an irrigation timer, a seed catalogue and an accessible rota. A person who cannot travel may benefit from ordering food remotely. These are useful applications precisely because they make an existing human activity easier.
+
+Design with the people who use and operate the service. A person with limited dexterity may need keyboard or voice access; someone with aphasia may need extra time and alternative communication; someone without a reliable connection may need a telephone, paper or in-person route. Do not require disclosure of a diagnosis to obtain ordinary accessible service. Test with disabled users, compensate their expertise and allow people to choose a channel.
+
+Consider a hypothetical kitchen spending 20 staff hours weekly on coordination. A tool removes eight hours of repetitive work but introduces three hours of checking and two hours of maintenance and support. Net time released is three hours, not eight. Over 50 operating weeks that is 150 hours. At an illustrative $25 per hour the gross value of released time is $3,750 annually, before licence and equipment costs. If staff use that time to improve meal quality or assist recipients, it is additional capacity, not necessarily a cash saving.
+
+A coordination system should report completed deliveries and unresolved requests, not simply messages sent. A failed digital booking must not disappear from the denominator. Preserve walk-in capacity and avoid allocating scarce meals exclusively to those who can navigate a fast online queue. Accessibility is an operational requirement, not an optional feature added after deployment.
 
 **IV.G.4 — Computational limitations and automation bias**
 
-[Insert body text — Computational limitations and automation bias.]
+Computational systems operate on representations of the world. The distinction matters when the representation is incomplete, stale or wrong. A model can produce a plausible explanation for Edna's symptoms while lacking the observation that prompted Margaret's concern. More computation does not automatically supply missing evidence. Conversely, humans also make errors; the relevant comparison is between complete workflows, not idealised humans and imperfect machines.
+
+Goddard, Roudsari and Wyatt's systematic review (2012) included 74 studies and identified workload, trust, task complexity and experience among factors affecting reliance on automation [IV.G06]. A 2026 randomised trial of 44 physicians completing 264 diagnostic cases found that exposure to erroneous LLM suggestions reduced mean reasoning accuracy from 84.9% to 73.3%, with an adjusted difference of −14.0 percentage points (95% CI −18.9 to −9.1), despite prior AI literacy training [IV.G07]. The experiment concerns deliberately erroneous suggestions; it does not establish their frequency in routine clinical deployment.
+
+Errors of omission occur when a user fails to act because the system did not alert them; errors of commission occur when a user follows incorrect advice. Alert fatigue, confident presentation, copied records, distribution shift and feedback loops can compound both. A human nominally in the loop is insufficient if that person has neither time nor authority to investigate.
+
+A hypothetical screening example makes the base-rate problem explicit. Among 10,000 people, assume 2% have the condition, sensitivity is 90% and specificity is 95%. There are 180 true positives, 20 false negatives, 490 false positives and 9,310 true negatives. Positive predictive value is 180/670 = 26.87%. Overall accuracy is 94.9%, yet most alerts are false positives. This is not a clinical screening recommendation or a measured AI performance figure. It illustrates why accuracy alone is insufficient and why follow-up capacity must be funded. Thresholds must reflect clinical consequences, prevalence and available alternatives, rather than a desire to maximise one headline metric.
 
 **IV.G.5 — Digital exclusion and data protection**
 
-[Insert body text — Digital exclusion and data protection.]
+Digital exclusion includes connectivity, device affordability, accessible interfaces, language, literacy, confidence, privacy and the ability to obtain assistance without surrendering control. A household may have internet access yet lack a private device or sufficient data. Counting subscriptions does not establish effective access to a nutrition service.
+
+For illustration, suppose 1,000 eligible households require assistance, 800 can use a digital route and 90% of those complete it. Digital-only provision reaches 720 households. If a complementary route reaches 75% of the remaining 280, combined reach becomes 930. The additional 210 households are counted once. This is a coverage model, not a national estimate; it assumes the alternative reaches otherwise unserved households and does not displace existing access.
+
+The privacy architecture should distinguish ordinary food provision from clinical records. A kitchen may need a delivery address and dietary requirements; it does not ordinarily need a complete medical history. A clinician may need relevant nutritional information, but that does not authorise a technology vendor to reuse it for unrelated purposes. Minimise collection, separate access roles, limit retention, secure transfers, document onward disclosures and provide accessible correction and complaint routes. Do not make agreement to optional data reuse a condition of eating.
+
+HIPAA applicability in the United States depends on the entity, relationship and information involved; it is not a universal privacy guarantee for every consumer application or community organisation. State law and other federal obligations may also apply. HHS HIPAA guidance and FTC health breach rules are registered for jurisdiction-specific legal verification [IV.G08–09]. No claim of compliance is made here. Accessibility standards and local implementation also require verification [IV.G10].
 
 **IV.G.6 — Error correction and accountability**
 
-[Insert body text — Error correction and accountability.]
+A system must be designed on the assumption that errors will occur. The question is whether they can be identified, contained and corrected before they cause avoidable harm. The NIST AI Risk Management Framework is a useful governance retrieval target [IV.G11]; the following operational requirements are the manuscript's proposed design, not a claim of certification.
+
+| Stage | Required capability |
+|---|---|
+| Before deployment | Defined intended use, baseline comparator, validation, named accountable owner |
+| During operation | Version and source traceability, monitoring, accessible reporting, meaningful override |
+| On discovery of error | Triage, containment, correction of source records and affected decisions |
+| After correction | Notify affected people where appropriate, verify downstream propagation, restore service |
+| Independent review | Audit recurring errors, subgroup harms, vendor obligations and withdrawal criteria |
+
+A corrected record is not necessarily a corrected outcome. If a wrong address caused a meal delivery to fail, changing the address without arranging replacement food leaves the material harm unresolved. If an erroneous clinical suggestion was copied into several systems, correction at one interface may not reach the others. Record both technical resolution and restoration of the service.
+
+For a hypothetical 10,000 transactions with 2% erroneous outcomes, 75% detection and 80% successful correction among detected errors, 120 of 200 errors are corrected and 80 remain unresolved. The residual rate is 0.8%. This assumes no new errors from correction and does not weight severity. Report time to detection, time to remedy, recurrence and serious incidents separately. A low average error rate cannot excuse a foreseeable catastrophic failure.
+
+Contractual arrangements should identify responsibility across the procuring institution, vendor, operator and professional decision-maker. Outsourcing computation does not outsource public accountability. Preserve audit evidence without creating unnecessary surveillance; allow independent investigation with proportionate access. Maintain a tested fallback and the ability to suspend unsafe functions without interrupting essential nutrition or healthcare.
 
 **IV.G.7 — Augmentation versus substitution**
 
-[Insert body text — Augmentation versus substitution.]
+The economic comparison is not simply the wage bill before and after automation. It must include the functions that remain necessary, the work displaced to recipients or families, the costs of checking and correcting output, and the consequences of losing relational knowledge and institutional capacity. A technology that genuinely replaces a repetitive task can be valuable. That does not establish that it can replace the entire role of the person who previously performed it.
+
+| Function | Potential augmentation | Risk of inappropriate substitution |
+|---|---|---|
+| Farming | Precision inputs and machinery | Loss of repair autonomy or local expertise |
+| Distribution | Stock reconciliation and route planning | Assuming dispatch equals receipt |
+| Clinical care | Evidence retrieval and structured checks | Unsupervised diagnosis or missed deterioration |
+| Community kitchens | Accessible scheduling and inventory | Digital-only exclusion and unpaid troubleshooting |
+| Informal care | Chosen reminders or communication aids | Intrusive monitoring and loss of reciprocal relationships |
+
+Compare three alternatives: existing provision, augmented provision and substituted provision. Let annual resource cost be `C = L + T + O + E + D`, where L is paid labour, T technology, O oversight and correction, E expected incremental harm costs and D displaced resource costs outside the institution. Avoid counting the same labour or harm twice. Compare service quality, reach and rights separately; monetisation cannot settle every decision.
+
+Illustrative annual values in thousands of dollars:
+
+| Cost | Existing | Augmented | Substituted |
+|---|---:|---:|---:|
+| Labour | 200 | 180 | 100 |
+| Technology | 10 | 25 | 40 |
+| Oversight/correction | 10 | 15 | 35 |
+| Expected harm | 15 | 10 | 30 |
+| Displaced costs | 5 | 5 | 50 |
+| Total | 240 | 235 | 255 |
+
+The substituted arrangement appears $100,000 cheaper on labour alone but costs $15,000 more overall than existing provision under these invented assumptions. Augmentation costs $5,000 less overall. Neither result is an empirical forecast; different assumptions could reverse the ranking. The purpose is to identify the costs that must be measured, including uncertainty and the distribution of burdens. A reduction in paid labour is not automatically a reduction in total resource use.
+
+Return to Margaret. An application may help Edna arrange transport or communicate with a clinician. It may help Margaret coordinate a communal meal. Neither woman should have to accept continuous monitoring in order to participate. Their friendship is not an administrative inefficiency, and its value is not contingent on whether it produces a clinical referral.
+
+The determination is constructive: invest in technology where it improves effective provision, accessibility, safety and autonomy; retain and strengthen the human capabilities that make those improvements useful. Evaluate substitution against the full counterfactual, including the capacity that may be difficult to rebuild. Do not confuse technological possibility with demonstrated institutional performance.
+
+**Evidence register — Part IV.G**
+
+| ID | Source | Status and scope |
+|---|---|---|
+| IV.G01 | [USDA ERS, America's Farms and Ranches at a Glance, 2024, fig. 10](https://ers.usda.gov/media/9120/eib-283.pdf#page=26) | Figure excerpt inspected; adoption, not causal returns |
+| IV.G02 | [GAO-24-105962, Precision Agriculture](https://www.gao.gov/products/gao-24-105962) | Official summary inspected |
+| IV.G03 | [Goh et al., JAMA Network Open, 2024](https://doi.org/10.1001/jamanetworkopen.2024.40969) | Results excerpt inspected; vignette trial |
+| IV.G04 | [Large Language Model Performance and Clinical Reasoning Tasks, 2026](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2847679) | Abstract excerpt inspected |
+| IV.G05 | [Performance of a large language model on the reasoning tasks of a physician, Science, 2026](https://doi.org/10.1126/science.adz4433) | Abstract excerpt inspected; full methods outstanding |
+| IV.G06 | [Goddard et al., JAMIA, 2012](https://doi.org/10.1136/amiajnl-2011-000089) | Abstract inspected; systematic review |
+| IV.G07 | [Automation Bias in Large Language Model–Assisted Diagnostic Reasoning, 2026](https://doi.org/10.1056/AIoa2501001) | Results excerpt inspected; experimental exposure |
+| IV.G08 | HHS HIPAA guidance | Retrieval target; legal scope outstanding |
+| IV.G09 | FTC Health Breach Notification Rule | Retrieval target; applicability outstanding |
+| IV.G10 | Census connectivity data and accessibility standards | Retrieval targets; quantitative coverage outstanding |
+| IV.G11 | NIST AI Risk Management Framework | Retrieval target; framework reconciliation outstanding |
+
+All numerical models in this part other than explicitly attributed study results and USDA adoption figures are hypothetical editorial illustrations. Independent replication, current digital exclusion statistics, procurement-specific costs, clinical deployment outcomes and legal verification remain outstanding. Cross-reference Parts I.B, III.F, IV.A, IV.C and IV.F; reconcile evidence in Appendices R, T, V and W.  
 
 ### Part IV.H — Financing the possible future
 
