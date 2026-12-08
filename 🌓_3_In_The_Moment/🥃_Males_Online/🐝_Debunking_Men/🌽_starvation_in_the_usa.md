@@ -666,49 +666,204 @@ We need not wait until that person resembles a photograph from a famine before a
 
 ## 🎬 Act II — Starvation in the land of plenty
 
-[Insert act opening — key story, complaint and central question.]
+The supermarket is full. The agricultural productivity accounts are impressive. Neither tells us whether the person standing at the checkout can afford dinner.
+
+Act I established that aggregate abundance cannot logically guarantee adequate individual consumption. Act II asks whether the gap between those propositions is observable in the United States, how it manifests clinically and how it becomes visible — or invisible — in administrative records.
+
+The complaint is not that America lacks agricultural capacity. It is that a categorical dismissal of starvation risks overlooking people whose nutritional needs are not met. We begin with federal survey evidence and mortality records, before moving into physiology, political economy and history.
+
+Our central question is whether Americans experience resource-constrained reductions in food intake, and what the available evidence establishes about the consequences. We will not quietly substitute a broad malnutrition count for a count of deaths from poverty. Equally, we will not quietly substitute the absence of such a count for the absence of the problem.
 
 ### Part II.A — Establishing the American evidence
 
 **II.A.1 — Definitions**
 
-[Insert body text — Definitions.]
+The following distinctions are necessary before comparing datasets. These are working definitions; clinical diagnostic criteria are developed in Part II.B.
+
+| Term | Meaning and measurement boundary |
+|---|---|
+| Hunger | Subjective experience associated with needing food; not itself a household survey classification. |
+| Food security | Reliable access to adequate food; USDA measures resource-related household experiences. |
+| Food insecurity | Uncertain or inadequate access arising from insufficient resources. |
+| Low food security | Compromised diet, variety or desirability, generally without substantial intake reduction. |
+| Very low food security | Resource-related disruption of eating and reduced intake among household members. |
+| Undernutrition | Insufficient energy or nutrients relative to physiological needs. |
+| Malnutrition | Broader clinical concept encompassing deficiencies, excesses and imbalances; mortality code group E40–E46 is narrower. |
+| Starvation | Severe deprivation of energy and nutrients, with physiological consequences; not a synonym for every missed meal. |
+| Nutritional deficiency | Inadequacy of a particular nutrient, potentially despite sufficient energy intake. |
+
+USDA categories describe household experiences over a reference period, not individual clinical diagnoses. A household can be food insecure without every member experiencing hunger. A person can be clinically malnourished without household poverty, for example because of swallowing impairment or disease. The intersection matters, but neither population contains the other in its entirety.
+
+Sources: [USDA ERS, 2024 report, ERR-358](https://doi.org/10.32747/2025.9458834.ers); [WHO, malnutrition fact sheet — clinical reference for subsequent verification](https://www.who.int/news-room/fact-sheets/detail/malnutrition).
 
 **II.A.2 — USDA food insecurity statistics**
 
-[Insert body text — USDA food insecurity statistics.]
+The USDA Economic Research Service report for calendar year 2024 was published on 30 December 2025. It uses the Census Bureau Current Population Survey Food Security Supplement. The following rounded national estimates are reported by ERS; they are not counts of clinical cases.
+
+| Household status | Households (millions) | Share |
+|---|---:|---:|
+| Secure | 115.7 | 86.3% |
+| Low security | 11.1 | 8.3% |
+| Very low security | 7.2 | 5.4% |
+| All insecure (subtotal) | 18.3 | 13.7% |
+
+47.9 million people lived in affected households, including 33.8 million adults. Subtraction gives approximately 14.1 million children living in affected households, not 14.1 million children individually experiencing reduced intake. USDA reports 7.3 million children living in households where children as well as adults experienced food insecurity.
+
+For weighted survey records, the household prevalence estimator is
+
+$$\hat p=\frac{\sum_h w_h I_h}{\sum_h w_h}.$$
+
+Here $w_h$ is the household survey weight and $I_h$ is the indicator of the relevant classification. The corresponding person count requires household size or person-level weights appropriate to the survey design. Standard errors must respect that design. Rounded national counts cannot reproduce exact microdata estimates.
+
+Source: [USDA ERS key statistics, updated 30 March 2026](https://ers.usda.gov/topics/food-nutrition-assistance/food-security-in-the-us/key-statistics-graphics); [ERR-358](https://doi.org/10.32747/2025.9458834.ers). The reporting year is 2024, not 2026.
 
 **II.A.3 — Very low food security**
 
-[Insert body text — Very low food security.]
+The more severe category is particularly relevant to the quantity-versus-quality claim. In 2024 approximately 7.2 million households met this classification. It is a subset of the 18.3 million food-insecure households, not an additional population.
+
+The survey classification uses affirmative responses to a battery of resource-related questions. Households without children reach the very-low category at six affirmative conditions; households with children at eight, using the applicable longer scale. The classification does not imply continuous starvation throughout the year.
+
+The ratio $7.2/18.3\approx39.3\%$ describes the approximate share of food-insecure households in the more severe category, not the proportion of Americans starving. The annual prevalence is an occurrence measure; it does not tell us how many households were affected on any particular day.
+
+Source: [ERR-358, printed page 8](https://ers.usda.gov/sites/default/files/_laserfiche/publications/113623/ERR-358.pdf#page=14).
 
 **II.A.4 — Reduced intake and involuntary weight loss**
 
-[Insert body text — Reduced intake and involuntary weight loss.]
+The same federal report describes the experiences reported within the very-low-security group. These are overlapping indicators, not mutually exclusive categories.
+
+| Reported experience | Share of very-low-security households | Approximate households (millions; derived) |
+|---|---:|---:|
+| Adult skipped meals or reduced portions | 97% | 6.98 |
+| Ate less than considered necessary | 94% | 6.77 |
+| Hunger without eating because of cost | 69% | 4.97 |
+| Resource-related weight loss | 49% | 3.53 |
+| Adult went a whole day without food because of cost | 32% | 2.30 |
+| Whole-day deprivation in at least three months | 25% | 1.80 |
+
+The derived column multiplies each rounded percentage by 7.2 million; it is illustrative arithmetic, not an independently weighted estimate. Do not sum the rows. These are household reports, not measured weights, calorimetry, person counts or diagnosed starvation. Resource-related weight loss is not necessarily medically verified involuntary weight loss.
+
+Nevertheless, the distinction between an inadequate diet and an inadequate amount of food is not hypothetical. These respondents report restrictions on the amount eaten. A whole day without food because one cannot afford it is not simply a complaint about the quality of the menu.
+
+Source: [USDA ERR-358, p. 8](https://ers.usda.gov/sites/default/files/_laserfiche/publications/113623/ERR-358.pdf#page=14).
 
 **II.A.5 — CDC mortality statistics**
 
-[Insert body text — CDC mortality statistics.]
+The National Center for Health Statistics final mortality report for 2022, published 10 June 2025, records 20,552 deaths with malnutrition (E40–E46) as the underlying cause. The broader E40–E64 nutritional-deficiency category contains 21,020 deaths, including 468 in the other-deficiency category.
+
+| Underlying cause | Deaths, 2022 |
+|---|---:|
+| E40–E46 malnutrition | 20,552 |
+| E50–E64 other nutritional deficiencies | 468 |
+| E40–E64 combined | 21,020 |
+
+These are observed registered deaths classified by underlying cause, not a modelled estimate. They establish that fatal malnutrition exists in the United States. They do **not** establish that all these deaths were caused by inability to purchase food. Disease, frailty, impaired absorption, swallowing difficulties and failures of care may contribute, sometimes alongside poverty.
+
+The narrower question of fatal deprivation of food requires a separate extraction of external-cause and multiple-cause codes, followed where possible by contextual evidence. We do not have that extraction here. It would be equally improper to invent a poverty-starvation total or declare it zero.
+
+Source: [NCHS, Deaths: Final Data for 2022, NVSR 74(4), PDF page 44](https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-04.pdf#page=44).
 
 **II.A.6 — ICD-10 classifications**
 
-[Insert body text — ICD-10 classifications.]
+Mortality coding is a classification system, not a complete social history. The following code map is a working extraction specification; individual code descriptors and coding rules must be checked against the mortality ICD-10 version applicable to each year, not merely US clinical ICD-10-CM billing codes.
+
+| Code | Working description |
+|---|---|
+| E40 | Kwashiorkor |
+| E41 | Nutritional marasmus |
+| E42 | Marasmic kwashiorkor |
+| E43 | Unspecified severe protein-energy malnutrition |
+| E44 | Moderate or mild protein-energy malnutrition |
+| E45 | Retarded development following protein-energy malnutrition |
+| E46 | Unspecified protein-energy malnutrition |
+| E50–E64 | Other nutritional deficiencies and sequelae |
+| X53 | Lack of food (external cause) |
+| T73.0 | Effects of hunger (nature of injury) |
+
+X53 and T73.0 are not interchangeable with E40–E46. External cause and nature-of-injury codes can describe the same event. A union of record identifiers, rather than a sum of code frequencies, is required to count distinct deaths. Other relevant circumstances, including neglect, require case-specific examination rather than automatic attribution.
+
+Retrieval targets: [WHO ICD-10 browser](https://icd.who.int/browse10/2019/en); [CDC WONDER](https://wonder.cdc.gov/); [NCHS mortality coding manuals](https://www.cdc.gov/nchs/nvss/instruction-manuals.htm). Exact code-level extraction and manual verification remain outstanding.
 
 **II.A.7 — Underlying and contributing causes**
 
-[Insert body text — Underlying and contributing causes.]
+The underlying cause is the condition or external circumstance selected under mortality coding rules as initiating the fatal sequence. Other conditions can appear in that sequence or contribute separately. A person with severe nutritional depletion may die with infection, malignancy or another disease recorded as the underlying cause; nutritional depletion may be mentioned elsewhere or not recorded at all.
+
+For a defined code set $C$, let $U_C$ be records with an underlying cause in $C$ and $M_C$ records with any mention of $C$, using a multiple-cause dataset containing the underlying code. Then
+
+$$U_C\subseteq M_C,\qquad |M_C\setminus U_C|=|M_C|-|U_C|.$$
+
+For two overlapping code groups, $|A\cup B|=|A|+|B|-|A\cap B|$. This is a record-counting identity, not an attribution model. Public aggregate query results may not supply the overlap needed for every combination.
+
+A reproducible extraction should retain year, geography, resident status, age, code set, underlying/any-mention selection, suppression flags, denominator and download date. Never treat a suppressed cell as zero. Distinguish entity-axis and record-axis coding where relevant. No multiple-cause total is asserted in this draft.
+
+Retrieval target: [CDC WONDER multiple cause of death](https://wonder.cdc.gov/mcd.html).
 
 **II.A.8 — Historical mortality trends**
 
-[Insert body text — Historical mortality trends.]
+A single mortality year cannot establish a trend. Population ageing, changing disease prevalence, certification practices and coding revisions can change the number of recorded deaths even if age-specific risk is unchanged.
+
+The crude annual rate is
+
+$$r_t=100000\frac{D_t}{N_t},$$
+
+where $D_t$ is the number of resident deaths in the specified category and $N_t$ the corresponding population. For comparisons over time use age-specific rates and direct standardisation:
+
+$$r_t^{std}=\sum_a s_a r_{a,t},$$
+
+where $s_a$ are fixed standard-population weights summing to one. Specify the standard (normally the US 2000 standard for NCHS comparisons), age bands and treatment of unknown age. A change in counts alone is not evidence of a change in individual risk.
+
+The historical extraction should cover 1999 onward under ICD-10, using compatible final mortality datasets and separating provisional years. Extract E40–E46, E50–E64, X53 and T73.0 where available; distinguish underlying and multiple-cause counts. Report annual counts, crude and age-adjusted rates, age strata and uncertainty/suppression. Earlier ICD revisions require comparability analysis.
+
+The 2022 anchor above is verified against the published table. No historical mortality series has been independently extracted in this pass; no trend magnitude or causal explanation is asserted. The outstanding series belongs in Appendix C.
+
+Retrieval target: [CDC WONDER](https://wonder.cdc.gov/).
 
 **II.A.9 — Age-specific prevalence and mortality**
 
-[Insert body text — Age-specific prevalence and mortality.]
+Age matters both for household exposure and clinical vulnerability. USDA reports that 12.3 million adults lived in very-low-security households in 2024. Among households with children, 18.4% experienced food insecurity, 9.1% experienced insecurity affecting children as well as adults, and 0.9% experienced very low security affecting children as well as adults. Approximately 751,000 children lived in households in which at least one child experienced very low security. None of these figures is an individual diagnosis count.
+
+The NCHS 2022 malnutrition mortality row provides the following age breakdown for older adults:
+
+| Age | Underlying E40–E46 deaths |
+|---|---:|
+| Under 65 (derived remainder) | 1,387 |
+| 65–74 | 2,632 |
+| 75–84 | 5,366 |
+| 85+ | 11,167 |
+| Total | 20,552 |
+
+The three older groups total 19,165, or approximately 93.25% of the recorded deaths. This is the share of deaths, not an age-specific mortality rate. The under-65 remainder is not a child count. Age denominators are required to compare risks.
+
+The concentration among older people warrants investigation of frailty, disease, disability, isolation, food preparation, transport and care arrangements. It does not establish poverty as the cause of every death. Conversely, younger people may experience substantial nutritional harm without appearing in this mortality category.
+
+Outstanding: reconcile person-level older-adult and child food insecurity counts, age-specific population denominators and mortality rates; distinguish community-dwelling from institutional populations. Do not combine estimates from different years as though they describe the same cohort.
+
+Sources: [USDA key statistics](https://ers.usda.gov/topics/food-nutrition-assistance/food-security-in-the-us/key-statistics-graphics); [USDA charting the essentials](https://ers.usda.gov/data-products/ag-and-food-statistics-charting-the-essentials/food-security-and-nutrition-assistance); [NCHS 2022 final mortality, PDF page 44](https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-04.pdf#page=44).
 
 **II.A.10 — Disability-specific prevalence and overlap**
 
-[Insert body text — Disability-specific prevalence and overlap.]
+Disability can affect both the resources available to purchase food and the practical ability to obtain, prepare and consume it. A household survey focused on resource-related food insecurity cannot capture every functional barrier.
+
+USDA's 12 November 2024 analysis of 2023 household data reports:
+
+| Household characteristic | Food insecurity | Very low food security |
+|---|---:|---:|
+| Adult outside labour force because of disability | 33.9% | 16.4% |
+| Adult aged 18–64 with disability, not outside labour force because of it | 28.3% | 13.5% |
+| No adult with disability | 10.5% | 3.4% |
+| Adult aged 65+ with disability | 11.1% | Not extracted |
+
+The first group's very-low-security prevalence is approximately $16.4/3.4=4.82$ times the no-adult-disability group's prevalence. This is an unadjusted household prevalence ratio, not an individual causal risk ratio. The categories must be checked for their precise assignment rules before combining counts. These data describe 2023, not the 2024 national totals above.
+
+For planning, let $F$ denote people experiencing a defined nutritional exposure, $D$ disability and $O$ older age, all measured in the same population and period. The number of affected people in either priority group is
+
+$$|F\cap(D\cup O)|=|F\cap D|+|F\cap O|-|F\cap D\cap O|.$$
+
+Without the joint count, a sum double-counts some older disabled people. Adding children, carers or other groups requires the same discipline. Household disability prevalence cannot be multiplied by the national number of disabled individuals to estimate affected individuals. Disability definitions also differ across surveys and administrative programmes.
+
+Source: [USDA ERS, Prevalence of food insecurity differs by disability status in 2023](https://www.ers.usda.gov/data-products/charts-of-note/110370). Outstanding: obtain weighted joint person-level estimates, survey universe and disability definitions; investigate institutional exclusions and functional access; reconcile with Appendix F before costing interventions in Act IV.
+
+**Part II.A determination.** Federal evidence establishes resource-related reductions in intake, including reported whole-day deprivation and weight loss, and independently establishes recorded fatal malnutrition. It does not establish a national count of deaths specifically attributable to economic starvation. Historical mortality trends, narrow external-cause counts, multiple-cause overlap and demographic reconciliation remain open. The next part examines what inadequate nutrition does to the body — because a death certificate is a rather late point at which to start taking an interest.
+
 
 ### Part II.B — The clinical reality
 
