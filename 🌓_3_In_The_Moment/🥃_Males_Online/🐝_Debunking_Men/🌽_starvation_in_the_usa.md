@@ -1330,63 +1330,208 @@ Retrieval date: 8 December 2026. Search-returned excerpts were consulted; this i
 
 **II.E.1 — Normalisation of deprivation**
 
-[Insert body text — Normalisation of deprivation.]
+The preceding histories invite a question about the present: how does a society become accustomed to deprivation which it possesses the material capacity to prevent? Normalisation does not require everybody to approve of suffering. It can occur when suffering becomes an expected background condition, when administrative categories conceal its severity, or when responsibility is dispersed among institutions until nobody considers the outcome their business.
+
+Consider the American household described in Interlude I. A supermarket remains stocked, the national economy continues to grow, and a person misses meals because their resources do not stretch to the end of the month. Each observation can be true simultaneously. If the first two observations are treated as evidence that the third cannot matter, aggregate prosperity has become a means of concealing individual deprivation.
+
+Historical literacy is useful here because it allows us to examine the assumptions by which earlier societies reconciled economic success with human suffering. The existence of an analogous assumption today is a reason to investigate, not proof of direct historical descent. Normalisation should be tested through contemporary administrative records, political language, outcome measures and responses to documented harm.
 
 **II.E.2 — Economic usefulness and entitlement to survival**
 
-[Insert body text — Economic usefulness and entitlement to survival.]
+Under slavery, the economic usefulness of an enslaved person was central to the institution's commercial logic. The person's independent entitlement to control their body and labour was denied. The abolition of slavery rejected ownership of human beings; it did not necessarily eliminate every cultural habit of evaluating people primarily through their usefulness to others.
+
+We should be particularly alert to a modern proposition that a person must demonstrate sufficient economic usefulness before their nutritional needs warrant attention. A child, a retired worker, a person with advanced cancer and a person unable to obtain employment do not have identical economic circumstances. They do have nutritional requirements. Their entitlement to humane treatment is not a function of their expected contribution to GDP.
+
+There is also an economic contradiction. As Part II.B established, nutritional deterioration can undermine the capacity to work. Making adequate nutrition contingent upon a capacity which adequate nutrition helps sustain may frustrate the very objective of increasing participation. This is a mechanism to investigate, not an assertion that all employment conditions or contributory insurance arrangements are illegitimate.
 
 **II.E.3 — Deprivation and labour discipline**
 
-[Insert body text — Deprivation and labour discipline.]
+The ability to refuse an unsafe or exploitative arrangement depends partly upon the availability of alternatives. If refusing work means losing access to food, the practical bargaining position of a worker is altered. This is not equivalent to legal enslavement, but it is relevant to the economics of bargaining and to the assessment of coercion.
+
+A simple illustrative model compares the usable resources available under two options: accepting an employment offer, or declining it while seeking another. Let $R_a$ and $R_d$ denote resources after necessary costs, and $N$ the cost of adequate subsistence. If $R_d<N$, declining may entail deprivation even where the offered work is unsuitable. Improving the alternative can increase bargaining power without removing the incentive to accept a suitable job.
+
+The empirical investigation must distinguish wages, working conditions, local vacancies, transport, childcare, disability accommodations, benefit rules and actual nutritional outcomes. It should test whether a particular rule increases sustained employment or merely increases immediate pressure to accept work. Employment entry, retention, earnings and health are separate outcomes. The objective is not to make work unnecessary; it is to avoid making hunger an instrument of labour discipline.
 
 **II.E.4 — Neglect, knowledge and intent**
 
-[Insert body text — Neglect, knowledge and intent.]
+We must not infer intention from outcome alone. An institution may produce harm through deliberate action, conscious disregard of a known risk, inadequate investigation, administrative error or an unforeseeable event. These distinctions matter both morally and legally.
+
+The accountability framework in Part II.D requires a dated record of warnings, authority, available alternatives, decisions, implementation and subsequent correction. An initial failure may have been genuinely unexpected; continuation after credible warnings raises a different question. A warning establishes notice only to the extent that its receipt, content and relevance can be demonstrated.
+
+The investigation should also identify whether an institution measured what it was responsible for delivering. If a nutrition programme records reductions in expenditure but not interruptions in treatment, its reporting may be inadequate even if the reported expenditure reduction is accurate. Failure to measure an outcome is not proof that the outcome was deliberately concealed. It is a reason to demand better evidence.
 
 **II.E.5 — Racialisation of poverty and deservingness**
 
-[Insert body text — Racialisation of poverty and deservingness.]
+Racialisation can occur when a material condition is represented as a characteristic of a racial group, or when judgements about entitlement become attached to racial identity. Poverty then ceases to be understood primarily as a condition requiring explanation and becomes a supposed indication of the character of those experiencing it.
+
+This can distort policy in two directions. It can obscure the structural barriers experienced by Black Americans, including the legacy of exclusion from assets and opportunities. It can also render poverty among white Americans less visible when the prevailing public image of deprivation does not resemble them. Neither proposition implies that every member of either population shares the same experience.
+
+The appropriate evidence includes legislative debates, administrative decisions, historical media, survey research and distributional outcomes. Disparity alone cannot establish the motives of legislators or the beliefs of individual voters. Conversely, a facially neutral rule may have unequal effects because the population to which it applies is already unequally situated.
 
 **II.E.6 — Institutional continuity after abolition**
 
-[Insert body text — Institutional continuity after abolition.]
+Continuity should be demonstrated through identifiable mechanisms: retained legal rules, occupational exclusions, unequal access to land and credit, local administrative discretion, inherited wealth and the transmission of political ideas. Abolition is a decisive legal discontinuity; subsequent discrimination must be investigated on its own evidence.
+
+The original 1935 Social Security coverage exclusions provide a useful test case. Agricultural and domestic employment were outside the initial old-age insurance coverage. Larry DeWitt's 2010 historical analysis uses 1930 occupational data to estimate that these two categories encompassed 65% of Black workers and 27% of white workers, while white workers constituted approximately 74% of workers in those excluded categories [IIE-01]. These are reconstructed occupational exposures, not observed individual benefit denials.
+
+DeWitt argues that administrative feasibility, rather than racial intent, explains the original exclusions. Jon C. Dubin's 2026 chapter explicitly challenges that interpretation, examining Southern legislators' interests in the postbellum labour system and the relationship between insurance and locally administered assistance [IIE-02]. The latter source was retrieved as a chapter summary, not a full-text review. We should not pretend that this historiographical dispute has been resolved here.
+
+What is established for our purposes is the possibility of a rule with both disproportionate racial exposure and substantial cross-racial reach. Its origin, purpose, implementation and subsequent amendments require separate documentary investigation. The example concerns retirement insurance, not direct proof of a historical cause of present-day hunger.
 
 **II.E.7 — Contemporary poverty and food insecurity by race**
 
-[Insert body text — Contemporary poverty and food insecurity by race.]
+The federal evidence permits us to examine present-day distribution without treating racial categories as explanations in themselves.
+
+| Household reference person's race/ethnicity | Food insecurity, 2024 |
+|---|---:|
+| All households | 13.7% |
+| White, non-Hispanic | 10.1% |
+| Black, non-Hispanic | 24.4% |
+| Hispanic | 20.2% |
+| Other, non-Hispanic | 11.9% |
+
+Source: USDA ERS, ERR-358, figure 5 [IIE-03]. These are household prevalence estimates classified by the reference person, not individual racial prevalence. The Black-to-white non-Hispanic prevalence ratio is approximately 2.42; the absolute difference is 14.3 percentage points. Neither is adjusted for other household characteristics. The same report identifies an increase in very low food security among Black non-Hispanic reference-person households from 8.7% in 2023 to 10.5% in 2024.
+
+The Census official poverty measure supplies a different view of deprivation. In 2024, approximately 35.88 million people were below the official poverty threshold, including 14.56 million non-Hispanic White-alone people. The respective prevalence estimates were 10.6% nationally and 7.6% for that group [IIE-04]. Black-alone poverty prevalence was 18.4%, American Indian and Alaska Native-alone prevalence 19.3%, and Hispanic prevalence 15.0% [IIE-05]. Hispanic origin may overlap racial categories in these Census figures. These are not mutually exclusive rows suitable for summation.
+
+The evidence supports both the existence of pronounced racial disparities and substantial deprivation among white Americans. It does not identify the proportion of either population whose poverty is attributable to historical discrimination. Poverty and food insecurity are different measures, and the Census person-level figures must not be multiplied by USDA household rates.
 
 **II.E.8 — White working class and inherited economic assumptions**
 
-[Insert body text — White working class and inherited economic assumptions.]
+There is a particular cost to refusing to engage with Black history: it can deprive contemporary white working-class Americans of the historical vocabulary needed to recognise arrangements which also disadvantage them.
+
+If an economic assumption was developed, justified or entrenched in a context where the deprivation of Black people was considered acceptable, there is no guarantee that the assumption will remain confined to Black people. Once embedded in administrative practice, it may operate through occupational categories, income thresholds, geography or assessments of deservingness. The contemporary reach of a mechanism may therefore be wider than its original political justification.
+
+This is not a claim that white poverty is a new phenomenon, that all poor white Americans descend from slaveholders, or that the harms of slavery are interchangeable with modern working poverty. Nor should Black history have to demonstrate a benefit to white people to warrant study. The moral case for understanding slavery and racial injustice stands independently.
+
+The practical argument is that historical ignorance can obstruct recognition of shared economic problems. A worker in a declining industrial town may have more immediate material interests in common with a worker of another race than with a wealthy person of their own race. That is a proposition about circumstances and interests, not an instruction about political identity. Class itself requires definition: income poverty, occupation, wealth and employment insecurity are not interchangeable.
 
 **II.E.9 — Cross-racial economic interests and cooperation**
 
-[Insert body text — Cross-racial economic interests and cooperation.]
+Food affordability, safe employment, accessible healthcare, bargaining power and reliable local infrastructure are potential shared interests. Cooperation does not require denying unequal historical starting points or contemporary discrimination. Indeed, a cooperative arrangement that ignores unequal access to capital, transport or decision-making may reproduce the exclusions it was intended to address.
+
+Part IV will examine agricultural cooperatives, community food production, mutual aid and local food distribution as practical institutions. Their success should be assessed through membership access, governance, prices, nutritional outcomes, financial sustainability and the distribution of benefits. Historical examples of interracial labour and cooperative organisation should be investigated alongside examples of exclusion and conflict; neither solidarity nor division should be assumed universal.
+
+A useful design principle is universal nutritional entitlement with additional support proportionate to actual barriers. Universal access and targeted remedies are not mutually exclusive. A person need not establish that their neighbour is less deserving in order to justify their own dinner.
 
 **II.E.10 — Historical literacy as collective error detection**
 
-[Insert body text — Historical literacy as collective error detection.]
+Historical literacy can function as a form of institutional quality assurance. It allows a society to recognise recurring patterns: confusing productive output with individual welfare, treating deprivation as evidence of moral failure, making relief inaccessible to those most in need, and withdrawing services before replacements are operational.
+
+The method is not to identify a superficial resemblance and announce that history has repeated itself. It is to formulate a mechanism, identify the historical evidence, trace any claimed transmission, test contemporary operation and examine rival explanations. Where transmission cannot be established, the historical example may still serve as a warning or comparative case, but should not be represented as a demonstrated genealogy.
+
+For policy review, ask whether an assumption is empirically justified, whether it is inherited rather than independently tested, who bears the cost if it is wrong, and whether a less harmful alternative is available. Preserve dissenting evidence and record revisions. Historical education should increase the capacity to correct policy, not merely supply a vocabulary for condemning opponents.
 
 **II.E.11 — British and European accountability**
 
-[Insert body text — British and European accountability.]
+This analysis is written from a British perspective, not from a position of British exemption. Britain's participation in Atlantic slavery, imperial extraction and the administration of Irish famine relief requires the same attention to evidence and responsibility. Part II.D has already examined the distinction between crop failure and the management of its consequences in Ireland.
+
+British poor-law traditions, including the workhouse and the principle of less eligibility, provide further comparative research targets for the relationship between relief and deterrence. Their statutory and administrative histories must be examined in context; they cannot simply be treated as the origin of every American welfare condition. European societies also differ substantially in their histories, institutions and contemporary provision.
+
+We should be prepared to apply the same tests to British benefit administration, disability support, food affordability and healthcare access that we apply to American institutions. National pride is not a substitute for an outcome measure. Nor does historical accountability require attributing personal guilt to people merely because of their nationality or ancestry.
 
 **II.E.12 — Absolute counts and prevalence equations**
 
-[Insert body text — Absolute counts and prevalence equations.]
+Let $N_g$ be the population of a defined group and $A_g$ the number affected by a defined condition. The prevalence is:
+
+$$P_g=\frac{A_g}{N_g},\qquad A_g=N_gP_g.$$
+
+For two groups, the prevalence ratio is $P_1/P_2$ (where $P_2>0$), and the prevalence difference is $P_1-P_2$. The share of all affected people belonging to group $g$ is $A_g/\sum_j A_j$ only when the groups form an exhaustive, mutually exclusive partition.
+
+An illustrative population of 1 million with 25% prevalence contains 250,000 affected people. Another population of 5 million with 10% prevalence contains 500,000 affected people. The first experiences 2.5 times the prevalence; the second contains twice the absolute number. Both findings matter: prevalence informs disparity analysis, while absolute counts inform service capacity. Neither establishes causation.
+
+In the Census data above, non-Hispanic White-alone people account for approximately $14.56/35.88=40.6\%$ of all people in official poverty. This is a derived share of persons in poverty, not a food-insecurity rate or a count of the white working class. The published estimates are rounded and subject to sampling uncertainty. For a full USDA count reconciliation, extract weighted household denominators and counts from the same report and use its survey variance methodology. Do not reconstruct exact counts from rounded percentages or mix different survey universes.
 
 **II.E.13 — Contemporary American determination**
 
-[Insert body text — Contemporary American determination.]
+The American evidence establishes that nutritional deprivation exists within a highly productive economy; that it includes interruptions to the quantity of food consumed; and that recorded fatal malnutrition exists, although the economic attribution of individual deaths remains unresolved. The burden is unequally distributed across household circumstances, including race and disability. There is no empirical basis here for treating deprivation as exclusively a problem of one racial population.
 
-[Insert act determination — findings, limitations and transition.]
+The historical evidence establishes that institutions can organise access to subsistence around coercion, extraction or deterrence. It also identifies a concrete example of occupational exclusion with unequal racial exposure and wider cross-racial reach. It does not establish a single unbroken causal chain from slavery to every contemporary nutritional outcome. That stronger claim would require substantially more evidence.
+
+Our normative determination is that access to adequate nutrition should not depend upon racial identity, economic usefulness or the ability to navigate avoidable administrative barriers. Our empirical determination is that both absolute burden and disproportionate exposure must inform policy. Our historical determination is that studying the origins of institutional assumptions can improve contemporary error detection, provided the distinction between analogy and demonstrated continuity is maintained.
+
+**Part II.E — Evidence and verification register**
+
+| ID | Source | Status and scope |
+|---|---|---|
+| IIE-01 | Larry DeWitt, *The Decision to Exclude Agricultural and Domestic Workers from the 1935 Social Security Act*, Social Security Bulletin 70(4), 2010, table 1. https://www.ssa.gov/policy/docs/ssb/v70n4/v70n4p49.html | Relevant excerpts and table retrieved; interpretation contested; original Census and legislative records pending. |
+| IIE-02 | Jon C. Dubin, *The Social Security Act in Racial and Historical Context*, 2026. https://doi.org/10.1017/9781009859004.002 | Publisher chapter summary retrieved; full text pending. |
+| IIE-03 | USDA ERS, *Household Food Security in the United States in 2024*, ERR-358, figure 5 and accompanying discussion. https://www.ers.usda.gov/media/9161/err-358.pdf | Relevant report excerpt retrieved; weighted count and variance extraction pending. |
+| IIE-04 | US Census Bureau, *Poverty in the United States: 2024*, P60-287, table A-1. https://www2.census.gov/library/publications/2025/demo/p60-287.pdf | Relevant table excerpt retrieved; arithmetic share reproduced. |
+| IIE-05 | Congressional Research Service, *Poverty in the United States in 2024*, R48854, figure 4. https://www.everycrsreport.com/files/2026-02-11_R48854_d5b09997495459296d059bd0ae1e97736353c7d8.pdf | Figure excerpt retrieved; Census-derived rates, not independent replication. |
+
+Retrieval date: 8 December 2026. Outstanding: legislative and administrative genealogy; original occupational records; historical discourse and public opinion evidence; contemporary race-by-income-by-disability cross-tabulations; cooperative histories; British poor-law primary sources; survey uncertainty and adjusted models. The bargaining and population examples are hypothetical. The historical literacy framework is analytical synthesis, not a validated causal model.
+
+**Act II determination — Findings, limitations and transition**
+
+Act II establishes that the American nutritional problem cannot be reduced to the quality of an otherwise universally adequate caloric supply. Federal household survey evidence documents reduced intake and interruptions to eating; mortality records document fatal malnutrition. The clinical investigation explains why morbidity, functional deterioration and developmental harm must be considered before death occurs. The economic investigation identifies mechanisms by which deprivation can undermine participation and increase demand for assistance.
+
+The evidence does not yet quantify deaths specifically attributable to economic starvation, establish the full historical mortality series, or determine the causal savings achievable through a particular intervention. The demographic overlaps, clinical reference audit and intervention-specific counterfactuals remain outstanding. Historical comparison has identified mechanisms and research questions, not equivalence between contemporary America and historical atrocities.
+
+We can nevertheless proceed to examine the performance of institutions charged with delivering nutritional assistance. If the material capacity exists, the next question is whether administrative decisions preserve or diminish the capacity to translate it into actual nourishment. That investigation must distinguish authority, expenditure, physical delivery, clinical outcomes and attribution. It must also distinguish genuine efficiency from the displacement of costs and the destruction of useful capacity.
+
+Before turning to the economics of dismantling, Interlude II returns to a deceptively simple observation: the food already exists.
+
 
 ---
 
 ## 🎬 Interlude II — The food already exists
 
-[Insert body text — 🎬 Interlude II — The food already exists.]
+*From the material achievements of agriculture to the institutional machinery of nourishment.*
+
+Consider a warehouse containing food intended for humanitarian assistance. This is an illustrative scene, not a reconstruction of a particular inspected warehouse.
+
+The farmer has already grown the crop. Somebody has harvested it, somebody has processed it, somebody has manufactured the packaging and somebody has transported the finished product. The food has been purchased. It occupies a physical space. It has weight, volume, nutritional content and a finite useful life.
+
+Somewhere else, somebody needs to eat.
+
+The extraordinary thing about this situation is how much of the difficult work has already been accomplished. We do not need to invent agriculture. We do not need to wait for a technological breakthrough that allows us to manufacture food. We have already mobilised land, labour, energy, machinery, capital and expertise to produce the thing that is required.
+
+What remains is to connect the two ends of the process.
+
+### The work between the warehouse and the person
+
+That connection is itself an achievement. It requires people who know where assistance is needed, who can arrange transport, maintain storage conditions, negotiate access, inspect supplies and organise distribution. Where the intended recipient is a severely malnourished child, it may also require specialist nutritional products, clinical assessment, treatment of associated illness and continued monitoring.
+
+A sack of grain and a course of therapeutic nutrition are not interchangeable. Nor is the delivery of either necessarily sufficient to establish recovery. Different forms of deprivation require different interventions.
+
+The people who perform this work are part of the productive system. Their contribution is less visible than the machinery that harvests a crop, but the nutritional outcome depends upon both. Local knowledge, relationships with communities, established transport arrangements and clinical competence cannot necessarily be purchased or reconstructed at a moment's notice.
+
+We have become very good at producing things. We should be equally interested in the expertise required to make those things useful.
+
+### The food does not know that its paperwork has changed
+
+Imagine that an administrative review interrupts the arrangements for moving the food. A payment is delayed. A contractor receives instructions to suspend work. A local organisation cannot establish whether its expenditure will be reimbursed. A subsequent exemption permits certain activities, but the people who would normally undertake them are no longer available or cannot obtain the necessary authorisation.
+
+The food remains in the warehouse. The administrative status of the programme has changed; the biological requirements of its intended recipients have not.
+
+This is not an argument against reviewing public expenditure. There may be excellent reasons to investigate procurement, renegotiate contracts, improve quality control or replace an ineffective delivery arrangement. The question is whether the review is designed to preserve the useful functions of the system while those decisions are made.
+
+Time is not neutral in a nutritional emergency. Food can deteriorate in storage. Transport opportunities can be missed. A child requiring treatment cannot necessarily wait for the next financial quarter. A temporary interruption can have consequences that are not temporary.
+
+Nor should we assume that every warehouse containing undistributed food represents administrative failure. Prepositioning supplies is a legitimate means of reducing response times. The distinction is between stock deliberately maintained for future use and stock whose useful deployment is being unnecessarily obstructed. We will need evidence of allocation, condition, timing and actual delivery to establish which is which.
+
+### What exactly have we saved?
+
+Suppose that we have already paid to produce and purchase food, but subsequently decide not to incur the expenditure necessary to deliver it. There may be a genuine reduction in future transport expenditure. That is not necessarily equivalent to a reduction in the cost of achieving the original humanitarian objective.
+
+If the food is ultimately discarded, we have also lost the opportunity to obtain the benefit for which the earlier expenditure was incurred. If we must purchase replacement supplies, pay for additional storage or reconstruct the distribution arrangements, further costs may arise. If the intended recipients deteriorate clinically, the consequences may be borne by families, healthcare providers, other governments or charitable organisations rather than by the department reporting the saving.
+
+We must not count the original purchase twice, or assume that every interruption produces all of these consequences. We must establish which costs were already incurred, which were genuinely avoided, which additional costs arose and which useful outcomes were lost. Some expenditure may have been unnecessary in the first place. Some supplies may be redirected successfully. These are empirical questions.
+
+But if the principal achievement of an efficiency programme is that we have managed to spend money growing food without managing to feed anybody with it, I would suggest that the efficiency calculation requires another look.
+
+### From abundance to administration
+
+The argument about abundance is therefore not finished when we establish that the food exists. It is finished only when we establish what happens to it and whether the people who require nourishment can obtain it.
+
+In Act III we will examine the American foreign assistance restructuring associated with DOGE. We will investigate formal authority and practical responsibility, humanitarian exemptions, procurement and storage, treatment interruptions, oversight findings, subsequent restoration and the accounting of claimed savings. We will distinguish documented losses from supplies at risk, observed clinical outcomes from projected outcomes, and the consequences of particular administrative decisions from pre-existing problems and other causes.
+
+We are not going to assume that every harmful outcome was intended, nor that every expenditure was justified. We are going to ask whether the decisions improved the relationship between resources consumed and useful outcomes achieved.
+
+The food already exists. The question is what we have done with the machinery that gets it to the person who needs it.
+
+*Evidence note: the warehouse and administrative sequence are illustrative, not findings about a named facility or contractor. The economic discussion distinguishes sunk expenditure, prospective savings, opportunity costs and incremental losses. No new empirical estimates or decision-level attributions are introduced here. Documentary findings and their limitations are reserved for Act III and Appendix K.*
 
 ---
 
