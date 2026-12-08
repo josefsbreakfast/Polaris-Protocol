@@ -2510,51 +2510,211 @@ We have spent three acts establishing that food can exist without reaching the h
 
 ## 🎬 Interlude III — Margaret and Edna
 
-[Insert body text — 🎬 Interlude III — Margaret and Edna.]
+*An illustrative account of relational knowledge, preventative healthcare and productive human infrastructure. Margaret and Edna are fictional; the clinical possibilities are not diagnoses or reported patient outcomes.*
+
+### Something is different
+
+Margaret and Edna have known one another for years. They see each other at the community garden, occasionally have lunch together and disagree about the correct way to grow tomatoes. Neither has been formally commissioned to provide a service to the other.
+
+One afternoon Margaret notices that Edna's skirt is rather loose. Edna has lost weight. She seems quite pleased about it, actually. She has been told often enough that losing weight is supposed to be good for her.
+
+Margaret is less convinced. Edna has not been trying to lose weight. She has been unusually tired, has not been coming to the garden as often and seems to be drinking an extraordinary amount of water.
+
+Margaret asks whether she has mentioned any of this to her doctor.
+
+Edna thinks she is making a fuss.
+
+Margaret, who has known Edna long enough to be thoroughly unimpressed by this particular argument, suggests that she make an appointment anyway. She offers to help if arranging it is difficult.
+
+There is no diagnosis at the community garden. There is no clinical examination beside the tomatoes. There is simply somebody who has noticed that another human being is not quite herself.
+
+### What Margaret knows
+
+Unintentional weight loss can accompany malignancy, uncontrolled diabetes, thyroid disease, malabsorption, depression, swallowing difficulties, medication effects, inadequate food intake and a number of other conditions. It warrants assessment rather than automatic congratulation.
+
+Suppose, for the purposes of this example, that Edna has developed poorly controlled diabetes. Inadequate effective insulin action can result in hyperglycaemia, urinary glucose loss, osmotic diuresis, dehydration and, in sufficiently severe insulin deficiency, the breakdown of fat and muscle. A person may lose weight whilst becoming increasingly unwell. Severe metabolic decompensation can be life-threatening; some patients require urgent insulin treatment and hospital care.
+
+Alternatively, Edna might have a malignancy for which earlier investigation could alter her treatment options. Or she might simply be unable to afford sufficient food. Margaret cannot distinguish these possibilities by looking at her friend's skirt.
+
+She does not need to. Her contribution is recognising a change and encouraging appropriate assessment. Diagnosis and treatment remain the responsibility of qualified clinicians, and Edna retains the right to make decisions about her own care.
+
+An application can record Edna's weight if somebody measures it. Margaret might notice that Edna's skirt no longer fits before anybody has thought to weigh her.
+
+This is not an argument against applications. It is an argument about where information comes from.
+
+### The information that does not yet exist in a database
+
+The preceding acts have examined the difference between food existing and food reaching somebody who needs it. A similar distinction applies to information. A technically excellent clinical information system cannot reliably act upon a symptom that has not been recognised, communicated or recorded.
+
+Margaret possesses a form of contextual knowledge generated through ordinary social contact. She knows approximately how much energy Edna usually has, what she enjoys eating and whether her recent absence is unusual. None of this requires continuous observation, a formal monitoring arrangement or access to Edna's medical records.
+
+Nor is Margaret infallible. She may mistake an intentional change for illness, miss a significant symptom or misunderstand what Edna tells her. The value lies in an additional opportunity for recognition, not in the elimination of uncertainty.
+
+The appropriate technological contribution might be a more accessible appointment system, a reliable means of communicating symptoms, a reminder requested by Edna or better clinical coordination. These tools can reduce the work required to obtain care. They cannot be presumed to reproduce the relationship that prompted the enquiry in the first place.
+
+And no, Edna does not need to be monitored continuously in order to benefit from having a friend.
+
+### The economic contribution of a cup of tea
+
+Suppose Edna obtains appropriate assessment sooner than she otherwise would have done. Depending on the diagnosis and circumstances, earlier intervention might reduce the severity of a subsequent illness, avoid an emergency admission or preserve her ability to live independently. None of these outcomes is guaranteed. Establishing the incremental effect would require a credible comparison with what would otherwise have happened.
+
+Nevertheless, the mechanism is sufficiently intelligible to merit investigation. The activity that produced the opportunity for earlier intervention was not necessarily funded through a healthcare budget. It may have been supported by a community garden, an accessible bus route, a shared kitchen or somewhere warm and pleasant to sit.
+
+The garden also produces food. It provides opportunities for movement, learning, conversation and participation. Edna may have been the person who taught Margaret how to propagate a particular plant. Their relationship is reciprocal, although neither woman needs to maintain a balance sheet of favours.
+
+An economic appraisal that counts only the market value of the tomatoes may miss much of what the garden makes possible. Conversely, it would be equally misleading to attribute every subsequent improvement in either woman's health to the garden or to count the same benefit repeatedly under different headings.
+
+We need to investigate these wider contributions properly, not invent a financial return because we like the idea.
+
+### Margaret is not a free healthcare service
+
+There is a temptation, once the economic value of informal care has been recognised, to treat it as a convenient means of reducing formal expenditure. This is particularly unhelpful where the labour concerned has historically been expected of women without adequate recognition or support. Men who undertake caring work should not be discouraged from doing so either.
+
+Margaret is entitled to be tired. She is entitled to go on holiday. She is entitled to have her own health needs, to decline a responsibility and to spend an afternoon in the garden without being assigned a caseload.
+
+Edna is entitled to healthcare whether or not she has a Margaret. A community with strong relationships can complement a functioning health service; it cannot discharge the state's obligations by supplying an unlimited reserve of unpaid women.
+
+The policy objective is to make participation easier and formal support more accessible, not to convert friendship into compulsory labour. Accessible transport, affordable food, suitable public space and properly staffed clinical services are complementary investments. They also allow people who need support to contribute in ways that suit their own abilities and preferences.
+
+### What abundance could actually mean
+
+We have considered technological systems capable of producing extraordinary quantities of food, and administrative systems capable of interrupting its delivery. We have considered the costs of allowing a treatable condition to become an emergency and the difficulties of reconstructing institutional capacity after it has been lost.
+
+Margaret and Edna remind us that productive capacity also exists outside the factory, the government department and the hospital. Some of it exists in the relationships through which people learn, notice, cooperate and help one another.
+
+There is considerable scope for technology to support these activities. There is rather less justification for assuming that an activity has no value simply because its output is not immediately visible in a financial account.
+
+Margaret is not an inefficient legacy system awaiting replacement.
+
+She is growing tomatoes with her friend.
+
+The next act asks what public policy could do to make that sort of ordinary, productive human life more possible — and what it might stop doing that makes it unnecessarily difficult.
+
 
 ---
 
 ## 🎬 Act IV — What abundance could actually mean
 
-[Insert act opening — key story, complaint and central question.]
+Margaret and Edna are not waiting for the invention of agriculture. Nor are they waiting for a technological singularity before they can have lunch. The productive achievements examined in Act I already make a substantially better nutritional settlement possible. The question is how to organise access to those achievements without destroying the autonomy of the people whom they are intended to benefit.
+
+The complaint underlying this Act is that we have become remarkably adept at measuring the production of commodities while remaining less adept at establishing whether the people who need them can actually use them. A supermarket full of food is a considerable achievement. It is not, by itself, a nutritional intervention for somebody who cannot afford its contents, reach its premises or prepare what it sells.
+
+The central question is therefore constructive: what would it cost, economically and institutionally, to ensure that nobody in America is left without adequate nutrition, and what productive capacity might such an investment release?
+
+We begin with existing American institutions rather than assuming that everything must be invented anew. Subsequent parts examine prevention, community production, mutual aid, technological augmentation and financing. The objective is not compulsory dependence upon government, charity, relatives or a particular technology. It is the practical freedom to live without involuntary nutritional deprivation.
 
 ### Part IV.A — Universal nutritional security
 
 **IV.A.1 — Defining the objective**
 
-[Insert body text — Defining the objective.]
+Universal nutritional security is a proposed outcome standard: every person should have reliable access to sufficient, safe and nutritionally appropriate food, with the practical means to consume it. This goes beyond the absence of starvation deaths and beyond the presence of sufficient aggregate calories. It incorporates the clinical distinctions established in Act II, including protein-energy malnutrition, micronutrient deficiency and disease-related nutritional needs.
+
+The standard does not require identical diets, compulsory participation or the elimination of every disease associated with nutrition. People retain the right to choose what they eat. Religious observance, cultural preferences, allergies, sensory needs and medically necessary restrictions are design considerations, not evidence of administrative inconvenience. Nor does nutritional security imply that a person must demonstrate economic productivity to qualify for food.
+
+The proposed measurement framework has five dimensions: affordability, physical access, nutritional adequacy, continuity and autonomy. Each requires a separate indicator. A household may meet an income threshold but lack transport; another may have groceries but no functioning cooker; another may have adequate energy intake but require specialist nutritional support. A national average cannot establish that every subgroup meets the standard.
+
+Success should be assessed through repeated household food-security surveys, measures of unmet access needs, clinically appropriate nutritional indicators and programme continuity. Report distributions by age, disability, geography and household composition rather than relying solely on aggregate improvement. Avoid making intrusive individual monitoring a condition of receiving ordinary food assistance.
 
 **IV.A.2 — Existing American nutrition infrastructure**
 
-[Insert body text — Existing American nutrition infrastructure.]
+America already operates a plural nutritional infrastructure. Federal programmes finance household purchasing, maternal and infant nutrition, school meals, emergency commodities and older people's services. State, tribal and local agencies administer provision; retailers, farmers, processors, schools, community organisations and healthcare providers perform different delivery functions.
+
+| Existing mechanism | Principal function | Gap to investigate |
+|---|---|---|
+| SNAP | Household food purchasing | Eligibility, benefit adequacy, take-up and access |
+| WIC | Maternal and early childhood nutrition | Enrolment, continuity and approved food access |
+| School breakfast and lunch | Meals during education | Holidays, absences and participation |
+| Summer nutrition programmes | Out-of-school provision | Geographic and seasonal coverage |
+| CACFP | Meals in eligible care settings | Provider participation and reimbursement |
+| TEFAP and food banks | Emergency food distribution | Reliability, suitability and local capacity |
+| FDPIR | Commodity provision to eligible households in participating areas | Tribal governance, choice and logistics |
+| Older Americans Act nutrition | Congregate and home-delivered meals | Waiting lists, frequency and accessibility |
+| Clinical nutrition services | Assessment and treatment | Coverage, referral and continuity |
+
+This is a functional map, not a complete statutory inventory. Programme rules, appropriations and participation vary by year and jurisdiction. The detailed expenditure baseline belongs in Appendix O; current eligibility and implementation changes require separate verification.
+
+The design principle is to repair interfaces before creating another administrative layer. A person leaving hospital may need a clinical diet, household purchasing assistance and temporary meal delivery simultaneously. These functions need not be administered by the same organisation, but the patient should not be left to coordinate them unaided. Existing public, charitable and commercial capacity should be assessed on performance rather than institutional label.
 
 **IV.A.3 — SNAP, WIC and school nutrition**
 
-[Insert body text — SNAP, WIC and school nutrition.]
+SNAP principally increases purchasing power through benefits usable for eligible foods. Its value includes preserving household choice and supporting ordinary retail distribution. Its limitations include eligibility exclusions, administrative churn, benefit adequacy and the assumption that recipients can turn groceries into meals. WIC has a different purpose: it supports eligible pregnant, postpartum and breastfeeding women, infants and young children through specified foods, nutrition services and referrals. It should not be treated as interchangeable with general household income support.
+
+School nutrition provides a further mechanism: food can reach children at a place they already attend. Universal school meals may reduce application burdens and stigma, while targeted reimbursement can concentrate resources. The relevant comparison includes participation, nutritional standards, kitchen capacity, staffing, food waste and the cost of administering eligibility. A school meal does not resolve weekend or holiday deprivation; summer benefits and meal provision must be assessed alongside the school-year system.
+
+A proposed continuity audit would follow the transitions between pregnancy, infancy, preschool, school entry, holidays and adolescence. It would also examine renewal delays, changes in household earnings, relocation and the loss of benefits at age boundaries. These are points at which otherwise useful programmes can fail to connect. Current federal and state rules must be checked before specifying legislative amendments, particularly following recent changes to SNAP law.
 
 **IV.A.4 — Older people’s nutrition**
 
-[Insert body text — Older people’s nutrition.]
+Older people may experience reduced appetite, difficulty shopping, impaired mobility, bereavement, dental problems, dysphagia or difficulty preparing meals. Income alone is an incomplete measure of need. The Older Americans Act Title III-C nutrition infrastructure already provides a platform for both shared meals and delivery to the home.
+
+In March 2026, the Administration for Community Living described a network of approximately 5,000 local providers serving nearly one million meals daily. Its 2024 participant survey reports that 93% of responding home-delivered meal participants felt the programme helped them remain independent; 58% said the meal supplied at least half of their daily food. These are participant-reported outcomes, not controlled estimates of avoided institutionalisation or hospital expenditure [IV.A-03–04].
+
+The policy question is how many people need provision but cannot obtain it, how frequently meals are available and whether the food meets individual requirements. A congregate meal may provide companionship and a route to other services; home delivery may be essential for someone unable to attend. Neither should be compulsory. A person should not have to surrender privacy or accept unwanted social contact to receive adequate nutrition.
 
 **IV.A.5 — Disability-related access**
 
-[Insert body text — Disability-related access.]
+The disability analysis in Act II established why equal nominal resources do not necessarily confer equal practical access. A person with limited dexterity may need prepared ingredients; someone with chronic pain may be unable to stand long enough to cook; a person with fatigue may need delivery or assistance. Sensory, cognitive and communication needs can affect shopping, food selection and administrative access. These are heterogeneous requirements, not a single disability diet.
+
+An accessibility assessment should consider the whole sequence from applying for assistance to eating the meal. Offer accessible written and telephone channels, in-person alternatives, reasonable accommodations, appropriate packaging and delivery options. Do not require a smartphone, unpaid carer or disclosure of unnecessary medical information as a universal condition of access.
+
+For costing, distinguish the ordinary food requirement from additional disability-related costs. If a suitable grocery basket costs $300 monthly and accessible preparation or delivery adds $90, a $300 purchasing benefit does not cover the full $390 requirement. This is an illustrative calculation, not a national disability cost estimate. Avoid counting the same additional cost in both disability support and nutrition budgets.
 
 **IV.A.6 — Household food budget shortfalls**
 
-[Insert body text — Household food budget shortfalls.]
+Feeding America's Map the Meal Gap 2026, using 2024 data, reports a national annual food budget shortfall of $33,644,026,788 and an average meal cost of $3.70. Its methodology uses reported additional food expenditure needs, adjusts for the estimated duration of food insecurity and applies geographic food-price adjustments [IV.A-01–02]. This refines the rounded $33.7 billion working figure used earlier in the manuscript; the difference is approximately $56 million. It is not a direct estimate of the cost of a comprehensive universal nutrition guarantee.
+
+Using the 47.9 million people living in food-insecure households reported in Act II as an illustrative denominator gives approximately $702 per person annually, or $58.53 monthly. This combines different statistical constructs and is not an individual benefit recommendation. The reported national shortfall divided by $3.70 yields approximately 9.09 billion meal-cost equivalents, not a count of meals actually missed.
+
+A household-specific model is more useful for implementation:
+
+$$G_h=\max(0,N_h+A_h-R_h)$$
+
+where $N_h$ is the cost of an adequate food basket, $A_h$ is additional access and preparation cost, and $R_h$ is the household's available food resources including existing benefits. All terms must refer to the same period. Summing residual gaps across households requires representative data and careful treatment of shared meals and overlapping benefits.
+
+The national shortfall is a useful scale reference. It excludes or incompletely captures some clinical, accessibility and delivery requirements, and does not establish how behaviour, prices or programme participation would respond to new provision. The financing scenarios later in Act IV must therefore remain scenarios until those components are reconciled.
 
 **IV.A.7 — Targeted versus universal coverage**
 
-[Insert body text — Targeted versus universal coverage.]
+Universal nutritional security need not mean that every American receives the same transfer. A universal service can be appropriate where marginal administrative costs, stigma or exclusion make means testing inefficient; targeted support can be appropriate where needs are concentrated or specialist provision is expensive. A mixed settlement could combine broadly accessible school meals and community facilities with income-related household assistance and clinically indicated services.
+
+For an illustrative population of 100,000 people, suppose 20,000 need $500 annually. A targeted programme reaching 80% of them distributes $8 million and leaves 4,000 people unserved. Perfect targeting would distribute $10 million. A universal $500 transfer distributes $50 million, before administration. These figures do not establish which programme is preferable: they omit taxation, take-up, other benefits, household responses and the value of provision to people outside the initial need category.
+
+Compare total cost, exclusion errors, inclusion errors, administrative burden, continuity and actual outcomes. A gradual taper may avoid abrupt benefit cliffs, but its fiscal and labour-market consequences require modelling. Universal access to an application or service is not the same as universal payment. The appropriate design is the least burdensome arrangement that reliably meets the objective without imposing unnecessary control over recipients.
 
 **IV.A.8 — Accessibility, preparation and delivery**
 
-[Insert body text — Accessibility, preparation and delivery.]
+The food must reach the plate. Purchasing power, retailer access, safe storage, cooking facilities, energy, water, time and physical ability all contribute to that outcome. Providing dried beans to a household without a working cooker may be an efficient commodity transaction but an ineffective meal intervention.
+
+A practical delivery portfolio should include ordinary grocery purchasing, accessible retail and transport, prepared meals, home delivery, community kitchens and temporary support after illness or discharge. Local providers should be able to select suitable mechanisms with recipients rather than require everyone to use the same channel. Food safety, cold-chain reliability, allergens, texture requirements and culturally acceptable choices must be included in procurement standards.
+
+An illustrative delivery calculation makes the distinction explicit: if 1,000 meal portions cost $4 each to produce and $1.50 each to deliver, total expenditure is $5,500. If only 900 arrive in usable condition, cost per usable portion is $6.11, not $4. The 100 missing portions require investigation, not an assumption that all were wasted. Improving reliability can reduce unit costs without reducing the nutritional content of meals.
+
+Measure successful receipt and usability through proportionate sampling and voluntary feedback. Do not equate a delivery scan with consumption, or use intrusive surveillance to establish whether a person ate dinner. Where someone needs feeding assistance, that is a distinct care function requiring consent, competence and appropriate funding.
 
 **IV.A.9 — Clinical nutrition and medically tailored meals**
 
-[Insert body text — Clinical nutrition and medically tailored meals.]
+Clinical nutrition is not simply a more expensive version of ordinary food assistance. It includes assessment of nutritional risk, dietetic care, oral nutritional support and, where clinically indicated, enteral or parenteral nutrition. Medically tailored meals are prepared meals adapted to individual clinical requirements; they are one intervention within this wider field, not a substitute for diagnosis, medication or specialist treatment.
+
+Hager et al. (2022) modelled expansion of insurance coverage for medically tailored meals among eligible US adults with diet-sensitive conditions and limitations in instrumental activities of daily living. Their simulation estimated approximately 1.6 million fewer hospitalisations and $13.6 billion in net healthcare savings in the first year under its assumptions [IV.A-05]. These are modelled outcomes, not observed national savings. The detailed simulation, uncertainty, eligibility and transferability will be examined in IV.B.2.
+
+A proposed pathway would connect clinical screening, dietetic assessment, appropriate meal provision, review and transition back to ordinary food support where suitable. It should preserve choice and account for allergies, swallowing difficulties, renal requirements and other individual needs. Severe malnutrition may require supervised treatment because rapid refeeding can be dangerous. A meal delivery programme must not be expected to manage such risks independently.
+
+The fiscal assessment should separate programme costs from changes in hospital utilisation and identify which payer incurs each cost or receives each saving. Avoid adding projected medically tailored meal savings to broader food-insecurity-associated healthcare costs without examining overlap. Equally, access to clinically necessary nutrition should not depend on proving that every patient will generate a financial return.
+
+**Part IV.A — Evidence register and determination**
+
+| ID | Source | Status and use |
+|---|---|---|
+| IV.A-01 | [Feeding America, Map the Meal Gap 2026](https://www.feedingamerica.org/research/map-the-meal-gap/overall-executive-summary) and [national map](https://map.feedingamerica.org/) | Retrieved summary and national estimate; exact shortfall and meal-cost reference |
+| IV.A-02 | [Map the Meal Gap methodology](https://www.feedingamerica.org/research/map-the-meal-gap/how-we-got-the-map-data) | Retrieved methodology summary; technical appendix remains outstanding |
+| IV.A-03 | [ACL, Senior Nutrition Program anniversary, 13 March 2026](https://acl.gov/news-and-events/announcements/hhs-marks-54-years-senior-nutrition-program-strengthening-american) | Retrieved official summary; provider and meal scale |
+| IV.A-04 | [ACL, Nutrition Services](https://acl.gov/programs/health-wellness/nutrition-services) | Retrieved official summary of 2024 participant survey; underlying survey methods outstanding |
+| IV.A-05 | [Hager et al., JAMA Network Open, 2022](https://doi.org/10.1001/jamanetworkopen.2022.36898) | Retrieved conclusion; full simulation audit reserved for IV.B.2 |
+| IV.A-06 | USDA FNS programme data, eligibility and expenditure tables | Retrieval target; current programme rules and fiscal-year totals not verified in this pass |
+| IV.A-07 | USDA household food security and disability evidence | Carried forward from Act II; reconcile in Appendices B and F |
+| IV.A-08 | Clinical nutrition guidelines and payer coverage instruments | Retrieval target; reconcile in Appendices D and P |
+
+The determination is that America possesses substantial existing infrastructure upon which a universal nutritional security objective could be built. The precise incremental cost, coverage and implementation arrangements remain to be established. The next part examines whether preventative investment can also reduce avoidable expenditure and release productive capacity. The purpose of prevention is first to prevent harm; economic benefits are an additional reason to take it seriously.  
 
 ### Part IV.B — Economics of prevention
 
