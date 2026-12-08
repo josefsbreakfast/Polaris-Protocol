@@ -1667,39 +1667,180 @@ The determination for Part III.A is limited but important: formal policy instrum
 
 **III.B.1 — Assistance-freeze chronology**
 
-[Insert body text — Assistance-freeze chronology.]
+The relevant starting point is not a warehouse closure or an individual patient's deterioration, but the administrative intervention described in Part III.A. Executive Order 14169 of 20 January 2025 directed a ninety-day pause and review of foreign development assistance, subject to its terms and waiver authority. The review was a presidential policy; the implementation of individual awards requires separate attribution. [III.A-07]
+
+| Date | Event | Evidential significance |
+|---|---|---|
+| 20 January 2025 | Executive order | Establishes policy and review framework |
+| 24–28 January | Emergency food and wider lifesaving waiver arrangements | Earlier research; original instruments require renewed inspection |
+| 7–9 February | Reported resumption of some Title II food assistance | Identified in Inspector General advisory |
+| 10 February | Inspector General advisory | Contemporary warning of delivery and oversight disruption |
+| 26 February | Executive Order 14222; award termination wave | Separate expenditure-review authority; individual termination notices required |
+| 10 March | Secretary Rubio announces cancellation of 5,200 USAID awards | Reported in subsequent Inspector General quarterly report; not an independently reconciled award count |
+| 26 March | UNICEF nutrition warning | Prospective assessment of wider donor funding reductions |
+| July–September | Nigerian programme interruption warnings and new funding | Demonstrates changing operational conditions |
+
+[III.B-01–05, III.B-08–09; III.A-02]
+
+The relevant chronology is award-specific. A stop-work notice, payment suspension, termination, rescission of termination and authorisation to resume are different events. A programme may be legally active but unable to operate; a terminated award may still require settlement expenditure. A later replacement award may restore some functions without restoring the original delivery network.
+
+The investigation therefore requires dated records of instructions, funding availability, staffing, dispatches, clinical activity and actual restoration. It must not assign every event during the review period to Musk personally or assume that his departure ended the effects of earlier decisions.
 
 **III.B.2 — Emergency food assistance disruption**
 
-[Insert body text — Emergency food assistance disruption.]
+The 10 February 2025 USAID Inspector General advisory is especially important because it records operational problems contemporaneously, rather than reconstructing them after the event. It describes delayed shipments despite an emergency food waiver, inconsistent instructions to implementing organisations and restrictions that complicated clarification. Staff estimated that food assistance worth more than $489 million was exposed to risks including deterioration, additional storage requirements and diversion. More than 500,000 metric tonnes were identified as awaiting shipment or already at sea. [III.B-01]
+
+These are exposure estimates, not a realised loss account. The value of commodities at risk cannot simply be added to their replacement costs or to the face value of cancelled awards. Nor can the quantity in transit be added to other inventory figures without checking their boundaries. The detailed warehouse reconciliation belongs in Part III.E.
+
+The administrative mechanism matters independently of the eventual loss. A supplier that has already manufactured food needs instructions concerning acceptance, payment and shipment. A carrier requires authority to move it. A warehouse requires inspection, pest control and handling. An implementing organisation needs the resources to receive and distribute it. Interruption at any one of these points can prevent the intended output despite successful agricultural production.
+
+The food already exists. That is precisely why we must examine the additional costs of failing to use it.
 
 **III.B.3 — Humanitarian exemptions**
 
-[Insert body text — Humanitarian exemptions.]
+A humanitarian exemption is a permission within an administrative regime, not a completed humanitarian service. The earlier research identified emergency food waiver arrangements in late January and a broader lifesaving waiver subsequently issued by the Secretary of State. The original texts and implementing instructions must be authenticated before determining their precise scope, exclusions and application to particular funding streams. [III.B-10]
+
+The Inspector General's February advisory establishes that operational uncertainty persisted despite the initial waiver. It also identifies a distinction between funding sources and reports subsequent resumption of some Title II assistance. [III.B-01]
+
+For each exempted activity, the audit should establish:
+
+- Whether the award and activity were within the exemption's scope.
+- Whether written permission reached the authorised official and implementing partner.
+- Whether obligations, payment systems, staff and procurement remained available.
+- Whether transport, security, monitoring and local delivery could continue.
+- Whether subsequent termination or modification superseded earlier permission.
+- Whether intended recipients actually received the service.
+
+The existence of a waiver is evidence of an attempt to protect specified activities. It is not evidence that the attempt succeeded in every case. Conversely, a report of disruption does not establish that all exemptions were ineffective. Both propositions require operational evidence.
 
 **III.B.4 — Therapeutic food and severe acute malnutrition**
 
-[Insert body text — Therapeutic food and severe acute malnutrition.]
+Ready-to-use therapeutic food (RUTF) is not simply an ordinary food parcel. It is a specialised nutritional product used within clinical protocols for the treatment of severe wasting in eligible children. Its energy density, nutrient composition and suitability for use without preparation with potentially contaminated water are important operational advantages. Children with complications may require inpatient stabilisation and medical treatment before outpatient nutritional rehabilitation. Clinical assessment, follow-up, infection management and referral capacity remain essential. [III.B-11]
+
+In March 2025 UNICEF estimated that global donor reductions threatened nutrition services for at least 14 million children. Its analysis across seventeen priority countries identified more than 2.4 million children potentially unable to receive RUTF during the remainder of the year, alongside risks to up to 2,300 inpatient stabilisation facilities and nearly 28,000 outpatient treatment centres. [III.B-02]
+
+These were prospective risks under changing funding conditions, not observed treatment failures or mortality counts. They concern wider donor reductions, not an isolated estimate of the consequences of DOGE. The categories overlap and must not be summed.
+
+A useful supply constraint is:
+
+$$
+T_{max}=\min\left(\left\lfloor\frac{Q}{q}\right\rfloor,K\right)
+$$
+
+where $Q$ is usable therapeutic food inventory, $q$ is the assumed quantity required per treatment course and $K$ is available clinical course capacity during the same period. This is an illustrative planning model, not a prescribing rule. Actual requirements vary with weight, protocol, clinical progress and losses.
+
+For example, inventory equivalent to 10,000 standardised courses cannot deliver 10,000 completed courses if the functioning clinical network can accommodate only 6,000. Equally, 10,000 available clinical places cannot compensate for supplies sufficient for only 6,000 courses. Neither figure establishes recovery or survival.
+
+Earlier research identified US manufacturers Edesia and MANA, interrupted orders and subsequent reversals, and UNICEF's 2025 RUTF market update. Those records remain retrieval targets for award-level reconciliation. Manufacturing capacity, funded orders, cartons shipped, courses initiated and courses completed are distinct quantities. [III.B-12]
 
 **III.B.5 — WFP, UNICEF and implementing partners**
 
-[Insert body text — WFP, UNICEF and implementing partners.]
+The World Food Programme and UNICEF are United Nations organisations, not NGOs. Their work depends upon national authorities, local and international NGOs, commercial suppliers, transport providers, health workers and community organisations. WFP delivers food and cash assistance and supports nutrition and logistics; UNICEF supports child nutrition prevention, screening, treatment and supplies. Neither can be reduced to the purchase price of commodities.
+
+WFP's published donor tables provide a comparable starting point for assessing funding changes. [III.B-03–04]
+
+| Donor | 2024 contributions ($m) | 2025 contributions ($m) | Change ($m) |
+|---|---:|---:|---:|
+| United States | 4,447.54 | 2,065.86 | −2,381.68 |
+| Germany | 990.91 | 570.01 | −420.91 |
+| United Kingdom | 609.90 | 435.17 | −174.73 |
+| European Commission | 591.75 | 593.48 | +1.72 |
+| Private donors | 335.63 | 310.00 | −25.63 |
+| All donors | 9,759.12 | 6,520.40 | −3,238.72 |
+
+The United States contribution declined by approximately 53.6%, against a 33.2% decline across all donors. The US decline represents approximately 73.5% of the net aggregate reduction. This is an accounting decomposition, not a causal attribution of the decline to a particular adviser. The United States remained WFP's largest donor in 2025. Figures are rounded independently; changes are calculated from unrounded values. The tables were dated 10 December 2025 and 16 February 2026 respectively.
+
+These donor contributions must not be conflated with audited revenue, cash receipts or expenditure. Multi-year commitments and restrictions on use affect the relationship between funding and current operational capacity. UNICEF funding and implementing-partner accounts must be reconciled separately; transfers between organisations cannot be counted twice as new resources.
+
+Local partners also hold productive assets that do not appear in a commodity inventory: knowledge of communities, language competence, referral relationships and experienced staff. The cost of losing and rebuilding that capacity is a separate question for the fiscal investigation.
 
 **III.B.6 — Country-specific consequences**
 
-[Insert body text — Country-specific consequences.]
+The clearest freshly retrieved case for this section is northeast Nigeria. On 23 July 2025 WFP warned that funding shortages threatened emergency assistance for 1.3 million people and the operation of more than 150 nutrition clinics serving a vulnerable population of more than 300,000 young children. It reported that its food stocks had been exhausted and identified a $130 million requirement to sustain operations through the year. [III.B-05]
+
+The warning occurred amid conflict and displacement. The funding shortfall was not the original cause of the crisis. It threatened the capacity to respond to it. WFP's subsequent account describes actual suspension of 150 clinics and resumption following US support in August. Its September announcement identifies 187 clinics supported by new contributions and more than 300,000 children and mothers whose treatment was protected. [III.B-06–07]
+
+The figures refer to different dates, geographic coverage and beneficiary categories. They cannot establish that every closed clinic reopened, that every patient resumed treatment or that all missed services were recovered.
+
+The broader country investigation must retain the following leads from earlier research, without treating them as newly authenticated findings:
+
+| Country | Operational question for renewed verification |
+|---|---|
+| Afghanistan | Closure of health and nutrition sites; winter requirements; replacement funding and treatment capacity |
+| Somalia | Reduced emergency assistance and nutrition coverage; facility closures and complicated admissions |
+| Sudan | Ration reductions, conflict-related access constraints and funding gaps |
+| South Sudan | Refugee assistance coverage and ration adequacy |
+| Chad | Refugee influx, assistance coverage and continuity |
+| Haiti | Suspension of meal services, ration reductions and insecurity |
+| Yemen | Changes to emergency assistance and subsequent funding decisions |
+
+Each country record should identify the reporting date, original source, programme, donor mix, affected population, observed versus projected outcome, competing causes and later correction. A common funding shock does not make different country trajectories interchangeable. Detailed clinical outcomes and mortality attribution belong in Part III.D and the country appendix.
 
 **III.B.7 — Programme reinstatements**
 
-[Insert body text — Programme reinstatements.]
+The Nigerian case also demonstrates why reinstatements must be recorded as positive evidence rather than treated as inconvenient exceptions. On 8 September 2025 WFP acknowledged new donor contributions including American funding, intended to sustain emergency nutrition and food assistance. [III.B-06]
+
+A reversal can prevent further harm and should receive appropriate credit. It does not necessarily erase the consequences of the interruption. A child who deteriorated while treatment was unavailable may require more intensive care after services resume. A supplier may have incurred costs during suspension. Staff may have found alternative employment. These are plausible mechanisms requiring evidence, not established outcomes for every reinstated programme.
+
+For a service with comparable planned and actual daily output, a descriptive cumulative service gap can be expressed as:
+
+$$
+G=\sum_{t=1}^{n}\max(0,Q^{plan}_t-Q^{actual}_t).
+$$
+
+A clinic network expected to provide 100 visits per day but delivering 40 for ten days has a gross shortfall of 600 visits. Subsequent restoration to 100 visits per day stops the shortfall growing but does not automatically recover the missed visits. This hypothetical calculation counts visits, not unique patients or deaths. A separate measure must track later catch-up, changing need and clinical consequences.
+
+Earlier research identified reversals involving therapeutic food suppliers, Gaza medical assistance and WFP country awards, as well as later US humanitarian commitments through multilateral mechanisms. Their award notices, dates, funding amounts, obligations, payments and delivered outputs require renewed authentication. New funding is not necessarily restoration of the same programme, and announced commitments must not be summed with downstream allocations without reconciliation. [III.B-13]
 
 **III.B.8 — FAO and agricultural resilience**
 
-[Insert body text — FAO and agricultural resilience.]
+The Food and Agriculture Organization of the United Nations addresses another part of the nutritional system: the capacity to produce food and maintain agricultural livelihoods. Its Global Information and Early Warning System is a relevant source for crop conditions, food supply and emerging crises. [III.B-14]
+
+Emergency assistance and agricultural resilience are complementary, not interchangeable. A household facing acute hunger cannot necessarily wait for the next harvest. A household receiving emergency food may nevertheless benefit from seeds, veterinary services, irrigation repairs, extension advice and access to markets, reducing future exposure to shocks.
+
+Timing is especially important in agriculture. Missing a planting season may postpone benefits for an entire production cycle. The appropriate comparison is not simply the cost of distributing seeds versus the cost of distributing food, but the expected nutritional and livelihood outcomes across the relevant time horizon, including the need for interim assistance.
+
+Cash assistance may support local markets where food is available and households can safely purchase it. Physical provision may be necessary where markets have failed or specialised products are unavailable. Local procurement may reduce transport requirements and support farmers, but can also affect prices in constrained markets. Imported assistance may fill genuine supply gaps. The appropriate combination depends upon local conditions, not a universal preference for one delivery mechanism.
+
+No quantified FAO programme loss is established in this pass. Country-level agricultural awards, seasonal calendars and early-warning continuity require investigation before attributing any production losses to US policy changes.
 
 **III.B.9 — Humanitarian logistics and last-mile delivery**
 
-[Insert body text — Humanitarian logistics and last-mile delivery.]
+The final mile is not necessarily the final kilometre. It encompasses the practical work required to convert a resource into an outcome: assessment, procurement, transport, warehousing, customs, security, local distribution, accessibility, clinical screening and follow-up. WFP's Logistics Cluster is a relevant institutional source for examining shared logistics capacity. [III.B-15]
+
+The effective-delivery model introduced in Part I.B can be applied here, provided the successive fractions are conditional on the previous stage and the quantities have consistent units:
+
+$$
+Q_{received}=Q_{available}p_{dispatch}p_{arrival}p_{receipt}.
+$$
+
+With 1,000 tonnes available and illustrative conditional success fractions of 0.90, 0.95 and 0.80, 684 tonnes reach intended recipients. The difference of 316 tonnes is not necessarily physical waste: it may include inventory awaiting dispatch, delayed cargo or supplies not yet collected. Receipt does not establish consumption or clinical recovery.
+
+The last mile also carries information in the opposite direction. Local workers identify changing need, inaccessible distribution sites, deteriorating patients, stock shortages and potential diversion. Removing monitoring and communication capacity may therefore impair both delivery and the administration's ability to detect failure. The February Inspector General advisory specifically identified risks to partner vetting and third-party monitoring. [III.B-01]
+
+There is an important distinction between removing unnecessary bureaucracy and removing the means by which an administration knows whether its work has been completed. We should be enthusiastic about the former and rather more cautious about the latter.
+
+**Part III.B evidence register**
+
+| ID | Source | Status |
+|---|---|---|
+| III.B-01 | [USAID OIG advisory, 10 February 2025](https://oig.usaid.gov/node/7439) | Relevant PDF excerpt freshly retrieved |
+| III.B-02 | [UNICEF nutrition warning, 26 March 2025](https://www.unicef.org/press-releases/least-14-million-children-face-disruptions-critical-nutrition-services-2025-unicef) | Freshly retrieved; prospective assessment |
+| III.B-03 | [WFP contributions 2024](https://www.wfp.org/funding/2024) | Freshly retrieved |
+| III.B-04 | [WFP contributions 2025](https://www.wfp.org/funding/2025) | Freshly retrieved |
+| III.B-05 | [WFP Nigeria, 23 July 2025](https://www.wfp.org/news/emergency-food-assistance-grinds-halt-nigeria-amid-surging-insecurity-and-record-hunger) | Freshly retrieved; warning and reported stocks |
+| III.B-06 | [WFP Nigeria, 8 September 2025](https://www.wfp.org/news/wfp-welcomes-donor-contributions-save-lives-northeast-nigeria) | Freshly retrieved; funding and intended coverage |
+| III.B-07 | [WFP Nigeria country account](https://friends.wfp.org/countries/nigeria) | Freshly retrieved; retrospective account |
+| III.B-08 | [OIG quarterly report, January–March 2025](https://oig.usaid.gov/node/7670) | Relevant excerpt retrieved |
+| III.B-09 | [WFP Nigeria emergency page](https://www.wfp.org/emergencies/nigeria-emergency) | Retrieved; reporting periods require reconciliation |
+| III.B-10 | [January emergency food waiver communication](https://content.govdelivery.com/accounts/USAIDHQ/bulletins/3ceb15a); wider waiver and implementing instructions | Carried-forward retrieval targets |
+| III.B-11 | [WHO wasting and nutritional oedema guideline](https://www.who.int/publications/i/item/9789240082830/) | Clinical reference target; not freshly inspected |
+| III.B-12 | [UNICEF RUTF market update 2025](https://www.unicef.org/supply/media/24886/file/RUTF-Market-Supply-Update-2025.pdf); supplier award records | Carried-forward retrieval targets |
+| III.B-13 | Reinstatement notices, replacement awards and multilateral allocation records | Award-level verification outstanding |
+| III.B-14 | [FAO GIEWS](https://www.fao.org/giews/en/) | Institutional reference target |
+| III.B-15 | [Logistics Cluster](https://logcluster.org/) | Institutional reference target |
+
+The evidence establishes documented disruption and subsequent corrective funding in specific settings. It does not establish a complete global loss account or individual legal attribution. The next part examines the oversight mechanisms required to establish those matters.
 
 ### Part III.C — Oversight and accountability
 
