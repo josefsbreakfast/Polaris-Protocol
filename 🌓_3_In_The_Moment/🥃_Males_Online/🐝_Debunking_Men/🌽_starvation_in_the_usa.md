@@ -156,37 +156,155 @@ The following are working definitions for navigation. Formal clinical, statistic
 
 ## 🎬 Act I — An argument about abundance
 
-[Insert act opening — key story, complaint and central question.]
+The story begins at a Formula One press conference in Abu Dhabi, rather than in a congressional hearing, a hospital or an agricultural research laboratory. Lewis Hamilton raises the coexistence of extreme wealth and children experiencing starvation. Elon Musk subsequently challenges both the diagnosis of scarcity and Hamilton's own contribution to alleviating it. In doing so, he introduces a proposition about the United States that can be examined against American public records.
+
+There is a considerable amount of common ground available before we even begin the disagreement. Agricultural productivity, engineering, medicine and computing have expanded what human beings can produce and what suffering they can prevent. The prospect of using further technological advances to make material security more widely available is worth taking seriously.
+
+**Gold star for improvement. We still have notes.**
+
+The complaint is not that Musk recognises abundance. It is that the existence of abundance is being used to dismiss the possibility of individual deprivation. The distinction matters clinically, economically and politically. A country can produce sufficient food in aggregate without every person having sufficient food on their plate. A future in which machines make goods cheaper is desirable insofar as people can actually obtain those goods.
+
+The central question of this act is therefore: **if humanity possesses the productive capacity to prevent starvation, what prevents that capacity from becoming nutritional security?**
 
 ### Part I.A — The exchange
 
 **I.A.1 — Lewis Hamilton’s original statement**
 
-[Insert body text — Lewis Hamilton’s original statement.]
+On 3 December 2026, at the Thursday press conference preceding the Abu Dhabi Grand Prix, Hamilton answered a question from Reem Abulleil of Arab News about his recent visit to Egypt's Rafah border. A subsequent question from Rodrigo França of Car Magazine Brazil concerned his plans to use his public platform after Formula One. In answering the latter, Hamilton said:
+
+> There are kids that are starving today when there's a trillionaire out there today.
+
+The official FIA transcript establishes the wording and the sequence of questions [IA-01]. Hamilton was making a global distributional argument: the existence of immense private fortunes alongside unmet human needs warrants attention and action. He also discussed educational exclusion and his own charitable activity.
+
+This was not a statement about American mortality statistics. Nor was it an assertion that the world lacks sufficient agricultural output. It was an observation about the coexistence of wealth and deprivation. The distinction between a fortune's estimated market value and immediately spendable money remains relevant, but does not invalidate the question of how economic resources are allocated.
+
+The reference to a trillionaire was widely interpreted as referring to Musk. Hamilton did not name him in the relevant answer. Whether an individual fortune exceeded that threshold on the precise date requires a separate valuation exercise; the underlying distributional question does not depend on that particular threshold.
 
 **I.A.2 — Humanitarian work and context**
 
-[Insert body text — Humanitarian work and context.]
+Hamilton's comments arose from a discussion of humanitarian suffering associated with Gaza and his visit to the Egyptian side of the border. He called for practical action rather than continued discussion alone, and described his own donations and foundation work [IA-01]. His account of the visit is testimony about his experience, not an independently audited humanitarian needs assessment.
+
+Mission 44 provides a separately documented example of his philanthropic commitments. Its founding announcement, dated 27 July 2021, records a personal pledge of £20 million to support young people from underrepresented groups, principally through education and employment opportunities [IA-02].
+
+Three distinctions are necessary:
+
+- A pledge is not proof that the entire amount has already been disbursed.
+- An education and employment foundation is not equivalent to an emergency nutrition programme.
+- A person's charitable record does not determine whether their factual statements about deprivation are true.
+
+Hamilton's account of donations is relevant to Musk's subsequent criticism of his conduct. A complete financial assessment would require accounts, grant records and evidence of the particular humanitarian donations; this chapter does not certify those amounts. Equally, a person need not demonstrate that they have exhausted their personal fortune before raising a legitimate question about public policy.
 
 **I.A.3 — Elon Musk’s public response**
 
-[Insert body text — Elon Musk’s public response.]
+Contemporaneous reporting describes Musk responding on X by accusing Hamilton of hypocrisy [IA-03, IA-04]. A reproduced post is dated 5 December 2026. The original post and its complete reply chain have not been independently authenticated in this drafting pass; the date and characterisation are therefore attributed to reporting rather than presented as an inspected platform record.
+
+The criticism raises a question of consistency: should a wealthy person calling attention to deprivation contribute their own resources? That is a reasonable subject for discussion. It is nevertheless distinct from the question of whether deprivation exists, and from the obligations attached to the exercise of governmental authority.
+
+Even a successful demonstration of personal inconsistency would not establish that the underlying factual proposition was false. Conversely, evidence of charitable activity does not establish that every policy position adopted by the donor is correct. The two men should be assessed using the same standard.
+
+Act III will examine public authority and institutional responsibility separately from private philanthropy. That is an extension of this investigation, not a claim that Hamilton explicitly invoked DOGE in his press conference.
 
 **I.A.4 — Tim Pool interview**
 
-[Insert body text — Tim Pool interview.]
+The Tim Pool Show published *The Singularity is Here with Elon Musk* on YouTube with a displayed publication date of 7 December 2026 [IA-05]. The programme concerns artificial intelligence, automation, future prosperity and the changing role of human labour. Its publisher identifies the chapter beginning at 23:00 as a discussion of abundance and wealth.
+
+The relevant exchange follows a discussion of *Ready Player One* and whether advanced technology could coexist with poverty. Pool introduces a comparison between contemporary material conveniences and dissatisfaction; Musk responds by disputing American starvation and discussing Hamilton. The wider discussion subsequently distinguishes absolute from relative poverty [IA-06, IA-07].
+
+The timestamped secondary transcript places the principal Musk passage at approximately 25:06–26:03. The following short extracts capture the two central factual propositions:
+
+> there really are no starving deaths in America
+
+> there's an excess of calories, not necessarily high-quality calories
+
+Musk also argues that starvation internationally occurs where war or fundamental supply-chain disruption intervenes, and challenges Hamilton to contribute from his own wealth. These are paraphrases of the reported interview, not additional verbatim quotations.
+
+The interview is therefore more than a personal disagreement. It connects a present-day empirical claim to a prediction about future technological abundance. We should examine the empirical claim independently of the prediction. A technological forecast cannot establish the current prevalence of inadequate food intake.
+
+There is also a constructive opening in the supply-chain argument. If disrupted distribution can produce starvation despite sufficient productive capacity, the institutions that finance, procure, transport and deliver food deserve serious examination. Act III will investigate that proposition in the context of humanitarian assistance. This is not an assumption that Musk endorsed every element of our definition of a supply chain.
 
 **I.A.5 — Exact wording, chronology and authentication**
 
-[Insert body text — Exact wording, chronology and authentication.]
+| Date | Event | Evidential status |
+|---|---|---|
+| 27 July 2021 | Mission 44 founding announcement | Primary organisational statement; pledge, not audited disbursement |
+| 3 December 2026 | Abu Dhabi press conference | Official FIA transcript inspected; audiovisual comparison outstanding |
+| 5 December 2026 | Reported X response | Secondary reproduction; original post and reply chain outstanding |
+| 6–7 December 2026 | Interview release | Archive labels 6 December; publisher displays 7 December; exact release time and timezone unresolved |
+| 7 December 2026 | Timestamped secondary transcript and reporting | Text inspected; independent audio comparison outstanding |
+
+The working listening window begins around 23:31 and extends beyond 26:03 into the discussion of poverty. The narrower passage is identified above. These are navigation aids derived from the secondary transcript, not timestamps independently measured from playback.
+
+The two transcript versions preserve slightly different punctuation, hesitation and wording. In particular, the archive includes a qualification equivalent to *basically* before the stronger denial. We must preserve that qualification when assessing whether the claim was categorical or approximate. Neither version supplies a statistical threshold defining what would count as negligible starvation mortality.
+
+The publication date discrepancy does not establish two different interviews. It could reflect release timing, timezone or archive metadata; the available records do not resolve which explanation applies.
+
+| Authentication item | Status |
+|---|---|
+| FIA original text and question sequence | Checked |
+| Mission 44 founding statement | Checked |
+| Interview publisher, title and chapter locator | Checked |
+| Interview wording against two secondary transcripts | Checked at text level |
+| Full Hamilton audiovisual comparison | Outstanding |
+| Full Musk audiovisual comparison | Outstanding |
+| Original X post identifiers, timestamps and context | Outstanding |
+| Wealth estimates at date of exchange | Deferred to Act IV |
+
+**Source register — Part I.A**
+
+- **IA-01:** FIA, [2026 Abu Dhabi Grand Prix — Thursday Press Conference Transcript](https://api.fia.com/news/f1-2026-abu-dhabi-grand-prix-thursday-press-conference-transcript), 3 December 2026. Official transcript, questions from Abulleil and França. [Public website version](https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-thursday-press-conference-transcript).
+- **IA-02:** Mission 44, [Official press release](https://mission44.org/mission-44-official-press-release/), 27 July 2021. Founding pledge and stated charitable purpose.
+- **IA-03:** Business Insider, [Reporting on Musk's response to Hamilton](https://www.businessinsider.com/lewis-hamilton-elon-musk-ultra-rich-billionaires-trillionaires-wealth-inequality-2026-12), December 2026. Secondary reporting.
+- **IA-04:** [Reproduction of the reported X response](https://2paragraphs.com/2026/12/musk-mocks-lewis-hamilton-over-starvation-remark-where-are-they-starving-bro/), 7 December 2026. Secondary source for the displayed post date.
+- **IA-05:** Tim Pool Show, [The Singularity is Here with Elon Musk](https://www.youtube.com/watch?v=JtqP8AufO64&t=1380s), displayed publication date 7 December 2026. Original recording located; audio not independently reviewed.
+- **IA-06:** Elon Musk Archive, [Tim Pool Show transcript](https://elonmuskarchive.org/video/tim-pool-2026-12), dated 6 December 2026. Secondary transcription.
+- **IA-07:** The Singju Post, [Timestamped interview transcript](https://singjupost.com/elon-musk-interview-with-tim-pool-on-ai-singularity-transcript/), 7 December 2026. Secondary transcription, particularly 23:31–26:14.
+- **IA-08:** Yahoo Sports / The Comeback, [Reporting on the interview and exchange](https://sports.yahoo.com/f1/articles/several-hundred-million-why-don-141915697.html), 7 December 2026. Secondary corroboration; not an independent recording.
+
+All sources above were inspected through available web text or publisher metadata on 8 December 2026. The final bibliography should retain these identifiers and authentication limitations.
 
 **I.A.6 — What each participant claimed**
 
-[Insert body text — What each participant claimed.]
+| Proposition | Attribution | Treatment in this investigation |
+|---|---|---|
+| Children experience starvation alongside extreme wealth | Hamilton | Global humanitarian and distributional proposition |
+| Resources are poorly allocated | Hamilton | Normative and economic proposition |
+| Personal action and charitable work matter | Hamilton | Stated commitment; financial evidence separately assessed |
+| American starvation mortality is absent or negligible | Musk | Test using mortality classifications and reporting periods |
+| Excess calories and inadequate dietary quality characterise the problem | Musk | Test aggregate supply separately from individual intake |
+| War and fundamental supply-chain failures explain starvation | Musk | Examine distribution mechanisms and other causes |
+| Hamilton should contribute his own wealth | Musk | Normative criticism; distinct from empirical hunger claims |
+| Advanced technology could make material abundance widespread | Musk | Conditional future proposition, not an observed outcome |
+| Poverty is relative | Pool | Distinguish from Musk's acknowledgement of both absolute and relative definitions |
+
+The dispute is not necessarily about whether agricultural production is sufficient at national or global scale. It concerns whether sufficient production establishes sufficient access. The following illustrative mathematical distinction will recur throughout the node.
+
+Let $a_i$ denote daily energy intake and $r_i$ daily energy requirement for person $i$, both in kilocalories per day. Define an individual energy shortfall as:
+
+$$
+d_i=\max(r_i-a_i,0).
+$$
+
+Even if $\sum_i a_i\geq\sum_i r_i$, it does not follow that $\sum_i d_i=0$.
+
+For example, two hypothetical people each require 2,000 kcal/day. One consumes 3,000 kcal and the other 1,000 kcal. Aggregate intake equals aggregate requirement (4,000 kcal), but the second person has a 1,000 kcal daily shortfall. These are illustrative inputs, not American prevalence data or individual clinical prescriptions. A single day's shortfall does not establish clinical starvation; duration, physiological state and other factors matter. National food supply is also not the same measure as actual intake.
+
+The example demonstrates why an aggregate surplus cannot logically rule out individual deficits. Act II must establish the empirical distribution and clinical significance of those deficits rather than infer them from this example.
 
 **I.A.7 — What neither participant claimed**
 
-[Insert body text — What neither participant claimed.]
+The scope of the rebuttal must remain faithful to the source material.
+
+Hamilton did not explicitly propose a wealth tax, specify a levy rate, demand liquidation of an entire fortune, cite American starvation mortality or attribute humanitarian deaths to DOGE in the inspected answer. These are separate policy and accountability questions introduced by this node.
+
+Musk did not explicitly deny every form of food insecurity or micronutrient deficiency. He recognised dietary quality as a legitimate concern and acknowledged starvation in circumstances of war or severe supply disruption. His dismissal of American starvation and emphasis on excess calories nevertheless invite examination of whether quantity is also a problem for some people. The distinction between an explicit statement and its implications must be preserved.
+
+Neither participant supplied a clinical definition of starvation, a mortality coding methodology, a household food security dataset or a complete fiscal model in the relevant passages. Neither established a comprehensive mechanism for translating future technological abundance into universal nutritional access.
+
+Nor can we infer either man's private motives from these statements. Extreme wealth may create social distance from the experience of deprivation, but the extent to which that explains any particular person's reasoning is not established here. We can examine the argument without pretending to know the interior life of the person making it.
+
+The determination at this stage is deliberately narrow: Hamilton raised a global distributional concern; Musk responded with a testable American claim and a broader account of abundance. The empirical adjudication belongs in Act II, institutional accountability in Act III, and the constructive financing and technology proposals in Act IV.
+
+We need not reject technological optimism to insist upon accurate nutritional evidence. Indeed, the possibility of making human life materially better is precisely why the remaining questions matter.
 
 ### Part I.B — Recognising progress
 
