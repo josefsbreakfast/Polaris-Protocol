@@ -447,33 +447,157 @@ Source summaries and available methodological extracts checked 8 December 2026. 
 
 **I.C.1 — American starvation claim**
 
-[Insert body text — American starvation claim.]
+The proposition introduced in the interview is that starvation deaths in America are absent, or effectively absent. Part I.A preserves the distinction between the stronger wording and the qualified version found in the secondary transcripts. Neither version supplies a numerical threshold for what would constitute an effectively negligible burden. We therefore have two propositions to investigate, rather than one convenient caricature of the argument.
+
+The first is a categorical claim about mortality. The second is a claim about the scale and significance of a public health problem. Evidence sufficient to contradict the first may not be sufficient to characterise the second. Conversely, demonstrating that a condition is uncommon relative to other causes of death does not establish that it is absent or that its prevention is economically or clinically unimportant.
+
+Act II will examine American mortality records using CDC WONDER and the National Center for Health Statistics. The relevant categories include protein-energy malnutrition (ICD-10 E40–E46), lack of food (X53) and effects of hunger (T73.0), subject to the coding rules and available fields of each dataset. These categories are not interchangeable. Malnutrition can arise through illness, impaired absorption or inability to eat, independently of household poverty. A death involving malnutrition is not automatically a death caused by economic deprivation. Equally, the absence of starvation as the underlying cause on a death certificate does not establish that inadequate nutrition played no role.
+
+For a specified population and period, let $U$ denote deaths with a selected code as underlying cause and $M$ denote unique deaths with that code anywhere among recorded causes. Where the datasets and definitions are comparable, $U\leq M$. We must count unique deaths rather than add overlapping code totals. The crude mortality rate is:
+
+$$
+m=\frac{D}{P}\times100,000,
+$$
+
+where $D$ is the number of qualifying deaths and $P$ is the population at risk for the specified period (for an annual rate, normally the corresponding midyear population). Age-specific and age-adjusted rates require their own denominators and methods. A suppressed cell is not a zero. A recorded zero is not proof of perfect ascertainment.
+
+For illustration, 20 qualifying deaths in a population of one million would yield two recorded deaths per 100,000 people. This is hypothetical arithmetic, not an American mortality estimate. A small rate can coexist with a non-zero absolute burden, and neither statistic independently identifies the mechanism of deprivation.
+
+We must also examine living people experiencing reduced intake. Mortality is a particularly late and incomplete measure of nutritional security. If an individual repeatedly goes without sufficient food but survives, the deprivation has not somehow ceased to exist. Survival is not a nutritional assessment.
 
 **I.C.2 — Quantity versus quality**
 
-[Insert body text — Quantity versus quality.]
+The observation that a modern food system can provide abundant calories of inadequate nutritional quality is useful. It does not establish that inadequate quantity is absent. The two problems can coexist within a population, within a household and within the same individual over time.
+
+A person may alternate between periods of restricted intake and consumption of inexpensive energy-dense food. A person with obesity may have micronutrient deficiencies or clinically significant loss of lean tissue. A person with an apparently adequate food budget may be unable to prepare meals, swallow safely or absorb nutrients. These possibilities are not diagnoses of any particular individual; they establish why aggregate calorie availability is an inadequate clinical measure.
+
+Let $r_{it}$ denote an individual's estimated energy requirement on day $t$ and $a_{it}$ the energy actually available to their metabolism, both in kcal/day. A simplified cumulative shortfall indicator over $T$ daily observations is:
+
+$$
+D_i=\sum_{t=1}^{T}\max(r_{it}-a_{it},0)\Delta t,
+$$
+
+where $\Delta t=1$ day and $D_i$ is expressed in kcal. This measures accumulated daily shortfalls, not net energy balance: it deliberately does not subtract surpluses on other days. It is not a validated diagnostic score, a prediction of weight loss or a clinical treatment prescription. Requirements vary, metabolism adapts, and estimates of intake and absorption contain uncertainty.
+
+For example, an illustrative requirement of 2,000 kcal/day and intake of 1,500 kcal/day on four days produces a cumulative shortfall indicator of 2,000 kcal, even if intake on the remaining three days exceeds requirements. The example illustrates intermittent access; it does not establish starvation or imply that subsequent intake cannot compensate physiologically.
+
+Nutrient adequacy requires a separate assessment. Energy, protein, essential fatty acids, vitamins and minerals cannot all be represented by a single calorie total. Dietary reference values are population and life-stage specific, and biochemical or clinical assessment may be necessary. Act II will develop the clinical evidence and the micronutrient atlas; it will also examine USDA survey questions concerning reduced intake, skipped meals and weight loss attributable to insufficient resources.
+
+The determination at this stage is logical rather than epidemiological: an excess of calories somewhere in the economy does not rule out a deficit elsewhere. Quality is a genuine problem. Quantity remains an empirical question. We do not have to choose one and pretend the other has gone away.
 
 **I.C.3 — War and supply-chain disruption**
 
-[Insert body text — War and supply-chain disruption.]
+The interview recognises that war and fundamental supply-chain disruption can produce starvation. That recognition is important because it identifies a mechanism by which available productive capacity fails to become actual nutrition. The question is whether the mechanism is confined to war or can also arise through financial, administrative, geographical or household-level barriers.
+
+A humanitarian food supply chain is more than a lorry and a warehouse. It includes needs assessment, funding, procurement, manufacture, quality assurance, storage, transport, customs clearance, local distribution, clinical screening, treatment and follow-up. A failure at any stage can reduce effective coverage. Cash assistance may work where markets function; physical supplies may be essential where markets fail; specialised therapeutic foods and clinical services may be necessary where ordinary food assistance is insufficient.
+
+Consider a simplified inventory balance, with all quantities expressed in tonnes over the same reporting period:
+
+$$
+I_{t+1}=I_t+P_t-D_t-L_t,
+$$
+
+where $I_t$ is opening usable inventory, $P_t$ is incoming usable supply, $D_t$ is dispatched supply and $L_t$ is inventory removed through loss or other separately defined adjustments. Transfers between warehouses must be reconciled rather than counted as new production or final delivery. Dispatch is not proof of receipt or consumption.
+
+If a warehouse opens with 100 tonnes, receives 20, dispatches 10 and loses five, it closes with 105 tonnes. Inventory has increased while only ten tonnes have been dispatched. This hypothetical example demonstrates why warehouse stock alone cannot establish successful humanitarian coverage. Nor does it establish that the remaining stock is wasted: demand, allocation, shelf life and future dispatch plans matter.
+
+Act III will examine the foreign assistance freeze, humanitarian exemptions, contract terminations, warehouse inspections, therapeutic nutrition and subsequent reinstatements. It will distinguish food at risk from food actually lost, approved waivers from operational delivery, and modelled mortality from observed outcomes. It will also distinguish disruption attributable to particular decisions from pre-existing deficiencies, conflict, drought and other donor changes.
+
+Administrative disruption is not equivalent to warfare. The comparison concerns a shared mechanism — interruption of access — rather than equivalence of conduct, intent or severity. If the institutions that connect food to people matter during war, they also merit examination when disrupted by administrative decisions.
 
 **I.C.4 — Extreme wealth and deprivation**
 
-[Insert body text — Extreme wealth and deprivation.]
+Hamilton's original observation concerns the coexistence of immense private wealth and children experiencing starvation. It does not require a claim that a particular fortune is held entirely in cash. Net wealth is a stock of assets less liabilities; income, expenditure and tax receipts are flows over time. Market valuations may change substantially without equivalent changes in cash holdings or productive resources.
+
+These distinctions matter when translating a moral question into a feasible economic proposal. They do not make the distributional question disappear. Ownership confers claims on assets and potential economic resources, even where those claims cannot be liquidated immediately or without consequences.
+
+Let $W$ denote a specified stock of net wealth in dollars, $F$ an annual funding requirement in dollars per year and $\tau$ an illustrative annual charge rate. In a deliberately simplified model with a fixed taxable base, full collection and no administrative costs:
+
+$$
+R=\tau W,\qquad \tau=\frac{F}{W}.
+$$
+
+If a hypothetical taxable base is $1 trillion and the annual funding requirement is $10 billion, the implied annual rate is 1%. This is not a valuation of Musk's fortune, a revenue forecast or a recommendation to liquidate assets. Actual tax design requires exemptions, valuation rules, liquidity arrangements, behavioural responses, collection costs, legal authority and analysis of economic incidence. Act IV will examine these questions and alternative financing mechanisms.
+
+The resource question also extends beyond money. A funding commitment cannot instantly create trained clinicians, functioning kitchens, roads, suitable food or reliable local institutions. Conversely, productive resources may already exist but remain inaccessible because financing or coordination is absent. The appropriate intervention depends upon the binding constraint.
+
+The concern of this node is therefore structural: how can an economy with considerable productive and financial capacity continue to contain people unable to obtain adequate nutrition? Concentrated wealth is one component of that investigation, not a complete explanation of every instance of deprivation. Establishing the actual scale of American wealth concentration, the relevant tax base and the cost of intervention remains a separate evidential task.
 
 **I.C.5 — Social distance between abundance and scarcity**
 
-[Insert body text — Social distance between abundance and scarcity.]
+There is a human difficulty in understanding constraints that one does not routinely encounter. Someone who can reliably purchase food may not experience the calculations required of someone balancing rent, medication, transport, heating and dinner. This is not a claim about the private emotions or motives of either participant. It is a reason to make the circumstances of people experiencing deprivation visible in the analysis.
+
+Consider two hypothetical households with the same income but different unavoidable expenditure, physical abilities and access to transport. Their nominal resources may be identical while their practical nutritional options differ considerably. The household affordability model in Part I.B captures one dimension of this problem; it does not capture every disability-related or social constraint.
+
+The historical investigation in Act II will examine how societies have justified deprivation through assumptions about deservingness, labour, property and economic usefulness. American slavery and its aftermath, An Gorta Mór and the Holodomor will be considered as distinct historical cases, not interchangeable events. The questions concern what was known, what alternatives existed, what decisions were made and whether harmful arrangements continued despite foreseeable consequences. Administrative failure, knowing neglect and deliberate destruction require different evidential and legal assessments.
+
+The American discussion of Black history is particularly relevant here. An institutional assumption developed or reinforced through racial hierarchy may later operate through economic classifications that also affect white working-class people. That is a historical hypothesis to test through policy records and scholarship, not a claim that every contemporary welfare restriction originated in slavery. We will examine both absolute numbers and within-group rates of poverty and food insecurity, while recognising continuing racial disparities and the independent significance of Black history.
+
+The moral objection to racism does not depend upon demonstrating harm to white people. But understanding the wider contemporary consequences of inherited institutional assumptions may help explain why historical literacy is a shared public resource. Britain is not exempt from the same examination of its colonial inheritance.
+
+The objective is not to demand that wealthy people simulate poverty before they may speak. It is to require that claims about poverty be tested against the experiences and records of people who actually encounter it. A person's own material security is not a representative sample of the population.
 
 **I.C.6 — Philanthropy versus public responsibility**
 
-[Insert body text — Philanthropy versus public responsibility.]
+The challenge to Hamilton's personal charitable conduct raises a legitimate question about consistency between public statements and private action. Part I.A records the Mission 44 pledge and the limitations of the available evidence. Neither a pledge nor an accusation of hypocrisy settles the factual question about starvation.
+
+Private philanthropy can provide valuable resources, support experimentation and respond to needs that existing public arrangements fail to meet. Its effectiveness depends on design, delivery and evaluation. It can also be discretionary, geographically uneven and dependent on donor priorities. Public provision operates through different mechanisms: statutory authority, appropriations, eligibility rules, administrative duties and oversight. Public programmes can likewise be ineffective or poorly administered. Neither category deserves exemption from scrutiny.
+
+Three accounts should remain distinct:
+
+| Account | Question | Evidence |
+|---|---|---|
+| Private contribution | What did an individual or foundation actually provide? | Accounts, disbursements, grant records and outcomes |
+| Public authority | What decisions were made under governmental powers? | Statutes, delegations, instructions and decision records |
+| Public performance | What resources were used and what services resulted? | Outlays, contracts, coverage, quality and independent oversight |
+
+A personal donation cannot by itself establish that a governmental decision was lawful or efficient. Equally, the existence of public obligations does not make private generosity irrelevant. The appropriate comparison is between the responsibilities and outcomes associated with each activity, not a contest over which wealthy person is morally entitled to mention hunger.
+
+Act III will examine formal authority, practical influence, departmental responsibility and congressional oversight in relation to DOGE. It will not presume that every decision made during the relevant period was attributable to Musk, nor that every harmful outcome proves unlawful intent. Act IV will examine how public programmes, markets, philanthropy and mutual aid might complement one another without treating discretionary charity as a guaranteed substitute for reliable nutritional access.
 
 **I.C.7 — Questions for investigation**
 
-[Insert body text — Questions for investigation.]
+The exchange has now generated a defined research programme. Each proposition must be assessed using evidence appropriate to its scope, rather than by substituting an adjacent statistic or a judgement about either speaker.
 
-[Insert act determination — findings, limitations and transition.]
+| Question | Required evidence | Destination |
+|---|---|---|
+| Are American starvation deaths absent or negligible? | Cause-of-death records, coding definitions, denominators and ascertainment limits | Act II |
+| Is inadequate food quantity present alongside poor quality? | USDA food security measures, clinical research and intake evidence | Act II |
+| Who experiences deprivation? | Age, disability, income, race, ethnicity and geography, with overlap reconciliation | Act II |
+| How have harmful assumptions about deprivation persisted? | Historical records, policy history and alternative explanations | Act II |
+| Can administrative disruption interrupt access to available food? | Funding, procurement, logistics, waivers and delivery records | Act III |
+| What consequences followed particular interventions? | Observed outcomes, credible counterfactuals, restoration records and attribution evidence | Act III |
+| Were claimed savings realised? | Treasury, GAO, award records, settlement and restoration costs | Act III |
+| What would universal nutritional security cost? | Programme baselines, household gaps, accessibility costs and sensitivity analysis | Act IV |
+| How can communities and technology improve access? | Comparative effectiveness, implementation costs, consent and resilience evidence | Act IV |
+| How could concentrated resources contribute? | Wealth valuation, fiscal alternatives, legal feasibility and incidence | Act IV |
+
+The evidence register should retain negative findings and countervailing evidence, including successful programme restoration, alternative explanations and interventions that demonstrably improve efficiency. An investigation into institutional harm must be capable of recognising institutional improvement. The same standard applies to the proposed alternatives: a cooperative, public programme or technological system must demonstrate its performance rather than rely on the attractiveness of its label.
+
+**Source register — Part I.C**
+
+This section builds on IA-01–07 and IB-01–06 in the preceding parts. Interview wording and attribution inherit the authentication limitations recorded in Part I.A. The following are primary-source retrieval targets for the subsequent empirical chapters; they have not been freshly inspected in this drafting pass:
+
+- **IC-01:** CDC, [CDC WONDER](https://wonder.cdc.gov/) — mortality queries, underlying and multiple causes; extraction and coding reconciliation required.
+- **IC-02:** CDC NCHS, [National Vital Statistics System](https://www.cdc.gov/nchs/nvss/) — mortality methodology and documentation.
+- **IC-03:** USDA ERS, [Food Security in the U.S.](https://www.ers.usda.gov/topics/food-nutrition-assistance/food-security-in-the-u-s) — survey definitions, household measures and annual reports.
+- **IC-04:** NIH Office of Dietary Supplements, [Nutrient Recommendations and Databases](https://ods.od.nih.gov/HealthInformation/nutrientrecommendations.aspx) — dietary reference framework; clinical sources to be added in Act II.
+- **IC-05:** Federal Reserve, [Distributional Financial Accounts](https://www.federalreserve.gov/releases/z1/dataviz/dfa/) — wealth distribution and definitions; dated extraction required.
+- **IC-06:** GAO, [Reports and Testimonies](https://www.gao.gov/reports-testimonies) — oversight retrieval route, not evidence of a particular finding in this section.
+
+The mathematical examples are original illustrative constructions. No new mortality count, wealth estimate, causal effect or programme cost is asserted here. Historical continuity and the distribution of contemporary harms remain research questions.
+
+**Act I determination — findings, limitations and transition**
+
+We have established the nature of the disagreement and the distinction between aggregate production and individual access. We have recognised the agricultural and technological achievements that make a less deprived future possible. We have also established that nutritional quality, nutritional quantity, distribution and physiological utilisation are distinct dimensions of the problem.
+
+The interview's American mortality claim requires direct statistical investigation. Its supply-chain proposition provides a useful mechanism to examine in the humanitarian case study. Hamilton's distributional concern requires economic and institutional analysis rather than a comparison of personal virtue. The proposed financing mechanisms require legal and practical scrutiny.
+
+The outstanding authentication of original audiovisual material and social-media posts remains recorded. Earlier source registers require reconciliation against original records before publication. No final empirical determination about the prevalence of starvation or the net consequences of DOGE is made in this act.
+
+Gold star for improvement. We still have notes.
+
+The next question is not how much food America can produce. It is what happens to the American who cannot obtain enough of it. Before we can answer that properly, we need to establish what counts as starving.
 
 ---
 
