@@ -1,6 +1,8 @@
 # 🌽 Starvation in the USA
 **First created:** 2026-12-07 | **Last updated:** 2026-12-08  
-*An investigation into nutritional deprivation amid material abundance, institutional accountability, cultural inheritance and the possibilities of universal nutritional security.*
+*An investigation into nutritional deprivation amid material abundance, institutional accountability, cultural inheritance and the possibilities of universal nutritional security.*  
+
+*Or: “Perhaps Sir would like a medical degree and a calculator?”*  
 
 ---
 
@@ -2401,29 +2403,108 @@ All other documentary leads are carried forward from preceding sections and requ
 
 **III.G.1 — Philanthropy versus public accountability**
 
-[Insert body text — Philanthropy versus public accountability.]
+There is nothing inherently unreasonable about asking a wealthy person who speaks about hunger what they are doing to alleviate it. There is something rather less reasonable about treating the answer as a substitute for examining whether hungry people exist.
+
+Hamilton's philanthropic commitments and Musk's philanthropic commitments should be evaluated by the same standards: the resources actually transferred, their timing, their recipients, the restrictions attached to them and the outcomes achieved. A pledge is not a disbursement; a transfer to a foundation is not necessarily a transfer to a frontline service; and the market value of an individual's assets is not their immediately available cash. None of these qualifications makes the distributional question disappear.
+
+Mission 44's founding pledge, discussed in I.A, is evidence of a stated commitment to educational and employment opportunities, not an audited account of emergency food assistance. A corresponding assessment of Musk's giving would require foundation filings, grant records and recipient evidence. This manuscript does not purport to have completed either man's philanthropic accounts. Nor does it require either man to surrender his entire fortune before he is permitted to participate in a discussion of public policy.
+
+Public accountability is a different matter. A private donor may ordinarily choose which lawful causes to support. An official exercising governmental power must operate within the applicable statutory, constitutional and delegated authority, including the obligations associated with public money. The standards are not interchangeable. A charitable contribution does not retrospectively authorise an otherwise unlawful decision; a lawful administrative decision does not become unlawful merely because its proponent is wealthy.
+
+The question for DOGE is therefore not whether its advocates are sufficiently charitable. It is whether the public functions affected by its activities were lawfully, competently and economically administered. The authority investigation in III.A, the oversight evidence in III.C and the fiscal reconciliation in III.E provide the appropriate framework. Private generosity is welcome. It is not an alternative accounting system for public administration.
 
 **III.G.2 — Humanitarian distribution and supply chains**
 
-[Insert body text — Humanitarian distribution and supply chains.]
+Musk's reported observation that starvation can occur when war or fundamental supply-chain disruption intervenes deserves to be taken seriously. It provides a point of agreement rather than a reason to abandon the investigation. The question is how broadly we understand the chain connecting production to consumption.
+
+The farmer, manufacturer, warehouse operator, transporter, financing institution, procurement officer, local implementing partner and clinical worker perform different functions. Some are physically moving food; others are making its movement, allocation or safe use possible. A payment system that fails to release money to a supplier can obstruct distribution just as effectively as a vehicle that fails to arrive. The mechanisms differ, and so do the appropriate remedies.
+
+Act I distinguished aggregate productive capacity from effective access. Part III.B applied that distinction to humanitarian assistance; III.C examined the associated oversight records. Part III.D showed why the endpoint for therapeutic nutrition cannot simply be a dispatched carton. It must include appropriate clinical assessment, access to treatment, continuity and outcomes.
+
+A simplified reconciliation can be written as:
+
+$$Q_{effective}=Q_{available}\prod_{j=1}^{m}p_j$$
+
+Here each p is the conditional proportion of eligible resources progressing successfully through a specified stage, measured in compatible units. The product does not assume statistical independence when the proportions are defined conditionally. It is not a clinical outcome model: different foods, patients and treatment requirements cannot be combined indiscriminately.
+
+For illustration, 100,000 equivalent units progressing through three stages at 90%, 80% and 75% yield 54,000 units at the final stage. Increasing production by 10% with unchanged downstream performance yields 59,400. Improving the three stages to 95%, 90% and 90% with original production yields 76,950. These are hypothetical comparisons, not measured humanitarian losses. They show why an investment in distribution can sometimes produce more effective provision than an investment in additional output. Costs, quality and the feasibility of improvements must also be compared.
+
+The warehouse findings must retain their qualifications. Unallocated inventory is not necessarily wasted inventory. Pre-existing packaging defects are not automatically attributable to subsequent administrative changes. Reinstatement and reported distribution deserve recognition. Nevertheless, the documented interruption of storage and distribution functions warrants investigation precisely because these functions are part of the supply chain.
+
+The food already exists. The work that connects it to a hungry person is also work.
 
 **III.G.3 — Individual and collective responsibility**
 
-[Insert body text — Individual and collective responsibility.]
+The inquiry is not resolved by identifying a prominent public figure and assigning every subsequent outcome to him. Nor is it resolved by identifying a departmental signature and assuming that nobody else influenced the decision. Part III.A established the distinction between formal authority and practical influence; III.F translated it into a decision-level investigative framework.
+
+For each material decision, the record should establish the proposal, lawful authority, actual participation, contemporaneous warnings, available alternatives, implementing instructions, operational consequences and corrective action. Where multiple actors contributed, their respective contributions must be investigated rather than presumed equal. A person may bear political responsibility without being the legally authorised contracting officer. A contracting officer may have executed a decision within a constrained remit. These possibilities require evidence, not speculation about private motives.
+
+Congressional appropriations and rescissions, presidential directions, departmental implementation, contractor performance and other donors' decisions must remain distinguishable. A reduction in global humanitarian funding is not an individual attribution measure. Neither is a mortality projection. The relevant counterfactual is what would probably have happened under a feasible alternative, accounting for concurrent shocks, replacement assistance and the timing of interventions.
+
+Institutional responsibility includes the obligation to investigate, correct and disclose failures within the institution's remit. That obligation may survive changes in personnel. Corrective action can be necessary even where individual culpability remains unresolved. Conversely, a finding that an institution acted inadequately does not establish criminal intent or personal liability on the part of every participant.
+
+There is a moral distinction between uncertainty about who bears responsibility and uncertainty about whether a hungry patient needs treatment. The latter should not be made contingent upon resolution of the former. Oversight and remediation can proceed in parallel, with appropriate safeguards for affected people and preservation of records.
 
 **III.G.4 — Reconciliation with Musk’s interview**
 
-[Insert body text — Reconciliation with Musk’s interview.]
+The original exchange must remain recognisable at the conclusion of this investigation. Hamilton raised a global distributional concern. Musk challenged American starvation mortality, discussed calorie abundance and quality, argued that severe international deprivation was associated with war or supply-chain disruption, and challenged Hamilton's personal contribution. The working transcript and its qualifications are set out in I.A; exact audiovisual authentication and the original X response remain outstanding.
+
+| Proposition | Cumulative assessment |
+|---|---|
+| Modern productive capacity has increased substantially | Supported by the agricultural and technological evidence assembled in Act I; distributional consequences require separate assessment |
+| Excess calories and poor dietary quality are important problems | Compatible with the clinical evidence; does not exclude inadequate energy intake in particular households or individuals |
+| American starvation deaths are absent or negligible | A categorical absence is not established; Act II documents malnutrition mortality and severe food insecurity. Exact starvation-specific coding, attribution and any threshold for negligible mortality require further work |
+| War and supply-chain disruption can produce starvation | A valid mechanism; neither war nor physical transport failure is necessary for inadequate access to food |
+| Wealthy advocates should contribute personally | A normative proposition, to be applied consistently; not a rebuttal of empirical deprivation |
+| Future technology may expand abundance | A plausible conditional prospect, not evidence that current deprivation has been resolved |
+
+The American mortality evidence must not be overstated. The E40–E46 underlying-cause series concerns protein-energy malnutrition, not a count of deaths caused exclusively by poverty or deliberate food deprivation. Disease, frailty and other clinical circumstances can contribute. The food insecurity evidence independently establishes resource-constrained reductions in intake, including episodes of hunger without eating. These datasets measure different phenomena and cannot be merged into a single count of people starving.
+
+Even if the intended interview proposition were that literal starvation mortality is comparatively rare, rather than absent, the inference that quantity is not a problem would still require evidence. A person does not have to die to have experienced a clinically or economically significant shortage of food. The coexistence of obesity and food insecurity does not resolve the question either: energy intake can vary over time, dietary quality can be inadequate, and household members can experience different degrees of deprivation.
+
+The humanitarian investigation extends the supply-chain reasoning to governmental decisions. It does not establish that Musk explicitly endorsed our account of institutional capital or that Hamilton explicitly criticised DOGE in the original press conference. Those are analytical developments introduced by this manuscript. The point is consistency: if disrupted distribution matters, the administrative arrangements that sustain distribution matter too.
 
 **III.G.5 — Bibliography and provenance reconciliation**
 
-[Insert body text — Bibliography and provenance reconciliation.]
+This chapter establishes the reconciliation protocol for the completed investigative acts. It is not a declaration that the full bibliography has been authenticated. Existing section registers must be retained, including their qualifications and outstanding retrieval targets. A source cited in several chapters is one source, not several independent confirmations.
+
+| Evidence family | Existing location | Reconciliation requirement |
+|---|---|---|
+| Original exchange | I.A; Appendix A | Compare official FIA text with audiovisual record; authenticate X response and interview audio, dates and transcript variants |
+| Production and domestic deprivation | I.B–II.C; Appendices B–F | Reconcile survey years, denominators, mortality coding and clinical references |
+| Historical mechanisms | II.D–II.E; Appendices G–H | Inspect original records and competing historical interpretations; distinguish analogy from transmission |
+| Authority and litigation | III.A; Appendix I | Inspect original orders, declarations, delegations and current dockets; distinguish interim from final findings |
+| Humanitarian programmes | III.B; Appendix J | Reconcile donor contributions, award status, disbursement, deliveries and effective coverage |
+| Oversight and inventory | III.C; Appendix K | Reconcile report dates, inspection dates, inventory lots, overlap and corrective action |
+| Clinical outcomes | III.D; Appendix L | Separate observed outcomes, reported deaths and conditional forecasts; reproduce models where feasible |
+| Fiscal and restoration evidence | III.E; Appendices M–N | Reconcile baselines, obligations, outlays, liabilities, recoveries and restoration costs |
+| Congressional scrutiny | III.F; Appendix U | Preserve decision-level attribution and verify recommendation implementation |
+
+The master register in Appendix V should assign a stable identifier to each unique source and preserve the local chapter identifiers as aliases. Appendix W should record the exact claim supported, page or table, publication and observation dates, retrieval status, version, URL, units, population and limitations. Where a document changes, preserve the earlier version or record the change rather than silently replacing the evidence. Appendix X should record substantive corrections.
+
+Priority source leads already identified in the manuscript include the [FIA press conference transcript](https://api.fia.com/news/f1-2026-abu-dhabi-grand-prix-thursday-press-conference-transcript), [Tim Pool interview](https://www.youtube.com/watch?v=JtqP8AufO64), [WFP donor tables for 2024](https://www.wfp.org/funding/2024) and [2025](https://www.wfp.org/funding/2025), [GAO savings investigation](https://files.gao.gov/reports/GAO-26-108615/index.html), [GAO foreign assistance investigation](https://www.gao.gov/products/gao-26-108607), [Public Law 119-28](https://www.congress.gov/119/plaws/publ28/PLAW-119publ28.pdf) and the [Cavalcanti et al. mortality study](https://doi.org/10.1016/S0140-6736(25)01186-9). These links are carried forward, not freshly retrieved in this insertion. Earlier inspection claims have not been independently authenticated here.
+
+A reproducible calculation requires both the source values and the transformation applied to them. A hypothetical calculation requires clearly stated assumptions and must not acquire empirical status merely because it has been formatted as a table. Missing evidence is not zero. Conflicting estimates should remain visible until their definitions or underlying records resolve the discrepancy.
 
 **III.G.6 — Cumulative integration**
 
-[Insert body text — Cumulative integration.]
+The first three acts establish a connected argument. Act I recognises the extraordinary productive achievements of modern agriculture and technology while distinguishing production from access. Act II examines the clinical, economic and historical consequences of inadequate access. Act III examines what happens when the institutions connecting resources to people are disrupted, and how those changes should be assessed.
 
-[Insert act determination — findings, limitations and transition.]
+The economic and humanitarian accounts must remain separate but connected. Federal savings are a fiscal question; domestic value added and productive capacity are economic questions; treatment and survival are humanitarian questions. A policy can improve one account while worsening another. The appropriate response is to disclose the trade-off, not to conceal it within an aggregate figure whose meaning nobody can reproduce.
+
+The constructive alternative is not indiscriminate institutional preservation. Existing systems may contain duplication, poor procurement, inappropriate incentives and avoidable administrative costs. Technology may improve forecasting, inventory reconciliation, eligibility administration and clinical coordination. Reform should be judged by the quality, accessibility, continuity and cost of the resulting service, with a credible baseline and explicit safeguards for time-sensitive needs.
+
+This is where the argument becomes constructive. If we possess the productive capacity to prevent a substantial portion of deprivation, the interesting question is how to organise that capacity without unnecessarily diminishing personal autonomy or destroying the institutions that already work. That includes public provision, private enterprise, cooperative production, mutual aid and community knowledge. None needs to be treated as the exclusive solution.
+
+**Act III determination — Findings, limitations and transition**
+
+The evidence assembled in Act III supports investigation of substantial administrative disruption, contemporaneous warnings, documented interruptions to humanitarian functions and deficiencies in the substantiation of published savings claims. It also records corrective action and continuing humanitarian provision. It does not establish a comprehensive net DOGE saving or loss, a verified aggregate mortality toll attributable to the restructuring, or personal legal liability for every decision. These limits are substantive, not ornamental.
+
+The remaining work includes original decision instruments, award-level financial reconciliation, inventory disposition, effective replacement coverage, patient-level evidence, model reproduction, current litigation status and independent confirmation of corrective action. The bibliography remains a working evidence register pending the appendix audit.
+
+The central determination is that administrative and relational capacity can be productive capital. Its value cannot be inferred from its payroll alone, and its destruction cannot be booked as efficiency merely because expenditure has stopped. Equally, preserving an inefficient process is not justified simply by calling it institutional capital. The test is whether the function is performed better, at an appropriate cost, without transferring avoidable harm to others.
+
+We have spent three acts establishing that food can exist without reaching the hungry person. Act IV asks what it would take to make that failure less likely. Before we design the policy, however, we should meet Margaret and Edna. The next interlude concerns a form of productive capacity that is easily missed by a ledger: one person knowing another well enough to notice when something has changed.
 
 ---
 
