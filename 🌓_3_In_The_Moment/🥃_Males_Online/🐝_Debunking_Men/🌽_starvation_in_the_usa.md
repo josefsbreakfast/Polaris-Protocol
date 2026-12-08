@@ -2285,19 +2285,117 @@ Outstanding: remaining headline categories; award-level outlays and settlements;
 
 **III.F.1 — Decision-level attribution**
 
-[Insert body text — Decision-level attribution.]
+The question for Congress is not whether it approves of Elon Musk as a person. It is whether the exercise of public power can be reconstructed, scrutinised and evaluated against the purposes for which that power was entrusted. The same standard applies to the President, departmental leadership, advisers and implementing officials. Neither private wealth nor political popularity is a substitute for an accountable administrative record.
+
+Parts III.A–E establish different components of that record. They do not establish that every interruption originated with one individual. A presidential direction to review expenditure, an adviser's recommendation to cancel an award, a departmental approval and a contracting officer's notice are distinct events. The person signing a notice may not have originated the proposal; the person originating it may not possess authority to execute it. Both questions matter.
+
+For each disputed decision, construct a record with a stable identifier and the following fields:
+
+| Field | Evidence sought |
+|---|---|
+| Object | Award identifier, programme, country, appropriation and affected population |
+| Initiation | Original proposal, author, date and stated objective |
+| Authority | Statute, executive direction, delegation and authorised decision-maker |
+| Influence | Recommendations, instructions, meetings and contemporaneous correspondence |
+| Knowledge | Clinical warnings, inventory reports, legal advice and receipt or acknowledgement records |
+| Alternatives | Managed transition, exemption, modification, delayed termination or replacement provision |
+| Execution | Signed notice, effective date, payment status and operational instructions |
+| Consequence | Service interruption, financial movement, physical loss or clinical outcome |
+| Correction | Reversal, reinstatement, replacement funding and residual service gap |
+| Verification | Source location, version, contradictory evidence and unresolved questions |
+
+A useful starting case is the Djibouti warehouse sequence discussed in III.C: stop-work, resumption, cancellation and reversal. Obtain the original instruments and the contemporaneous inventory and staffing records, rather than inferring their authorship from the dates alone. Establish separately who knew about the pre-existing packaging defect, who controlled the response and whether the subsequent interruptions changed the cost or timing of disposal and distribution. The inherited defect must not be charged to a later administration merely because it inherited the warehouse.
+
+The causal chain is not necessarily linear. Multiple officials may contribute to one decision; one decision may affect many awards; an external drought or conflict may independently increase need. A documentary connection between an instruction and an interruption is stronger evidence of administrative causation than temporal proximity alone, but it does not independently establish the clinical consequences of that interruption. Conversely, uncertainty over the final clinical toll does not erase an established administrative failure.
+
+Use a separate assessment for legal authority, factual contribution, foreseeability and corrective responsibility. Record each as established, supported but incomplete, disputed, or not established. Do not average these into a numerical culpability score. Missing records are a reason to investigate, not automatic proof of wrongdoing or innocence. Where legal privilege or security restrictions apply, seek lawful committee access and appropriately redacted public findings. Give affected officials and organisations an opportunity to respond to specific evidence.
 
 **III.F.2 — Congressional evidence register**
 
-[Insert body text — Congressional evidence register.]
+Congress already has material with which to begin. The task is to convert dispersed findings into an indexed record capable of supporting follow-up rather than to commission the same inquiry repeatedly. Appendix U should ultimately hold the complete register, including committee correspondence, hearing transcripts, agency responses, statutory provisions, audit recommendations and evidence of implementation.
+
+| ID | Document or evidence family | Status at this drafting pass | Follow-up |
+|---|---|---|---|
+| U-01 | Executive Orders 14158, 14169 and 14222 | Carried forward from III.A | Map actual delegations and instructions to awards |
+| U-02 | Fisher declaration, February 2025, and related appointment records | Earlier research lead | Obtain authenticated declaration, duty records and appointment instruments |
+| U-03 | USAID OIG advisory, 10 February 2025 | Carried forward from III.B–C | Establish recipients, responses and mitigation chronology |
+| U-04 | Senate Foreign Relations Committee correspondence, March 2025 | Earlier research lead | Retrieve signed letter, attachments and departmental response |
+| U-05 | Public Law 119-28, 24 July 2025 | Statutory text reopened | Reconcile protected programmes and actual account-level rescissions |
+| U-06 | USAID OIG warehouse inspections, June 2026 | Carried forward from III.C | Obtain inventory movements, corrective actions and contract notices |
+| U-07 | GAO-26-108615, 6 August 2026 | Report reopened | Reconcile claimed savings with actual expenditure and data limitations |
+| U-08 | GAO-26-108607, 30 September 2026 | Official summary and recommendation status reopened | Obtain evidence of implementation of all three recommendations |
+| U-09 | GAO-26-108403, DOGE personnel and ethics | Earlier research lead | Authenticate report and obtain applicable personnel and ethics records |
+| U-10 | USAID OIG vendor interest advisory, May 2026 | Carried forward from III.E | Reconcile payment dates, penalties and causes |
+| U-11 | State OIG foreign assistance transition audits | Earlier research leads | Verify staffing, systems, monitoring and corrective-action records |
+| U-12 | Constitutional and foreign assistance litigation | Carried forward from III.A | Update dockets; distinguish orders, allegations and final findings |
+
+This is a working evidence register, not a representation that Congress has received every listed document or adopted every finding. The source status must travel with the record when it is copied into an appendix or briefing.
+
+The August 2026 GAO savings report was addressed to Senators Gary Peters and Richard Blumenthal in their respective ranking-member capacities. It records unsuccessful requests for information from DOGE and recommends better disclosure of limitations in the published savings data. That is an existing oversight avenue, not a newly invented allegation. The September 2026 foreign assistance review identifies shortcomings in award records, workforce information and decision standards. State agreed with its three recommendations; all three were listed as open on the official summary inspected for this section. Agreement is not implementation. [IIIF-01–02]
+
+Congress itself also made substantive decisions. Public Law 119-28 rescinded specified unobligated balances and included protections for particular nutrition, maternal and child health and commodity-based food assistance programmes, with account-specific qualifications. The statutory text must be compared with actual financial and operational records. Its enactment neither retrospectively resolves all earlier executive actions nor proves that protected services continued uninterrupted. [IIIF-03]
 
 **III.F.3 — Incoming Congress and outstanding oversight questions**
 
-[Insert body text — Incoming Congress and outstanding oversight questions.]
+The 120th Congress offers a new opportunity to examine the consequences of the restructuring. This is a proposed oversight agenda, not a prediction of committee membership, partisan control or hearings. The relevant functions span foreign affairs, appropriations, governmental oversight, agriculture and, where appropriate, the judiciary. Exact referrals should be checked against the incoming chambers' rules and committee jurisdictions.
+
+The inquiry should request machine-readable underlying records wherever possible, accompanied by data dictionaries, historical versions and reconciliation notes. A public dashboard is useful only if its numbers can be traced back to transactions and its limitations are intelligible.
+
+| Priority | Question | Required output |
+|---|---|---|
+| 1 | Who authorised and influenced individual decisions? | Award-level decision chronology and delegations |
+| 2 | What was known about foreseeable harm? | Dated warnings, distribution lists, acknowledgements and responses |
+| 3 | Were statutory protections and humanitarian waivers implemented? | Account-to-award mapping, payment and delivery records |
+| 4 | What savings were actually realised? | Reconciled baseline, obligations, outlays, recoveries and incremental costs |
+| 5 | What happened to American agricultural and manufacturing capacity? | Orders, deliveries, employment, alternative sales and value-added analysis |
+| 6 | What happened to food already purchased? | Lot-level inventory, quality dates, transfers, disposal and final receipt |
+| 7 | What happened to patients and intended beneficiaries? | De-identified service and outcome data, denominators and uncertainty |
+| 8 | Which programmes were restored or replaced? | Effective coverage, timing, funding and residual gaps |
+| 9 | What institutional capacity remains? | Comparable workforce, supplier, systems and monitoring inventories |
+| 10 | What corrective action has been completed? | Recommendation-by-recommendation closure evidence and independent verification |
+
+Potential witnesses include departmental decision-makers, authorised contracting officials, inspectors general, GAO investigators, suppliers, humanitarian organisations and clinical programme leaders. Witness selection should reflect actual involvement and expertise, not merely prominence. Local implementing partners and affected communities should have safe routes to contribute evidence without exposing patients or jeopardising access to assistance. Public hearings should be complemented by protected submissions where necessary.
+
+The financial questions should be directed to the people who can reconcile the ledger; clinical questions to the people who can explain the treatment pathway and its outcomes. A witness's inability to answer outside their remit should not be mistaken for proof of evasion. Conflicting evidence should be tested against original records and returned to witnesses for clarification.
+
+Proposed deliverables are a reconciled public fiscal statement, an award-level attribution register, a humanitarian continuity assessment and a costed set of restoration options. Congress should consider requiring continuity assessments before future large-scale restructuring of life-preserving services, with emergency exceptions, documented reasons and subsequent review. Such safeguards need not prevent legitimate reform. They should make reform demonstrably competent.
 
 **III.F.4 — Institutional capital and practical irreversibility**
 
-[Insert body text — Institutional capital and practical irreversibility.]
+An institution is more than its payroll and its buildings. Its productive capital includes experienced personnel, working information systems, supplier qualification, local knowledge, contractual relationships, clinical referral networks, trust and the ability to coordinate under pressure. Some of this is transferable. Some is specific to the institution and its relationships. Some may have been inefficient and should be replaced rather than preserved.
+
+The distinction matters because expenditure can cease on a particular date while the productive consequences continue for years. A warehouse contract can be reinstated on paper; a supplier that has closed a production line may require new investment. A clinic may reopen after its staff have dispersed, but the patients who missed time-sensitive treatment cannot necessarily recover the opportunity they lost. Practical irreversibility describes this asymmetry, not a claim that every institutional change is permanent.
+
+Define effective institutional capacity K(t) in comparable service units per period. A simplified stock model is:
+
+$$K_{t+1}=(1-\delta_t)K_t+I_t-L_t$$
+
+Here delta is ordinary attrition, I is effective capacity added through recruitment, training, systems or partnerships, and L is exceptional capacity lost through restructuring or other shocks. The model is illustrative and requires non-negative capacity and consistent units. Headcount is not a substitute for K: changes in technology, expertise, geographic reach and task composition can alter output per worker.
+
+A complementary service-gap measure compares the actual recovery path with a credible baseline:
+
+$$G_H=\sum_{t=1}^{H}\max(0,Q_t^{baseline}-Q_t^{actual})$$
+
+This measures missed service units, not unique patients or deaths. It can be used alongside the fiscal models in III.E without adding service units directly to dollars. Recovery of capacity at the end of the horizon does not eliminate the earlier gap.
+
+For illustration, assume a network delivering 100 comparable service units per month falls to 40 for three months, then delivers 60, 80 and 100 in the next three months. Against a constant baseline of 100, the six-month shortfall is 240 units: 180 during the initial interruption and 60 during recovery. The final month shows full restoration, but cumulative output is only 360 of 600 planned units. These are hypothetical values, not USAID performance estimates.
+
+Practical reversibility should be assessed against explicit thresholds: time to restore safe coverage, incremental cash expenditure, availability of qualified personnel and suppliers, geographic reach, and the possibility of recovering missed outcomes. Where an outcome is time-critical, the relevant horizon is biological or seasonal rather than merely administrative. A missed planting season or treatment window cannot be restored by changing the date on a spreadsheet.
+
+GAO's September 2026 findings make the measurement problem concrete: incomplete workforce information and inconsistent award records impede reliable planning. [IIIF-02] Before assigning a monetary value to institutional capital, establish what functions existed, what survives elsewhere, what can be substituted and what would actually need rebuilding. Avoid valuing all historical salaries as lost capital or counting replacement costs twice alongside lost output. The appropriate comparison is between feasible future arrangements, including improved systems, not an assumption that the previous structure was optimal.
+
+The determination for oversight is therefore limited but consequential. Existing evidence justifies a decision-level audit and a reconstruction of fiscal and operational outcomes. It does not yet establish a comprehensive net saving, a comprehensive net loss or personal liability for every interruption. The public interest is served by making those distinctions answerable, not by treating the uncertainty as permission to stop asking.
+
+**Evidence register — Part III.F**
+
+| ID | Source | Inspection status and use |
+|---|---|---|
+| IIIF-01 | [GAO-26-108615, DOGE Wall of Receipts](https://files.gao.gov/reports/GAO-26-108615/index.html), 6 August 2026 | Reopened 8 December 2026; highlights and congressional addressees inspected; underlying award records not independently reconciled |
+| IIIF-02 | [GAO-26-108607, Foreign Assistance](https://www.gao.gov/products/gao-26-108607), 30 September 2026 | Official summary and three open recommendations inspected 8 December 2026; implementation not independently verified |
+| IIIF-03 | [Public Law 119-28](https://www.congress.gov/119/plaws/publ28/PLAW-119publ28.pdf), 24 July 2025 | Statutory text reopened 8 December 2026; section 2(b)(5), (12), (14) relevant; account-level execution outstanding |
+
+All other documentary leads are carried forward from preceding sections and require the verification indicated in the working register. The attribution matrix, proposed congressional agenda and institutional-capacity models are analytical proposals, not findings adopted by Congress or GAO.
+
 
 ### Part III.G — The determination
 
