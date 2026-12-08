@@ -3553,43 +3553,127 @@ All numerical models in this part other than explicitly attributed study results
 
 **IV.H.1 — Federal nutrition expenditure**
 
-[Insert body text — Federal nutrition expenditure.]
+America is not starting from an empty institutional landscape. The question is what additional resources would close the remaining gaps, not what it would cost to invent a food system from scratch.
+
+USDA Economic Research Service report EIB-304 (23 June 2026), table 1, records the following preliminary FY2025 programme expenditure, in nominal USD billions:
+
+| Programme | FY2024 | FY2025 |
+|---|---:|---:|
+| SNAP | 99.8 | 101.7 |
+| WIC | 7.3 | 7.7 |
+| Child nutrition | 31.9 | 33.1 |
+| Other programmes and costs | 6.5 | 5.3 |
+| Published total | 145.6 | 147.9 |
+
+Rounded components need not sum exactly. SNAP averaged 42.1 million participants monthly; WIC averaged 6.9 million. These are programme participation measures, not mutually exclusive populations. The four principal child meal programmes served approximately 9.3 billion meals. Summer EBT is additional to those meal counts but included in child nutrition expenditure. Nominal total spending increased 1.5%, while real spending fell 1.1%.
+
+The $147.9 billion is a USDA programme aggregate, not the entire national cost of nutritional provision. Older Americans Act meals, clinical nutrition, state expenditure, charitable provision and household purchases require separate accounts. Budget authority, obligations and outlays must not be interchanged.
+
+The proposed incremental financing envelope is not a replacement for this baseline. Earlier illustrative envelopes of $45.05bn, $53.2bn and $65.2bn require reconciliation against the actual household shortfall, benefit changes, accessibility costs and clinical provision. The Feeding America shortfall is a modelled household resource gap, not an appropriation estimate. A programme cannot claim to eliminate hunger simply because its budget equals that gap.
 
 **IV.H.2 — Federal budget and defence**
 
-[Insert body text — Federal budget and defence.]
+Treasury's FY2025 cash reconciliation reports receipts of $5,234.6bn, outlays of $7,010.0bn and a deficit of $1,775.4bn. USDA nutrition expenditure is approximately 2.11% of that outlay denominator; the central incremental $53.2bn envelope is approximately 0.76%. These are scale comparisons, not evidence that money is unallocated.
+
+The earlier manuscript uses $916.65bn for FY2025 national defence expenditure. Retain this as a provisional functional-budget figure pending reconciliation with the Treasury Monthly Treasury Statement and OMB function 050. It must not be confused with Department of Defense appropriations, military assistance or a broader national security definition. On that provisional denominator, $53.2bn is 5.80%. This does not identify a specific defensible defence reduction.
+
+Defence and nutritional security are both concerned with resilience. The existence of a defence budget does not make every defence activity dispensable, nor does the existence of a welfare budget make every unmet nutritional need inevitable. Any reallocation requires identification of the actual account, legal authority, capability foregone and timing of cash savings. The FY2025 comparison deliberately matches the USDA reporting year; FY2026 budget updates remain a separate retrieval task.
 
 **IV.H.3 — GDP and stock market capitalisation**
 
-[Insert body text — GDP and stock market capitalisation.]
+GDP measures production over a period. Market capitalisation measures the market value of outstanding equity at a point in time. Neither is the federal government's bank balance. A company can be worth more than its annual revenue because its equity price reflects expectations of future returns; selling a substantial holding can alter that price.
+
+For scale only, if annual nominal GDP were $30tn, $53.2bn would equal 0.177% of GDP. If listed domestic equity capitalisation were $65tn, the same sum would equal 0.082% of that stock. These denominators are illustrative, not verified contemporary observations. Retrieve BEA NIPA table 1.1.5 annual current-dollar GDP and a dated, defined domestic listed-equity series (Federal Reserve Financial Accounts or World Federation of Exchanges). Exchange listings, issuer domicile, foreign holdings and private companies require explicit treatment. Do not add market capitalisation to household net worth: equity is already an asset within wealth accounts.
+
+The economic question is whether real food, labour, transport and clinical capacity can be mobilised without unacceptable displacement or inflation. A small GDP ratio is not proof that local supply constraints are absent. Financing and physical delivery must be evaluated together.
 
 **IV.H.4 — Federal Reserve wealth distribution**
 
-[Insert body text — Federal Reserve wealth distribution.]
+The Distributional Financial Accounts (DFA) allocate household wealth across distributional groups by combining aggregate Financial Accounts with survey-based distributional information. The top 0.1%, next 0.9%, next 9%, next 40% and bottom 50% are wealth-ranked groups, not income brackets. Net worth subtracts liabilities from assets. A household percentile is not an individual taxpayer.
+
+The required extraction is the latest available quarter, total household net worth and group net worth, with shares calculated as W_group / W_total. Record the vintage and revisions. Compare asset composition, especially corporate equity, private business, housing and pension entitlements, alongside liabilities. No current-quarter numeric shares are asserted here because the actual DFA table has not been retrieved in this pass.
+
+The DFA provides a macroeconomic consistency check, not a register of billionaires or a tax assessment. Survey imputation, the treatment of pensions and differences between household and individual ownership prevent a mechanical conversion into levy receipts. The policy should not be justified by treating all wealth held by the upper percentile as eligible taxable wealth.
 
 **IV.H.5 — Billionaire wealth**
 
-[Insert body text — Billionaire wealth.]
+UBS Billionaire Ambitions Report 2026, released 3 December, provides a timely private-sector estimate. Its Americas wealth tracker reports US billionaire counts of 924 in 2025 and 1,009 in 2026, with aggregate wealth of $6,889.6bn and $8,626.8bn respectively. The increase is $1,737.2bn (25.2% rounded). The population changed, so this is not the investment return of a fixed cohort. UBS identifies 123 entrants, 39 dropouts and one mover in its table.
+
+These figures are estimates of private wealth, not audited tax returns. The report's market classification need not correspond to US tax residence or citizenship. Its client survey of 111 respondents is distinct from its wealth tracker. Do not extrapolate survey preferences to every billionaire. The wealth increase is not realised income and cannot be assumed to recur annually.
+
+The significance is scale: a relatively small annual charge on a very large stock could potentially finance substantial nutritional provision. The policy must nevertheless survive a fall in asset prices, disputed valuations and changes in the taxpayer population.
 
 **IV.H.6 — Annual net wealth levy above first billion**
 
-[Insert body text — Annual net wealth levy above first billion.]
+The proposal exempts the first $1bn of net wealth per defined taxpayer. It is not a tax on the entire fortune of somebody crossing the threshold. Let W_i be assessed net taxable wealth and T the threshold. The annual liability is L_i = r × max(0, W_i − T). Aggregate liability is the sum across taxpayers.
+
+Using the UBS tracker as a proxy, assuming each of its 1,009 US billionaires is one eligible taxpayer with wealth above the threshold and identical legal valuation coverage, the indicative base is $8,626.8bn − $1,009bn = $7,617.8bn. This supersedes the earlier rounded $7,621bn illustration, not a statutory assessment. At 0.7%, gross liability would be $53.3246bn. At an illustrative 80% effective cash realisation, receipts would be $42.65968bn before separately identified administrative costs.
+
+| Annual target ($bn) | Gross rate (%) | Rate at 80% cash realisation (%) |
+|---:|---:|---:|
+| 25 | 0.328 | 0.410 |
+| 33.7 | 0.442 | 0.553 |
+| 45.05 | 0.591 | 0.739 |
+| 50 | 0.656 | 0.820 |
+| 53.2 | 0.698 | 0.873 |
+| 65.2 | 0.856 | 1.070 |
+
+A $10bn assessed fortune would incur $63m annually at 0.7%, not $70m. A $1.1bn fortune would incur $700,000. A $1bn fortune would incur zero. These are static illustrations; behavioural responses, interactions with other taxes, valuation costs and collection timing remain unestimated. The 80% parameter is not an empirical compliance rate. At the central target, a 0.7% rate and 80% realisation leave a $10.54032bn shortfall before administration. The proposal must acknowledge that gap rather than promise it away.
 
 **IV.H.7 — Alternative financing**
 
-[Insert body text — Alternative financing.]
+Compare the levy with progressive income-tax changes, capital gains reforms, estate and gift tax reforms, corporate tax changes, general revenue appropriations and specific spending reallocations. Each has a different base, incidence, timing and legal structure. A tax on realised gains can encourage deferral; mark-to-market income proposals face valuation and legal questions; estate taxation collects at irregular intervals; corporate taxes can affect shareholders, workers and consumers in proportions requiring analysis. Borrowing may bridge a temporary shock but creates debt service and does not itself establish recurring revenue.
+
+A mixed approach could fund the baseline through general revenue and dedicate additional progressive receipts to expansion and reserves. Evaluate distributional incidence, revenue stability, administrative burden, avoidance, macroeconomic conditions and interaction with existing taxes. Obtain Joint Committee on Taxation and CBO scores for actual legislative specifications, rather than assuming headline rates translate directly into revenue. Philanthropy may complement public funding but cannot guarantee an entitlement. No assumed healthcare saving or GDP multiplier is booked as current cash revenue.
 
 **IV.H.8 — Constitutional and administrative feasibility**
 
-[Insert body text — Constitutional and administrative feasibility.]
+A federal annual net wealth tax raises serious constitutional questions. Article I's direct-tax apportionment provisions and the Sixteenth Amendment's income-tax authority must be examined separately. Apportionment by population could produce very different effective rates across states and undermine the intended uniform threshold design. Whether an unapportioned annual tax on net wealth is constitutional is contested; it must not be presented as settled.
+
+Moore v United States, 602 U.S. 572 (2024), upheld the mandatory repatriation tax in the circumstances of attributed corporate income. The decision did not resolve the constitutionality of a general wealth tax. The majority expressly limited its holding; separate opinions do not constitute the holding. The original opinion and subsequent relevant cases require legal review before legislative drafting. Alternative routes include a differently structured income-tax measure or constitutional amendment; neither should be represented as automatically equivalent in revenue or feasibility.
+
+Congress would need to specify the taxable unit, base, assessment date, rate, exemptions, reporting, enforcement, appeals, appropriations and agency responsibilities. IRS staffing and valuation expertise are real implementation costs. Treasury regulations cannot cure a missing statutory or constitutional authority. An independent legal opinion and official revenue score are prerequisites to adoption, not reasons to abandon examination.
 
 **IV.H.9 — Valuation, trusts, liquidity, avoidance and residency**
 
-[Insert body text — Valuation, trusts, liquidity, avoidance and residency.]
+Listed securities can use a specified market-price convention; private enterprises require consistent valuation standards, treatment of control and minority interests, and independent review. Debt deductions must distinguish genuine liabilities from circular related-party arrangements. Trusts, foundations, partnerships and offshore structures require beneficial ownership and attribution rules that prevent both omission and double taxation. The threshold must specify individual versus joint treatment, transfers and fragmentation. Taxpayer privacy and procedural rights remain necessary.
+
+Liquidity is distinct from solvency. A founder may hold valuable shares but little cash. Options for genuinely illiquid assets include secured instalments or deferral with interest and collection triggers. These alter cash timing and introduce credit risk. In-kind payment would require separate authority and rules for public ownership and disposal; it is not assumed. A hypothetical $63m liability with $20m immediately available leaves $43m to finance or defer, not a reduction in assessed liability.
+
+Residence, citizenship, treaty obligations, expatriation and cross-border assets require explicit rules. Anti-avoidance measures should be targeted, reviewable and proportionate. Distinguish lawful planning from unlawful evasion; do not infer misconduct from wealth or ownership structure. Model migration, portfolio restructuring, valuation disputes and tax interactions as scenarios, not established responses. Avoid imposing surveillance or disclosure obligations unrelated to tax administration.
 
 **IV.H.10 — Collection, volatility and earmarking**
 
-[Insert body text — Collection, volatility and earmarking.]
+The annual cash model is R_t = r × B_t × c_t − A_t, where B is the legally assessed base, c the effective cash realisation fraction for the period, and A incremental administrative expenditure. Arrears and deferred receipts require separate vintage accounting. The proxy base is not the actual assessed base. A 20% decline in the proxy base at unchanged 0.7% rate and 80% realisation reduces gross cash receipts before administration from $42.66bn to $34.13bn. This is a base shock, not a forecast of asset prices or billionaire counts. A 20% increase produces $51.19bn. Threshold effects mean a 20% wealth decline need not imply a 20% base decline.
+
+| Proxy base scenario | Cash receipts before administration ($bn) | Gap to $53.2bn ($bn) |
+|---|---:|---:|
+| −20% | 34.13 | 19.07 |
+| Baseline | 42.66 | 10.54 |
+| +20% | 51.19 | 2.01 |
+
+Nutrition needs may increase during downturns precisely when asset valuations and receipts decline. A reserve and general revenue backstop should therefore be evaluated. If opening reserves are $10bn, receipts $42.66bn and expenditure $53.2bn, the reserve is exhausted and a further $0.54bn is needed, before administration. A reserve is a financing asset, not additional annual revenue. Establish minimum reserve levels, replenishment rules and independent reporting; do not automatically reduce food provision when receipts fall.
+
+Earmarking requires statutory budget design. Dedicated receipts do not by themselves authorise expenditure or guarantee that existing nutrition appropriations remain intact. Specify maintenance of effort, appropriation authority, eligible expenditure, oversight, audit, contingency financing and transparent annual reconciliation. Track actual cash receipts separately from assessments, disputed amounts and forecasts. Publish aggregate results without exposing individual recipients or taxpayers unnecessarily.
+
+The policy determination is conditional: the scale of American wealth makes the proposed financing mechanism worthy of serious legislative examination, but the static arithmetic is not a revenue score. A credible commitment to nutritional security requires an independently costed programme, lawful financing and a reliable backstop. Margaret and Edna should not have to check the stock market before deciding whether they can afford dinner.
+
+**Evidence register — Part IV.H**
+
+| ID | Source / retrieval target | Status |
+|---|---|---|
+| IV.H.01 | [USDA ERS EIB-304](https://ers.usda.gov/publications/115036), [table 1](https://ers.usda.gov/media/29245/eib-304.pdf#page=11) | Retrieved; preliminary FY2025 data |
+| IV.H.02 | [Treasury FY2025 cash reconciliation](https://fiscal.treasury.gov/accounting/us-financial-report/statements-of-changes) | Retrieved |
+| IV.H.03 | Treasury MTS / OMB function 050 | Defence figure carried forward; verification outstanding |
+| IV.H.04 | BEA NIPA 1.1.5 | Retrieval outstanding; illustrative denominator only |
+| IV.H.05 | Federal Reserve Financial Accounts / WFE | Market capitalisation retrieval outstanding |
+| IV.H.06 | [Federal Reserve DFA](https://www.federalreserve.gov/releases/z1/dataviz/dfa/) | Retrieval target; no current values asserted |
+| IV.H.07 | [UBS 2026 report, Americas tracker](https://www.ubs.com/content/dam/assets/wm/static/bar/billionaire-ambitions-report-en-2026.pdf#page=10) | Table retrieved |
+| IV.H.08 | [UBS release, 3 December 2026](https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html) | Retrieved |
+| IV.H.09 | US Constitution Article I and Amendment XVI; Moore v United States, 602 U.S. 572 (2024) | Legal anchors; original texts and subsequent cases outstanding |
+| IV.H.10 | JCT/CBO scoring, IRS valuation and collection evidence | Retrieval and legislative specification outstanding |
+
+All levy, liquidity and reserve calculations are authorial static scenarios, not official estimates. No independent revenue score or constitutional determination is claimed.  
 
 ### Part IV.I — Implementation and evaluation
 
