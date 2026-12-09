@@ -4884,7 +4884,9 @@ Record survey year, publication date, universe, age bands, disability definition
 
 *Further media:*  
 
-- [📰: The Guardian: “Lewis Hamilton welcomes scrutiny after Elon Musk calls him ‘hypocrite’ over Gaza remarks”](https://www.theguardian.com/sport/2026/dec/08/the-seven-time-formula-one-world-champion-said-he-accepted-scrutiny-of-his-own-wealth-and-urged-people-to-keep-the-focus-on-children-going-hungry-in-gaza) – *…let’s not lose sight of the children this conversation was about in the first place.”*  
+- [📰: The Guardian: “Lewis Hamilton welcomes scrutiny after Elon Musk calls him ‘hypocrite’ over Gaza remarks”](https://www.theguardian.com/sport/2026/dec/08/the-seven-time-formula-one-world-champion-said-he-accepted-scrutiny-of-his-own-wealth-and-urged-people-to-keep-the-focus-on-children-going-hungry-in-gaza) – *…let’s not lose sight of the children this conversation was about in the first place.”*
+- [📰: The Telegraph: “Lewis Hamilton hits back at Elon Musk: I will continue to speak up”](https://www.telegraph.co.uk/formula-1/2026/12/08/lewis-hamilton-hits-back-at-elon-musk/) – *”Over the past couple of days, I’ve watched the conversation around my comments become more about one individual than the issue I was actually raising. My point was that children are going hungry in a world with extraordinary wealth. That is a fact. UNICEF reported that in 2025, more than 35 million children under five across 23 countries suffered from acute malnutrition. Nearly 10 million of them had its most severe, life-threatening form. That should be the headline.”*
+- [📰: The Independent: “Lewis Hamilton responds to Elon Musk criticism after being branded a ‘hypocrite’”](https://www.independent.co.uk/f1/lewis-hamilton-elon-musk-criticism-gaza-b3099163.html) – *”That's fair. I'm wealthy and privileged, and I benefit from the same system I'm questioning. I've never pretended otherwise, and I'm not asking for a pass. Scrutinise me. But I'd rather face criticism for speaking up than avoid it by staying quiet.”*  
 
 ---
 
