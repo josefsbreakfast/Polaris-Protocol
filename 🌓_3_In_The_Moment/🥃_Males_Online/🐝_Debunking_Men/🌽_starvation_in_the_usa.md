@@ -4212,21 +4212,133 @@ We can now return to the question with which the final act began: not whether pr
 
 **V.D.1 — Material abundance and nutritional security**
 
-[Insert body text — Material abundance and nutritional security.]
+We have arrived at a rather modest proposition after a rather extensive investigation. People should be able to eat.
+
+The proposition is modest in its expression, not necessarily in the institutional work required to realise it. The United States has an extraordinarily productive agricultural economy, sophisticated transport and communications infrastructure, considerable scientific expertise and immense private wealth. These are achievements. They constitute resources and capabilities with which to address deprivation; they are not evidence that deprivation has already been addressed.
+
+Act I distinguished production from distribution and receipt. Act II established that household food insecurity includes experiences of quantitatively reduced intake, whilst preserving the distinction between survey evidence, clinical diagnosis and mortality. Act III examined the consequences of disrupting the institutions through which food and therapeutic nutrition reach people. Act IV considered how existing capacity might be preserved, extended and financed.
+
+The conclusion is not that every American experiencing food insecurity is starving. Nor is it that every death associated with malnutrition is attributable to economic deprivation. It is that neither aggregate caloric abundance nor the absence of deaths under a narrowly selected diagnostic label establishes universal nutritional security. The exclusive explanation that the American problem concerns quality rather than quantity is incompatible with the reported experiences of resource-constrained reductions in intake examined in Part II.A.
+
+The alternative measure of progress must therefore be multidimensional. It should retain agricultural output, productivity and innovation as valuable measures whilst examining the conditions under which their benefits are realised.
+
+| Dimension | Question for evaluation |
+|---|---|
+| Production | Can sufficient suitable food be produced sustainably? |
+| Distribution | Can it reach the communities and individuals requiring it? |
+| Affordability | Can households obtain it without sacrificing other essential needs? |
+| Clinical suitability | Can individuals consume and utilise it, with appropriate support where necessary? |
+| Continuity | Does access survive illness, income loss and disruptions to ordinary provision? |
+| Autonomy | Can people exercise meaningful choice without unnecessary conditions or intrusion? |
+| Equity | Are improvements reaching groups with disproportionate exposure to deprivation? |
+
+These dimensions should not be collapsed into a single index that allows improved production to cancel out deteriorating access. Nor should a national improvement conceal a worsening outcome for a particular population. The proposed evaluation in IV.I requires denominators, uncertainty intervals where appropriate, subgroup analysis and accessible mechanisms for identifying people omitted from administrative records.
+
+Consider an illustrative population of 100,000 people, of whom 10,000 initially lack reliable access to adequate food. Suppose an intervention resolves that difficulty for 8,000, whilst a separate economic shock causes 3,000 previously secure people to lose access. The final count is 5,000, a reduction of 50%. The improvement is real; the remaining deprivation is also real. Reporting only the net change conceals both the people whose circumstances improved and the people newly affected. This is a hypothetical accounting example, not a forecast or an estimate of programme effectiveness.
+
+Progress should be measured in a manner that permits both recognition of achievement and identification of unfinished work. We do not need to deny the first in order to insist upon the second.
 
 **V.D.2 — Technology and human autonomy**
 
-[Insert body text — Technology and human autonomy.]
+There is a particularly attractive possibility within the technological future discussed in the original interview: that human beings might spend less of their lives struggling to obtain the necessities of existence. It is worth taking that possibility seriously.
+
+The question is what constitutes the removal of a burden. A machine that reduces the physical effort required to cultivate food may increase the independence of a farmer. A system that helps a clinician recognise a nutritional problem may improve the patient's prospects of recovery. An accessible delivery service may enable somebody with limited mobility to remain in their own home. A cooperative purchasing system may reduce the costs of maintaining a local kitchen. These are recognisable forms of progress, subject to evidence of actual performance.
+
+But removing work from an organisation's accounts is not necessarily removing it from human life. It may simply relocate it to the recipient, a family member, an unpaid volunteer or another public service. Part IV.G examined this distinction through models of administrative workload, screening accuracy, digital exclusion and error correction. The relevant test is not whether a task has been automated but whether the intended function is performed more effectively, with acceptable costs and safeguards.
+
+For example, suppose a redesigned service removes two hours of administrative work per household per month for 1,000 households, but introduces one hour of troubleshooting for each of 300 households and 100 hours of additional staff support. The narrow net time saving is 2,000 − 300 − 100 = 1,600 hours monthly. This is potentially valuable. It does not establish that the 300 households received their food, that the distribution of the new burden is acceptable, or that the time saving can be converted into cash. Those questions require separate evidence. The figures are illustrative.
+
+The same principle applies to human relationships. Margaret is not an inefficient precursor to a notification system. If technology helps her arrange a visit, reduces unnecessary paperwork or enables Edna to obtain assistance independently, it may be extremely useful. If it replaces a relationship that both women value with a compulsory digital transaction, the evaluation must recognise what has been lost as well as what has been gained.
+
+Neither woman should be obliged to provide unpaid labour, disclose intimate circumstances or surrender control of personal information as the price of obtaining food. Nor should a person who prefers to use technology be obliged to participate in communal activities. Autonomy includes the freedom to accept assistance, decline assistance, choose among accessible alternatives and participate in relationships on one's own terms.
+
+A technological future worthy of the name would expand those choices. It would not require people to demonstrate their usefulness to the system before the system becomes useful to them.
 
 **V.D.3 — Constructive invitation**
 
-[Insert body text — Constructive invitation.]
+The original exchange offers an opportunity for something more productive than a dispute about which wealthy man has been sufficiently generous.
+
+Hamilton's observation concerns the coexistence of extraordinary wealth and children experiencing starvation. Musk's response draws attention to productive progress, dietary quality, supply-chain continuity and the possibility of technological abundance. These concerns can inform a common investigation without assuming agreement between the two men or claiming to speak on behalf of either.
+
+The invitation to Musk is to apply the same seriousness to the distribution and continuity of nutritional provision that one would apply to the performance of an engineered system. Establish the requirements. Identify the points of failure. Measure actual output at the point of use. Protect critical functions during redesign. Investigate adverse outcomes and correct errors. Where the available evidence contradicts an initial assumption, revise the assumption.
+
+The invitation to Hamilton is to continue distinguishing the moral importance of preventing deprivation from the question of which particular financing arrangements can achieve that objective. His humanitarian concern does not depend upon demonstrating that an individual fortune is immediately available for expenditure. A workable response requires institutions, resources, lawful authority and sustained delivery.
+
+The invitation extends considerably beyond the two men. Farmers, agricultural workers, clinicians, recipients, carers, community organisations, engineers, economists, legislators and administrators possess different knowledge of the problem. None has a complete view of it. People experiencing deprivation must be able to contribute their knowledge without being required to make their private lives public or to participate in a consultation as a condition of receiving assistance.
+
+There is a practical agenda available for examination:
+
+- Establish the domestic nutritional baseline, including severe resource-constrained reductions in intake and the limitations of mortality coding.
+- Protect existing nutritional and therapeutic provision whilst investigating the consequences of interrupted humanitarian services.
+- Cost improvements to existing public programmes, accessible delivery and community infrastructure against clearly specified outcomes.
+- Compare financing mechanisms, including the proposed annual net wealth levy above the first billion, with independent legal analysis and revenue scoring.
+- Evaluate technological interventions against actual receipt, suitability, continuity, human autonomy and total resource costs.
+- Publish failures as well as successes, provide accessible routes to correction and preserve the evidence necessary for independent oversight.
+
+This is an invitation to examine a proposal, not a claim that the necessary legislation, funding or partnerships have been secured. It does not depend upon a particular individual agreeing to fund it. Public responsibility cannot be made contingent upon the personal enthusiasm of a billionaire.
+
+The central expenditure scenario of $53.2 billion annually remains illustrative. As IV.H demonstrates, the revised indicative taxable base of $7.6178 trillion would produce approximately $53.32 billion in gross assessed liability at 0.7%, but only $42.66 billion at an assumed 80% cash realisation, before additional administration costs. The resulting shortfall of approximately $10.54 billion cannot be wished away. Neither the tax base nor the expenditure envelope constitutes an independently scored statutory proposal. Alternative financing, legal feasibility and delivery capacity require examination.
+
+We should be quite pleased if subsequent work identifies a more effective means of achieving nutritional security. The purpose of the proposal is not to defend a particular number on a spreadsheet. It is to ensure that people can eat.
 
 **V.D.4 — Final conclusion**
 
-[Insert body text — Final conclusion.]
+This investigation began with a public assertion about starvation. It has become an investigation into the relationship between productive achievement and human welfare.
 
-[Insert act determination — findings, limitations and transition.]
+American agricultural progress is real. Dietary quality matters. War and severe supply-chain disruption can cause starvation. Technological innovation may substantially expand human capability. None of these propositions requires us to deny that people in a wealthy country can experience inadequate food intake because they lack the resources or practical means to obtain it.
+
+The historical investigation demonstrates why the existence of productive resources cannot, by itself, establish equitable access to subsistence. It also demonstrates the importance of distinguishing deliberate deprivation, extraction, neglect, administrative failure and external shocks. The contemporary investigation requires the same discipline. We can scrutinise decisions and their consequences without inventing motives, assigning inherited guilt or treating an individual's achievements as irrelevant.
+
+The humanitarian evidence requires particular care. Documented service interruptions and warnings are not interchangeable with observed deaths or projected mortality. The attribution of particular harms requires evidence of the relevant decision, authority, causal pathway and alternative explanation. Those evidential requirements do not diminish the importance of restoring provision or investigating foreseeable risks.
+
+The constructive response is to make better use of what already exists whilst developing what is still needed. That includes public programmes, farms, cooperative institutions, gardens, kitchens, cultural traditions of mutual aid, clinical services, paid care and freely chosen human relationships. Technology can help. It is not a substitute for deciding what the help is supposed to accomplish.
+
+We should also be able to recognise prosperity that does not take the form of a financial transaction. A person who can grow some of their own food, share a meal with a neighbour, spend time with their children or recover from illness without losing access to dinner has gained something of value. The absence of a corresponding increase in somebody's revenue does not make that gain imaginary.
+
+And the person who cannot grow food, undertake paid work or provide care is no less entitled, within the proposed policy objective, to adequate nourishment. Human worth is not a productivity statistic.
+
+The proposed commemorative coin in IV.I is deliberately contingent upon achievement. It would be rather nice to commemorate a sustained, independently demonstrated reduction in deprivation, and nicer still to establish the conditions under which its proposed inscription could truthfully be used. Until then, the inscription is an aspiration, not a finding.
+
+We have not established that the proposed levy will finance the entire programme. We have not established a precise national count of starvation deaths. We have not established a complete account of the consequences of humanitarian restructuring. These are reasons to continue the investigation, not reasons to substitute a confident assertion for the missing evidence.
+
+The original question can nevertheless be answered at the level at which the available evidence permits: the existence of abundant food and extraordinary wealth does not establish the absence of hunger. The possibility of further abundance does not relieve us of the responsibility to examine the deprivation that exists now.
+
+Margaret and Edna are fictional. The circumstances they illustrate are the reason for investigating actual households, actual clinical outcomes and actual public provision. We do not need to manufacture a happy ending for them in order to identify the objective.
+
+Let us make the technology better. Let us make the agriculture more productive and resilient. Let us make the administration more effective. Let us recognise the achievements of the people who accomplish those things.
+
+And let us ensure that Edna can have her dinner.
+
+**Act V determination — findings, limitations and transition**
+
+| Finding | Evidential boundary |
+|---|---|
+| Agricultural productivity has increased substantially | Aggregate output does not establish individual access; source series to be reconciled in B and W |
+| Quantitative food deprivation exists in the United States | Household survey experiences do not establish individual clinical starvation diagnoses; B–F |
+| Nutritional adequacy includes quantity and quality | Clinical definitions and individual requirements must remain distinct; C–E |
+| Historical mechanisms illuminate contemporary risks | Similar mechanisms do not establish historical equivalence or present intent; G–H |
+| Humanitarian restructuring warrants decision-level examination | Documented interruptions, projected outcomes and individual attribution remain distinct; I–N and U |
+| Constructive interventions warrant costing and evaluation | Associations and simulated benefits are not guaranteed fiscal savings; O–R and T |
+| The wealth levy is an illustrative financing option | Taxable base, constitutionality, behavioural response and net collection require independent assessment; S–T |
+| Human autonomy is a substantive policy objective | Proposed evaluation criteria are normative design choices, not observed programme outcomes; Q–R |
+
+**Evidence and reconciliation register — Part V.D**
+
+| Record | Existing manuscript basis | Status |
+|---|---|---|
+| VD01 | I.A–I.C; original exchange and agricultural evidence | Original audiovisual authentication and statistical reconciliation outstanding |
+| VD02 | II.A–II.C; household, clinical and economic evidence | Mortality coding and clinical atlas verification outstanding |
+| VD03 | II.D–II.E and V.B; historical evidence | Primary-source genealogy and competing interpretations outstanding |
+| VD04 | III.A–III.G and V.C; authority, humanitarian and fiscal evidence | Decision-level and patient-level attribution unresolved |
+| VD05 | IV.A–IV.G; constructive infrastructure and preventative evidence | Transferability, costs and empirical evaluation outstanding |
+| VD06 | IV.H–IV.I; financing and implementation | Illustrative scenarios; independent scoring and operational validation outstanding |
+| VD07 | Interludes III–IV; Margaret and Edna | Fictional illustrations; no asserted clinical outcome |
+
+No fresh external research has been introduced in this concluding insertion. The population-transition and administrative-time examples are hypothetical and require no empirical interpretation. The constructive invitation is a proposed agenda, not an undertaking by any named person or institution.
+
+The narrative investigation is now drafted. The technical appendices that follow are integral to its evidential integrity: they must preserve the distinction between retrieved evidence, calculations, interpretations, unresolved retrieval targets and proposed policy. Completion of the narrative does not constitute completion of the research. Where verification changes a finding, the corresponding narrative must be corrected transparently and the revision recorded in Appendix X.
+
+The purpose of the appendices is to make the argument examinable, including by somebody who disagrees with it.  
 
 ---
 
