@@ -5144,15 +5144,218 @@ A warehouse record closes only when the physical balance, financial account, con
 
 ### Appendix L — Epidemiological studies and mortality models
 
-[Insert body text — Appendix L — Epidemiological studies and mortality models.]
+**L.1 — Evidence hierarchy and estimands**
+
+This appendix consolidates III.D and the country register in Appendix J. It does not convert programme disruption into a death count. The relevant estimand is the difference in outcomes between the actual intervention and a specified feasible alternative, over the same population and time. An alternative may involve managed transition rather than indefinite continuation of every existing award.
+
+| Evidence | Unit | Required denominator | Principal limitation |
+|---|---|---|---|
+| Facility closure | Facility-period | Functioning facilities before change | Capacity varies between facilities |
+| Treatment interruption | Course or patient | Patients requiring continuity | Repeated visits and transfers |
+| Admission | Episode | Catchment population or referrals | Access and detection change |
+| Cure | Completed treatment outcome | Defined programme cohort | Default and missing follow-up |
+| Mortality | Unique death | Population or person-time | Ascertainment and cause coding |
+| Forecast | Expected excess deaths | Modelled population and scenario | Structural and parameter uncertainty |
+
+An admission is not necessarily a new patient; a closed facility is not necessarily a complete loss of local capacity. A fall in admissions may be a warning of inaccessible care rather than a reassuring improvement in health. Deaths outside clinical facilities require separate ascertainment. Missing patients must not be classified as dead or recovered without evidence.
+
+**L.2 — Country and clinical evidence register**
+
+The following values are carried forward from III.D; their original sources were not freshly authenticated in this batch.
+
+| ID | Population and period | Reported observation | Interpretation boundary |
+|---|---|---|---|
+| L01 | Afghanistan, 2025 | 305 nutrition facilities closed in 25 provinces; over 88,000 children and women lost access | Service contraction, not mortality |
+| L02 | Afghanistan, 2025 | 609,325 children treated for SAM; 55,134 inpatient for complications | Inpatient subset; do not add |
+| L03 | Southern Afghanistan, Jan–Apr 2026 | Severe malnutrition admissions over 30% above corresponding three-year average | Provider catchment, not national incidence |
+| L04 | Herat, Helmand, Kandahar, Jan–Aug 2026 | 8,487 inpatient admissions; increase 28.24%; infants under six months increase 31.5% | Overlapping L03; unpublished underlying hospital records |
+| L05 | Somalia, August 2026 | 205 health and nutrition facilities closed | Definition and date specific |
+| L06 | Somalia, July 2026 | Approximately 380 health facilities closed or reduced capacity | Broader category; not additive to L05 |
+| L07 | Somalia, 2025 | 97.6% cure rate in supported SAM programme | Cohort and discharge definitions required |
+| L08 | Somalia, Q3 2026 | SAM admissions 12% lower than Q2 | Access and seasonal changes unresolved |
+| L09 | Afghanistan, 2026 | Refugees International lead: 161 high-confidence preventable deaths | Unverified case assessment; not a nutrition-specific toll |
+
+The implied comparison count for L04 is 8,487 / 1.2824 = approximately 6,618 admissions, not an independently extracted baseline. The corresponding change is approximately 1,869 episodes. Neither establishes the number of unique children or the contribution of funding withdrawal. For L02, 55,134 / 609,325 = 9.05%; the ratio is descriptive and does not estimate population severity.
+
+**L.3 — Published mortality modelling**
+
+| Study | Scenario and endpoint | Estimate | Verification |
+|---|---|---|---|
+| Cavalcanti et al., Lancet 2025 | Steep USAID defunding, all-cause excess mortality to 2030 | 14.05m (uncertainty interval 8.48–19.66m) | Earlier abstract extraction; PubMed access challenge on 9 December 2026 |
+| Same study | Under-five subset | 4.54m (3.12–5.91m) | Same limitation |
+| Nature nutrition funding report | Therapeutic nutrition funding reductions | Not extracted here | Research lead |
+| Lancet Global Health 2026 | Broader ODA reductions | Not extracted here | Research lead |
+
+The central under-five estimate is approximately 32.3% of the all-age estimate. Subtracting central estimates gives 9.51m for other ages, but subtracting interval endpoints does not produce a valid uncertainty interval: the joint distribution is required. These projections are not observed deaths, not confined to starvation and not attributable to a single adviser. The original model, code, covariates and funding trajectories remain to be audited.
+
+**L.4 — Transparent sensitivity exercise**
+
+For an illustrative cohort N otherwise receiving treatment, let f denote the fraction losing access, r the fraction effectively replaced in time, and p_u and p_t the untreated and treated mortality probabilities over the same horizon. Then D = N × f × (1 − r) × (p_u − p_t). This assumes comparable baseline risk and effective replacement equivalent to the original treatment; it is not a clinical prediction model.
+
+For N = 10,000 and f = 0.4:
+
+| Effective replacement | Risk difference 2pp | Risk difference 5pp | Risk difference 10pp |
+|---|---:|---:|---:|
+| 0% | 80 | 200 | 400 |
+| 25% | 60 | 150 | 300 |
+| 50% | 40 | 100 | 200 |
+| 75% | 20 | 50 | 100 |
+| 100% | 0 | 0 | 0 |
+
+All inputs are hypothetical. Full timely replacement eliminates the modelled incremental risk only under the stated assumptions. Delayed replacement, heterogeneous severity, competing risks and partial effectiveness require a different specification. No cell is a country estimate.
+
+**L.5 — Independent reproduction and attribution protocol**
+
+Obtain the original paper and supplements; identify the country-year panel, inclusion criteria, mortality sources, exposure definitions and missingness; reproduce the historical regression and uncertainty calculation; recover the exact baseline and defunding scenarios; compare realised funding, disbursements and service delivery with each scenario; run alternative assumptions about domestic replacement, other donors and conflict; report model fit and out-of-sample performance where possible. Preserve correlated uncertainty when aggregating strata. Do not sum overlapping forecasts.
+
+A separate observational design should link award actions to dated facility changes and de-identified patient outcomes. Test pre-intervention trends and changes in reporting, displacement, drought, infection and referral pathways. Record decision authority separately from exposure. The minimum data fields are cohort definition, period, location, age, diagnosis, treatment status, transfer, outcome, ascertainment, denominator, comparator and uncertainty. Suppress small cells where disclosure risks identification.
+
+**L.6 — Source register and determination**
+
+- L-S01: [UNICEF Afghanistan end-year 2025](https://www.unicef.org/media/178436/file/Afghanistan-Humanitarian-SitRep-No.12-%28End-of-Year%29-%2C-31-December-2025.pdf#page=12), carried forward.
+- L-S02: [MSF southern Afghanistan](https://www.msf.org/alarming-rise-severe-malnutrition-admissions-southern-afghanistan), carried forward.
+- L-S03: [MSF November 2026](https://msfsouthasia.org/afghanistan-rising-malnutrition-admissions-as-families-struggle-to-get-enough-food/), carried forward.
+- L-S04: [UNICEF Somalia briefing](https://www.unicef.org/press-releases/hundreds-health-and-nutrition-facilities-closed-somalias-child-crisis-deepens), carried forward.
+- L-S05: [UNICEF Somalia Q3 report](https://www.unicef.org/media/186136/file/Somalia-Humanitarian-Situation-Report-No.3%2C-1-July-30-September-2026.pdf#page=3), carried forward.
+- L-S06: [Cavalcanti et al.](https://pubmed.ncbi.nlm.nih.gov/40609560/), access blocked in this pass.
+- L-S07: [Refugees International](https://www.refugeesinternational.org/reports-briefs/no-one-died-new-frontline-evidence-from-afghanistan-on-maternal-neonatal-and-child-deaths-following-the-withdrawal-of-u-s-assistance/), unverified lead.
+- L-S08: [Nature](https://www.nature.com/articles/d41586-025-00898-3); [Lancet Global Health](https://doi.org/10.1016/S2214-109X(26)00008-2), unverified leads.
+
+The evidence warrants investigation of service continuity and preventable harm. It does not yet supply a comprehensive attributable death toll. The threshold for investigating and preventing harm is not the same as the threshold for certifying a retrospective causal estimate.
 
 ### Appendix M — DOGE savings and fiscal evidence ledger
 
-[Insert body text — Appendix M — DOGE savings and fiscal evidence ledger.]
+**M.1 — Scope and accounting basis**
+
+The fiscal ledger supplements III.E and Appendix K. A saving is a difference against a credible expenditure baseline, not the face value of a cancelled instrument. Record budget authority, obligations, outlays, ceilings, recoveries and liabilities separately. Preserve fiscal-year and calendar-year boundaries. A transfer between agencies is not automatically a federal saving.
+
+**M.2 — Published claims and reconciliation**
+
+GAO-26-108615, reopened 9 December 2026, supplies the following dated claim population (7 July 2026 snapshot, table 2).
+
+| Category | Entries | Claimed USD bn |
+|---|---:|---:|
+| Contracts | 13,440 | 61.02 |
+| Grants | 15,887 | 49.21 |
+| Leases | 264 | 0.113 |
+| Published subtotal | 29,591 | 110.34 |
+| Overall headline | — | 215.00 |
+| Residual outside subtotal | — | 104.66 |
+
+The subtotal covers 51.32% of the headline. The rounded components sum to 110.343bn. The 13,440 entries correspond to 13,476 contracts. GAO's deeper review of 31 contracts and 12 grants was nongeneralizable; it examined all 264 listed leases. Its findings cannot be converted into a portfolio-wide error rate.
+
+| ID | Finding | Value | Classification |
+|---|---|---:|---|
+| M01 | DHA IT contract | $1.7bn | Claimed saving not achieved |
+| M02 | Lease headline | $113m | Published claim |
+| M03 | Sum of lease entries | $53.5m | Reconstructed claim |
+| M04 | Headline minus entries | $59.5m | Arithmetic discrepancy |
+| M05 | Pre-existing termination process, 108 leases | $15.3m | Attribution concern |
+| M06 | Grant savings without sufficient methodology information | 96% | Verification limitation, not demonstrated loss |
+| M07 | Vendor interest CY2025 | >$8.9m | Actual expenditure; incremental attribution unresolved |
+
+The lease headline discrepancy and pre-existing activity are different findings. Do not treat their sum as a complete corrected lease valuation. GAO's report separately identifies overall lease overstatement exceeding $80m; detailed lease-level reconciliation is required before substituting a revised total. The OIG interest advisory identifies process changes and staffing shortages as contributing explanations reported by finance officials. A pre-intervention comparison is required to isolate incremental interest.
+
+**M.3 — Aggregate federal comparator**
+
+| Measure (USD bn) | FY2024 | FY2025 | Change | Percentage change |
+|---|---:|---:|---:|---:|
+| Contract obligations | 756.18 | 792.77 | +36.59 | +4.84% |
+| Grant obligations | 1209.50 | 1241.93 | +32.43 | +2.68% |
+| Annual lease rent | 5.78 | 5.75 | −0.03 | −0.52% |
+
+Source: GAO-26-108615 table 1, freshly reopened. These comparisons are not causal estimates. The lease portfolio annual rent measure differs from contract and grant obligations. Treasury cash outlays and a dated counterfactual remain outstanding. The fiscal year began before DOGE was established.
+
+**M.4 — Award-level bridge**
+
+For each award retain identifier, agency, original ceiling, obligated balance, cumulative payments, expected remaining work, completed unpaid work, dated modification, legal basis, settlement, recoveries, replacement procurement, payment date and service outcome. Match original and successor awards to avoid double-counting. Record whether a saving is prospective, realised, reversed or unresolved.
+
+Illustrative contract (USD m): ceiling 100; paid 70; completed unpaid 10; expected future work 10; unused ceiling 10. Only the expected future work is initially avoidable. If incremental settlement costs are 2, replacement services 5 and recoveries 1, narrow net prospective saving is 10 − 2 − 5 + 1 = 4. The 10 already due is not an incremental cancellation cost if payable in both scenarios. If replacement costs rise to 10, net saving becomes −1. This is a hypothetical bridge, not an estimate of any DOGE award.
+
+**M.5 — Net fiscal sensitivity**
+
+Define S = A + R − T − L − I − M − B, where A is credible avoided expenditure, R incremental recoveries, T transition and settlement, L incremental litigation, I incremental interest, M mitigation and B rebuilding. Categories must be mutually exclusive. If A is calculated from a comprehensive cash counterfactual already including these costs, do not subtract them again.
+
+For illustration only, use the headline as a scaling denominator, not an established upper bound:
+
+| Assumed realisation | Avoided expenditure USD bn | Net with costs 10bn | Net with costs 30bn | Net with costs 60bn |
+|---|---:|---:|---:|---:|
+| 10% | 21.5 | 11.5 | −8.5 | −38.5 |
+| 25% | 53.75 | 43.75 | 23.75 | −6.25 |
+| 50% | 107.5 | 97.5 | 77.5 | 47.5 |
+| 100% | 215 | 205 | 185 | 155 |
+
+Break-even fractions are 4.65%, 13.95% and 27.91% respectively. Neither the costs nor realisation fractions are empirically established. A multi-year analysis must discount consistently and specify nominal or real prices. The federal fiscal ledger, domestic value-added ledger and humanitarian outcomes ledger remain separate. A lost supplier sale is not automatically lost GDP; a lost treatment course is not automatically a death.
+
+**M.6 — Verification and source register**
+
+- M-S01: [GAO-26-108615](https://files.gao.gov/reports/GAO-26-108615/index.html), 6 August 2026, highlights, scope and tables 1–2 reopened; detailed annex and award matching outstanding.
+- M-S02: [GAO-26-108607](https://www.gao.gov/products/gao-26-108607), 30 September 2026, summary reopened; historical obligations are not savings.
+- M-S03: [OIG 1-000-26-002-A](https://oig.usaid.gov/node/8119), 5 May 2026, summary reopened; underlying historical interest series outstanding.
+- M-S04: [Treasury MTS](https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/), [FAR Part 49](https://www.acquisition.gov/far/part-49), retrieval targets; CBO dated baselines, supplier records and settlement ledgers outstanding.
+
+A verified error is not proof that every saving was fictitious. A claimed saving is not proof that any particular taxpayer benefited. The aggregate net result remains unresolved. An efficiency initiative ought to be capable of surviving its own accounting requirements.
 
 ### Appendix N — Institutional restoration and strategic capacity
 
-[Insert body text — Appendix N — Institutional restoration and strategic capacity.]
+**N.1 — Observed contraction and institutional boundaries**
+
+GAO-26-108607, summary reopened 9 December 2026, provides the principal anchor. Approximately 6,780 of 7,510 USAID awards were terminated between January 2025 and March 2026; 730 remained active. Cumulative obligations associated with those groups were $79.1bn and $52.1bn respectively, covering historical activity from 2015. These are not amounts available for recovery or savings. USAID staffing fell from approximately 13,600 worldwide in January 2025 to 241 in April 2026. State assumed administration of remaining awards in July 2025. State's complete workforce series was unavailable to GAO.
+
+The award termination fraction is 90.28%; the terminated share of combined cumulative obligations is 60.29%. The USAID staffing reduction is approximately 98.23%. Neither percentage measures the reduction in all US foreign assistance delivery capacity. Transferred personnel, contractors, local partners, alternative providers and changes in demand must be reconciled.
+
+**N.2 — Capacity inventory**
+
+| Asset | Unit of measurement | Restoration evidence |
+|---|---|---|
+| Personnel | Filled competent FTE by role/location | Recruitment, retention, supervised readiness |
+| Clinical partners | Functioning treatment places | Staffing, supplies, referral and follow-up |
+| Procurement | Qualified suppliers and accepted deliveries | Contracts, lead times, quality assurance |
+| Logistics | Usable throughput and delivery reliability | Routes, warehouse capacity, receipt |
+| Information | Complete and accurate records | Reconciliation, access, audit trails |
+| Relationships | Active agreements and trusted referral links | Partner confirmation, voluntary participation |
+| Oversight | Decision and review capability | Documented standards, corrective action closure |
+
+Budget restoration can precede any of these operational milestones. Some skills and relationships require time to rebuild. A missed planting season or time-sensitive treatment cannot be recreated by later expenditure, although subsequent support may mitigate consequences. This is practical irreversibility within a defined window, not a claim that every loss is permanent.
+
+**N.3 — Capacity and service-gap models**
+
+Let K denote effective capacity in a consistent unit. K(t+1) = (1 − δ)K(t) + I(t) − L(t), where δ is ordinary depreciation, I effective new capacity and L exceptional loss not already included in depreciation. The model requires nonnegative feasible capacity and does not imply that every resource is interchangeable.
+
+Illustrative monthly service baseline 100, actual sequence 40, 40, 40, 60, 80, 100. The six-month baseline is 600; delivered services total 360; gap 240. The final month returns to baseline, but only 60% of planned cumulative services were delivered. These are service units, not unique people. A further six months at 140 units could numerically close the gap if demand remains and all missed services are recoverable. It cannot prove restoration of time-sensitive outcomes.
+
+| Scenario | Months 1–6 delivery | Gap | Final monthly capacity |
+|---|---:|---:|---:|
+| Continuous baseline | 600 | 0 | 100 |
+| Abrupt interruption | 360 | 240 | 100 |
+| Illustrative managed transition: 90,90,90,95,95,100 | 560 | 40 | 100 |
+
+The difference of 200 service units illustrates a possible continuity benefit of a managed transition. No actual programme effect or cost is inferred.
+
+**N.4 — Restoration expenditure and verification gates**
+
+Separate one-off recruitment, training, procurement restart and data reconciliation from recurring delivery costs. Compare the cost of restoring equivalent service capacity with the cost of preserving it through transition. Include local partner restart costs, contractual liabilities and independent outcome monitoring. Do not add lost service value to cash expenditure as though both were budget outlays.
+
+| Gate | Evidence needed before closure |
+|---|---|
+| Authority | Valid funding and delegated decision rights |
+| Finance | Funds disbursed; outstanding invoices reconciled |
+| Readiness | Competent staff, functioning facilities and stock |
+| Delivery | Accepted goods or services received by intended population |
+| Continuity | Referrals, follow-up and interruptions reviewed |
+| Outcomes | Appropriate clinical or programme measures, including missingness |
+| Remediation | Complaints and unmet needs addressed; independent review |
+
+GAO's three open recommendations concern award-status records, workforce information and documented programme decision standards. State agreed with them. Agreement is not implementation; closure requires evidence. These recommendations should be tracked alongside service restoration rather than treated as substitutes for it.
+
+**N.5 — Strategic capacity and oversight**
+
+The next congressional review should request dated staffing and award snapshots, transfer mappings, partner capacity records, procurement lead times, service denominators, restoration costs and independent corrective-action evidence. Require agencies to identify the feasible alternatives considered at the time, the warnings received and the steps taken to protect critical functions. Compare abrupt and managed transitions without presuming that the pre-existing system was optimal. The capacity inventory should include redundancy and option value, but neither should be assigned a monetary figure without explicit assumptions.
+
+Sources: [GAO-26-108607](https://www.gao.gov/products/gao-26-108607), freshly reopened summary; [GAO-26-108615](https://files.gao.gov/reports/GAO-26-108615/index.html), freshly reopened selected sections; III.F and Appendices I–M for carried-forward records. Full workforce transfers, programme-level readiness, realised restoration expenditure and independent outcome evaluation remain outstanding.
+
+**Cluster determination.** Documented service disruption, specific unsupported savings claims and institutional contraction justify further scrutiny. Neither aggregate attributable mortality nor aggregate net savings nor full restoration cost has been established. A return to normal monthly throughput is not a retrospective repair of all missed services. The next cluster examines the constructive domestic alternatives and their evidence base.  
+
 
 ### Appendix O — Domestic nutrition expenditure and programme baselines
 
