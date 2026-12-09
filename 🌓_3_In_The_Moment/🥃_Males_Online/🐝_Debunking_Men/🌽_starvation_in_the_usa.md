@@ -3986,19 +3986,122 @@ The remaining question is why societies sometimes continue to tolerate deprivati
 
 **V.B.1 — Deliberate deprivation, neglect and administrative failure**
 
-[Insert body text — Deliberate deprivation, neglect and administrative failure.]
+The historical investigation in Act II was not an exercise in finding the most appalling historical event to which a contemporary policy could be compared. It was an investigation into the different ways in which people can be deprived of the means of sustaining themselves, including within economies capable of producing considerable wealth.
+
+The distinction matters. Under American racial chattel slavery, the denial of autonomy was constitutive of the institution. During An Gorta Mór, a biological catastrophe interacted with land relations, purchasing power and the design and timing of British relief. In Soviet Ukraine, compulsory extraction and coercive restrictions formed part of the historical mechanism of famine. These are not interchangeable histories. Nor does identifying a mechanism common to two situations establish equivalence between their scale, legal character or purpose.
+
+Part II.D documented Frederick Douglass's account of food allocation under slavery, the changing Irish relief arrangements and the coercive features of the Holodomor. The contemporary humanitarian investigation in Act III examined a different set of circumstances: interruption of funding, procurement, transport, staffing and treatment during administrative restructuring. The historical material does not establish the intentions of the people involved in that restructuring. It does help us formulate the questions that should have been asked before interrupting provision.
+
+We can distinguish several mechanisms, which may overlap within a single episode:
+
+| Mechanism | Question for investigation | Evidence required |
+|---|---|---|
+| Deliberate deprivation | Was deprivation itself intended, or knowingly used as an instrument of coercion? | Orders, communications, conduct and evidence of purpose |
+| Economic extraction | Did an arrangement transfer resources while leaving producers unable to meet subsistence needs? | Contracts, ownership, payments, prices and household resources |
+| Foreseeable neglect | Were material risks known or reasonably discoverable, and were feasible protections omitted? | Warnings, duties, available alternatives and decision chronology |
+| Administrative failure | Did an otherwise legitimate objective fail through design, implementation or coordination? | Operational records, eligibility rules, service gaps and corrective action |
+| External shock | What initial loss arose independently of the decisions under examination? | Environmental, market, conflict or other relevant evidence |
+
+These are analytical categories, not findings of criminal liability. Legal determinations require the applicable jurisdiction, duties, evidential standards and, where relevant, mental element. An adverse outcome alone does not establish intent. Conversely, the absence of an intention to cause hunger does not establish that the administration of a food programme was adequate.
+
+Consider an illustrative relief transition. A programme serves 1,000 people each week. Its replacement initially reaches 600 of the same people, and independent emergency provision reaches another 100 of those otherwise unserved. For four weeks, 300 people lack the intended weekly provision: 1,200 person-weeks of service gap. That is not a count of deaths, unique additional patients or necessarily even weeks without any food. It is a measurable failure to maintain the specified provision. The clinical consequences depend on household reserves, alternative access, baseline health and the duration of interruption.
+
+The same arithmetic applies whether the interruption arose from a deliberate decision to withhold food, an erroneous estimate of replacement capacity or an unexpected logistical failure. The arithmetic cannot tell us which occurred. The decision record must do that work.
+
+This is why the distinction between intent and consequence must be preserved without allowing it to become an excuse for ignoring consequence. If a warning is received, the response to that warning becomes a new decision capable of examination. A failure initially attributable to uncertainty may acquire a different character if reliable evidence accumulates and feasible corrective action is repeatedly declined. That possibility must be investigated rather than presumed.
+
+We should be particularly attentive to the interval between identifying a problem and restoring provision. The person who misses a time-sensitive course of nutritional treatment cannot necessarily recover its benefit when the relevant administrative dispute is eventually resolved. The accounting year and the biological clock are not the same thing.
 
 **V.B.2 — Cultural inheritance**
 
-[Insert body text — Cultural inheritance.]
+An institution can outlive the argument originally used to justify it. A rule may be retained because it is familiar, because a budget assumes its existence, because an information system was built around it or because successive administrators have never been required to examine its underlying premise. None of those mechanisms requires a conspiracy or a uniform intention among the people administering the rule.
+
+Part II.E examined the association between economic usefulness and entitlement to subsistence. In a coercive labour system, food may be provided to maintain the capacity to work rather than because the person has an independent claim to adequate nourishment. In a deterrent relief system, assistance may be deliberately made less attractive than employment. In a modern programme, conditions may be intended to target resources, encourage participation or prevent fraud. The historical and legal distinctions are substantial. The question is whether a particular condition now obstructs access to the very resources needed to fulfil it.
+
+A person who needs food to sustain employment cannot necessarily resolve inadequate nutrition by working harder. A person who cannot reach a grocery shop does not acquire transport by being told that food is available. A person whose disability prevents compliance with a procedure does not become less disabled because the procedure is compulsory.
+
+The institutional feedback loop is worth making explicit:
+
+1. Access to resources is made conditional on a specified activity or administrative demonstration.
+2. A person lacks the resources or capacity necessary to satisfy that condition.
+3. Failure to satisfy the condition reduces access to resources.
+4. The resulting deprivation further diminishes the person's capacity to satisfy it.
+
+This is a possible mechanism, not a universal description of conditional assistance. Conditions can have legitimate purposes and may be designed with accessible exemptions, effective support and proportionate safeguards. The empirical question is whether the particular arrangement achieves its stated objective, including for people with limited capacity, and whether less harmful alternatives exist.
+
+The household and benefit-cliff models in Part II.C illustrate the economic dimension. If an additional $200 of earnings is accompanied by $20 in tax, $180 in lost benefits and $50 in additional work costs, the household has $50 less available. The hypothetical worker has increased gross earnings while losing practical purchasing power. That is not evidence about any particular current benefit schedule; it is a reason to examine the combined schedule rather than celebrate the earnings increase in isolation.
+
+Cultural inheritance is also more than the transmission of harmful assumptions. Act IV examined religious hospitality, mutual aid, cooperative production, community gardens and the ordinary practice of looking after one's neighbours. These traditions provide alternative ways of organising access to resources. They are not relics to be preserved merely for sentimental reasons, nor should their participants be expected to replace statutory services without resources or consent.
+
+Historical literacy therefore involves recognising both what ought to be corrected and what ought not to be casually dismantled. A community that has maintained a kitchen, a garden or a network of care has accumulated practical knowledge. Destroying that capacity and subsequently purchasing a technological approximation of it may be a rather expensive way of discovering what was already there.
+
+To establish actual institutional inheritance, rather than resemblance, we need a traceable chain: the earlier rule or practice, its transmission through legislation or administration, subsequent modifications, the present mechanism and evidence of its effects. Where that chain cannot be established, the historical comparison remains a hypothesis or an analogy. It must not be promoted to a demonstrated genealogy simply because it makes for a satisfying argument.
 
 **V.B.3 — Black history and contemporary cross-racial consequences**
 
-[Insert body text — Black history and contemporary cross-racial consequences.]
+Black American history is indispensable to understanding American economic history. It is not an optional preliminary to a discussion of contemporary white poverty, and its significance does not depend on demonstrating that white people might benefit from learning it.
+
+The evidence assembled in Part II.E nevertheless identifies a reason why that learning can be of practical importance across racial populations. An exclusion organised through occupational categories can affect people of different racial identities while exposing them to markedly unequal risks.
+
+The historical occupational estimates reproduced in Part II.E from Larry DeWitt's analysis of the 1935 Social Security Act illustrate this distinction. Agricultural and domestic employment accounted for approximately 65% of Black workers and 27% of white workers in the relevant 1930 occupational estimates. The corresponding counts were approximately 3.564 million and 11.461 million respectively. These are estimates of occupational exposure to the original exclusions, not a count of people individually denied a benefit. The historical explanation for the exclusions remains contested; the competing interpretations and outstanding legislative research are recorded in IIE-01 and IIE-02.
+
+The numerical distinction is not difficult, but it is consequential. A larger population can contain more affected people in absolute terms while a smaller population experiences substantially greater proportional exposure. Neither fact cancels the other.
+
+The contemporary evidence also requires attention to denominators:
+
+| Measure | Population or category | Estimate |
+|---|---|---:|
+| Household food insecurity, 2024 | All US households | 13.7% |
+| Household food insecurity, 2024 | Non-Hispanic Black reference person | 24.4% |
+| Household food insecurity, 2024 | Hispanic reference person | 20.2% |
+| Household food insecurity, 2024 | Non-Hispanic White reference person | 10.1% |
+| Official poverty, 2024 | All persons | 35.88 million |
+| Official poverty, 2024 | Non-Hispanic White-alone persons | 14.56 million |
+
+Source: USDA ERS and US Census Bureau, as recorded in IIE-03 and IIE-04. Household food insecurity and individual official poverty are different measures with different survey universes. The figures are carried forward from Act II and have not been freshly extracted for this section.
+
+The Black-to-white household food-insecurity prevalence ratio is approximately 2.42, with a difference of 14.3 percentage points. Non-Hispanic White-alone persons account for approximately 40.6% of the recorded population in official poverty. The latter figure is not the white share of food-insecure households, nor is it a measure of working-class identity. Neither comparison controls for income, disability, household composition, geography or other relevant factors.
+
+There is no need to choose between addressing disproportionate exposure and addressing the absolute number of people experiencing deprivation. A service needs sufficient capacity for the latter and a sufficiently equitable distribution of that capacity to address the former. Universal objectives can coexist with differentiated provision where barriers differ.
+
+Nor should the existence of contemporary white poverty be used to diminish the historical specificity of racial chattel slavery, segregation or racial discrimination. A shared interest in removing a harmful economic mechanism does not imply an identical historical experience of it.
+
+The practical proposition is that people may have common interests in adequate wages, accessible healthcare, secure housing, reliable food provision and the removal of counterproductive administrative barriers. Whether a particular coalition or programme advances those interests must be assessed on its actual conduct and results. Cooperation does not require agreement on every historical or political question.
+
+Black history can help identify errors in institutional design that are capable of affecting people beyond the populations against whom they were originally deployed. That is a reason to study the history more carefully, not a reason to appropriate it or to assert a causal continuity that the evidence has not yet demonstrated.
 
 **V.B.4 — Historical literacy without inherited personal guilt**
 
-[Insert body text — Historical literacy without inherited personal guilt.]
+There is a distinction between being personally responsible for an historical act and living within a society whose institutions were shaped by it. A person does not acquire the intentions or culpability of an ancestor by descent. Equally, a present institution does not become exempt from examination because its founders are dead.
+
+This distinction applies to Britain as much as to America. The discussion of An Gorta Mór cannot reasonably be used to scrutinise American institutional arrangements while exempting British relief policy from the same examination. We should be willing to investigate what our own governments knew, what they could do, what they did and whose interests their arrangements served. Nationality is neither evidence of guilt nor a defence against documentary evidence.
+
+Historical literacy is useful as a form of collective error detection. It permits us to ask whether a familiar practice has a purpose we would still defend, whether its consequences are understood, and whether the people subject to it have meaningful opportunities to challenge it. It also permits us to recognise historical resistance, reform and successful cooperation rather than treating every inherited institution as irredeemable.
+
+For contemporary review, the relevant questions are: what is the current rule; who has authority over it; who is affected; what evidence establishes the effect; what historical connection can actually be documented; what alternatives are feasible; and what correction or remedy is appropriate? Personal culpability, institutional accountability and obligations of repair are distinct questions. The absence of inherited personal guilt does not resolve disputes over present institutional duties, restitution or the distribution of resources.
+
+We should not require a person to confess to an ancestor's conduct before they can participate in correcting a present failure. Nor should we require a person affected by that failure to minimise its history in order to obtain assistance. Both propositions are compatible with rigorous investigation of historical wrongdoing.
+
+The purpose of this exercise is not to distribute shame according to ancestry. It is to improve our ability to recognise an arrangement that is doing harm, including when it is familiar to us, economically convenient or administered by people with whom we otherwise agree.
+
+The evidence does not establish that all contemporary hunger is an inheritance of slavery, colonialism or deterrent relief. It establishes that productive capacity and adequate subsistence have repeatedly been separated by institutional arrangements, and that examining those arrangements is necessary if we wish to understand the separation. The particular historical pathways remain matters for evidence, not assertion.
+
+We have inherited knowledge as well as institutions. We can use that knowledge to identify avoidable errors before another generation has to write a history of them.
+
+**Part V.B — Evidence and verification register**
+
+| Record | Basis | Status |
+|---|---|---|
+| VB-01 | Part II.D, IID-01 onwards: Douglass, emancipation, Irish famine relief and Soviet famine evidence | Carried forward; primary-source and comparative reconciliation in Appendix G |
+| VB-02 | Part II.E, IIE-01 and IIE-02: occupational exclusions and competing historical interpretations | Carried forward; legislative genealogy and original occupational denominators outstanding |
+| VB-03 | Part II.E, IIE-03 and IIE-04: USDA and Census 2024 estimates | Carried forward; survey universes and arithmetic preserved; full table and variance reconciliation in Appendices B and H |
+| VB-04 | Parts II.C and III.B–F: benefit-cliff, interruption and accountability frameworks | Existing models and decision-level evidence; no new causal attribution |
+| VB-05 | Parts IV.C–F: cooperative, cultural and relational infrastructure | Existing evidence and illustrations; no new historical genealogy established |
+| VB-06 | Four-week service-gap example and institutional feedback framework | Editorial illustrations; not observed historical or contemporary estimates |
+
+This section is a synthesis of the existing manuscript, not a new historical research pass. The distinctions between documented continuity, plausible mechanism and analogy remain operative. Appendices G, H, V and W must retain unresolved questions and competing interpretations.
+
+The next question is how responsibility should be assigned to people and institutions acting now, without confusing criticism of a decision with a judgement upon the entirety of a person's life.  
 
 ### Part V.C — Responsibility without caricature
 
