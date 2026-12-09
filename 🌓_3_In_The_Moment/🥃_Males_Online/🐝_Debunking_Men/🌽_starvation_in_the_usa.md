@@ -4566,15 +4566,244 @@ The 2022 anchor and arithmetic are reproduced. The ten query specifications are 
 
 ### Appendix D — Clinical pathophysiology reference atlas
 
-[Insert body text — Appendix D — Clinical pathophysiology reference atlas.]
+**D.1 — Clinical scope and evidence hierarchy**
+
+This atlas expands Part II.B. Food insecurity is an exposure measured by survey; malnutrition is a clinical condition; starvation is a mechanism of severe deprivation; mortality coding records certified causes. Neither a household response nor a national calorie balance establishes an individual diagnosis. Clinical guidance establishes assessment principles, not US prevalence. The following is a reference for policy analysis, not a treatment protocol.
+
+**D.2 — Adult diagnostic architecture**
+
+The 2019 GLIM consensus and its 2025 update (D-S01–02) distinguish screening from diagnostic assessment. Diagnosis requires evidence from both a physical phenotype and an underlying aetiology. The update retains the central criteria and recognises continuing challenges in assessing muscle mass and malnutrition in obesity.
+
+| Domain | Evidence to investigate | Interpretation boundary |
+|---|---|---|
+| Phenotype | Unintended weight loss, low BMI, reduced muscle mass | Assess trajectory and measurement validity |
+| Aetiology | Reduced intake or assimilation, inflammatory disease burden | Establish clinical context; poverty is not the only possible cause |
+| Severity | Extent of phenotypic deterioration | Not equivalent to household food-security severity |
+| Screening | Validated risk instrument appropriate to setting | Positive screen requires assessment |
+
+GLIM and NICE are distinct frameworks. NICE CG32 sections 1.2–1.3 address screening and indications for nutrition support; these should not be relabelled as US diagnostic or reimbursement rules. The 2025 GLIM update is a new reference for the earlier narrative, not a silent replacement of the 2019 citation.
+
+**D.3 — Mechanism and clinical consequence register**
+
+The following physiological synthesis expands the existing clinical chapters. Individual mechanistic reviews remain retrieval targets; the table does not assign frequency, causality or prognosis to any US population.
+
+| ID | Mechanism | Possible consequence | Important competing explanation or modifier |
+|---|---|---|---|
+| D01 | Energy deficit, glycogen use, gluconeogenesis and lipid mobilisation | Fatigue, reduced reserve, weight loss | Endocrine disease, infection, activity, absorption |
+| D02 | Negative muscle protein balance | Weakness, impaired transfers, respiratory reserve loss | Immobilisation, neurological disease, inflammation |
+| D03 | Barrier and immune dysfunction | Infection vulnerability, impaired healing | Pathogen exposure, immunosuppression, sanitation |
+| D04 | Reduced cardiovascular reserve and electrolyte disturbance | Orthostasis, rhythm disturbance | Medication, cardiac or renal disease |
+| D05 | Inadequate substrate and cofactor availability | Impaired erythropoiesis, cognition, tissue repair | Blood loss, inflammation, genetic disease |
+| D06 | Altered reproductive signalling with sustained energy deficit | Menstrual disturbance, reduced bone reserve | Pregnancy, endocrine disorders, medication |
+| D07 | Inadequate intake during growth | Growth faltering, developmental vulnerability | Infection, congenital disease, social environment |
+| D08 | Dysphagia or impaired assimilation | Inadequate effective intake despite food availability | Neurological, structural or gastrointestinal disease |
+| D09 | Diabetes treatment and unpredictable meals | Hypoglycaemia with susceptible medications | Medication dose, renal function, activity |
+| D10 | Severe insulin deficiency or uncontrolled hyperglycaemia | Catabolism, dehydration, weight loss | Infection, treatment interruption, other metabolic illness |
+| D11 | Refeeding-related metabolic shifts | Electrolyte depletion, fluid complications | Baseline depletion, organ function, feeding regimen |
+| D12 | Reduced physical capacity | Difficulty shopping, cooking or eating | Accessibility, pain, transport, support arrangements |
+
+The direction of causation can be bidirectional. Infection may worsen intake and nutrient losses; impaired nutrition may reduce resilience to infection. Weakness may follow nutritional deterioration and then impede obtaining food. The appropriate intervention may therefore require both clinical treatment and practical access to food.
+
+**D.4 — Muscle, body composition and diagnostic overshadowing**
+
+EWGSOP2 (D-S03) identifies reduced strength as the initial clinical feature of probable sarcopenia; confirmation involves muscle quantity or quality, and physical performance informs severity. This is not identical to GLIM malnutrition. Cachexia involves disease-associated wasting, while frailty concerns vulnerability to stressors. These constructs can overlap. A high BMI does not exclude loss of muscle or recent unintended weight loss.
+
+| Observation | What it cannot establish alone |
+|---|---|
+| BMI | Muscle reserve, diet quality, recent trajectory |
+| Weight change | Cause, tissue composition, fluid status |
+| Albumin | Nutritional diagnosis independently of inflammation or disease |
+| Grip strength | Cause of weakness or muscle quantity |
+| Dietary recall | Absorption, long-term intake, clinical deficiency |
+| Food insecurity screen | Clinical diagnosis or individual intake |
+
+Illustration: a fall from 70 kg to 65 kg is 100 × 5/70 = 7.14% of initial weight. Time interval, intentionality, fluid balance and clinical findings remain necessary. The calculation is not a diagnosis. An apparently adequate body size should not prevent investigation of unexpected deterioration; equally, deprivation must not become a convenient explanation for every new symptom.
+
+**D.5 — Refeeding and continuity of clinical provision**
+
+NICE CG32 sections 1.4–1.5 (D-S04) identify refeeding risk using nutritional history, anthropometry, electrolyte status and other risk factors. People at high risk require appropriately trained clinical teams and monitored nutritional restoration. Carbohydrate-associated insulin responses can shift phosphate, potassium and magnesium intracellularly; thiamine demand and fluid balance also matter. Normal initial serum values do not establish adequate total-body stores. This mechanism summary is not a prescription or a self-treatment guide.
+
+Oral, enteral and parenteral nutrition are different clinical routes. Swallowing safety, gastrointestinal function, consent and clinical indication determine suitability. A warehouse full of food cannot substitute for a functioning therapeutic nutrition service. For programme evaluation, distinguish prescribed feed, delivered feed, usable feed, actual intake and clinical response. Record interruptions and restoration separately; do not presume that later delivery reverses earlier harm.
+
+**D.6 — Maternal, paediatric and older-adult boundaries**
+
+WHO's 2023 guideline (D-S05) addresses wasting and nutritional oedema in children under five and supersedes its 2013 guidance. Paediatric assessment is age-specific; adult BMI and GLIM thresholds cannot simply be transferred to children. Wasting and stunting describe different anthropometric patterns. Oedema may conceal tissue loss. Clinical danger signs and complications affect referral and treatment setting. No US prevalence is inferred from this global guideline.
+
+Pregnancy, lactation and childhood growth change nutritional requirements. Iron, folate and iodine have particular developmental relevance (Appendix E). Maternal outcomes require separate obstetric and clinical evidence; the existence of a plausible mechanism does not establish an attributable death count. Older adults may face swallowing, dental, mobility, cognitive or social barriers. End-of-life care must distinguish preventable deprivation from clinically appropriate, preference-sensitive care.
+
+**D.7 — Clinical research and outcome specification**
+
+| Research question | Required evidence | Status |
+|---|---|---|
+| Food insecurity and diabetes instability | Linked intake, medication, glucose and clinical outcomes | Primary studies outstanding |
+| Concurrent obesity and clinical malnutrition | Joint measurements in defined population | No national estimate established |
+| Childhood development | Longitudinal exposure and developmental assessment | Earlier 14,464-child study requires authentication |
+| Maternal outcomes | Pregnancy-specific cohorts and confounding assessment | Outstanding |
+| Older-adult weight loss | Guideline and cohort evidence, functional assessment | Specific earlier investigation threshold outstanding |
+| Mortality association | Linked cohort, exposure timing, adjustment and survival model | Part II.B.14 carried forward; Appendix L audit |
+
+For a prospective evaluation, measure baseline nutritional status, resource access, functional barriers, disease burden, intervention receipt, adverse events and follow-up outcomes. Record missing observations and deaths separately from loss to follow-up. Do not condition access to food on participation in research. Clinical assessment and social assistance should be available independently of consent to secondary data use.
+
+**D.8 — Source register (9 December 2026)**
+
+- D-S01: [GLIM 2019 consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC6438340/) — diagnostic criteria table retrieved.
+- D-S02: [GLIM 2025 update](https://doi.org/10.1002/jpen.2756) — criteria and severity tables retrieved; [abstract](https://pubmed.ncbi.nlm.nih.gov/40223699/).
+- D-S03: [EWGSOP2](https://academic.oup.com/ageing/article/48/1/16/5126243) — operational definition retrieved.
+- D-S04: [NICE CG32](https://www.nice.org.uk/guidance/cg32/chapter/Recommendations) — screening, nutrition support and monitoring sections retrieved; UK comparator.
+- D-S05: [WHO 2023 guideline](https://www.who.int/publications/i/item/9789240082830/) — scope and selected recommendations retrieved, not complete guideline audit.
+- D-S06: Part II.B.14 cohort studies — carried forward to Appendix L.
+- D-S07: [NIDDK diabetes resources](https://www.niddk.nih.gov/health-information/diabetes) — retrieval target, not freshly checked.
+
+**Determination:** The clinical frameworks establish why nutritional harm cannot be assessed solely by calorie availability, body size or death. Mechanistic plausibility is not a population estimate. Dedicated primary-study verification remains open.
 
 ### Appendix E — Micronutrient deficiency atlas
 
-[Insert body text — Appendix E — Micronutrient deficiency atlas.]
+**E.1 — Nutrient-specific reference atlas**
+
+Part II.B.6 identifies twenty nutrients. The following expands that exact register rather than replacing it with a calorie-based classification. Entries are general clinical synthesis carried forward and expanded; individual NIH sheets were not independently retrieved in this pass. The NIH ODS index returned an access error. Links are retrieval targets, not certified source checks. Electrolytes and major minerals are included for clinical relevance, although not all are micronutrients in the strict sense.
+
+| ID | Nutrient | Physiological role | Possible deficiency manifestation | Assessment and interpretation | Reference target |
+|---|---|---|---|---|---|
+| E01 | Iron | Haemoglobin and oxygen transport | Iron deficiency anaemia, fatigue | Ferritin, transferrin saturation, blood count; inflammation and blood loss | [NIH ODS](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/) |
+| E02 | Thiamine (B1) | Carbohydrate metabolism | Beriberi, Wernicke encephalopathy | Clinical context, whole-blood thiamine diphosphate where available | [NIH ODS](https://ods.od.nih.gov/factsheets/Thiamin-HealthProfessional/) |
+| E03 | Riboflavin (B2) | Flavin-dependent redox reactions | Cheilitis, glossitis | Dietary history; specialised functional testing | [NIH ODS](https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/) |
+| E04 | Niacin (B3) | NAD/NADP metabolism | Pellagra | Dietary and clinical assessment; specialised metabolites | [NIH ODS](https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/) |
+| E05 | Pyridoxine (B6) | Amino acid metabolism, neurotransmitters | Dermatitis, anaemia, neurological symptoms | Plasma PLP; inflammation and medication effects | [NIH ODS](https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/) |
+| E06 | Folate (B9) | One-carbon metabolism, DNA synthesis | Megaloblastic anaemia; neural tube defect risk | Serum or red-cell folate; assess B12 concurrently | [NIH ODS](https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/) |
+| E07 | Cobalamin (B12) | Myelin and one-carbon metabolism | Neuropathy, megaloblastic anaemia | B12, methylmalonic acid; renal function affects interpretation | [NIH ODS](https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/) |
+| E08 | Vitamin A | Vision, epithelial differentiation | Night blindness, xerophthalmia | Retinol; inflammation affects concentrations | [NIH ODS](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/) |
+| E09 | Vitamin C | Collagen synthesis | Scurvy, bleeding, impaired repair | Plasma ascorbate and clinical history | [NIH ODS](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/) |
+| E10 | Vitamin D | Calcium and phosphate regulation | Rickets, osteomalacia | 25-hydroxyvitamin D; clinical context and assay | [NIH ODS](https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/) |
+| E11 | Vitamin E | Antioxidant protection | Neuromuscular dysfunction | Alpha-tocopherol relative to lipids; malabsorption | [NIH ODS](https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/) |
+| E12 | Vitamin K | Activation of clotting proteins | Bleeding tendency | Coagulation tests; liver disease and anticoagulants | [NIH ODS](https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/) |
+| E13 | Calcium | Bone mineral, cellular signalling | Poor mineralisation; hypocalcaemic symptoms if present | Ionised calcium when indicated; serum calcium does not measure dietary adequacy | [NIH ODS](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/) |
+| E14 | Magnesium | Enzyme and neuromuscular function | Weakness, rhythm disturbance | Serum magnesium; renal function and losses | [NIH ODS](https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/) |
+| E15 | Phosphorus | ATP, membrane and bone structure | Weakness and impaired cellular function in severe depletion | Serum phosphate; redistribution and renal losses | [NIH ODS](https://ods.od.nih.gov/factsheets/Phosphorus-HealthProfessional/) |
+| E16 | Potassium | Membrane potential | Weakness, arrhythmia | Serum potassium; medications, renal function and redistribution | [NIH ODS](https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/) |
+| E17 | Zinc | Enzymes, growth and repair | Impaired healing, growth and immune function | Plasma zinc; inflammation and sampling conditions | [NIH ODS](https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/) |
+| E18 | Iodine | Thyroid hormone synthesis | Goitre, hypothyroidism, developmental harm | Urinary iodine for population assessment; thyroid tests for clinical context | [NIH ODS](https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/) |
+| E19 | Selenium | Selenoprotein function | Impaired antioxidant and thyroid-related function | Serum/plasma selenium; inflammation and geography | [NIH ODS](https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/) |
+| E20 | Copper | Iron handling and enzyme function | Anaemia, neutropenia, myeloneuropathy | Copper and ceruloplasmin; inflammation and zinc exposure | [NIH ODS](https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/) |
+
+**E.2 — Intake, status and disease are different measurements**
+
+Dietary intake below a reference value is not itself a clinical diagnosis. A biomarker may be affected by inflammation, organ function, recent supplementation or analytical technique. Clinical manifestations may be nonspecific or occur only after prolonged depletion. Conversely, absence of a classic deficiency syndrome does not establish adequate intake. The appropriate population assessment depends on the nutrient and the question.
+
+| Measure | Use | Limitation |
+|---|---|---|
+| EAR | Estimate prevalence of inadequate usual intake in appropriate populations | Requires distribution and assumptions; not universal cut-point method |
+| RDA | Reference intake intended to meet needs of nearly all healthy individuals in a group | Not a diagnostic threshold |
+| AI | Reference used when evidence is insufficient to establish an EAR | Cannot simply estimate inadequacy prevalence from fraction below AI |
+| UL | Upper intake level associated with low risk of adverse effects for most people | Not a target intake or universal toxicity boundary |
+| Biomarker | Assess nutrient status in context | Assay and physiological confounding |
+
+Iron requirements in menstruating populations require particular care with distributional assumptions. Dietary recall must account for within-person variation and supplements. Fortified food can materially alter intake. Clinical disease, pregnancy, age and medication may alter requirements or interpretation. Reference values must be extracted by age, sex and life stage before quantitative diet costing. No universal supplement dose is proposed.
+
+**E.3 — Interactions and safety**
+
+Folate can improve haematological manifestations of B12 deficiency without resolving neurological injury. Excess zinc can impair copper status. Excess preformed vitamin A can be harmful, particularly in pregnancy. Potassium and magnesium replacement requires attention to renal function and medications. Vitamin K interacts with vitamin K antagonist therapy. High supplemental B6 exposure can itself cause neuropathy. These examples are clinical synthesis, pending individual reference verification; they demonstrate why indiscriminate supplementation is not a substitute for appropriate food and clinical care.
+
+**E.4 — Historical and programme relevance**
+
+Pellagra illustrates the distinction between energy availability and nutrient adequacy; historical US evidence and the role of diet, processing and poverty require Appendix G verification. Fortification, diverse diets, targeted supplementation and therapeutic nutrition are distinct interventions. A programme may improve one nutrient while leaving energy deprivation or functional barriers unchanged. Evaluate actual intake and relevant outcomes rather than counting distributed supplements alone.
+
+**E.5 — Quantitative extraction plan**
+
+For each nutrient retain the source edition, reference population, unit, EAR/RDA/AI/UL where applicable, food versus supplement contribution, biomarker definition, assay, prevalence denominator and uncertainty. Separate biochemical deficiency from diagnosed clinical disease and ICD mortality codes. Obtain NHANES dietary and laboratory files with appropriate survey weights and cycle-specific assay documentation. Do not multiply marginal nutrient-deficiency prevalences to infer joint deficiency. No national nutrient-deficiency prevalence or reference-dose table has been independently established here.
+
+Reference index: https://ods.od.nih.gov/factsheets/list-all/ — access failed on 9 December 2026. Individual links above require checking, including title and revision date. NICE CG32 monitoring tables provide a separately retrieved clinical comparator (D-S04), not validation of every nutrient row.
+
+**Determination:** The atlas supports the distinction between dietary quantity and quality while preserving uncertainty about actual US nutrient status. All twenty entries remain subject to individual-source verification.
 
 ### Appendix F — Age, disability and demographic reconciliation
 
-[Insert body text — Appendix F — Age, disability and demographic reconciliation.]
+**F.1 — Population units and reference years**
+
+Appendices B and C establish separate household survey and mortality anchors. This appendix reconciles their interpretation with disability, age and functional access. The unit of analysis must be explicit before costing or combining populations.
+
+| ID | Measure | Value | Unit and year | Status |
+|---|---|---|---|---|
+| F01 | Food insecure | 18.3m | Households, 2024 | Appendix B verified |
+| F02 | Very low food security | 7.2m | Households, 2024 | Appendix B verified |
+| F03 | People in food-insecure households | 47.9m | Persons, 2024 | Carried forward B05 |
+| F04 | Children in food-insecure households | 14.1m | Persons, 2024 | Carried forward B07 |
+| F05 | Adults in food-insecure households | 33.8m | Persons, 2024 | Carried forward B06 |
+| F06 | Children in households with child and adult insecurity | 7.3m | Persons, 2024 | Carried forward B08 |
+| F07 | Children in households with very low child security | 751,000 | Persons, 2024 | Carried forward B13 |
+
+The rounded person totals reconcile: 14.1 + 33.8 = 47.9 million. This does not independently verify the original weighted estimates. Children in affected households are not necessarily individually food insecure. F06 and F07 are not additional populations to add to F04. Household classification cannot establish clinical status.
+
+**F.2 — Disability-specific household prevalence**
+
+USDA ERS, 12 November 2024, reports the following 2023 estimates (F-S01, freshly retrieved).
+
+| ID | Household characteristic | Food insecurity | Very low food security |
+|---|---|---:|---:|
+| F08 | Adult outside labour force because of disability | 33.9% | 16.4% |
+| F09 | Adult 18–64 with disability, not outside labour force because of it | 28.3% | 13.5% |
+| F10 | No adult with disability | 10.5% | 3.4% |
+| F11 | Adult aged 65+ with disability | 11.1% | Not extracted |
+
+Relative to F10, F08 has a food insecurity prevalence ratio of 3.23 and difference of 23.4 percentage points; very low security ratio 4.82 and difference 13.0 points. F09 corresponding ratios are 2.70 and 3.97, differences 17.8 and 10.1 points. These are descriptive unadjusted household comparisons calculated from rounded rates. No causal effect or statistical significance is inferred. The older-adult category cannot be treated as disjoint from other categories without checking assignment rules. F11's missing value is not zero.
+
+**F.3 — Age and mortality reconciliation**
+
+| ID | Age | E40–E46 underlying deaths, 2022 | Share of total |
+|---|---|---:|---:|
+| F12 | Under 65 | 1,387 | 6.75% |
+| F13 | 65–74 | 2,632 | 12.81% |
+| F14 | 75–84 | 5,366 | 26.11% |
+| F15 | 85+ | 11,167 | 54.34% |
+| F16 | Total | 20,552 | 100% |
+
+Source: Appendix C, NCHS final 2022 mortality table; carried forward, arithmetic reproduced. Rounded shares may not sum exactly to 100%. The 65+ total is 19,165 (93.25%). The under-65 remainder is not a child count. These are shares of deaths, not age-specific mortality rates, and do not identify economic deprivation as cause. For an age-specific rate use deaths divided by the corresponding resident population in the same year, multiplied by 100,000. Age-standardisation requires explicit standard weights and age bands. No denominators have been extracted in this pass.
+
+**F.4 — Joint populations and overlap**
+
+Let F be a defined person-level exposure, D disability, O older age, and C childhood, measured in one survey universe and reference period. The affected priority population is the union of these intersections, not their simple sum. For D and O:
+
+$$|F\cap(D\cup O)|=|F\cap D|+|F\cap O|-|F\cap D\cap O|.$$
+
+Illustration: among 1,000 affected people, 400 have a disability, 300 are older, and 150 belong to both groups. The union is 550, not 700. Without the joint count the union is bounded by 400 and 700. If 200 children are also affected and the older group excludes children, disability among children still requires reconciliation before adding the child count. These numbers are hypothetical, not estimates of American populations.
+
+For a weighted person-level estimate, sum the person weights for records satisfying the joint definition. Household weights cannot be substituted. Variance estimation must follow the survey design, including replicate weights where provided. A household-level delivery cost may be shared by several people, whereas therapeutic nutrition may require individual provision. Keep these costing units separate.
+
+**F.5 — Functional access and survey coverage**
+
+| Barrier | Potential measurement | Provision implication |
+|---|---|---|
+| Purchasing power | Food-security survey, income and unavoidable costs | Affordable food |
+| Mobility or transport | Functional assessment, travel and delivery access | Accessible collection or delivery |
+| Dexterity, fatigue or pain | Self-reported practical limitations | Packaging and preparation support |
+| Swallowing or assimilation | Clinical assessment | Appropriate texture or specialist nutrition |
+| Cognitive or sensory barriers | Individual accessibility needs | Accessible communication and voluntary assistance |
+| Institutional residence | Separate sampling frame and care records | Facility-level accountability |
+
+Disability status is not a proxy for inability to prepare food. Household surveys may omit institutional populations and people without conventional household accommodation; exact coverage must be verified for each instrument. Do not treat absence from a survey as absence of need. Assistance must respect autonomy and avoid compulsory surveillance.
+
+**F.6 — Reproducible extraction and reconciliation plan**
+
+| Task | Required output | Status |
+|---|---|---|
+| F-Q01 | Original USDA 2024 person and child tables, exact weighted denominators | Outstanding |
+| F-Q02 | USDA 2023 disability assignment rules and weighted household counts | Outstanding |
+| F-Q03 | Joint person-level age/disability/food-security cross-tabulation with uncertainty | Outstanding |
+| F-Q04 | Older-adult food insecurity by age, household and residence type | Outstanding |
+| F-Q05 | Age-specific mortality denominators and rates | Outstanding; Appendix C query plan |
+| F-Q06 | Institutional and non-household coverage reconciliation | Outstanding |
+| F-Q07 | Functional barriers and additional accessible-food costs | Outstanding; Act IV scenarios only |
+| F-Q08 | Reconcile Act IV priority population assumptions against joint counts | Outstanding; no revised cost estimate |
+
+Record survey year, publication date, universe, age bands, disability definition, exposure definition, weights, missingness and uncertainty. Compare only like definitions or explicitly document harmonisation. No person-level dataset was obtained in this pass.
+
+**F.7 — Source register and determination**
+
+- F-S01: [USDA ERS disability-specific prevalence](https://www.ers.usda.gov/data-products/charts-of-note/110370), 12 November 2024 — freshly retrieved text, 2023 household estimates.
+- F-S02: Appendix B, USDA ERR-358 — prior verification and outstanding detailed tables.
+- F-S03: Appendix C, [NCHS 2022 final mortality](https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-04.pdf#page=44) — carried forward from Cluster 01.
+- F-S04: Part IV.A and IV.H — illustrative priority-group and financing assumptions, not measured joint counts.
+
+**Determination:** Disability-associated household disparities are confirmed, and mortality age shares reconcile. Neither establishes the number of distinct individuals requiring a particular intervention. Joint weighted counts, coverage and functional access remain necessary before national programme costing can be certified.  
 
 ### Appendix G — Historical comparative evidence
 
