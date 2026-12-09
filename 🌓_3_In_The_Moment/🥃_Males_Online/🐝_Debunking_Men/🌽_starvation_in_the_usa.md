@@ -4346,15 +4346,223 @@ The purpose of the appendices is to make the argument examinable, including by s
 
 ### Appendix A — Hamilton–Musk transcript and chronology register
 
-[Insert body text — Appendix A — Hamilton–Musk transcript and chronology register.]
+**A.1 — Scope and authentication standard**
+
+This register preserves the distinction between the original speaker, the publisher, the transcription service and the subsequent commentator. It is a claim and chronology register, not a certified verbatim transcript. The source recording takes precedence over a secondary transcript where the two disagree. Part I.A contains the earlier short extracts; they are not silently rewritten here.
+
+| ID | Date | Event | Evidence status |
+|---|---|---|---|
+| A01 | 27 July 2021 | Mission 44 founding pledge | Earlier inspection, IA-02; no fresh accounts audit |
+| A02 | 2 December 2026 | FIA publishes press conference schedule | Fresh official search result confirms Hamilton scheduled for 3 December |
+| A03 | 3 December 2026 | Hamilton answers humanitarian and future-platform questions | Official transcript located again; relevant passage carried from I.A; fresh targeted retrieval failed |
+| A04 | 5 December 2026 (reported) | Musk responds on X | Secondary reporting; original post and timezone unverified |
+| A05 | 6–7 December 2026 | Tim Pool interview released | Earlier publisher and archive dates differ; exact release time unresolved |
+| A06 | 7 December 2026 | Timestamped secondary interview transcription | Earlier inspection only; fresh access failed |
+| A07 | 8 December 2026 | Hamilton responds to criticism | Fresh Reuters report; original statement not independently authenticated |
+
+**A.2 — Proposition register**
+
+| ID | Speaker | Proposition (paraphrase unless identified as an extract) | Scope | Test |
+|---|---|---|---|---|
+| A-P01 | Hamilton | Extreme wealth coexists with children experiencing starvation | Global; no named billionaire in relevant answer | Humanitarian prevalence and wealth valuation separately |
+| A-P02 | Hamilton | His own charitable work is part of his response | Personal conduct | Pledges, disbursements, programme outcomes |
+| A-P03 | Musk | American starvation deaths are absent or effectively absent | US; threshold unspecified | Appendix C, narrow and broad mortality measures |
+| A-P04 | Musk | Excess calories rather than insufficient calories characterise the problem | US context | Appendix B, reported intake reduction; Appendix D, clinical evidence |
+| A-P05 | Musk | War or fundamental supply-chain disruption explains starvation | International | Acts II–III; country and programme records |
+| A-P06 | Musk | Technology can expand future abundance | Forecast | Act IV; distinguish capability from actual receipt |
+| A-P07 | Musk | Hamilton should contribute personally | Conduct and responsibility | Act V.C; equivalent standards for both men |
+
+The interview wording in I.A includes a stronger denial and a secondary version containing a qualification equivalent to *basically*. The distinction is material: an absolute zero claim and a claim of negligible prevalence have different tests. The latter requires an explicit denominator, period and threshold. Neither can be resolved by replacing starvation with every diagnosis of malnutrition.
+
+Hamilton's statement is global. It does not assert a particular US death count, endorse a wealth levy, or expressly invoke DOGE. Those are subsequent questions developed by this manuscript. A disagreement about the speaker's conduct is not a statistical test of the speaker's claim.
+
+**A.3 — Recording and transcript reconciliation protocol**
+
+| Source | Locator | Required operation |
+|---|---|---|
+| FIA | 3 December press conference, questions by Reem Abulleil and Rodrigo França | Compare official text with full recording; retain question and answer boundaries |
+| Tim Pool Show | Publisher chapter around 23:00; working window 23:31–27:32; principal passage 25:06–26:03 | Listen to original audio, transcribe speaker turns and qualifications; verify timestamps |
+| X | Reported reply dated 5 December | Obtain canonical post URL, UTC timestamp, parent post, complete reply and edit status |
+| Hamilton response | Reuters, 8 December | Locate original statement and distinguish direct quotation from reporter summary |
+
+For each extract retain the recording identifier, access date, timestamp start/end, transcription version, speaker, exact words, uncertain words and context. If lawful local preservation is possible, retain a checksum of the captured file; a checksum establishes integrity of that copy, not authenticity of its origin. Do not infer that a deleted or inaccessible item never existed. Do not silently harmonise punctuation or omit qualifications. Record the timezone of each publisher date before inferring sequence.
+
+The fresh Reuters report describes Hamilton accepting scrutiny of his privilege and charitable conduct while maintaining the focus on children experiencing deprivation. This is an additional event, not evidence that the earlier interview has been corrected or that either participant endorses this manuscript. The reported response is consistent with the distinction made in V.C between personal accountability and the empirical question.
+
+**A.4 — Source register**
+
+- A01 / IA-02: https://mission44.org/mission-44-official-press-release/ — earlier source, pledge only.
+- A02: https://api.fia.com/news/f1-2026-abu-dhabi-gp-schedule-press-conferences — fresh schedule result.
+- A03 / IA-01: https://api.fia.com/news/f1-2026-abu-dhabi-grand-prix-thursday-press-conference-transcript — fresh result identifies official transcript; targeted passage retrieval failed.
+- A04 / IA-03–04: original X record outstanding; see I.A for earlier reporting. Fresh secondary corroboration: https://elonmuskbrief.com/blog/2026-12-05-bill-gates-and-the-economist-a-surge-in-time-on — archive reports replies on Friday evening; timezone not established.
+- A05 / IA-05: https://www.youtube.com/watch?v=JtqP8AufO64 — recording locator carried forward, not played.
+- A06 / IA-06–07: https://elonmuskarchive.org/video/tim-pool-2026-12 and https://singjupost.com/elon-musk-interview-with-tim-pool-on-ai-singularity-transcript/ — both inaccessible in this pass.
+- A07: https://www.reuters.com/sports/formula1/hold-me-account-says-hamilton-after-musk-hypocrite-reply-2026-12-08/ — fresh report excerpt, not original statement.
+
+**Determination:** The scope of the dispute can be preserved without certifying a complete transcript. Original audiovisual comparison and social-media authentication remain open. No exact new quotation is introduced. Retrieval date for fresh results: 9 December 2026.
 
 ### Appendix B — USDA and Census statistical tables
 
-[Insert body text — Appendix B — USDA and Census statistical tables.]
+**B.1 — Survey architecture and denominators**
+
+The principal food-security source is USDA ERS ERR-358, published 30 December 2025, using 2024 CPS Food Security Supplement data. The Census poverty report P60-287 uses the 2025 CPS Annual Social and Economic Supplement for 2024 income. The survey instruments, reference periods, weights and population universes differ. Neither is a clinical register. The figures below retain the manuscript's reference year rather than treating publication or retrieval year as observation year.
+
+| ID | Household classification | 2024 count (millions) | 2024 prevalence | 2023 prevalence |
+|---|---|---:|---:|---:|
+| B01 | Secure | 115.7 | 86.3% | 86.5% |
+| B02 | Low security | 11.1 | 8.3% | 8.4% |
+| B03 | Very low security | 7.2 | 5.4% | 5.1% |
+| B04 | All insecure (B02 + B03) | 18.3 | 13.7% | 13.5% |
+
+Source: B-S01–02, fresh retrieval. The 2024 changes relative to 2023 were not statistically significant according to ERS. The rounded household total is 134.0 million; the exact weighted denominator has not been extracted. The severe subset is approximately 39.34% of food-insecure households (7.2/18.3), not 39.34% of Americans. A household classified as very low security has experienced resource-related intake reduction and disrupted eating; this is not necessarily continuous or shared by all members.
+
+**B.2 — Person and child exposure register**
+
+| ID | Measure | 2024 estimate | Status |
+|---|---|---:|---|
+| B05 | People in food-insecure households | 47.9m | Earlier II.A extraction |
+| B06 | Adults in food-insecure households | 33.8m | Earlier II.A extraction |
+| B07 | Children in food-insecure households | 14.1m | Rounded difference B05−B06 |
+| B08 | Children in households with child and adult food insecurity | 7.3m | Earlier II.A extraction |
+| B09 | Adults in very-low-security households | 12.3m | Earlier II.A extraction |
+| B10 | Households with children experiencing food insecurity | 18.4% | Earlier II.A extraction |
+| B11 | Households with children, insecurity affecting children and adults | 9.1% | Earlier II.A extraction |
+| B12 | Households with children, very low security affecting children | 0.9% | Earlier II.A extraction |
+| B13 | Children in households with at least one child experiencing very low security | 751,000 | Earlier II.A extraction |
+
+These rows require the original detailed tables and weighted denominators before certification. They are not additional populations to add to B04. In particular B07 does not identify children individually experiencing hunger, and B13 does not count individual diagnoses. Appendix F will reconcile age and disability overlap.
+
+**B.3 — Quantity-related indicators**
+
+| ID | Experience within very-low-security households | Reported share | Illustrative count (millions) |
+|---|---|---:|---:|
+| B14 | Adult skipped meals or reduced portions | 97% | 6.984 |
+| B15 | Ate less than considered necessary | 94% | 6.768 |
+| B16 | Hungry but did not eat because of cost | 69% | 4.968 |
+| B17 | Resource-related weight loss | 49% | 3.528 |
+| B18 | Adult went a whole day without food because of cost | 32% | 2.304 |
+| B19 | Whole-day deprivation in at least three months | 25% | 1.800 |
+
+The percentages are carried from II.A.4, not freshly extracted from the figure. The final column is newly recalculated as 7.2 million times the reported fraction. Its extra decimal places show arithmetic, not survey precision. These responses overlap; summation is invalid. Reported weight loss is not a measured clinical weight change. The fresh report overview independently confirms the definition involving reduced intake, sufficient to establish that quantity cannot be excluded from the problem.
+
+**B.4 — Poverty and resource measurement**
+
+| ID | Measure | Reference year | Estimate | Status |
+|---|---|---:|---:|---|
+| B20 | Official poverty rate | 2024 | 10.6% | Fresh Census highlights |
+| B21 | Official poverty count | 2024 | 35.9m | Fresh rounded Census highlights |
+| B22 | Official poverty count, more precise | 2024 | 35.88m | Earlier Table A-1 extraction; precision not freshly confirmed |
+| B23 | Non-Hispanic White-alone persons in official poverty | 2024 | 14.56m | Earlier Table A-1 extraction |
+| B24 | Official+ count, Table B-4 comparison universe | 2024 | 35.930m | Fresh table excerpt |
+| B25 | Official+ count margin of error | 2024 | ±0.839m | Fresh table excerpt |
+| B26 | SPM count, as originally published | 2024 | 43.690m | Fresh Table B-4 excerpt; revision outstanding |
+| B27 | SPM rate, as originally published | 2024 | 12.9% | Fresh report; revision outstanding |
+| B28 | SPM count margin of error, original | 2024 | ±0.969m | Fresh table excerpt |
+
+The official+ comparison table is not interchangeable with Table A-1. Its population is 337.700 million. The apparent difference between 35.930 and 35.88 million is not evidence of missing people; the universe and definitions must be reconciled before drawing conclusions. The published report now flags a July 2026 revision of BLS SPM thresholds for 2019–2024 after coding errors were identified. The revised rates must be retrieved before presenting the original SPM estimates as current. Preserve the original release for provenance.
+
+The official measure uses income and thresholds; the SPM incorporates a broader resource and expense framework. Neither measures actual food intake. A household may have resources above a poverty threshold and still face substantial food-access costs. Conversely, programme assistance may prevent food insecurity among people below a threshold.
+
+**B.5 — Reproduction and statistical safeguards**
+
+For household weights w and classification indicator I, prevalence is sum(wI)/sum(w). A person-level exposure estimate requires the appropriate person weights or household-size expansion consistent with the survey methodology. Variance estimation must use the design and replicate-weight method specified for the particular survey; do not treat weighted counts as a simple random sample. A difference in point estimates is not necessarily statistically significant. For subgroup comparisons preserve reference-person classification, Hispanic origin, race categories, and whether categories overlap.
+
+Reproduction checks: 115.7 + 11.1 + 7.2 = 134.0 million; 11.1 + 7.2 = 18.3 million; 8.3 + 5.4 = 13.7%; 47.9 − 33.8 = 14.1 million; 14.56/35.88 = 40.58% (conditional on earlier counts). Do not divide a person numerator by a household denominator to estimate prevalence. Do not use national rounded rates to reconstruct exact subgroup counts.
+
+**B.6 — Source and follow-up register**
+
+- B-S01: https://www.ers.usda.gov/publications/113622 — ERR-358 overview, fresh.
+- B-S02: https://ers.usda.gov/topics/food-nutrition-assistance/food-security-in-the-us/key-statistics-graphics — fresh household summary, updated 30 March 2026.
+- B-S03: https://ers.usda.gov/media/9161/err-358.pdf#page=15 — fresh excerpt; detailed indicator figure and person tables still require extraction.
+- B-S04: https://cdn.www.census.gov/library/publications/2025/demo/p60-287.html — fresh official highlights and SPM revision notice.
+- B-S05: https://www2.census.gov/programs-surveys/demo/tables/p60/287/p60-287.pdf#page=52 — fresh Table B-4 excerpt.
+- B-S06: https://www.census.gov/library/working-papers/2026/demo/sehsd-wp2026-17.html — revised SPM working paper identified, not inspected.
+- B-S07: https://www.bls.gov/opub/reports/working-poor/2023/home.htm — earlier II.C source; labour-force universe, not household food insecurity; detailed extraction deferred.
+
+Outstanding: detailed USDA supplement, exact weighted counts and uncertainty, latest available survey release check, revised SPM estimates, Table A-1 reconciliation, disability and race cross-tabs (F/H). Fresh retrieval date: 9 December 2026.
 
 ### Appendix C — CDC mortality and ICD-10 methodology
 
-[Insert body text — Appendix C — CDC mortality and ICD-10 methodology.]
+**C.1 — What the death certificate can establish**
+
+The underlying cause is selected under mortality coding rules from the reported causal sequence and circumstances. Additional causes can describe other conditions involved in the death. A death certificate is not a household budget survey and does not routinely establish the affordability of food. A broad nutritional diagnosis cannot establish economic starvation, but neither can absence of a particular code establish universal nutritional security.
+
+| Code group | Working description | Intended extraction |
+|---|---|---|
+| E40–E46 | Protein-energy malnutrition | Underlying and any mention separately |
+| E50–E64 | Other nutritional deficiencies | Underlying and any mention separately |
+| X53 | Lack of food, external cause | Underlying and any mention, subject to availability |
+| T73.0 | Effects of hunger | Any mention if available; verify nature-of-injury coding |
+
+The individual E40–E46 labels are listed in II.A.6. The X53 and T73.0 definitions are carried forward pending direct verification against the applicable mortality coding manuals. Use mortality ICD-10, not US clinical billing ICD-10-CM, for this extraction. Do not assume all codes are selectable as underlying causes. Neglect and other external circumstances require separate case-specific analysis; no blanket attribution is made.
+
+**C.2 — Freshly reproduced final mortality anchor**
+
+NCHS, *Deaths: Final Data for 2022*, NVSR 74(4), 10 June 2025, PDF page 44, supplies the following underlying-cause counts. The age columns are reproduced in source order; detailed age labels follow the conventional table bands and should be checked against the full header before downstream use.
+
+| Age band | E40–E46 deaths |
+|---|---:|
+| Under 1 | 8 |
+| 1–4 | 9 |
+| 5–14 | 4 |
+| 15–24 | 13 |
+| 25–34 | 46 |
+| 35–44 | 104 |
+| 45–54 | 258 |
+| 55–64 | 945 |
+| 65–74 | 2,632 |
+| 75–84 | 5,366 |
+| 85+ | 11,167 |
+| All ages | 20,552 |
+
+The under-65 sum is 1,387; the 65+ sum is 19,165 (93.2513% of all recorded E40–E46 underlying deaths). The 85+ share is 54.3353%. These are proportions of deaths, not age-specific mortality risks. The published table also reports 468 underlying deaths in E50–E64; the combined E40–E64 total is 21,020. A separate fresh excerpt (PDF page 55) gives 7,555 male and 12,997 female E40–E46 deaths, summing to 20,552. No sex-specific risk is inferred without denominators.
+
+The anchor establishes fatal malnutrition as a recorded cause of death. It does not establish that 20,552 people died from inability to purchase food. It also does not establish the current annual count in 2026. No trend is inferred from this single year.
+
+**C.3 — Query specification for the missing series**
+
+CDC WONDER currently lists final single-race mortality data for 2018–2024 and bridged-race data for 1999–2020. Use 1999–2017 from the older series and 2018–2024 from the newer series for an initial national extraction; compare 2018–2020 overlap before stitching, especially denominators and race classification. Do not add the overlapping years. Provisional years belong in a separate table with extraction date and completeness warnings.
+
+| Query ID | Filter | Group by | Measures | Status |
+|---|---|---|---|---|
+| C-Q01 | E40–E46 underlying | Year | Deaths, population, crude rate, age-adjusted rate, CI | Pending |
+| C-Q02 | E50–E64 underlying | Year | Same | Pending |
+| C-Q03 | X53 underlying | Year | Same, suppression flags | Pending |
+| C-Q04 | E40–E46 any mention | Year | Deaths and rates | Pending |
+| C-Q05 | E50–E64 any mention | Year | Deaths and rates | Pending |
+| C-Q06 | X53 any mention | Year | Deaths and rates | Pending |
+| C-Q07 | T73.0 any mention | Year | Deaths and rates, availability | Pending |
+| C-Q08 | Union X53/T73.0 | Year | Distinct records if supported | Pending |
+| C-Q09 | E40–E46 underlying | Year, age band | Counts, age-specific denominators and rates | Pending |
+| C-Q10 | Selected code groups | Year, sex, race/ethnicity, geography in separate runs | Counts and rates | Pending |
+
+Set geography to US residents in the 50 states and DC, all sexes and ages unless stratified. Save the query settings, exact code list, output, dataset vintage and extraction date. Use national results before stratification to reduce suppression. Do not use the multiple-cause grouping to obtain a unique total by summing code rows. Where the interface cannot supply a deduplicated union, use authorised public-use mortality files and their documentation, not identifiable records or attempts to reverse confidentiality protections.
+
+**C.4 — Record counting and rates**
+
+For a record r, define U(r) as its underlying code and M(r) as the set of its record-axis codes including the underlying code when appropriate to the dataset. Count each record once for any selected code set. For code groups A and B, union count = count(A) + count(B) − count(A intersect B). For example, if 12 records mention X53, 9 mention T73.0 and 5 mention both, the union is 16, not 21. This example is hypothetical and is not a US mortality result.
+
+Crude rate = 100,000 × deaths / matching resident population. Direct age standardisation = sum of age-specific rates multiplied by fixed standard weights (normally US 2000 for NCHS comparisons). Use matching age bands and document treatment of unknown age. Age-adjusted rates are comparison measures, not actual individual probabilities. For sparse counts, use the provider's confidence intervals and reliability flags rather than a normal approximation by default.
+
+WONDER's documentation records suppression of counts 1–9 under the current policy described in its historical notes; older releases and infant statistics have additional rules. Rates based on fewer than 20 deaths may be flagged unreliable. Preserve the exact returned flags and distinguish true zero, suppressed, missing, not applicable and unavailable code. Published national tables can display small cells that a query interface suppresses; do not attempt to recover suppressed cells by subtraction.
+
+**C.5 — Attribution and ascertainment**
+
+Separate (i) documented fatal malnutrition, (ii) documented lack-of-food or hunger coding, (iii) cases with evidence of resource-related deprivation, and (iv) causal attribution to a particular policy or decision. These are not nested automatically. Disease, dysphagia, impaired absorption, frailty and care access can contribute to nutritional depletion. Death certification can omit relevant conditions. Without validation studies, the magnitude and direction of coding error cannot be quantified here.
+
+For an approximate claim of negligible mortality, specify a threshold and period before comparing data. For an absolute zero claim, a verified relevant nonzero count would contradict it, but the code must match the intended meaning. A lack of a retrieved result is not a zero result. Mortality also cannot settle the quantity-versus-quality proposition, which is independently tested by the household evidence.
+
+**C.6 — Sources and completion status**
+
+- C-S01: https://cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-04.pdf#page=44 — fresh age and cause table excerpt.
+- C-S02: https://stacks.cdc.gov/view/cdc/174588/cdc_174588_DS1.pdf#page=55 — fresh sex/cause table excerpt, same report, not independent replication.
+- C-S03: https://wonder.cdc.gov/deaths-by-underlying-cause.html — fresh dataset inventory.
+- C-S04: https://wonder.cdc.gov/mcd.html — fresh final/provisional inventory.
+- C-S05: https://wonder.cdc.gov/wonder/help/mcd.html — fresh historical query methodology and confidentiality guidance.
+- C-S06: https://wonder.cdc.gov/wonder/help/ucd.html — fresh underlying-cause methodology.
+- C-S07: https://icd.who.int/browse10/2019/en and https://www.cdc.gov/nchs/nvss/instruction-manuals.htm — coding verification targets, not freshly inspected.
+
+The 2022 anchor and arithmetic are reproduced. The ten query specifications are a work plan, not executed queries. No X53/T73.0 count, historical trend, multiple-cause total or attributable mortality estimate is certified. Retrieval date: 9 December 2026.  
 
 ### Appendix D — Clinical pathophysiology reference atlas
 
