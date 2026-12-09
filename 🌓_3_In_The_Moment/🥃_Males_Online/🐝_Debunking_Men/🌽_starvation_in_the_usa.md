@@ -4807,23 +4807,340 @@ Record survey year, publication date, universe, age bands, disability definition
 
 ### Appendix G — Historical comparative evidence
 
-[Insert body text — Appendix G — Historical comparative evidence.]
+*Evidence consolidation for Parts II.D–E and V.B; retrieval pass 9 December 2026. Historical comparison is not a declaration of equivalence.*
+
+**G.1 — Comparative evidence architecture**
+
+The unit of investigation is a particular institution, decision, population and period. Separate the initiating shock, control of resources, entitlement to food, administrative response, knowledge of consequences and opportunities for correction. Neither a shared mechanism nor a similar outcome establishes a shared intention. The historical record is not an instrument for allocating inherited personal guilt.
+
+| Case | Mechanism examined | Evidential boundary |
+|---|---|---|
+| American chattel slavery | Ownership of persons, coercive labour and control of subsistence | Survivor testimony establishes particular conditions, not a representative nutritional survey. |
+| Reconstruction and tenancy | Asset access, contractual bargaining and debt | Legal emancipation is a discontinuity; subsequent arrangements require independent evidence. |
+| An Gorta Mór, 1845–1852 | Crop failure, purchasing power, relief design and transition | Neither exports nor imports alone establish household access or avoidable mortality. |
+| Holodomor, 1932–1933 | Compulsory procurement and restrictions on mobility | Documentary evidence of coercion is distinct from demographic reconstruction and legal classification. |
+| US old-age insurance, 1935 | Occupational exclusion and differential exposure | Not a food programme or direct proof of present-day hunger. |
+
+**G.2 — American slavery: testimony and material allocation**
+
+G-01: Frederick Douglass, *Narrative*, 1845, Chapter II. A university-hosted transcription independently confirms the monthly adult allowance of eight pounds of pork or equivalent fish and a bushel of cornmeal described in II.D. https://pressbooks.library.torontomu.ca/narrativeofthelifeoffrederickdouglass/chapter/2/
+
+G-02: Library of Congress, digitised narrative, image 45. The passage concerning children describes communal feeding in which competition and physical strength affected access. https://www.loc.gov/resource/gdc.lhbcb-25385/?sp=45&st=text
+
+G-03: University of Virginia transcription, narrative passage concerning Thomas Auld. Douglass describes inadequate food alongside stored supplies. https://anthologydev.lib.virginia.edu/work/Douglass/douglass-narrative
+
+These accounts should be read as testimony, not reduced to a caloric spreadsheet. Nominal allocations cannot establish individual intake without actual receipt, preparation, supplementary food and physiological requirements. The testimony also establishes the significance of autonomy: a person may produce food without having control over its consumption. Edition and page concordance remains pending; the LOC image is not assumed to be the same edition as G-01.
+
+**G.3 — Reconstruction: relief, assets and contractual dependence**
+
+G-04: National Archives, Record Group 105 overview. https://www.archives.gov/research/african-americans/freedmens-bureau
+
+G-05: National Archives, microfilm M1900 introduction. https://www.archives.gov/files/research/microfilm/m1900.pdf#page=4
+
+| Date | Documentary anchor |
+|---|---|
+| 3 March 1865 | Establishment of the Bureau, 13 Stat. 507. |
+| 16 July 1866 | Extension, 14 Stat. 173. |
+| 6 July 1868 | Extension, 15 Stat. 83. |
+| 25 July 1868 | Restriction of functions effective January 1869, 15 Stat. 193 (see M869). |
+| 10 June 1872 | Termination legislation, 17 Stat. 366; activities ended 30 June. |
+
+The archival introductions establish a federal institution supplying material assistance and supporting transition out of slavery. The National Archives educational overview also identifies assistance to impoverished white Southerners. https://www.archives.gov/education/lessons/freedmen
+
+The statutory references are recovered from archival finding aids, not independently inspected statutory texts. The distinction between the date of enactment and operational cessation should be retained. The M869 introduction provides a further retrieval route: https://www.archives.gov/files/research/microfilm/m869.pdf#page=3
+
+For local research, extract dated ration returns, contracts, complaints, hospital records and land decisions. Record the jurisdiction and the population eligible for each service. The existence of a Bureau function is not evidence of universal receipt. Compare actual coverage and the alternatives available when provision ceased.
+
+The illustrative settlement in II.D is reproduced: $1,000 crop value × 0.5 share − $400 charges − $150 prior debt = −$50. This is a hypothetical residual, not an observed contract, historical price or estimate of exploitation prevalence. The contractual share required to break even under these assumptions is 55%. Contractual freedom, enforceability, violence and alternative employment are separate matters that the equation cannot measure.
+
+**G.4 — An Gorta Mór: relief continuity and access**
+
+G-06: National Archives of Ireland, *Famine Records: Distress Papers and the Relief Commission*. https://nationalarchives.ie/help-with-research/research-guides/famine-records-distress-papers-and-the-relief-commission/
+
+| Archive reference | Period or function |
+|---|---|
+| CSO CR 70 | March–May 1846 index |
+| CSO CR 71 | May–November 1846 index |
+| CSO CR 77 | November 1846–September 1847, A–O |
+| CSO CR 78 | November 1846–September 1847, P–X |
+| RLFC/2 | Relief Commission catalogue, 788 entries |
+| RLFC/1, 3–7 | Reading-room lists |
+
+These are finding aids, not inspected individual correspondence. Extract warning date, receipt, locality, requested assistance, administrative response, delivery date and subsequent condition. An unanswered petition cannot be assumed from the absence of a response in an incomplete collection.
+
+G-07: Mary E. Daly, Cambridge Social History of Modern Ireland, chapter excerpt, PDF page 59. https://api.pageplace.de/preview/DT0400.9781108229555_A29962487/preview-9781108229555_A29962487.pdf#page=59
+
+G-08: RTÉ historical account of the Poor Law Extension Act. https://www.rte.ie/history/famine-ireland/2020/0810/1158380-this-land-of-sorrows-the-poor-law-extension-act-1847/
+
+The February 1847 temporary relief legislation, summer soup-kitchen provision reaching approximately three million people, and June Poor Law extension provide a chronology for investigating continuity. The approximate peak is not a count of unique annual recipients or lives saved. Daly reports historical expenditure of £4.8m on relief works and £1.7m on soup kitchens. These nominal totals cover different service arrangements and cannot establish comparative cost-effectiveness without duration, beneficiaries, outputs and indirect costs. No modern currency conversion is attempted.
+
+The trade question remains open at commodity level. IID-05 and IID-06 identify the export and import controversy. A reproducible balance requires opening stocks, edible domestic production, imports, exports, losses and closing stocks, then regional access and household purchasing power. A national balance cannot establish whether a particular destitute family ate. Original statutes, trade series and local relief records remain outstanding.
+
+**G.5 — Holodomor: documentary evidence and classification**
+
+G-09: Law Library of Congress, Peter Roudik, October 2008, report on legal acts relating to the 1932–33 famine, PDF page 6. https://tile.loc.gov/storage-services/service/ll/llglrd/2019670044/2019670044.pdf#page=6
+
+The report identifies the 22 January 1933 directive restricting departure from Ukraine and the North Caucasus, including restrictions on rail travel and employment elsewhere. It references Ukrainian archival file 101, folder 10. This is a legal-historical summary, not an authenticated original-language instrument. G-10: https://holodomor.ca/wp-content/uploads/2020/04/Shapoval_TranslatedArticle.pdf#page=11 provides a scholarly discussion of the directive and procurement context.
+
+The original instruments, translations, implementation records and demographic models must be audited separately. Recognition of the Holodomor as genocide by Ukraine and other states is distinct from the evidential task of establishing particular decisions and their consequences. The wider Soviet famine and its different regional histories should not be erased. No comparative casualty ranking or new mortality estimate is supplied here.
+
+**G.6 — Historical transmission and contemporary review**
+
+To establish continuity rather than analogy, identify a predecessor rule, documentary transmission, successor institution, intervening amendments and contemporary operation. Test alternative explanations and discontinuities. The same standard applies to British poor-law traditions and American welfare administration. A resemblance in rhetoric is a research lead, not a causal genealogy.
+
+The historical evidence register in II.D remains authoritative for earlier retrieval status; G-01–10 supplement rather than supersede it. Outstanding: representative plantation records, original Reconstruction legislation, local relief records, Irish trade reconstruction, original Soviet instruments, historical demographic counterfactuals and institutional transmission. Historical literacy is useful precisely because it permits correction without requiring the invention of a single explanation for every failure.
 
 ### Appendix H — Race, poverty and food insecurity statistics
 
-[Insert body text — Appendix H — Race, poverty and food insecurity statistics.]
+*Statistical reconciliation for Parts II.E and V.B; published estimates, derived arithmetic and unresolved causal questions are separated.*
+
+**H.1 — Occupational exposure and the 1935 Social Security Act**
+
+H-01: Larry DeWitt, Social Security Bulletin 70(4), 2010, table 1, using Census Bureau 1933 table 12, p.24. https://www.ssa.gov/policy/docs/ssb/v70n4/v70n4p49.html
+
+| Historical category | Agriculture | Domestic and personal service | Combined | All occupations | Published exposure % |
+|---|---:|---:|---:|---:|---:|
+| White | 8,192,181 | 3,268,725 | 11,460,906 | 42,584,497 | 27 |
+| Black | 1,987,839 | 1,576,205 | 3,564,044 | 5,503,535 | 65 |
+| Other | 291,978 | 197,521 | 489,499 | 741,888 | 66 |
+| Total | 10,471,998 | 5,042,451 | 15,514,449 | 48,829,920 | — |
+
+Historical labels are modernised for readability; the source's heterogeneous residual category is not equivalent to a contemporary Census category. The original 1930 occupational data have not been independently reopened. The table is a historical reconstruction of occupational exposure, not a longitudinal count of individuals denied benefits.
+
+Calculated combined exposure: 31.77% of the total workforce. White workers constituted 73.87% of the combined occupational count; Black workers 22.97%; other workers 3.16%. The Black-to-white exposure ratio using unrounded counts is approximately 2.41. Using published rounded rates gives 65/27 = 2.41. The difference using rounded rates is 38 percentage points. Neither measure establishes legislative intent.
+
+H-02: Jon C. Dubin, *The Social Security Act in Racial and Historical Context*, 2026, pp.12–28, publisher summary. https://doi.org/10.1017/9781009859004.002
+
+DeWitt emphasises administrative feasibility; Dubin disputes the dismissal of racial influence and examines the interests of Southern legislators and the interaction between insurance and locally administered assistance. The competing interpretations are not resolved by the occupational table. Dubin's earlier article is an additional retrieval target: https://law.stanford.edu/wp-content/uploads/2024/02/Dubin-Publication-Ready-1.pdf. Full argument, original legislative debates, statutory amendments and administrative implementation remain to be examined. This is an old-age insurance example, not a direct causal estimate of contemporary hunger.
+
+**H.2 — USDA household food security, 2024**
+
+H-03: USDA ERS ERR-358, Table 2. https://www.ers.usda.gov/media/9161/err-358.pdf
+
+| Reference person | Total households (000s) | Food insecure (000s) | FI % | Low (000s) | Very low (000s) | VLFS % |
+|---|---:|---:|---:|---:|---:|---:|
+| White, non-Hispanic | 84,552 | 8,537 | 10.1 | 5,071 | 3,466 | 4.1 |
+| Black, non-Hispanic | 17,582 | 4,282 | 24.4 | 2,433 | 1,849 | 10.5 |
+| Hispanic | 20,670 | 4,185 | 20.2 | 2,859 | 1,326 | 6.4 |
+| Other, non-Hispanic | 11,257 | 1,338 | 11.9 | 776 | 562 | 5.0 |
+| Sum of displayed rows | 134,061 | 18,342 | — | 11,139 | 7,203 | — |
+
+These weighted counts are rounded to thousands. They replace the need to approximate counts from rounded percentages. The row sums are derived and may differ from independently rounded national totals. They reconcile with the headline 18.3m and 7.2m. The denominator is households with known food-security status, not persons. Hispanic origin is classified separately in this partition; the reference person's identity does not establish the identity of every household member.
+
+| Comparison | FI prevalence ratio vs White non-Hispanic | Difference (pp) | Share of displayed FI count | Share of displayed VLFS count |
+|---|---:|---:|---:|---:|
+| White, non-Hispanic | 1.00 | 0.0 | 46.54% | 48.12% |
+| Black, non-Hispanic | 2.42 | 14.3 | 23.35% | 25.67% |
+| Hispanic | 2.00 | 10.1 | 22.82% | 18.41% |
+| Other, non-Hispanic | 1.18 | 1.8 | 7.29% | 7.80% |
+
+The highest prevalence and largest absolute count need not occur in the same group. Neither fact diminishes the other. These ratios are descriptive, unadjusted and calculated from rounded estimates. Confidence intervals for differences and ratios require survey design information; independent binomial standard errors would be inappropriate.
+
+**H.3 — Children and household classification**
+
+H-04: ERR-358, Table 3, same report. Counts in thousands.
+
+| Reference person | Households with children | Food-insecure households | FI % | Households with food-insecure children | % | Very low food security among children | % |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| All | 36,599 | 6,739 | 18.4 | 3,313 | 9.1 | 318 | 0.9 |
+| White, non-Hispanic | 19,867 | 2,805 | 14.1 | 1,264 | 6.4 | 60 | 0.3 |
+| Black, non-Hispanic | 4,999 | 1,550 | 31.0 | 870 | 17.4 | 108 | 2.2 |
+| Hispanic | 8,147 | 1,943 | 23.8 | 949 | 11.6 | 127 | 1.6 |
+| Other, non-Hispanic | 3,586 | 440 | 12.3 | 229 | 6.4 | NA | NA |
+
+NA is not zero: the report withholds estimates where the relevant unweighted sample count is below ten. Do not infer a suppressed estimate by subtraction. These are households, not individual children. Adult buffering can mean household food insecurity without food insecurity among children. The 14.1m children living in food-insecure households carried in Act II is a different measure.
+
+**H.4 — Census official poverty, 2024**
+
+H-05: Census P60-287, Table A-1. https://www2.census.gov/library/publications/2025/demo/p60-287.pdf#page=25
+
+| Person category | Population (000s) | Below poverty (000s) | Count margin of error (000s) | Rate % | Rate margin (pp) |
+|---|---:|---:|---:|---:|---:|
+| All | 337,300 | 35,880 | 837 | 10.6 | 0.2 |
+| White | 252,100 | 23,310 | 658 | 9.2 | 0.3 |
+| White, not Hispanic | 192,800 | 14,560 | 529 | 7.6 | 0.3 |
+
+The Census table's race definition and footnotes govern interpretation; the White and White-not-Hispanic rows overlap and must not be added. The share of all persons in official poverty represented by the non-Hispanic White row is 14,560/35,880 = 40.58%. The 2024 report's other rates carried in II.E (Black alone 18.4%, AIAN alone 19.3%, Hispanic 15.0%) remain earlier extractions pending full table reconciliation. Do not multiply Census person counts by USDA household rates. The official poverty measure is distinct from the SPM; Appendix B records the outstanding SPM revision.
+
+**H.5 — Reproducibility and causal boundaries**
+
+For a mutually exclusive partition, sum affected counts before calculating shares. For each group, use the same survey universe, year, weighting and classification for numerator and denominator. Preserve suppressed cells and uncertainty. Reconcile survey revisions rather than combining releases. A joint race-by-disability-by-income analysis requires microdata or a published joint table; marginal rates cannot identify intersections. Adjusted associations require a prespecified model, survey weights and uncertainty estimation. Adjustment does not automatically identify causal effects, and controlling for a mediator may obscure part of the mechanism under investigation.
+
+The practical implication is to assess both service capacity and unequal exposure, with attention to accessibility and actual receipt. Black history has independent significance; it is not justified only by its relevance to white poverty. The historical and contemporary tables establish neither inherited personal guilt nor a numerical attribution of present deprivation to slavery.
+
+**H.6 — Verification status**
+
+Freshly retrieved: DeWitt table, Dubin publisher summary, USDA Tables 2–3 and selected Census Table A-1 rows. Reproduced: occupational exposure and burden shares, household prevalence comparisons, household count sums and Census poverty share. Outstanding: original occupational Census table, legislative history, full Dubin text, full Census race table and footnotes, survey variance estimates, joint demographic microdata and revised SPM estimates. No narrative corrections are applied silently.  
+
 
 ### Appendix I — DOGE legal authority and litigation chronology
 
-[Insert body text — Appendix I — DOGE legal authority and litigation chronology.]
+**I.1 — Scope and evidential hierarchy**
+
+This register supplements Part III.A. It distinguishes statutory authority, presidential direction, departmental implementation, practical influence and judicial review. It is not a finding of criminal liability or a final adjudication of disputed constitutional claims. An executive order establishes the direction it contains, not the identity of every person who subsequently implemented it. A pleading establishes an allegation; a declaration establishes the declarant's account; an interim order establishes interim relief and the applicable preliminary findings. None should be substituted for a final merits determination.
+
+**I.2 — Authority and chronology register**
+
+| Date | Instrument or event | Evidential significance | Status |
+|---|---|---|---|
+| 20 January 2025 | EO 14158 | USDS reorganisation, temporary organisation and agency teams | Carried from III.A-01 |
+| 20 January 2025 | EO 14169 | Development assistance pause and review; departmental implementation and waiver mechanism | Carried from III.A-07 |
+| 17 February 2025 | Joshua Fisher declaration, New Mexico v. Musk | Executive branch account of advisory status and lack of independent decision authority | Original declaration outstanding |
+| 26 February 2025 | EO 14222 | Agency-head review of contracts, grants and loans with DOGE coordination | Carried from III.A-02 |
+| 18 March 2025 | Does 1–26 v. Musk preliminary injunction | Contested authority; preliminary constitutional assessment | Earlier opinion excerpt |
+| 28 March 2025 | Fourth Circuit stay | Interim relief stayed; not final adjudication | Earlier chronology |
+| 28 March 2025 | State announcement on USAID | Announced institutional change | OIG summary reopened |
+| 1 July 2025 | Food assistance transfer to State | Change in administering institution | OIG summaries reopened |
+| 24 July 2025 | PL 119-28 | Congressional rescission of specified budget authority | Earlier statutory extraction |
+| August 2025 | Does amended claims and class proceedings | Litigation continued | Earlier chronology |
+| January 2026 | Interlocutory certification and discovery proceedings | Procedural stage | Earlier chronology |
+| March 2026 | Fourth Circuit mandamus on depositions | Alternative discovery avenues required | Earlier chronology |
+| 30 September 2026 | Joint motion concerning stayed injunction | Motion, not final disposition | Earlier chronology |
+| 30 September 2026 | GAO-26-108607 | Independent oversight of programme and staffing changes | Summary freshly reopened |
+| 21 November 2026 | Clearinghouse stated case status | Ongoing at recorded date | Earlier chronology; current docket outstanding |
+
+Sources: [EO 14158](https://www.govinfo.gov/content/pkg/DCPD-202500125/pdf/DCPD-202500125.pdf), [EO 14169](https://www.govinfo.gov/content/pkg/DCPD-202500136/html/DCPD-202500136.htm), [EO 14222](https://www.govinfo.gov/content/pkg/DCPD-202500305/pdf/DCPD-202500305.pdf), [Fisher declaration retrieval target](https://www.democracydocket.com/wp-content/uploads/2025/02/2025-02-17-Declaration-of-Joshua-Fisher.pdf), [district court opinion](https://www.govinfo.gov/content/pkg/USCOURTS-mdd-8_25-cv-00462/pdf/USCOURTS-mdd-8_25-cv-00462-0.pdf), [Clearinghouse](https://clearinghouse.net/case/46119/), [PL 119-28](https://www.congress.gov/119/plaws/publ28/PLAW-119publ28.pdf). Except where stated, these are carried-forward references, not fresh docket checks.
+
+**I.3 — Legal questions by instrument**
+
+| Question | Authority or record to obtain | Required distinction |
+|---|---|---|
+| Appointment | Constitution art. II § 2 cl. 2; appointment instrument | Employee versus officer; actual powers versus title |
+| Temporary service | 18 USC § 202(a); service-day records | SGE status versus delegated power |
+| Agency status | 22 USC § 6563 and subsequent legislation | Transfer of functions versus statutory abolition |
+| Spending restrictions | Appropriations, Impoundment Control Act, OMB records | Pause versus rescission versus lawful obligation |
+| Contract action | FAR 1.602-1, Part 49, delegation and award clauses | Recommendation versus operative termination |
+| Assistance awards | Applicable grant rules, award terms and notices | Contract versus grant versus cooperative agreement |
+| Review | Administrative record and applicable judicial orders | Procedural defect versus substantive unlawfulness |
+
+These are retrieval and analysis questions, not conclusions that a particular instrument was violated. For each award, determine the applicable version of the law and contract terms at the date of action. An adviser may influence a decision without signing it; an authorised officer may sign a decision without originating it. Obtain both records.
+
+**I.4 — Litigation separation**
+
+Maintain independent docket files for Does 1–26 v. Musk (8:25-cv-00462-TDC), New Mexico v. Musk (1:25-cv-00429), Global Health Council v. Trump (1:25-cv-00402) and AIDS Vaccine Advocacy Coalition v. Department of State (1:25-cv-00400). For each, record court, parties, claims, challenged acts, order date, relief, scope, appeal, stay, subsequent modification and final disposition. Do not transfer an order in one proceeding to another merely because both concern foreign assistance. The current complete dockets have not been retrieved in this batch.
+
+**I.5 — Congressional and administrative transactions**
+
+The selected rescissions in III.C total $3.621bn ($500m global health, $2.5bn development assistance, $496m international disaster assistance, $125m operating expenses). This is an arithmetic subtotal, not the full Act, not a nutrition-specific cut and not cash savings. Account-specific protections must be applied before attributing programme changes. Reconcile each rescission with obligation and disbursement records and the DOGE claims ledger in Appendix M.
+
+**I.6 — Independent oversight anchor**
+
+[GAO-26-108607](https://www.gao.gov/products/gao-26-108607), published 30 September 2026, reports approximately 6,780 terminated awards out of 7,510, with $79.1bn cumulative obligations associated with terminated awards and $52.1bn associated with active awards. The count share is 90.28%; the cumulative-obligation share is 60.29%. Neither is a savings or service-loss percentage. GAO also reports a reduction in USAID staffing from approximately 13,600 to 241, or 98.23%, between January 2025 and April 2026. State's full staffing change was unavailable. Its three recommendations address grant-status records, workforce composition data and documented programme decision standards; all were listed as open on the retrieved page. These findings are carried into Appendices M and N without assuming that transferred functions ceased entirely.
+
+**I.7 — Decision-level evidence specification**
+
+For each disputed action assign a stable decision ID and link the original instruction, recipient, delegation, signatory, award, effective date, risk assessment, alternative considered, execution record, operational consequence and corrective action. Record whether each link is authenticated, reported, inferred or missing. Preserve contrary evidence, including decisions taken independently of DOGE and corrective interventions. The audit must be capable of identifying responsibility where it exists, rather than merely distributing it so widely that nobody can be asked a question.
 
 ### Appendix J — Humanitarian programme and country register
 
-[Insert body text — Appendix J — Humanitarian programme and country register.]
+**J.1 — Programme architecture and units**
+
+This register supplements Parts III.B–D. WFP and UNICEF are UN organisations; FAO addresses agricultural and food-system resilience. NGOs, governments, clinical providers and suppliers may implement their programmes. A donor contribution, an implementing award and a downstream supplier payment may represent the same money at different stages. Do not add them as independent funding. Record the currency, reporting period, funding restrictions, award identifier, implementing organisation, geographical coverage, eligible population, actual recipients and service type.
+
+**J.2 — Warning and interruption register**
+
+| Date | Source | Reported measure | Classification |
+|---|---|---|---|
+| 10 February 2025 | USAID OIG advisory | More than $489m food assistance exposed to risks; more than 500,000 tonnes in transit or awaiting shipment | Earlier extraction; advisory landing page reopened, PDF not re-extracted |
+| 26 March 2025 | UNICEF | At least 14m children facing nutrition service disruption; more than 2.4m facing therapeutic food interruption risk | Prospective warning; wider donor reductions |
+| 23 July 2025 | WFP Nigeria | 1.3m people threatened; more than 150 clinics; $130m funding requirement | Earlier reported warning, not mortality |
+| August 2025 | WFP Nigeria retrospective | 150 clinics suspended and resumption following US support | Earlier reported operational event |
+| 8 September 2025 | WFP Nigeria | 187 clinics supported; more than 300,000 children and mothers protected | Earlier reported funding and intended coverage |
+
+Sources: [OIG advisory](https://oig.usaid.gov/node/7439), [UNICEF warning](https://www.unicef.org/press-releases/least-14-million-children-face-disruptions-critical-nutrition-services-2025-unicef), [WFP July](https://www.wfp.org/news/emergency-food-assistance-grinds-halt-nigeria-amid-surging-insecurity-and-record-hunger), [WFP September](https://www.wfp.org/news/wfp-welcomes-donor-contributions-save-lives-northeast-nigeria), [WFP country account](https://friends.wfp.org/countries/nigeria). The UNICEF and WFP figures are carried from III.B, not freshly authenticated here. A prospective risk is not a realised loss. Different beneficiary categories cannot be added.
+
+**J.3 — Donor funding reconciliation**
+
+| Donor | 2024 $m | 2025 $m | Difference from displayed figures $m |
+|---|---:|---:|---:|
+| US | 4447.54 | 2065.86 | -2381.68 |
+| Germany | 990.91 | 570.01 | -420.90 |
+| UK | 609.90 | 435.17 | -174.73 |
+| European Commission | 591.75 | 593.48 | +1.73 |
+| Private donors | 335.63 | 310.00 | -25.63 |
+| All donors | 9759.12 | 6520.40 | -3238.72 |
+
+Source: earlier extraction of [WFP 2024](https://www.wfp.org/funding/2024) and [WFP 2025](https://www.wfp.org/funding/2025), snapshots dated 10 December 2025 and 16 February 2026 respectively. Differences of $0.01m from III.B for Germany and the European Commission reflect subtraction of displayed rounded figures rather than the earlier unrounded calculation. Original precision requires retrieval. US decline 53.55%; total decline 33.19%; US share of net decline 73.54%. Other donors collectively account for a net $857.04m reduction. This is a decomposition, not a causal model. The United States remained the largest donor in the earlier extraction. Do not confuse contributions with cash received or current-year programme expenditure.
+
+**J.4 — Country register**
+
+| Country or territory | Evidence or investigation | Competing factors / missing records |
+|---|---|---|
+| Nigeria | July warning, August suspension/resumption, September support | Conflict, displacement, donor mix; clinic-level dates and patient continuity |
+| Afghanistan | III.D reports 305 facilities closed across 25 provinces and 88,000 losing access; MSF inpatient series | Facility definitions, seasonality, other donors, referral patterns; source recheck |
+| Somalia | III.D reports 205 facilities closed by August 2026 and declining admissions | Access loss versus reduced incidence, drought, conflict; source recheck |
+| Sudan | Ration reductions and access constraints | Conflict, displacement, blockade and funding; primary retrieval |
+| South Sudan | Refugee assistance coverage | Cross-border arrivals, prices, donor mix; primary retrieval |
+| Chad | Refugee influx and continuity | Demand growth and funding; primary retrieval |
+| Haiti | Meal service interruptions | Insecurity and access; primary retrieval |
+| Yemen | Emergency assistance changes | Conflict, restrictions and donor decisions; primary retrieval |
+| Gaza | Reported medical assistance reversals | Access restrictions, security and award notices; primary retrieval |
+
+The Afghanistan and Somalia entries are carried-forward reported observations from III.D, not independently verified here. Appendix L will examine clinical denominators and mortality models. No country-specific death total attributable to DOGE is established by this register.
+
+**J.5 — Therapeutic food and clinical continuity**
+
+RUTF procurement should be traced from manufacturer order through payment, production, batch release, transport, receipt, clinic stock, enrolment, follow-up and discharge. Edesia and MANA are earlier supplier leads; their specific notices, reversals and volumes remain outstanding. The [UNICEF RUTF market update](https://www.unicef.org/supply/media/24886/file/RUTF-Market-Supply-Update-2025.pdf) is a retrieval target. Course equivalents are planning units, not unique children or completed treatments. Actual dosing and clinical management depend on applicable protocols and patient condition.
+
+For illustration, 10,000 standardised course equivalents and 6,000 functioning clinical places yield at most 6,000 course starts under a one-course-per-place assumption. If 80% complete, 4,800 completions follow in the hypothetical cohort. Neither completion nor receipt proves recovery. Distinguish transfers, default, death, non-response and recovery, with the appropriate denominator and follow-up window. Do not infer a mortality rate from missing follow-up.
+
+**J.6 — Reinstatement and resilience ledger**
+
+Record separately the original award, interruption date, reinstatement authority, replacement funding, first payment, first dispatch, first restored service, restored coverage and missed-service recovery. The Nigerian figures of 150 suspended clinics and 187 supported clinics are not a matched cohort. Subtraction cannot establish 37 newly opened clinics. A restored funding line may precede restored service by weeks or months. Conversely, replacement donors may preserve service despite a terminated award.
+
+For a hypothetical programme providing 100 visits per day before interruption and 40 per day for ten days, the gross gap is 600 visits. If later output exceeds baseline by 20 per day for ten days, the additional 200 visits may represent catch-up, new demand or both. A matched service record is necessary before subtracting them from the original gap. This distinction is relevant to the institutional restoration analysis in Appendix N.
+
+FAO [GIEWS](https://www.fao.org/giews/en/) and the [Logistics Cluster](https://logcluster.org/) remain institutional retrieval targets. Agricultural assistance has seasonal deadlines; food distribution has immediate requirements; clinical treatment has individual time-sensitive requirements. A funding decision should be evaluated against all relevant deadlines, not simply the fiscal year-end.
 
 ### Appendix K — Warehouse inventories and procurement records
 
-[Insert body text — Appendix K — Warehouse inventories and procurement records.]
+**K.1 — Inspection register and scope**
+
+The three official OIG inspection summaries were reopened on 9 December 2026. All were published on 16 June 2026, but describe inspections in June 2025. The publication date is not the date the food was observed. OIG reports USAID's estimate that prepositioning reduced delivery times by an average of three months. This is an institutional estimate, not an independently reproduced causal evaluation.
+
+| Site | Inspection date | Report | Inventory value | Allocation status |
+|---|---|---|---:|---|
+| Djibouti | 30 June 2025 | E-000-26-004-M | ~$21m | >$17m unallocated |
+| Houston | 13 June 2025 | E-000-26-002-M | >$18.8m | >$3.4m allocated; $15.4m unallocated |
+| Durban | 20 June 2025 | E-000-26-003-M | >$4m | Sorghum, ~92% of value, unallocated |
+
+Sources: [Djibouti](https://oig.usaid.gov/node/8161), [Houston](https://oig.usaid.gov/node/8163), [Durban](https://oig.usaid.gov/node/8162). These are inventory valuations, not incremental losses. The rounded headline values sum to approximately $43.8m; because two are lower-bound descriptions and the third approximate, this is not a precise total. The sites were inspected on different dates and are not a single simultaneous inventory snapshot.
+
+**K.2 — Condition, risk and subsequent action**
+
+| Site | Finding | Accounting treatment |
+|---|---|---|
+| Djibouti | ~$10m exposed to quality-date risk before destination arrival | At-risk stock, not realised loss |
+| Djibouti | $2.9m spoiled due to vendor packaging defects | Documented physical loss; net recovery and causal allocation outstanding |
+| Djibouti | >$460,000 storage costs through November 2025 since January 2024 arrival | Actual associated cost across periods; incremental policy-related share unknown |
+| Djibouti | ~$1.5m infested stock associated with temperature-control enforcement deficiencies | Affected inventory value, not necessarily destroyed stock |
+| Houston | Pest activity, storage and inventory discrepancies | Control deficiencies and risk; no quantified spoilage established by summary |
+| Houston | Remaining inventory allocated by mid-September 2025 | Corrective allocation, not recipient receipt |
+| Durban | Limited storage and packaging deviations | Risk; general compliance otherwise reported |
+| Durban | Contractor reported distribution by September 2025 | Reported distribution, not independent recipient confirmation |
+
+The Djibouti categories may overlap. Do not sum $17m, $10m, $2.9m and $1.5m as losses. The $460,000 is a different cost category and requires period and recovery reconciliation. The packaging problem originated before DOGE; any additional deterioration or delayed disposal attributable to later instructions must be separately demonstrated. OIG suggested eight actions for Djibouti and corrective measures for Houston and Durban. Completion evidence is outstanding.
+
+**K.3 — Contract chronology**
+
+The earlier III.C extraction of the [Djibouti inspection PDF](https://oig.usaid.gov/sites/default/files/2026-06/OIG%20Inspection%20of%20USAID%20Emergency%20Food%20Assistance%20Warehouse%20in%20Djibouti%20City.pdf#page=7) records stop-work on 30 January 2025, resumption on 7 February, cancellation on 26 February and reversal on 4 March. These are carried-forward dates, not freshly checked contract notices. Record actual effective times and work permitted under each notice. The nominal elapsed intervals are eight and six calendar days respectively; they do not establish fourteen full days of operational interruption. Obtain contractor logs, authorised instructions, inspection schedules and invoices before calculating incremental loss.
+
+**K.4 — Lot-level reconciliation specification**
+
+Each row should identify warehouse, lot, commodity, unit, opening quantity, receipts, dispatches, verified write-offs, adjustments, closing physical count, acquisition cost, quality date, inspection date, condition, allocation, destination, transport document, receipt confirmation and disposal or recovery authority. Preserve original records and signed corrections. A discrepancy is not automatically theft or spoilage. A quality date is not automatically a safety determination.
+
+The physical balance is $I_{close}=I_{open}+R-D-W+A$. In an illustrative lot of 1,000 tonnes, receipts of 200, dispatches of 600, write-offs of 50 and a signed adjustment of -10 imply 540 tonnes closing. If physical count is 535, investigate the five-tonne difference; do not silently force the ledger to balance. At $1,000 per tonne, the 50-tonne write-off has a $50,000 acquisition value, not necessarily a $50,000 net fiscal loss after insurance, supplier credits or recoveries. These are hypothetical figures.
+
+**K.5 — Procurement and fiscal records**
+
+Obtain the solicitation, contract, amendments, delegated authority, acceptance criteria, delivery and inspection records, invoices, payment dates, stop-work and termination notices, settlement, recovery and replacement award. [FAR Part 49](https://www.acquisition.gov/far/part-49) remains a legal retrieval target. Distinguish termination for convenience from default and distinguish procurement contracts from assistance awards. A contract ceiling is not an obligation to purchase the maximum amount. A deobligation is not necessarily a cash saving.
+
+For equivalent remaining service requirements, use $S_{net}=C_{baseline}-C_{revised}-T-R+V$ with non-overlapping termination, restoration and recovery categories. The III.C example of $10m credible remaining expenditure, $6m replacement, $2m settlement and $1m transition yields $1m net saving, assuming no recovery. If the $10m is an unused ceiling rather than credible planned spending, the result is unsupported. Report quality, timing and coverage separately. Appendix M will reconcile aggregate fiscal claims.
+
+**K.6 — Closure requirements**
+
+A warehouse record closes only when the physical balance, financial account, condition assessment, disposition and corrective action can be reconciled. Recipient delivery and clinical outcomes belong to linked but distinct records. Obtain complete inspection annexes, original contracts, lot histories, fumigation and disposal records, invoices, supplier recovery records and State corrective-action evidence. The public summaries establish different conditions across the three sites; they do not establish an aggregate DOGE-attributable loss. It would be a rather peculiar efficiency audit that counted food awaiting shipment as wasted, then counted the same food again when it was allocated. The purpose of this ledger is to prevent precisely that.  
+
 
 ### Appendix L — Epidemiological studies and mortality models
 
