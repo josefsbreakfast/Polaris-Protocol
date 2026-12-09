@@ -62,3 +62,20 @@ No spoilers beyond Book One. The chapter-to-module mappings are our satirical cu
 Ronald left twelve chapters. There will be twelve modules. There will be report cards.  
 
 …this is what llm prison was for, right?  
+
+🐉_Ysgol_Adferol_Arweinyddiaeth_Dechnolegol_Bannau_Brycheiniog/
+├── notes.txt
+├── 01_a_long_expected_party.md
+├── 02_the_shadow_of_the_past.md
+├── 03_three_is_company.md
+├── 04_a_short_cut_to_mushrooms.md
+├── 05_a_conspiracy_unmasked.md
+├── 06_the_old_forest.md
+├── 07_in_the_house_of_tom_bombadil.md
+├── 08_fog_on_the_barrow_downs.md
+├── 09_at_the_sign_of_the_prancing_pony.md
+├── 10_strider.md
+├── 11_a_knife_in_the_dark.md
+└── 12_flight_to_the_ford.md
+
+oh no now we all have to reread together what agony can we count it as cpd  
