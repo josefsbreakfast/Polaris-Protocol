@@ -4107,19 +4107,106 @@ The next question is how responsibility should be assigned to people and institu
 
 **V.C.1 — Private wealth and philanthropy**
 
-[Insert body text — Private wealth and philanthropy.]
+There is a perfectly reasonable conversation to be had about what wealthy people choose to do with their wealth. There is also a perfectly reasonable conversation to be had about whether people have enough to eat. We need not make the second conversation conditional upon the satisfactory conclusion of the first.
+
+Hamilton's intervention concerned children experiencing starvation in a world capable of producing extraordinary private fortunes. Musk's response included a challenge to Hamilton's own contribution. As established in I.A and III.G, the exact audiovisual record and original social media response remain to be authenticated. We can nevertheless examine the distinction between the propositions without pretending that either man's philanthropic accounts have been comprehensively audited.
+
+Mission 44's founding announcement records a £20 million pledge towards opportunities for young people, principally in education and employment. It is neither a verified schedule of payments nor an account of emergency nutrition provision. An assessment of Musk's philanthropy would likewise require examination of the relevant foundations, transfers, restrictions, grants and recipient outcomes. The absence of that completed examination is not evidence of an absence of giving.
+
+Philanthropy can finance useful work that public institutions are slow to undertake. It can support experimentation, research, emergency relief and organisations whose work does not fit neatly within an existing administrative category. It can also be concentrated in particular places or causes, depend upon the preferences of a donor, and cease when those preferences or financial circumstances change. These are structural characteristics to investigate, not allegations about either individual's motives.
+
+The relevant accounting distinctions are between a commitment, a transfer to an intermediary, expenditure on a service and the receipt of that service. Each can be valuable; they are not the same transaction. Nor should the value of a charitable intervention be inferred solely from the wealth of the person financing it. A relatively modest donation to a functioning local organisation may address a specific bottleneck that a much larger unrestricted commitment has not yet reached.
+
+Consider an illustrative foundation that announces $100 million over five years. It transfers $20 million in the first year, of which $15 million is disbursed to implementing organisations and $12 million is spent on current service delivery. The remaining amounts may be legitimately committed to future expenditure, held as reserves or awaiting contractual milestones. None is necessarily missing. But reporting $100 million as first-year services delivered would be incorrect. Even the $12 million is an expenditure measure rather than proof of nutritional outcomes.
+
+The same accounting discipline should apply to a government appropriation, a corporate donation and a charitable appeal. We should ask what was promised, what was made available, what was spent, what was received and what changed as a consequence. We should also distinguish administrative expenditure that enables delivery from expenditure that does not contribute to the intended objective. A foundation cannot distribute food merely by dispensing with the people who organise its distribution.
+
+The financing proposal in IV.H addresses a separate question: whether a durable public commitment to nutritional security can be financed through a lawful, recurring mechanism. The illustrative wealth levy is not an assertion that a particular entrepreneur possesses the entire taxable amount in cash, nor is it a penalty for having been successful. Its feasibility depends on valuation, collection, constitutional authority, economic responses and alternative sources of revenue. Philanthropic contributions may complement such provision, but uncertain voluntary receipts should not be counted as guaranteed public funding.
+
+There is no requirement in this argument that Hamilton, Musk or anybody else should personally purchase dinner for every hungry child before being entitled to discuss the existence of hunger. The factual proposition is capable of independent investigation. A person's consistency between words and actions may be relevant to a discussion of their conduct; it cannot determine the prevalence of malnutrition.
 
 **V.C.2 — Public authority and collective responsibility**
 
-[Insert body text — Public authority and collective responsibility.]
+The distinction becomes more consequential when an individual participates in the exercise of public authority. A private person may choose to discontinue a lawful charitable commitment, subject to any obligations already undertaken. Public administration operates within a different framework of appropriations, statutory purposes, delegated powers, contracts and procedural duties. A decision affecting an existing public service cannot be assessed solely by reference to the preferences of the person proposing it.
+
+Act III examined the distinction between Musk's reported advisory status and the practical influence of DOGE, alongside presidential directions, departmental authority and congressional decisions. The appointment and litigation record is not yet fully reconciled. We must not resolve that uncertainty by treating the most visible participant as the legal author of every decision. Equally, the existence of a formal departmental signatory does not establish that the signatory originated the proposal or acted without external influence.
+
+Collective responsibility is not a mechanism for distributing an equal fraction of blame to everyone present. It is a description of a system in which several actors may possess different powers, information and opportunities to prevent or correct a failure. Their respective roles need to be established at the level of the decision.
+
+| Function | Evidence required | Question for accountability |
+|---|---|---|
+| Proposal | Recommendations, communications and meeting records | Who proposed the change and on what evidence? |
+| Authorisation | Statute, delegation, order or contractual instrument | Who could lawfully approve it? |
+| Implementation | Instructions, notices, payment and operational records | What actually changed, when and through whose action? |
+| Risk management | Warnings, assessments, exemptions and contingency plans | What risks were known or reasonably discoverable? |
+| Correction | Reinstatement, replacement provision and follow-up records | Who could restore the function and what was restored? |
+| Oversight | Audit findings, legislative records and responses | What remains unresolved and who must account for it? |
+
+These questions are applicable to any administration undertaking a comparable reform. They do not require a presumption that reform itself is improper. Existing institutions can be wasteful, poorly designed or ineffective. The relevant test is whether the proposed change improves the delivery of the lawful objective relative to the resources required, with the consequences of transition included.
+
+The warehouse and procurement investigations in III.C and III.E illustrate the importance of this distinction. A pre-existing packaging defect cannot simply be attributed to a later restructuring. Conversely, a pre-existing defect does not remove the need to investigate subsequent storage, allocation or distribution decisions. The GAO investigations carried forward in those sections provide evidence about particular administrative and reporting failures, not a complete allocation of individual legal responsibility.
+
+An institution may have an immediate duty to restore a service even while the identity or liability of the person responsible for its interruption remains disputed. The patient requiring therapeutic nutrition should not have to await the conclusion of a congressional inquiry. The inquiry should nevertheless preserve the evidence required to establish what occurred. Remediation and accountability are parallel activities, not alternatives.
+
+Congress, the executive, implementing organisations and other donors possess distinct responsibilities. The international funding changes examined in III.B cannot all be attributed to a single American decision. Nor can the responsibility for a particular American administrative decision be dissolved into a general observation that other countries also reduced their contributions. The unit of investigation must remain the decision, the affected function and the evidence connecting them.
 
 **V.C.3 — Achievements, learning and correction**
 
-[Insert body text — Achievements, learning and correction.]
+One of the more peculiar features of public discussion is the apparent requirement to decide whether a person is admirable or objectionable before deciding whether a particular statement is correct. This is not a particularly useful method of evaluating engineering, medicine or economics.
+
+Musk's association with technological enterprise and the achievements discussed in Act I can be recognised without treating his conclusions about nutritional epidemiology as established findings. The contributions of engineers, workers, researchers, suppliers, public institutions and earlier generations of inventors should also remain visible. Recognition of collective effort does not require denying individual contribution. Nor does recognition of individual contribution require erasing collective effort.
+
+The same principle applies to Hamilton. Sporting achievement does not establish the precise prevalence of global hunger. His intervention raises a distributional question which can be investigated on its merits. Neither sporting nor entrepreneurial success is a substitute for the evidence assembled in the relevant discipline.
+
+There is a useful opportunity here to apply the habits of engineering to public policy: specify the objective, identify the failure mode, measure performance, test the alternative and correct the design. The difficulty is that the people affected by a public service failure cannot always wait for the next iteration. A missed treatment window or a prolonged interruption in subsistence may have consequences that cannot be reversed by subsequently restoring the original service capacity.
+
+Consider a hypothetical programme delivering 100 appropriate service units per week. A reform reduces weekly delivery to 60 units for four weeks, after which an improved system delivers 110 units per week. The initial shortfall is 160 units. Sixteen weeks of additional output at ten units per week would equal that shortfall arithmetically. It would not establish that the original recipients had been reached, that their missed services remained clinically useful or that any resulting injury had been reversed.
+
+$$G=\sum_t\max(0,Q_{baseline,t}-Q_{actual,t})$$
+
+This is the service-gap measure developed in III.B and III.F. It records the cumulative deficit against a specified baseline; later output above baseline does not subtract from the historical gap. A separate recovery measure should track whether the affected people received appropriate replacement provision and whether the consequences were mitigated. Neither measure establishes a death toll.
+
+A serious correction process would therefore preserve the original performance record, disclose the error and its uncertainty, restore necessary functions, investigate affected recipients, test the revised arrangement and publish the resulting evidence. It would also protect staff and recipients who identify failures from being treated as obstacles to the success of the reform. The capacity to report an error is part of the capacity to correct it.
+
+This is not an argument against ambitious reform. It is an argument for making the consequences of reform visible, including the consequences that do not fit comfortably within its original announcement. There is considerable value in being able to say that an initial approach did not work as intended and that a better approach has subsequently been developed.
+
+The achievement worth recognising is not the preservation of the original assertion. It is the improvement of the outcome.
 
 **V.C.4 — Consequences versus intent**
 
-[Insert body text — Consequences versus intent.]
+The historical investigation in V.B established why the distinction between deliberate deprivation, foreseeable neglect and administrative failure matters. It must be maintained when examining contemporary decisions. The fact that an intervention had harmful consequences does not, by itself, establish that the person proposing it intended those consequences. The fact that the person intended to improve efficiency does not, by itself, establish that the intervention improved efficiency.
+
+The investigation should separate at least four propositions: that a consequence occurred; that a decision contributed to it; that the risk was foreseeable at the relevant time; and that the consequence was intended. Each requires its own evidence. Legal liability, where relevant, additionally requires the applicable legal elements and standard of proof. The manuscript does not make a finding of criminal intent.
+
+The humanitarian evidence in Act III includes documented service interruptions, warnings of risks, reported restoration of some provision and modelled future mortality. These are not interchangeable. A warning issued before a decision can be relevant to knowledge; a warning issued afterwards can be relevant to subsequent correction. A projection can identify a serious risk without establishing an observed death. A documented death requires further evidence before it can be attributed to a particular administrative action.
+
+A counterfactual assessment should consider what would probably have occurred without the decision, including existing disease burden, conflict, other donor changes, operational defects and feasible replacement provision. It should also compare abrupt interruption with a managed transition where that alternative was available. The fact that a programme might eventually have been reduced does not establish that every manner or timing of reduction would have produced the same consequences.
+
+There are corresponding limits to the use of uncertainty. An unresolved attribution question is not a reason to ignore an independently documented interruption. A lack of patient-level mortality data is not proof that no harm occurred. Nor does the seriousness of the risk permit us to substitute a modelled estimate for verified individual outcomes. The evidence should determine the strength of the claim, rather than the desired strength of the conclusion determining what counts as evidence.
+
+The appropriate response to an adverse finding may include service restoration, revised procedures, disclosure, independent oversight or, where supported by the applicable law and evidence, a determination of individual liability. These are different remedies and should not be conflated. Correction need not await proof of malice.
+
+The same standards should apply to an administration whose political objectives we support and one whose objectives we oppose. A hungry person's nutritional requirements do not vary with the political affiliation of the official responsible for administering the relevant programme.
+
+We can acknowledge achievement without conferring immunity from scrutiny. We can investigate harm without inventing an intention to cause it. We can welcome a correction without pretending that the original consequences never occurred.
+
+The purpose of the investigation is not to produce a caricature of a man. It is to establish what happened, what can be learned, and what might be done differently so that fewer people experience avoidable deprivation.
+
+**Evidence and reconciliation register — Part V.C**
+
+| Record | Existing evidence | Status and limitation |
+|---|---|---|
+| VC01 | I.A; [Mission 44 founding announcement](https://mission44.org/mission-44-official-press-release/) | Carried forward; pledge, not audited disbursement; comparative philanthropic accounts outstanding |
+| VC02 | I.A and Appendix A; FIA transcript and Tim Pool interview | Original audiovisual and social media authentication outstanding |
+| VC03 | III.A; executive orders, Fisher declaration and litigation register | Carried forward; decision-level authority and original appointment evidence require reconciliation |
+| VC04 | III.C–III.F; [GAO foreign assistance investigation](https://www.gao.gov/products/gao-26-108607) and [DOGE receipts investigation](https://files.gao.gov/reports/GAO-26-108615/index.html) | Existing oversight evidence; underlying transactions and individual attribution not fully reconciled |
+| VC05 | III.B–III.D; humanitarian programme and mortality evidence | Distinguish documented interruptions, warnings, observed outcomes and projections; patient-level attribution outstanding |
+| VC06 | IV.H; wealth levy and alternative financing | Illustrative financing model; statutory feasibility and independent revenue scoring outstanding |
+| VC07 | III.F and V.B; service gaps and differentiated responsibility | Analytical framework; foundation and service recovery examples in this section are hypothetical |
+
+This section synthesises the preceding acts. No external source has been freshly retrieved for this insertion. The decision-level accountability framework is not a legal finding and the examples are not empirical estimates. Appendices A, I–N, S, T, U, V and W retain the relevant verification obligations.
+
+We can now return to the question with which the final act began: not whether prosperity is possible, but what we intend to accomplish with it.  
 
 ### Part V.D — A different measure of progress
 
