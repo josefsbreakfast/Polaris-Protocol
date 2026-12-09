@@ -1,5 +1,5 @@
 # 🌽 Starvation in the USA
-**First created:** 2026-12-07 | **Last updated:** 2026-12-08  
+**First created:** 2026-12-07 | **Last updated:** 2026-12-09  
 *An investigation into nutritional deprivation amid material abundance, institutional accountability, cultural inheritance and the possibilities of universal nutritional security.*  
 
 *Or: “Perhaps Sir would like a medical degree and a calculator?”*  
@@ -4880,7 +4880,11 @@ Record survey year, publication date, universe, age bands, disability definition
 ---
 
 ## 🌌 Constellations
-🐝 🩺 ⚖️ 🌱 📊 — Nutritional security, clinical evidence, institutional accountability, community autonomy and economic distribution.
+🐝 🩺 ⚖️ 🌱 📊 — Nutritional security, clinical evidence, institutional accountability, community autonomy and economic distribution.  
+
+*Further media:*  
+
+- [📰: The Guardian: “Lewis Hamilton welcomes scrutiny after Elon Musk calls him ‘hypocrite’ over Gaza remarks”](https://www.theguardian.com/sport/2026/dec/08/the-seven-time-formula-one-world-champion-said-he-accepted-scrutiny-of-his-own-wealth-and-urged-people-to-keep-the-focus-on-children-going-hungry-in-gaza) – *…let’s not lose sight of the children this conversation was about in the first place.”*  
 
 ---
 
@@ -4907,4 +4911,4 @@ starvation, food insecurity, malnutrition, public accountability, political econ
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-08_
+_Last updated: 2026-12-09_
