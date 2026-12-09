@@ -1,3 +1,28 @@
+<!-- hello future Chloe some bits to tidy: 
+
+- [ ] V01 — Original interview and statement authentication
+- [ ] V02 — USDA statistical reconciliation
+- [ ] V03 — Census poverty and SPM revision
+- [ ] V04 — CDC mortality and ICD coding
+- [ ] V05 — Clinical and micronutrient references
+- [ ] V06 — Joint demographic estimates
+- [ ] V07 — Historical archival evidence
+- [ ] V08 — DOGE authority and litigation
+- [ ] V09 — Humanitarian award and delivery records
+- [ ] V10 — Warehouse and procurement reconciliation
+- [ ] V11 — Mortality model reproduction
+- [ ] V12 — Actual net fiscal savings
+- [ ] V13 — Institutional restoration costs
+- [ ] V14 — Domestic nutrition programme costing
+- [ ] V15 — Healthcare economics and longitudinal research
+- [ ] V16 — Community and cooperative evidence
+- [ ] V17 — Clinical technology and rights safeguards
+- [ ] V18 — Taxation feasibility and independent scoring
+- [ ] V19 — Complete mathematical reconciliation
+- [ ] V20 — Oversight and publication integrity
+
+-->
+
 # 🌽 Starvation in the USA
 **First created:** 2026-12-07 | **Last updated:** 2026-12-09  
 *An investigation into nutritional deprivation amid material abundance, institutional accountability, cultural inheritance and the possibilities of universal nutritional security.*  
@@ -108,18 +133,7 @@ Record publication date, observation period, population, denominator, units, tab
 
 Every equation should identify variables, units, assumptions, inputs, worked examples and limitations. Comparisons require consistent accounting periods and defensible counterfactuals. Do not add overlapping costs, populations or mortality projections. Do not infer causation from temporal association alone, or intent from harmful outcomes alone.
 
-Earlier conversational research is a working evidence inventory, not automatic publication-level verification. Missing records should become explicit research or oversight questions. No invented citations, quotations, patient records or numerical certainty.
-
-## Revision history
-
-| Date | Edition or stage | Change |
-|---|---|---|
-| 2026-12-07 | Initial node | Established the starvation claim, clinical and economic questions, and initial policy direction. |
-| 2026-12-08 | Expanded initial edition | Extended historical, clinical, demographic and taxation analysis; retained outstanding verification requirements. |
-| 2026-12-08 | Five-act scaffold | Reorganised the planned cumulative manuscript into five acts, four interludes and Appendices A–X; retained earlier editions separately. |
-| 2026-12-08 | Front matter | Completed orientation, key features, provisional executive summary, reader routing, contents, evidence conventions and terminology. Acts and appendices remain insertion placeholders. |
-
-The cumulative edition is not yet a publication-ready report. Subsequent drafting should migrate earlier substantive material, record new evidence and preserve unresolved questions rather than silently deleting them.
+Earlier conversational research is a working evidence inventory, not automatic publication-level verification. Missing records should become explicit research or oversight questions. No invented citations, quotations, patient records or numerical certainty.  
 
 ## Terminology
 
@@ -5359,43 +5373,711 @@ Sources: [GAO-26-108607](https://www.gao.gov/products/gao-26-108607), freshly re
 
 ### Appendix O — Domestic nutrition expenditure and programme baselines
 
-[Insert body text — Appendix O — Domestic nutrition expenditure and programme baselines.]
+**O.1 — Baseline and accounting perimeter**
+
+The starting point is existing provision, not a hypothetical absence of government. USDA ERS EIB-304, published 23 June 2026, reports preliminary FY2025 expenditure across sixteen domestic nutrition assistance programmes. The fiscal year runs from 1 October 2024 to 30 September 2025. The USDA perimeter does not encompass every nutrition-related expenditure by HHS, states, hospitals, charities or households.
+
+| Programme group | FY2025 nominal $bn | Published share (%) |
+|---|---:|---:|
+| SNAP | 101.7 | 68.8 |
+| Child nutrition | 33.1 | 22.4 |
+| WIC | 7.7 | 5.2 |
+| Other programmes and costs | 5.3 | 3.6 |
+| Total | 147.9 | 100.0 |
+
+The headline and shares were freshly checked against EIB-304 overview and figure 1; component amounts are carried forward from IV.H. Rounded components sum to $147.8bn, not $147.9bn. Retain the published total rather than inventing a balancing item. FY2024 expenditure was $145.6bn; the report identifies a 1.5% nominal increase. The real change of −1.1% carried from IV.H requires price-index reconciliation. The nominal difference from rounded totals is $2.3bn, or 1.58%; unrounded inputs may explain the difference from the published rate.
+
+**O.2 — Programme architecture and units**
+
+| Programme | Function | Required operational denominator |
+|---|---|---|
+| SNAP | Household purchasing assistance | Eligible and participating persons and households by month |
+| WIC | Supplemental nutrition and associated services | Eligible participants by category and month |
+| NSLP / SBP | School meals | Meals served, eligible pupils and school days |
+| CACFP | Child and adult care food | Meals and snacks by setting |
+| Summer EBT / SFSP | Holiday continuity | Eligible children, benefit months or meals |
+| TEFAP | Emergency food distribution | Commodity receipts and actual household reach |
+| FDPIR | Food distribution on Indian reservations | Eligible households and service areas |
+| CSFP | Supplemental commodity provision | Participants and packages |
+| Older Americans Act nutrition | Congregate and home-delivered meals | Unique recipients, meal days and unmet referrals |
+
+These categories cannot be added as unique beneficiaries. A child may participate in several programmes and a household may contain multiple eligible people. The USDA grouping includes associated administrative costs and certain territorial assistance; Older Americans Act services require separate ACL accounting, with transfers reconciled. Earlier IV.H extracts report 42.1m monthly SNAP participants, 6.9m monthly WIC participants and 9.3bn meals across four child nutrition programmes. These are carried forward, not newly authenticated table cells. Do not divide all child nutrition expenditure by those meals without reconciling summer benefits and administrative costs.
+
+**O.3 — Unmet need and incremental cost**
+
+Feeding America's Map the Meal Gap estimate for 2024, carried from IV.A, is $33,644,026,788. At the reported $3.70 average meal cost this is approximately 9.093bn meal-cost equivalents, not a count of meals missed. The model estimates a monetary shortfall and is not a federal appropriation estimate. The $33.7bn rounded planning anchor differs by $55,973,212. Preserve both vintages with labels.
+
+| Proposed national envelope (IV.A/H) | Incremental $bn | Share of existing USDA baseline |
+|---|---:|---:|
+| Lower | 45.05 | 30.46% |
+| Central | 53.20 | 35.97% |
+| Upper | 65.20 | 44.08% |
+
+These are illustrative additional envelopes, not independently costed programmes. Adding the central envelope to the baseline gives $201.1bn only under a no-displacement, same-perimeter assumption. It is not a forecast. Separate eligibility, actual participation, accessible delivery, specialist nutrition, capital, administration and contingency. Avoid adding the full meal gap to a targeted envelope that already addresses the same shortfall.
+
+**O.4 — Delivery and evaluation specification**
+
+For each programme and jurisdiction obtain fiscal-year obligations, outlays, transfers, benefit issuance, redemptions, unique recipients, service units, waiting time, unmet eligible need and appeals. Link records using lawful minimised identifiers or aggregate reconciliation. Do not make food contingent on consent to unrelated data reuse. Record price year and inflation index; distinguish monthly average participation from annual unique reach. For home delivery record successful receipt and clinical suitability, not merely dispatch. A programme can have high expenditure and still fail to reach a particular household.
+
+**O.5 — Sources and determination**
+
+- O01: [USDA ERS EIB-304](https://ers.usda.gov/publications/115036), overview and [figure 1](https://www.ers.usda.gov/media/29245/eib-304.pdf#page=10), freshly retrieved 9 December 2026.
+- O02: [Feeding America methodology](https://www.feedingamerica.org/research/map-the-meal-gap/how-we-got-the-map-data), carried from IV.A; model inputs and uncertainty outstanding.
+- O03: [ACL nutrition services](https://acl.gov/programs/health-wellness/nutrition-services), carried from IV.A; current funding and participant denominators outstanding.
+- O04: FNS programme information reports, state and Tribal records, eligibility and participation reconciliation outstanding.
+
+Existing infrastructure is substantial. Its existence does not establish universal access. The additional programme must be costed against the actual gaps rather than assuming either complete duplication or complete absence of provision.
 
 ### Appendix P — Healthcare economics and longitudinal studies
 
-[Insert body text — Appendix P — Healthcare economics and longitudinal studies.]
+**P.1 — Evidence designs and economic estimands**
+
+The studies in IV.B address different questions. Association estimates describe expenditure differences; simulations estimate conditional counterfactual outcomes; historical rollout designs estimate effects under identification assumptions; multipliers estimate economic activity under specified macroeconomic conditions. They cannot be combined into one return-on-investment coefficient.
+
+| ID | Study / design | Carried-forward result | Boundary |
+|---|---|---|---|
+| P01 | Berkowitz et al. 2019, expenditure association | $52.9bn (2016), interval $31.8–74.3bn | Not wholly avoidable expenditure |
+| P02 | Berkowitz et al., 2011–13 expenditure study | $77.5bn conditional estimate | Different period and specification; not additive |
+| P03 | Hager et al. 2022, MTM simulation | 6.31m eligible; 1.594m admissions averted; $13.6bn net saving | Modelled first-year result, not observed national outcome |
+| P04 | Hoynes et al. 2016, Food Stamp rollout | Improved later metabolic health; economic self-sufficiency for women | Historical exposure and identification assumptions |
+| P05 | Bailey et al. 2024, linked historical records | +1.2 years life expectancy; −0.5pp incarceration | Treatment-on-treated early-childhood estimates |
+| P06 | USDA ERR-265, downturn multiplier | $1bn SNAP associated in model with $1.54bn GDP | Scenario-specific output, not tax receipts |
+| P07 | World Bank nutrition investment framework 2024 | $23 benefit per $1 investment | Global valuation, not US fiscal return |
+
+No study result in this table was independently reopened successfully in this batch. The entries retain their earlier provenance and limitations. In particular, the historical rollout estimates should not be extrapolated to every contemporary programme participant or treated as a guaranteed individual outcome.
+
+**P.2 — Medically tailored meals reconciliation**
+
+The Hager simulation's rounded gross avoided expenditure of $38.7bn and intervention cost of $24.8bn imply $13.9bn by direct subtraction, whereas the published net estimate carried in IV.B is $13.6bn. The $0.3bn discrepancy remains open; do not substitute the arithmetic result for the reported estimate. Obtain unrounded simulation draws, averaging conventions, supplement and any correction. The published uncertainty interval carried forward is $0.2–28.5bn. The eligible population is not all food-insecure people. Programme design includes ten meals per week for eight months in the earlier extract; verify the exact duration and costing before applying it to procurement.
+
+**P.3 — Break-even and sensitivity**
+
+Using the $52.9bn association solely as a scaling denominator, a hypothetical $10bn intervention would require avoided costs equal to 18.90% of that amount to break even on healthcare expenditure alone. The denominator is not an identified recoverable pool. At 10%, 20% and 30% hypothetical realisation, gross offsets are $5.29bn, $10.58bn and $15.87bn; net offsets after $10bn programme cost are −$4.71bn, +$0.58bn and +$5.87bn. These scenarios do not estimate effectiveness.
+
+For a separate investment illustration, initial cost $100m, annual cost $20m, annual avoided healthcare expenditure $35m and additional non-overlapping productive output $10m, five years and 3% discounting give NPV = −100 + sum(25/(1.03)^t), t=1…5 = $14.49m. Excluding productive output yields −$31.30m. This distinction matters: a positive social appraisal can coexist with a negative payer appraisal. Neither figure establishes a real programme return.
+
+**P.4 — Consolidated accounts and replication**
+
+Maintain federal, state/local, private payer, household and social resource ledgers. A $100m federal grant spent by states is $100m consolidated expenditure, not $200m. Averted hospital payments are not necessarily immediately released staff or buildings. GDP is not revenue; lifetime earnings are not additional to the same value added. Avoid counting a health outcome twice through both willingness-to-pay and overlapping productivity valuation. Report distributional effects and health outcomes even where monetisation is inappropriate.
+
+Replication requires original cohorts, exposure timing, comparison groups, outcome definitions, model code, price year, payer perspective, discount rates, uncertainty and sensitivity to confounding. For historical rollout designs inspect pre-trends, migration, exposure misclassification and heterogeneity. For contemporary evaluation use feasible comparison provision, not deliberate withholding of essential food. Measure access and adverse effects alongside utilisation.
+
+**P.5 — Source register**
+
+- P01: [CDC Preventing Chronic Disease](https://www.cdc.gov/pcd/issues/2019/18_0549.htm).
+- P02: [Earlier expenditure study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5980147/).
+- P03: [Hager et al.](https://doi.org/10.1001/jamanetworkopen.2022.36898).
+- P04: [Hoynes et al.](https://doi.org/10.1257/aer.20130375).
+- P05: [Bailey et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC11395512/).
+- P06: [USDA ERR-265](https://www.ers.usda.gov/publications/93528).
+- P07: [World Bank investment framework](https://www.worldbank.org/en/topic/nutrition/publication/investment-framework-nutrition).
+
+All seven references are carried from IV.B; independent full-text extraction remains outstanding. The evidence supports investment appraisal, not financing current food provision with speculative future savings.
 
 ### Appendix Q — Cooperative and community infrastructure evidence
 
-[Insert body text — Appendix Q — Cooperative and community infrastructure evidence.]
+**Q.1 — Cooperative economic capacity**
+
+USDA Rural Development's FY2024 cooperative survey, released January 2026, provides an empirical baseline for the institutional forms discussed in IV.C. Selected report pages were freshly retrieved.
+
+| Measure | FY2024 |
+|---|---:|
+| Cooperatives | 1,620 |
+| Gross business volume | $275.8bn |
+| Net business volume | $248.0bn |
+| Assets | $125.6bn |
+| Member equity | $60bn |
+| Pretax net income | $11bn |
+| Memberships | 1,735,929 |
+| Employees | 189,764 |
+| Locations | 9,260 |
+| Fixed assets | $38.2bn |
+
+Gross volume includes transactions between cooperatives; net volume removes these. The reported inter-cooperative sales of $27.7bn differ by $0.1bn from the subtraction of rounded totals. Do not treat gross volume as GDP or net income. Memberships are not necessarily distinct people. Fixed assets are part of total assets, not additional to them. The report's table 3 lists 1,647 cooperatives in 2023 and 1,620 in 2024 but prints a difference of −24 and −1.5%; direct subtraction gives −27 and −1.64%. Its footnote also uses the earlier total. Record this source discrepancy without silently correcting the source. Figure 8 gives 2,047 in 2015, implying a 20.86% decline by 2024. Counts alone do not measure concentration, access or service quality.
+
+**Q.2 — Local production and shared infrastructure**
+
+| Illustration from IV.C–E | Inputs | Reproduced output |
+|---|---|---|
+| Accessible garden | 600 cultivated m² × 3 kg/m² × 80% usable | 1,440 kg |
+| Central orchard | 1,000 trees × 90% survival × 25 kg × 70% harvest | 15,750 kg |
+| Food rescue | 100 t × 80% safe × 90% collected × 85% distributed | 61.2 t |
+| Shared equipment | 100 × $20k versus 20 × $20k | $1.6m gross capital difference |
+| Shared kitchen | $30k fixed + $2 per meal, 30,000 meals | $3 per meal |
+| Permit reform | 10,000 × $3 + $5k − $12k − $2k | $21k narrow illustrative value |
+
+All are hypothetical. Equipment sharing requires scheduling, maintenance, transport, insurance and replacement. Food rescue requires safe handling, recipient choice and predictable access; donated stock is not automatically suitable. The garden output is not a complete diet. Land tenure and accessibility determine whether nominal capacity can be used. Compare incremental output with the existing counterfactual rather than assuming all production is additional.
+
+**Q.3 — Cultural and civic infrastructure**
+
+IV.D documents religious and secular traditions of food sharing, including langar, tzedakah, zakat and communal meals. Their moral and cultural purposes are not exhausted by an economic appraisal. Record actual meal provision, funding restrictions, volunteer time, accessibility and continuity without requiring worship or ideological affiliation. The illustrative langar calculation gives 13,000 annual meals, $36,000 cash resource expenditure and $41,600 imputed labour; $2.77 cash per meal versus $5.97 including imputed labour. These are invented inputs, not a measured gurdwara budget.
+
+The mining-community evidence carried from IV.D includes Warwick MSS.489/14/43 and Swansea archival finding aids. Specific Sikh gurdwara provision to striking miners remains unverified. IV.E's Food Not Bombs appellate opinions concern particular expressive-conduct and permitting disputes; they do not establish blanket exemption from food safety rules. Current municipal requirements and final district disposition remain outstanding. Assess proportionate regulation against documented safety risks, not political affiliation.
+
+**Q.4 — Measurement and source register**
+
+Record land area, tenure, seasonal output, usable yield, recipients, repeat participation, paid and voluntary labour, capital replacement, spoilage, access costs and safety incidents. Distinguish household consumption, sales, donations and transfers between organisations. Publish non-market benefits separately from cash returns. Protect volunteers' ability to decline and maintain public provision for people who cannot participate.
+
+- Q01: [USDA cooperative survey](https://www.rd.usda.gov/media/file/download/usda-rd-rbcs-agco-opstats-summary-01152026.pdf), pp. 1, 4, 9–10 freshly retrieved; table discrepancy recorded.
+- Q02: [USDA Food Access Research Atlas](https://www.ers.usda.gov/data-products/food-access-research-atlas), carried; geographic vintages and access measures require reconciliation.
+- Q03: [Warwick mining-community archive](https://wdc.contentdm.oclc.org/digital/collection/cnd/id/170/), carried.
+- Q04: [Eleventh Circuit 2018](https://media.ca11.uscourts.gov/opinions/pub/files/201616808.pdf) and [2021](https://media.ca11.uscourts.gov/opinions/pub/files/201913604.pdf), carried.
+- Q05: EPA food waste, FDA model Food Code and local adoption, donation protections, orchard and garden case studies: outstanding.
+
+Community capacity complements rather than excuses public obligations. Edna need not become a gardener to qualify for dinner.
 
 ### Appendix R — Preventative healthcare and technology evidence
 
-[Insert body text — Appendix R — Preventative healthcare and technology evidence.]
+**R.1 — Preventative care evidence**
+
+The relationship between community infrastructure and healthcare is mediated by access, trust, consent, recognition, referral and treatment. A neighbour noticing deterioration is not a clinical diagnosis. The following results are carried from IV.F and IV.G, not freshly authenticated clinical estimates.
+
+| Study | Result carried forward | Limitation |
+|---|---|---|
+| Panțiru et al. 2024 gardening umbrella review | Effect 0.55 (0.23–0.87) | Heterogeneous reviews and outcomes |
+| Gardening review 2025 | Mental health −0.31 (−0.97 to 0.34) | Interval includes zero; different outcomes |
+| Holt-Lunstad et al. 2015 | Mortality OR loneliness 1.26, isolation 1.29, living alone 1.32 | Observational; not intervention effects |
+| Elovainio et al. 2017 | Isolation adjusted HR 1.26; loneliness 0.99 | Adjustment sensitivity |
+| Kangovi et al. 2020 | $2.47 gross payer return per $1 | Trial-based economic model |
+| Social prescribing review 2026 | 18 economic studies, five RCTs | Limited robust economic evidence |
+| AARP 2026 | 49.5bn care hours, $1.01tn imputed value | Replacement valuation, not GDP or savings |
+
+Kangovi's earlier extracted gross avoided expenditure $1,401,308 less programme expenditure $567,951 gives $833,357 net; gross ratio 2.467, net ratio 1.467. Do not describe the gross ratio as net profit. AARP's 49.5bn hours × $20.41 gives $1.010295tn; revised methods limit comparisons with previous editions. Unpaid care has value, but that valuation is not a reason to require unpaid work. Evaluate caregiver burden, consent and ability to decline alongside recipient outcomes.
+
+**R.2 — Agricultural technology**
+
+GAO-24-105962 was freshly retrieved. Its assessment identifies potential input efficiency and environmental benefits, but also capital barriers, data ownership and interoperability problems. GAO cites 2023 USDA reporting that 27% of farms or ranches used precision practices for crop or livestock management. This is an adoption statistic, not a productivity effect. Its detailed report discusses 2016–19 corn-farm yield-map adoption of 7% for the smallest farms (under 200 acres) and 50% for larger farms (over 1,725 acres). These are crop-specific historical categories, not interchangeable with the 2023 farm-size classifications in IV.G.
+
+Evaluate shared acquisition, repair, offline operation, training and data portability. The delivery model Q=P×s×d shows why production alone is insufficient: 100,000 units × 0.90 × 0.80 = 72,000 received; improving both factors to 0.95 gives 90,250, a 25.35% increase without increasing production. Hypothetical, not a measured technology return.
+
+**R.3 — Clinical technology and automation bias**
+
+| Evidence carried from IV.G | Result | Interpretation |
+|---|---|---|
+| Goh et al. 2024 | 50 physicians; adjusted reasoning difference 2pp, CI −4 to 8 | Vignette trial; no significant improvement established |
+| Goddard et al. 2012 | Review of 74 studies | Automation bias mechanism; heterogeneous evidence |
+| 2026 diagnostic automation-bias experiment | 44 physicians, 264 cases; adjusted −14pp with erroneous advice | Experimental exposure, not routine error incidence |
+| 2026 clinical reasoning studies | Strong performance on selected tasks | Prospective deployment and outcome validation required |
+
+The relevant comparison is existing versus augmented versus substituted provision, with independent review and a functioning non-digital route. The illustrative cost ledger in IV.G gives $240k existing, $235k augmented and $255k substituted when oversight, harm and displaced costs are included. These are hypothetical totals, not procurement forecasts. Rights and safety remain independent constraints.
+
+**R.4 — Accessibility, error correction and continuity**
+
+For 10,000 hypothetical screening cases at 2% prevalence, 90% sensitivity and 95% specificity, true positives = 180, false negatives = 20, false positives = 490, true negatives = 9,310. Positive predictive value is 26.87% despite 94.9% accuracy. This is an arithmetic illustration, not performance evidence for any product. A positive screen requires appropriate assessment, and a negative screen must not bar access to food.
+
+In the IV.G access example, 1,000 eligible people × 80% digital access × 90% completion = 720 completions. An alternative route reaching 75% of the remaining 280 adds 210, yielding 930. Measure actual receipt rather than form submission. In a separate error model, 200 errors among 10,000 records × 75% detection × 80% correction = 120 corrected; 80 remain. Record time to remedy and actual restoration of service, not only database correction.
+
+**R.5 — Evaluation and governance**
+
+Pre-specify clinical and service outcomes, subgroup access, error rates, staff workload, displaced household time, adverse events and costs. Compare against an adequately staffed baseline. Preserve consent, data minimisation, purpose limitation, independent appeals and non-digital access. HIPAA does not apply universally to every consumer application; specific HHS and FTC applicability requires legal review. Avoid compulsory monitoring of informal care. Maintain service during outages and provide a human route to correct erroneous decisions.
+
+**R.6 — Sources and determination**
+
+- R01: [GAO precision agriculture](https://www.gao.gov/products/gao-24-105962), freshly retrieved, including detailed report p. 38.
+- R02: [Gardening umbrella review](https://doi.org/10.1186/s13643-024-02457-9); [2025 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC11929992/), carried.
+- R03: [Holt-Lunstad](https://pubmed.ncbi.nlm.nih.gov/25910392/); [Elovainio](https://pubmed.ncbi.nlm.nih.gov/28626828/), carried.
+- R04: [Kangovi](https://pmc.ncbi.nlm.nih.gov/articles/PMC8564553/); [social prescribing review](https://pmc.ncbi.nlm.nih.gov/articles/pmid/41684396/), carried.
+- R05: [AARP care valuation](https://www.aarp.org/pri/topics/ltss/family-caregiving/valuing-the-invaluable-2026-update/), carried.
+- R06: [Goh](https://doi.org/10.1001/jamanetworkopen.2024.40969); [Goddard](https://doi.org/10.1136/amiajnl-2011-000089); [2026 automation bias](https://doi.org/10.1056/AIoa2501001), carried; original full texts and DOI reconciliation outstanding.
+- R07: HHS HIPAA, FTC breach notification, NIST AI RMF, connectivity and accessibility data: retrieval outstanding.
+
+Technology is valuable where it increases effective provision and human freedom. Margaret is not an inefficient precursor to a notification system. Edna's entitlement to food and healthcare is independent of her willingness to be monitored.  
 
 ### Appendix S — Wealth distribution and taxation methodology
 
-[Insert body text — Appendix S — Wealth distribution and taxation methodology.]
+**S.1 — Statistical perimeter and source vintage**
+
+The financing proposal in IV.H and V.A is an annual charge on assessed net wealth above the first billion dollars per defined taxpayer. It is not a charge on gross assets, annual income, the entire fortune of someone crossing the threshold, or the market capitalisation of their companies. The purpose of this appendix is to expose the assumptions needed to move from a private wealth estimate to a public revenue forecast.
+
+The Federal Reserve Distributional Financial Accounts (DFA) methodology was freshly retrieved on 9 December 2026. It reconciles Survey of Consumer Finances household balance sheets with aggregate Financial Accounts, interpolates between survey observations and estimates quarterly distributional shares. The five wealth groups are the top 0.1%, next 0.9%, next 9%, next 40% and bottom 50%. The statistical unit is not necessarily the proposed legal taxpayer. The September 2026 release note also explains that hedge fund and private debt fund holdings remain within corporate equities and mutual funds in the DFA despite a separate classification in the aggregate accounts. Record release vintage and asset classification before comparing series.
+
+Required extraction: quarter, total household net worth, each group's net worth, assets and liabilities, share of total, and release vintage. Check that mutually exclusive groups reconcile to the total within rounding. Current numerical DFA shares remain outstanding. Do not combine the value of listed companies with household holdings of those same companies as if they were independent wealth.
+
+**S.2 — Private wealth tracker and indicative base**
+
+| Year | US billionaires | Aggregate wealth ($bn) | Status |
+|---|---:|---:|---|
+| 2025 | 924 | 6889.6 | Carried from IV.H |
+| 2026 | 1009 | 8626.8 | Carried from IV.H |
+
+The difference is $1,737.2bn, or 25.215% of the earlier aggregate. This is a changing population, not a fixed-cohort investment return. UBS market classification, family fortunes, beneficial ownership and tax residence must be reconciled before the population can serve as a tax register. The tracker was not freshly retrieved in this batch.
+
+For taxpayer i with assessed wealth W_i, threshold T and rate r, liability is L_i = r × max(0,W_i − T). Aggregate base B is the sum of positive excesses. Assuming one eligible taxpayer per tracker entry and equivalent valuation coverage, B = 8626.8 − 1009 × 1 = $7617.8bn. This is a proxy only. A $10bn fortune at 0.7% yields $63m liability; a $1.1bn fortune yields $0.7m; a $1bn fortune yields zero. A threshold must be applied to each legal unit before aggregation.
+
+**S.3 — Revenue sensitivity and financing gap**
+
+Let c be effective same-period cash realisation, A incremental administration, and E programme expenditure, all monetary quantities in $bn. Gross liability = rB; receipts before administration = rcB; net receipts = rcB − A; funding gap = E − rcB + A. The assumed 80% realisation is not an observed compliance rate. Deferred receipts must be tracked by assessment vintage rather than counted twice.
+
+| Target ($bn) | Rate at full realisation (%) | Rate at 80% (%) | Rate at 60% (%) |
+|---:|---:|---:|---:|
+| 25 | 0.328 | 0.410 | 0.547 |
+| 33.7 | 0.442 | 0.553 | 0.737 |
+| 45.05 | 0.591 | 0.739 | 0.986 |
+| 50 | 0.656 | 0.820 | 1.094 |
+| 53.2 | 0.698 | 0.873 | 1.164 |
+| 65.2 | 0.856 | 1.070 | 1.426 |
+
+At 0.7%, gross liability is $53.3246bn and 80% cash receipts are $42.65968bn. The $53.2bn central envelope therefore has a $10.54032bn gap before administration. A hypothetical $1bn annual administrative cost raises the required rate at 80% realisation to approximately 0.889%. No administration cost has been independently estimated.
+
+| Base shock | Cash at 60% ($bn) | Cash at 80% ($bn) | Cash at 100% ($bn) |
+|---|---:|---:|---:|
+| -20% | 25.5958 | 34.1277 | 42.6597 |
+| +0% | 31.9948 | 42.6597 | 53.3246 |
+| +20% | 38.3937 | 51.1916 | 63.9895 |
+
+A base shock is not a shock to gross wealth. For a fixed cohort still above threshold, a 20% fall in aggregate wealth would reduce the proxy base to $5892.44bn, not $6094.24bn; if some taxpayers fall below threshold the individual maximum operator changes the result. Without individual data the exact base cannot be reconstructed. This additional scenario is illustrative, not a revision of IV.H's base-shock example.
+
+**S.4 — Constitutional and administrative design**
+
+The original Supreme Court syllabus in Moore v United States (2024), 602 US 572, was freshly retrieved. Its holding concerns taxation of attributed corporate income in the circumstances before the Court. It leaves unresolved the broader realisation dispute and does not authorise a general annual net wealth tax. Article I apportionment and the Sixteenth Amendment require independent legal analysis. The complete majority opinion, separate opinions, subsequent decisions and proposed statutory text must be reviewed before adoption.
+
+Specify valuation date, legal unit, asset coverage, genuine debt, related-party liabilities, trust attribution, joint ownership, residence, treaty interactions, appeals and privacy. Listed securities and private businesses require different valuation evidence. Avoid double counting ownership chains. Illiquid taxpayers may require secured instalments or deferral; a $63m liability with $20m available leaves $43m to finance or defer. Deferral changes receipts and credit exposure, not necessarily liability. Distinguish lawful planning, disputes and unlawful evasion. No behavioural response is estimated here.
+
+**S.5 — Alternative financing and resilience**
+
+Compare general revenue, progressive income measures, capital gains reform, estate and gift taxation, corporate taxation and lawful reallocations on incidence, timing, legal feasibility, administration and revenue volatility. None is assumed equivalent to the levy. Obtain a legislative revenue estimate from JCT and expenditure scoring from CBO as appropriate. Do not book healthcare offsets, philanthropy or GDP multipliers as current receipts. A reserve can bridge a temporary gap but cannot finance recurring deficits indefinitely. At the 20% base shock and 80% realisation, a $20bn reserve leaves $0.927744bn after funding the central gap before administration. Protect existing provision through appropriations and a lawful backstop. A tax receipt is not itself spending authority.
+
+**S.6 — Sources and determination**
+
+- S01: [Federal Reserve DFA methodology](https://www.federalreserve.gov/releases/z1/dataviz/dfa/), freshly retrieved; numerical series outstanding.
+- S02: [DFA release notes](https://www.federalreserve.gov/releases/z1/dataviz/dfa/announcements/), freshly retrieved.
+- S03: [UBS 2026 tracker](https://www.ubs.com/content/dam/assets/wm/static/bar/billionaire-ambitions-report-en-2026.pdf#page=10), carried from IV.H.
+- S04: [Moore original opinion and syllabus](https://www.supremecourt.gov/opinions/23pdf/22-800_jg6o.pdf), selected syllabus freshly retrieved; full legal review outstanding.
+- S05: Treasury cash reconciliation, USDA EIB-304, BEA NIPA 1.1.5, OMB function 050 and JCT/CBO scoring: see IV.H and O. GDP, market capitalisation and defence denominators remain unresolved.
+
+The financing mechanism is a proposal for examination, not an enacted or scored tax. Edna's dinner cannot depend on the daily valuation of a billionaire's portfolio.
 
 ### Appendix T — Equations, worked examples and sensitivity tables
 
-[Insert body text — Appendix T — Equations, worked examples and sensitivity tables.]
+**T.1 — Model register and conventions**
+
+This register consolidates selected equations from Acts II–V and Appendices C–S. Monetary values retain their original units and time horizons. Percentages enter equations as fractions unless expressly converted. Every worked example below is hypothetical unless identified as derived from published observations. Arithmetic reproduction does not validate assumptions, causal effects or programme costing. Use unrounded inputs where available and round only display values.
+
+| ID | Model and equation | Worked result | Origin |
+|---|---|---|---|
+| T01 | Household gap G=max(0,N−[max(0,Y+B−C)+S]) | 600−(2400−2050+150)=100 dollars | II.C |
+| T02 | Effective withdrawal w=1−ΔR/ΔE | 1−30/200=85% | II.C |
+| T03 | Inclusion–exclusion A∪B=A+B−intersection | 400+300−150=550 people | F |
+| T04 | Mortality sensitivity D=Nf(1−r)(pu−pt) | 10000×.4×.5×.1=200 expected deaths | L |
+| T05 | Treatment starts=min(floor(Q/q),K) | min(10000,6000)=6000 courses | J |
+| T06 | Inventory close=opening+receipts−dispatch−writeoffs+adjustments | 1000+200−600−50−10=540 tonnes; physical 535, variance −5 | K |
+| T07 | Net fiscal effect=avoided expenditure+recoveries−incremental costs | 215×.25−30=23.75bn dollars | M |
+| T08 | Capacity K(t+1)=(1−δ)K(t)+I−L | 100×.9+15−5=100 capacity units | N |
+| T09 | Service gap=sum max(0,baseline−actual) | 600−360=240 missed units in six months | N |
+| T10 | Accessible household food cost=P+T+VH+A | 60+12+2×10=92 dollars | IV.C |
+| T11 | Orchard usable output=N×s×y×h | 1000×.9×25×.7=15750 kg | Q |
+| T12 | Rescue output=Q×s×d×u | 100×.8×.9×.85=61.2 tonnes | IV.C |
+| T13 | Shared kitchen average cost=F/Q+v | 30000/30000+2=3 dollars per meal | IV.C |
+| T14 | Screening PPV=TP/(TP+FP) | 180/670=26.87% | R |
+| T15 | Digital access plus alternative route | 1000×.8×.9+280×.75=930 completions | R |
+| T16 | Residual record errors=E(1−dc) | 200×(1−.75×.8)=80 | R |
+| T17 | Delivery output=P×s×d | 100000×.95×.95=90250 units | IV.G |
+| T18 | Annual levy liability=rB | 7617.8×.007=53.3246bn dollars | S |
+| T19 | Cash receipts=rcB−A | 53.3246×.8=42.65968bn before administration | S |
+| T20 | Required levy rate=(E+A)/(cB) | 53.2/(.8×7617.8)=0.87296% approximately | S |
+| T21 | Reserve close=opening+receipts−expenditure | 20+34.127744−53.2=.927744bn dollars | IV.I |
+| T22 | Emergency supply gap=max(0,demand−supply) | 103500−80000=23500 units/week | IV.I |
+| T23 | Effective delivery rate=usable timely receipts/accepted requests | 850/1000=85% | IV.I |
+| T24 | Net present value=−I0+sum((Bt−Ct)/(1+d)^t) | −100+25×annuity(3%,5)=14.49m dollars | IV.B |
+
+**T.2 — Discounting and perspective**
+
+For the IV.B five-year example, the initial investment is $100m, annual operating cost $20m, annual healthcare offset $35m and additional productive output $10m. At 3%, the annuity factor is 4.579707. Healthcare-only NPV is −$31.3044m; including the additional output gives +$14.4927m. The latter is a broader appraisal, not a cash saving to the health payer. Check whether output and healthcare savings overlap before adding. Transfer payments are not automatically net social resource costs; administrative costs and opportunity costs are distinct.
+
+| Discount rate | Healthcare-only NPV ($m) | Broader NPV ($m) |
+|---:|---:|---:|
+| 0% | -25.0000 | 25.0000 |
+| 3% | -31.3044 | 14.4927 |
+| 5% | -35.0578 | 8.2369 |
+| 7% | -38.4970 | 2.5049 |
+
+**T.3 — Sensitivity and boundary checks**
+
+The mortality model returns zero if no access is lost, replacement is complete or the assumed risk difference is zero. This does not establish that the actual risk difference is zero. Treatment capacity is constrained by the smaller of usable supply and functioning clinical places; course starts are not recoveries. Inventory discrepancies are not proof of theft. Screening PPV is undefined if there are no positive results. A required levy rate is undefined if the collectible base or realisation fraction is zero. Do not replace undefined ratios with zero.
+
+For 10,000 screening cases at 2% prevalence, 90% sensitivity and 95% specificity, the confusion matrix totals 10,000: TP 180, FN 20, FP 490, TN 9310. Accuracy is 94.9%, PPV 26.8657%. Changing prevalence while holding test properties fixed changes predictive value; real test properties may also vary across settings.
+
+**T.4 — Accounting and reproduction protocol**
+
+For each model preserve input values, units, time period, source, version, denominator, transformation, rounding and output. Record whether inputs are observed, estimated, carried, proposed or hypothetical. Run boundary tests and independent arithmetic. For linked models identify shared populations and cash flows before aggregation. Do not sum a child subset with all ages, an inventory risk with the same inventory's loss, or an obligation with an outlay. Do not use a household prevalence rate as a person count. Where uncertainty intervals exist, preserve their original meaning; scenario ranges are not confidence intervals. Correlated inputs require joint sensitivity rather than independent extreme-value multiplication presented as a probability.
+
+This is a selected equation register, not a complete executable reproduction of every model in the manuscript. Full equation extraction and independent code review remain for Appendix X. The purpose of mathematics here is to make assumptions inspectable, not to manufacture precision.
 
 ### Appendix U — Congressional oversight questions
 
-[Insert body text — Appendix U — Congressional oversight questions.]
+**U.1 — Proposed congressional remit**
+
+The incoming 120th Congress provides an opportunity to examine authority, fiscal consequences, humanitarian continuity and restoration. This is a proposed agenda, not an assertion that hearings are scheduled or that particular members hold future positions. Confirm chamber rules and committee jurisdiction before referral. Preserve the existing III.F evidence identifiers U-01–U-12 rather than replacing their provenance.
+
+**U.2 — Documentary request register**
+
+| ID | Question | Requested evidence | Status |
+|---|---|---|---|
+| U-01 | Who had operative authority? | EO 14158, 14169, 14222; delegations; award-level instructions and signatures | Carried; authenticate |
+| U-02 | What was the adviser's actual role? | Fisher declaration, appointment instruments, duties and decision records | Outstanding |
+| U-03 | Who received warnings and what followed? | February 2025 OIG advisory, recipients, responses, mitigation dates | Carried |
+| U-04 | What did Congress request and receive? | March 2025 SFRC signed correspondence, attachments, agency replies | Outstanding |
+| U-05 | Were protected accounts maintained? | PL 119-28 account-level rescissions, waivers, disbursements and delivery | Carried |
+| U-06 | What happened to purchased commodities? | Three warehouse inspections, lot records, quality checks, final receipt | Summaries verified earlier |
+| U-07 | What savings were realised? | GAO-26-108615, transaction baseline, outlays, recoveries and costs | Verified earlier |
+| U-08 | Can State reconcile awards and staff? | GAO-26-108607, corrected datasets and implementation evidence | Freshly retrieved |
+| U-09 | Were personnel and ethics rules followed? | GAO-26-108403 and underlying applicable records | Outstanding |
+| U-10 | What additional interest was paid? | OIG May 2026 advisory, invoices, payment dates and baseline | Verified earlier |
+| U-11 | What transition controls functioned? | State OIG audits, staffing, monitoring and closure evidence | Outstanding |
+| U-12 | What did courts actually determine? | Complete current dockets, orders, stays and final dispositions | Outstanding |
+
+**U.3 — Fresh data-integrity finding**
+
+GAO-26-108607, p. 5, reports that more than 4,000 of approximately 10,000 award records supplied from MyGrants had conflicting active and terminated status. Officials attributed the inconsistency to end dates not being updated; GAO obtained clarification through other fields but not a corrected complete dataset. This is a specific administrative finding, not evidence that every affected award was paid twice or that records were deliberately falsified. Request dated snapshots, field definitions, correction history, unique award identifiers and reconciliation to payment systems. Do not infer an exact percentage from approximate counts.
+
+GAO's three recommendations concern accurate award status, comprehensive workforce information by location, and documented standards for programme decisions. State agreed; the official summary retrieved in this pass lists all three as open. Require evidence of implementation and independent verification, not merely agreement.
+
+**U.4 — Hearing questions and acceptance criteria**
+
+| Priority | Question to put to responsible witnesses | Minimum satisfactory documentary response |
+|---|---|---|
+| Authority | Identify the official who authorised each action and distinguish advice from operative instruction. | Signed instrument, date, scope and applicable delegation |
+| Knowledge | What warnings were received before interruption and what alternatives were considered? | Dated risk assessment, distribution and response record |
+| Continuity | How were waivers translated into functioning services? | Award-to-payment-to-recipient reconciliation with dates |
+| Fiscal | Which claimed savings became actual avoided outlays? | Counterfactual baseline, transaction ledger, incremental costs and uncertainty |
+| Domestic capacity | Which suppliers lost orders, and what alternative demand existed? | Contract and delivery records, employment and value-added evidence |
+| Inventory | Which lots reached intended recipients, were written off or remained in storage? | Lot-level movement, quality and receipt evidence |
+| Clinical | What changed in treatment access and outcomes? | De-identified cohorts, denominators, comparison design and missingness |
+| Replacement | Which services were restored in time to meet the original need? | Coverage, timing, suitability and residual unmet need |
+| Institutional capacity | Which functions, personnel and systems transferred or disappeared? | Comparable pre/post functional inventory and validated readiness |
+| Remediation | Which recommendations are independently closed? | Dated corrective action, testing and independent confirmation |
+
+Ask witnesses within their actual remit. An inability to answer a question outside that remit does not establish evasion. Provide a fair opportunity to respond to conflicting evidence. Protect patients, local partners, whistleblowers and confidential commercial information through proportionate restricted submissions and de-identified public reporting. Do not condition assistance on participation in oversight.
+
+**U.5 — Proposed reporting and follow-up**
+
+Request a machine-readable award register with unique identifier, authority, decision date, funding account, obligation and outlay history, status, reason, waiver, service denominator, replacement, correction and source version. Require explicit missing-value codes and distinguish not applicable from unknown. Retain original records and publish reconciliation notes. Proposed follow-up intervals are 30 days for document inventory, 90 days for initial reconciliation and quarterly thereafter for unresolved corrective actions; these are editorial proposals, not existing legal deadlines. Emergency restoration should proceed where authorised without waiting for final attribution.
+
+The public deliverables should be a reconciled fiscal statement, an award-level authority register, a humanitarian continuity assessment and costed restoration options. A separate domestic nutrition workstream should request programme costing, delivery capacity, lawful revenue options and independent scoring. Neither inquiry should presume that an individual is guilty of a criminal offence.
+
+**U.6 — Source anchors**
+
+- [GAO-26-108607 official summary and recommendations](https://www.gao.gov/products/gao-26-108607), freshly retrieved.
+- [GAO-26-108607 report, p. 5](https://www.gao.gov/assets/gao-26-108607.pdf#page=5), freshly retrieved selected passage.
+- [GAO-26-108615](https://files.gao.gov/reports/GAO-26-108615/index.html), carried from M.
+- [Public Law 119-28](https://www.congress.gov/119/plaws/publ28/PLAW-119publ28.pdf), carried from III.F.
+
+The remaining instruments and dockets are retrieval targets, not authenticated exhibits in this batch. Oversight should make reform demonstrably competent and repair demonstrable harm. It should not require Edna to become a forensic accountant before she is permitted to eat.  
 
 ### Appendix V — Master research completion register
 
-[Insert body text — Appendix V — Master research completion register.]
+**V.1 — Completion is not certification**
 
-### Appendix W — Bibliography and provenance ledger
+The five acts, four interludes and twenty-four appendices form the completed drafting architecture. The evidence remains a living investigation. This register consolidates the seven preceding verification registers without upgrading their status. A source retrieved in an earlier batch is not a source independently authenticated in this batch. A calculation reproduced from rounded inputs does not validate those inputs. A proposed policy is not a demonstrated outcome.
 
-[Insert body text — Appendix W — Bibliography and provenance ledger.]
+**V.2 — Priority research gates**
 
-### Appendix X — Revision history and integrity audit
+| Gate | Required work | Release condition |
+|---|---|---|
+| V01 | Authenticate Hamilton and Musk original recordings, full context, dates and wording | Exact quotation and timestamp concordance; distinguish paraphrase |
+| V02 | Reconcile USDA household and person tables, severe indicators, survey weights and uncertainty | Published table identifiers and denominators; no household-to-person conversion without data |
+| V03 | Reconcile Census official and supplemental poverty universes and revised SPM thresholds | Versioned tables and correction bridge |
+| V04 | Execute CDC WONDER queries C-Q01–10, verify ICD coding and age headers | Exported query settings, counts, suppression and overlap rules |
+| V05 | Verify clinical guidelines and all twenty nutrient references | Original guidance, applicable populations, no diagnostic inference from survey status |
+| V06 | Obtain disability, age and child joint estimates | Person-level weighted cross-tabulation or explicit bounds |
+| V07 | Examine original historical statutes, archival records and competing interpretations | Documentary chronology; no automatic historical causal genealogy |
+| V08 | Authenticate executive instruments, Fisher declaration, delegations and litigation dockets | Decision-specific legal authority and current procedural status |
+| V09 | Match humanitarian awards, waivers, interruptions and replacement services | Dated programme-level records, actual recipient receipt |
+| V10 | Reconcile warehouse lots, supplier defects, disposal, recovery and storage costs | Lot-level inventory and net incremental loss |
+| V11 | Reproduce mortality models and distinguish observed outcomes from projections | Code, input data, counterfactual and uncertainty; no personal death toll inference |
+| V12 | Reconcile DOGE claims to actual cash effects and incremental costs | Transaction-level fiscal bridge and independent review |
+| V13 | Cost restoration and verify service continuity | Functional staffing, delivery, outcomes and residual unmet need |
+| V14 | Reconcile domestic programme expenditure and participation | Exact fiscal tables and independent programme costing |
+| V15 | Reproduce healthcare, longitudinal and multiplier studies | Original methods, populations, time horizons and non-overlapping benefits |
+| V16 | Verify community, cooperative, religious and legal evidence | Source-specific findings; no generalisation from illustrative examples |
+| V17 | Verify clinical AI, privacy, accessibility and deployment evidence | Real-world performance and rights safeguards |
+| V18 | Obtain wealth distribution, taxpayer mapping, constitutional review and revenue score | Independent legal and fiscal assessment; no guaranteed receipts |
+| V19 | Reproduce all equations and reconcile cross-chapter assumptions | Versioned inputs, units, bounds and independently checked outputs |
+| V20 | Review oversight questions and publication integrity | Current records, entity review, links, author approval and changelog |
 
-[Insert body text — Appendix X — Revision history and integrity audit.]
+The gates are editorial groupings, not a claim that the original research checklist contained exactly twenty tasks. The original granular audit records are retained in the companion register. Priority is determined by the consequences of an error: an unauthenticated quotation, a misclassified death, an unsupported allegation or an uncosted fiscal promise deserves particular scrutiny before publication.
+
+**V.3 — Correction queue**
+
+| Issue | Required disposition |
+|---|---|
+| Census SPM revision | Retrieve revised thresholds and estimates; identify affected passages |
+| NCHS cause categories | Do not equate E40–E46 with starvation-specific deaths; execute outstanding queries |
+| WFP rounding | Reconcile displayed donor values to source precision |
+| MTM net savings | Preserve published $13.6bn and rounded subtraction $13.9bn until supplement reconciled |
+| USDA nutrition total | Preserve $147.9bn published total versus $147.8bn rounded components |
+| Cooperative count | Preserve printed −24 versus 1,620−1,647=−27; investigate source |
+| Wealth shock | Distinguish change in gross wealth from change in taxable base above fixed threshold |
+| Front matter | Provisional summary and revision history require author-approved final reconciliation |
+
+**V.4 — Consolidated inherited audit records**
+
+The following records are transcribed from the seven batch registers. Their status language is retained rather than retrospectively normalised. Where a register separates result and action, both are shown.
+
+| Cluster / ID | Investigation | Recorded status / action |
+|---|---|---|
+| A_C / AC01 | USDA household totals and severe classification confirmed | Retain II.A; Fresh source check |
+| A_C / AC02 | 2023–24 changes not statistically significant | Add context in B; Done |
+| A_C / AC03 | Person counts and severe indicators not freshly extracted | Retrieve detailed tables; Open |
+| A_C / AC04 | Census rounded official poverty count confirmed; official+ universe differs | Reconcile Table A-1 and B-4; Open |
+| A_C / AC05 | July 2026 SPM threshold revision notice | Retrieve revised working paper; audit earlier SPM references; Open |
+| A_C / AC06 | NCHS 2022 E40–E46 and age totals confirmed | Retain anchor; verify detailed age header; Partial |
+| A_C / AC07 | X53/T73.0 and multiple-cause counts absent | Execute C-Q01–10; verify coding manuals; Open |
+| A_C / AC08 | Interview secondary transcript URLs inaccessible | Original audiovisual comparison; Open |
+| A_C / AC09 | FIA transcript located; targeted passage retrieval failed | Verify full passage and recording; Open |
+| A_C / AC10 | Reuters reports Hamilton response 8 December | Add subsequent chronology event; locate original statement; Partial |
+| A_C / AC11 | Three placeholders replaced; reverse replacement equals original | Preserve narrative and metadata pending final audit; Done |
+| D_F / DF01 | GLIM 2019 | Criteria retrieved; Retain original citation |
+| D_F / DF02 | GLIM 2025 | Update retrieved; Add reference in D; later narrative cross-reference |
+| D_F / DF03 | EWGSOP2 | Operational definition retrieved; Confirm earlier distinction |
+| D_F / DF04 | NICE CG32 | Relevant sections retrieved; UK comparator only |
+| D_F / DF05 | WHO 2023 | Scope and selected recommendations retrieved; Full guideline audit pending |
+| D_F / DF06 | NIH ODS | Index access failed; All 20 individual sheets remain outstanding |
+| D_F / DF07 | USDA disability | Published rates confirmed; Assignment rules and denominators pending |
+| D_F / DF08 | Age mortality | Arithmetic reproduced from Cluster 01; No fresh mortality extraction |
+| D_F / DF09 | Child/person totals | Rounded arithmetic reconciled; Original detailed tables pending |
+| D_F / DF10 | Clinical studies | Earlier leads retained; Diabetes, maternal, developmental and older-adult primary studies pending |
+| D_F / DF11 | Joint demographic estimates | No microdata obtained; Do not certify Act IV population assumptions |
+| G_H / GH01 | Douglass ration and child feeding passages | Retrieved; edition concordance pending. |
+| G_H / GH02 | Freedmen's Bureau chronology | Archival introductions retrieved; statutes not inspected. |
+| G_H / GH03 | Irish Distress Papers | Finding aids retrieved; individual files pending. |
+| G_H / GH04 | Soup kitchen peak and relief transition | Historical excerpts retrieved; primary statutes and trade balance pending. |
+| G_H / GH05 | Soviet January 1933 directive | Legal-historical summary retrieved; original instrument pending. |
+| G_H / GH06 | DeWitt occupational table | Retrieved; arithmetic reproduced; original 1930 census pending. |
+| G_H / GH07 | Dubin competing interpretation | Publisher summary retrieved; full text pending. |
+| G_H / GH08 | USDA Table 2 | Weighted counts newly extracted; earlier narrative rates confirmed. |
+| G_H / GH09 | USDA Table 3 | Child-household counts newly extracted; suppressed cells preserved. |
+| G_H / GH10 | Census Table A-1 | Selected rows retrieved; poverty share reproduced; remaining rows and footnotes pending. |
+| G_H / GH11 | Historical continuity and causal attribution | Not established by descriptive tables; research remains open. |
+| G_H / GH12 | Master integration | Two exact replacements; reverse replacement equality verified; no earlier narrative edits. |
+| I_K / IK01 | EO and statutory authority | Carried forward; original texts not reopened in this batch |
+| I_K / IK02 | Fisher declaration and delegations | Outstanding |
+| I_K / IK03 | Current litigation dockets | Outstanding; November chronology not current certification |
+| I_K / IK04 | GAO 108607 | Official summary reopened; award counts, obligations, staffing and open recommendations confirmed |
+| I_K / IK05 | OIG February advisory | Landing page reopened; numerical PDF extraction carried forward |
+| I_K / IK06 | WFP donor tables | Carried forward; displayed arithmetic reproduced; $0.01m differences logged |
+| I_K / IK07 | UNICEF and country records | Carried forward; primary source recheck and award matching outstanding |
+| I_K / IK08 | Djibouti | Official summary reopened; risk, spoilage, storage and infestation distinguished |
+| I_K / IK09 | Houston | Official summary reopened; allocation not receipt |
+| I_K / IK10 | Durban | Official summary reopened; contractor distribution not independent receipt |
+| I_K / IK11 | Original warehouse notices and lot records | Outstanding |
+| I_K / IK12 | Rescissions subtotal | Arithmetic reproduced; original statutory text not reopened |
+| I_K / IK13 | Hypothetical models | Editorial examples; not empirical estimates |
+| I_K / IK14 | Integration | Exact three placeholders replaced; reverse replacement matches prior master; 13 remain |
+| L_N / 01 | Cavalcanti abstract | Access challenge; prior figures retained; full model outstanding |
+| L_N / 02 | Afghanistan/Somalia clinical reports | Carried forward; reopen original reports and reconcile cohorts |
+| L_N / 03 | Refugees International cases | Unverified lead; case methodology outstanding |
+| L_N / 04 | Other mortality models | Retrieval and reproduction outstanding |
+| L_N / 05 | Mortality sensitivity | Arithmetic reproduced; hypothetical |
+| L_N / 06 | GAO savings headline and categories | Freshly checked table 2 |
+| L_N / 07 | GAO federal comparator | Freshly checked table 1 |
+| L_N / 08 | Lease discrepancies | Highlights checked; detailed correction bridge outstanding |
+| L_N / 09 | DHA claim | Freshly checked highlights; no extrapolation |
+| L_N / 10 | Vendor interest | OIG summary checked; incremental baseline outstanding |
+| L_N / 11 | Treasury/CBO/award cash flows | Outstanding |
+| L_N / 12 | GAO workforce and award changes | Freshly checked summary |
+| L_N / 13 | GAO recommendations | Three open, State agreement; closure outstanding |
+| L_N / 14 | Capacity and restoration examples | Hypothetical; arithmetic reproduced |
+| L_N / 15 | Whole-node preservation | Exact reverse replacement passed; metadata deferred |
+| O_R / 01 | USDA FY2025 headline and shares | Freshly retrieved; preliminary |
+| O_R / 02 | Component totals and nominal change | Rounding differences retained; exact table outstanding |
+| O_R / 03 | FNS participation and meal denominators | Carried; extract original tables |
+| O_R / 04 | Meal gap and proposed envelopes | Arithmetic reproduced; independent costing outstanding |
+| O_R / 05 | Healthcare association | Carried; original study not recovered in search |
+| O_R / 06 | MTM net discrepancy $0.3bn | Unresolved; obtain supplement |
+| O_R / 07 | Historical longitudinal and multiplier studies | Carried; full replication outstanding |
+| O_R / 08 | Cooperative headline and balance sheet | Freshly retrieved |
+| O_R / 09 | Cooperative table 3 change | Printed −24 vs calculated −27; source discrepancy |
+| O_R / 10 | Community and legal records | Carried; current rules and case studies outstanding |
+| O_R / 11 | Precision agriculture | Fresh GAO evidence; adoption not impact |
+| O_R / 12 | Care and clinical technology studies | Carried; full texts and DOI checks outstanding |
+| O_R / 13 | Model arithmetic | Illustrative, not empirical |
+| O_R / 14 | Privacy, accessibility and clinical deployment | Outstanding |
+| S_U / STU01 | DFA methodology | Fresh official overview; numerical series outstanding |
+| S_U / STU02 | DFA asset classification | Fresh September 2026 release note |
+| S_U / STU03 | UBS wealth tracker | Carried; taxpayer mapping not established |
+| S_U / STU04 | Levy arithmetic | Reproduced; 80% not empirical |
+| S_U / STU05 | Base versus wealth shock | New illustrative distinction; individual data needed |
+| S_U / STU06 | Moore | Original syllabus selected passage; full legal review outstanding |
+| S_U / STU07 | JCT/CBO | No statutory score obtained |
+| S_U / STU08 | GDP, market cap, defence | Outstanding denominators |
+| S_U / STU09 | Equation register | Selected models; not exhaustive independent reproduction |
+| S_U / STU10 | NPV | Recalculated at four discount rates |
+| S_U / STU11 | GAO MyGrants | Fresh report passage; approximate counts, no exact percentage |
+| S_U / STU12 | GAO recommendations | Fresh official summary, three open |
+| S_U / STU13 | Congressional instruments and litigation | Carried or outstanding; no current docket authentication |
+| S_U / STU14 | Follow-up deadlines | Editorial proposals, not statutory requirements |
+| S_U / STU15 | Integration | Reverse replacement equality verified; metadata unchanged |
+
+**V.5 — Determination**
+
+The outstanding gates are not reasons to withhold ordinary nutritional provision. They are reasons to avoid overstating what the manuscript proves. Evidence of reduced intake and unequal access can justify investigation and proportionate action without first establishing a complete national starvation mortality series. Emergency assistance and forensic attribution need not proceed on the same timetable.
+
+## Appendix W — Bibliography and provenance ledger
+
+**W.1 — Provenance architecture**
+
+The chapter-local references and Appendix A–U source notes remain the authoritative context for individual claims. The companion provenance ledger indexes distinct literal external URLs extracted from the preceding cumulative manuscript. It preserves URL fragments, labels and chapter occurrences; it does not silently resolve redirects, merge editions or infer missing bibliographic fields. Bare URLs and linked references are both indexed. References without URLs remain in their original chapters and require manual bibliographic completion.
+
+**W.2 — Evidence classes and permissible inference**
+
+| Class | Examples in this manuscript | What it can establish |
+|---|---|---|
+| Original public statement | FIA transcript, interview recording, original social post | Wording and context after authentication |
+| Official statistical publication | USDA, Census, CDC/NCHS, Federal Reserve | Defined estimates for specified periods and populations |
+| Administrative or oversight record | GAO, OIG, award records | Documented findings within scope; not universal extrapolation |
+| Legal instrument or judgment | Executive orders, statutes, court opinions | Text and legal effect subject to jurisdiction and procedural status |
+| Historical testimony and archive | Douglass, Freedmen’s Bureau, Irish archives | Documented experience and administrative evidence; contextual interpretation needed |
+| Clinical guideline | GLIM, NICE, WHO, EWGSOP2 | Defined criteria or recommendations, not population prevalence |
+| Empirical research | Healthcare expenditure, longitudinal studies | Study-specific association or estimated effect |
+| Published simulation | Mortality forecasts, medically tailored meals | Conditional estimates under specified assumptions |
+| Original arithmetic | Levy, inventory, household resource models | Mathematical consequence of inputs, not independent empirical validation |
+| Editorial proposal or fiction | Margaret and Edna, oversight intervals, community design | Explanatory or normative argument, not observed patient data |
+
+**W.3 — Selected bibliography by investigation**
+
+The following index is a navigation aid, not a replacement for the detailed source notes. All links are inherited from the manuscript and have not been reopened in this final assembly pass.
+
+**Appendix A — Hamilton–Musk transcript and chronology register**
+
+Refer to the chapter-local source register and cited investigations; no linked reference selected by the extraction rule.
+
+**Appendix B — USDA and Census statistical tables**
+
+Refer to the chapter-local source register and cited investigations; no linked reference selected by the extraction rule.
+
+**Appendix C — CDC mortality and ICD-10 methodology**
+
+Refer to the chapter-local source register and cited investigations; no linked reference selected by the extraction rule.
+
+**Appendix D — Clinical pathophysiology reference atlas**
+
+- [GLIM 2019 consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC6438340/)
+- [GLIM 2025 update](https://doi.org/10.1002/jpen.2756)
+- [abstract](https://pubmed.ncbi.nlm.nih.gov/40223699/)
+- [EWGSOP2](https://academic.oup.com/ageing/article/48/1/16/5126243)
+- [NICE CG32](https://www.nice.org.uk/guidance/cg32/chapter/Recommendations)
+
+**Appendix E — Micronutrient deficiency atlas**
+
+- [NIH ODS](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/)
+- [NIH ODS](https://ods.od.nih.gov/factsheets/Thiamin-HealthProfessional/)
+- [NIH ODS](https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/)
+- [NIH ODS](https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/)
+- [NIH ODS](https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/)
+
+**Appendix F — Age, disability and demographic reconciliation**
+
+- [USDA ERS disability-specific prevalence](https://www.ers.usda.gov/data-products/charts-of-note/110370)
+- [NCHS 2022 final mortality](https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-04.pdf#page=44)
+
+**Appendix G — Historical comparative evidence**
+
+Refer to the chapter-local source register and cited investigations; no linked reference selected by the extraction rule.
+
+**Appendix H — Race, poverty and food insecurity statistics**
+
+Refer to the chapter-local source register and cited investigations; no linked reference selected by the extraction rule.
+
+**Appendix I — DOGE legal authority and litigation chronology**
+
+- [EO 14158](https://www.govinfo.gov/content/pkg/DCPD-202500125/pdf/DCPD-202500125.pdf)
+- [EO 14169](https://www.govinfo.gov/content/pkg/DCPD-202500136/html/DCPD-202500136.htm)
+- [EO 14222](https://www.govinfo.gov/content/pkg/DCPD-202500305/pdf/DCPD-202500305.pdf)
+- [Fisher declaration retrieval target](https://www.democracydocket.com/wp-content/uploads/2025/02/2025-02-17-Declaration-of-Joshua-Fisher.pdf)
+- [district court opinion](https://www.govinfo.gov/content/pkg/USCOURTS-mdd-8_25-cv-00462/pdf/USCOURTS-mdd-8_25-cv-00462-0.pdf)
+
+**Appendix J — Humanitarian programme and country register**
+
+- [OIG advisory](https://oig.usaid.gov/node/7439)
+- [UNICEF warning](https://www.unicef.org/press-releases/least-14-million-children-face-disruptions-critical-nutrition-services-2025-unicef)
+- [WFP July](https://www.wfp.org/news/emergency-food-assistance-grinds-halt-nigeria-amid-surging-insecurity-and-record-hunger)
+- [WFP September](https://www.wfp.org/news/wfp-welcomes-donor-contributions-save-lives-northeast-nigeria)
+- [WFP country account](https://friends.wfp.org/countries/nigeria)
+
+**Appendix K — Warehouse inventories and procurement records**
+
+- [Djibouti](https://oig.usaid.gov/node/8161)
+- [Houston](https://oig.usaid.gov/node/8163)
+- [Durban](https://oig.usaid.gov/node/8162)
+- [Djibouti inspection PDF](https://oig.usaid.gov/sites/default/files/2026-06/OIG%20Inspection%20of%20USAID%20Emergency%20Food%20Assistance%20Warehouse%20in%20Djibouti%20City.pdf#page=7)
+- [FAR Part 49](https://www.acquisition.gov/far/part-49)
+
+**Appendix L — Epidemiological studies and mortality models**
+
+- [UNICEF Afghanistan end-year 2025](https://www.unicef.org/media/178436/file/Afghanistan-Humanitarian-SitRep-No.12-%28End-of-Year%29-%2C-31-December-2025.pdf#page=12)
+- [MSF southern Afghanistan](https://www.msf.org/alarming-rise-severe-malnutrition-admissions-southern-afghanistan)
+- [MSF November 2026](https://msfsouthasia.org/afghanistan-rising-malnutrition-admissions-as-families-struggle-to-get-enough-food/)
+- [UNICEF Somalia briefing](https://www.unicef.org/press-releases/hundreds-health-and-nutrition-facilities-closed-somalias-child-crisis-deepens)
+- [UNICEF Somalia Q3 report](https://www.unicef.org/media/186136/file/Somalia-Humanitarian-Situation-Report-No.3%2C-1-July-30-September-2026.pdf#page=3)
+
+**Appendix M — DOGE savings and fiscal evidence ledger**
+
+- [GAO-26-108615](https://files.gao.gov/reports/GAO-26-108615/index.html)
+- [GAO-26-108607](https://www.gao.gov/products/gao-26-108607)
+- [OIG 1-000-26-002-A](https://oig.usaid.gov/node/8119)
+- [Treasury MTS](https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/)
+- [FAR Part 49](https://www.acquisition.gov/far/part-49)
+
+**Appendix N — Institutional restoration and strategic capacity**
+
+- [GAO-26-108607](https://www.gao.gov/products/gao-26-108607)
+- [GAO-26-108615](https://files.gao.gov/reports/GAO-26-108615/index.html)
+
+**Appendix O — Domestic nutrition expenditure and programme baselines**
+
+- [USDA ERS EIB-304](https://ers.usda.gov/publications/115036)
+- [figure 1](https://www.ers.usda.gov/media/29245/eib-304.pdf#page=10)
+- [Feeding America methodology](https://www.feedingamerica.org/research/map-the-meal-gap/how-we-got-the-map-data)
+- [ACL nutrition services](https://acl.gov/programs/health-wellness/nutrition-services)
+
+**Appendix P — Healthcare economics and longitudinal studies**
+
+- [CDC Preventing Chronic Disease](https://www.cdc.gov/pcd/issues/2019/18_0549.htm)
+- [Earlier expenditure study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5980147/)
+- [Hager et al.](https://doi.org/10.1001/jamanetworkopen.2022.36898)
+- [Hoynes et al.](https://doi.org/10.1257/aer.20130375)
+- [Bailey et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC11395512/)
+
+**Appendix Q — Cooperative and community infrastructure evidence**
+
+- [USDA cooperative survey](https://www.rd.usda.gov/media/file/download/usda-rd-rbcs-agco-opstats-summary-01152026.pdf)
+- [USDA Food Access Research Atlas](https://www.ers.usda.gov/data-products/food-access-research-atlas)
+- [Warwick mining-community archive](https://wdc.contentdm.oclc.org/digital/collection/cnd/id/170/)
+- [Eleventh Circuit 2018](https://media.ca11.uscourts.gov/opinions/pub/files/201616808.pdf)
+- [2021](https://media.ca11.uscourts.gov/opinions/pub/files/201913604.pdf)
+
+**Appendix R — Preventative healthcare and technology evidence**
+
+- [GAO precision agriculture](https://www.gao.gov/products/gao-24-105962)
+- [Gardening umbrella review](https://doi.org/10.1186/s13643-024-02457-9)
+- [2025 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC11929992/)
+- [Holt-Lunstad](https://pubmed.ncbi.nlm.nih.gov/25910392/)
+- [Elovainio](https://pubmed.ncbi.nlm.nih.gov/28626828/)
+
+**Appendix S — Wealth distribution and taxation methodology**
+
+- [Federal Reserve DFA methodology](https://www.federalreserve.gov/releases/z1/dataviz/dfa/)
+- [DFA release notes](https://www.federalreserve.gov/releases/z1/dataviz/dfa/announcements/)
+- [UBS 2026 tracker](https://www.ubs.com/content/dam/assets/wm/static/bar/billionaire-ambitions-report-en-2026.pdf#page=10)
+- [Moore original opinion and syllabus](https://www.supremecourt.gov/opinions/23pdf/22-800_jg6o.pdf)
+
+**Appendix T — Equations, worked examples and sensitivity tables**
+
+Refer to the chapter-local source register and cited investigations; no linked reference selected by the extraction rule.
+
+**Appendix U — Congressional oversight questions**
+
+- [GAO-26-108607 official summary and recommendations](https://www.gao.gov/products/gao-26-108607)
+- [GAO-26-108607 report, p. 5](https://www.gao.gov/assets/gao-26-108607.pdf#page=5)
+- [GAO-26-108615](https://files.gao.gov/reports/GAO-26-108615/index.html)
+- [Public Law 119-28](https://www.congress.gov/119/plaws/publ28/PLAW-119publ28.pdf)
+
+---
+
+The cabbage is not a substitute for the audit. Nor is the audit a substitute for dinner.  
+
+If sir would prefer 100 000 words fewer, perhaps sir can get one’s facts right in the first instance, or stfu.  
 
 ---
 
