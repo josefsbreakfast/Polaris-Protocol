@@ -3873,33 +3873,114 @@ We might now ask what all that prosperity was supposed to be for.
 
 ## 🎬 Act V — What is prosperity for?
 
-[Insert act opening — key story, complaint and central question.]
+Margaret has put the cabbage on. We can return to the men.
+
+This investigation began with Lewis Hamilton drawing attention to the coexistence of immense private wealth and children starving, and Elon Musk responding with an argument about productive abundance, American starvation and the quality of calories. We have since travelled through agricultural productivity, clinical medicine, historical deprivation, humanitarian logistics, public administration, community economics and the financing of preventative provision.
+
+The central question is not whether humanity has made progress. It has. Nor is it whether the United States possesses extraordinary productive capacity. It does. The question is what we intend to accomplish with that capacity, and whether the measures by which we celebrate progress adequately describe the lives of the people for whom progress is supposed to occur.
+
+We should be able to congratulate an engineer on an engineering achievement without accepting his conclusions about epidemiology. We should equally be able to examine a humanitarian advocate's argument without assuming that his personal charitable activity constitutes a complete public policy. Neither man needs to be made into a caricature for the exchange to be useful.
+
+Hamilton's relevant statement was global. Musk's subsequent discussion included a specifically American claim. They are related propositions, not identical questions. The evidence assembled in Acts I–IV allows us to return to both, distinguishing what is supported, what is contradicted, what remains uncertain and what belongs to the realm of political choice.
 
 ### Part V.A — Returning to the exchange
 
 **V.A.1 — Agricultural progress**
 
-[Insert body text — Agricultural progress.]
+Gold star for improvement. We still have notes.
+
+The USDA agricultural productivity series discussed in Part I.B records approximately 210% growth in American agricultural output between 1948 and 2023, with average annual output growth of 1.52%, aggregate input growth of 0.12% and total factor productivity growth of 1.40%. These are remarkable achievements. They reflect the accumulated work of farmers, researchers, engineers, public institutions and private enterprises, rather than the achievement of one technology or individual.
+
+Musk's emphasis on the productive achievements of modern society is therefore worth retaining. Greater output relative to inputs can release resources for other purposes, reduce the real cost of essential goods and improve the material possibilities available to subsequent generations. We should not romanticise a past in which agricultural failure could leave entire communities without sufficient food.
+
+But productivity is an aggregate relationship. It cannot establish the distribution of purchasing power, the accessibility of shops, the adequacy of a particular person's diet or the continuity of clinical nutritional support. A national output index has no variable identifying whether Edna can carry her shopping home.
+
+The achievement changes the question we should ask. Where productive capacity is inadequate, increasing production may be indispensable. Where food is already available but inaccessible, increasing production alone may leave the relevant deprivation unresolved. Both problems can coexist, and local shortages may persist within a productive national economy.
+
+The correct response to agricultural progress is not to deny it, but to use it. A society with greater productive capacity has greater scope to examine and remove avoidable barriers to nourishment. That is a reason for optimism, not a reason to stop investigating hunger.
 
 **V.A.2 — American starvation claim**
 
-[Insert body text — American starvation claim.]
+The working transcript in Part I.A contains variants of Musk's statement about the absence or near absence of American starvation deaths. Exact audiovisual authentication remains outstanding. We should not silently convert a qualified statement into an absolute one, nor attribute a denial of every form of food insecurity to him.
+
+Nevertheless, the substantive inference requires correction. The USDA estimates for 2024 assembled in Part II.A identify 18.3 million food-insecure households (13.7% of households), including 7.2 million with very low food security (5.4%). Approximately 47.9 million people lived in food-insecure households. These are household survey estimates, not counts of people clinically diagnosed with starvation.
+
+Within the very-low-food-security category, reported experiences include reduced intake, hunger without eating and going an entire day without eating because of insufficient resources. These establish the existence of resource-constrained quantitative deprivation. They do not establish that every affected person experiences prolonged starvation.
+
+The mortality evidence requires its own distinction. The 2022 underlying-cause count of 20,552 deaths in the E40–E46 protein-energy malnutrition group is not a count of deaths exclusively attributable to poverty, deliberate deprivation or starvation in its narrowest sense. Disease, frailty and impaired intake or absorption may contribute. The starvation-specific external-cause and multiple-cause coding investigation remains outstanding under Appendix C.
+
+Accordingly, we have not established a precise national starvation death count. We have established that the absence of recorded deaths under a narrowly selected label would not demonstrate the absence of severe nutritional deprivation. Nor would a low mortality rate establish that the problem is confined to dietary quality.
+
+If the proposition is that American nutritional deprivation is less extensive than in historical famines or contemporary humanitarian emergencies, that is a different comparative question requiring appropriate denominators and definitions. If the proposition is that Americans do not experience resource-constrained reductions in food intake, the household evidence contradicts it.
+
+Death is a particularly late outcome against which to assess the adequacy of a food system. We should prefer to identify the problem whilst the person is still available to benefit from its correction.
 
 **V.A.3 — Quantity versus quality**
 
-[Insert body text — Quantity versus quality.]
+The observation that excess energy intake and poor dietary quality are important public health problems is compatible with the clinical evidence in Act II. It is not an alternative to recognising inadequate energy intake.
+
+Energy adequacy and nutrient adequacy are separate dimensions. A person may consume sufficient energy while lacking particular micronutrients; another may lack both energy and nutrients. A population may exhibit high average energy availability while some households repeatedly reduce their intake. The same individual may experience alternating periods of adequate and inadequate access. Body size alone cannot establish nutritional adequacy.
+
+The clinical question is not simply how many calories are present in the economy, but whether an individual can obtain, consume, absorb and utilise sufficient energy and nutrients over time. Illness, disability, swallowing difficulties, medication effects and increased physiological requirements can alter that relationship. The clinical mechanisms and diagnostic boundaries are developed in Part II.B and will be consolidated in Appendices D and E.
+
+Consider an illustrative population of two people with equal energy requirements of 2,000 kcal daily. If one receives 3,000 kcal and the other 1,000 kcal, mean intake is 2,000 kcal. Aggregate adequacy coexists with individual inadequacy. This is arithmetic, not a dietary recommendation or an estimate of American intake. It also tells us nothing about micronutrient adequacy.
+
+Improving the quality of affordable food is therefore a valuable objective. It cannot substitute for ensuring sufficient quantity. Conversely, delivering sufficient calories without considering nutritional suitability is not a complete solution. The policy objective requires both.
 
 **V.A.4 — Supply-chain disruption**
 
-[Insert body text — Supply-chain disruption.]
+Musk's observation that war and severe supply-chain disruption can cause starvation identifies a genuine mechanism. Acts I and III explain why food production, storage, transport, distribution and final receipt are distinct stages. Conflict can destroy crops, prevent access to markets, displace households and interrupt treatment. It is not necessary to dispute this in order to recognise other mechanisms.
+
+A functioning national transport network does not guarantee functioning access for every household. Income loss, unaffordable prices, disability, inaccessible transport and interrupted benefits can prevent food from reaching the person who needs it. These are access failures, not necessarily physical supply-chain failures in the conventional logistics sense. Preserving that distinction helps identify the appropriate remedy.
+
+There is also a particular difficulty with recognising supply-chain disruption as a cause of starvation whilst treating the administrative infrastructure that maintains humanitarian supply chains as economically incidental.
+
+Act III documents stop-work orders, operational uncertainty, inventory risks and interruptions to nutrition services during the restructuring of American foreign assistance. The oversight evidence includes the USAID OIG February 2025 advisory and subsequent inventory investigations, WFP funding and programme records, UNICEF warnings and GAO reviews. Some defects preceded the restructuring; other disruptions involved multiple donors, conflict or local conditions. The record does not establish that Musk personally ordered each interruption, or a verified aggregate death toll attributable to him.
+
+It does establish why the continuity of procurement, payment, warehousing, specialist treatment and local delivery deserves examination when pursuing administrative savings. A waiver on paper does not automatically restore staff, transport or clinical capacity. A reopened service does not retrospectively deliver the treatment missed during its closure.
+
+If supply-chain continuity matters to preventing starvation, protecting that continuity during reform is a substantive part of efficiency. This is a point of agreement with the premise of Musk's argument, and a reason to scrutinise the implementation of policies associated with DOGE rather than exempt them from scrutiny.
 
 **V.A.5 — Technological abundance**
 
-[Insert body text — Technological abundance.]
+A future in which automation, improved energy systems, agricultural innovation and computational tools reduce the resources required to meet essential needs is worth pursuing. It is not necessary to regard technological optimism as inherently naïve or to assume that existing arrangements represent the limits of human ingenuity.
+
+Part IV.G examined where technology might improve production, distribution, accessibility and clinical decision support. It also identified the importance of validating whole workflows rather than isolated computational performance, accounting for errors and displaced costs, preserving alternative access routes and retaining accountable human judgement.
+
+The distinction is between productive possibility and realised benefit. A technology may lower the cost of producing a good without ensuring that everybody can obtain it. Its ownership, pricing, accessibility, reliability and institutional deployment affect the result. These are questions of economic organisation as well as engineering.
+
+Musk's discussion also recognises the continuing value of human interaction in a technologically abundant future, as recorded provisionally in Act I. We need not attribute to him a proposal to replace Margaret with an application. Rather, Margaret illustrates a design question that any such future must answer: which human activities are burdens to reduce, and which are valuable activities that greater material security should enable?
+
+A machine that reduces the time Margaret spends completing repetitive paperwork may allow her more time to grow vegetables, see friends or rest. A system that removes her chosen relationships or makes Edna's access to food conditional upon intrusive data collection has achieved something different. The reduction of labour expenditure alone cannot distinguish those outcomes.
+
+Future abundance is a possibility to develop, not evidence that present deprivation has already disappeared. We need not wait for a technological singularity before making better use of the food, knowledge and institutions that already exist.
 
 **V.A.6 — Wealth and preventable deprivation**
 
-[Insert body text — Wealth and preventable deprivation.]
+Hamilton's observation at the FIA press conference on 3 December 2026 was that children were starving whilst a trillionaire existed. He did not name Musk in the relevant answer. The precise valuation of any individual's fortune on that date is a separate question. His underlying argument concerns the coexistence of immense wealth and unmet need.
+
+A fortune is not a bank balance. Selling assets, transferring ownership, collecting taxes and purchasing goods are distinct operations. The fiscal analysis in Part IV.H therefore separates estimated net wealth from taxable wealth, assessed liability and realised public revenue. Recognising those distinctions strengthens the distributional argument rather than invalidating it.
+
+The illustrative annual levy above the first billion dollars uses the December 2026 UBS aggregate estimate of $8,626.8bn across 1,009 US billionaires as a proxy, yielding an indicative base of $7,617.8bn under restrictive assumptions. At 0.7%, gross assessed liability would be $53.3246bn; at hypothetical 80% cash realisation, receipts would be $42.65968bn before administration. Against the provisional central incremental nutrition envelope of $53.2bn, the shortfall would be $10.54032bn. Neither the expenditure envelope nor the tax base is an independently scored statutory estimate. Constitutional feasibility and alternative financing remain substantive questions.
+
+The proposal is not a demonstration that a particular fortune can simply be converted into the elimination of hunger, still less a claim that American financing alone resolves global deprivation. It is an illustration of the scale at which a wealthy society might examine collective financing, alongside existing provision and other revenue mechanisms. Preventative healthcare benefits may improve the long-term economic case, but cannot be booked in advance as guaranteed funding.
+
+Hamilton's personal philanthropy and Musk's challenge concerning personal contribution are relevant to the consistency of their respective public arguments. Neither settles the empirical question of whether children are starving, or the institutional question of how reliable provision should be financed. We will return to that distinction in Part V.C.
+
+**Part V.A — Cumulative reconciliation**
+
+| Proposition | Determination | Evidence location |
+|---|---|---|
+| Agricultural progress is substantial | Supported; distribution remains a separate question | I.B; IV.C; IV.G |
+| American starvation deaths are absent or negligible | Not established as framed; exact starvation-specific mortality remains unresolved | II.A–B; Appendix C pending |
+| The problem is quality rather than quantity | False as an exclusive population-wide inference; both dimensions matter | II.A–C |
+| War and supply disruption cause starvation | Valid mechanism, not an exhaustive explanation | I.C; III.B–D |
+| Technology may expand abundance | Conditional opportunity, not proof of present universal access | IV.G |
+| Wealth and preventable deprivation coexist | Supported as a distributional concern; specific financing and causal claims require separate evidence | I.A; IV.A; IV.H |
+
+This reconciliation draws on the existing evidence registers rather than introducing newly retrieved sources. Appendix A must authenticate the original audiovisual wording and chronology; Appendices B–F must reconcile the statistical and clinical evidence; Appendices I–N must preserve decision-level attribution; Appendices O–T must consolidate the constructive policy and fiscal models. No outstanding research task is closed merely because the narrative has reached its conclusion.
+
+The remaining question is why societies sometimes continue to tolerate deprivation after acquiring the capacity to reduce it. For that, we return to history.  
 
 ### Part V.B — What history teaches us
 
