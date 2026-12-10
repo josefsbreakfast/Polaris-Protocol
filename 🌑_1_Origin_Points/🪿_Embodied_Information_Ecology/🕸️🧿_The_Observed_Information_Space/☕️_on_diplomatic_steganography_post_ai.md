@@ -126,3 +126,16 @@ He is not uncomplicated, and his politics are not going to appear progressive in
 I don’t know what this means for Palestinians; the humanitarian crisis is so very acute, and deescalation is beyond necessary.  
 
 - - -  
+
+on the functional points:  
+
+- this can be used if there is inherent time-limit redundancy
+- this can be used if the party/parties you are trying to communicate around have low respect for context cues
+
+it felt comfortable to comment by now, for example, because the message is redundant, and any further action post would be clearly observable in comparison to the first 34 hours.  
+
+if we use this as an example of what could be interpreted as a piece of information, regardless of if it was or was not conveying any such information, the context gives a particular meaning in Arabic and Commonwealth registers that it simply doesn’t have in other Anglophone registers.  
+
+As we talk so much about transatlantic comms, it felt like a good example even if it essentially communicates nothing, because it’s a good example of how one *can* achieve this kind of thing.  
+
+- - -  
