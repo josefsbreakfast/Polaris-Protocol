@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-10 08:17:22 UTC_
+_Generated on 2026-12-10 11:39:55 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -3974,8 +3974,9 @@ _Generated on 2026-12-10 08:17:22 UTC_
         - [`🧾_epstein_as_accidental_topology.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🇷🇺_A_New_Romanov/🧾_epstein_as_accidental_topology.md)
         - [`🪩_where_the_romanov_analogy_breaks.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🇷🇺_A_New_Romanov/🪩_where_the_romanov_analogy_breaks.md)
         - [`🫎_nuclear_moose.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🇷🇺_A_New_Romanov/🫎_nuclear_moose.md)
-      - [**🌀_Letter_Bombs_Timelining/**](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🌀_Letter_Bombs_Timelining/)
-        - [`notes.txt`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🌀_Letter_Bombs_Timelining/notes.txt)
+      - [**🌀_Peace_Under_Pressure/**](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🌀_Peace_Under_Pressure/)
+        - [`notes.txt`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🌀_Peace_Under_Pressure/notes.txt)
+        - [`🧿_didcot_attribution_discipline.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🌀_Peace_Under_Pressure/🧿_didcot_attribution_discipline.md)
       - [**🏛️_White_House_Snitches/**](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🏛️_White_House_Snitches/)
         - [`README.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🏛️_White_House_Snitches/README.md)
         - [`☎️_the_call_is_coming_from_inside_the_house.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🏛️_White_House_Snitches/☎️_the_call_is_coming_from_inside_the_house.md)
@@ -4067,7 +4068,6 @@ _Generated on 2026-12-10 08:17:22 UTC_
         - [`☘️_ballymurphy_massacre_1971.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🫀_Grieving_Charlie_Foxtrots/☘️_ballymurphy_massacre_1971.md)
         - [`☘️_bloody_sunday_1972.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🫀_Grieving_Charlie_Foxtrots/☘️_bloody_sunday_1972.md)
       - [`README.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/README.md)
-      - [`🧿_didcot_attribution_discipline.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🧿_didcot_attribution_discipline.md)
     - [**🌱_Prosocial_Roots/**](🌓_3_In_The_Moment/📲_Press_Matters/🌱_Prosocial_Roots/)
       - [**🇪🇺_Brexit_Was_A_Scam/**](🌓_3_In_The_Moment/📲_Press_Matters/🌱_Prosocial_Roots/🇪🇺_Brexit_Was_A_Scam/)
         - [`notes.txt`](🌓_3_In_The_Moment/📲_Press_Matters/🌱_Prosocial_Roots/🇪🇺_Brexit_Was_A_Scam/notes.txt)
