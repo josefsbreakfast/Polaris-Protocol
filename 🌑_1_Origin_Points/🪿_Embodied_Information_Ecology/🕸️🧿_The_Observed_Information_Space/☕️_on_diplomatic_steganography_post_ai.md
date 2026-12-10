@@ -10,3 +10,85 @@ Doha, Qatar.
 
 Famously where everyone is negotiating around peace in prev 3 years over several fronts.  
 
+There are two parts from Arabic, first is included *in* the language itself:  
+
+قُلِ الْحَقَّ وَإِنْ كَانَ مُرًّا  
+Qul al-ḥaqqa wa-in kāna murran.  
+“Speak the truth, even if it is bitter.”  
+
+“Out beyond ideas of wrongdoing and rightdoing, there is a field. I’ll meet you there.”  
+
+Original Persian:  
+
+“از کفر و ز اسلام برون صحرایی‌ست
+ما را به میان آن فضا سودایی‌ست
+عارف چو بدان رسید سر را بنهد
+نه کفر و نه اسلام و نه آنجا جایی‌ست”
+
+“Beyond unbelief and Islam, there is a wilderness.  
+In the midst of that expanse, we have a longing.  
+When the mystic reaches it, he lays down his head.  
+There is neither unbelief nor Islam, nor even a place there.”  
+
+cf: Barks’.  
+
+- - -  
+
+ate extension.
+6 December — 17:00
+Scheduled Yashar party meeting.
+6 December — 19:05
+Early public report confirming Eisenkot's notification to Herzog.
+6 December — 19:26
+Times of Israel confirms the announcement.
+6 December — 21:46
+Times of Israel publishes the telephone conversation transcript.
+6 December — 21:59
+Eisenkot's original mandate deadline.
+
+- - -  
+
+Wider picture:  
+
+Foreign ministers discussed regional security coordination. ￼
+5 Dec Israel Six Knesset members announced their intention to join Eisenkot's Yashar party. ￼
+6 Dec Iran–Saudi Arabia Bilateral consultations concerning regional stability were reported. ￼
+6 Dec Iran–US Iran's deputy foreign minister reiterated that a proposed rapid cessation of hostilities remained available. ￼
+6 Dec Lebanon President Joseph Aoun called for de-escalation amid tensions over Hezbollah's disarmament. ￼
+6 Dec Israel Eisenkot notified Herzog that he was ready to submit a government for parliamentary approval. ￼
+
+Events following:  
+
+“5 Dec UAE waters Maritime security agencies reported attacks on commercial vessels.
+5 Dec Yemen Saudi-led coalition announced preparations for further military action.
+5 Dec Saudi Arabia GCC condemned a Houthi attack on Farasan Port.
+5–6 Dec Lebanon Hezbollah supporters continued protests against government disarmament measures.
+6 Dec Saudi Arabia Saudi-led coalition reported intercepting a Houthi drone directed towards Riyadh.
+6 Dec UAE waters Another reported incident involving a commercial vessel.”  
+
+Isolate US-aligned actors (supposedly, anyway):  
+
+Chuck Schumer Identifies the prospective Israeli government as an opportunity to reset US–Israel relations.
+8 Dec US Congress Provision expanding US–Israel military cooperation reportedly removed from final NDAA text.
+8 Dec Ron Wyden Writes to Todd Blanche concerning apparently missing Epstein investigative records.
+9 Dec Todd Blanche, DOJ Federal court rules against Blanche's appointment arrangement for Rhode Island's US attorney.
+9 Dec Trump, John Sauer DOJ succession order amended to include the Solicitor General.
+9 Dec Trump Signs six pieces of legislation; Epstein Files Transparency Act II reportedly remains unsigned at that point.  
+
+Note Sauer’s prev clients inc DT.  
+
+Pending today:  
+
+Actor(s) Development Status
+Todd Blanche, Judge Emmet Sullivan Anticipated DOJ proceedings Exact hearing details require verification.
+Trump, Congress Epstein Files Transparency Act II Presidential action to be monitored.
+
+- - -  
+
+“Out beyond ideas of wrongdoing and rightdoing, there is a field. I’ll meet you there.”  
+
+Could be just poetry and coincidence. I did think it was rather fun, though.  
+
+Meanwhile X doesn’t like calligraphy, apparently.  
+
+- - -  
