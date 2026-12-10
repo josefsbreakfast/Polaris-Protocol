@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-10 05:28:08 UTC_
+_Generated on 2026-12-10 06:03:24 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -3974,6 +3974,8 @@ _Generated on 2026-12-10 05:28:08 UTC_
         - [`🧾_epstein_as_accidental_topology.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🇷🇺_A_New_Romanov/🧾_epstein_as_accidental_topology.md)
         - [`🪩_where_the_romanov_analogy_breaks.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🇷🇺_A_New_Romanov/🪩_where_the_romanov_analogy_breaks.md)
         - [`🫎_nuclear_moose.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🇷🇺_A_New_Romanov/🫎_nuclear_moose.md)
+      - [**🌀_Letter_Bombs_Timelining/**](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🌀_Letter_Bombs_Timelining/)
+        - [`notes.txt`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🌀_Letter_Bombs_Timelining/notes.txt)
       - [**🏛️_White_House_Snitches/**](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🏛️_White_House_Snitches/)
         - [`README.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🏛️_White_House_Snitches/README.md)
         - [`☎️_the_call_is_coming_from_inside_the_house.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🏛️_White_House_Snitches/☎️_the_call_is_coming_from_inside_the_house.md)
