@@ -109,3 +109,10 @@ Meanwhile X doesn’t like calligraphy, apparently.
 
 I’m ready for my coffee in Doha.  
 
+this is all to say that privacy and secrecy can exist post-ai, post-encryption-panic, but one must think more widely to use it.  
+
+watching the international alt right fall over themselves to out-bigot each other has been a popcorn moment over here.  
+
+the encryption worked because the adverse parties were largely too sexist and too racist to apply neurones.  
+
+- - -  
