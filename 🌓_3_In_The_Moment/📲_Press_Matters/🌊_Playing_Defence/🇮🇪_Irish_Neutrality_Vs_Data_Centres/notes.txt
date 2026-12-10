@@ -1,77 +1,996 @@
-because if you don’t know what is in the data centres then you’d be depending on that triple lock.  
+🌌 Polaris — Structural planning notes
 
-I don’t feel uncomplicated about ww2 but I also understand enough to know that my own “side” slowed down liberation of the camps and saw it through colonial and territorial eyes.  
+Planning date: 2026-12-10
 
-so I hope that if there is any nato dependency data going through private sector companies’ data centres which are being erected right next to family farms, that nato is respecting that the very meaning of land freedom and ownership in Ireland is more raw, with commonalities but not absolute parallels to cymru’s sovereignty question, and that Luddite rebellion is the closest sort of movement that is in recent English history since Norman land laws became our legal system.  
+Consolidation of our discussion concerning Irish neutrality, digital sovereignty, contemporary security incidents, historical accountability, democratic consent and the preservation of British–Irish relations.
 
-if you’re erecting these essentially in large part to run war data through them, then the archipelago as a whole is going to have a lot to say to you, and I’d stop doing it so aggressively if it’s largely “because China killbots”. you are risking a civil war here by the degree of extraction. Churchill and his Tommy gun were a product of labour uprisings. this isn’t going to be generally accepted.  
+These are planning notes for the nodes, rather than final drafts. The original contemporaneous observations should be retained separately, including where subsequent research has corrected them.
 
-if you’re relying on these isles being divided you best believe if we think the Americans are trying to colonise our prettier bits of grass and rock we can start signing the same tune pretty fucking quickly.  
+📂 Proposed directory structure
 
-if we find out this originated in Epstein lobbying before he found himself an obstacle, you best believe we can take it about as well as paying more money for the current opium of the masses.  
+🌓_3_In_The_Moment
 
-a lot of problems seem to stem from 2014-16 and Cameron had a great post-pm lobbying gig.  
+📲_Press_Matters
 
-oil or data it doesn’t matter; you are disturbing the fields and making the post-rain dew less breathtakingly beautiful.  
+🌊_Playing_Defence
 
-if this was nato approved, the cba and risk assessments need to be released, bc from China and Russia’s pov, getting the alliance into this mess is perfect, and they *know* British imperialism in a way Americans have forgotten.  
+🌀_Peace_Under_Pressure
 
-honestly Xi is having a great time like 🍿🍿🍿
+README.md
 
-not saying I’m 100% correct but it aligns with a favourable position to them both and I haven’t done badly for predicting the precise extent and degree of Russian and Chinese compromise across the alliance.  
+📅_letters_and_faultlines.md
 
-why do you think vets are being encouraged to confirm current data? I could list the circs over last 7 days that help open retrieval and fixing of my data.  
+🧿_didcot_attribution_discipline.md
 
-Putin and Xi didn’t even have to say their dick was bigger they just had to convince us to castrate ourselves.  
+🕊️_the_work_of_peace.md
 
-we need to remember who the fuck we are.  
+🇮🇪_Neutral_Ground
 
-and yes: bibi is compromised but all you need is for his own people to see what he agreed to whilst he benefited; the Arab spring was scary across MENA. he was just trailing new forms of “population management”. Israelis may not like knowing how they were impacted, even if they are 1000% on board for a genocide. doesn’t make you feel big to know someone else poked you into behaving thusly.  
+README.md
 
-Cameron in the uk, Trump in the USA, and neither had to know or understand full extent. Labour Together needs to declaimed to UK *everything*, because the timing of that written question answer with a series of “fuck Russia” decisions was not quiet.  
+⚖️_the_right_to_remain_neutral.md
 
-this is why dark money is dangero overall, even if what we aim to do with it is a good; you can take the lad out of the kgb but fuck me he has no idea how to operate in any other way.  
+🛰️_whose_ground_whose_cloud.md
 
-remember extreme dissociation from one’s own trauma is always more likely than actual formal psychopathy; I will allow the alliance to work that one out.  
+🧭_politics_beyond_the_spectrum.md
 
-some of you need more all encompassing 20th century European history lessons. the ussr was not *casual*.  
+🌀 Peace Under Pressure
 
-and of course he knows how to get potus - he’s been practicing on western young ladies. (you + me = icc?)  
+Contemporary security incidents, attribution discipline, historical trauma and the preservation of peaceful democratic relationships.
 
-scale it enough with data centres and he could believe he could take out any of us in the west.  
+📄 README.md
 
-we are so permissive for all of this when it’s done from our allies, but it is so easy to do it from a Russian point of view, and president Xi is just scarfing his popcorn at this point.  
+Cluster purpose
 
-Why interfere if it is a long-term benefit to the hundred year plan?  
+* Document the developing security situation across Britain and Ireland.
+* Maintain a distinction between verified incidents, investigative hypotheses and contemporaneous speculation.
+* Examine the wider political and security environment without presupposing causal relationships.
+* Preserve the historical and emotional context in which these incidents are being received.
+* Consider the consequences for British–Irish relations independently of eventual attribution.
+* Protect the legitimacy of peaceful constitutional aspirations.
+* Establish responsible reporting as a component of collective security.
+* Explain the relationship with the neighbouring 🇮🇪 Neutral Ground cluster.
 
-<!--whilst everything has gotten better since we decided we were going to go after everyone’s data, I will say that there are still some things in my house, and I will let the men guess which ones, which can be accessed. this is why I need IPT to actually check in all honesty who was doing what, because some of what was happening and which still happens is an absolute disregard for any form of human rights universality, but if it’s not you but you did something fucked up, you’re probably going to want to admit to the fucked up bit; there is often a bigger fish.
+Navigation and maintenance
 
-also v, ngl, if I was Alex karp my ego would be monumental rn. i’m not even happy to put out in full quite what has been prescribed to that one man, but you apparently are happy to put a whole list of things, including a vibrator technique. Shame, because it was getting quite impressive. (Russian bot farms be doing the most, man.)
+* Provide a short description of each node.
+* Identify the current evidential position.
+* Explain the status of original contemporaneous notes.
+* Provide dated updates when material findings change.
+* Maintain an outstanding verification register.
+* Allow expansion into further nodes if the security situation develops.
 
-An American who understands women’s bodies like that? I shall believe when I meet them in the flesh. I am a Thomas on this matter. --> 
+📅 📅_letters_and_faultlines.md
 
-i mean
+An evolving chronology of security incidents and their wider political, constitutional and international context.
 
-if the Americans are genuinely worried about some chips making themselves to China, perhaps we need to have a serious conversation about the degree of the data holdings which have very probably made themselves to Russia.  
+1. Incident chronology
 
-“my friend…”  
+* Establish the earliest relevant incidents.
+* Construct a dated chronology of the recent security alerts and postal incidents.
+* Include Northern Ireland, the Republic of Ireland and Great Britain where relevant.
+* Distinguish confirmed devices from threats, hoaxes and precautionary security alerts.
+* Record locations at an appropriate level of geographical detail.
+* Record official statements concerning possible relationships between incidents.
+* Identify incidents explicitly described as unrelated.
+* Avoid presenting geographical or temporal proximity as evidence of common authorship.
 
-that was an “oh ffs” for me.  
+2. Attribution chronology
 
-acting to protect the company which may be implicated, or acting to protect the data holdings that may be implicated, it’s not really enough, because what could have been done with a lack of restrictions on that data is incredibly dangerous. And I don’t know if you’ve noticed, but violation of ethics isn’t really something that Mr Putin has a huge fence up about.  
+* Establish when particular organisations were first mentioned.
+* Identify whether attribution originated with police, journalists, politicians or commentators.
+* Distinguish:
+    * Organisational resemblance.
+    * Investigative suspicion.
+    * Public claims of responsibility.
+    * Official attribution.
+    * Judicial findings.
+* Examine the distinction between Real IRA and New IRA references.
+* Maintain a dated register of any verified claims of responsibility.
+* Correct the original contemporaneous assumption concerning claimed responsibility.
+* Avoid interpreting the absence of a public claim as proof against any particular attribution.
 
-The public can’t just have things banned, the public needs to understand what the risk looks like, and they need to understand what’s actually being sorted to be achieved, and if NATO feels that there may still be people within its own environment who may be part of that problem, it is reaching the point at which it probably can’t do more about rooting people out, without also violating public trust when it comes to restrictions.  
+3. Irish constitutional and political chronology
 
-If NATO isn’t recognising it at a top level, it needs to start really examining what it’s actually there to achieve, if not security of the “North Atlantic” and allied partners.  
+* Triple Lock reform.
+* Parliamentary debates and legislative stages.
+* Referendum demands.
+* Public protests.
+* Proposed Irish military participation in Lebanon.
+* Contemporary discussion of Irish reunification.
+* Richard Neal’s comments concerning referendum majorities.
+* Distinguish political aspirations for broad consensus from the legal requirements of the Good Friday Agreement.
+* Stormont political developments.
+* Relevant British–Irish diplomatic developments.
 
-if the public needs to drag you all into the 21st century itself, that public will do it, although it is essentially struggling against anyone who is sleeping at the wheel on this risk that is presented by foreign relations.  
+4. Troubles legacy chronology
 
+* Omagh Bombing Inquiry developments.
+* Evidence concerning alleged covert-agent involvement.
+* Operation Kenova findings.
+* Stakeknife-related accountability.
+* Distinguish separate historical investigations and avoid conflating individuals or findings.
+* Troubles Bill legislative progression.
+* Outstanding questions concerning historical accountability and reconciliation.
+* Consider the emotional significance of these developments without attributing contemporary violence to them.
 
-[Ar aon nós.](https://vm.tiktok.com/ZGd4MUUau/)  
+5. International legal and political chronology
 
-I never said my roots were not complex; the tree will not move for a reason.  
+* Epstein disclosure litigation.
+* Phang v. Blanche.
+* DOJ reporting deadline of 10 December 2026.
+* Distinguish reporting deadlines from disclosure deadlines and changes in substantive law.
+* New York Times reporting concerning unreleased records.
+* Congressional oversight and legislative developments.
+* Potential international significance of further disclosures.
+* Record relevant international security developments where independently verified.
+* Do not imply coordination between these developments and Irish or British security incidents.
 
-[Agus ar an ceist “BBC”.](https://vm.tiktok.com/ZGd4MK9fk/)  
+6. Multidimensional security environment
 
-Anois… tá sé leadránach; ní spraoi é.  
+* Domestic political violence.
+* Transnational extremist networks.
+* Hostile state activity.
+* Private and commercial actors.
+* Cybersecurity threats.
+* Information manipulation.
+* Potential exploitation of existing political grievances.
+* Distinguish the existence of these threat categories from evidence of their involvement.
+* Avoid constructing a speculative suspect catalogue.
 
+7. Temporal convergence
+
+* Examine why the concentration of developments attracted attention.
+* Preserve the author’s original perception of unusual timing.
+* Consider ordinary explanations for overlapping events.
+* Examine legislative sequencing independently.
+* Distinguish demonstrable acceleration from normal parliamentary progression.
+* Avoid inferring motive or coordination from timing alone.
+* Record potential strategic consequences independently of responsibility.
+
+8. Contemporaneous authorial observations
+
+* Preserve original notes without retrospective sanitisation.
+* Record the author’s initial defensive reaction.
+* Acknowledge the influence of personal experience and historical knowledge.
+* Preserve the observation that some initial impressions may be wrong.
+* Distinguish subjective perceptions of organisational coherence from established findings.
+* Include the author’s reflection on decolonising her own responses to political violence.
+* Retain dated corrections alongside the original record.
+
+9. Rolling evidential register
+
+* Confirmed findings.
+* Officially reported but unresolved matters.
+* Contested accounts.
+* Authorial hypotheses.
+* Corrected assumptions.
+* Outstanding research.
+* Source provenance and dates.
+* Material changes since the previous update.
+
+🧿 🧿_didcot_attribution_discipline.md
+
+Existing methodological node — relocate and selectively supplement rather than rewrite.
+
+1. Preserve existing substantive content
+
+* Original evidential position.
+* Attribution discipline framework.
+* Distinction between incident resemblance and organisational responsibility.
+* Media reporting audit.
+* Source dependency and circular reporting.
+* Geopolitical context.
+* AI-assisted editorial workflows.
+* Historical organisational distinctions.
+* Networked security threats.
+* Public exhaustion and information integrity.
+* Practical solidarity.
+* Existing authorial observations and humour.
+* Original creation date.
+
+2. Supplement attribution principles
+
+* Shared constitutional aspirations do not establish shared responsibility.
+* Political proximity is not organisational identity.
+* Historical association is not contemporary operational responsibility.
+* A potential beneficiary is not necessarily a perpetrator.
+* A strategic consequence is not necessarily an intended objective.
+* Temporal proximity is not evidence of coordination.
+* Political coherence is not proof of common authorship.
+* The possibility of deliberate misattribution does not establish that misattribution has occurred.
+* Absence of public information is not proof of concealment.
+
+3. Responsible reporting on political organisations
+
+* Distinguish Sinn Féin from dissident republican organisations.
+* Explain why the political disagreements between these organisations matter.
+* Avoid attributing violence to an entire constitutional movement.
+* Apply equivalent standards to republican, loyalist and other political traditions.
+* Avoid using ethnicity, religion or political identity as substitutes for evidence.
+
+4. Reporting Epstein-related disclosures
+
+* Preserve survivor accountability as a central concern.
+* Distinguish sexual criminality from other documented relationships.
+* Separate:
+    * Criminal participation.
+    * Facilitation and concealment.
+    * Financial relationships.
+    * Lobbying.
+    * Political introductions.
+    * Institutional conflicts of interest.
+    * Incidental association.
+* Avoid guilt by association.
+* Avoid allowing fear of guilt by association to prevent legitimate scrutiny.
+* Distinguish the existence of records from findings established by their contents.
+* Do not assume what allied governments or intelligence services know.
+
+5. Emotional honesty and evidential discipline
+
+* Recognise that contemporary incidents can reactivate historical trauma.
+* Allow contemporaneous emotional observations to remain visible.
+* Distinguish emotional responses from factual assertions.
+* Correct mistakes transparently.
+* Avoid retrospective presentation of speculation as established knowledge.
+* Encourage correction without unnecessary interpersonal hostility.
+* Recognise that responsible reporting need not be emotionally sanitised.
+
+6. Migration requirements
+
+* Move from 🌊_Playing_Defence into 🌀_Peace_Under_Pressure.
+* Preserve filename.
+* Preserve original creation date.
+* Update last-updated date when substantive changes are made.
+* Repair relative links.
+* Update breadcrumbs.
+* Audit inbound references.
+* Add links to the chronology and peace nodes.
+* Add relevant cross-cluster references to 🇮🇪 Neutral Ground.
+
+🕊️ 🕊️_the_work_of_peace.md
+
+Historical accountability, collective trauma, constitutional consent and the practical preservation of British–Irish relationships.
+
+1. The human consequences of the Troubles
+
+* Acknowledge the depth and persistence of historical trauma.
+* Northern Irish communities.
+* Communities in the Republic of Ireland.
+* British communities and Irish diaspora populations.
+* Bereaved families.
+* Survivors of political violence.
+* Intergenerational consequences.
+* Unresolved accountability.
+* Avoid reducing the conflict to competing national narratives.
+* Recognise that contemporary security incidents can reactivate historical experiences.
+
+2. Organisational distinctions within republicanism
+
+* Historical republican movement.
+* Official and Provisional IRA split.
+* Continuity IRA.
+* Real IRA.
+* New IRA.
+* Constitutional Sinn Féin.
+* Republican Sinn Féin.
+* 32 County Sovereignty Movement.
+* Saoradh.
+* Distinguish documented organisational relationships from contested allegations.
+* Explain disagreement over the peace settlement.
+* Explain disagreement over democratic consent and political violence.
+* Recognise genuine historical ideological dissent.
+* Avoid treating republicanism as a single organisation or ideology.
+* Apply equivalent analytical discipline to loyalist organisations.
+
+3. Historical state accountability
+
+* Omagh inquiry.
+* Operation Kenova.
+* Stakeknife.
+* Historical intelligence infiltration.
+* Distinguish infiltration from institutional authorship of violence.
+* Distinguish documented misconduct from speculative contemporary involvement.
+* Recognise that genuine ideological dissent and state infiltration can coexist.
+* Historical RUC representation and community trust.
+* Patten reforms.
+* PSNI institutional development.
+* Preserve the distinction between historical scepticism and unsupported contemporary allegations.
+
+4. The Good Friday Agreement
+
+* Constitutional consent.
+* Parity of esteem.
+* Recognition of different identities.
+* Peaceful democratic participation.
+* Cross-border cooperation.
+* British–Irish institutional relationships.
+* Legal requirements for constitutional change.
+* Distinguish broad political consensus from legally required referendum thresholds.
+* Distinguish acceptance of peaceful processes from permanent acceptance of partition.
+* Recognise the legitimacy of peaceful reunification advocacy.
+* Recognise the legitimacy of peacefully advocating continued union.
+
+5. Listening to border communities
+
+* Prioritise the experiences of people living with the consequences.
+* Cross-border families.
+* Agricultural communities.
+* Local businesses.
+* Healthcare and public services.
+* Employment and mobility.
+* Infrastructure.
+* Historical memories.
+* Different constitutional aspirations within communities.
+* Avoid assuming that border populations possess a single collective political opinion.
+* Examine meaningful participation in determining their own future.
+
+6. Contemporary public safety
+
+* Recognise the work of police officers responding to security incidents.
+* Examine PSNI public communication.
+* Preserve the author’s acknowledgement of useful public awareness measures.
+* Distinguish historical institutional concerns from the conduct of individual staff.
+* Recognise risks to postal and delivery workers.
+* Royal Mail.
+* An Post.
+* Commercial delivery networks.
+* Sorting and distribution staff.
+* Christmas-period pressures.
+* Potential disruption to essential deliveries.
+* Avoid asserting disruption where it has not been established.
+* Practical public safety information from official sources.
+
+7. British–Irish collective security
+
+* Geographical proximity.
+* Maritime security.
+* Infrastructure resilience.
+* Energy relationships.
+* Cross-border public safety.
+* Civilian protection.
+* Organised crime prevention.
+* Intelligence and policing cooperation subject to appropriate oversight.
+* Distinguish security cooperation from compulsory military alignment.
+* Recognise that geographical proximity survives constitutional change.
+* Examine the consequences of deteriorating diplomatic relationships.
+* Examine social cohesion as a component of resilience.
+
+8. Emotional and political de-escalation
+
+* Acknowledge that people will say things which upset one another.
+* Recognise historical prejudices and defensive national reactions.
+* Avoid assigning collective responsibility.
+* Avoid weaponising historical trauma.
+* Preserve the ability to disagree without withdrawing mutual recognition.
+* Consider how polarisation could be exploited by different actors.
+* Avoid treating possible exploitation as evidence of particular authorship.
+* Recognise that maintaining communication is valuable regardless of attribution.
+
+9. Authorial position
+
+* Preserve the author’s ambivalence and self-reflection.
+* British identity and Irish heritage.
+* Avoid claiming authority over Irish constitutional choices.
+* Recognise the importance of listening to affected communities.
+* Reject the proposition that women’s and children’s safety must automatically be sacrificed for political freedom.
+* Distinguish understanding from endorsement.
+* Retain the observation that neighbours need not agree politically to assist one another.
+* Preserve the central authorial formulation:
+
+We are a bunch of islands together. We are a lot stronger together if we can at least talk and communicate with each other, like we’re all on an equal footing as human beings.
+
+🇮🇪 Neutral Ground
+
+Military neutrality, technological dependency, territorial sovereignty and democratic authority over strategic infrastructure.
+
+📄 README.md
+
+Cluster purpose
+
+* Examine Irish neutrality in its historical and cultural context.
+* Explain Britain’s own military alignment rather than treating it as the default.
+* Examine the relationship between military sovereignty and digital infrastructure.
+* Distinguish technological investment from consent to particular technological uses.
+* Consider environmental and economic consequences.
+* Examine concentrated commercial and political power.
+* Establish democratic consent as a recurring analytical question.
+* Recognise the importance of local communities.
+* Explain the relationship with 🌀 Peace Under Pressure.
+
+Foundational questions
+
+* Who owns the infrastructure?
+* Who controls its use?
+* Whose territory and resources sustain it?
+* Who receives its benefits?
+* Who bears its risks?
+* Who can impose restrictions?
+* Who can withdraw consent?
+* What information is available to the people affected?
+
+⚖️ ⚖️_the_right_to_remain_neutral.md
+
+The historical, cultural, constitutional and strategic significance of Irish military neutrality.
+
+1. Why Britain is not neutral
+
+* Reverse the conventional British framing.
+* Treat British military alignment as historically constructed.
+* British imperial expansion.
+* Maritime supremacy.
+* Protection of international trade routes.
+* Overseas military infrastructure.
+* Expeditionary military traditions.
+* Intelligence and diplomatic networks.
+* Defence relationships with colonies and dominions.
+* Distinguish territorial defence from the protection of overseas interests.
+
+2. From British imperial power to Atlantic alignment
+
+* Britain’s changing economic and military position.
+* First World War.
+* Second World War.
+* Increasing American strategic predominance.
+* European reconstruction.
+* Soviet expansion.
+* British participation in constructing NATO.
+* Labour government and Ernest Bevin.
+* Atlantic Charter.
+* UKUSA Agreement.
+* Dunkirk Treaty.
+* Brussels Treaty.
+* NATO establishment.
+* Commonwealth transformation.
+* Suez Crisis.
+* UK–US nuclear cooperation.
+* Distinguish NATO from bilateral intelligence and military arrangements.
+* Examine institutional continuities without treating NATO simply as the continuation of empire.
+
+3. Irish independence and neutrality
+
+* British imperial rule in Ireland.
+* Irish independence movement.
+* First World War and recruitment.
+* Conscription opposition.
+* Neither King nor Kaiser.
+* Independence and partition.
+* Sovereignty over military participation.
+* Irish strategic vulnerability.
+* Neutrality as an assertion of independent statehood.
+* Distinguish neutrality from pacifism and isolationism.
+
+4. Ireland and NATO
+
+* Ireland’s original non-participation.
+* Significance of partition.
+* Concerns about guaranteeing the territorial status quo.
+* Historical approaches to American bilateral defence arrangements.
+* Ireland’s subsequent UN membership.
+* Peacekeeping tradition.
+* Partnership for Peace.
+* Practical cooperation without NATO membership.
+* Recognise the historical contingency of both British and Irish choices.
+
+5. Fascism, Spain and the Second World War
+
+* British and Irish non-intervention in the Spanish Civil War.
+* Individual volunteers from both countries.
+* Irish participation on both sides.
+* Correct the original numerical assumption concerning Irish volunteers.
+* Distinguish government policy from individual moral action.
+* Britain’s reasons for entering the Second World War.
+* Ireland’s reasons for remaining neutral.
+* Allied military priorities.
+* Jewish refugee and rescue policies.
+* Distinguish defeating Nazism from entering the war specifically to rescue Jews.
+* Outstanding research concerning the Allied advance and concentration camp liberation.
+* Reject competitive national moral exceptionalism.
+* Avoid moral equivalence between Nazi Germany and the Allied powers.
+* Reject instrumentalisation of the Holocaust in contemporary British–Irish arguments.
+
+6. The Triple Lock
+
+* Historical development.
+* Statutory foundations.
+* Government approval.
+* Dáil approval.
+* UN authorisation.
+* Applicable deployment thresholds and exceptions.
+* Relationship with constitutional provisions.
+* Distinguish statutory safeguards from constitutional entrenchment.
+* Government arguments concerning foreign vetoes.
+* Opposition arguments concerning safeguards against alignment.
+* Distinguish legal authority from democratic legitimacy.
+
+7. Previous referendum assurances
+
+* Nice Treaty referendums.
+* Seville Declaration.
+* Lisbon Treaty referendums.
+* Irish neutrality guarantees.
+* Political assurances concerning military participation.
+* Examine continuity of democratic consent.
+* Distinguish legal commitments from political commitments.
+* Examine whether contemporary reform changes the basis upon which earlier consent was secured.
+
+8. Contemporary legislative reform
+
+* Construct a verified legislative chronology.
+* Dáil debates.
+* Committee proceedings.
+* Amendments.
+* Voting records.
+* Referendum proposals.
+* Cross-party opposition.
+* Public protests.
+* Government justification.
+* Seanad proceedings.
+* Presidential consideration.
+* Commencement provisions.
+* Verify the reported six-week timeframe.
+* Distinguish passage through one parliamentary chamber from enacted law.
+
+9. Lebanon and the changing character of deployments
+
+* Existing UNIFIL arrangements.
+* Prospective successor arrangements.
+* EU training and advisory proposals.
+* Peacekeeping.
+* Peace enforcement.
+* Force protection.
+* Command structures.
+* Legal mandates.
+* Permitted use of force.
+* Distinguish armed UN peacekeepers from other armed military deployments.
+* Examine the amendment concerning UN authorisation for peace enforcement.
+* Establish which activities are possible under existing legislation.
+* Distinguish continuity of presence from continuity of military purpose.
+
+10. Cultural significance of neutrality
+
+* Neutrality as part of the historical rationale for independent Irish statehood.
+* Resistance to incorporation into another power’s military objectives.
+* British and American institutional continuities.
+* Examine why alignment can be culturally sensitive.
+* Distinguish objection to military frameworks from objection to humanitarian objectives.
+* Use the author’s British realignment analogy to illustrate cultural magnitude, not geopolitical equivalence.
+* Recognise differing Irish interpretations of neutrality.
+* Avoid claiming uniform public opinion.
+
+11. Competing conceptions of sovereignty
+
+* Sovereignty through freedom to deploy.
+* Sovereignty through freedom from military alignment.
+* Parliamentary authority.
+* Popular consent.
+* International legal safeguards.
+* Institutional independence.
+* Reversibility of military commitments.
+* Distinguish military cooperation from compulsory alignment.
+
+🛰️ 🛰️_whose_ground_whose_cloud.md
+
+Digital infrastructure, military dependencies, environmental consequences and the distribution of strategic power.
+
+1. Data infrastructure as physical infrastructure
+
+* Reject the treatment of data as immaterial.
+* Data centres occupy land.
+* Require energy.
+* Require water and cooling.
+* Require physical networks.
+* Depend upon hardware supply chains.
+* Depend upon labour and maintenance.
+* Examine the relationship between digital infrastructure and territorial sovereignty.
+* Preserve the author’s observation concerning fields and post-rain dew.
+
+2. Ownership, control and use
+
+* Distinguish physical ownership from operational control.
+* Corporate ownership.
+* Beneficial ownership.
+* Infrastructure operators.
+* Cloud service providers.
+* Customers and subcontractors.
+* Applicable jurisdictions.
+* Contractual control.
+* Foreign governmental access.
+* Distinguish ownership from actual military use.
+* Identify gaps in public visibility.
+
+3. Military and dual-use workloads
+
+* Ordinary civilian computing.
+* Commercial AI development.
+* Domestic cybersecurity.
+* International civilian security cooperation.
+* Foreign military computing.
+* Intelligence processing.
+* Military research and development.
+* Dual-use technologies.
+* Establish whether relevant workloads occur in Ireland.
+* Examine whether their existence is publicly disclosed.
+* Distinguish documented uses from hypothetical uses.
+* Consider implications for military neutrality.
+
+4. Digital consent and withdrawal
+
+* Can Ireland determine what infrastructure facilitates?
+* Can Ireland restrict particular customers?
+* Can Ireland restrict particular end uses?
+* Can civilian and military workloads be separated?
+* Can geographical processing restrictions be enforced?
+* Can existing permissions be revised?
+* Can contracts be terminated?
+* Can compliance be independently audited?
+* Can the public receive meaningful information?
+* Distinguish technical feasibility from legal authority.
+* Examine encryption, shared infrastructure and distributed computing.
+* Avoid converting oversight into indiscriminate civilian surveillance.
+
+5. International law and Palestine
+
+* ICJ advisory opinion concerning the occupied Palestinian territory.
+* State obligations concerning non-assistance.
+* Potential relevance of digital services.
+* Distinguish ordinary commercial activity from material assistance to unlawful conduct.
+* Examine possible end-use restrictions.
+* Examine export controls and sanctions frameworks.
+* Establish jurisdiction and enforcement mechanisms.
+* Do not assert that Irish facilities support particular Israeli military activities without evidence.
+* Examine whether Ireland could withdraw consent if such activities were established.
+
+6. Environmental consequences
+
+* Electricity demand.
+* Grid capacity.
+* Water consumption.
+* Cooling requirements.
+* Land use.
+* Agricultural consequences.
+* Local environmental impacts.
+* Energy prices and competing demand.
+* Carbon emissions.
+* Fossil fuel dependencies.
+* Oil and gas interests.
+* Opportunity costs.
+* Distribution of environmental burdens.
+* Local community participation.
+* Distinguish national economic benefits from local consequences.
+
+7. Concentrated capital and overlapping interests
+
+* Technology companies.
+* Cloud providers.
+* Semiconductor manufacturers.
+* Defence contractors.
+* Energy companies.
+* Investment funds.
+* Financial institutions.
+* Lobbying organisations.
+* Examine beneficial ownership and investment relationships.
+* Examine conflicts of interest.
+* Examine the distribution of economic benefits.
+* Distinguish overlapping interests from evidence of coordinated misconduct.
+* Examine whether concentrated ownership constrains regulatory autonomy.
+
+8. AI regulation and reciprocal security obligations
+
+* MI5 warnings concerning AI-enabled threats.
+* Lowering barriers to harmful activity.
+* Commercial availability of increasingly capable systems.
+* Distinguish hardware capacity from product functionality.
+* AI agents and autonomous systems.
+* Provider responsibility.
+* Upstream product safety.
+* Downstream policing and intelligence costs.
+* Regulation as risk reduction rather than risk elimination.
+* Avoid technical instructions concerning harmful activities.
+* Distinguish hypothetical risks from established incidents.
+
+9. Transatlantic regulatory reciprocity
+
+* American strategic arguments for hosting infrastructure abroad.
+* American commercial interests.
+* European regulatory sovereignty.
+* Irish military neutrality.
+* International distribution of technological risks.
+* Distribution of security costs.
+* Examine the tension between demanding infrastructure access and resisting product regulation.
+* Distinguish normative reciprocity from established international legal obligations.
+* Examine whether security dependencies are reciprocal or asymmetric.
+
+10. Cybersecurity and civil liberties
+
+* Serious disruption of electronic systems.
+* Legal distinctions between cybercrime and terrorism.
+* Food and medicine refrigeration.
+* Healthcare systems.
+* Banking infrastructure.
+* Energy systems.
+* Communications.
+* Autonomous financial activity as a prospective risk.
+* Transaction monitoring.
+* Government access to financial information.
+* Freezing and seizure powers.
+* Privileged access vulnerabilities.
+* Distinguish security improvements from expansion of state authority.
+* Examine different national and cultural tolerances for surveillance.
+* Avoid transferring responsibility for systemic technological risks entirely to individuals.
+
+11. Epstein disclosures and strategic transparency
+
+* Preserve survivor accountability.
+* Examine documented technology relationships.
+* Examine documented defence-sector relationships.
+* Distinguish investments from introductions and personal associations.
+* Examine lobbying and access to elected representatives.
+* Potential British and European interests.
+* Potential conflicts of interest.
+* Institutional due diligence.
+* Distinguish political scrutiny from allegations of sexual criminality.
+* Do not speculate about the contents of unreleased records as established facts.
+* Do not assume what allied intelligence services know.
+* Cross-reference the legal chronology rather than duplicating it.
+
+12. Strategic commitments under uncertainty
+
+* Information available to decision-makers.
+* Timing of commitments.
+* Parliamentary scrutiny.
+* Public transparency.
+* Contractual review.
+* Reversibility.
+* Exit mechanisms.
+* Regulatory independence.
+* Contingency planning.
+* Distinguish demonstrable dependencies from hypothetical dependencies.
+* Examine whether new information could trigger reconsideration.
+* Avoid implying that Irish legislative decisions were coordinated with American legal proceedings.
+
+13. Local democratic agency
+
+* Who benefits?
+* Who pays?
+* Who bears environmental consequences?
+* Who determines permitted uses?
+* Who can refuse?
+* Who can change the terms?
+* Who can withdraw consent?
+* Consider the relationship between national sovereignty and local participation.
+* Preserve the distinction between economic development and compulsory acceptance of its consequences.
+
+🧭 🧭_politics_beyond_the_spectrum.md
+
+Political coordinates, historical inheritance and the limitations of cross-cultural ideological classification.
+
+1. Limitations of the conventional political spectrum
+
+* Retain the usefulness of left–right classification.
+* Reject its use as an exhaustive description.
+* Distinguish ideological degree from ideological composition.
+* Distinguish policy style from policy intensity.
+* Distinguish absolute positions from relative positions.
+* Recognise that similar electoral territory can contain different political traditions.
+* Recognise that different political traditions can converge on particular policies.
+
+2. Multidimensional political framework
+
+* Economic organisation.
+* Redistribution.
+* Market liberalism.
+* Public ownership.
+* Anti-imperialism.
+* National sovereignty.
+* Cultural traditionalism.
+* Gender politics.
+* Sexual autonomy.
+* Civil liberties.
+* State authority.
+* Military alignment.
+* Military interventionism.
+* Environmental sustainability.
+* Technological governance.
+* Historical and institutional inheritance.
+
+3. Irish republicanism and political complexity
+
+* Distinguish national liberation from other forms of liberation.
+* Economic radicalism.
+* Anti-capitalism.
+* Anti-imperialism.
+* Social traditionalism.
+* Religious and cultural inheritance.
+* Gender roles.
+* Sexuality.
+* Avoid treating Irish republican movements as ideologically uniform.
+* Preserve the author’s observation that revolutionary politics does not necessarily imply revolutionary gender politics.
+* Retain the distinction between criticism of a political movement and opposition to its constitutional aspiration.
+
+4. Feminist and queer perspectives
+
+* National liberation and personal liberation.
+* Women’s autonomy.
+* Reproductive autonomy.
+* Domestic gender roles.
+* Unpaid labour.
+* Sexual freedom.
+* Distinguish collective political emancipation from individual emancipation.
+* Preserve the author’s ambivalence about cultural belonging.
+* Avoid generalising about Irish men or particular political movements.
+* Recognise that similar tensions occur internationally.
+
+5. British–Irish social policy comparisons
+
+* Historical abortion access.
+* Irish women travelling to Britain for abortion care.
+* Marriage equality.
+* Distinguish Great Britain from Northern Ireland.
+* Correct the original marriage equality chronology.
+* Distinguish formal legal rights from practical access.
+* Regional differences.
+* Religious and cultural variation.
+* Avoid presenting either country as uniformly socially progressive or conservative.
+
+6. American political coordinates
+
+* Democratic Party as an illustrative comparison.
+* Social liberalism.
+* Marriage equality.
+* Reproductive rights.
+* Market-based healthcare.
+* Economic liberalism.
+* Industrial policy.
+* Military strength.
+* International leadership.
+* Distinguish American domestic political classifications from British interpretations.
+* Recognise that social progressivism does not necessarily imply economic socialism or military restraint.
+
+7. Labour and the Greens
+
+* Different historical origins.
+* Labour movement within imperial Britain.
+* Working-class participation in imperial economic structures.
+* Historical anti-imperialist traditions within Britain.
+* Industrial employment and redistribution.
+* Ecological politics.
+* Environmental limits.
+* Economic growth.
+* Neoliberalism as a later analytical layer.
+* Distinguish redistribution from opposition to extraction.
+* Examine differences in both degree and political philosophy.
+* Preserve the author’s assessment of contemporary convergence as a proposition for examination.
+
+8. Conservatives and Reform
+
+* Different traditions within the British right.
+* Institutional conservatism.
+* Economic liberalism.
+* National conservatism.
+* Free-market politics.
+* American ideological influences.
+* Strategic sovereignty.
+* Domestic ownership.
+* Military philosophy.
+* Distinguish military capability from interventionism.
+* Distinguish nationalism from national economic autonomy.
+* Preserve the author’s distinction between overall political positioning and policy-specific style.
+* Examine whether differences in defence policy are qualitative rather than simply differences of degree.
+
+9. Labour, Conservatives and Liberal Democrats
+
+* Potential convergence between Labour and Conservative strategic objectives.
+* Distinguish convergence of policy from convergence of ideology.
+* Different justifications for similar policy choices.
+* Different implementation mechanisms.
+* Liberal political traditions.
+* Civil liberties.
+* Relative positioning against incumbent governments.
+* Examine the author’s proposition of a domestic British reference point.
+* Avoid equating that reference point with ideological neutrality.
+* Establish contemporary comparisons through documented policy and parliamentary records.
+
+10. Political coordinates across national boundaries
+
+* British interpretations of Irish politics.
+* British interpretations of American politics.
+* American interpretations of European politics.
+* Different historical experiences of state power.
+* Different experiences of imperialism.
+* Different relationships with military alliances.
+* Different understandings of liberty.
+* Different tolerances for surveillance.
+* Avoid importing domestic political classifications without translation.
+
+11. Democratic consent and cultural sovereignty
+
+* Parliamentary authority versus popular consent.
+* Cultural significance of strategic traditions.
+* Historical referendum assurances.
+* Local participation.
+* Constitutional self-determination.
+* Military neutrality.
+* Technological sovereignty.
+* Recognition of different political identities.
+* Distinguish consent to economic development from consent to every associated use.
+* Recognise the right of communities to disagree with external strategic priorities.
+
+12. Authorial synthesis
+
+* Understanding is not endorsement.
+* Criticism is not necessarily rejection of a constitutional aspiration.
+* Shared political objectives do not establish identical moral frameworks.
+* Political movements need not be wholly accepted or wholly rejected.
+* Avoid romanticising political traditions.
+* Avoid demonising political traditions.
+* Preserve intellectual independence.
+* Maintain the capacity for cross-cultural communication.
+
+🔗 Cross-cluster linking plan
+
+Origin	Destination	Purpose
+📅 Letters and Faultlines	⚖️ Right to Remain Neutral	Context for legislative and constitutional developments.
+📅 Letters and Faultlines	🛰️ Whose Ground, Whose Cloud	International disclosure chronology and strategic transparency.
+🧿 Didcot	🧭 Politics Beyond the Spectrum	Avoiding ideological and organisational conflation.
+🧿 Didcot	🛰️ Whose Ground, Whose Cloud	Reporting commercial relationships and technological risks.
+🕊️ Work of Peace	⚖️ Right to Remain Neutral	Security cooperation without compulsory alignment.
+🕊️ Work of Peace	🧭 Politics Beyond the Spectrum	Cross-cultural understanding and democratic consent.
+⚖️ Right to Remain Neutral	🛰️ Whose Ground, Whose Cloud	Relationship between military and digital sovereignty.
+🛰️ Whose Ground, Whose Cloud	🧭 Politics Beyond the Spectrum	Capital, sovereignty, environmental politics and civil liberties.
+
+Cross-links should indicate shared analytical context, not established causal relationships between security incidents and political developments.
+
+🛡️ Protocol integrity and drafting requirements
+
+Apply across all eight nodes:
+
+* Polaris house style.
+* Standard metadata and scope statements.
+* Appropriate Constellations and Stardust sections.
+* Relative cross-links.
+* Correct breadcrumbs.
+* Survivor authorship footer.
+* Preserve original contemporaneous notes.
+* Preserve meaningful authorial language, including humour and profanity.
+* Do not retrospectively manufacture certainty.
+* Separate authorial reflection from independently established findings.
+* Identify all substantive corrections.
+* Preserve unresolved questions.
+* Avoid unnecessary duplication between nodes.
+* Maintain source provenance.
+* Distinguish historical research from contemporary reporting.
+* Record the date of each material evidential update.
+* Do not silently overwrite earlier interpretations.
+
+📋 Pre-drafting verification register
+
+Research area	Outstanding work
+Security incidents	Full primary-source chronology and current attribution status.
+Republican organisations	Historical and contemporary organisational relationships.
+Omagh and Kenova	Precise distinction between investigations, allegations and findings.
+Troubles Bill	Legislative stages and current provisions.
+Irish reunification	Parliamentary developments and referendum requirements.
+Spanish Civil War	Volunteer figures and government non-intervention policies.
+WWII	Specific claim concerning Allied advances and camp liberation.
+British military alignment	Primary historical sources and institutional continuities.
+Triple Lock	Final legislative text, amendments and commencement provisions.
+Referendum assurances	Original Nice, Seville and Lisbon documents.
+Lebanon	Prospective mandates and legal deployment requirements.
+Data centres	Ownership, actual workloads, jurisdiction and contractual controls.
+Environmental impacts	Irish energy, water, land and infrastructure data.
+AI security	MI5 statements and contemporary regulatory frameworks.
+Epstein	Legal docket, disclosure status and documented commercial relationships.
+Political comparisons	Contemporary party policies and parliamentary records.
+
+🌌 Overall editorial position
+
+The two clusters should retain their own identities.
+
+🌀 Peace Under Pressure concerns what is happening, how we understand it, how we report it and how we preserve peace.
+
+🇮🇪 Neutral Ground concerns who possesses the authority to determine military, technological and economic arrangements, and whether that authority remains meaningful under contemporary conditions.
+
+Their common foundation is democratic agency, historical understanding, evidential discipline and mutual recognition.
+
+Planning status: eight initial Markdown nodes, including two READMEs and the relocated Didcot node. The allocation of material above is my proposed editorial structure based on our conversation. The historical and contemporary claims requiring further verification have been retained as research tasks rather than settled findings. No files have yet been created, renamed, relocated or overwritten.
