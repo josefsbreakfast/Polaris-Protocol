@@ -121,4 +121,8 @@ And whatever you think of him or of the Medinat: Eisenkot is about to be the fir
 
 He is not uncomplicated, and his politics are not going to appear progressive in the context of the West, but this is still a very important step for the people living within the land under the jurisdiction he is seeking to lead.  
 
+[If you were looking for a moment where change may be possible, this is the closest for quite some time.](https://www.timesofisrael.com/eisenkot-would-be-israels-first-mizrahi-pm-but-wheres-his-obama-moment/)  
+
+I don’t know what this means for Palestinians; the humanitarian crisis is so very acute, and deescalation is beyond necessary.  
+
 - - -  
