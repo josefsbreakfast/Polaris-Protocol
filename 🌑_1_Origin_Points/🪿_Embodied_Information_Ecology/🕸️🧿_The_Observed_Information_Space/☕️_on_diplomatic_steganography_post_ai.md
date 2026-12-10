@@ -116,3 +116,9 @@ watching the international alt right fall over themselves to out-bigot each othe
 the encryption worked because the adverse parties were largely too sexist and too racist to apply neurones.  
 
 - - -  
+
+And whatever you think of him or of the Medinat: Eisenkot is about to be the first Mizrahi Jewish PM. His parents are from the MENA region.  
+
+He is not uncomplicated, and his politics are not going to appear progressive in the context of the West, but this is still a very important step for the people living within the land under the jurisdiction he is seeking to lead.  
+
+- - -  
