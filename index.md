@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-10 11:42:24 UTC_
+_Generated on 2026-12-10 13:15:06 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -2498,6 +2498,7 @@ _Generated on 2026-12-10 11:42:24 UTC_
         - [`🎼_multiregister_leadership_trends.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/.🌱_Still_Growing/🎼_multiregister_leadership_trends.md)
       - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/README.md)
       - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/notes.txt)
+      - [`☕️_on_diplomatic_steganography_post_ai.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/☕️_on_diplomatic_steganography_post_ai.md)
       - [`🇺🇦_bombing_the_bot_farms.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/🇺🇦_bombing_the_bot_farms.md)
       - [`🍿_supressing_the_halftime_show.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/🍿_supressing_the_halftime_show.md)
       - [`🎖️_very_modern_major_general.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/🎖️_very_modern_major_general.md)
