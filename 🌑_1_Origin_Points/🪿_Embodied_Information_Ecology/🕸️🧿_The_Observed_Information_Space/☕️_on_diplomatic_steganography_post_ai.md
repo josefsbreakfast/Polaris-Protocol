@@ -14,16 +14,16 @@ There are two parts from Arabic, first is included *in* the language itself:
 
 قُلِ الْحَقَّ وَإِنْ كَانَ مُرًّا  
 Qul al-ḥaqqa wa-in kāna murran.  
-“Speak the truth, even if it is bitter.”  
+“Speak the truth, even if it is bitter.”   
 
 “Out beyond ideas of wrongdoing and rightdoing, there is a field. I’ll meet you there.”  
 
 Original Persian:  
 
-“از کفر و ز اسلام برون صحرایی‌ست
-ما را به میان آن فضا سودایی‌ست
-عارف چو بدان رسید سر را بنهد
-نه کفر و نه اسلام و نه آنجا جایی‌ست”
+“از کفر و ز اسلام برون صحرایی‌ست  
+ما را به میان آن فضا سودایی‌ست  
+عارف چو بدان رسید سر را بنهد  
+نه کفر و نه اسلام و نه آنجا جایی‌ست”  
 
 “Beyond unbelief and Islam, there is a wilderness.  
 In the midst of that expanse, we have a longing.  
@@ -34,23 +34,37 @@ cf: Barks’.
 
 - - -  
 
-ate extension.
-6 December — 17:00
-Scheduled Yashar party meeting.
-6 December — 19:05
-Early public report confirming Eisenkot's notification to Herzog.
-6 December — 19:26
+5 December — 08:45.  
+MI6 speech scheduled to begin.  
+5 December — 09:05.  
+MI6 speech scheduled to conclude.  
+6 December — 15:03.  
+Reports that Eisenkot was considering requesting a mandate extension.  
+6 December — 17:00.  
+Scheduled Yashar party meeting.  
+6 December — 19:05.  
+Early public report confirming Eisenkot's notification to Herzog.  
+6 December — 19:26.  
 Times of Israel confirms the announcement.
-6 December — 21:46
-Times of Israel publishes the telephone conversation transcript.
-6 December — 21:59
-Eisenkot's original mandate deadline.
+6 December — 21:46.  
+Times of Israel publishes the telephone conversation transcript.  
+6 December — 21:59.  
+Eisenkot's original mandate deadline.  
 
 - - -  
 
 Wider picture:  
 
-Foreign ministers discussed regional security coordination. ￼
+Date Actors Development
+5 Dec Syria–Israel.  
+President Ahmed al-Sharaa said Syria was waiting for a new Israeli government before signing a security agreement. ￼
+5 Dec Iran–US Iran's foreign minister indicated that negotiations remained possible, but that trust in Washington was absent. ￼
+5 Dec UN–Iran–US António Guterres proposed a possible exchange involving reopening Hormuz and recognition of Iranian civilian uranium enrichment rights. ￼
+5 Dec Saudi Arabia–Pakistan–Turkey–Egypt Foreign ministers met to discuss regional de-escalation and mediation. ￼
+5 Dec Iran–Saudi Arabia–Pakistan–Egypt–Turkey–Qatar Six-country foreign minister meeting on the sidelines of the Doha Forum. ￼
+5 Dec Syria–Qatar Al-Sharaa met the Qatari Emir. ￼
+5 Dec Syria–Turkey Turkish foreign minister Hakan Fidan met Al-Sharaa. ￼
+5 Dec Iraq–Saudi Arabia Foreign ministers discussed regional security coordination.
 5 Dec Israel Six Knesset members announced their intention to join Eisenkot's Yashar party. ￼
 6 Dec Iran–Saudi Arabia Bilateral consultations concerning regional stability were reported. ￼
 6 Dec Iran–US Iran's deputy foreign minister reiterated that a proposed rapid cessation of hostilities remained available. ￼
@@ -92,3 +106,6 @@ Could be just poetry and coincidence. I did think it was rather fun, though.
 Meanwhile X doesn’t like calligraphy, apparently.  
 
 - - -  
+
+I’m ready for my coffee in Doha.  
+
