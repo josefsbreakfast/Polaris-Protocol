@@ -24,7 +24,15 @@ Déan níos lú.
 
 PrEP is not merely cost-effective. Ireland’s own health technology assessment concluded that it was cost-saving. Restricting access risks creating avoidable long-term healthcare expenditure alongside preventable physical and psychological harm.
 
-Sources: hiqa.ie +2
+Sources:  
+
+https://www.hiqa.ie/sites/default/files/2019-06/PrEP-HTA.pdf  
+
+https://www.valueinhealthjournal.com/article/S1098-3015%2821%2900144-3/fulltext  
+
+
+[? 403] - https://prelive.oireachtas.ie/en/debates/question/2026-03-03/815/  
+
 
 Methodological caveat: The lifetime treatment estimate uses UK-derived data adapted for the Irish economic model. The 173 infections prevented is a historical modelled projection, not a verified count of infections prevented to date. The €73.2 million figure is my calculation of gross potential savings, not net savings.  
 
