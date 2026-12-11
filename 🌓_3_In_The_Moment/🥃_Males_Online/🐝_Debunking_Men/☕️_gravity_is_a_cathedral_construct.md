@@ -9,3 +9,8 @@ it was the other person that heard it, against periods of silence of the two peo
 anyway: genetic determinism is literally like if you believe god put fossils in the ground to test our faith but make it a falsifiable claim that science was already roundly rejected and moved on from.  
 
 yall just needed one biology degree.  
+
+really i was here about the bits to do with taxes and how you’re all defo very poor, but the “let’s ignore the last century of science” was distracting to me.  
+
+can the humanities *please* stop asserting that it can tinker with whether or not gravity exists, and while we’re here: genetic determinism is not a thing, at this moment it is disproven, it is false, we have moved on, and you can get textbooks on embryology or watch videos on YouTube if you need to fully appreciate how ridiculous you all sound by insisting that genes at fusion output the adult brain.  
+
