@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-10 14:24:37 UTC_
+_Generated on 2026-12-11 06:05:48 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -4252,6 +4252,8 @@ _Generated on 2026-12-10 14:24:37 UTC_
       - [**🧾_The_Cost_Of_Life/**](🌓_3_In_The_Moment/📲_Press_Matters/🌱_Prosocial_Roots/🧾_The_Cost_Of_Life/)
         - [`README.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌱_Prosocial_Roots/🧾_The_Cost_Of_Life/README.md)
         - [`notes.txt`](🌓_3_In_The_Moment/📲_Press_Matters/🌱_Prosocial_Roots/🧾_The_Cost_Of_Life/notes.txt)
+      - [**🩸_The_Cost_Of_No_PrEP/**](🌓_3_In_The_Moment/📲_Press_Matters/🌱_Prosocial_Roots/🩸_The_Cost_Of_No_PrEP/)
+        - [`notes.txt`](🌓_3_In_The_Moment/📲_Press_Matters/🌱_Prosocial_Roots/🩸_The_Cost_Of_No_PrEP/notes.txt)
       - [`README.md`](🌓_3_In_The_Moment/📲_Press_Matters/🌱_Prosocial_Roots/README.md)
     - [**🏆_Good_Sports/**](🌓_3_In_The_Moment/📲_Press_Matters/🏆_Good_Sports/)
       - [**⚽️_2026_World_Cup/**](🌓_3_In_The_Moment/📲_Press_Matters/🏆_Good_Sports/⚽️_2026_World_Cup/)
