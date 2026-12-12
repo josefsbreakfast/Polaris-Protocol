@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-12 13:25:16 UTC_
+_Generated on 2026-12-12 13:37:26 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -2683,7 +2683,7 @@ _Generated on 2026-12-12 13:25:16 UTC_
         - [`🫂_mixed_gender_queer_sociality_as_radicalisation_antidote.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀_Embodiment/🐝_Body_Politic/🫂_mixed_gender_queer_sociality_as_radicalisation_antidote.md)
       - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀_Embodiment/README.md)
       - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀_Embodiment/notes.txt)
-      - [`🌳_treebeard_and_sycamore_gap.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀_Embodiment/🌳_treebeard_and_sycamore_gap.md)
+      - [`🌳_mind_the_ents.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀_Embodiment/🌳_mind_the_ents.md)
       - [`🥮_mooncakes_and_oranges.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀_Embodiment/🥮_mooncakes_and_oranges.md)
     - [**🫀♻️_The_Body_In_The_Loop/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀♻️_The_Body_In_The_Loop/)
       - [**.🌱_Still_Growing/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀♻️_The_Body_In_The_Loop/.🌱_Still_Growing/)
