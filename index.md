@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-12 09:56:06 UTC_
+_Generated on 2026-12-12 11:22:43 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -942,6 +942,7 @@ _Generated on 2026-12-12 09:56:06 UTC_
       - [`➰_psychonetic_loop.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/➰_psychonetic_loop.md)
       - [`🌀_absorption_and_selective_sacrifice.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🌀_absorption_and_selective_sacrifice.md)
       - [`🌙_draining_the_high_priestess.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🌙_draining_the_high_priestess.md)
+      - [`🍄_mouldbug_2_0.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🍄_mouldbug_2_0.md)
       - [`📥_ai_vs_work.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/📥_ai_vs_work.md)
       - [`🗑️_the_case_for_binface.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🗑️_the_case_for_binface.md)
       - [`🧢_big_daddy_nato.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🧢_big_daddy_nato.md)
