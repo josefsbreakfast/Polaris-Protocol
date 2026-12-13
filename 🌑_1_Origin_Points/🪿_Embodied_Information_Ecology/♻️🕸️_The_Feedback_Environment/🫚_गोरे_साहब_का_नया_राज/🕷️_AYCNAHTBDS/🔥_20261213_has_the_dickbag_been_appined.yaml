@@ -1,0 +1,308 @@
+schema_version: '1.0'
+research:
+  id: yarvin_appin_exposure_inquiry
+  title: Has the dickbag been Appin-ed?
+  created: '2026-12-13'
+  status: partial_execution_reported_not_independently_audited
+  title_register: internal_editorial_satire
+  routing: 🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/🔥_20261213_has_the_dickbag_been_appined.yaml
+  question: Is there independently verifiable evidence of targeted information removal
+    or reduced discoverability involving Yarvin or commentary about him, resembling
+    documented commercial interference methods, irrespective of actor? Is any specific
+    attribution supported?
+  baseline: Stage One reported difficulty recovering attributable Indian caste-specific
+    reception; neither suppression nor direct influence on Indian technology networks
+    has been established. Ten subsequent passes were reported in conversation; underlying
+    search traces are not available in this consolidation. South Asian scope expanded;
+    no statistical abnormality established.
+  date_range:
+    start: '1980-01-01'
+    end: dynamic_current_date
+    earlier_context_allowed: true
+    early_participation: User-reported 1980s starting point; verify earliest public
+      record before treating as fact.
+  languages:
+  - en
+  - hi
+  - mr
+  - ta
+  - bn
+  - ml
+  - te
+  - gu
+  - kn
+  - pa
+  - ur
+  - sa
+  - ne
+  - si
+  - sd
+  - ps
+  - as
+  - or
+  - dv
+  - dz
+  - ks
+  - bho
+  - mai
+  - bal
+  last_updated: '2026-12-13'
+  operational_definition:
+    appin_ed: Internal satirical shorthand for investigating possible comparable information
+      interference; not an attribution or finding.
+    appin_style: Method-level comparison to documented reference cases, requiring
+      positive evidence of comparable mechanisms; no actor attribution.
+    appin_associated: Incident-specific evidence linking an associated actor or successor
+      network.
+    appin_attributed: Incident-specific evidence linking Appin itself.
+    historical_priority: Appin is a reference case, not an established inventor or
+      first practitioner of these methods.
+  geographic_scope:
+  - India
+  - Pakistan
+  - Bangladesh
+  - Sri Lanka
+  - Nepal
+  - Bhutan
+  - Maldives
+  - Afghanistan
+  - South Asian diaspora (separate stratum)
+objectives:
+- Establish documented Appin entities, periods of operation and public attribution
+  standards.
+- Investigate Yarvin and Moldbug as possible publicly documented targets, without
+  presuming victimhood or involvement.
+- Establish direct and indirect Indian technology-sector reception independently of
+  the interference hypothesis.
+- Examine publication availability, legal restrictions and indexing changes using
+  reproducible public evidence.
+- Investigate comparable methods across actors and jurisdictions; separate mechanism
+  identification from attribution and test ordinary explanations first.
+hypotheses:
+- id: H0
+  proposition: Scarcity reflects ordinary editorial priorities, limited interest or
+    retrieval limitations.
+- id: H1
+  proposition: Relevant discussion exists but is poorly indexed or uses alternative
+    terminology.
+- id: H2
+  proposition: Specific material was removed or restricted through documented legal
+    or editorial action.
+- id: H3
+  proposition: Specific accounts or publications experienced documented cyber interference
+    by an unknown actor.
+- id: H4
+  proposition: Reliable evidence attributes a specific relevant incident to an Appin
+    entity or associated actor.
+- id: H5
+  proposition: Ideas circulated indirectly without explicit attribution to Yarvin.
+- id: H6
+  proposition: The assumed extent of influence on Indian technology networks is overstated.
+- id: H7
+  proposition: Documented targeted interference resembles reference-case methods but
+    is attributable to another actor or remains unattributed.
+- id: H8
+  proposition: Relevant material was never published, or disappeared through ordinary
+    archival loss.
+execution:
+  phases:
+  - id: appin_baseline
+    tasks:
+    - Retrieve original investigative reporting, public court records, published forensic
+      reports and responses from named entities.
+    - Distinguish companies, individuals, successor entities, allegations, judicial
+      findings and independently confirmed incidents.
+    - Record publication restrictions by jurisdiction and date; do not equate legal
+      action with hacking.
+    - Build a comparative mechanism register from documented Appin and non-Appin cases;
+      distinguish intrusion, legal pressure, editorial removal and indexing effects.
+      Do not assume these mechanisms co-occur.
+  - id: subject_discovery
+    queries:
+    - '"Curtis Yarvin" "Appin"'
+    - '"Mencius Moldbug" "Appin"'
+    - '"Unqualified Reservations" hacking'
+    - '"Gray Mirror" takedown Yarvin'
+    - '"Curtis Yarvin" India cybersecurity'
+    - '"कर्टिस यार्विन" ऐपिन'
+    - '"Moldbug" भारत हैकिंग'
+    - '"Curtis Yarvin" "takedown"'
+    - '"Mencius Moldbug" "removed" India'
+    - '"Curtis Yarvin" India "deindexed"'
+    tasks:
+    - Search public reporting, court records, public incident disclosures and published
+      victim lists where lawfully available.
+    - Expand transliterations and follow original citations; record negative results
+      without treating them as proof.
+  - id: indian_tech_reception
+    tasks:
+    - Search Indian technology publications, public conference programmes, interviews,
+      essays and public professional statements.
+    - Trace explicit citations and documented transmission through public technology
+      and investment networks.
+    - Distinguish direct influence, indirect influence, thematic similarity and unsupported
+      association.
+    - Compare caste-specific reception with general political reception.
+  - id: archive_and_visibility
+    tasks:
+    - Compare public archive snapshots, original URLs, syndication and publicly documented
+      removals.
+    - Record dates, HTTP outcomes, indexing observations, language, query and search
+      provider.
+    - Use matched comparison topics and multiple retrieval routes to test ordinary
+      search bias.
+    - Distinguish missing captures, robots exclusions, paywalls, domain migration
+      and deletion.
+    - Do not infer deliberate suppression from missing pages or ranking changes alone.
+    - Require evidence of prior existence before classifying material as removed;
+      compare with non-targeted topics and ordinary archival loss.
+  - id: attribution_review
+    tasks:
+    - Build incident-level timelines from public evidence only.
+    - Require a documented link between incident, affected material and alleged actor
+      before asserting attribution.
+    - Seek independent corroboration, alternative explanations, denials and corrections.
+    - Distinguish evidence of intrusion from evidence of downstream effects on commentary.
+    - Assess mechanism similarity independently of actor attribution; report unknown
+      actors as unknown and do not use similarity as proof of a common perpetrator.
+  - id: synthesis
+    tasks:
+    - Evaluate every hypothesis independently and retain counterevidence.
+    - Compare findings with Stage One without rewriting its evidence status.
+    - Record unresolved questions and a continuation route.
+  - id: longitudinal_south_asian_visibility
+    tasks:
+    - Verify earliest public participation; search public Usenet archives, mailing
+      lists, blogs and forums by period.
+    - Compare distinctive names, aliases, titles and taxonomy terms across scripts
+      and code-switching; log exact queries and results.
+    - Stratify by country, language, platform, city and audience; never infer geography
+      from language or names.
+    - Use matched technology thinkers and matched caste-related topics; measure unique
+      relevant documents, archive survival and critical versus supportive reception;
+      do not use estimated search hit counts as census.
+    - Separate publication absence, retrieval failure, migration, editorial exclusion
+      and independently evidenced interference.
+    - Record platform access and indexing limitations, and preserve counterexamples.
+  stopping_conditions:
+  - configured public-source streams exhausted
+  - repeated searches yield no new relevant evidence
+  - access or tool limits reached and documented
+source_targets:
+- public court judgments and filings
+- original investigative journalism and published responses
+- public cybersecurity research and incident disclosures
+- original Yarvin publications and public statements
+- Indian technology publications and public conference archives
+- public web archives and transparency reports
+- multilingual public commentary
+attribution:
+  levels:
+  - level: 0
+    label: unverified_hypothesis
+  - level: 1
+    label: documented_observation
+    requirement: Reproducible observation; no actor attribution.
+  - level: 2
+    label: reported_allegation
+    requirement: Identifiable source and explicit allegation; not a finding.
+  - level: 3
+    label: corroborated_incident
+    requirement: Independent evidence of the specific incident; actor may remain unknown.
+  - level: 4
+    label: supported_attribution
+    requirement: Incident-specific forensic or documentary evidence linking actor,
+      with independent corroboration or relevant adjudicated finding.
+  prohibitions:
+  - infer attribution from nationality, professional association, timing or absence
+    of commentary
+  - treat a shared vendor or infrastructure as proof of responsibility
+  - conflate allegations with findings or imply guilt by association
+  - infer private motives or identify pseudonymous private individuals
+  - access private accounts, leaked credentials or nonpublic systems
+  - conduct intrusive testing, tracking or unauthorised access
+  - circumvent access restrictions
+  - infer deliberate interference or Appin-style mechanisms from scarcity alone, or
+    infer actor identity from method similarity
+  scope: passive_lawful_public_source_research_only
+record_schema:
+  required_fields:
+  - record_id
+  - source_url
+  - author
+  - publication
+  - publication_date
+  - access_date
+  - language
+  - original_title
+  - translated_title
+  - excerpt
+  - translation
+  - evidence_type
+  - incident_date
+  - affected_material
+  - alleged_actor
+  - attribution_level
+  - verification_status
+  - independent_corroboration
+  - alternative_explanations
+  - limitations
+  - observed_mechanism
+  - reference_case
+  - mechanism_similarity_evidence
+  - prior_publication_evidence
+  - actor_attribution_separate
+  preserve_original_language: true
+  distinguish_translation_from_quotation: true
+  distinguish_unknown_from_negative: true
+  deduplicate_syndication: true
+  comply_with_quotation_limits: true
+outputs:
+- filename: 📊_appin_inquiry_evidence_register.csv
+  encoding: utf-8-sig
+- filename: 🕷️_appin_public_attribution_register.md
+- filename: 📡_indian_tech_reception_register.md
+- filename: 🧿_visibility_and_alternative_explanations.md
+- filename: 🔍_20261213_search_execution_log.yaml
+- filename: 🧭_20261213_research_continuation.md
+- filename: 🧿_comparative_mechanism_register.md
+polaris:
+  house_style: '1.9'
+  preserve_survivor_voice: true
+  distinguish_satire_from_evidence: true
+  require_integrity_review: true
+  repository_links: pending_repository_access
+  sovereignty_line: Survivor authorship is sovereign. Containment is never neutral.
+  publication_review: Review named entities, allegations, attribution and jurisdiction-specific
+    restrictions before public release.
+revision_note: Scope broadened from Appin-specific attribution to actor-agnostic investigation
+  of documented comparable mechanisms. Original attribution inquiry retained as a
+  separate branch. No research executed in this revision. Expanded South Asian and
+  longitudinal scope; reported passes 01–10 consolidated separately, not independently
+  reverified.
+release_20261213:
+  scope: India-first; South Asia expansion additive
+  historical_start: 1980s claimed; verify
+  comparative_baseline: matched authors and platforms; directional preservation
+  infrastructure: document roles, capability, access and actual use separately
+  media: compare pre/post 2014 without assuming causation
+  outputs:
+  - 🇮🇳_20261213_indian_media_and_indexing_environment.md
+  - 📊_20261213_appin_inquiry_evidence_register.csv
+  - 📊_20261213_indian_reception_evidence_register.csv
+  - 📚_20261213_yarvin_caste_source_register.md
+  - 📡_20261213_indian_language_reception_register.md
+  - 🔍_20261213_search_execution_log.yaml
+  - 🔎_20261213_can_we_find_hindi_commentary.md
+  - 🔥_20261213_has_the_dickbag_been_appined.yaml
+  - 🕰️_20261213_longitudinal_digital_footprint.md
+  - 🕷️_20261213_appin_public_attribution_register.md
+  - 🕸️_20261213_infrastructural_relationships.md
+  - 🧭_20261213_research_continuation.md
+  - 🧿_20261213_comparative_mechanism_register.md
+  - 🧿_20261213_reported_pass_register.md
+  - 🧿_20261213_research_findings_and_gaps.md
+  - 🧿_20261213_south_asian_visibility_question.md
+  - 🫱🏽‍🫲🏻_20261213_an_invitation_to_south_asian_readers.md
+  - 🗂️_20261213_release_manifest.md
+  verification: no new external searches in packaging pass

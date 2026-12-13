@@ -1,0 +1,11 @@
+﻿record_id,reported_pass,lead,reentry_url,recorded_date,verification_status,limitation
+L01,01,Appin reporting and Dark Basin,https://citizenlab.ca/research/dark-basin-uncovering-a-massive-hack-for-hire-operation/,2026-12-13,reported_unverified,Conversation-derived; authenticate source and exact claim; no attribution
+L02,02,TechCrunch article survives,https://techcrunch.com/2013/11/22/geeks-for-monarchy/,2026-12-13,reported_unverified,Conversation-derived; authenticate source and exact claim; no attribution
+L03,03,Academic transmission,https://doi.org/10.1177/0263276421999439,2026-12-13,reported_unverified,Conversation-derived; authenticate source and exact claim; no attribution
+L04,04,Missing comments recollection,https://www.technoccult.net/2014/05/20/the-baffler-on-neoreactionaries/,2026-12-13,reported_unverified,Conversation-derived; authenticate source and exact claim; no attribution
+L05,05,Early critique,https://vunex.blogspot.com/2007/05/on-sects.html,2026-12-13,reported_unverified,Conversation-derived; authenticate source and exact claim; no attribution
+L06,06,Author-requested comment exclusion,https://www.unqualified-reservations.org/,2026-12-13,reported_unverified,Conversation-derived; authenticate source and exact claim; no attribution
+L07,07,Historical capture discovery,,2026-12-13,reported_unverified,Conversation-derived; authenticate source and exact claim; no attribution
+L08,08,Historical comment fragments,https://archive.ph/tBvEJ,2026-12-13,reported_unverified,Conversation-derived; authenticate source and exact claim; no attribution
+L09,09,MIT pedagogical juxtaposition,https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/c/571/files/2025/09/26fa-4.s65-syll-gupta.pdf,2026-12-13,reported_unverified,Conversation-derived; authenticate source and exact claim; no attribution
+L10,10,Academic curriculum comparator,,2026-12-13,reported_unverified,Conversation-derived; authenticate source and exact claim; no attribution
