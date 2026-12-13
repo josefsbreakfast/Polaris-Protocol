@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-13 07:21:01 UTC_
+_Generated on 2026-12-13 07:25:22 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1160,6 +1160,7 @@ _Generated on 2026-12-13 07:21:01 UTC_
         - [`🪙_precious_american_coin.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🎩_Putting_On_Less_Ritz/🪙_precious_american_coin.md)
       - [**🫚_गोरे_साहब_का_नया_राज/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/)
         - [**🏔️_साहब_सब_जानते_हैं/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🏔️_साहब_सब_जानते_हैं/)
+          - [`001_20240521_non_apology_to_am_kriss.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🏔️_साहब_सब_जानते_हैं/001_20240521_non_apology_to_am_kriss.md)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🏔️_साहब_सब_जानते_हैं/notes.txt)
         - [**🕷️_AYCNAHTBDS/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/notes.txt)
