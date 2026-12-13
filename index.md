@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-13 06:11:27 UTC_
+_Generated on 2026-12-13 06:12:18 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1161,6 +1161,24 @@ _Generated on 2026-12-13 06:11:27 UTC_
       - [**🫚_गोरे_साहब_का_नया_राज/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/)
         - [**🕷️_AYCNAHTBDS/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/notes.txt)
+          - [`🇮🇳_20261213_indian_media_and_indexing_environment.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/🇮🇳_20261213_indian_media_and_indexing_environment.md)
+          - [`📊_20261213_appin_inquiry_evidence_register.csv`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/📊_20261213_appin_inquiry_evidence_register.csv)
+          - [`📊_20261213_indian_reception_evidence_register.csv`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/📊_20261213_indian_reception_evidence_register.csv)
+          - [`📚_20261213_yarvin_caste_source_register.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/📚_20261213_yarvin_caste_source_register.md)
+          - [`📡_20261213_indian_language_reception_register.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/📡_20261213_indian_language_reception_register.md)
+          - [`🔍_20261213_search_execution_log.yaml`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/🔍_20261213_search_execution_log.yaml)
+          - [`🔎_20261213_can_we_find_hindi_commentary.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/🔎_20261213_can_we_find_hindi_commentary.md)
+          - [`🔥_20261213_has_the_dickbag_been_appined.yaml`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/🔥_20261213_has_the_dickbag_been_appined.yaml)
+          - [`🕰️_20261213_longitudinal_digital_footprint.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/🕰️_20261213_longitudinal_digital_footprint.md)
+          - [`🕷️_20261213_appin_public_attribution_register.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/🕷️_20261213_appin_public_attribution_register.md)
+          - [`🕸️_20261213_infrastructural_relationships.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/🕸️_20261213_infrastructural_relationships.md)
+          - [`🗂️_20261213_release_manifest.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/🗂️_20261213_release_manifest.md)
+          - [`🧭_20261213_research_continuation.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/🧭_20261213_research_continuation.md)
+          - [`🧿_20261213_comparative_mechanism_register.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/🧿_20261213_comparative_mechanism_register.md)
+          - [`🧿_20261213_reported_pass_register.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/🧿_20261213_reported_pass_register.md)
+          - [`🧿_20261213_research_findings_and_gaps.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/🧿_20261213_research_findings_and_gaps.md)
+          - [`🧿_20261213_south_asian_visibility_question.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/🧿_20261213_south_asian_visibility_question.md)
+          - [`🫱🏽‍🫲🏻_20261213_an_invitation_to_south_asian_readers.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/🫱🏽‍🫲🏻_20261213_an_invitation_to_south_asian_readers.md)
         - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/notes.txt)
       - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/README.md)
       - [`🌹_digital_romeo_spy_stories.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🌹_digital_romeo_spy_stories.md)
