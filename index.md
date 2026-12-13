@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-13 07:39:06 UTC_
+_Generated on 2026-12-13 07:47:20 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1162,6 +1162,11 @@ _Generated on 2026-12-13 07:39:06 UTC_
         - [**🏔️_साहब_सब_जानते_हैं/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🏔️_साहब_सब_जानते_हैं/)
           - [`001_20240521_non_apology_to_am_kriss.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🏔️_साहब_सब_जानते_हैं/001_20240521_non_apology_to_am_kriss.md)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🏔️_साहब_सब_जानते_हैं/notes.txt)
+          - [`🐙_001.PNG`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🏔️_साहब_सब_जानते_हैं/🐙_001.PNG)
+          - [`🐙_002.PNG`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🏔️_साहब_सब_जानते_हैं/🐙_002.PNG)
+          - [`🐙_003.PNG`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🏔️_साहब_सब_जानते_हैं/🐙_003.PNG)
+          - [`🐙_004.PNG`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🏔️_साहब_सब_जानते_हैं/🐙_004.PNG)
+          - [`🐙_005.PNG`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🏔️_साहब_सब_जानते_हैं/🐙_005.PNG)
         - [**🕷️_AYCNAHTBDS/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/notes.txt)
           - [`🇮🇳_20261213_indian_media_and_indexing_environment.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/🇮🇳_20261213_indian_media_and_indexing_environment.md)
