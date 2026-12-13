@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-13 09:56:53 UTC_
+_Generated on 2026-12-13 13:36:18 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -2910,6 +2910,7 @@ _Generated on 2026-12-13 09:56:53 UTC_
       - [`🌼_friends_of_tom_bombadil.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🧿_The_Observed_Body/🌼_friends_of_tom_bombadil.md)
       - [`🎶_kraftwerk_was_dated_anyway.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🧿_The_Observed_Body/🎶_kraftwerk_was_dated_anyway.md)
       - [`📻🏴‍☠️_what_happened_to_the_radio.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🧿_The_Observed_Body/📻🏴‍☠️_what_happened_to_the_radio.md)
+      - [`🪩_bollywood_please_provide_the_1965_vintage.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🧿_The_Observed_Body/🪩_bollywood_please_provide_the_1965_vintage.md)
     - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/README.md)
     - [`llm_wheretogo.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/llm_wheretogo.txt)
     - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/notes.txt)
