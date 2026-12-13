@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-13 09:52:31 UTC_
+_Generated on 2026-12-13 09:53:35 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -4985,6 +4985,7 @@ _Generated on 2026-12-13 09:52:31 UTC_
     - [**☘️_Éirí_Amach_Digiteach/**](🌓_3_In_The_Moment/🦉_Language_As_Attack_Surface/☘️_Éirí_Amach_Digiteach/)
       - [`notes.txt`](🌓_3_In_The_Moment/🦉_Language_As_Attack_Surface/☘️_Éirí_Amach_Digiteach/notes.txt)
       - [`🌱_bunphrionsabail.md`](🌓_3_In_The_Moment/🦉_Language_As_Attack_Surface/☘️_Éirí_Amach_Digiteach/🌱_bunphrionsabail.md)
+      - [`📚_cad_ata_againn.md`](🌓_3_In_The_Moment/🦉_Language_As_Attack_Surface/☘️_Éirí_Amach_Digiteach/📚_cad_ata_againn.md)
     - [**🏮_AntiContainment_Clauses/**](🌓_3_In_The_Moment/🦉_Language_As_Attack_Surface/🏮_AntiContainment_Clauses/)
       - [`README.md`](🌓_3_In_The_Moment/🦉_Language_As_Attack_Surface/🏮_AntiContainment_Clauses/README.md)
       - [`🌀_loop_interruption.md`](🌓_3_In_The_Moment/🦉_Language_As_Attack_Surface/🏮_AntiContainment_Clauses/🌀_loop_interruption.md)
