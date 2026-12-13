@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-13 06:12:18 UTC_
+_Generated on 2026-12-13 06:13:24 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1162,6 +1162,7 @@ _Generated on 2026-12-13 06:12:18 UTC_
         - [**🕷️_AYCNAHTBDS/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/notes.txt)
           - [`🇮🇳_20261213_indian_media_and_indexing_environment.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/🇮🇳_20261213_indian_media_and_indexing_environment.md)
+          - [`🎶_the_obvious_puja.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/🎶_the_obvious_puja.md)
           - [`📊_20261213_appin_inquiry_evidence_register.csv`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/📊_20261213_appin_inquiry_evidence_register.csv)
           - [`📊_20261213_indian_reception_evidence_register.csv`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/📊_20261213_indian_reception_evidence_register.csv)
           - [`📚_20261213_yarvin_caste_source_register.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/🫚_गोरे_साहब_का_नया_राज/🕷️_AYCNAHTBDS/📚_20261213_yarvin_caste_source_register.md)
