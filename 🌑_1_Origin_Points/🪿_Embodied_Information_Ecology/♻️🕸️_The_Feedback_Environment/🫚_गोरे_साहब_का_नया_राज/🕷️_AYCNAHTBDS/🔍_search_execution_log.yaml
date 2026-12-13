@@ -1,0 +1,82 @@
+schema_version: '1.0'
+date: '2026-12-13'
+status: stage_one_closed_not_saturated
+batches:
+- engine: slow
+  queries:
+  - Mencius Moldbug Brahmin caste taxonomy Vaisya Dalit "Brahmin" Unqualified Reservations
+  - Curtis Yarvin caste Brahmin Indian criticism Ambedkar India
+  - Curtis Yarvin Brahmin caste India Hindu Indian commentary Moldbug
+  - कर्टिस यार्विन जाति ब्राह्मण डार्क एनलाइटनमेंट
+  - Curtis Yarvin जाति ব্রাহ্মণ சாதி जात मराठी
+  results: P01 P02 R01 R05 A01 A02; other adjacent leads
+- engine: fast
+  queries:
+  - '"Yarvin" "caste" India site:thewire.in OR site:scroll.in OR site:indianexpress.com
+    OR site:thehindu.com'
+  - '"Moldbug" "Brahmin" India Indian blog'
+  - '"Yarvin" "Brahmin" "Dalit" Indian'
+  - '"Moldbug" "I am a Brahmin" OR "I''m a Brahmin" OR "born a Brahmin"'
+  - कर्टिस यार्विन OR कर्टिस यारविन जाति
+  - கர்டிஸ் யார்வின் சாதி
+  - কার্টিস ইয়ারভিন জাত ব্রাহ্মণ
+  - कर्टिस यार्विन ब्राह्मण मराठी
+  results: R02 R03 R04 A03 A04; no verified first-person identification; no Tamil
+    hit surfaced; thehindu.com blocked by robots.txt
+limitations:
+- Batch-level attribution only; individual query hit counts unavailable
+- Remaining languages, targeted domains, citation expansion and academic databases
+  not exhausted
+- Full source verification pending
+stopping_reason: User-directed stage boundary; further discovery deferred
+later_passes:
+- pass: 2
+  summary: Primary self-identification P03–P05
+  exact_queries: null
+- pass: 3
+  summary: Indian provenance A05–A06; R06
+  exact_queries: null
+- pass: 4
+  summary: Six secondary languages attempted; Sanskrit outstanding
+  exact_queries: null
+- pass: 5
+  summary: Taxonomy evolution P06–P07; R07
+  exact_queries: null
+- pass: 6
+  summary: Periyar A07
+  exact_queries: null
+- pass: 7
+  summary: Anthropology A08
+  exact_queries: null
+- pass: 8
+  summary: Reverse discovery A09–A12; R08
+  exact_queries: null
+- pass: 9
+  summary: Hindu-framed reception R09
+  exact_queries: null
+- pass: 10
+  summary: Hereditary reinterpretation comparison
+  exact_queries: null
+- pass: 11
+  summary: Internal methodological consistency
+  exact_queries: null
+- pass: 12
+  summary: Early criticism R10; A13–A14
+  exact_queries: null
+- pass: 13
+  summary: International comparator R11; racial lead R07
+  exact_queries: null
+- pass: 14
+  summary: Retrieval duplication diagnostics
+  exact_queries: null
+- pass: 15
+  summary: Techno-capital A15; digital caste A16
+  exact_queries: null
+- pass: 16
+  summary: Colonial counterevidence A17
+  exact_queries: null
+- pass: 17
+  summary: Selective circulation R12
+  exact_queries: null
+later_query_counts: Prior messages report 14 queries for passes 5–7, 8 for 8–11, 7
+  for 12–14, 3 for 15–17; not independently auditable.
