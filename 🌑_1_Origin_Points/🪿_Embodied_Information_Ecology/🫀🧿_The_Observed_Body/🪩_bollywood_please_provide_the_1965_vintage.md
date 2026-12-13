@@ -56,11 +56,11 @@ Youthfulness and attractiveness are not interchangeable variables. The request i
 
 ## 🫀 The vintage is the point
 
-> “Look, No one needs something to age like a fine wine. And then we all pretend that it has a label on where it's ten years old”
+> “No one needs anything to age like a fine wine, then we all pretend that the label claiming a 10 year vintage is fitting.”
 
 There is a contradiction in celebrating the maturation of a person while concealing its visible consequences. The metaphor of fine wine works precisely because time contributes to the qualities being appreciated.
 
-> “Bollywood lease can I have the srk who was born in 1965 next time thank you”
+> “Bollywood please can we have the SRK who was born in 1965 next time, thank you.”
 
 Shah Rukh Khan is 61 at the time of writing. The request is not for a younger version of him.
 
@@ -72,9 +72,9 @@ The perceived defect was part of the appeal.
 
 The same complaint extends to Kareena Kapoor, born in 1980, and aged 46 at the time of writing.
 
-> “FYI Bollywood we are ready for the karona kapoor born in 1980
+> “FYI Bollywood we are also ready for the Kareena Kapoor born in 1980.
 >
-> We can take it”
+> We can take it. Or we’ll die trying. Either is okay.”
 
 The transcription of the name is retained in the quotation; Kareena Kapoor is the intended reference.
 
