@@ -1,3 +1,146 @@
 🫚_गोरे_साहब_का_नया_राज/notes.txt
 
 I have literally no idea how Modi could look at you and think “this will do”.  
+
+- - -  
+
+Ignore the pigs - I’m at “the Irishman and his pigs!” point of Scanlan’s Rot and I’m losing my mind.  
+
+🫚 Updated folder skeleton — गोरे_साहब_का_नया_राज
+
+The white sahib’s new Raj.
+
+- 🫚 गोरे_साहब_का_नया_राज
+
+* README.md
+* notes.txt
+* 🌱_the_possibility_of_transformation.md
+* 🏔️ साहब_सब_जानते_हैं
+    * Existing material
+* 🕷️ AYCNAHTBDS
+    * Existing case material
+    * 📿_the_meaning_of_sahib_and_sahiba.md
+    * 🌹_the_ordinariness_of_affection.md
+    * 🧿_independently_conferred_recognition.md
+    * 🕸️_gendered_status_policing.md
+    * 🪞_the_appropriation_of_cultural_authority.md
+* 🏛️ Colonial_History
+    * 📚_introductory_reading_list.md
+    * 🗺️_south_asia_before_british_rule.md
+    * 💰_the_east_india_company.md
+    * 🏛️_the_british_raj.md
+    * 📿_caste_and_colonial_administration.md
+    * 🎓_the_colonial_professional_class.md
+    * 🗺️_independence_and_partition.md
+    * 🔬_post_independence_technological_development.md
+    * 🕸️_from_empire_to_outsourcing.md
+    * 🇺🇸_american_colonial_and_racial_history.md
+* 🗺️ South_Asian_Technology_Ecology
+    * README.md
+    * 📊_south_asian_technology_sector_overview.md
+    * 📊_comparative_western_technology_sectors.md
+    * 🌊 Regional_And_International_Partners
+        * 🗺️_historical_and_contemporary_trade_relationships.md
+        * 🗺️_the_two_punjabs.md
+        * 🗺️_bengal_and_cross_border_relationships.md
+        * 🗺️_south_asian_regional_complementarity.md
+        * 🗺️_east_and_southeast_asian_partners.md
+        * 🏝️_asian_island_technology_economies.md
+        * 🕸️_diaspora_commercial_networks.md
+        * ⚖️_barriers_to_regional_collaboration.md
+    * 🕸️ Industrial_Clusters
+        * 📊_technology_hubs_by_city.md
+        * 📊_technology_hubs_by_specialism.md
+        * 🤖_software_ai_and_data_services.md
+        * 🛠️_hardware_and_advanced_manufacturing.md
+        * 💎_semiconductors_and_electronics.md
+        * 🛰️_aerospace_and_defence_technology.md
+        * 🧬_biotechnology_and_medical_technology.md
+        * 💰_financial_technology.md
+        * 🧿_cybersecurity_and_specialist_services.md
+        * 🔬_independent_research_and_innovation.md
+    * 🎓 Professional_Mobility
+        * 🎓_education_and_routes_into_technology.md
+        * 🏛️_historical_occupations_and_professional_inheritance.md
+        * 🪜_entry_progression_and_social_mobility.md
+        * 🕸️_recruitment_networks_and_nepotism.md
+        * 💰_access_to_capital_and_ownership.md
+        * 🌹_gender_and_professional_mobility.md
+        * 🌊_migration_and_professional_mobility.md
+    * 📿 Caste_Class_And_Diaspora
+        * 📿_brahmin_brahman_and_brahma.md
+        * 🧿_varna_jati_and_regional_variation.md
+        * ⚖️_caste_in_contemporary_india.md
+        * 🌱_indian_anti_caste_movements.md
+        * 🗺️_social_stratification_across_south_asia.md
+        * 🕸️_caste_and_professional_networks.md
+        * ⚖️_distinguishing_caste_class_and_nepotism.md
+        * 🌊_caste_in_the_british_diaspora.md
+        * 🌊_caste_in_the_american_diaspora.md
+        * 📿_names_as_social_signals.md
+        * 🪞_western_appropriation_of_caste_ideology.md
+    * ⚖️ Commercial_Neutrality
+        * 💰_technology_services_for_hire.md
+        * 🧿_customer_agnostic_business_models.md
+        * ⚖️_declared_values_and_actual_customers.md
+        * 🕸️_intermediaries_and_downstream_use.md
+        * ⚖️_export_controls_and_end_use_responsibility.md
+        * 🪞_the_moral_positioning_of_technology_companies.md
+    * 🔬 Corporate_Case_Studies
+        * 🔬_appin_and_commercial_neutrality.md
+        * 📿_appin_and_the_perceived_neutrality_of_names.md
+        * 🛰️_spacex_customer_and_end_use_questions.md
+        * 🤖_nvidia_customer_and_end_use_questions.md
+        * 🧠_anthropic_customer_and_end_use_questions.md
+        * 📊_comparative_corporate_accountability.md
+* 🪞 Western_Ideological_Frameworks
+    * 🧠_curtis_yarvin_and_hierarchical_political_philosophy.md
+    * 🧠_curtis_yarvin_as_an_analytical_linchpin.md
+    * 📙_the_appeal_of_unfiltered_political_writing.md
+    * 🧿_authenticity_and_intellectual_authority.md
+    * 🕸️_intellectual_networks_patronage_and_amplification.md
+    * 💰_epstein_and_technology_sector_intellectual_networks.md
+    * ⚖️_the_independent_responsibility_of_the_readership.md
+    * 📲_access_to_knowledge_and_the_persistence_of_ignorance.md
+    * 🪞_colonial_assumptions_made_visible.md
+    * 🧠_from_articulation_to_ideological_entrenchment.md
+    * 🌱_deconstructing_inherited_assumptions.md
+    * 🪞_american_exceptionalism_and_technological_authority.md
+    * 🏛️_british_colonial_inheritance_in_technology.md
+    * 🗺️_european_technological_paternalism.md
+    * 💰_mistaking_purchasing_power_for_superiority.md
+    * 🧿_ignorance_versus_ideological_entrenchment.md
+    * 🫚_rhizomes_and_the_propagation_of_hierarchy.md
+* 🧬 The_Embodied_Technology_Sector
+    * README.md
+    * 🧠_the_conditions_under_which_ideas_are_produced.md
+    * 💰_technology_and_financial_sector_cultural_overlap.md
+    * 🌡️_chronic_stress_and_professional_judgement.md
+    * 💊_substance_use_and_performance_culture.md
+    * 💤_sleep_deprivation_and_cognitive_performance.md
+    * 🪫_burnout_and_workforce_attrition.md
+    * 🕹️_the_gaming_industry_and_crunch_culture.md
+    * 🧠_professional_identity_and_intellectual_entrenchment.md
+    * 🕸️_social_isolation_and_industrial_echo_chambers.md
+    * 🧿_the_capacity_for_intellectual_reconsideration.md
+    * 📉_the_economic_cost_of_workforce_exhaustion.md
+    * 🔬_working_conditions_and_innovation_capacity.md
+    * 🌱_supporting_people_to_think_well.md
+    * 📊_comparative_workforce_health_indicators.md
+* 🌱 Transforming_The_Relationship
+    * 🌱_the_bar_is_low_not_the_standards.md
+    * 🌹_improvement_without_absolution.md
+    * 🧿_trust_is_not_owed.md
+    * ⚖️_cooperation_without_personal_reconciliation.md
+    * 🌹_lessons_from_survivor_engagement_with_misogyny.md
+    * 🎓_cultural_and_industrial_literacy.md
+    * 💰_the_commercial_case_for_transformation.md
+    * 🔬_from_subcontracting_to_joint_innovation.md
+    * 🫚_a_polycentric_technology_ecology.md
+    * 🌌_professional_equality_and_reciprocity.md
+
+I’ve retained the expanded Yarvin material and the embodied technology sector discussion, but excluded the four subsequent misattribution nodes and the eldritch empire material.
+
+This is the cumulative proposed skeleton, without consolidation of potentially overlapping notes yet. Research hypotheses remain provisional, the existing repository contents have not been independently verified, and no files have been created or modified.
+
+The pigs have been successfully relocated. 🫡
