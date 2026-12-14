@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-14 05:49:43 UTC_
+_Generated on 2026-12-14 10:01:30 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -4975,6 +4975,7 @@ _Generated on 2026-12-14 05:49:43 UTC_
       - [`🧪_daddy_hegseths_gender_affirming_care.md`](🌓_3_In_The_Moment/🥃_Males_Online/🐝_Debunking_Men/🧪_daddy_hegseths_gender_affirming_care.md)
       - [`🪞_on_the_chirality_of_fentanyl.md`](🌓_3_In_The_Moment/🥃_Males_Online/🐝_Debunking_Men/🪞_on_the_chirality_of_fentanyl.md)
       - [`🫂_hugging_but_make_it_a_bomb.md`](🌓_3_In_The_Moment/🥃_Males_Online/🐝_Debunking_Men/🫂_hugging_but_make_it_a_bomb.md)
+      - [`🫖_your_nhs_scaremongering.md`](🌓_3_In_The_Moment/🥃_Males_Online/🐝_Debunking_Men/🫖_your_nhs_scaremongering.md)
     - [`README.md`](🌓_3_In_The_Moment/🥃_Males_Online/README.md)
     - [`notes.txt`](🌓_3_In_The_Moment/🥃_Males_Online/notes.txt)
     - [`🎬_dennis_system_as_pua_satire.md`](🌓_3_In_The_Moment/🥃_Males_Online/🎬_dennis_system_as_pua_satire.md)
