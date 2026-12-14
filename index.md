@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-14 10:36:50 UTC_
+_Generated on 2026-12-14 11:05:22 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -4508,6 +4508,7 @@ _Generated on 2026-12-14 10:36:50 UTC_
         - [`📊_set_case_study_evidence_register_2010_to_2026_V1.4.xlsx`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/📊_set_case_study_evidence_register_2010_to_2026_V1.4.xlsx)
         - [`📊_set_case_study_evidence_register_2010_to_2026_V1.5.xlsx`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/📊_set_case_study_evidence_register_2010_to_2026_V1.5.xlsx)
         - [`📊_set_case_study_evidence_register_2010_to_2026_V1.6.xlsx`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/📊_set_case_study_evidence_register_2010_to_2026_V1.6.xlsx)
+        - [`📊_set_case_study_evidence_register_2010_to_2026_V1.7.xlsx`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/📊_set_case_study_evidence_register_2010_to_2026_V1.7.xlsx)
         - [`🧭_what_good_reporting_would_ask.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/🧭_what_good_reporting_would_ask.md)
         - [`🫂_reassurance_requires_evidence.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/🫂_reassurance_requires_evidence.md)
       - [`README.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/README.md)
