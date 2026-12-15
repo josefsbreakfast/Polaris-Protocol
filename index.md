@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-15 12:22:03 UTC_
+_Generated on 2026-12-15 13:24:02 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -788,6 +788,7 @@ _Generated on 2026-12-15 12:22:03 UTC_
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/👾_Glitch_Record/notes.txt)
         - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/notes.txt)
         - [`📖_nerd_to_normie_bilingual_dictionary.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/📖_nerd_to_normie_bilingual_dictionary.md)
+        - [`🧠_the_cybernetics_of_lulzfarming.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🧠_the_cybernetics_of_lulzfarming.md)
       - [**🚩_Angleland_Ahoy/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🚩_Angleland_Ahoy/)
         - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🚩_Angleland_Ahoy/README.md)
         - [`♟️_rise_of_the_npm.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🚩_Angleland_Ahoy/♟️_rise_of_the_npm.md)
