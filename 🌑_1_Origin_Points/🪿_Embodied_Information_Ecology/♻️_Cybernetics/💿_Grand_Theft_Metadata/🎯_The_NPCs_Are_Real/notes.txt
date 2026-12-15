@@ -1,0 +1,8 @@
+🎯_The_NPCs_Are_Real/
+│   ├── README.md
+│   ├── 🎯_the_npcs_are_real.md
+│   ├── 🩸_women_are_not_dlc.md
+│   ├── 🧸_childhood_is_not_a_tutorial_level.md
+│   ├── 🧬_grand_theft_identity.md
+│   ├── ⏳_grinding_just_to_exist.md
+│   └── 💀_there_is_no_respawn_button.md
