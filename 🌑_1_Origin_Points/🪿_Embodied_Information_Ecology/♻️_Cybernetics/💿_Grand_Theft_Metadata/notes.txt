@@ -1,1 +1,180 @@
+💿 Grand Theft Metadata — Provisional Skeleton
 
+Parent directory:
+
+🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/
+
+An exploration of the cultural evolution, behavioural reinforcement, commercialisation and institutional dimensions of technology-facilitated harm, centred on the lives of the people affected.
+
+📂 Parent-level nodes
+
+Node	Proposed content
+README.md	Introduce the constellation, its purpose, intended audiences, reading architecture and relationship to the wider Polaris cybernetics framework.
+📖_nerd_to_normie_bilingual_dictionary.md	Shared technical, cultural, gaming, criminological and safeguarding vocabulary, organised by levels of digital literacy. Existing working node.
+🧠_the_cybernetics_of_lulzfarming.md	Foundational behavioural feedback model examining transgression, reaction, social reward, reinforcement and potential escalation. Existing working node.
+🗺️_grand_theft_metadata.md	Analytical overview connecting the six subfolders, explaining their interdependencies and introducing the principal research questions.
+
+☎️_Before_The_Normies/
+
+Where did these cultures and practices come from, and how can different generations understand them?
+
+README.md
+
+Introduce the historical and cultural foundations of internet subcultures, distinguishing technical curiosity, legitimate experimentation and criminal conduct. Establish the intergenerational educational approach.
+
+☎️_before_the_normies.md
+
+Trace the evolution of computing culture through phone phreaking, bulletin board systems, early networking, hacker ethics and the emergence of the public internet.
+
+👾_the_underground.md
+
+Explore warez, imageboards, anonymity, underground communities and their evolving cultural conventions, including the distinction between privacy, transgression and criminality.
+
+🕹️_nobody_starts_at_five_stars.md
+
+Examine boundary testing, social learning, normalisation of deviance and potential pathways into harmful or criminal behaviour. Include opportunities for prevention and desistance without assuming inevitable escalation.
+
+🧶_bridging_the_digital_generation_gap.md
+
+Develop reciprocal digital literacy between generations, helping adults understand contemporary internet culture while enabling young people to discuss online experiences without automatically criminalising their interests.
+
+🔥_The_Lulzfarming_Industrial_Complex/
+
+What makes harmful behaviour culturally rewarding, collectively sustained and potentially self-reinforcing?
+
+README.md
+
+Introduce cultural cybernetics as a framework for understanding social rewards, group behaviour, audience participation and platform incentives. Cross-reference the foundational lulzfarming feedback model.
+
+🔥_the_lulzfarming_industrial_complex.md
+
+Examine the wider ecosystem through which attention, amusement, notoriety, belonging and prestige acquire value. Explore platform amplification and the emergence of self-sustaining cultures of transgression.
+
+🕸️_the_boys_have_formed_a_guild.md
+
+Examine group formation, in-group identity, recruitment, status hierarchies, criminal socialisation and collective reinforcement. Distinguish ordinary gaming communities from groups organised around harmful conduct.
+
+🪩_performative_criminality.md
+
+Explore harmful or criminal behaviour undertaken partly for an audience, including status competition, spectacle, performative cruelty, moral disengagement and reputational rewards.
+
+🍿_spectator_mode.md
+
+Examine spectatorship, vicarious reward, voyeuristic consumption, secondary dissemination and participatory victimisation. Distinguish observation, endorsement, amplification, facilitation and direct participation.
+
+🎯_The_NPCs_Are_Real/
+
+What happens to the actual human beings subjected to these practices?
+
+README.md
+
+Introduce survivor-side cultural cybernetics, establishing the asymmetry between rewards accruing to participants and costs imposed upon survivors. Centre human dignity, autonomy and the independent value of the survivor’s life.
+
+🎯_the_npcs_are_real.md
+
+Examine dehumanisation, moral distancing and the treatment of real people as characters, resources or entertainment. Introduce coupled offender-side and survivor-side feedback systems.
+
+🩸_women_are_not_dlc.md
+
+Examine gendered and sexualised exploitation, networked misogyny, sexual commodification, consent laundering, voyeurism and the appropriation of women’s bodies, identities and experiences.
+
+🧸_childhood_is_not_a_tutorial_level.md
+
+Explore developmental vulnerability, childhood exploitation, interrupted development, evolving autonomy and the continuing consequences of childhood abuse in digital environments.
+
+🧬_grand_theft_identity.md
+
+Examine identity appropriation, data provenance, contextual integrity, synthetic representation, narrative displacement, survivor authorship and representational autonomy.
+
+⏳_grinding_just_to_exist.md
+
+Explore defensive expenditure, corrective labour, accessibility burdens, administrative demands and the displacement of ordinary life. Incorporate the previously developed time and resource accounting models.
+
+💀_there_is_no_respawn_button.md
+
+Examine cumulative harm, practical irreversibility, relational disruption, lost developmental and reproductive opportunities, recovery latency and the limits of retrospective remediation.
+
+💸_Monetising_The_Lulz/
+
+How do cultural practices acquire commercial value, infrastructure and scale?
+
+README.md
+
+Introduce the political economy of technology-facilitated harm, distinguishing social rewards from financial incentives and examining how informal practices may intersect with commercial exploitation and organised crime.
+
+💸_monetising_the_lulz.md
+
+Examine the conversion of attention, participation, personal information and harmful content into economic value. Explore commodification, negative externalities and the missing survivor-side balance sheet.
+
+💰_organised_crime_gets_an_it_department.md
+
+Explore criminal professionalisation, specialisation, division of labour, illicit marketplaces, crime-as-a-service and the relationship between technical infrastructure and established criminal enterprises.
+
+🐍_griefing_without_borders.md
+
+Examine geographically distributed participation, transnational criminal networks, jurisdictional fragmentation and the asymmetry between cross-border activity and territorially organised protection.
+
+🤖_automating_the_lulzfarming.md
+
+Explore how automation, artificial intelligence, synthetic media and scalable data processing may change the economics, persistence and reach of harmful conduct. Distinguish technological capability from demonstrated misuse.
+
+🛰️_The_State_Has_Entered_The_Chat/
+
+How do institutions, governments and intelligence systems interact with these environments?
+
+README.md
+
+Introduce institutional and state-level relationships with digital subcultures, criminal networks and dual-use technologies. Establish evidential discipline and distinguish legitimate institutional functions from misconduct, facilitation or failures of oversight.
+
+🛰️_the_state_has_entered_the_chat.md
+
+Examine state–crime relationships, criminal proxies, intelligence interests, commercial surveillance, offensive cyber capabilities and dual-use research. Explore the distinction between state direction, tolerance, exploitation and independent criminal activity.
+
+🏛️_institutional_spectatorship.md
+
+Examine organisational observation, distributed knowledge, institutional participation, omission, facilitation and safeguarding responsibilities. Include institutional betrayal, competing duties, burden transfer and evidence stewardship.
+
+🚨_Removing_The_Wanted_Stars/
+
+What permits harmful conduct to continue, and how can it be interrupted, addressed and remedied?
+
+README.md
+
+Introduce accountability, prevention, interruption and restoration as distinct but complementary objectives. Examine how institutional responses can either reinforce harmful systems or help dismantle them.
+
+🚨_removing_the_wanted_stars.md
+
+Examine perceived and actual impunity, deterrence, enforcement gaps, legal protections, institutional accountability and the interruption of harmful feedback loops. Distinguish lawful protections from evasion of responsibility.
+
+⚖️_evidence_is_not_a_high_score.md
+
+Establish principles of evidential integrity, attribution, differentiated responsibility, legal thresholds and procedural fairness. Distinguish safeguarding decisions from adjudication and aggregate harm from individual liability.
+
+🚪_leaving_the_game.md
+
+Examine meaningful exit, residual consequences, restorative access, relational autonomy and independent future choices. Establish that stopping harmful conduct is not equivalent to repairing its consequences.
+
+🧭 Constellation architecture
+
+Editorial reading architecture, not a chronological or inevitable causal sequence. Cross-links operate between all six subfolders.
+
+📊 Provisional inventory
+
+Component	Count
+Subfolders	6
+README files, including parent	7
+Parent-level substantive nodes	3
+Subfolder substantive nodes	23
+Total Markdown files	33
+Existing working files	2
+Proposed new files	31
+
+📌 Editorial decisions and limitations
+
+* Every subfolder has its own README.md, providing orientation, navigation and scope boundaries.
+* The parent README serves as the directory entrance; 🗺️_grand_theft_metadata.md provides the substantive analytical overview.
+* Existing research is allocated according to its primary analytical purpose, with cross-links rather than unnecessary duplication.
+* Survivor restoration currently sits within the accountability subfolder, although that placement remains open to revision.
+* The plans draw upon our earlier research inventory. Full verbatim recovery and independent source verification remain outstanding.
+
+This is the provisional skeleton, not a drafting instruction to expand all 33 files immediately. No repository changes have been made.
