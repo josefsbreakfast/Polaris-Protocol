@@ -1,0 +1,5 @@
+🚨_Removing_The_Wanted_Stars/notes.txt
+    ├── README.md
+    ├── 🚨_removing_the_wanted_stars.md
+    ├── ⚖️_evidence_is_not_a_high_score.md
+    └── 🚪_leaving_the_game.md
