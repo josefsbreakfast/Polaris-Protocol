@@ -2,3 +2,19 @@
 │   ├── README.md
 │   ├── 🛰️_the_state_has_entered_the_chat.md
 │   └── 🏛️_institutional_spectatorship.md
+
+🛰️_The_State_Has_Entered_The_Chat/
+
+How do institutions, governments and intelligence systems interact with these environments?
+
+README.md
+
+Introduce institutional and state-level relationships with digital subcultures, criminal networks and dual-use technologies. Establish evidential discipline and distinguish legitimate institutional functions from misconduct, facilitation or failures of oversight.
+
+🛰️_the_state_has_entered_the_chat.md
+
+Examine state–crime relationships, criminal proxies, intelligence interests, commercial surveillance, offensive cyber capabilities and dual-use research. Explore the distinction between state direction, tolerance, exploitation and independent criminal activity.
+
+🏛️_institutional_spectatorship.md
+
+Examine organisational observation, distributed knowledge, institutional participation, omission, facilitation and safeguarding responsibilities. Include institutional betrayal, competing duties, burden transfer and evidence stewardship.
