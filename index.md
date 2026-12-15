@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-15 13:32:54 UTC_
+_Generated on 2026-12-15 13:37:28 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -771,6 +771,10 @@ _Generated on 2026-12-15 13:32:54 UTC_
         - [`🫒_occupation_as_containment_regime.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💫_Containment_Logic/🫒_occupation_as_containment_regime.md)
         - [`🫥_when_you_dont_want_to_be_seen_touching_it.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💫_Containment_Logic/🫥_when_you_dont_want_to_be_seen_touching_it.md)
       - [**💿_Grand_Theft_Metadata/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/)
+        - [**☎️_Before_The_Normies/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/☎️_Before_The_Normies/)
+          - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/☎️_Before_The_Normies/notes.txt)
+        - [**🎯_The_NPCs_Are_Real/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🎯_The_NPCs_Are_Real/)
+          - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🎯_The_NPCs_Are_Real/notes.txt)
         - [**👾_Glitch_Record/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/👾_Glitch_Record/)
           - [`0721_20261215.PNG`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/👾_Glitch_Record/0721_20261215.PNG)
           - [`0723_20261215.PNG`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/👾_Glitch_Record/0723_20261215.PNG)
@@ -786,6 +790,14 @@ _Generated on 2026-12-15 13:32:54 UTC_
           - [`0733_20261215_007.PNG`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/👾_Glitch_Record/0733_20261215_007.PNG)
           - [`0733_20261215_008.PNG`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/👾_Glitch_Record/0733_20261215_008.PNG)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/👾_Glitch_Record/notes.txt)
+        - [**💸_Monetising_The_Lulz/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/💸_Monetising_The_Lulz/)
+          - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/💸_Monetising_The_Lulz/notes.txt)
+        - [**🔥_The_Lulzfarming_Industrial_Complex/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🔥_The_Lulzfarming_Industrial_Complex/)
+          - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🔥_The_Lulzfarming_Industrial_Complex/notes.txt)
+        - [**🚨_Removing_The_Wanted_Stars/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🚨_Removing_The_Wanted_Stars/)
+          - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🚨_Removing_The_Wanted_Stars/notes.txt)
+        - [**🛰️_The_State_Has_Entered_The_Chat/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🛰️_The_State_Has_Entered_The_Chat/)
+          - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🛰️_The_State_Has_Entered_The_Chat/notes.txt)
         - [`IMG_4248.png`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/IMG_4248.png)
         - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/README.md)
         - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/notes.txt)
