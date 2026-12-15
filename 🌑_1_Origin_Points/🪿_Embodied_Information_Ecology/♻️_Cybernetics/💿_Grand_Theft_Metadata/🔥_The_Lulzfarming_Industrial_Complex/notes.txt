@@ -4,3 +4,27 @@
 │   ├── 🕸️_the_boys_have_formed_a_guild.md
 │   ├── 🪩_performative_criminality.md
 │   └── 🍿_spectator_mode.md
+
+🔥_The_Lulzfarming_Industrial_Complex/
+
+What makes harmful behaviour culturally rewarding, collectively sustained and potentially self-reinforcing?
+
+README.md
+
+Introduce cultural cybernetics as a framework for understanding social rewards, group behaviour, audience participation and platform incentives. Cross-reference the foundational lulzfarming feedback model.
+
+🔥_the_lulzfarming_industrial_complex.md
+
+Examine the wider ecosystem through which attention, amusement, notoriety, belonging and prestige acquire value. Explore platform amplification and the emergence of self-sustaining cultures of transgression.
+
+🕸️_the_boys_have_formed_a_guild.md
+
+Examine group formation, in-group identity, recruitment, status hierarchies, criminal socialisation and collective reinforcement. Distinguish ordinary gaming communities from groups organised around harmful conduct.
+
+🪩_performative_criminality.md
+
+Explore harmful or criminal behaviour undertaken partly for an audience, including status competition, spectacle, performative cruelty, moral disengagement and reputational rewards.
+
+🍿_spectator_mode.md
+
+Examine spectatorship, vicarious reward, voyeuristic consumption, secondary dissemination and participatory victimisation. Distinguish observation, endorsement, amplification, facilitation and direct participation.
