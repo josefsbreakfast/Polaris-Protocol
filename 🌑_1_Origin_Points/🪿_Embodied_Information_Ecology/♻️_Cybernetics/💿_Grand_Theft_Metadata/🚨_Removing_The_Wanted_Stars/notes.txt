@@ -3,3 +3,24 @@
     ├── 🚨_removing_the_wanted_stars.md
     ├── ⚖️_evidence_is_not_a_high_score.md
     └── 🚪_leaving_the_game.md
+
+🚨_Removing_The_Wanted_Stars/
+
+What permits harmful conduct to continue, and how can it be interrupted, addressed and remedied?
+
+README.md
+
+Introduce accountability, prevention, interruption and restoration as distinct but complementary objectives. Examine how institutional responses can either reinforce harmful systems or help dismantle them.
+
+🚨_removing_the_wanted_stars.md
+
+Examine perceived and actual impunity, deterrence, enforcement gaps, legal protections, institutional accountability and the interruption of harmful feedback loops. Distinguish lawful protections from evasion of responsibility.
+
+⚖️_evidence_is_not_a_high_score.md
+
+Establish principles of evidential integrity, attribution, differentiated responsibility, legal thresholds and procedural fairness. Distinguish safeguarding decisions from adjudication and aggregate harm from individual liability.
+
+🚪_leaving_the_game.md
+
+Examine meaningful exit, residual consequences, restorative access, relational autonomy and independent future choices. Establish that stopping harmful conduct is not equivalent to repairing its consequences.
+
