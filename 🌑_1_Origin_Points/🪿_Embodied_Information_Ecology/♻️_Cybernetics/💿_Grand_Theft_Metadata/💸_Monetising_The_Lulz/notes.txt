@@ -1,0 +1,6 @@
+💸_Monetising_The_Lulz/
+│   ├── README.md
+│   ├── 💸_monetising_the_lulz.md
+│   ├── 💰_organised_crime_gets_an_it_department.md
+│   ├── 🐍_griefing_without_borders.md
+│   └── 🤖_automating_the_lulzfarming.md
