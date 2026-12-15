@@ -1,3 +1,52 @@
+💿_Grand_Theft_Metadata/
+├── README.md
+├── 📖_nerd_to_normie_bilingual_dictionary.md
+├── 🧠_the_cybernetics_of_lulzfarming.md
+├── 🗺️_grand_theft_metadata.md
+│
+├── ☎️_Before_The_Normies/
+│   ├── README.md
+│   ├── ☎️_before_the_normies.md
+│   ├── 👾_the_underground.md
+│   ├── 🕹️_nobody_starts_at_five_stars.md
+│   └── 🧶_bridging_the_digital_generation_gap.md
+│
+├── 🔥_The_Lulzfarming_Industrial_Complex/
+│   ├── README.md
+│   ├── 🔥_the_lulzfarming_industrial_complex.md
+│   ├── 🕸️_the_boys_have_formed_a_guild.md
+│   ├── 🪩_performative_criminality.md
+│   └── 🍿_spectator_mode.md
+│
+├── 🎯_The_NPCs_Are_Real/
+│   ├── README.md
+│   ├── 🎯_the_npcs_are_real.md
+│   ├── 🩸_women_are_not_dlc.md
+│   ├── 🧸_childhood_is_not_a_tutorial_level.md
+│   ├── 🧬_grand_theft_identity.md
+│   ├── ⏳_grinding_just_to_exist.md
+│   └── 💀_there_is_no_respawn_button.md
+│
+├── 💸_Monetising_The_Lulz/
+│   ├── README.md
+│   ├── 💸_monetising_the_lulz.md
+│   ├── 💰_organised_crime_gets_an_it_department.md
+│   ├── 🐍_griefing_without_borders.md
+│   └── 🤖_automating_the_lulzfarming.md
+│
+├── 🛰️_The_State_Has_Entered_The_Chat/
+│   ├── README.md
+│   ├── 🛰️_the_state_has_entered_the_chat.md
+│   └── 🏛️_institutional_spectatorship.md
+│
+└── 🚨_Removing_The_Wanted_Stars/
+    ├── README.md
+    ├── 🚨_removing_the_wanted_stars.md
+    ├── ⚖️_evidence_is_not_a_high_score.md
+    └── 🚪_leaving_the_game.md
+
+
+
 💿 Grand Theft Metadata — Provisional Skeleton
 
 Parent directory:
