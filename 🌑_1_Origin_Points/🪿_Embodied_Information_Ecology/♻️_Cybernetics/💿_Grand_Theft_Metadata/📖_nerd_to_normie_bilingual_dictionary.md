@@ -1,4 +1,4 @@
-# 📖 Nerd to normie bilingual dictionary
+# 📖 Nerd To Normie Bilingual Dictionary
 **First created:** 2026-12-15 | **Last updated:** 2026-12-15  
 *A cultural translation guide to computing, gaming, cybercrime, audience behaviour and survivor-centred cultural cybernetics.*
 
@@ -740,7 +740,7 @@ internet culture, digital literacy, gaming, cybercrime, cultural cybernetics, lu
 
 > 📡 Cross-references:
 >
-> - [📚 Definitions & Registers](../../../../🌓_3_In_The_Moment/📲_Press_Matters/🌱_Prosocial_Roots/🌸_Digitally_Women/📖_Previously_On_The_Internet/📚_definitions_and_registers.md) — *Volume I; complementary cultural and policy vocabulary (target unverified).* 
+> - [🌸 Digitally Women: 📚 Definitions & Registers](../../../../🌓_3_In_The_Moment/📲_Press_Matters/🌱_Prosocial_Roots/🌸_Digitally_Women/📖_Previously_On_The_Internet/📚_definitions_and_registers.md) — *Volume I; complementary cultural and policy vocabular.* 
 >
 > 🏮 Return To:
 >
