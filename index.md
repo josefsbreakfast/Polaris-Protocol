@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-15 13:43:36 UTC_
+_Generated on 2026-12-16 10:27:22 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -2558,6 +2558,7 @@ _Generated on 2026-12-15 13:43:36 UTC_
       - [`🌤️_old_man_yells_at_sun.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/🌤️_old_man_yells_at_sun.md)
       - [`🎶_british_political_history_audio_edition.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/🎶_british_political_history_audio_edition.md)
       - [`👾_when_disinformation_obscures_disinformation.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/👾_when_disinformation_obscures_disinformation.md)
+      - [`💾_digital_enclosure_is_novel.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/💾_digital_enclosure_is_novel.md)
       - [`📖_the_kids_english_will_be_fine_actually.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/📖_the_kids_english_will_be_fine_actually.md)
       - [`📺_funding_britishness.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/📺_funding_britishness.md)
       - [`🫒_the_body_is_not_the_explanation.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/🫒_the_body_is_not_the_explanation.md)
