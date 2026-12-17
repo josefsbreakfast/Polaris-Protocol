@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-17 09:36:17 UTC_
+_Generated on 2026-12-17 11:32:21 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -816,7 +816,9 @@ _Generated on 2026-12-17 09:36:17 UTC_
         - [**🚨_Removing_The_Wanted_Stars/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🚨_Removing_The_Wanted_Stars/)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🚨_Removing_The_Wanted_Stars/notes.txt)
         - [**🛰️_The_State_Has_Entered_The_Chat/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🛰️_The_State_Has_Entered_The_Chat/)
-          - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🛰️_The_State_Has_Entered_The_Chat/notes.txt)
+          - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🛰️_The_State_Has_Entered_The_Chat/README.md)
+          - [`🏛️_institutional_spectatorship.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🛰️_The_State_Has_Entered_The_Chat/🏛️_institutional_spectatorship.md)
+          - [`🛰️_the_state_has_entered_the_chat.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🛰️_The_State_Has_Entered_The_Chat/🛰️_the_state_has_entered_the_chat.md)
         - [`IMG_4248.png`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/IMG_4248.png)
         - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/README.md)
         - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/notes.txt)
