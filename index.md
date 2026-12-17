@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-17 06:57:49 UTC_
+_Generated on 2026-12-17 07:01:43 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -801,7 +801,12 @@ _Generated on 2026-12-17 06:57:49 UTC_
           - [`0733_20261215_008.PNG`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/👾_Glitch_Record/0733_20261215_008.PNG)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/👾_Glitch_Record/notes.txt)
         - [**💸_Monetising_The_Lulz/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/💸_Monetising_The_Lulz/)
+          - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/💸_Monetising_The_Lulz/README.md)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/💸_Monetising_The_Lulz/notes.txt)
+          - [`🐍_griefing_without_borders.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/💸_Monetising_The_Lulz/🐍_griefing_without_borders.md)
+          - [`💰_organised_crime_gets_an_it_department.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/💸_Monetising_The_Lulz/💰_organised_crime_gets_an_it_department.md)
+          - [`💸_monetising_the_lulz.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/💸_Monetising_The_Lulz/💸_monetising_the_lulz.md)
+          - [`🤖_automating_the_lulzfarming.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/💸_Monetising_The_Lulz/🤖_automating_the_lulzfarming.md)
         - [**🔥_The_Lulzfarming_Industrial_Complex/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🔥_The_Lulzfarming_Industrial_Complex/)
           - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🔥_The_Lulzfarming_Industrial_Complex/README.md)
           - [`🍿_spectator_mode.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🔥_The_Lulzfarming_Industrial_Complex/🍿_spectator_mode.md)
