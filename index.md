@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-17 05:43:31 UTC_
+_Generated on 2026-12-17 05:49:19 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -797,7 +797,13 @@ _Generated on 2026-12-17 05:43:31 UTC_
         - [**💸_Monetising_The_Lulz/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/💸_Monetising_The_Lulz/)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/💸_Monetising_The_Lulz/notes.txt)
         - [**🔥_The_Lulzfarming_Industrial_Complex/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🔥_The_Lulzfarming_Industrial_Complex/)
+          - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🔥_The_Lulzfarming_Industrial_Complex/README.md)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🔥_The_Lulzfarming_Industrial_Complex/notes.txt)
+          - [`🍿_spectator_mode.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🔥_The_Lulzfarming_Industrial_Complex/🍿_spectator_mode.md)
+          - [`🐄_on_the_choosing_of_a_lolcow.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🔥_The_Lulzfarming_Industrial_Complex/🐄_on_the_choosing_of_a_lolcow.md)
+          - [`🔥_the_lulzfarming_industrial_complex.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🔥_The_Lulzfarming_Industrial_Complex/🔥_the_lulzfarming_industrial_complex.md)
+          - [`🕸️_the_boys_have_formed_a_guild.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🔥_The_Lulzfarming_Industrial_Complex/🕸️_the_boys_have_formed_a_guild.md)
+          - [`🪩_performative_criminality.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🔥_The_Lulzfarming_Industrial_Complex/🪩_performative_criminality.md)
         - [**🚨_Removing_The_Wanted_Stars/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🚨_Removing_The_Wanted_Stars/)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🚨_Removing_The_Wanted_Stars/notes.txt)
         - [**🛰️_The_State_Has_Entered_The_Chat/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🛰️_The_State_Has_Entered_The_Chat/)
