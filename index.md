@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-17 06:54:43 UTC_
+_Generated on 2026-12-17 06:55:37 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -779,7 +779,6 @@ _Generated on 2026-12-17 06:54:43 UTC_
           - [`🧶_bridging_the_digital_generation_gap.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/☎️_Before_The_Normies/🧶_bridging_the_digital_generation_gap.md)
         - [**🎯_The_NPCs_Are_Real/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🎯_The_NPCs_Are_Real/)
           - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🎯_The_NPCs_Are_Real/README.md)
-          - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🎯_The_NPCs_Are_Real/notes.txt)
           - [`⏳_grinding_just_to_exist.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🎯_The_NPCs_Are_Real/⏳_grinding_just_to_exist.md)
           - [`🎯_the_npcs_are_real.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🎯_The_NPCs_Are_Real/🎯_the_npcs_are_real.md)
           - [`💀_there_is_no_respawn_button.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🎯_The_NPCs_Are_Real/💀_there_is_no_respawn_button.md)
