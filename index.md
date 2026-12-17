@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-16 17:45:52 UTC_
+_Generated on 2026-12-17 05:26:28 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -772,7 +772,12 @@ _Generated on 2026-12-16 17:45:52 UTC_
         - [`🫥_when_you_dont_want_to_be_seen_touching_it.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💫_Containment_Logic/🫥_when_you_dont_want_to_be_seen_touching_it.md)
       - [**💿_Grand_Theft_Metadata/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/)
         - [**☎️_Before_The_Normies/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/☎️_Before_The_Normies/)
+          - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/☎️_Before_The_Normies/README.md)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/☎️_Before_The_Normies/notes.txt)
+          - [`☎️_before_the_normies.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/☎️_Before_The_Normies/☎️_before_the_normies.md)
+          - [`👾_the_underground.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/☎️_Before_The_Normies/👾_the_underground.md)
+          - [`🕹️_nobody_starts_at_five_stars.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/☎️_Before_The_Normies/🕹️_nobody_starts_at_five_stars.md)
+          - [`🧶_bridging_the_digital_generation_gap.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/☎️_Before_The_Normies/🧶_bridging_the_digital_generation_gap.md)
         - [**🎯_The_NPCs_Are_Real/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🎯_The_NPCs_Are_Real/)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🎯_The_NPCs_Are_Real/notes.txt)
         - [**👾_Glitch_Record/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/👾_Glitch_Record/)
