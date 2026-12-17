@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-17 06:28:59 UTC_
+_Generated on 2026-12-17 06:54:43 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -778,7 +778,14 @@ _Generated on 2026-12-17 06:28:59 UTC_
           - [`🕹️_nobody_starts_at_five_stars.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/☎️_Before_The_Normies/🕹️_nobody_starts_at_five_stars.md)
           - [`🧶_bridging_the_digital_generation_gap.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/☎️_Before_The_Normies/🧶_bridging_the_digital_generation_gap.md)
         - [**🎯_The_NPCs_Are_Real/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🎯_The_NPCs_Are_Real/)
+          - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🎯_The_NPCs_Are_Real/README.md)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🎯_The_NPCs_Are_Real/notes.txt)
+          - [`⏳_grinding_just_to_exist.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🎯_The_NPCs_Are_Real/⏳_grinding_just_to_exist.md)
+          - [`🎯_the_npcs_are_real.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🎯_The_NPCs_Are_Real/🎯_the_npcs_are_real.md)
+          - [`💀_there_is_no_respawn_button.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🎯_The_NPCs_Are_Real/💀_there_is_no_respawn_button.md)
+          - [`🧬_grand_theft_identity.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🎯_The_NPCs_Are_Real/🧬_grand_theft_identity.md)
+          - [`🧸_childhood_is_not_a_tutorial_level.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🎯_The_NPCs_Are_Real/🧸_childhood_is_not_a_tutorial_level.md)
+          - [`🩸_women_are_not_dlc.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🎯_The_NPCs_Are_Real/🩸_women_are_not_dlc.md)
         - [**👾_Glitch_Record/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/👾_Glitch_Record/)
           - [`0721_20261215.PNG`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/👾_Glitch_Record/0721_20261215.PNG)
           - [`0723_20261215.PNG`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/👾_Glitch_Record/0723_20261215.PNG)
