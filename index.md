@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-17 07:01:43 UTC_
+_Generated on 2026-12-17 09:36:17 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -802,7 +802,6 @@ _Generated on 2026-12-17 07:01:43 UTC_
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/👾_Glitch_Record/notes.txt)
         - [**💸_Monetising_The_Lulz/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/💸_Monetising_The_Lulz/)
           - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/💸_Monetising_The_Lulz/README.md)
-          - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/💸_Monetising_The_Lulz/notes.txt)
           - [`🐍_griefing_without_borders.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/💸_Monetising_The_Lulz/🐍_griefing_without_borders.md)
           - [`💰_organised_crime_gets_an_it_department.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/💸_Monetising_The_Lulz/💰_organised_crime_gets_an_it_department.md)
           - [`💸_monetising_the_lulz.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/💸_Monetising_The_Lulz/💸_monetising_the_lulz.md)
