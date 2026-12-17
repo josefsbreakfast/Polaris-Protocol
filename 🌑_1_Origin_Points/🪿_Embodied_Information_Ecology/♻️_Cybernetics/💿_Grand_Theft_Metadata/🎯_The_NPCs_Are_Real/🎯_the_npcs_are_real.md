@@ -1,4 +1,4 @@
-# ð¯ The NPCs are real
+﻿# 🎯 The NPCs are real
 **First created:** 2026-12-17 | **Last updated:** 2026-12-17  
 *Personhood, dehumanisation and coupled cultural cybernetics.*
 
@@ -187,40 +187,40 @@ flowchart TD
 
 Plain-text fallback: conduct may affect exposure; protective adaptation may consume resources; audience responses may influence conduct. The person's independent life is not defined by either loop.
 
-## ð Constellations
-ð« ð§¿ â»ï¸ ðï¸ â embodied autonomy, cultural feedback and survivor sovereignty.
+## 🌌 Constellations
+🫀 🧿 ♻️ 🕊️ — embodied autonomy, cultural feedback and survivor sovereignty.
 
 ---
 
-## â¨ Stardust
+## ✨ Stardust
 survivor sovereignty, human dignity, cultural cybernetics, dehumanisation, defensive adaptation
 
 ---
 
-## ð® Footer
+## 🏮 Footer
 
-*ð¯ The NPCs are real* is a living node of the **Polaris Protocol**.
+*🎯 The NPCs are real* is a living node of the **Polaris Protocol**.
 Personhood, dehumanisation and coupled cultural cybernetics. This first draft provides an educational analytical framework, not a case finding.
 
-> ð¡ Cross-references:
+> 📡 Cross-references:
 >
-> - [ð©¸ Women are not DLC](./ð©¸_women_are_not_dlc.md) â *Gendered exploitation, sexual privacy and bodily autonomy.*
-> - [ð§¸ Childhood is not a tutorial level](./ð§¸_childhood_is_not_a_tutorial_level.md) â *Developmental vulnerability, childhood rights and evolving autonomy.*
-> - [ð§¬ Grand theft identity](./ð§¬_grand_theft_identity.md) â *Information provenance, identity appropriation and representational autonomy.*
-> - [â³ Grinding just to exist](./â³_grinding_just_to_exist.md) â *Defensive expenditure, corrective labour and resource accounting.*
-> - [ð There is no respawn button](./ð_there_is_no_respawn_button.md) â *Cumulative harm, practical irreversibility and future autonomy.*
-> - [Foundational cybernetics](../ð§ _the_cybernetics_of_lulzfarming.md) â *feedback framework*
-> - [Nerd to normie dictionary](../ð_nerd_to_normie_bilingual_dictionary.md) â *terminology*
-> - [The lulzfarming industrial complex](../ð¥_The_Lulzfarming_Industrial_Complex/README.md) â *participant-side analysis*
+> - [🩸 Women are not DLC](./🩸_women_are_not_dlc.md) — *Gendered exploitation, sexual privacy and bodily autonomy.*
+> - [🧸 Childhood is not a tutorial level](./🧸_childhood_is_not_a_tutorial_level.md) — *Developmental vulnerability, childhood rights and evolving autonomy.*
+> - [🧬 Grand theft identity](./🧬_grand_theft_identity.md) — *Information provenance, identity appropriation and representational autonomy.*
+> - [⏳ Grinding just to exist](./⏳_grinding_just_to_exist.md) — *Defensive expenditure, corrective labour and resource accounting.*
+> - [💀 There is no respawn button](./💀_there_is_no_respawn_button.md) — *Cumulative harm, practical irreversibility and future autonomy.*
+> - [Foundational cybernetics](../🧠_the_cybernetics_of_lulzfarming.md) — *feedback framework*
+> - [Nerd to normie dictionary](../📖_nerd_to_normie_bilingual_dictionary.md) — *terminology*
+> - [The lulzfarming industrial complex](../🔥_The_Lulzfarming_Industrial_Complex/README.md) — *participant-side analysis*
 >
-> ð® Return To:
+> 🏮 Return To:
 >
-> - [ð¯ The NPCs are real](./README.md) â *1up*
-> - [ð¿ Grand Theft Metadata](../README.md) â *2up*
-> - [â»ï¸ Cybernetics](../../README.md) â *3up*
-> - [ðª¿ Embodied Information Ecology](../../../README.md) â *4up*
-> - [ð Origin Points](../../../../README.md) â *5up*
-> - [ð Polaris Protocol â Root](../../../../../README.md) â *root*
+> - [🎯 The NPCs are real](./README.md) — *1up*
+> - [💿 Grand Theft Metadata](../README.md) — *2up*
+> - [♻️ Cybernetics](../../README.md) — *3up*
+> - [🪿 Embodied Information Ecology](../../../README.md) — *4up*
+> - [🌑 Origin Points](../../../../README.md) — *5up*
+> - [🌌 Polaris Protocol — Root](../../../../../README.md) — *root*
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
