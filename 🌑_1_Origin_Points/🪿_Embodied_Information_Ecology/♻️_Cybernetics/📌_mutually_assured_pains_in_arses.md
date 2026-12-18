@@ -53,6 +53,26 @@ Actors do not need to agree — they simply need to recognise that continued esc
 
 ---
 
+### Feedback pathways: restraint and escalation
+
+```mermaid
+flowchart TD
+    A[Escalation] --> B[Distributed disruption]
+    B --> C[Accumulating costs]
+    C --> D{Costs reach decision-makers?}
+    D -->|Yes| E{Viable alternatives and incentives?}
+    E -->|Restraint| F[Reduced escalation]
+    F -->|Reduces new disruption| B
+    E -->|Escalation preferred| A
+    D -->|No or weak transmission| G[Costs absorbed or externalised]
+    G --> H[Weak corrective pressure]
+    H -->|May permit continuation| A
+```
+
+*Conceptual model: the balancing pathway operates only when costs influence decisions and restraint is feasible. Externalisation can weaken it; escalation can reinforce disruption. Arrows represent proposed mechanisms, not established causal estimates.*
+
+---
+
 ## 🔄 From Catastrophic to Systemic Deterrence  
 
 | Model | Primary Constraint | Timescale | Visibility |
@@ -198,6 +218,28 @@ An attack surface concerns opportunities for deliberate compromise. A risk surfa
 
 The Russia–China relationship is not equivalent to NATO's treaty architecture. Neither autonomy nor integration guarantees resilience. Independent capability carries an autonomy premium; shared capability carries an entanglement liability. Redundancy is insurance, not necessarily waste. The design question is whether systems can continue functioning, recover independently where necessary and reintegrate lawfully. Comparative vulnerability rankings require evidence and are not supplied here.
 
+### Capability costs and contingent liabilities
+
+```mermaid
+flowchart TD
+    A[Capability architecture] --> B[Greater independent capacity]
+    A --> C[Greater shared capacity]
+    B --> D[Recurring autonomy premium]
+    B --> E[Potential independent recovery]
+    C --> F[Potential pooled efficiency]
+    C --> G[Contingent entanglement liability]
+    H[Disruption] --> E
+    H --> G
+    D --> I[Observed lifecycle costs and resilience]
+    E --> I
+    F --> I
+    G --> I
+    I --> J[Reassess redundancy and integration]
+    J -->|Changes future architecture| A
+```
+
+*Conceptual comparison, not a ranking of alliances. Both architectures can combine shared and independent capabilities; costs and recovery outcomes require measurement.*
+
 ### Asymmetry of strategic observation
 
 An alliance may share the consequences of disruption without sharing sufficient knowledge to recognise those consequences collectively. External observers may use a different unit of analysis from national agencies, military services, commercial providers or civilian regulators. Administrative boundaries are not necessarily strategic boundaries.
@@ -255,6 +297,25 @@ Britain can deduct its own soft power hit points. Inherited relational capital i
 
 Cost these alternatives rather than assume remediation is cheaper. Justice does not depend on a positive financial return. Expedite support and cooperation without compromising due process.
 
+### Accountability debt and the cost of delay
+
+```mermaid
+flowchart TD
+    A[Recognised harm or unresolved obligation] --> B{Institutional response}
+    B -->|Timely lawful action| C[Investigation, support and remedy]
+    C --> D[Prevention and verified correction]
+    D -->|May reduce recurrence| A
+    B -->|Delay or inadequate action| E[Outstanding obligations]
+    E --> F[Human harm and administrative liabilities]
+    E --> G[Trust erosion and diplomatic friction]
+    F --> H[Future demands on institutional capacity]
+    G --> H
+    H -->|If capacity is diverted| B
+    H -->|If correction is prioritised| C
+```
+
+*Proposed reinforcing and balancing pathways. Human harm is not interchangeable with financial cost. Remedy is owed independently of strategic benefit; neither savings nor restored trust are guaranteed.*
+
 ## 🏛️ V. Kenya: extended accountability case study
 
 British colonial rule, Mau Mau, Commonwealth connections, legal and linguistic ties and continuing military cooperation provide historical context. Kenya is a sovereign state, not British military infrastructure. Continued access is contingent on Kenyan consent and negotiated arrangements. Local employment and training benefits can coexist with costs disproportionately borne by Kenyan families. The distribution of benefits and liabilities is the question, not an assumption that every aspect of the relationship is extractive.
@@ -307,6 +368,21 @@ Actual consequences communicate organisational rules. Impunity can signal that f
 
 Survivors are not reputational liabilities. Safeguarding is an independent obligation. Its strategic benefits are additional, not the reason a person deserves justice.
 
+### Impunity and organisational learning
+
+```mermaid
+flowchart TD
+    A[Misconduct or departure from standards] --> B{Actual institutional response}
+    B -->|Inconsistent or absent consequences| C[Signal that standards may be optional]
+    C --> D[Possible normalisation of deviance]
+    D -->|May increase recurrence| A
+    B -->|Evidence-led proportionate response| E[Supervision, remedy and prevention]
+    E --> F[Credible professional expectations]
+    F -->|May reduce recurrence| A
+```
+
+*The return signal is the experienced institutional response. This is an organisational hypothesis, not an individual prediction or an argument for punitive severity.*
+
 ## ⚖️ VII. Democratic credibility and authoritarian competition
 
 ### Absolute versus comparative legitimacy
@@ -324,6 +400,24 @@ Gaza is a central example for examining perceived selective adherence to interna
 ### Transparency paradox and accountability latency
 
 Exposure followed by correction may restore trust; exposure without correction can sustain distrust; suppression may create apparent stability while accumulating liability. Visible corruption is not a reliable comparative measure of underlying prevalence. Democracies' capacity for self-correction is an asset only when exercised. Distinguish disclosure, initiation, completion and durability of reform. Accountability latency is the interval between credible identification and effective response; costs may accumulate during that interval. Cross-domain credibility loss occurs when conduct in one area diminishes persuasive authority elsewhere.
+
+### Transparency and credibility feedback
+
+```mermaid
+flowchart TD
+    A[Credible disclosure of wrongdoing] --> B{Effective corrective response?}
+    B -->|Yes| C[Verified remedy and durable reform]
+    C --> D[Potential restoration of trust]
+    D --> E[Potential cooperation with oversight]
+    E -->|Supports future identification| A
+    B -->|Delayed or absent| F[Accountability latency]
+    F --> G[Potential distrust and credibility loss]
+    G --> H[Possible reduced cooperation and defensive governance]
+    H -->|May impede correction| B
+    G --> I[Relative diplomatic credibility may decline]
+```
+
+*Hypothesised pathways: disclosure is not itself failure, and trust recovery is not automatic. Relative credibility can change without a competitor improving its own conduct.*
 
 ### Public opinion research register
 
@@ -344,6 +438,26 @@ Foreign amplification need not fabricate a grievance. Distinguish organic public
 The authorial observation identifies a possible incentive mismatch: concentrated short-term electoral benefit versus distributed long-term costs of polarisation, distrust, reduced cooperation and diverted safeguarding attention. This is a hypothesis about incentives, not a finding about the motives of individual politicians. Research affective polarisation, moral entrepreneurship, securitisation, political opportunity structures, scapegoating, issue ownership and perverse incentives. The public value of resolving a grievance is not necessarily the political value of keeping it alive.
 
 Children should be protected because they are children. Their abuse should neither be concealed to preserve community relations nor instrumentalised to destroy community relations. Accurate data, evidence-led prosecution, survivor support and rejection of collective blame are compatible objectives.
+
+### Electoral incentives and distributed strategic costs
+
+```mermaid
+flowchart TD
+    A[Genuine unresolved safeguarding failure] --> B[Public concern]
+    B --> C[Political amplification]
+    C --> D[Possible short-term electoral benefit]
+    D -->|May reward further amplification| C
+    C --> E[If inflammatory or collectively blaming]
+    E --> F[Potential polarisation and distrust]
+    F --> G[Possible reduced cooperation and diverted attention]
+    G -->|May impede remedy| A
+    B --> H[Evidence-led safeguarding and accountability]
+    H --> I[Protection, prosecution and verified remedy]
+    I -->|May reduce unresolved harm| A
+    F --> J[Potential exposure to external amplification]
+```
+
+*The proposed incentive mismatch is between concentrated political rewards and distributed strategic costs. Legitimate public discussion is not equivalent to inflammatory amplification. External involvement, electoral effects and causal links require separate evidence. The corrective pathway protects children as an independent obligation.*
 
 ## 🛠️ IX. Non-escalatory resilience and empirical testing
 
