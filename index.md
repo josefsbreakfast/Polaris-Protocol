@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-18 08:23:37 UTC_
+_Generated on 2026-12-18 08:27:12 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1002,6 +1002,7 @@ _Generated on 2026-12-18 08:23:37 UTC_
       - [`🌀_absorption_and_selective_sacrifice.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🌀_absorption_and_selective_sacrifice.md)
       - [`🌙_draining_the_high_priestess.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🌙_draining_the_high_priestess.md)
       - [`🍄_mouldbug_2_0.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🍄_mouldbug_2_0.md)
+      - [`📌_mutually_assured_pains_in_arses.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/📌_mutually_assured_pains_in_arses.md)
       - [`📥_ai_vs_work.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/📥_ai_vs_work.md)
       - [`🔥_trauma_cycling_ai.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🔥_trauma_cycling_ai.md)
       - [`🗑️_the_case_for_binface.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🗑️_the_case_for_binface.md)
@@ -2374,7 +2375,6 @@ _Generated on 2026-12-18 08:23:37 UTC_
         - [`💣_energy_rents_timeline.csv`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/🕸️_World_Webs/💣_energy_rents_timeline.csv)
         - [`💰_brics_and_petrol_dollars.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/🕸️_World_Webs/💰_brics_and_petrol_dollars.md)
         - [`💸_russian_overlap_patterns.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/🕸️_World_Webs/💸_russian_overlap_patterns.md)
-        - [`📌_mutually_assured_pains_in_arses.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/🕸️_World_Webs/📌_mutually_assured_pains_in_arses.md)
         - [`📚_the_tenth_library.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/🕸️_World_Webs/📚_the_tenth_library.md)
         - [`📜_torah_as_structure_of_truth.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/🕸️_World_Webs/📜_torah_as_structure_of_truth.md)
         - [`📯_soundline_bark_to_trumpet.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/🕸️_World_Webs/📯_soundline_bark_to_trumpet.md)
