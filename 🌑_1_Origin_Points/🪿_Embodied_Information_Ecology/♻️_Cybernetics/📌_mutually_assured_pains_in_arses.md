@@ -448,8 +448,8 @@ geopolitical constraint, interdependence, strategic economy, systemic risk, soft
 
 > 📡 Cross-references:
 >
-> - [☄️ "WW3" Started Years Ago](./☄️_ww3_started_years_ago.md) — *distributed conflict and systemic escalation*
-> - [🧪 Acid Accelerationism](./🧪_acid_accelerationism.md) — *accelerating systemic pressures and information environments*
+> - [☄️ "WW3" Started Years Ago](../🕸️_Information_Environments/🕸️_World_Webs/☄️_ww3_started_years_ago.md) — *distributed conflict and systemic escalation*
+> - [🧪 Acid Accelerationism](../🕸️_Information_Environments/🕸️_World_Webs/🧪_acid_accelerationism.md) — *accelerating systemic pressures and information environments*
 >
 > 🏮 Return To:
 >
