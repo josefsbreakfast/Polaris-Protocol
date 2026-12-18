@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-18 08:45:08 UTC_
+_Generated on 2026-12-18 09:06:26 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1002,6 +1002,7 @@ _Generated on 2026-12-18 08:45:08 UTC_
       - [`🌀_absorption_and_selective_sacrifice.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🌀_absorption_and_selective_sacrifice.md)
       - [`🌙_draining_the_high_priestess.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🌙_draining_the_high_priestess.md)
       - [`🍄_mouldbug_2_0.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🍄_mouldbug_2_0.md)
+      - [`🎩_why_men_with_swords_dont_tip.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🎩_why_men_with_swords_dont_tip.md)
       - [`📌_mutually_assured_pains_in_arses.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/📌_mutually_assured_pains_in_arses.md)
       - [`📥_ai_vs_work.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/📥_ai_vs_work.md)
       - [`🔥_trauma_cycling_ai.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🔥_trauma_cycling_ai.md)
