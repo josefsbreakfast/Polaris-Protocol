@@ -453,11 +453,10 @@ geopolitical constraint, interdependence, strategic economy, systemic risk, soft
 >
 > 🏮 Return To:
 >
-> - [🕸️ World Webs](./README.md) — *1up*
-> - [🕸️ Information Environments](../README.md) — *2up*
-> - [🪿 Embodied Information Ecology](../../README.md) — *3up*
-> - [🌑 Origin Points](../../../README.md) — *4up*
-> - [🌌 Polaris Protocol — Root](../../../../README.md) — *root*
+> - [♻️ Cybernetics](./README.md) — *1up*
+> - [🪿 Embodied Information Ecology](../README.md) — *2up*
+> - [🌑 Origin Points](../../README.md) — *3up*
+> - [🌌 Polaris Protocol — Root](../../../README.md) — *root*  
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
