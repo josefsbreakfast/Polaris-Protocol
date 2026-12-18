@@ -1,5 +1,5 @@
 # 🧪 Acid Accelerationism
-**First created:** 2026-04-09 | **Last updated:** 2026-08-27  
+**First created:** 2026-04-09 | **Last updated:** 2026-12-18  
 *Perceptual distortion and systemic instability under accelerated conditions.*
 
 ---
@@ -94,7 +94,6 @@ Acid Accelerationism may produce:
 > The system does not necessarily “advance” — it may simply become harder to stabilise or interpret.
 
 Dissolution is therefore not identical to collapse. A system can remain materially functional while becoming increasingly difficult for its participants to model coherently.
-
 
 ---
 
@@ -293,6 +292,14 @@ This creates:
 
 > A self-amplifying loop of acceleration without direction.
 
+```mermaid
+flowchart TD
+    A[Systemic instability] --> B[Increased informational noise]
+    B --> C[Distorted or hurried perception]
+    C --> D[Poorer decisions]
+    D --> A
+```
+
 The loop matters because perception is not external to the system. Participants act on what they think is happening, and those actions become new inputs.
 
 ---
@@ -467,11 +474,13 @@ A theory of political transformation that studies only the winners will systemat
 ---
 
 ## 🌌 Constellations
+
 🧪 🧠 🕸️ 🫀 🏛️ — perceptual unstructuring; embodied information processing; institutional proprioception; recursive feedback; systemic instability.
 
 ---
 
 ## ✨ Stardust
+
 acid communism, accelerationism, embodied information ecology, perceptual unstructuring, democratic backsliding, institutional proprioception, state capacity, political control, constitutional transformation, emergent outcomes
 
 ---
@@ -482,10 +491,20 @@ acid communism, accelerationism, embodied information ecology, perceptual unstru
 
 > 📡 Cross-references:
 >
-> - **📌 Mutually Assured Pains in Arses** — *material and systemic constraints that continue to operate despite perceptual distortion*
-> - **🕸️ World Webs** — *interconnected system dynamics and cascading effects*
-> - **🫀🕸️ Information Is Experienced** — *host cluster for embodied reception, interpretation, and informational conditions*
+> - [📌 Mutually Assured Pains in Arses](../../♻️_Cybernetics/📌_mutually_assured_pains_in_arses.md) — *material and systemic constraints that continue to operate despite perceptual distortion*
+> - [🕸️ World Webs](../../🕸️_Information_Environments/🕸️_World_Webs/README.md) — *interconnected system dynamics and cascading effects*
+> - [🫀🕸️ Information Is Experienced](../README.md) — *host cluster for embodied reception, interpretation, and informational conditions*
+
+> - [🎩 Why Men With Swords Don't Tip](../../♻️_Cybernetics/🎩_why_men_with_swords_dont_tip.md) — *institutional feedback, goal displacement and information debt*
+>
+> 🏮 Return To:
+>
+> - [🙀 Chronically Online](./README.md) — *1up*
+> - [🫀🕸️ Information Is Experienced](../README.md) — *2up*
+> - [🪿 Embodied Information Ecology](../../README.md) — *3up*
+> - [🌑 Origin Points](../../../README.md) — *4up*
+> - [🌌 Polaris Protocol — Root](../../../../README.md) — *root*
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-08-27_
+_Last updated: 2026-12-18_
