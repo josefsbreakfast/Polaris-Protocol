@@ -1,3 +1,5 @@
+<!-- Will add some background re spiritualism, us civil war/ww1/influenza pandemic stressors, spiritualism, bit of hpb, bit of Conan Doyle, bit of games history, exorcist, rosemary’s baby… this stuff is wild. also some chat about how spiritual and witchcraft communities took to ai because goths (any anyone goth adjacent) have been online a loooong time. --> 
+
 # 🔮 How to vibe summon a code demon
 **First created:** 2026-12-18 | **Last updated:** 2026-12-18  
 *Embodied cognition, creative ritual, externalised authorship and the technological mythology of vibe coding.*
