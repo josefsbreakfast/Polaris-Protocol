@@ -1,1 +1,636 @@
 🧶_Stashing_Context/notes.txt
+
+🌓_3_In_The_Moment/
+└── 🧶_Stashing_Context/
+    ├── README.md
+    ├── 🧿_stashing_context.md
+    ├── 🗺️_research_roadmap.md
+    │
+    ├── 🏛️_Historical_Lineages/
+    ├── 🧷_Punk_DIY_And_Fabriculture/
+    ├── 💾_Hacker_Maker_Crafter/
+    ├── 🪡_Class_Gender_And_Craft/
+    ├── 🧮_The_Maths_We_Already_Know/
+    ├── 🧬_Loop_Engineering/
+    ├── 🧠_Embodied_Information/
+    ├── 🤖_Teaching_Machines_Craft/
+    ├── 💰_The_Political_Economy_Of_Craft/
+    ├── 🕸️_Reindexing_The_Commons/
+    ├── 🔐_Context_Sovereignty/
+    ├── 🛠️_Engineering_Our_Own_Tools/
+    └── ⚖️_Collective_Negotiation/
+
+    🏛️_Historical_Lineages/
+├── README.md
+├── 🏛️_the_arts_and_crafts_movement.md
+├── 🌿_william_morris_and_machinery.md
+├── 🧶_स्वदेशी.md
+├── 🌀_खादी_आंदोलन.md
+├── ⚖️_स्वराज.md
+├── 🧠_ज्ञान_स्वराज.md
+├── 🛠️_the_digital_charkha.md
+└── 🧬_historical_continuities_and_differences.md
+
+🧷_Punk_DIY_And_Fabriculture/
+├── README.md
+├── 🧷_punk_as_productive_autonomy.md
+├── 📼_independent_distribution_networks.md
+├── ✂️_diy_as_material_literacy.md
+├── ♀️_riot_grrrl_and_craft.md
+├── 💋_bust_and_debbie_stoller.md
+├── 🧶_stitch_n_bitch.md
+├── 🧬_fabriculture.md
+├── 👗_fashion_sovereignty.md
+└── 🕸️_from_fanzines_to_webrings.md
+
+💾_Hacker_Maker_Crafter/
+├── README.md
+├── 💾_we_were_always_here.md
+├── 📠_faxing_patterns.md
+├── 📡_usenet_and_mailing_lists.md
+├── 📓_the_livejournal_generation.md
+├── 🧵_craftster_and_the_indie_craft_web.md
+├── 🧶_the_emergence_of_ravelry.md
+├── 🗃️_the_lost_craft_internet.md
+├── 🛠️_shared_technical_cultures.md
+├── 💻_from_usenet_to_cyberdecks.md
+├── 🐧_open_source_and_hardware_autonomy.md
+├── 📰_women_in_technology_journalism.md
+└── 🧿_participation_is_not_visibility.md
+
+🪡_Class_Gender_And_Craft/
+├── README.md
+├── 🧶_when_knitting_was_a_mans_trade.md
+├── ⚓_fishermen_nets_and_ganseys.md
+├── 🏛️_guilds_and_apprenticeships.md
+├── 🪡_craft_as_feminine_accomplishment.md
+├── 🏚️_craft_as_economic_necessity.md
+├── 🪖_knitting_for_the_troops.md
+├── ✂️_make_do_and_mend.md
+├── 🏭_the_wartime_woman_as_technical_worker.md
+├── 🏠_the_postwar_domestication_of_expertise.md
+├── 🌍_the_global_distribution_of_textile_labour.md
+├── 🧮_the_social_classification_of_intelligence.md
+└── 🪡_the_uncredentialled_engineer.md
+
+🧮_The_Maths_We_Already_Know/
+├── README.md
+├── 🧮_the_woman_who_thinks_she_cannot_do_maths.md
+├── 🧠_ethnomathematics.md
+├── 🔢_numbers_notation_and_representation.md
+├── 🧬_mathematics_as_physical_relationships.md
+├── 🪢_the_mathematics_of_celtic_cables.md
+├── 🧶_the_mathematics_of_fair_isle.md
+├── 📐_geometry_and_garment_construction.md
+├── 🌀_topology_in_everyday_craft.md
+├── 🧩_modular_arithmetic_and_pattern_repeats.md
+├── ⚖️_proportional_reasoning_and_scaling.md
+└── 🎓_teaching_the_maths_we_already_know.md
+
+🧬_Loop_Engineering/
+├── README.md
+├── 🧬_the_physics_of_a_loop.md
+├── 🧶_one_stitch_many_implementations.md
+├── 🪢_knots_loops_and_interlocking_structures.md
+├── 🧭_stitch_orientation_and_directionality.md
+├── 🌀_tension_and_material_feedback.md
+├── ⚖️_friction_elasticity_and_deformation.md
+├── 📐_gauge_as_a_mechanical_relationship.md
+├── 🧩_boundary_conditions.md
+├── 🧬_construction_sequence_and_state.md
+├── ♾️_mobius_construction.md
+├── 🪡_the_mechanics_of_crochet.md
+└── 🧵_from_loop_engineering_to_textile_engineering.md
+
+🧠_Embodied_Information/
+├── README.md
+├── 🧠_tacit_and_embodied_knowledge.md
+├── ✋_proprioception_and_craft.md
+├── 👁️_visual_judgement.md
+├── 👂_acoustic_judgement.md
+├── 🧬_multisensory_integration.md
+├── 🌀_the_embodied_feedback_loop.md
+├── 🏺_the_potters_hands.md
+├── 🔥_the_smiths_ear_and_eye.md
+├── 🪵_reading_the_grain.md
+├── ✂️_the_unwritten_knowledge_of_tailoring.md
+├── 🎻_resonance_and_instrument_making.md
+└── 🧿_contextual_scarcity.md
+
+🤖_Teaching_Machines_Craft/
+├── README.md
+├── 🤖_what_ai_actually_needs_to_learn.md
+├── 🧬_context_dependent_operations.md
+├── 🧠_the_unwritten_pattern.md
+├── 🎮_bot_farming_is_not_gaming.md
+├── 💃_choreography_is_not_improvisation.md
+├── 🌀_automating_actions_and_feedback_loops.md
+├── 👁️_multimodal_learning_and_spatial_reasoning.md
+├── 🛠️_robotics_and_material_interaction.md
+├── 🧮_the_cost_of_codification.md
+├── 🧪_physical_testing_and_model_validation.md
+├── 🧶_personalised_garment_engineering.md
+└── ⏳_the_limits_of_current_capability.md
+
+💰_The_Political_Economy_Of_Craft/
+├── README.md
+├── 💰_craft_under_capitalism.md
+├── 🧶_the_knitting_dot_com_precedent.md
+├── 🧿_market_intelligence_is_not_domain_intelligence.md
+├── 🏭_the_economics_of_textile_production.md
+├── 🌍_global_south_craft_and_labour.md
+├── 💻_platform_dependency.md
+├── 💰_who_gets_funded.md
+├── 🧠_the_undervaluation_of_domain_expertise.md
+├── 🔄_outrage_as_unpaid_r_and_d.md
+├── 🪙_creator_rates_are_not_engineering_rates.md
+├── 🤖_ai_as_a_capitalist_scapegoat.md
+└── ⚖️_who_captures_the_value.md
+
+🕸️_Reindexing_The_Commons/
+├── README.md
+├── 🕸️_where_there_is_slop_reindex.md
+├── 🔍_reclaiming_the_indexing_layer.md
+├── 🧭_discoverability_is_not_extractability.md
+├── 🌐_independent_domains.md
+├── 📚_community_curated_directories.md
+├── 🕸️_modern_webrings.md
+├── 🏷️_hashtags_taxonomies_and_metadata.md
+├── 🔍_seo_for_the_commons.md
+├── 🌍_multilingual_craft_indexing.md
+├── 🧪_physically_verified_resources.md
+├── 🗃️_consensual_archiving.md
+├── 🧿_provenance_and_technical_authority.md
+├── 🛠️_directory_building_toolkit.md
+└── 📋_community_indexing_projects.md
+
+🔐_Context_Sovereignty/
+├── README.md
+├── 🌀_who_owns_the_loop.md
+├── 🧠_context_as_an_intellectual_resource.md
+├── 🧬_contextual_relationships_and_value.md
+├── ⚖️_intellectual_property_and_the_commons.md
+├── 🔐_selective_disclosure.md
+├── ⏳_context_release_schedules.md
+├── 🧶_index_openly_disclose_deliberately.md
+├── 🗃️_community_governed_datasets.md
+├── 📜_licensing_and_machine_use_preferences.md
+├── 🛡️_personalised_maker_data.md
+├── 🌿_sovereignty_without_enclosure.md
+└── ⏳_the_value_of_waiting.md
+
+🛠️_Engineering_Our_Own_Tools/
+├── README.md
+├── 🛠️_computational_diy.md
+├── 🧮_community_owned_calculators.md
+├── 📐_gauge_and_garment_geometry.md
+├── 🧶_personalised_pattern_adaptation.md
+├── 🧪_deterministic_pattern_validation.md
+├── 🧬_textile_simulation.md
+├── 💻_local_first_craft_software.md
+├── 🐧_open_source_craft_infrastructure.md
+├── ♿_accessible_computational_craft.md
+├── 👗_tools_for_fashion_sovereignty.md
+└── 🌀_engineering_our_own_feedback_loops.md
+
+⚖️_Collective_Negotiation/
+├── README.md
+├── ⚖️_context_as_collective_bargaining_power.md
+├── 🧠_recognising_domain_engineering.md
+├── 💰_compensation_for_technical_knowledge.md
+├── 🧪_paid_testing_and_evaluation.md
+├── 📜_commercial_knowledge_transfer.md
+├── 🌍_international_craft_representation.md
+├── 🛡️_protections_for_marginalised_practitioners.md
+├── ⚖️_regulation_and_negotiating_conditions.md
+├── 🏛️_cooperative_governance_models.md
+└── 🤝_terms_of_future_collaboration.md
+
+🧶 Stashing Context — cluster architecture
+
+🌓_3_In_The_Moment/🧶_Stashing_Context/
+
+I would structure this as a substantial interdisciplinary cluster, rather than a collection of essays about AI-generated knitting patterns.
+
+Its central concern is the intellectual sovereignty of craft communities in a computational economy, encompassing historical movements, embodied mathematics, technical knowledge, independent digital infrastructure and collective bargaining.
+
+AI slop is an immediate catalyst, not the defining subject.
+
+The child folders should allow each research area to develop independently whilst retaining clear connections to the others.
+
+1. Proposed directory structure
+
+🌓_3_In_The_Moment/
+└── 🧶_Stashing_Context/
+    ├── README.md
+    ├── 🧿_stashing_context.md
+    ├── 🗺️_research_roadmap.md
+    │
+    ├── 🏛️_Historical_Lineages/
+    ├── 🧷_Punk_DIY_And_Fabriculture/
+    ├── 💾_Hacker_Maker_Crafter/
+    ├── 🪡_Class_Gender_And_Craft/
+    ├── 🧮_The_Maths_We_Already_Know/
+    ├── 🧬_Loop_Engineering/
+    ├── 🧠_Embodied_Information/
+    ├── 🤖_Teaching_Machines_Craft/
+    ├── 💰_The_Political_Economy_Of_Craft/
+    ├── 🕸️_Reindexing_The_Commons/
+    ├── 🔐_Context_Sovereignty/
+    ├── 🛠️_Engineering_Our_Own_Tools/
+    └── ⚖️_Collective_Negotiation/
+
+Thirteen child folders, each with a dedicated function.
+
+2. Historical and cultural foundations
+
+🏛️_Historical_Lineages
+
+Historical precedents for retaining productive, cultural and intellectual autonomy.
+
+🏛️_Historical_Lineages/
+├── README.md
+├── 🏛️_the_arts_and_crafts_movement.md
+├── 🌿_william_morris_and_machinery.md
+├── 🧶_स्वदेशी.md
+├── 🌀_खादी_आंदोलन.md
+├── ⚖️_स्वराज.md
+├── 🧠_ज्ञान_स्वराज.md
+├── 🛠️_the_digital_charkha.md
+└── 🧬_historical_continuities_and_differences.md
+
+This establishes the relationship with the Arts and Crafts Movement, Swadeshi, Khadi and self-governance without collapsing their distinct historical circumstances.
+
+🧷_Punk_DIY_And_Fabriculture
+
+Independent cultural production, feminist craft reclamation and fashion sovereignty.
+
+🧷_Punk_DIY_And_Fabriculture/
+├── README.md
+├── 🧷_punk_as_productive_autonomy.md
+├── 📼_independent_distribution_networks.md
+├── ✂️_diy_as_material_literacy.md
+├── ♀️_riot_grrrl_and_craft.md
+├── 💋_bust_and_debbie_stoller.md
+├── 🧶_stitch_n_bitch.md
+├── 🧬_fabriculture.md
+├── 👗_fashion_sovereignty.md
+└── 🕸️_from_fanzines_to_webrings.md
+
+Primary historical window: late 1970s through the early 1990s, extending into the feminist craft resurgence of the late 1990s and 2000s.
+
+💾_Hacker_Maker_Crafter
+
+Recovering the overlapping histories of computing, craft, technical experimentation and marginalised participation.
+
+💾_Hacker_Maker_Crafter/
+├── README.md
+├── 💾_we_were_always_here.md
+├── 📠_faxing_patterns.md
+├── 📡_usenet_and_mailing_lists.md
+├── 📓_the_livejournal_generation.md
+├── 🧵_craftster_and_the_indie_craft_web.md
+├── 🧶_the_emergence_of_ravelry.md
+├── 🗃️_the_lost_craft_internet.md
+├── 🛠️_shared_technical_cultures.md
+├── 💻_from_usenet_to_cyberdecks.md
+├── 🐧_open_source_and_hardware_autonomy.md
+├── 📰_women_in_technology_journalism.md
+└── 🧿_participation_is_not_visibility.md
+
+This folder explicitly challenges the conflation of commercial dominance with historical participation or technical aptitude.
+
+3. Recovering the intellectual value of craft
+
+🪡_Class_Gender_And_Craft
+
+The changing social classification of technical work.
+
+🪡_Class_Gender_And_Craft/
+├── README.md
+├── 🧶_when_knitting_was_a_mans_trade.md
+├── ⚓_fishermen_nets_and_ganseys.md
+├── 🏛️_guilds_and_apprenticeships.md
+├── 🪡_craft_as_feminine_accomplishment.md
+├── 🏚️_craft_as_economic_necessity.md
+├── 🪖_knitting_for_the_troops.md
+├── ✂️_make_do_and_mend.md
+├── 🏭_the_wartime_woman_as_technical_worker.md
+├── 🏠_the_postwar_domestication_of_expertise.md
+├── 🌍_the_global_distribution_of_textile_labour.md
+├── 🧮_the_social_classification_of_intelligence.md
+└── 🪡_the_uncredentialled_engineer.md
+
+Particular attention to class, regional differences, coastal communities, gender, industrialisation and the distinction between domestic labour and professional recognition.
+
+🧮_The_Maths_We_Already_Know
+
+Recognising mathematical competence outside formal educational systems.
+
+🧮_The_Maths_We_Already_Know/
+├── README.md
+├── 🧮_the_woman_who_thinks_she_cannot_do_maths.md
+├── 🧠_ethnomathematics.md
+├── 🔢_numbers_notation_and_representation.md
+├── 🧬_mathematics_as_physical_relationships.md
+├── 🪢_the_mathematics_of_celtic_cables.md
+├── 🧶_the_mathematics_of_fair_isle.md
+├── 📐_geometry_and_garment_construction.md
+├── 🌀_topology_in_everyday_craft.md
+├── 🧩_modular_arithmetic_and_pattern_repeats.md
+├── ⚖️_proportional_reasoning_and_scaling.md
+└── 🎓_teaching_the_maths_we_already_know.md
+
+The educational principle is to begin with existing competence rather than presumed deficiency.
+
+🧬_Loop_Engineering
+
+The physical and computational mechanics of fibre structures.
+
+🧬_Loop_Engineering/
+├── README.md
+├── 🧬_the_physics_of_a_loop.md
+├── 🧶_one_stitch_many_implementations.md
+├── 🪢_knots_loops_and_interlocking_structures.md
+├── 🧭_stitch_orientation_and_directionality.md
+├── 🌀_tension_and_material_feedback.md
+├── ⚖️_friction_elasticity_and_deformation.md
+├── 📐_gauge_as_a_mechanical_relationship.md
+├── 🧩_boundary_conditions.md
+├── 🧬_construction_sequence_and_state.md
+├── ♾️_mobius_construction.md
+├── 🪡_the_mechanics_of_crochet.md
+└── 🧵_from_loop_engineering_to_textile_engineering.md
+
+Knitting becomes an accessible starting point for understanding much broader engineering principles.
+
+🧠_Embodied_Information
+
+Extending the analysis beyond fibre arts into craft generally.
+
+🧠_Embodied_Information/
+├── README.md
+├── 🧠_tacit_and_embodied_knowledge.md
+├── ✋_proprioception_and_craft.md
+├── 👁️_visual_judgement.md
+├── 👂_acoustic_judgement.md
+├── 🧬_multisensory_integration.md
+├── 🌀_the_embodied_feedback_loop.md
+├── 🏺_the_potters_hands.md
+├── 🔥_the_smiths_ear_and_eye.md
+├── 🪵_reading_the_grain.md
+├── ✂️_the_unwritten_knowledge_of_tailoring.md
+├── 🎻_resonance_and_instrument_making.md
+└── 🧿_contextual_scarcity.md
+
+This establishes why a recording of an operation is not necessarily a complete representation of the information used to perform it.
+
+4. Computational and economic analysis
+
+🤖_Teaching_Machines_Craft
+
+🤖_Teaching_Machines_Craft/
+├── README.md
+├── 🤖_what_ai_actually_needs_to_learn.md
+├── 🧬_context_dependent_operations.md
+├── 🧠_the_unwritten_pattern.md
+├── 🎮_bot_farming_is_not_gaming.md
+├── 💃_choreography_is_not_improvisation.md
+├── 🌀_automating_actions_and_feedback_loops.md
+├── 👁️_multimodal_learning_and_spatial_reasoning.md
+├── 🛠️_robotics_and_material_interaction.md
+├── 🧮_the_cost_of_codification.md
+├── 🧪_physical_testing_and_model_validation.md
+├── 🧶_personalised_garment_engineering.md
+└── ⏳_the_limits_of_current_capability.md
+
+This is the technical investigation into the cost and difficulty of converting embodied expertise into reliable computational capabilities.
+
+It must remain open to evidence of genuine technological progress.
+
+💰_The_Political_Economy_Of_Craft
+
+💰_The_Political_Economy_Of_Craft/
+├── README.md
+├── 💰_craft_under_capitalism.md
+├── 🧶_the_knitting_dot_com_precedent.md
+├── 🧿_market_intelligence_is_not_domain_intelligence.md
+├── 🏭_the_economics_of_textile_production.md
+├── 🌍_global_south_craft_and_labour.md
+├── 💻_platform_dependency.md
+├── 💰_who_gets_funded.md
+├── 🧠_the_undervaluation_of_domain_expertise.md
+├── 🔄_outrage_as_unpaid_r_and_d.md
+├── 🪙_creator_rates_are_not_engineering_rates.md
+├── 🤖_ai_as_a_capitalist_scapegoat.md
+└── ⚖️_who_captures_the_value.md
+
+This accommodates existing criticisms of capitalism and platform economics without making agreement on those criticisms a prerequisite for participating in the wider project.
+
+5. The constructive community programme
+
+🕸️_Reindexing_The_Commons
+
+This is potentially the most immediately actionable child folder.
+
+🕸️_Reindexing_The_Commons/
+├── README.md
+├── 🕸️_where_there_is_slop_reindex.md
+├── 🔍_reclaiming_the_indexing_layer.md
+├── 🧭_discoverability_is_not_extractability.md
+├── 🌐_independent_domains.md
+├── 📚_community_curated_directories.md
+├── 🕸️_modern_webrings.md
+├── 🏷️_hashtags_taxonomies_and_metadata.md
+├── 🔍_seo_for_the_commons.md
+├── 🌍_multilingual_craft_indexing.md
+├── 🧪_physically_verified_resources.md
+├── 🗃️_consensual_archiving.md
+├── 🧿_provenance_and_technical_authority.md
+├── 🛠️_directory_building_toolkit.md
+└── 📋_community_indexing_projects.md
+
+The organising principle:
+
+Where there is slop, re-index.
+
+Not a campaign against individual generated content. A constructive programme of improving discoverability, recognising practitioners and strengthening independent community infrastructure.
+
+🔐_Context_Sovereignty
+
+🔐_Context_Sovereignty/
+├── README.md
+├── 🌀_who_owns_the_loop.md
+├── 🧠_context_as_an_intellectual_resource.md
+├── 🧬_contextual_relationships_and_value.md
+├── ⚖️_intellectual_property_and_the_commons.md
+├── 🔐_selective_disclosure.md
+├── ⏳_context_release_schedules.md
+├── 🧶_index_openly_disclose_deliberately.md
+├── 🗃️_community_governed_datasets.md
+├── 📜_licensing_and_machine_use_preferences.md
+├── 🛡️_personalised_maker_data.md
+├── 🌿_sovereignty_without_enclosure.md
+└── ⏳_the_value_of_waiting.md
+
+This folder establishes what can remain open, what can be selectively shared and what might warrant negotiated commercial access.
+
+🛠️_Engineering_Our_Own_Tools
+
+🛠️_Engineering_Our_Own_Tools/
+├── README.md
+├── 🛠️_computational_diy.md
+├── 🧮_community_owned_calculators.md
+├── 📐_gauge_and_garment_geometry.md
+├── 🧶_personalised_pattern_adaptation.md
+├── 🧪_deterministic_pattern_validation.md
+├── 🧬_textile_simulation.md
+├── 💻_local_first_craft_software.md
+├── 🐧_open_source_craft_infrastructure.md
+├── ♿_accessible_computational_craft.md
+├── 👗_tools_for_fashion_sovereignty.md
+└── 🌀_engineering_our_own_feedback_loops.md
+
+The practical technological programme. We can develop useful computational tools without necessarily surrendering the data generated through their use.
+
+⚖️_Collective_Negotiation
+
+⚖️_Collective_Negotiation/
+├── README.md
+├── ⚖️_context_as_collective_bargaining_power.md
+├── 🧠_recognising_domain_engineering.md
+├── 💰_compensation_for_technical_knowledge.md
+├── 🧪_paid_testing_and_evaluation.md
+├── 📜_commercial_knowledge_transfer.md
+├── 🌍_international_craft_representation.md
+├── 🛡️_protections_for_marginalised_practitioners.md
+├── ⚖️_regulation_and_negotiating_conditions.md
+├── 🏛️_cooperative_governance_models.md
+└── 🤝_terms_of_future_collaboration.md
+
+The objective is not necessarily permanent withholding. It is establishing the capacity to negotiate from a position of greater collective strength.
+
+6. How the child folders relate
+
+🧶 Stashing Context
+
+Intellectual sovereignty of the craft commons
+
+Historical foundations
+
+Arts and Crafts · Swadeshi · Punk · DIY · Hacker culture · Class and gender
+
+Understanding where we came from.
+
+Intellectual foundations
+
+Mathematics · Loop engineering · Embodied information
+
+Understanding what we already possess.
+
+Computational and economic analysis
+
+Machine learning · Codification costs · Capitalism · Labour valuation
+
+Understanding why that knowledge has value.
+
+🕸️ Re-index
+
+Strengthen discovery
+
+🔐 Retain
+
+Govern context
+
+🛠️ Build
+
+Develop our own tools
+
+⚖️ Negotiate
+
+Establish fair terms
+
+7. Proposed research and drafting sequence
+
+Development roadmap
+
+0 / 18
+
+Phase I — Establish the cluster
+
+Parent README and scope
+
+Foundational Stashing Context node
+
+Research roadmap
+
+Phase II — Historical foundations
+
+Arts and Crafts and Swadeshi
+
+Punk, Riot Grrrl and feminist craft revival
+
+Hacker culture and the independent internet
+
+Class, gender and occupational history
+
+Phase III — Establish the technical argument
+
+Ethnomathematics and informal competence
+
+Basic loop engineering
+
+Embodied and multisensory knowledge
+
+Computational acquisition and validation costs
+
+Phase IV — Establish the economic argument
+
+Historical commercial case studies
+
+Platform economics and labour valuation
+
+Intellectual property and contextual scarcity
+
+Phase V — Constructive programme
+
+Community re-indexing methodology
+
+Context stewardship framework
+
+Independent computational tools
+
+Collective negotiation framework
+
+8. Foundational principles to retain throughout
+
+Principle	Meaning
+Craft is intellectual labour	Making involves knowledge production and technical reasoning.
+We were always here	Commercial visibility does not establish historical participation.
+Competence precedes credentials	Formal recognition is not the sole measure of intellectual capability.
+Context has value	Interpretation and validation are economically significant.
+AI is not inherently the enemy	Commercial governance and acquisition terms require scrutiny.
+Where there is slop, re-index	Redirect frustration into community infrastructure.
+Index openly, disclose deliberately	Discoverability need not entail unrestricted knowledge transfer.
+Sovereignty without enclosure	Preserve the commons without reproducing monopolistic ownership.
+Fashion sovereignty	Material competence supports bodily and cultural autonomy.
+Negotiate before accelerating	Communities need not subsidise commercial development without agreed terms.
+
+9. Architecture and verification notes
+
+I have deliberately separated the historical, mathematical, computational and economic research from the practical community programme. This prevents the entire cluster becoming dependent on any particular prediction about AI development.
+
+The proposed architecture is provisional. In particular:
+
+* Historical claims about gender, class and knitting require regional verification.
+* The recent mathematics controversy requires source identification.
+* Knitting.com’s history and other commercial case studies require evidence registers.
+* Claims about contemporary AI capabilities and acquisition costs require technical verification.
+* Collective intellectual property protections require jurisdiction-specific legal research.
+* Folder names follow the existing Polaris convention, whilst individual analytical filenames follow the lowercase snake_case house style.
+
+No repository files have been created or modified at this stage.
+
+The cluster should ultimately remain useful even if AI slop disappears tomorrow. Its purpose is considerably larger than that.
+
+🧶 Stashing Context is about recognising, preserving, networking and governing the intellectual resources that craft communities already possess.
