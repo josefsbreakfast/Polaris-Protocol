@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-19 09:46:40 UTC_
+_Generated on 2026-12-19 09:56:15 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -5258,7 +5258,18 @@ _Generated on 2026-12-19 09:46:40 UTC_
     - [`README.md`](🌓_3_In_The_Moment/🧬_STAT_Survivor_Tools/README.md)
   - [**🧶_Stashing_Context/**](🌓_3_In_The_Moment/🧶_Stashing_Context/)
     - [**⚖️_Our_Context_Our_Choice/**](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/)
+      - [`README.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/README.md)
       - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/notes.txt)
+      - [`⚖️_regulation_and_negotiating_conditions.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/⚖️_regulation_and_negotiating_conditions.md)
+      - [`🌍_international_craft_representation.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/🌍_international_craft_representation.md)
+      - [`🏛️_cooperative_governance_models.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/🏛️_cooperative_governance_models.md)
+      - [`🐦‍🔥_terms_of_future_collaboration.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/🐦‍🔥_terms_of_future_collaboration.md)
+      - [`💎_context_as_collective_bargaining_power.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/💎_context_as_collective_bargaining_power.md)
+      - [`💰_compensation_for_technical_knowledge.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/💰_compensation_for_technical_knowledge.md)
+      - [`📜_commercial_knowledge_transfer.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/📜_commercial_knowledge_transfer.md)
+      - [`🕸️_protections_for_marginalised_practitioners.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/🕸️_protections_for_marginalised_practitioners.md)
+      - [`🧠_recognising_domain_engineering.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/🧠_recognising_domain_engineering.md)
+      - [`🧪_fair_wages_for_quality_workers.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/🧪_fair_wages_for_quality_workers.md)
     - [`README.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/README.md)
     - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/notes.txt)
     - [`🗺️_research_roadmap.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🗺️_research_roadmap.md)
