@@ -1,1 +1,14 @@
 why 4B when we could just not teach them things.  
+
+⚖️_Our_Context_Our_Choice/
+├── README.md
+├── 💎_context_as_collective_bargaining_power.md
+├── 🧠_recognising_domain_engineering.md
+├── 💰_compensation_for_technical_knowledge.md
+├── 🧪_fair_wages_for_quality_workers.md
+├── 📜_commercial_knowledge_transfer.md
+├── 🌍_international_craft_representation.md
+├── 🕸️_protections_for_marginalised_practitioners.md
+├── ⚖️_regulation_and_negotiating_conditions.md
+├── 🏛️_cooperative_governance_models.md
+└── 🐦‍🔥_terms_of_future_collaboration.md
