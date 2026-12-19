@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-19 12:44:22 UTC_
+_Generated on 2026-12-19 12:47:01 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1827,6 +1827,8 @@ _Generated on 2026-12-19 12:44:22 UTC_
         - [`20261012.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/☘️_Caution_Decolonisation_In_Process/20261012.md)
         - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/☘️_Caution_Decolonisation_In_Process/README.md)
       - [**🍖_British_Boner_Conundrum/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/)
+        - [**👾_Glitches/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/👾_Glitches/)
+          - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/👾_Glitches/notes.txt)
         - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/notes.txt)
         - [`🇬🇧_british_privatisation_of_the_arts.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🇬🇧_british_privatisation_of_the_arts.md)
         - [`👀_even_thatcher_did_not_flog_the_opera.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/👀_even_thatcher_did_not_flog_the_opera.md)
