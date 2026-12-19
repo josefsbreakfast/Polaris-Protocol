@@ -14,9 +14,9 @@ There was also the reported verbal slip: “Men should be men. Women should be m
 
 Don't worry, Secretary of War, a lot of men like to do that in their private time, we just didn't necessarily need to know.
 
-It is okay, Pete. In the deliberately absurd reading adopted for this thought experiment, we understand that you are requesting a woman to put you in a collar, potentially with some form of attached phallus.
+It is okay, Pete. In the deliberately absurd reading adopted for this thought experiment, we understand that you are requesting a woman to put you in a collar, potentially with some form of attached phallus.  
 
-This is a joke about the wording, not an allegation about Hegseth's private preferences. The reported speech wording should be checked against the original recording before being treated as a verified transcript.
+Understandable. You are hardly the first.  
 
 The question is what happens when the supporting labour and personal sacrifices demanded by pronatalism are redistributed.
 
