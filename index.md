@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-19 07:13:01 UTC_
+_Generated on 2026-12-19 08:41:31 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -5256,6 +5256,8 @@ _Generated on 2026-12-19 07:13:01 UTC_
     - [`🪶_civic_immunity_training_manual.md`](🌓_3_In_The_Moment/🧨_Counter_Nudge_Playbook/🪶_civic_immunity_training_manual.md)
   - [**🧬_STAT_Survivor_Tools/**](🌓_3_In_The_Moment/🧬_STAT_Survivor_Tools/)
     - [`README.md`](🌓_3_In_The_Moment/🧬_STAT_Survivor_Tools/README.md)
+  - [**🧶_Stashing_Context/**](🌓_3_In_The_Moment/🧶_Stashing_Context/)
+    - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/notes.txt)
   - [`README.md`](🌓_3_In_The_Moment/README.md)
   - [`notes.txt`](🌓_3_In_The_Moment/notes.txt)
 - [**🌔_4_Small_Steps/**](🌔_4_Small_Steps/)
