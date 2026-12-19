@@ -13,7 +13,10 @@ why 4B when we could just not teach them things.
 ├── 🏛️_cooperative_governance_models.md
 └── 🐦‍🔥_terms_of_future_collaboration.md
 
-ge transfer Consent, licensing, contractual boundaries and secondary use.
+ engineering Recognising craftspeople as technical specialists, irrespective of formal qualifications.
+💰 Compensation for technical knowledge Valuing specialist expertise, contextual annotation and knowledge transfer.
+🧪 Fair wages for quality workers Fair compensation for testing, evaluation, troubleshooting, quality assurance and physical validation.
+📜 Commercial knowledge transfer Consent, licensing, contractual boundaries and secondary use.
 🌍 International craft representation Recognising expertise across geographical, cultural and economic boundaries.
 🕸️ Protections for marginalised practitioners Building networks of protection against exclusion, discrimination and exploitation.
 ⚖️ Regulation and negotiating conditions Establishing meaningful legal and economic conditions for negotiation.
