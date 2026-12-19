@@ -1,5 +1,5 @@
 # 🎩 Putting On Less Ritz  
-**First created:** 2026-09-16 | **Last updated:** 2026-09-20  
+**First created:** 2026-09-16 | **Last updated:** 2026-12-19  
 *Dear America: we need to have a little chat about what you keep selling your supposed best mates.*  
 
 ---
@@ -468,7 +468,18 @@ Nobody knows where she saved it.
 
 ## 🌌 Constellations
 
-🎩 📋 🕸️ 🧮 🪞 — allied feedback meets consumer complaint; interoperability, technological dependency, administrative labour and the hazards of believing your own marketing.
+🎩 📋 🕸️ 🧮 🪞 — allied feedback meets consumer complaint; interoperability, technological dependency, administrative labour and the hazards of believing your own marketing.  
+
+*For loops:*  
+
+- [📺: Jeeves & Wooster, *Honoria Glossop
+Turns Up*, intro & scene 1](https://youtu.be/LObPaCloY8E?is=wYCDVwaQEs-A--wd)
+- [🎶: Ella Fitzgerald, *Puttin’ On The Ritz*](https://youtu.be/uqvTGY3z6FA?is=l5ZPIsCA42W9Vs7l)  
+- [🎶: Taco, *Puttin’ On The Ritz*](https://youtu.be/YsGjFh1ke44?is=JcpMGmyxV156Da64)  
+- [🎶: Robbie Williams, *Puttin’ On The Ritz*](https://youtu.be/GgyvhifIhiA?is=5yPdrZOvxx3WMCbc)
+- [📺: Puttin’ On The Ritz, 1930, (song only, sans Fred Astaire](https://youtu.be/LObPaCloY8E?is=wYCDVwaQEs-A--wd)  
+- *Fred cannot be included in full, as the studio copyright strikes most clips of Blue Skies. G*d bless America.*
+
 
 ---
 
@@ -507,4 +518,4 @@ America builds things Britain genuinely wants, Britain becomes dependent upon so
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-09-20_
+_Last updated: 2026-12-19_
