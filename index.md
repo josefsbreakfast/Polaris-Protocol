@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-19 12:22:13 UTC_
+_Generated on 2026-12-19 12:23:26 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1828,6 +1828,7 @@ _Generated on 2026-12-19 12:22:13 UTC_
         - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/☘️_Caution_Decolonisation_In_Process/README.md)
       - [**🍖_British_Boner_Conundrum/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/)
         - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/notes.txt)
+        - [`🇬🇧_british_privatisation_of_the_arts.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🇬🇧_british_privatisation_of_the_arts.md)
       - [**🛟_Borders_Boats_Walls/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🛟_Borders_Boats_Walls/)
         - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🛟_Borders_Boats_Walls/README.md)
         - [`⚖️_coercive_control_in_border_policy.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🛟_Borders_Boats_Walls/⚖️_coercive_control_in_border_policy.md)
