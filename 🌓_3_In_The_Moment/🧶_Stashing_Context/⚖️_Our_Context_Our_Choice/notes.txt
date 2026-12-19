@@ -12,3 +12,10 @@ why 4B when we could just not teach them things.
 ├── ⚖️_regulation_and_negotiating_conditions.md
 ├── 🏛️_cooperative_governance_models.md
 └── 🐦‍🔥_terms_of_future_collaboration.md
+
+ge transfer Consent, licensing, contractual boundaries and secondary use.
+🌍 International craft representation Recognising expertise across geographical, cultural and economic boundaries.
+🕸️ Protections for marginalised practitioners Building networks of protection against exclusion, discrimination and exploitation.
+⚖️ Regulation and negotiating conditions Establishing meaningful legal and economic conditions for negotiation.
+🏛️ Cooperative governance models Investigating collective ownership, representation and decision-making.
+🐦‍🔥 Terms of future collaboration Establishing a constructive vision for renewed relationships between craft and technology.
