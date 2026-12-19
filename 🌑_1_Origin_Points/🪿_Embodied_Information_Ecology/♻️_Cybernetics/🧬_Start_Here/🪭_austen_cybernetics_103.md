@@ -1,6 +1,6 @@
 # 🪭 Austen Cybernetics 103: Lady Catherine's Interview Technique
 
-**First created:** 2026-09-25 | **Last updated:** 2026-10-10
+**First created:** 2026-09-25 | **Last updated:** 2026-12-19  
 *Information does not contain its interpretation: Lady Catherine de Bourgh accidentally demonstrates observer-dependence, disclosure control, feedback, social signalling, model error, and the physical possibility of simply saying no.*
 
 ---
@@ -1939,7 +1939,11 @@ Elizabeth answers.
 
 ## 🌌 Constellations
 
-🪭 🕸️ 🔐 🧬 🪞 — observer-dependent information; social networks; disclosure control; inherited classifiers; feedback-driven model revision.
+🪭 🕸️ 🔐 🧬 🪞 — observer-dependent information; social networks; disclosure control; inherited classifiers; feedback-driven model revision.  
+
+*More Austen:*  
+
+- [📹: Brian Tyler Cohen: “Hi Congresswoman, how are you?”](https://vm.tiktok.com/ZGd4K4L14/) – *Rep. Ilhan Omar frequently answers impertinent questions with the wit and grace which at the very least matches, and more often surpasses, the canon.*  
 
 ---
 
@@ -1969,4 +1973,4 @@ cybernetics, embodied information ecology, observer dependence, feedback, inform
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-10-10_
+_Last updated: 2026-12-19_
