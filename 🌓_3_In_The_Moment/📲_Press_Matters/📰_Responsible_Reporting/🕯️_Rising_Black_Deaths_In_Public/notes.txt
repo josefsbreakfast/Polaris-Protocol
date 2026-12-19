@@ -1,3 +1,5 @@
+v1.  
+
 this is complex in its literature and associated knowledge gaps; please use expertise wherever possible and treat specialist labour with the respect it deserves.  
 
 🌓_3_In_The_Moment/
@@ -16,3 +18,1102 @@ this is complex in its literature and associated knowledge gaps; please use expe
             ├── 📹_visibility_detection_and_intervention.md
             ├── 🧭_what_good_reporting_would_ask.md
             └── 📚_sources_and_further_reading.md
+
+v2.   
+
+Yes. I would make this a publication architecture and research recovery anchor, rather than simply a directory plan.
+
+It should preserve the relationship between the original 131 research tasks and the eventual published nodes, so that even if individual research conversations become difficult to recover, we retain a record of what was researched, where it belongs and what still requires verification.
+
+It should also explicitly protect against unnecessary condensation of the research.
+
+Suggested location:
+
+🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/notes.txt
+
+The following is intended as a working notes.txt anchor, not a finished public-facing Polaris node. It can therefore retain detailed planning instructions, research mappings and unresolved requirements.
+
+🕯️ Rising Black Deaths in Public — Publication Architecture and Research Recovery Plan
+
+First created: 2026-12-19
+Last updated: 2026-12-19
+Status: Planning and research consolidation
+Original research programme: 11 sections / 131 tasks
+Initial research coverage: 131/131, according to the existing research checkpoint
+Programme-wide verification: Outstanding
+
+1. Purpose
+
+This document establishes the intended publication architecture for the SET research programme within Polaris.
+
+It also serves as a permanent research recovery anchor, preserving the relationship between the original research instructions, completed initial research passes, outstanding verification requirements and intended publication nodes.
+
+The project concerns human deaths, bereaved families, racial inequality, institutional protection, public accountability and the prevention of further harm.
+
+The scale of the publication should reflect the significance and complexity of the subject.
+
+There is no requirement to produce an artificially shortened version of the research.
+
+Where evidence has relevance to multiple subjects, repetition is permitted. Historical, legal, statistical, psychological and technological analysis may require independent treatment of the same underlying material.
+
+The objective is navigability, not compression.
+
+⸻
+
+2. Parent folder
+
+🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public
+
+The project will remain within Responsible Reporting for the present.
+
+Its eventual relocation within Polaris may be considered separately, once the publication architecture has been established.
+
+Proposed skeleton
+
+* 🕯️_Rising_Black_Deaths_In_Public/
+    * 👾_Glitches/
+    * README.md
+    * notes.txt
+    * ⚪️_why_is_a_white_lady_writing_this.md
+    * 📊_Evidence_Base/
+    * ⚖️_Existing_Obligations_And_Institutional_Response/
+    * ⛓️‍💥_The_Legacy_Of_Racial_Terror/
+    * 🌱_Where_Do_We_Go_From_Here/
+
+Existing material
+
+The 👾_Glitches folder documents difficulties encountered during the research process.
+
+It is excluded from the substantive publication planning exercise and will remain untouched for the present.
+
+The original authored introductory material should remain accessible at parent level where appropriate.
+
+The existing nodes:
+
+* 🧭_what_good_reporting_would_ask.md
+* 🫂_reassurance_requires_evidence.md
+
+must be preserved. Their eventual placement and relationship to the new publication architecture will be determined separately.
+
+No existing material is to be deleted merely because subsequent research covers similar subjects.
+
+⸻
+
+📊 3. Evidence Base
+
+Folder: 📊_Evidence_Base
+
+3.1 Purpose
+
+To preserve the underlying documentary and statistical evidence base, its development over time, its methodology and its limitations.
+
+This folder should allow readers to understand what has been documented, how it has been documented and what conclusions the available evidence can and cannot support.
+
+3.2 Original research allocation
+
+Primary allocation:
+
+* Section 01 — Update the original evidence base.
+
+Supporting and cross-cutting material:
+
+* Section 06 — Ambient fear and terror through omission.
+* Section 08 — Constructive civic technology.
+* Section 09 — AI, criminal adaptation and evidential integrity.
+* Section 10 — Responsible reporting and institutional communication.
+* Section 11.5 — Independent disputed-death review mechanisms.
+* Section 11.6 — National investigative standards.
+* Section 11.7 — Mandatory civil rights reporting.
+* Section 11.10 — Research into Black suicide and racial trauma.
+* Section 11.11 — Public information infrastructure.
+* Section 11.12 — Technological and evidential integrity safeguards.
+* Section 11.13 — Equitable institutional performance measures.
+
+Supporting allocations do not replace the primary publication homes of those research tasks.
+
+3.3 Existing evidence registers
+
+All existing spreadsheet versions should be preserved:
+
+* 📊_set_case_study_evidence_register_2010_to_2026_V1.2.xlsx
+* 📊_set_case_study_evidence_register_2010_to_2026_V1.3.xlsx
+* 📊_set_case_study_evidence_register_2010_to_2026_V1.4.xlsx
+* 📊_set_case_study_evidence_register_2010_to_2026_V1.5.xlsx
+* 📊_set_case_study_evidence_register_2010_to_2026_V1.6.xlsx
+* 📊_set_case_study_evidence_register_2010_to_2026_V1.7.xlsx
+* 📊_set_case_study_evidence_register_2010_to_2026_V1.8.xlsx
+* 📊_set_case_study_evidence_register_2010_to_2026_V1.9.xlsx
+* 📊_set_case_study_evidence_register_2010_to_2026_V1.10.xlsx
+* 📊_set_case_study_evidence_register_2010_to_2026_V1.13.xlsx
+
+The absence of intermediate version numbers from the current directory listing must not be interpreted as evidence that those versions never existed.
+
+V1.13 is the highest numbered version currently listed. Its completeness and authoritative status must be verified separately.
+
+Historical versions should not be overwritten or discarded.
+
+3.4 Intended substantive coverage
+
+A. Evidence collection and methodology
+
+* Origins and development of the evidence register.
+* Original research questions.
+* Historical and contemporary cohort construction.
+* Inclusion and exclusion criteria.
+* Source identification and attribution.
+* Documentary provenance.
+* Treatment of duplicate records.
+* Treatment of conflicting information.
+* Independent autopsy and forensic documentation.
+* Official, disputed and unresolved classifications.
+* Corrections and version histories.
+
+B. Historical and contemporary cohorts
+
+* Historical evidence from 2010 onwards.
+* Contemporary 2025–2026 evidence.
+* Contemporary research batches.
+* Chronological and geographical distribution.
+* Demographic information and limitations.
+* Institutional and jurisdictional variation.
+* Availability of investigative documentation.
+* Documented official responses.
+
+C. Statistical interpretation
+
+* Absolute numbers and population-adjusted rates.
+* Appropriate comparison populations.
+* Age and sex distributions.
+* Geographical variation.
+* Reporting and ascertainment bias.
+* Missing information.
+* Classification uncertainty.
+* Distinction between documented cases and population incidence.
+* Limitations of comparisons between historical and contemporary cohorts.
+
+D. Evidential safeguards
+
+* Preservation of original records.
+* Source authentication.
+* Independent corroboration.
+* Version control.
+* Distinction between evidence, allegation and hypothesis.
+* Responsible handling of identifiable information.
+* Procedures for correction and reconsideration.
+
+3.5 Publication requirements
+
+The evidence register must not be presented as a complete national incidence dataset unless its methodology supports that interpretation.
+
+Inclusion in the register does not independently establish homicide, suicide, racial motivation, institutional misconduct or a common mechanism connecting deaths.
+
+The underlying uncertainty must remain visible throughout subsequent publications.
+
+⸻
+
+⚖️ 4. Existing Obligations and Institutional Response
+
+Folder: ⚖️_Existing_Obligations_And_Institutional_Response
+
+4.1 Purpose
+
+To establish what has happened, what public institutions were already empowered or obliged to do, what responses have occurred and whether those responses appear adequate against the available evidence.
+
+This folder should establish the contemporary institutional and legal position before proceeding to proposals for reform.
+
+It should distinguish an absence of legal authority from an absence of implementation, capacity, prioritisation or accountability.
+
+4.2 Original research allocation
+
+Primary allocation:
+
+* Section 02 — Congressional developments since August.
+* Section 03 — Existing law and enforcement obligations.
+* Section 04 — Federal civil rights enforcement performance.
+
+Supporting and cross-cutting material:
+
+* Section 01 — Contemporary evidence and chronology.
+* Section 05 — Historical institutional accountability precedents.
+* Section 07 — Contemporary complainant and retaliation cases.
+* Section 11.1 — Congressional hearings.
+* Section 11.2 — Follow-up congressional correspondence.
+* Section 11.3 — GAO investigations.
+* Section 11.4 — Inspector General examinations.
+* Section 11.6 — Existing investigative standards.
+* Section 11.7 — Existing reporting obligations.
+* Section 11.8 — Existing funding and compliance mechanisms.
+* Section 11.9 — Existing protection obligations.
+* Section 11.10 — Epidemiological research and federal research priorities.
+* Section 11.13 — Existing institutional performance measures.
+
+4.3 Intended substantive coverage
+
+A. Contemporary chronology
+
+A comprehensive chronology of contemporary deaths, public reporting, institutional recognition and congressional intervention.
+
+Include:
+
+* Relevant documented deaths and developments.
+* Publication and reporting dates.
+* Congressional correspondence.
+* Signatories and recipients.
+* Requests for investigation or explanation.
+* Response deadlines.
+* Federal departmental responses.
+* Subsequent correspondence.
+* Outstanding requests.
+* Documented investigative developments.
+
+Distinguish the date an event occurred from the date it was reported, acknowledged or investigated.
+
+B. More than a decade of mortality trends
+
+A comprehensive examination of the development of Black suicide and other relevant mortality trends.
+
+Include:
+
+* Historical and contemporary national statistics.
+* Age-specific and sex-specific trends.
+* Black children and adolescents.
+* Black adults and older people.
+* Geographical variation.
+* Changes in suicide mortality.
+* Relevant homicide mortality comparisons.
+* Statistical uncertainty.
+* Classification and ascertainment limitations.
+* Federal recognition of changing trends.
+* Research funding and public health priorities.
+* Existing suicide prevention programmes.
+* Whether dedicated federal responses adequately addressed identified disparities.
+
+The question of whether an identifiable public health problem received an adequate federal response must be examined explicitly.
+
+It must not be assumed that no relevant federal programmes existed without examining the historical record.
+
+C. Congressional developments since August
+
+* Original congressional interventions.
+* Subsequent correspondence.
+* Bipartisan and cross-institutional participation where documented.
+* Requests made of DOJ, FBI and other authorities.
+* Institutional responses.
+* Deadlines and compliance.
+* Outstanding questions.
+* Comparison with previous congressional interventions.
+* Examination of whether the response was unusual in its timing, scope or substance.
+
+Any characterisation of the response as abnormal must be supported by an appropriate comparison with documented institutional practice.
+
+D. Existing constitutional and statutory obligations
+
+Comprehensive treatment of relevant authorities, including:
+
+* Fourteenth Amendment and equal protection.
+* Federal civil rights enforcement powers.
+* 18 USC §§241 and 242.
+* 18 USC §§245 and 249.
+* Emmett Till Antilynching Act.
+* 34 USC §12601.
+* Title VI of the Civil Rights Act.
+* Crime Victims’ Rights Act.
+* Applicable victim and witness assistance legislation.
+* Federal reporting requirements.
+* Federal funding and compliance requirements.
+* Applicable state investigative responsibilities.
+* Relevant constitutional limitations.
+* Federalism and Tribal sovereignty.
+
+Include original judicial authorities, operative statutory text, amendments and limitations.
+
+E. Federal civil rights enforcement performance
+
+* DOJ Civil Rights Division.
+* FBI investigative responsibilities.
+* Federal prosecution responsibilities.
+* Office of Justice Programs.
+* Complaint accessibility.
+* Investigative initiation.
+* Referral and jurisdictional arrangements.
+* Case dispositions.
+* Civil rights enforcement priorities.
+* Pattern-or-practice investigations.
+* Consent decrees.
+* Implementation and monitoring.
+* Historical and contemporary enforcement performance.
+
+F. Institutional capacity
+
+* Federal appropriations.
+* Staffing and vacancies.
+* Investigative expertise.
+* Forensic capacity.
+* Medicolegal capacity.
+* Civil rights enforcement resources.
+* Research and statistical resources.
+* Departmental restructuring.
+* Distinction between proposed and enacted funding.
+* Distinction between authorised and actual staffing.
+
+G. Existing independent oversight
+
+* Congressional hearings and correspondence.
+* Government Accountability Office examinations.
+* Departmental Inspector General examinations.
+* Documented institutional deficiencies.
+* Corrective recommendations.
+* Institutional responses.
+* Recommendation implementation.
+* Independent verification.
+* Continuing operational effectiveness.
+
+H. Adequacy of the institutional response
+
+A synthesis comparing:
+
+* Existing legal authority.
+* Existing institutional responsibilities.
+* Documented population needs.
+* Available institutional resources.
+* Actual institutional activity.
+* Independent oversight findings.
+* Outstanding accountability questions.
+
+The purpose is to identify where additional legislation may be required and where existing obligations may instead require adequate implementation.
+
+⸻
+
+⛓️‍💥 5. The Legacy of Racial Terror
+
+Folder: ⛓️‍💥_The_Legacy_Of_Racial_Terror
+
+5.1 Purpose
+
+To examine the historical, institutional, psychological and social consequences of racialised violence, discriminatory under-protection and inadequate accountability.
+
+This folder should recognise that the consequences of violence are not confined to the immediate victim.
+
+They may extend to bereaved families, children, parents, witnesses and wider communities, including through repeated exposure, uncertainty and diminished confidence in institutional protection.
+
+The broken-chain symbolism acknowledges historical oppression whilst retaining recognition of resistance, liberation and human agency.
+
+5.2 Original research allocation
+
+Primary allocation:
+
+* Section 05 — Historical context: racial terror and institutional complicity.
+* Section 06 — Ambient fear and terror through omission.
+* Section 07 — Public participation, complainants and retaliation.
+
+Supporting and cross-cutting material:
+
+* Section 01 — Historical evidence base.
+* Section 03 — Historical and contemporary legal protections.
+* Section 04 — Discriminatory enforcement and under-enforcement.
+* Section 10 — Institutional communication and secondary harm.
+* Section 11.5 — Unresolved and disputed deaths.
+* Section 11.9 — Protection of complainants, witnesses and bereaved families.
+* Section 11.10 — Black suicide, racial trauma and psychological research.
+* Section 11.13 — Equitable institutional protection.
+
+5.3 Intended substantive coverage
+
+A. Historical racial terror
+
+* Historical racialised violence in the United States.
+* Lynching and collective intimidation.
+* Public violence and its wider audiences.
+* Historical failures of protection.
+* Documented institutional complicity.
+* Historical infiltration of public institutions by racist organisations.
+* Resistance and community organisation.
+* Historical civil rights interventions.
+* Continuing consequences of historical injustice.
+
+Historical documentation should retain the humanity of those affected rather than reducing their lives to illustrations of violence.
+
+B. Institutional complicity and omission
+
+* Active institutional participation in documented abuses.
+* Deliberate obstruction where established.
+* Discriminatory under-enforcement.
+* Unequal protection.
+* Failure to investigate.
+* Failure to intervene.
+* Inadequate accountability.
+* Institutional tolerance of harmful practices.
+* Distinction between deliberate conduct, negligence, resource limitations and administrative failure.
+
+Historical precedents must not be used as substitutes for evidence concerning contemporary individual cases.
+
+C. Structural violence and unequal protection
+
+* Development of structural violence scholarship.
+* Johan Galtung.
+* Paul Farmer.
+* Structural racism literature.
+* Institutional omission.
+* Public health consequences.
+* Unequal access to protective services.
+* Relationship between social disadvantage and exposure to harm.
+* Distinction between structural determinants and individual criminal responsibility.
+
+D. Ambient fear and terror through omission
+
+* Psychological consequences of uncertain protection.
+* Fear generated through repeated exposure to violence.
+* Anticipation of harm.
+* Institutional uncertainty.
+* Perceived inability to obtain meaningful protection.
+* Effects of unresolved or disputed deaths.
+* Consequences of premature institutional reassurance.
+* Effects of silence and inadequate communication.
+* Terminological development and limitations.
+
+The concept of terror through omission should be examined as an analytical proposition, with its evidential and legal limitations made explicit.
+
+It must not automatically imply intentional terrorism.
+
+E. Racial trauma and psychological consequences
+
+* Racial trauma research.
+* Race-based traumatic stress.
+* Racial battle fatigue.
+* Cumulative trauma.
+* Vicarious trauma.
+* Repeated community exposure.
+* Traumatic bereavement.
+* Ambiguous loss.
+* Prolonged grief.
+* Institutional mistrust.
+* Secondary victimisation.
+* Barriers to culturally responsive psychological support.
+
+Distinguish research terminology, psychological distress and formally established clinical diagnoses.
+
+F. Children, parents and communities
+
+* Psychological consequences for children.
+* Parental fear and protective behaviour.
+* Bereaved families.
+* Community exposure to repeated deaths.
+* Intergenerational consequences.
+* Developmental effects.
+* Community resilience.
+* Protective relationships.
+* Cultural and community-based support.
+
+G. Public participation and the right to question
+
+* Participation in public life.
+* Freedom of expression.
+* Public scrutiny of institutional conduct.
+* Requests for investigation.
+* Access to public information.
+* Complaint accessibility.
+* First Amendment protections.
+* Institutional responses to public criticism.
+* Barriers to meaningful participation.
+
+H. Complainants, witnesses and retaliation
+
+* Documented complainant experiences.
+* The Claudio research sequence.
+* Jurisdictional and procedural developments.
+* Communications with relevant authorities.
+* Legal grounds and documented dispositions.
+* Retaliation protections.
+* Witness protection.
+* Distinction between complainants, witnesses and statutory whistleblowers.
+* Institutional responsibility for safeguarding.
+* Consequences of inadequate protection.
+* Chilling effects upon wider public participation.
+
+I. Historical continuity and contemporary distinctions
+
+Examine where contemporary institutional practices may resemble documented historical patterns.
+
+Preserve distinctions between:
+
+* Historical precedent.
+* Contemporary evidence.
+* Structural continuity.
+* Observed disparity.
+* Established discriminatory conduct.
+* Unresolved allegations.
+* Hypothesised mechanisms.
+
+The purpose is to understand the continuing significance of racial terror without assuming that every contemporary event has the same cause or mechanism.
+
+⸻
+
+🌱 6. Where Do We Go From Here?
+
+Folder: 🌱_Where_Do_We_Go_From_Here
+
+6.1 Purpose
+
+To develop constructive, evidence-based approaches to improving protection, accountability, public information, investigative reliability and institutional performance.
+
+The emphasis is upon preventing further harm, improving access to protection and enabling people and communities to live safely.
+
+The seedling symbolism represents renewal, sustained investment and the possibility of meaningful change.
+
+This folder may become the largest substantive division of the project.
+
+6.2 Original research allocation
+
+Primary allocation:
+
+* Section 08 — Constructive civic technology.
+* Section 09 — AI, criminal adaptation and evidential integrity.
+* Section 10 — Responsible reporting and institutional communication.
+* Section 11 — Potential congressional policy and oversight agenda.
+
+Supporting material:
+
+* All preceding research sections where relevant to constructive reform.
+
+6.3 Proposed child folders
+
+* 🗺️_Constructive_Civic_Technology/
+* 🧬_Emerging_Criminal_And_Technological_Risks/
+* 📰_Responsible_Reporting/
+* 🏛️_Congressional_Oversight/
+* 🛠️_Institutional_Reform/
+
+These child-folder names remain provisional pending detailed publication planning.
+
+⸻
+
+🗺️ 6.4 Constructive Civic Technology
+
+Primary research allocation: Section 08.
+
+Supporting allocation: Sections 11.7, 11.9, 11.11, 11.12 and 11.13.
+
+Intended coverage
+
+* Strange Fruit Map.
+* Found Hanging.
+* Attribution and development history.
+* Objectives and intended audiences.
+* Historical coverage.
+* Inclusion and exclusion methodologies.
+* Source attribution.
+* Official, disputed and unresolved classifications.
+* Corrections and updates.
+* Family and community contributions.
+* Accessibility and usability.
+* Privacy and responsible reporting safeguards.
+* Distinction between documentation and incidence measurement.
+* Comparable civic technology initiatives.
+* Comparison with Polaris methodology.
+* Public institutional information infrastructure.
+* Constructive opportunities for improving access to reliable information.
+
+Existing civic initiatives should receive proper recognition for their work.
+
+Comparison does not imply modification, appropriation or ownership of those projects.
+
+⸻
+
+🧬 6.5 Emerging Criminal and Technological Risks
+
+Primary research allocation: Section 09.
+
+Supporting allocation: Sections 11.6, 11.7, 11.11, 11.12 and 11.13.
+
+Intended coverage
+
+* Criminal adaptation.
+* Organised crime experimentation.
+* Accountability boundary testing.
+* Criminal applications of generative AI.
+* Synthetic evidence.
+* Manipulated information.
+* The liar’s dividend.
+* Authentication.
+* Evidential provenance.
+* Chain of custody.
+* Witness credibility.
+* Digital forensic standards.
+* Applicable legislation and regulation.
+* Law enforcement preparedness.
+* Judicial preparedness.
+* AI-enabled intimidation.
+* Institutional data integrity.
+* Automated decision-making reliability.
+* Independent technical assurance.
+* Established evidence versus prospective risks.
+
+The technological research must remain analytically distinct from individual case attribution.
+
+The existence of a technological capability does not establish its use in a particular death, investigation or institutional decision.
+
+⸻
+
+📰 6.6 Responsible Reporting
+
+Primary research allocation: Section 10.
+
+Supporting allocation: Sections 06, 08, 11.9, 11.10 and 11.11.
+
+Intended coverage
+
+* WHO suicide-reporting guidance.
+* American suicide-reporting guidance.
+* Reporting racially sensitive deaths.
+* Reporting disputed and unresolved deaths.
+* Avoiding sensationalism.
+* Avoiding premature closure.
+* Responsible communication of uncertainty.
+* Updates and corrections.
+* Mapping and visualisation.
+* Risk communication.
+* Crisis communication.
+* Communication with bereaved families.
+* Responsibilities of journalists.
+* Responsibilities of digital platforms.
+* Responsibilities of public authorities.
+* Public reassurance and evidential accountability.
+* Accessibility of public information.
+* Prevention of secondary victimisation.
+
+Existing authored responsible-reporting nodes should be cross-referenced or incorporated without losing their original authorship or purpose.
+
+⸻
+
+🏛️ 6.7 Congressional Oversight
+
+Primary research allocation:
+
+* Section 11.1 — Hearings concerning discriminatory under-enforcement.
+* Section 11.2 — Follow-up congressional correspondence.
+* Section 11.3 — GAO investigations into equitable protection.
+* Section 11.4 — Inspector General examination of enforcement performance.
+
+Supporting allocation: Sections 02, 03, 04 and 11.13.
+
+Intended coverage
+
+* Historical congressional oversight precedents.
+* Contemporary congressional interventions.
+* Continuing scrutiny following initial correspondence.
+* Congressional hearing mechanisms.
+* Independent documentary examination.
+* Government Accountability Office responsibilities.
+* Inspector General responsibilities.
+* Oversight independence.
+* Existing investigative and reporting powers.
+* Institutional responses to recommendations.
+* Verification of corrective action.
+* Congressional jurisdiction.
+* Potential oversight questions.
+* Preparation for the 120th Congress.
+
+Distinguish historical documentation of congressional activity, which also belongs within Existing Obligations and Institutional Response, from prospective proposals for continuing oversight.
+
+No congressional contact or institutional submission is authorised by this planning document.
+
+⸻
+
+🛠️ 6.8 Institutional Reform
+
+Primary research allocation: Sections 11.5–11.13.
+
+Each substantive reform area should receive adequate independent treatment.
+
+11.5 — Independent disputed-death review mechanisms
+
+* Existing review mechanisms.
+* Comparative jurisdictional approaches.
+* Independent reconsideration.
+* Conflicts of interest.
+* Forensic review.
+* Family participation.
+* Review eligibility.
+* Accessible appeals.
+* Proposed independent disputed-death review framework.
+
+11.6 — National investigative standards
+
+* Existing investigative standards.
+* Medicolegal standards.
+* Forensic accreditation.
+* Evidence preservation.
+* Investigative initiation.
+* Referral responsibilities.
+* Case disposition.
+* Independent quality assurance.
+* Proposed minimum investigative standards for equitable protection.
+
+11.7 — Mandatory civil rights reporting
+
+* Existing reporting requirements.
+* Reporting completeness.
+* Complaint registration.
+* Missing information.
+* Demographic data quality.
+* Independent validation.
+* Public reporting.
+* Appropriate confidentiality.
+* Proposed equitable protection and civil rights reporting framework.
+
+11.8 — Federal funding and compliance monitoring
+
+* Existing federal funding mechanisms.
+* Investigative capacity.
+* Forensic capacity.
+* Grant conditions.
+* Compliance monitoring.
+* Corrective assistance.
+* Proportionate remedies.
+* Protection of essential services.
+* Proposed funding and compliance framework.
+
+11.9 — Protection of complainants, witnesses and bereaved families
+
+* Existing legal protections.
+* Accessible participation.
+* Independent advocacy.
+* Family communication.
+* Confidentiality.
+* Safeguarding.
+* Retaliation prevention.
+* Practical and psychological support.
+* Proposed protection and participation framework.
+
+11.10 — Research into Black suicide and racial trauma
+
+* Epidemiological research quality.
+* Federal research priorities.
+* Suicide prevention.
+* Culturally responsive care.
+* Community-based protective factors.
+* Family support.
+* Mortality classification.
+* Research funding.
+* Independent evaluation.
+* Proposed national research and prevention framework.
+
+11.11 — Public information infrastructure
+
+* Reliable public information.
+* Accessible institutional records.
+* Documentary provenance.
+* Classification transparency.
+* Corrections and updates.
+* Historical version preservation.
+* Interoperability.
+* Privacy.
+* Public accountability.
+* Proposed public information safeguards.
+
+11.12 — Technological and evidential integrity safeguards
+
+* Evidence authentication.
+* Digital provenance.
+* Chain of custody.
+* Version preservation.
+* Information security.
+* Automated system reliability.
+* Forensic validation.
+* Independent technical examination.
+* Correction and recovery mechanisms.
+* Proposed technological and evidential integrity safeguards.
+
+11.13 — Equitable institutional performance measures
+
+* Existing performance measurement architecture.
+* Institutional accessibility.
+* Investigative quality.
+* Appropriate denominators.
+* Institutional attrition.
+* Statistical disparity assessment.
+* Independent sampling.
+* Critical-failure safeguards.
+* Corrective-action verification.
+* Sustained institutional effectiveness.
+* Proposed National Equitable Institutional Performance and Assurance Framework.
+
+Integrated implementation
+
+The reform proposals should subsequently be reconciled across:
+
+* Existing statutory authority.
+* Additional legislative requirements.
+* Institutional responsibilities.
+* Shared infrastructure.
+* Workforce requirements.
+* Capital and recurring expenditure.
+* Independent oversight.
+* Federalism.
+* Tribal sovereignty.
+* Privacy and evidential safeguards.
+* Implementation timescales.
+* Continuing evaluation.
+
+Earlier illustrative cost models must not be added together without examining overlapping functions.
+
+⸻
+
+7. Original Research Programme Crosswalk
+
+Original section	Primary publication home
+01 — Update the original evidence base	📊 Evidence Base
+02 — Congressional developments since August	⚖️ Existing Obligations and Institutional Response
+03 — Existing law and enforcement obligations	⚖️ Existing Obligations and Institutional Response
+04 — Federal civil rights enforcement performance	⚖️ Existing Obligations and Institutional Response
+05 — Historical context: racial terror and institutional complicity	⛓️‍💥 The Legacy of Racial Terror
+06 — Ambient fear and terror through omission	⛓️‍💥 The Legacy of Racial Terror
+07 — Public participation, complainants and retaliation	⛓️‍💥 The Legacy of Racial Terror
+08 — Constructive civic technology	🌱 Where Do We Go From Here
+09 — AI, criminal adaptation and evidential integrity	🌱 Where Do We Go From Here
+10 — Responsible reporting and institutional communication	🌱 Where Do We Go From Here
+11 — Potential congressional policy and oversight agenda	🌱 Where Do We Go From Here
+
+All eleven original research sections have a designated primary publication home.
+
+Cross-cutting allocations are intentional.
+
+The original research numbering must be retained even where the publication architecture uses different headings.
+
+⸻
+
+8. Research Preservation and Recovery Protocol
+
+8.1 Preserve the original research programme
+
+The original research denominator remains 131 tasks.
+
+Publication planning, source verification, correction and synthesis must not silently expand or replace that denominator.
+
+The original task instructions should be recovered and preserved in a durable repository-based document.
+
+8.2 Preserve research at task level
+
+For each original research task, retain:
+
+* Original task identifier.
+* Original task title.
+* Complete original research instruction.
+* Research date.
+* Substantive research output.
+* Original sources and stable URLs.
+* Relevant source extracts and page references.
+* Statistical findings and denominators.
+* Legal authorities.
+* Methodological limitations.
+* Outstanding verification requirements.
+* Corrections and subsequent developments.
+* Proposed publication destinations.
+
+Where a research output cannot be recovered, record that absence explicitly.
+
+Do not reconstruct missing findings from assumptions or treat a previous completion marker as a substitute for the research itself.
+
+8.3 Preserve distinct completion statuses
+
+The following statuses must remain distinguishable:
+
+* Original task identified.
+* Initial research pass completed.
+* Research output recovered.
+* Research output backed up.
+* Primary sources recovered.
+* Claims independently verified.
+* Publication node drafted.
+* Publication node reviewed.
+* Publication authorised.
+
+Completion of one stage does not establish completion of the others.
+
+8.4 Preserve source integrity
+
+For every consequential claim, retain sufficient information to recover and examine its source.
+
+Where appropriate, record:
+
+* Author or issuing institution.
+* Document title.
+* Publication date.
+* Observation period.
+* Original URL.
+* Report identifier.
+* Relevant page, table or section.
+* Retrieval date.
+* Version.
+* Verification status.
+
+Conversation-specific citation identifiers must not be relied upon as the sole means of recovering a source.
+
+8.5 Preserve uncertainty
+
+The research must continue to distinguish:
+
+* Established facts.
+* Documented institutional findings.
+* Official classifications.
+* Disputed classifications.
+* Allegations.
+* Statistical associations.
+* Analytical interpretations.
+* Research hypotheses.
+* Prospective technological risks.
+* Outstanding questions.
+
+Do not convert uncertainty into certainty through repetition or subsequent synthesis.
+
+8.6 Preserve previous versions
+
+Original research outputs should remain recoverable following correction or revision.
+
+Where a substantive correction is required, retain a record of what changed and why.
+
+No evidence register or original authored node should be overwritten as part of routine research consolidation.
+
+8.7 Preserve publication traceability
+
+Every substantive publication node should identify the original research tasks from which it was developed.
+
+Where a task contributes to multiple publication nodes, record each relevant destination.
+
+A publication node may draw upon multiple tasks.
+
+A research task may contribute to multiple publication nodes.
+
+There is no requirement for a one-to-one relationship between research tasks and publication nodes.
+
+⸻
+
+9. Publication Principles
+
+No artificial brevity
+
+The subject warrants comprehensive treatment.
+
+The publication should not be reduced merely because the original research programme is extensive.
+
+Repetition is permitted
+
+Evidence may require repetition where it serves different historical, legal, psychological, statistical or policy purposes.
+
+Repetition should preserve necessary context rather than oblige readers to reconstruct arguments from numerous unrelated documents.
+
+Individual readability
+
+Substantive nodes should be understandable independently, with appropriate cross-references for further examination.
+
+Human dignity
+
+The people whose deaths are documented must not be reduced to statistics, technological hypotheses or illustrations of institutional failure.
+
+The needs and experiences of bereaved families and affected communities remain central.
+
+Evidence before reassurance
+
+Institutional assurances should be examined against independently verifiable evidence.
+
+Administrative closure does not necessarily establish investigative adequacy.
+
+Evidential restraint
+
+No inference concerning the cause or manner of an individual death, racial motivation, institutional complicity, coordinated interference or a common criminal or technological mechanism should be made without appropriate independent evidence.
+
+Constructive purpose
+
+The eventual publication should support better protection, meaningful accountability, reliable investigation, accessible public information and prevention of further harm.
+
+⸻
+
+10. Current Checkpoint and Outstanding Work
+
+As of 19 December 2026:
+
+* Original research sections: 11/11 covered by initial research.
+* Original research tasks: 131/131 recorded as having received initial research passes.
+* Original research tasks remaining: 0 according to the carried-forward checkpoint.
+* Programme-wide recovery audit: Outstanding.
+* Programme-wide source verification: Outstanding.
+* Publication architecture: Established at preliminary planning level.
+* Detailed node allocation: Outstanding.
+* Final publication drafting: Outstanding.
+* Final publication authorisation: Outstanding.
+
+The 131-task completion checkpoint records initial research coverage. It is not a certification that every research output has been recovered, independently verified or permanently backed up.
+
+The next phase should prioritise preservation of the work already undertaken.
+
+⸻
+
+11. Immediate Planning Constraints
+
+* Preserve the existing parent folder location.
+* Leave 👾_Glitches untouched.
+* Preserve all existing spreadsheet versions.
+* Preserve all original authored material.
+* Do not expand the original research denominator.
+* Do not silently remove research requirements.
+* Do not modify the evidence register during publication planning.
+* Do not contact institutions or affected families.
+* Do not submit congressional material without separate authorisation.
+* Do not treat preliminary research findings as publication-ready.
+* Preserve all outstanding verification requirements.
+
+The publication architecture may develop further as the original research outputs are recovered.
+
+The four substantive divisions remain the organising foundation:
+
+📊 Evidence.
+
+⚖️ Justice.
+
+⛓️‍💥 Liberation.
+
+🌱 Renewal.
+
+The purpose of the work is not simply to document deaths. It is to contribute towards conditions in which fewer people die, fewer families are left without answers, and communities can obtain meaningful and equitable protection.
+
+Coverage of this anchor
+
+📊
+
+Evidence Base
+
+Primary research sections 01
+
+⚖️
+
+Existing Obligations and Institutional Response
+
+Primary research sections 02–04
+
+⛓️‍💥
+
+The Legacy of Racial Terror
+
+Primary research sections 05–07
+
+🌱
+
+Where Do We Go From Here?
+
+Primary research sections 08–11
+
+Original sections allocated
+
+11/11
+
+Original research denominator
+
+131
+
+One important limitation: this anchor preserves the section-level architecture and detailed subject coverage, but it is not yet a backup of all 131 individual research instructions and outputs. I have retained the exact Section 11 subsection numbering available to us rather than inventing missing subsection identifiers elsewhere.
+
+I think the next preservation priority should be recovering the complete original task list into a separate repository-based document, followed by backing up the substantive research outputs themselves.
+
+That way, the repository becomes the durable source of continuity, rather than our ability to recover particular conversations.
+
+Nothing has been moved, overwritten or modified.
