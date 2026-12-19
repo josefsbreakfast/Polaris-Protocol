@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-19 16:49:30 UTC_
+_Generated on 2026-12-19 17:23:38 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -5132,6 +5132,7 @@ _Generated on 2026-12-19 16:49:30 UTC_
       - [`notes.txt`](🌓_3_In_The_Moment/🥃_Males_Online/🐝_Debunking_Men/notes.txt)
       - [`☁️_cloud_computing_for_the_peasantry.md`](🌓_3_In_The_Moment/🥃_Males_Online/🐝_Debunking_Men/☁️_cloud_computing_for_the_peasantry.md)
       - [`☕️_gravity_is_a_cathedral_construct.md`](🌓_3_In_The_Moment/🥃_Males_Online/🐝_Debunking_Men/☕️_gravity_is_a_cathedral_construct.md)
+      - [`🌻_waggle_dance_for_war.md`](🌓_3_In_The_Moment/🥃_Males_Online/🐝_Debunking_Men/🌻_waggle_dance_for_war.md)
       - [`🌽_starvation_in_the_usa.md`](🌓_3_In_The_Moment/🥃_Males_Online/🐝_Debunking_Men/🌽_starvation_in_the_usa.md)
       - [`🐕_mad_dogs_and_englishmen_but_make_it_saas.md`](🌓_3_In_The_Moment/🥃_Males_Online/🐝_Debunking_Men/🐕_mad_dogs_and_englishmen_but_make_it_saas.md)
       - [`💍_every_va_user_profile_has_a_ring.md`](🌓_3_In_The_Moment/🥃_Males_Online/🐝_Debunking_Men/💍_every_va_user_profile_has_a_ring.md)
