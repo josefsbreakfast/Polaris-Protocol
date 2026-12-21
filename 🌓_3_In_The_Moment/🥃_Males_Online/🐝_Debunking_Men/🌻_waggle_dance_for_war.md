@@ -1,5 +1,5 @@
 # 🌻 Waggle dance for war
-**First created:** 2026-12-19 | **Last updated:** 2026-12-19
+**First created:** 2026-12-19 | **Last updated:** 2026-12-21  
 *Militarised pronatalism, reproductive sovereignty and the unexplored potential of male waggle dancing.*
 
 > Mr. Secretary, we appreciate that these conversations can be difficult for men of your generation. However, a national political convention is an unusual choice of venue for this discussion.  
@@ -158,7 +158,7 @@ pronatalism, reproductive autonomy, 4b movement, domestic labour, gender roles, 
 
 > 📡 Cross-references:
 >
-> - [🐝 Debunking Men](./README.md) — *parent analytical cluster*
+> - [🐝 Why Men With Swords Don’t Tip](./🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🎩_why_men_with_swords_dont_tip.md) — *don’t worry, Mr Secretay, we have found [the purity honesty box](https://ko-fi.com/josefsbreakfast); feel free to bully the others who are light, Ko-Fi knows there are others x*
 >
 > 🏮 Return To:
 >
@@ -169,4 +169,4 @@ pronatalism, reproductive autonomy, 4b movement, domestic labour, gender roles, 
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-19_
+_Last updated: 2026-12-21_
