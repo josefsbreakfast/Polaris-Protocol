@@ -1,0 +1,11 @@
+            ├── 📊_Evidence_Base/
+            │   ├── README.md
+            │   ├── 📁_Evidence_Registers/
+            │   ├── 🗃️_Research_Archive/
+            │   ├── 🔎_investigate_without_prejudging.md
+            │   ├── 📊_the_aggregate_question.md
+            │   ├── 📋_evidence_collection_methodology.md
+            │   ├── 🗓️_historical_and_contemporary_cohorts.md
+            │   ├── 🧬_forensic_and_medicolegal_evidence.md
+            │   ├── ❓_classification_and_uncertainty.md
+            │   └── 🔐_evidential_integrity_and_provenance.md
