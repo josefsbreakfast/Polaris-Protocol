@@ -10,7 +10,7 @@ The research does not require every death to have the same explanation. Direct i
 
 A determination of suicide does not make the conditions in which somebody lived irrelevant. Nor does evidence of intolerable conditions independently establish the cause of an individual death or the legal responsibility of another person. Both the individual evidential question and the wider question of preventable suffering deserve serious examination.
 
-This folder brings together three analytical publications and five supporting research nodes. The underlying case evidence and population research remain within Evidence Base; the historical and human consequences are developed within Liberation; constructive institutional reform is developed within Renewal.
+This folder brings together three analytical publications and five supporting research nodes. The underlying case evidence and planned population research sit within the Evidence Base child directory of Justice; the historical and human consequences are developed within Liberation; constructive institutional reform is developed within Renewal.
 
 ## ✨ Key Features
 
@@ -34,14 +34,14 @@ The recognition of suffering should not be conditional upon establishing crimina
 
 ```mermaid
 flowchart TD
-    E["📊 Evidence Base"]
+    E["📊 Evidence Base — Within Justice"]
     subgraph S["Supporting Research"]
         direction TB
-        C["🏛️ Congressional Developments"]
-        L["📜 Existing Law And Enforcement Obligations"]
-        F["⚖️ Federal Civil Rights Enforcement"]
-        R["💰 Institutional Capacity And Resources"]
-        O["🔍 Existing Independent Oversight"]
+        C["🏛️ Congressional Scrutiny"]
+        L["📜 Existing Obligations"]
+        F["⚖️ Federal Enforcement"]
+        R["💰 Institutional Capacity"]
+        O["🔍 Independent Oversight"]
     end
     subgraph J["⚖️ Justice — Analytical Publications"]
         direction TB
@@ -61,29 +61,42 @@ flowchart TD
 
 Solid arrows represent substantive research relationships; dotted arrows represent continuing evidential feedback. The diagram is a map of dependencies, not a causal model or a prescribed reading order. Liberation and Renewal can also inform Justice directly: human consequences help identify questions of institutional adequacy, and evaluation of reforms may change earlier assessments.
 
-Evidence Base supplies the underlying records and population research. Supporting nodes preserve detailed documentary, legal and institutional research that can be used by more than one analytical publication. The three analytical publications apply that research to distinct questions. Subsequent findings and corrective action should feed back into the evidence register and relevant publications through documented, authorised updates.
+Evidence Base supplies the underlying records and is the designated home for the planned population research. Supporting nodes preserve detailed documentary, legal and institutional research that can be used by more than one analytical publication. The three analytical publications apply that research to distinct questions. Subsequent findings and corrective action should feed back into the evidence register and relevant publications through documented, authorised updates.
 
 ## 📂 Directory Structure
 
-The agreed publication design is a flat Justice directory, rather than a collection of child folders. The following tree describes the intended structure, including nodes not yet generated.
+Justice contains eight substantive Markdown nodes and one dedicated child directory for the underlying evidence infrastructure. The following tree reflects the supplied repository inventory, with the newly generated Evidence Base README and proposed Mortality Trends node identified separately.
 
 ```text
 ⚖️_Justice/
 ├── README.md
-├── notes.txt
+├── 📊_Evidence_Base/
+│   ├── README.md [Generated; repository placement not confirmed]
+│   ├── notes.txt
+│   ├── 📊_set_case_study_evidence_register_2010_to_2026_V1.2.xlsx
+│   ├── 📊_set_case_study_evidence_register_2010_to_2026_V1.3.xlsx
+│   ├── 📊_set_case_study_evidence_register_2010_to_2026_V1.4.xlsx
+│   ├── 📊_set_case_study_evidence_register_2010_to_2026_V1.5.xlsx
+│   ├── 📊_set_case_study_evidence_register_2010_to_2026_V1.6.xlsx
+│   ├── 📊_set_case_study_evidence_register_2010_to_2026_V1.7.xlsx
+│   ├── 📊_set_case_study_evidence_register_2010_to_2026_V1.8.xlsx
+│   ├── 📊_set_case_study_evidence_register_2010_to_2026_V1.9.xlsx
+│   ├── 📊_set_case_study_evidence_register_2010_to_2026_V1.10.xlsx
+│   ├── 📊_set_case_study_evidence_register_2010_to_2026_V1.13.xlsx
+│   └── 📈_mortality_trends.md [Proposed]
 ├── 🧾_follow_the_receipts.md
 ├── 🧮_adequacy_of_the_institutional_response.md
 ├── 🫥_premature_closure.md
-├── 🏛️_congressional_developments.md
-├── 📜_existing_law_and_enforcement_obligations.md
-├── ⚖️_federal_civil_rights_enforcement.md
-├── 💰_institutional_capacity_and_resources.md
-└── 🔍_existing_independent_oversight.md
+├── 🏛️_congressional_scrutiny.md
+├── 📜_existing_obligations.md
+├── ⚖️_federal_enforcement.md
+├── 💰_institutional_capacity.md
+└── 🔍_independent_oversight.md
 ```
 
-The notes file retains working instructions and outstanding publication tasks. It is not a substitute for the substantive research nodes.
+Evidence Base contains ten preserved evidence register versions and a notes file. Its newly generated README documents workbook architecture, provenance, cohort distinctions and research assurance; repository placement remains to be confirmed. The contents of notes.txt have not been independently inspected.
 
-Mortality Trends is proposed as a separate node within [📊 Evidence Base](../📊_Evidence_Base/). Its statistical findings support Justice without requiring the underlying epidemiological analysis to be reproduced in full here. Chronologies belong with their subject: individual cases in Follow The Receipts and the case evidence, congressional developments in the congressional node, population recognition in Adequacy, and historical developments in the relevant historical research. No general chronology child directory is required by this design.
+Mortality Trends is proposed as a separate node within [📊 Evidence Base](./📊_Evidence_Base/README.md). Its statistical findings support Justice without requiring the underlying epidemiological analysis to be reproduced in full here. Chronologies belong with their subject: individual cases in Follow The Receipts and the case evidence, congressional developments in the congressional node, population recognition in Adequacy, and historical developments in the relevant historical research. No general chronology child directory is required by this design.
 
 ## 📖 The Three Analytical Publications
 
@@ -113,35 +126,35 @@ Primary research allocation: Sections 03, 04, 06 and 07. The original individual
 
 ## 📚 Supporting Research Nodes
 
-The following five nodes are planned research homes, not claims that their research has already been integrated or verified. Their links are prospective until the corresponding files are created.
+The following five supporting research files are present in the supplied repository inventory under their shorter titles. Their development plans are established; file existence does not certify substantive integration, source verification or specialist review.
 
-### 🏛️ Congressional Developments
+### 🏛️ Congressional Scrutiny
 
-[Congressional Developments](./🏛️_congressional_developments.md) will preserve original correspondence, hearings, testimony, departmental responses, legislative developments and outstanding oversight questions, including continuing developments relevant to the 120th Congress. It will distinguish questions asked by Congress from questions proposed by this programme.
+[Congressional Scrutiny](./🏛️_congressional_scrutiny.md) will preserve original correspondence, hearings, testimony, departmental responses, legislative developments and outstanding oversight questions, including continuing developments relevant to the 120th Congress. It will distinguish questions asked by Congress from questions proposed by this programme.
 
 Primary allocation: Section 02. Central to Receipts and Adequacy; supporting Closure.
 
-### 📜 Existing Law And Enforcement Obligations
+### 📜 Existing Obligations
 
-[Existing Law And Enforcement Obligations](./📜_existing_law_and_enforcement_obligations.md) will establish applicable constitutional, statutory, regulatory and professional responsibilities, jurisdiction, discretionary powers, evidential thresholds and available remedies. It will distinguish insufficient authority from inadequate exercise of existing authority, and record the temporal applicability of legal provisions.
+[Existing Obligations](./📜_existing_obligations.md) will establish applicable constitutional, statutory, regulatory and professional responsibilities, jurisdiction, discretionary powers, evidential thresholds and available remedies. It will distinguish insufficient authority from inadequate exercise of existing authority, and record the temporal applicability of legal provisions.
 
 Primary allocation: Section 03. Central to all three analytical publications.
 
-### ⚖️ Federal Civil Rights Enforcement
+### ⚖️ Federal Enforcement
 
-[Federal Civil Rights Enforcement](./⚖️_federal_civil_rights_enforcement.md) will preserve empirical research on complaint accessibility, registration, screening, referral, initiation, attrition, prosecutorial disposition, pattern-or-practice enforcement and remedial implementation. Performance data require definitions, denominators, time periods and limitations; counts of completed matters cannot alone establish equitable protection.
+[Federal Enforcement](./⚖️_federal_enforcement.md) will preserve empirical research on complaint accessibility, registration, screening, referral, initiation, attrition, prosecutorial disposition, pattern-or-practice enforcement and remedial implementation. Performance data require definitions, denominators, time periods and limitations; counts of completed matters cannot alone establish equitable protection.
 
 Primary allocation: Section 04. Central to all three analytical publications.
 
-### 💰 Institutional Capacity And Resources
+### 💰 Institutional Capacity
 
-[Institutional Capacity And Resources](./💰_institutional_capacity_and_resources.md) will examine actual appropriations, allocations, obligations, awards, expenditure, workforce, specialist expertise, geographical provision and operational infrastructure. It will distinguish requested funding from enacted funding and actual delivery, and historical provision from illustrative reform costs.
+[Institutional Capacity](./💰_institutional_capacity.md) will examine actual appropriations, allocations, obligations, awards, expenditure, workforce, specialist expertise, geographical provision and operational infrastructure. It will distinguish requested funding from enacted funding and actual delivery, and historical provision from illustrative reform costs.
 
 Cross-cutting allocation: Sections 03, 04 and 11.8. Central to Adequacy; supporting Receipts and Closure.
 
-### 🔍 Existing Independent Oversight
+### 🔍 Independent Oversight
 
-[Existing Independent Oversight](./🔍_existing_independent_oversight.md) will preserve the original reports of GAO, Inspectors General and other relevant independent bodies, their mandates, methods, findings, recommendations, institutional responses and evidence of implementation. Acceptance of a recommendation, administrative closure and independently verified sustained improvement are separate matters.
+[Independent Oversight](./🔍_independent_oversight.md) will preserve the original reports of GAO, Inspectors General and other relevant independent bodies, their mandates, methods, findings, recommendations, institutional responses and evidence of implementation. Acceptance of a recommendation, administrative closure and independently verified sustained improvement are separate matters.
 
 Cross-cutting allocation: Sections 04, 11.3 and 11.4. Central to all three analytical publications.
 
@@ -152,8 +165,8 @@ The original programme comprises 131 research tasks. The publication architectur
 | Original Research Section | Principal Publication Home Or Relationship |
 |---|---|
 | 01 — Evidence Base | Evidence Base and Receipts |
-| 02 — Congressional Developments | Congressional Developments, Receipts and Adequacy |
-| 03 — Existing Law And Enforcement Obligations | Existing Law and all three analytical publications |
+| 02 — Congressional Developments | Congressional Scrutiny, Receipts and Adequacy |
+| 03 — Existing Law And Enforcement Obligations | Existing Obligations and all three analytical publications |
 | 04 — Federal Civil Rights Enforcement Performance | Federal Enforcement, Capacity, Oversight and all three analytical publications |
 | 05 — Historical Context | Liberation, with historical evidence supporting Justice |
 | 06 — Ambient Fear And Terror Through Omission | Liberation and Premature Closure |
@@ -207,11 +220,12 @@ Journalists, archivists and community researchers also undertake substantial doc
 | Follow The Receipts | Working draft; gap analysis completed |
 | Adequacy Of The Institutional Response | Working draft; gap analysis completed |
 | Premature Closure | Working draft; gap analysis completed |
-| Congressional Developments | Planned supporting node |
-| Existing Law And Enforcement Obligations | Planned supporting node |
-| Federal Civil Rights Enforcement | Planned supporting node |
-| Institutional Capacity And Resources | Planned supporting node |
-| Existing Independent Oversight | Planned supporting node |
+| Congressional Scrutiny | File listed; development plan established; contents not inspected |
+| Existing Obligations | File listed; development plan established; contents not inspected |
+| Federal Enforcement | File listed; development plan established; contents not inspected |
+| Institutional Capacity | File listed; development plan established; contents not inspected |
+| Independent Oversight | File listed; development plan established; contents not inspected |
+| Evidence Base README | Generated; repository placement not confirmed |
 | Mortality Trends (Evidence Base) | Proposed standalone node |
 
 The three working drafts require substantive research integration, original source recovery, case reconciliation and specialist assurance. Their gap analyses remain outstanding completion requirements, not evidence of completed research. In particular, the Adequacy draft has identified case-allocation corrections requiring direct register reconciliation.
@@ -224,9 +238,9 @@ Readers may enter through any relevant subject; these are suggested routes, not 
 
 | Reader Or Question | Suggested Route |
 |---|---|
-| Journalists following a case | [Evidence Base](../📊_Evidence_Base/) → [Receipts](./🧾_follow_the_receipts.md) → [Closure](./🫥_premature_closure.md) |
-| Congressional and oversight staff | Congressional Developments (planned) → [Adequacy](./🧮_adequacy_of_the_institutional_response.md) → [Renewal](../🌱_Renewal/) |
-| Legal researchers | Existing Law → Federal Enforcement → Independent Oversight (planned nodes) |
+| Journalists following a case | [Evidence Base](./📊_Evidence_Base/README.md) → [Receipts](./🧾_follow_the_receipts.md) → [Closure](./🫥_premature_closure.md) |
+| Congressional and oversight staff | [Congressional Scrutiny](./🏛️_congressional_scrutiny.md) → [Adequacy](./🧮_adequacy_of_the_institutional_response.md) → [Renewal](../🌱_Renewal/) |
+| Legal researchers | [Existing Obligations](./📜_existing_obligations.md) → [Federal Enforcement](./⚖️_federal_enforcement.md) → [Independent Oversight](./🔍_independent_oversight.md) |
 | Public health researchers | Mortality Trends (planned) → [Adequacy](./🧮_adequacy_of_the_institutional_response.md) → [Renewal](../🌱_Renewal/) |
 | Readers concerned with human consequences | [Closure](./🫥_premature_closure.md) → [Liberation](../⛓️‍💥_Liberation/) |
 
@@ -242,11 +256,11 @@ justice, equitable protection, institutional accountability, investigative suffi
 
 ## 🏮 Footer
 
-*Justice* is a living navigation and research architecture node of the **Polaris Protocol**. It contributes to the archive by establishing the relationship between evidence, institutional examination, human consequences and corrective action. This README records the intended repository structure; prospective links and ancestor paths require verification against the live repository before publication.
+*Justice* is a living navigation and research architecture node of the **Polaris Protocol**. It contributes to the archive by establishing the relationship between evidence, institutional examination, human consequences and corrective action. This README records the supplied repository structure and identifies proposed or newly generated material separately; links and ancestor paths require verification against the live repository before publication.
 
 > 📡 Cross-references:
 >
-> - [📊 Evidence Base](../📊_Evidence_Base/) — *underlying case evidence, population research and verification*
+> - [📊 Evidence Base](./📊_Evidence_Base/README.md) — *underlying case evidence, population research and verification*
 > - [⛓️‍💥 Liberation](../⛓️‍💥_Liberation/) — *historical context, human consequences and participation*
 > - [🌱 Renewal](../🌱_Renewal/) — *constructive reform, oversight and prevention*
 > - [📰 Responsible Reporting](../../README.md) — *wider reporting responsibilities and navigation to companion publications, including Reassurance Requires Evidence and What Good Reporting Would Ask*
