@@ -62,7 +62,7 @@
 
 --> 
 
-# ☎️ Before the Normies
+# ☎️ Before The Normies
 **First created:** 2026-12-17 | **Last updated:** 2026-12-22
 *A cultural history of networked computing, its original populations, competing aspirations and the conventions through which people learned to live together online.*
 
@@ -76,9 +76,9 @@ This history matters because contemporary cybercrime is not exclusively a techno
 
 The title is affectionate rather than exclusionary. The expansion of public access to computing was an extraordinary opportunity for education, creativity and participation. Earlier users were not inherently more intelligent or ethical. They were participants in different environments, with different constraints and expectations.
 
-This is a first-draft historical synthesis. Dates, historical examples, legal propositions and claims about the composition of early populations are subject to the deferred research register below. The conceptual models are explanatory proposals, not validated empirical models.
+This is an iterative second-pass historical synthesis. The expanded telecommunications research remains provisional: earlier research notes contain references and numerical claims whose source verification cannot consistently be established. Specific unverified figures are withheld from the narrative and retained as research leads. The conceptual models are explanatory proposals, not validated empirical models. The internal research register near the end of the source file preserves outstanding work.
 
-### A framework for reading the history
+### A Framework For Reading The History
 
 | Dimension | Question |
 |---|---|
@@ -96,7 +96,14 @@ This is a first-draft historical synthesis. Dates, historical examples, legal pr
 
 These questions recur throughout the node. The point is not simply to establish when a machine was invented, but to understand what happened when people began using it together.
 
-## ☎️ Before the internet: the telephone network
+### Labour, Expertise And Protection
+
+Three additional dimensions deserve explicit attention: labour (whose work sustains the system), expertise (who can acquire and receive recognition for specialist knowledge), and protection (who can obtain effective safeguards and remedies). These are not interchangeable with access. A person can operate a system without owning it, understand it without being authorised to change it, and depend upon it without possessing an effective remedy when something goes wrong.
+
+The Grand Theft Metadata metaphor borrows from a game in which players navigate a simulated world and encounter escalating consequences for criminal conduct. Here the metaphor is a cultural translation device, not an allegation about gamers. The people affected by actual networked conduct are not simulated characters. Zero assumed cultural literacy is not zero assumed intelligence.
+
+
+## ☎️ Before The Internet: The Telephone Network
 
 The telephone network provides an important historical starting point. Long before domestic internet access, people were already communicating through geographically distributed technical infrastructure. The network connected homes, workplaces, public institutions and personal relationships. Its operation depended upon physical equipment, human labour, commercial arrangements and rules concerning access.
 
@@ -110,7 +117,126 @@ This is an early illustration of a distinction that recurs throughout Grand Thef
 
 The history also illustrates that specialist communities can emerge around systems originally designed for quite different purposes. The telephone network was intended to facilitate communication. It also became the subject of communication, experimentation, informal education and alternative forms of expertise.
 
-## 🧠 The computer before the personal computer
+### Material Infrastructure And Ownership
+
+A telephone network requires lines, exchanges, power, maintenance, equipment and people. The subscriber purchases access to a service rather than necessarily acquiring any authority over the network. The history of that distinction matters when we later encounter internet providers, cloud computing and platforms.
+
+Britain consolidated most telephone provision under the Post Office in 1912. The Post Office Act 1969 reorganised the institution as a public corporation; the British Telecommunications Act 1981 separated telecommunications from postal operations; the Telecommunications Act 1984 provided the framework for privatisation. These were distinct changes: corporatisation, separation, competition and sale of ownership should not be collapsed into one event. Later regulatory and operational separation, including Openreach, likewise need not imply separate ultimate ownership.
+
+The United States followed a different path through the privately owned Bell System, public regulation, antitrust litigation and the 1984 divestiture. Hull retained a municipal telephone system outside the main British consolidation before its later commercial restructuring. Swedish and Finnish local networks and American rural cooperatives offer further research cases in subscriber financing and local governance. Japan, France and Germany illustrate different relationships between national investment, industrial development and subsequent liberalisation. Their detailed ownership chronologies remain research targets.
+
+| Power | Question |
+|---|---|
+| Legal title | Who owns the assets? |
+| Financial returns | Who receives the income or proceeds? |
+| Operational control | Who runs and maintains the system? |
+| Strategic authority | Who decides where investment goes? |
+| Technical authority | Who sets standards and interoperability requirements? |
+| Informational access | Who can obtain information generated by the system? |
+| Regulation and remedy | Who can impose obligations or correct failures? |
+
+The institution that owns a communications system need not be the only institution exercising power through it. Competition without interoperability can leave users divided between networks; common standards can connect networks without making their ownership common.
+
+### Affordability, Geography And Independent Access
+
+Early subscriptions could represent a considerable share of working people's incomes. The precise comparison with wages, rents and house prices requires matched dates and places; a modern inflation conversion alone cannot establish affordability. The relevant cost includes equipment, rental, call charges and the opportunity cost of participation.
+
+Rural provision introduces a further distinction between the ability to pay and the cost of reaching a household. Local cooperatives could pool capital and labour, while public provision could support places where commercial returns were insufficient. Shared lines reduced costs but could also reduce privacy. American agricultural telephone adoption and its interwar decline provide a promising case of technological retreat: access is not necessarily an irreversible achievement.
+
+Public telephone kiosks supplied access without private ownership. Their value included emergency communication and an alternative to household or employer-controlled equipment. A rarely used facility can retain substantial option value. Preserving the appearance of a telephone box is not necessarily preserving its communications function.
+
+Meaningful participation therefore includes availability, affordability, accessibility, reliability, privacy and autonomy. These are analytical dimensions, not a statement of any particular statutory universal service obligation. Account-holder statistics alone cannot establish who actually uses a service or who can use it independently.
+
+### The Women Who Operated The Information Infrastructure
+
+Women worked as telegraphists and telephone operators long before electronic computing became a recognised profession. Their work involved accurate routing, attention, memory, equipment operation, communication and the management of exceptional circumstances. The operator was not an ornamental accessory to the machine: she was part of the functioning communications system.
+
+Manual exchange work was embodied work. Workstation design, repetitive movement, pace, fatigue and staffing mattered. Historical film of skating telephone exchange workers is a research lead worth retaining, although it cannot establish how common roller skating was across exchanges. The roller skates deserve their place in the history, not an invented national prevalence figure.
+
+Occupational populations must be compared carefully. London telegraphists, national telephone operators, required staffing establishments and the entire British Telecommunications workforce are different denominators. A decline in the proportion of women between two such populations is not a longitudinal employment series. Regrading, redeployment and outsourcing can also change recorded occupational populations without immediately changing the work performed.
+
+### Wages, Technical Qualifications And Occupational Value
+
+Historical Post Office wage schedules distinguished sex, age, grade, location and employment status. The contemporary survey edited by Edith J. Morley, *Women Workers in Seven Professions* (1914), is a particularly useful lead for examining salary ceilings, technical qualification allowances and the economic implications of replacing telegraphy with telephony. Its precise figures and passages require direct verification before publication as quantitative evidence.
+
+A smaller reward for acquiring a qualification can reduce the incentive to obtain it. If an institution subsequently treats qualification uptake as a measure of aptitude, it risks mistaking an outcome of its own arrangements for an independent characteristic of its workers.
+
+```mermaid
+flowchart TD
+ A[Access to training and specialist duties] --> B[Opportunity to acquire qualifications]
+ B --> C[Recorded expertise]
+ C --> D[Promotion and further specialist assignments]
+ D -. possible feedback .-> A
+```
+
+Technological simplification is not necessarily reduced labour intensity. A new system may require less initial training while increasing the pace, volume or interpersonal demands of the work. Lower remuneration is not itself evidence that work has become easier.
+
+### Equal Pay And Occupational Segregation
+
+The Civil Service equal pay settlement announced in 1955 phased in equal remuneration for covered grades through 1961. Its coverage was not universal. The exact exclusions, including the treatment of exclusively female grades, require checking against the original parliamentary announcement. The distinction is important: a same-grade comparison cannot readily expose inequality between segregated grades.
+
+The later development of equal-value law addressed the possibility that different jobs may impose comparable demands. The Equality Act 2010, section 65, distinguishes like work, work rated as equivalent and work of equal value. Historical comparisons should examine actual duties, skill, effort, responsibility and decision-making rather than assuming occupational titles settle the question.
+
+An institution can pay everyone within a grade equally while retaining unequal access to higher-paid grades. Formal equal pay is not the same as equal occupational opportunity.
+
+### Marriage Bars, Pensions And Career Accumulation
+
+The Post Office marriage bar, introduced in the nineteenth century and abolished for the Home Civil Service in 1946, restricted women's ability to remain in established employment after marriage. The precise introduction chronology (1875–76), retrospective application, marriage gratuity rules and reinstatement arrangements remain subject to primary-source checking.
+
+A marriage gratuity is a lump sum, not the equivalent of continued salary, promotion and pension accumulation. Temporary wartime employment could preserve the use of a worker's expertise without preserving the full benefits of established employment. The museum record concerning Vera Bucknell and the parliamentary cases of Bradford telephonists are retrieval targets for examining those distinctions without inventing their personal outcomes.
+
+Consider two hypothetical employees entering at eighteen. One remains until forty-five, accumulating twenty-seven years of service; the other is required to resign at twenty-six, accumulating eight. The nineteen-year difference is real as recorded seniority, but it is not an independent measure of ability. Experience outside the institution is not necessarily valueless merely because the institution does not count it.
+
+```mermaid
+flowchart LR
+ A[Entry into employment] --> B[Accumulated expertise]
+ B --> C[Continuous recognised service]
+ B --> D[Compulsory interruption]
+ C --> E[Eligibility for senior roles]
+ D --> F[Reduced recognised seniority]
+ F -. prospective reform need not restore past service .-> G[Possible return]
+```
+
+Ending an exclusionary rule is not the same as repairing its accumulated consequences. Nor does compulsory turnover necessarily serve the employer's operational interests: replacement training and the loss of institutional knowledge are costs requiring investigation. Employment restrictions can also constrain independent income and personal autonomy, although their effects on particular marriages cannot be inferred from the rules alone.
+
+### The Women Were Organising
+
+The Association of Post Office Women Clerks, the Union of Post Office Workers and the Post Office Engineering Union form part of the history of communications infrastructure. The association's early twentieth-century salary campaigns and opposition to lower-paid occupational grades are important research leads. Its founding chronology (1901–03) remains unresolved. The Women's Library collection GB 106 6APC provides a route to workers' own accounts rather than relying exclusively on employer records.
+
+Collective bargaining is a form of influence over infrastructure without necessarily being a form of ownership. Staffing, training, safety, wages and automation affect the operation of a service as well as the people operating it. The Whitley negotiating arrangements offer a historical example of institutional channels for negotiating those interests.
+
+Membership, representation, agenda-setting and decision-making are different things. A mixed union can increase bargaining resources while leaving minority occupational concerns insufficiently represented. Conversely, a specialist organisation can prioritise those concerns while possessing fewer resources. Neither arrangement guarantees an outcome.
+
+Wartime engineering negotiations illustrate the need to distinguish support for equal wages from support for permanent occupational access. The reported 1941 Female Assistant settlement and subsequent termination of temporary employment require verification against the underlying Post Office correspondence. The date of the first formally recognised woman engineer must not be mistaken for the date women first performed engineering work.
+
+Workers also produce information about the institutions employing them. Collective salary comparisons, minutes and occupational testimony can reduce informational asymmetry between employer and employee. This is a historical analogue, not an identical instance, of context as collective bargaining power in contemporary loop engineering.
+
+### Formative Populations And Cultural Authority
+
+Ownership culture, engineering culture, workplace culture and user culture are distinct but interacting environments. Users can redefine a technology's purpose: social telephone use, community organisation and mutual assistance need not have been the purposes most valued by its original commercial designers.
+
+```mermaid
+flowchart TD
+ A[Ownership and governance] --> E[Communications environment]
+ B[Engineering practice] --> E
+ C[Workplace culture] --> E
+ D[User practices] --> E
+ E -. feedback .-> A
+ E -. feedback .-> D
+```
+
+Democratising access does not automatically democratise authority over culture. Earlier participants may retain influence through accumulated expertise, professional networks and institutional positions. This is a conditional hypothesis, not a claim that every early participant retains power or shares the same values.
+
+Children should have opportunities to discover that they come from places that have built things worth being proud of. The history of local exchanges, factories, research laboratories and municipal services belongs alongside more familiar national histories. You should not have to become middle class to acquire a respectable account of your own history. The dignity of a person does not, however, depend upon the productivity of their ancestors.
+
+### Switching, Phreaking And Privacy
+
+Automatic switching changed the role of operators and the distribution of technical knowledge. The chronology, employment consequences and international differences remain open research. Phreaking emerged in the context of telephone systems whose operation attracted specialist curiosity and whose charging arrangements could make access expensive. Experimentation, unauthorised charge avoidance and interpersonal intrusion must remain distinct categories. No operational exploitation instructions are needed to understand their history.
+
+Unwanted calls, impersonation and eavesdropping also demonstrate that networked interpersonal harm predates the internet. A communications system can expand the ability to contact people without conferring permission to intrude upon them.
+
+
+## 🧠 The Computer Before The Personal Computer
 
 Early computing was often encountered through institutions rather than through individually owned devices. Universities, research laboratories, government departments, defence establishments and commercial organisations provided access to equipment that was expensive, physically substantial and dependent upon specialist support.
 
@@ -124,7 +250,25 @@ There is a difference between the people who did the work, the people who were p
 
 The institutional character of early computing also matters for understanding identity. Participants could be colleagues, students, employees or researchers whose digital activities were embedded within existing professional and educational relationships. A disagreement on a shared system could be a disagreement between people who would encounter one another in a corridor the following morning.
 
-## 🕸️ ARPANET and the institutional internet
+### Occupational Inheritance And Consequential Metadata
+
+Electronic computing drew upon existing mathematical, clerical, administrative and machine-operating workforces. The emerging profession did not begin with an entirely new population. Mar Hicks' *Programmed Inequality* and accessible article on British computer marketing provide research leads concerning women programming, testing and training colleagues while being classified in lower-status grades. The reported case of a woman training men subsequently appointed above her requires direct source review before inclusion as a named or dated case.
+
+An occupational title is metadata: a summary of a person's institutional position, not necessarily a complete account of their activities. If programming is recorded as clerical work, subsequent statistics based solely on job titles may fail to count it as programming. Knowledge production, transmission, professional recognition and managerial authority are distinct.
+
+```mermaid
+flowchart TD
+ A[Existing information-processing workforce] --> B[Introduction of electronic computing]
+ B --> C[Allocation of technical duties]
+ C --> D[Occupational classification]
+ D --> E[Pay and promotion]
+ D --> F[Historical occupational statistics]
+```
+
+Commercial promises of inexpensive staffing may reflect genuine simplification, lower-paid labour or insufficient recognition of the expertise still required. These explanations must be distinguished rather than assumed. Women did not necessarily arrive late to technological history; in some settings the categories through which technical expertise was recognised arrived after women were already doing the work.
+
+
+## 🕸️ ARPANET And The Institutional Internet
 
 The development of packet-switched networking enabled computing resources to communicate across geographical and institutional boundaries. Rather than treating this history as a single national invention, it is necessary to examine overlapping research programmes and the exchange of ideas between them.
 
@@ -138,7 +282,12 @@ British academic networking, including JANET, and American programmes such as NS
 
 Public investment is an important part of this account. Technologies subsequently incorporated into commercial products and services were developed in environments involving government funding, academic labour and collaborative research. The later commercial internet did not emerge from an institutional vacuum.
 
-## 💡 The original hacker cultures
+### Interoperability And Public Investment
+
+The histories of ARPANET, NPL and CYCLADES should be read comparatively. Public investment and collaborative research can create capabilities subsequently used by private organisations. Open protocols do not imply unowned infrastructure, and technical interoperability does not settle questions of regulatory or remedial authority.
+
+
+## 💡 The Original Hacker Cultures
 
 Hacking has not always carried the meaning most familiar from contemporary crime reporting. Within particular technical cultures, it has described inventive problem-solving, playful exploration, technical craftsmanship and the satisfaction of finding an unexpected way to make something work.
 
@@ -161,7 +310,12 @@ The aspiration to recognise people according to their contributions rather than 
 
 The detailed cultural account continues in [👾 The Underground](./👾_the_underground.md). Here, the important historical point is that computing developed cultures of expertise and authority alongside its technical infrastructure.
 
-## 🕹️ Computing comes home
+### Merit And Its Preconditions
+
+Access to equipment, mentorship, training and uninterrupted time affects the opportunity to demonstrate technical merit. Technical competence is also distinct from interpersonal competence. Neither social awkwardness nor neurodivergence establishes misconduct; neither technical brilliance nor peer status confers permission to disregard another person's boundaries.
+
+
+## 🕹️ Computing Comes Home
 
 Domestic computing changed the relationship between people and computational resources. A person no longer necessarily needed access to a university laboratory or a particular employer to begin learning how a computer worked.
 
@@ -177,7 +331,12 @@ Gaming also provided a significant route into computing culture. Games could be 
 
 The distinction matters when considering generations of self-taught technical specialists. Some of the people now described as older users began programming before many contemporary digital services existed. Their unfamiliarity with a particular application tells us very little about the extent of their technical knowledge.
 
-## ☎️ Bulletin board systems
+### Domestic Access And Local Achievement
+
+Household equipment ownership does not establish independent access for every household member. Space, leisure, parental support and affordability influence participation. Local industrial and educational history can help explain how computing became available without treating later users as intellectually inferior.
+
+
+## ☎️ Bulletin Board Systems
 
 Bulletin board systems offered digitally mediated social environments before widespread access to the public Web. Users could connect to a host system, read or leave messages, exchange files and participate in communities organised around particular interests. System operators, commonly called sysops, exercised varying degrees of technical and social authority.
 
@@ -191,7 +350,12 @@ The geographical dimension is particularly important. Participants in local comm
 
 The idea that the internet has only recently begun to affect physical life therefore requires considerable qualification. Networked communication has always been conducted by people who live somewhere.
 
-## 🕸️ Usenet, mailing lists and IRC
+### Connectivity As An Economic Resource
+
+Dial-up participation depended on telephone charging as well as computer ownership. Local boards and distributed message exchange offered alternatives to expensive long-distance connections. The actual tariffs and their relationship to income remain research tasks; charge avoidance should not be treated as a universal feature of BBS culture.
+
+
+## 🕸️ Usenet, Mailing Lists And IRC
 
 Distributed discussion systems and real-time communication expanded the possibilities for communities organised around shared interests rather than geographical proximity.
 
@@ -205,7 +369,12 @@ A flame war, for example, was a culturally recognisable form of escalating hosti
 
 Distributed communication also raised questions about authority. A community could possess strong expectations without a single central organisation capable of enforcing them. Different administrators and participants could disagree about appropriate responses. The architecture of a service influenced the available mechanisms of governance.
 
-## 📮 Spam: an early contest over attention
+### Reputation And Privacy
+
+Pseudonymity can support legitimate privacy and participation. It is not synonymous with impersonation or evasion of accountability. Historical cases of gendered harassment should be examined on their own evidence rather than used to infer prevalence across all distributed discussion communities.
+
+
+## 📮 Spam: An Early Contest Over Attention
 
 Spam provides an accessible historical case study in cultural cybernetics. A shared communication environment creates opportunities to reach other people. Some participants use those opportunities for unsolicited promotion. Other participants object, develop conventions and seek technical or institutional responses. The resulting environment changes, and behaviour may adapt to it.
 
@@ -230,7 +399,12 @@ Filtering, community sanctions, service-provider policies and legislation repres
 
 The later commercial competition for attention is not simply identical to spam. Advertising can be authorised, expected and legitimately funded; unsolicited communication may be regulated differently depending upon its context and jurisdiction. Nevertheless, the history of spam raises a question that remains remarkably contemporary: who is entitled to occupy somebody else's attention, under what conditions, and for whose benefit?
 
-## ⚖️ Netiquette: learning to live together online
+### Transferred Costs
+
+Cheap distribution for a sender can impose expensive aggregate costs on recipients: time, attention, storage and filtering. The economics of protective friction should ask whether safeguards increase the cost of abuse or merely transfer defensive expenditure to the people affected.
+
+
+## ⚖️ Netiquette: Learning To Live Together Online
 
 Networked communities developed informal conventions because technical connectivity did not independently produce social cooperation. Being able to send a message did not establish when it was appropriate to send one, how to address another participant or what constituted an acceptable use of shared resources.
 
@@ -251,7 +425,7 @@ Informal conventions are valuable. They enable communities to cooperate without 
 
 There is something rather optimistic about continuing to rely upon the digital equivalent of asking everyone to be nice, several decades after discovering that not everybody intends to be nice. The appropriate response is not to abandon etiquette. It is to understand where etiquette ends and other forms of responsibility begin.
 
-## 🕸️ The internet before the World Wide Web
+## 🕸️ The Internet Before The World Wide Web
 
 The internet and the World Wide Web are not synonymous. This distinction is particularly useful for readers whose first experience of networked computing involved a browser or a search engine.
 
@@ -285,7 +459,12 @@ This was a substantial cultural development as well as a technical one. People c
 
 It did not replace every earlier service or convention. Earlier cultures persisted, migrated and adapted. The Web is an extraordinarily important part of internet history. It is still not the entire internet.
 
-## 🏛️ Whose internet was it supposed to be?
+### Other Histories Of Mass Digital Participation
+
+France's Minitel provides an important comparative history of public digital participation before the mass Web. Terminal provision, directory services, messaging and commercial charging should be examined together; provision of a basic terminal did not make every service free. Its detailed chronology and adoption figures remain to be verified. Reduced interface complexity does not eliminate the underlying material infrastructure or human labour.
+
+
+## 🏛️ Whose Internet Was It Supposed To Be?
 
 The internet has never possessed a single agreed political philosophy. Its development brought together public research, institutional collaboration, commercial enterprise, technical communities, democratic aspirations and competing understandings of individual freedom.
 
@@ -306,6 +485,11 @@ These visions can coexist within the same infrastructure. They can also conflict
 The relevant question is not whether the internet should be understood as inherently public or inherently private. It is how different arrangements distribute authority, benefits, costs and responsibility.
 
 The normative position of this node is that wider access, individual autonomy and public accountability matter. That position does not require readers to adopt a particular political identity, nor does it settle empirical questions about the consequences of any particular governance arrangement.
+
+### Open Knowledge And Personal Autonomy
+
+The accessibility of information does not confer sovereignty over the person it describes. Open technical standards, free software and digital commons should not be confused with unrestricted entitlement to personal information. Collective investment and shared knowledge also raise questions about who subsequently captures economic returns.
+
 
 ## 🧶 Eternal September
 
@@ -331,7 +515,12 @@ The title Before the Normies is therefore deliberately self-aware. The arrival o
 
 The challenge is how to transmit useful cultural knowledge without requiring every newcomer to pass an informal examination in obscure internet history before being permitted to participate.
 
-## 🕸️ The internet was never somewhere else
+### Scaling Governance
+
+The conventional Eternal September date and the actual chronology of commercial Usenet access require separate verification. Expanding participation can strain informal mentorship and moderation, but the failure to scale governance is not an inherent defect of the newcomers. Earlier communities were not necessarily safe or equitable.
+
+
+## 🕸️ The Internet Was Never Somewhere Else
 
 The distinction between online and offline activity can be useful when describing a medium of communication. It becomes misleading when used to imply that online activity occurs outside ordinary human life.
 
@@ -354,7 +543,14 @@ Historical examples of unwanted communication, interpersonal hostility, reputati
 
 The foundational proposition of Embodied Information Ecology is that the medium does not remove the human being from the activity. A person may appear as a username, a message, a photograph or a record within a system. Their existence is not exhausted by that representation.
 
-## ⚖️ When etiquette was not enough
+### Privacy Without Withdrawal
+
+Historical nuisance calls and unwanted contact provide a bridge to contemporary defensive expenditure. The relevant cost is not only money: it includes time, disrupted relationships, administrative work and reduced participation. We want to make it expensive to stalk a woman, not expensive to be a woman. That is a design objective, not a claim that all networked harms are gendered.
+
+Cultural texts can illuminate narratives of technological entitlement, but exposure, enjoyment, endorsement and conduct are distinct. Knowing everything about somebody is not the same as being known and loved by them. The decline of geographical barriers does not eliminate interpersonal obligations.
+
+
+## ⚖️ When Etiquette Was Not Enough
 
 As computing and telecommunications became more important to ordinary life, questions of unauthorised access, fraud, confidentiality, copyright and interpersonal harm increasingly required institutional responses beyond informal community governance.
 
@@ -375,7 +571,14 @@ Historical conduct cannot simply be classified under legislation enacted subsequ
 
 Institutional recognition is itself a historical process. Organisations must acquire knowledge of emerging environments, interpret conduct, develop investigative capabilities and determine which responsibilities apply. The existence of a new technical medium does not necessarily mean that the underlying human harm is new.
 
-## 🔬 The crimes that history may not have counted
+### Capability, Authority And Effective Protection
+
+Watergate, British interception litigation including *Malone*, and the Fleet Street phone-hacking scandal are distinct research cases concerning political surveillance, legal authority and commercial intrusion. They cannot establish the prevalence of other motivations. Legal outcomes and disputed allegations must be distinguished in any detailed treatment.
+
+Capability, lawful authority, allocation of resources and effective protection are separate questions. Regulatory lag may concern concepts, evidence, legislation, technical implementation, jurisdiction, culture or remedies. It should not be assumed to establish deliberate neglect. The ability to acquire information and the ability to protect it are related but separate histories of institutional investment.
+
+
+## 🔬 The Crimes That History May Not Have Counted
 
 The earliest surviving documentation of a practice is not necessarily evidence of its first occurrence. Historical records reflect what was recognised, recorded, preserved and subsequently made accessible.
 
@@ -408,7 +611,14 @@ An increase in recorded incidents may reflect increased offending, improved reco
 
 This distinction matters for contemporary governance. If an institution encounters an unfamiliar label, it should consider whether the underlying conduct is genuinely novel or whether established forms of harm are being expressed through a different cultural or technical environment.
 
-## 💸 Commercialisation and the changing internet
+### Administrative Visibility And The Missing Denominator
+
+Occupational history provides a methodological analogy: a worker can perform technical duties without appearing in statistics of recognised technical grades. Likewise, conduct may be undetected, unrecognised, unreported, unrecorded, misclassified or inadequately investigated. These are not necessarily sequential stages. Benefit records may omit people who never qualified for payments; prosecution records omit conduct that never reached prosecution.
+
+We should not mistake the motivations our institutions are equipped to recognise for the full distribution of motivations that actually exist. Neither an unusual observation nor an institutional failure to investigate independently establishes its cause. Technical faults, ordinary system behaviour, unauthorised interference and unresolved explanations must remain distinguishable.
+
+
+## 💸 Commercialisation And The Changing Internet
 
 The expansion of commercial internet services altered the relationship between infrastructure, users and revenue. The transition away from the NSFNET backbone in the mid-1990s is one important American historical landmark, but commercialisation was neither a single event nor a uniform international process.
 
@@ -430,7 +640,14 @@ The later platform and mobile eras expanded the scale and persistence of digital
 
 The underlying historical question remains how technological and commercial arrangements change the incentives available to participants, the responsibilities of infrastructure providers and the consequences for people whose information or attention is involved.
 
-## 🧶 From the original populations to the present
+### The Changing Object Of Exploitation
+
+The resources at issue can include connectivity, computation, bandwidth, accounts, personal information, apparent network origin and attention. These are not interchangeable: an IP address is not a person, and a sophisticated technical outcome does not establish the expertise of every participant. Historical data brokerage and direct marketing provide research routes into the later commercial acquisition of personal information.
+
+The sequence from telegraphy through manual telephony, automatic switching, computerised services, offshoring and AI-mediated work is a comparative research framework, not a claim of complete replacement. At each stage ask who performs the remaining work, how it is classified, who benefits and who bears the costs.
+
+
+## 🧶 From The Original Populations To The Present
 
 The people who participated in computing cultures during the 1970s, 1980s and 1990s have not disappeared. Many are now members of older generations. Their knowledge may include technical infrastructure, historical community conventions and practical experience of earlier disputes concerning access, ownership and governance.
 
@@ -454,7 +671,12 @@ The educational implications are developed in [🧶 Bridging the Digital Generat
 
 Understanding the history of the internet should make it easier to recognise continuity without denying change. Technical curiosity, social recognition, disagreements about authority and competition for attention have long histories. The environments through which they operate continue to change.
 
-## 🗺️ Concluding synthesis
+### Reciprocal Literacy And Historical Agency
+
+Knowing how to use the internet is not the same as understanding the society that built it. Equally, knowing its early infrastructure does not guarantee familiarity with contemporary digital cultures. Education should be reciprocal. Historical inheritance is not collective guilt, and technical curiosity is not evidence of criminal intent.
+
+
+## 🗺️ Concluding Synthesis
 
 The history of computing is not simply the history of machines becoming smaller, faster and more widely available. It is also a history of people developing communities around those machines, negotiating access, inventing conventions, creating knowledge and arguing about who is entitled to do what.
 
@@ -464,7 +686,41 @@ We should be capable of recognising both histories without treating technical cu
 
 The internet has always been embodied. The people using it have always had lives beyond the systems in which they participate. The challenge of governing digitally mediated society is not to invent human obligations from scratch, but to understand how existing obligations operate within changing technological and cultural environments.
 
-## 📙 Research foundations — deferred
+### Cultural And Industrial Feedback
+
+```mermaid
+flowchart TD
+ A[Historical distribution of opportunities] --> B[Formative technological populations]
+ B --> C[Occupational and cultural conventions]
+ C --> D[Design recruitment investment and governance]
+ D --> E[Distribution of benefits burdens and protection]
+ E -. conditional feedback .-> A
+```
+
+This model proposes relationships to investigate, not an inevitable causal chain. The history of communications is a history of collective achievement, unequal opportunities and changing institutional arrangements. It can inform better governance without assigning individual culpability on the basis of demographic or cultural membership.
+
+
+## 📙 Research Foundations And Evidence Status
+
+This version incorporates the conceptual synthesis developed through R01.2e. Detailed numerical claims and individual historical cases whose verification cannot be established are retained as leads rather than presented as confirmed findings. The original deferred research table and expanded task register are preserved in the source comment below. This is not an evidence-closed edition.
+
+Selected direct retrieval targets (not a claim of consultation in this revision):
+
+- [British Telecommunications Act 1981](https://www.legislation.gov.uk/ukpga/1981/38/enacted) and [Telecommunications Act 1984](https://www.legislation.gov.uk/ukpga/1984/12/enacted).
+- [Equality Act 2010, section 65](https://www.legislation.gov.uk/ukpga/2010/15/section/65).
+- [Michael Kay, Troublesome Telephony](https://journal.sciencemuseum.ac.uk/article/troublesome-telephony/) — early subscriber cultures.
+- [Mar Hicks, Britain's Sexist Campaign to Sell Computers](https://thereader.mitpress.mit.edu/britains-sexist-campaign-to-sell-computers/) — occupational recognition and marketing.
+- [RFC 1855](https://www.rfc-editor.org/rfc/rfc1855) — netiquette.
+- [Computer Misuse Act 1990](https://www.legislation.gov.uk/ukpga/1990/18/enacted).
+
+---
+
+<!--
+INTERNAL RESEARCH REGISTER — 2026-12-22
+Second-pass draft; no package formally evidence-closed.
+Original deferred register follows:
+
+## 📙 Research Foundations — Deferred
 
 This register identifies research tasks for the next production phase. It is not a bibliography of consulted sources. Named organisations, documents, technologies and legislative landmarks above are candidate historical subjects, not claims of completed verification.
 
@@ -490,13 +746,49 @@ This register identifies research tasks for the next production phase. It is not
 
 Candidate starting points include the Internet Society's historical accounts, Computer History Museum collections, CERN archives, NPL historical records, Jisc historical material, BBC archives, surviving community documentation, RFC 1855 and original legislative texts. These require consultation and critical comparison in the research phase.
 
+
+EXPANDED TASK REGISTER
+[~] R01.1a UK privatisation; b US regulation; c universal service; d Hull; e Sweden; f Japan/France/Germany/Finland; g rural access; h class/gender; i public access; j formative cultures. All require source audit.
+[>] R01.1k affordability transferred to R01.5.
+[~] R01.2a workforce; b wages; c equal pay; d unions; e marriage bars and pensions. All require source audit.
+[ ] R01.2f permanent engineering grades
+[ ] R01.2g British automation outcomes
+[ ] R01.2h Feigenbaum/Gross full text and cohort outcomes
+[ ] R01.2i race/class/disability
+[ ] R01.2j international labour comparisons
+[ ] R01.2.10 roller skating prevalence/workload/safety
+[ ] R01.2.11 inexpensive female labour
+[ ] R01.2.12 offshoring and labour protections
+[ ] R01.2.13 wartime quantification
+[ ] R01.2.14 demobilisation and transfer
+[ ] R01.2.15 private switchboards
+[ ] R01.2.16 secretarial crossover
+[ ] R01.2.17 military rank/pay/pensions
+[ ] R01.2.18 analyst genealogy
+[ ] R01.3 switching chronology
+[ ] R01.4 phreaking history (non-operational)
+[ ] R01.5 tariffs, income, housing and essential expenditure
+[ ] R01.6 interception and telecommunications law
+[ ] R02–R17 individually specified in original table above.
+34 outstanding packages by existing numbering convention (including overlapping .10 and j labels, to reconcile); verification additional.
+
+SOURCE AUDIT TARGETS
+Hansard 26 May 1884, 23 Feb 1904, 30 Apr 1914, 24 Oct 1918, 22 Feb 1921, 5 July 1922, 25 March 1924, 12 March 1928, 15 Oct 1946, 9 March 1954, 25 Jan 1955, 25 Jan 1961. Verify titles, figures, exact passages and populations. Kieve Electric Telegraph p187; Morley Women Workers in Seven Professions; Postal Museum POST 1, POST 30/5692/Pt1, POST 33/5820, object 2010-0406; Women's Library GB 106 6APC; Geddes thesis; Manchester Research is the Door to Tomorrow; Hicks Programmed Inequality; Helen Glew; Venus Green; Feigenbaum/Gross DOI 10.1093/qje/qjae005. Verify 1875–76 marriage bar, 1901–03 association, 1966 first engineer definition, 1941 temporary grade and pay, 1947 termination, 1983 equal-value regulations. No unverified historical numerical series imported.
+
+CONTEXTUAL REGISTER DISPOSITION (provisional, not closure)
+1–7 historical continuity; 8–11 legal and evidential neutrality; 12–21 embodied harm and protective costs; 22–48 legal recognition and measurement; 49–58 formative cultures; 59–65 occupational history and authority; 66–71 commercialisation and information rights; 72–74 education; 75–99 ownership/access; 100–114 labour and classification; 115–119 collective bargaining; 120–124 career interruption and archival visibility. Relevant concepts integrated selectively; detailed cases and other cluster destinations remain open. Preserve full cluster register separately; this allocation does not replace it.
+
+REVISION INTEGRITY
+Original body retained except draft-status paragraph and deferred register relocation; additional subsections and diagrams inserted. Original four diagrams retained. Source verification, entity review, full repository link validation, and final contextual disposition outstanding. No other node modified.
+-->
+
 ## 🌌 Constellations
-☎️ 🕸️ 🧠 ♻️ 🧶 — historical computing cultures, networked relationships, technical knowledge, cultural feedback and reciprocal education.
+☎️ 🕸️ 🧠 ♻️ 🧶 — historical labour, infrastructural ownership, computing cultures, cultural feedback and reciprocal education.
 
 ---
 
 ## ✨ Stardust
-internet history, computing culture, telecommunications, hacker ethics, bulletin boards, netiquette, commercialisation, cultural cybernetics, embodied information, digital literacy
+internet history, telecommunications labour, computing culture, occupational segregation, hacker ethics, digital commons, netiquette, cultural cybernetics, embodied information, digital literacy
 
 ---
 
@@ -524,4 +816,4 @@ internet history, computing culture, telecommunications, hacker ethics, bulletin
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-17_
+_Last updated: 2026-12-22_
