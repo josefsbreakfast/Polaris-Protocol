@@ -1,5 +1,69 @@
+<!-- 
+
+## Outstanding Research Tasks
+
+### R01.2 — Telecommunications Labour
+
+- [ ] R01.2f — Women's admission to permanent engineering grades, including wartime engineering assistants and the recognition of existing technical expertise.
+- [ ] R01.2g — British telecommunications automation, workforce restructuring, redeployment, redundancy and occupational reclassification.
+- [ ] R01.2h — Full-text review of Feigenbaum and Gross's research into American telephone automation and its consequences for successive generations of workers.
+- [ ] R01.2i — Race, class, disability and their intersection with gender in telecommunications employment.
+- [ ] R01.2j — International comparisons of telecommunications labour beyond Britain and the United States.
+- [ ] R01.2k (formerly R01.2.10) — Roller-skating telephone operators, physical workplace organisation, workload, occupational health and safety.
+- [ ] R01.2l (formerly R01.2.11) — Inexpensive female labour as an economic incentive for technological substitution and occupational restructuring.
+- [ ] R01.2m (formerly R01.2.12) — Telecommunications offshoring, international labour arbitrage, employment protections and the redistribution of information-processing work.
+- [ ] R01.2n (formerly R01.2.13) — Quantification of women's wartime telecommunications employment, technical responsibilities and specialist training.
+- [ ] R01.2o (formerly R01.2.14) — Post-war demobilisation, occupational displacement and the transfer or loss of wartime expertise.
+- [ ] R01.2p (formerly R01.2.15) — Private telephone exchanges, commercial switchboards and telecommunications employment outside national operators.
+- [ ] R01.2q (formerly R01.2.16) — Occupational crossover between telecommunications, secretarial work, administration and early computing.
+- [ ] R01.2r (formerly R01.2.17) — Military telecommunications employment, rank, remuneration, pensions and subsequent professional recognition.
+- [ ] R01.2s (formerly R01.2.18) — Occupational genealogy of the analyst, including signals analysis, information processing, intelligence and computing.
+
+### R01 — Remaining Telecommunications History
+
+- [ ] R01.3 — Manual and automated switching: technological development, chronology, changing specialist prerequisites and redistribution of technical authority.
+- [ ] R01.4 — Phone phreaking: historical communities, cultural and political differences, disability-related participation, economic incentives and legal responses.
+- [ ] R01.5 — Historical telecommunications affordability: subscription charges, equipment costs, call tariffs, contemporary wages, housing costs, household expenditure and dial-up participation. Incorporates former R01.1k.
+- [ ] R01.6 — Telecommunications privacy and interception law: British and American statutory development, confidentiality, metering, surveillance authority and legal remedies.
+
+### R02–R04 — Institutional Computing And Formative Cultures
+
+- [ ] R02 — Institutional computing before personal computers: mainframes, time-sharing, occupational classifications, women's computing labour, access to training and professional recognition.
+- [ ] R03 — ARPANET, NPL, CYCLADES, JANET and NSFNET: comparative networking histories, public investment, interoperability and formative institutional populations.
+- [ ] R04 — Original hacker cultures: MIT and other formative environments, hacker ethics, competing political interpretations, meritocracy and informal technical authority.
+
+### R05–R09 — Computing Becomes Social
+
+- [ ] R05 — Domestic computing: BBC Computer Literacy Project, BBC Micro, ZX Spectrum, Commodore, household affordability, educational access, gaming and gendered participation.
+- [ ] R06 — Bulletin board systems: dial-up economics, local communities, FidoNet, sysop authority, moderation, pseudonymity and cultural inheritance.
+- [ ] R07 — Usenet, mailing lists and IRC: historical development, community governance, cultural migration, gendered participation and documented interpersonal harm.
+- [ ] R08 — Spam: historical chronology, unsolicited communications, resource appropriation, attention economics, filtering and regulatory responses.
+- [ ] R09 — Netiquette: historical development, RFC 1855, informal conventions, deliberate non-compliance and the transition towards enforceable governance.
+
+### R10–R12 — Democratisation Of Networked Participation
+
+- [ ] R10 — Development of the World Wide Web: CERN, browsers, open dissemination, reduced specialist prerequisites and comparative histories of mass digital participation, including Minitel.
+- [ ] R11 — Competing visions of the internet: GNU, free software, open source, EFF, cypherpunks, digital commons, civil liberties and commercial authority.
+- [ ] R12 — Eternal September: historical chronology, commercial access, changing community populations, moderation capacity and democratisation of cultural authority.
+
+### R13–R15 — Harm, Law And Historical Recognition
+
+- [ ] R13 — Embodied consequences of networked participation: historical telecommunications harassment, interpersonal intrusion, cultural normalisation, consent, defensive expenditure and technological retreat.
+- [ ] R14 — British and American legal responses: telecommunications interference, Watergate, Malone, computer misuse legislation, Fleet Street phone hacking and multidimensional regulatory lag.
+- [ ] R15 — Historical under-ascertainment: archival bias, administrative classifications, missing denominators, perpetrator motivations, investigative neutrality and comparative historical evidence.
+
+### R16–R17 — Commercialisation And Historical Inheritance
+
+- [ ] R16 — Commercialisation of the internet: commercial connectivity, advertising, attention economies, historical data brokerage, platform authority, labour substitution and changing objects of technological exploitation.
+- [ ] R17 — Technological generations: institutional and cultural inheritance, changing material prerequisites, reciprocal digital literacy, local industrial history and collective historical agency.
+
+## Outstanding Source Verification
+
+
+--> 
+
 # ☎️ Before the Normies
-**First created:** 2026-12-17 | **Last updated:** 2026-12-17
+**First created:** 2026-12-17 | **Last updated:** 2026-12-22
 *A cultural history of networked computing, its original populations, competing aspirations and the conventions through which people learned to live together online.*
 
 ## 🗺️ Introduction
