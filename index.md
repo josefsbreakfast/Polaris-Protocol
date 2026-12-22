@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-21 23:05:40 UTC_
+_Generated on 2026-12-22 12:46:22 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -4663,6 +4663,8 @@ _Generated on 2026-12-21 23:05:40 UTC_
           - [`20261218_053.PNG`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/👾_Glitches/20261218_053.PNG)
           - [`20261218_054.PNG`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/👾_Glitches/20261218_054.PNG)
           - [`notes.txt`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/👾_Glitches/notes.txt)
+        - [**📊_Evidence_Base/**](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/📊_Evidence_Base/)
+          - [`notes.txt`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/📊_Evidence_Base/notes.txt)
         - [`README.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/README.md)
         - [`notes.txt`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/notes.txt)
         - [`⚪️_why_is_a_white_lady_writing_this.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚪️_why_is_a_white_lady_writing_this.md)
