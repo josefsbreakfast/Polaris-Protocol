@@ -1,3 +1,480 @@
+<!-- 
+
+# 🧾 Follow The Receipts — Completion To-Do List
+
+## 01 — Recover Existing Research
+
+- [ ] Preserve the current Markdown file as the baseline draft.
+- [ ] Recover the original 131-task research inventory.
+- [ ] Recover the original instructions for all 45 primary research tasks.
+- [ ] Recover existing Section 01 research outputs (8 tasks).
+- [ ] Recover existing Section 02 research outputs (13 tasks).
+- [ ] Recover existing Section 03 research outputs (14 tasks).
+- [ ] Recover existing Section 04 research outputs (10 tasks).
+- [ ] Recover relevant supporting research from Sections 05–10.
+- [ ] Recover relevant Section 11 research and oversight proposals.
+- [ ] Recover original source inventories, URLs and document identifiers.
+- [ ] Recover previously completed calculations and methodological working.
+- [ ] Create a research-to-publication crosswalk.
+- [ ] Distinguish genuine research gaps from existing research awaiting integration.
+- [ ] Avoid unnecessarily repeating research undertaken in previous conversations.
+
+## 02 — Reconcile The Evidence Register
+
+- [ ] Extract relevant case-level material from V1.13.
+- [ ] Examine the V1.13 Verification Overlay.
+- [ ] Examine the V1.13 Release Assurance worksheet.
+- [ ] Reconcile relevant entries within the 87 held sources.
+- [ ] Reconcile relevant observations within the 378 quantitative holds.
+- [ ] Examine the 54 retained residual requirements.
+- [ ] Recover externally retained research artifacts where accessible.
+- [ ] Reconcile source identifiers across historical register versions.
+- [ ] Distinguish original sources from derivative reporting.
+- [ ] Preserve unresolved discrepancies.
+- [ ] Preserve historical verification labels.
+- [ ] Establish publication admission status for consequential claims.
+- [ ] Preserve the original evidence register without modification.
+
+## 03 — Complete Section 01: The Evidence Base
+
+- [ ] Reconstruct the evidence position as of 24 August 2026.
+- [ ] Populate the changes-since-August register.
+- [ ] Identify newly occurring deaths.
+- [ ] Identify previously occurring deaths subsequently identified.
+- [ ] Reconcile newly included, reconsidered, adjacent and excluded cases.
+- [ ] Recover subsequent investigative findings.
+- [ ] Recover independent examination research.
+- [ ] Compare preliminary and final institutional determinations.
+- [ ] Integrate demographic research.
+- [ ] Integrate geographical research.
+- [ ] Integrate relevant circumstantial research.
+- [ ] Recover and reconcile CDC mortality research.
+- [ ] Reassess the original research hypotheses against subsequent evidence.
+- [ ] Document the revised evidence position and its limitations.
+
+## 04 — Expand The Thirteen Contemporary Case Studies
+
+- [ ] Earl D. Smith — reconcile conflicting dates and original reporting.
+- [ ] Demartravion “Trey” Reed — reconstruct official, independent examination and federal referral chronologies.
+- [ ] Torrance “Tory” Medley — establish the examination and certification lifecycle.
+- [ ] Kyle Bassinga — establish the documented point of investigative closure.
+- [ ] Juliana Umba Nzita — integrate medicolegal law, examination scope and child-specific responsibilities.
+- [ ] Cedric Longanga Tayuhe — examine source dependency and independent corroboration.
+- [ ] To’Nea Nicole Miller — examine disclosure law, record accessibility and differentiated family accounts.
+- [ ] Justice Kai James — reconstruct changing institutional assessments.
+- [ ] Jerard “Jay” Jackson — distinguish public statements, reported private communication and certification.
+- [ ] Syriah Henderson — distinguish community inquiry from formal investigation.
+- [ ] Tasia Fortune — reconstruct separate medical, investigative and legal dispositions.
+- [ ] Raleigh anonymised case — reconcile police findings and medicolegal status.
+- [ ] Upper Marlboro anonymised case — establish documentary accountability whilst preserving privacy.
+
+## 05 — Complete The Contemporary Case Study Working
+
+- [ ] Add substantive original documentation sections.
+- [ ] Populate dated documentary chronologies.
+- [ ] Identify responsible institutions.
+- [ ] Establish applicable jurisdiction.
+- [ ] Integrate case-specific legal obligations.
+- [ ] Integrate applicable professional standards.
+- [ ] Document original specialist examinations.
+- [ ] Document independent specialist examinations.
+- [ ] Examine forensic comparability.
+- [ ] Populate individual receipt registers.
+- [ ] Populate separate disposition matrices.
+- [ ] Replace repeated generic working with case-specific evidential analysis.
+- [ ] Document competing interpretations.
+- [ ] Document material evidential limitations.
+- [ ] Identify precisely where each documentary trail ends.
+- [ ] Add original source identifiers and document locators.
+- [ ] Add verification histories.
+- [ ] Preserve consequential uncertainties outside expandable sections.
+- [ ] Provide substantive visible conclusions for each case.
+
+## 06 — Complete The Historical Case Studies
+
+- [ ] Reconcile the seventeen historical baseline rows with subsequent research.
+- [ ] Reconcile the 31 historical leads appearing in the current draft.
+- [ ] Remove analytical double-counting without deleting historical records.
+- [ ] Distinguish historical, contemporary, adjacent and excluded entries.
+- [ ] Develop the Malcolm Harsch case study.
+- [ ] Develop the Robert Fuller case study.
+- [ ] Develop the Lennon Lacy case study.
+- [ ] Develop the Otis James Byrd case study.
+- [ ] Develop the Ben M. Keita case study.
+- [ ] Develop the Willie Andrew Jones Jr. case study.
+- [ ] Develop the Mikayla Miller case study.
+- [ ] Develop the Yolna Lubrin case study.
+- [ ] Develop the Javion Magee case study.
+- [ ] Develop the Dennoriss Richardson case study.
+- [ ] Assess remaining historical entries for additional analytical contributions.
+- [ ] Include cases where further scrutiny supported existing findings.
+- [ ] Include cases where subsequent scrutiny materially changed findings.
+- [ ] Examine historical differences in investigative and professional standards.
+- [ ] Document historical search coverage and limitations.
+- [ ] Provide expandable documentary working for substantive historical case studies.
+
+## 07 — Complete Cross-Case Documentary Analysis
+
+- [ ] Populate the cohort eligibility matrix.
+- [ ] Compare initial and final institutional positions.
+- [ ] Complete the independent examination lifecycle matrix.
+- [ ] Complete the forensic comparability matrix.
+- [ ] Complete the certification history matrix.
+- [ ] Complete the institutional closure matrix.
+- [ ] Compare primary-record accessibility.
+- [ ] Compare evidence preservation and access.
+- [ ] Populate the material discrepancy register.
+- [ ] Compare referral transmission and acceptance.
+- [ ] Document reconsideration and reopening.
+- [ ] Establish latest documented dispositions.
+- [ ] Calculate appropriate documentary completeness measures where verified data permit.
+- [ ] Preserve appropriate denominators.
+- [ ] Preserve missing-data and selection limitations.
+- [ ] Distinguish documentary deficiencies from established investigative deficiencies.
+
+## 08 — Restore Follow The Referral
+
+- [ ] Restore Follow The Referral as a standalone H2 section.
+- [ ] Explain the eleven-stage referral lifecycle.
+- [ ] Identify case-specific referrals within the SET register.
+- [ ] Recover original requests and referral documentation.
+- [ ] Establish referral transmission.
+- [ ] Establish confirmed receipt.
+- [ ] Establish acceptance of responsibility.
+- [ ] Establish assignment and investigative initiation.
+- [ ] Distinguish requests for federal involvement from formal federal investigations.
+- [ ] Trace referrals to substantive activity and disposition.
+- [ ] Integrate comparative FBI referral-handling research.
+- [ ] Provide expandable referral accountability working.
+
+## 09 — Complete Section 02: Congressional Developments Since August
+
+- [ ] Recover the pre-intervention chronology.
+- [ ] Recover the original August LDF correspondence.
+- [ ] Recover the original September congressional letter.
+- [ ] Establish the exact date of the congressional correspondence.
+- [ ] Recover the full signatory list.
+- [ ] Establish recipient institutions and officials.
+- [ ] Recover relevant committee and subcommittee responsibilities.
+- [ ] Extract each original question and requested action.
+- [ ] Identify applicable response deadlines.
+- [ ] Distinguish requested deadlines from legally enforceable deadlines.
+- [ ] Recover departmental acknowledgements.
+- [ ] Recover substantive departmental responses.
+- [ ] Recover supporting attachments and evidence.
+- [ ] Populate the question-by-question accountability matrix.
+- [ ] Identify unanswered or partially answered questions.
+- [ ] Trace requested investigations and reviews.
+- [ ] Establish subsequent operational activity where documented.
+- [ ] Recover subsequent congressional correspondence.
+- [ ] Recover relevant congressional hearings.
+- [ ] Recover testimony and questions for the record.
+- [ ] Follow commitments made during testimony.
+- [ ] Recover relevant legislative developments.
+- [ ] Recover relevant appropriations developments.
+- [ ] Integrate Congressional Black Caucus activity.
+- [ ] Integrate documented Democratic commitments and political follow-through.
+- [ ] Apply consistent evidential standards across political parties.
+- [ ] Recover comparative congressional oversight research.
+- [ ] Assess whether the institutional response was unusual against suitable comparators.
+- [ ] Establish outstanding business relevant to the 120th Congress.
+- [ ] Provide substantive expandable congressional documentary working.
+
+## 10 — Complete Section 03: Existing Law And Enforcement Obligations
+
+- [ ] Integrate Fourteenth Amendment research.
+- [ ] Integrate equal protection jurisprudence.
+- [ ] Integrate discriminatory under-enforcement and under-protection jurisprudence.
+- [ ] Integrate DeShaney v. Winnebago County research.
+- [ ] Integrate Town of Castle Rock v. Gonzales research.
+- [ ] Examine applicable exceptions and alternative legal responsibilities.
+- [ ] Integrate Washington v. Davis research.
+- [ ] Integrate Village of Arlington Heights research.
+- [ ] Integrate 34 USC §12601 pattern-or-practice research.
+- [ ] Integrate Title VI statutory research.
+- [ ] Integrate applicable Title VI regulatory research.
+- [ ] Integrate Alexander v. Sandoval research.
+- [ ] Verify relevant regulatory changes and temporal applicability.
+- [ ] Integrate programme-specific federal funding conditions.
+- [ ] Integrate 18 USC §241 research.
+- [ ] Integrate 18 USC §242 research.
+- [ ] Integrate 18 USC §245 research.
+- [ ] Integrate 18 USC §249 research.
+- [ ] Integrate Emmett Till Antilynching Act research.
+- [ ] Examine applicable statutory elements and evidential thresholds.
+- [ ] Examine federal jurisdictional requirements.
+- [ ] Distinguish omission, negligence, discrimination, obstruction and criminal complicity.
+- [ ] Integrate federal investigative jurisdiction research.
+- [ ] Integrate victim and witness protection research.
+- [ ] Integrate complainant and bereaved family protection research.
+- [ ] Establish jurisdiction-specific medicolegal obligations.
+- [ ] Integrate existing investigative obligations.
+- [ ] Integrate existing reporting obligations.
+- [ ] Distinguish mandatory duties from discretionary powers.
+- [ ] Distinguish statutory obligations from professional guidance.
+- [ ] Populate case-specific legal responsibility matrices.
+- [ ] Populate the legal obligation receipt crosswalk.
+- [ ] Verify consequential legal claims against operative law and original judicial authorities.
+- [ ] Identify questions requiring specialist legal review.
+- [ ] Establish what can already be achieved through existing legal authority.
+
+## 11 — Complete Section 04: Federal Civil Rights Enforcement Performance
+
+- [ ] Develop the federal institutional responsibility map.
+- [ ] Distinguish DOJ, FBI, Civil Rights Division, OJP and independent oversight responsibilities.
+- [ ] Integrate civil rights complaint accessibility research.
+- [ ] Examine complaint registration performance.
+- [ ] Examine screening and referral performance.
+- [ ] Recover investigative initiation research.
+- [ ] Recover investigative attrition research.
+- [ ] Integrate prosecutorial disposition research.
+- [ ] Recover longitudinal civil rights enforcement data.
+- [ ] Compare relevant historical and contemporary enforcement periods.
+- [ ] Examine changes in institutional policy and enforcement priorities.
+- [ ] Integrate pattern-or-practice investigation histories.
+- [ ] Develop consent decree and remedial agreement lifecycles.
+- [ ] Examine implementation and independent monitoring.
+- [ ] Recover staffing and vacancy research.
+- [ ] Recover specialist capacity research.
+- [ ] Integrate relevant federal expenditure research.
+- [ ] Integrate independent oversight findings.
+- [ ] Develop the corrective recommendation register.
+- [ ] Integrate federal recognition of Black suicide mortality.
+- [ ] Develop equitable protection performance measures.
+- [ ] Distinguish deficiencies of authority, capacity, implementation and accountability.
+- [ ] Preserve appropriate denominators and comparative limitations.
+- [ ] Provide substantive expandable enforcement performance working.
+
+## 12 — Complete Follow The Public Health Response
+
+- [ ] Recover longitudinal Black suicide mortality research from 2010 onwards.
+- [ ] Recover relevant child and adolescent mortality research.
+- [ ] Recover age-specific and sex-specific mortality research.
+- [ ] Recover geographical mortality research.
+- [ ] Recover relevant population comparisons.
+- [ ] Reconcile consequential quantitative observations against original datasets.
+- [ ] Reproduce relevant calculations.
+- [ ] Establish when changing mortality patterns became statistically identifiable.
+- [ ] Recover relevant peer-reviewed epidemiological research.
+- [ ] Reconstruct federal agency recognition of changing mortality patterns.
+- [ ] Reconstruct congressional recognition.
+- [ ] Recover CDC research and programme documentation.
+- [ ] Recover NIH research and programme documentation.
+- [ ] Recover NIMH research and programme documentation.
+- [ ] Recover SAMHSA research and programme documentation.
+- [ ] Follow research commissioning and funding.
+- [ ] Follow prevention programme development.
+- [ ] Establish targeted populations.
+- [ ] Examine culturally responsive approaches.
+- [ ] Examine actual programme delivery and population reach.
+- [ ] Recover independent programme evaluations.
+- [ ] Identify continuing unmet needs and research gaps.
+- [ ] Examine mortality classification and data limitations.
+- [ ] Preserve the distinction between public health and criminal investigative responsibilities.
+- [ ] Provide reproducible statistical working.
+- [ ] Provide a longitudinal institutional recognition and response chronology.
+
+## 13 — Complete Follow The Money
+
+- [ ] Recover federal civil rights enforcement budget research.
+- [ ] Distinguish budget requests from enacted appropriations.
+- [ ] Recover departmental allocations.
+- [ ] Recover grant announcements and awards.
+- [ ] Recover obligations and actual expenditure where available.
+- [ ] Recover investigative staffing and capacity records.
+- [ ] Develop the Paul Coverdell forensic science grant case study.
+- [ ] Trace relevant forensic capacity funding.
+- [ ] Trace relevant medicolegal capacity funding.
+- [ ] Trace victim and witness assistance funding.
+- [ ] Trace public health research funding.
+- [ ] Trace suicide prevention funding.
+- [ ] Trace independent oversight resources.
+- [ ] Examine programme-specific funding conditions.
+- [ ] Examine financial and operational performance reporting.
+- [ ] Populate financial receipt matrices.
+- [ ] Distinguish financial expenditure from operational delivery.
+- [ ] Distinguish operational delivery from demonstrated effectiveness.
+- [ ] Keep illustrative reform cost scenarios separate from historical expenditure.
+- [ ] Provide expandable financial working and original source references.
+
+## 14 — Complete Follow The Recommendations
+
+- [ ] Recover original independent oversight reports.
+- [ ] Extract relevant findings.
+- [ ] Extract original recommendation identifiers.
+- [ ] Recover institutional responses.
+- [ ] Establish agreed corrective actions.
+- [ ] Establish implementation deadlines.
+- [ ] Recover implementation documentation.
+- [ ] Establish latest documented recommendation statuses.
+- [ ] Distinguish accepted, resolved, implemented and closed recommendations.
+- [ ] Use the issuing oversight institution's own status definitions.
+- [ ] Examine independent validation of implementation.
+- [ ] Examine evidence of sustained operational improvement.
+- [ ] Populate the recommendation-by-recommendation accountability matrix.
+- [ ] Preserve outstanding recommendations and unresolved deficiencies.
+- [ ] Provide expandable recommendation lifecycle working.
+
+## 15 — Develop Comparative Institutional Case Studies
+
+- [ ] FBI handling of the Larry Nassar investigation — DOJ OIG 21-093.
+- [ ] FBI subsequent corrective action — DOJ OIG 24-096.
+- [ ] OJP civil rights complaint handling — DOJ OIG 23-112.
+- [ ] Death in Custody Reporting Act — GAO-22-106033.
+- [ ] Federal prison death reviews — recover relevant GAO and DOJ OIG reports.
+- [ ] Louisville policing — original civil rights findings.
+- [ ] Louisville policing — remedial commitments and implementation.
+- [ ] Paul Coverdell grants — recover and examine DOJ OIG 25-088.
+- [ ] Elijah McClain — restore the standalone comparative case study.
+- [ ] Identify a constructive comparator demonstrating independently verified sustained improvement.
+- [ ] Recover original reports and supporting documentation.
+- [ ] Verify report identifiers, findings and methodological scope.
+- [ ] Verify latest procedural and implementation statuses.
+- [ ] Give each comparator substantive expandable documentary working.
+- [ ] Explain the analytical relevance and limitations of each comparison.
+- [ ] Avoid implying connections between otherwise unrelated underlying cases.
+
+## 16 — Integrate Supporting Research
+
+- [ ] Section 05 — integrate relevant historical racial terror research.
+- [ ] Section 05 — integrate relevant historical institutional accountability research.
+- [ ] Section 06 — integrate consequences of unresolved institutional questions.
+- [ ] Section 07 — integrate family, complainant and community participation research.
+- [ ] Section 07 — integrate relevant retaliation and safeguarding research.
+- [ ] Section 08 — integrate existing civic documentation research.
+- [ ] Section 09 — develop a substantive evidential integrity section.
+- [ ] Section 09 — integrate relevant digital provenance and preservation research.
+- [ ] Section 09 — integrate relevant authentication and evidential reliability research.
+- [ ] Section 10 — expand responsible reporting and continuing scrutiny.
+- [ ] Section 10 — integrate reporting correction and subsequent developments.
+- [ ] Section 11 — integrate relevant congressional oversight research.
+- [ ] Section 11 — integrate relevant independent review research.
+- [ ] Section 11 — integrate relevant investigative standards research.
+- [ ] Section 11 — integrate relevant reporting and compliance research.
+- [ ] Section 11 — integrate relevant equitable performance research.
+- [ ] Restore the two directions of accountability synthesis.
+- [ ] Demonstrate how individual cases can be followed upwards through institutional responsibilities.
+- [ ] Demonstrate how institutional commitments can be followed downwards towards operational consequences.
+- [ ] Distinguish evidential, accountability and implementation gaps.
+- [ ] Preserve appropriate boundaries with the companion Justice, Liberation and Renewal nodes.
+
+## 17 — Recognise Family, Specialist And Community Labour
+
+- [ ] Expand the discussion of bereaved family labour.
+- [ ] Recognise the practical barriers to independent review.
+- [ ] Recognise the financial barriers to independent review.
+- [ ] Recognise the administrative and emotional burdens of continuing scrutiny.
+- [ ] Recognise forensic and medicolegal specialist labour.
+- [ ] Recognise legal and investigative expertise.
+- [ ] Recognise independent oversight expertise.
+- [ ] Recognise epidemiological and statistical expertise.
+- [ ] Recognise journalistic and archival labour.
+- [ ] Recover original Strange Fruit Map attribution and methodology.
+- [ ] Recover original Found Hanging attribution and methodology.
+- [ ] Recognise other relevant independently undertaken community research.
+- [ ] Preserve original specialist and community attribution.
+- [ ] Identify areas requiring specialist examination rather than generalist interpretation.
+- [ ] Ensure the node does not transfer institutional investigative responsibilities onto bereaved families.
+
+## 18 — Restore The Documentary Accountability Toolkit
+
+- [ ] Develop the individual case accountability checklist.
+- [ ] Develop the congressional correspondence checklist.
+- [ ] Develop the financial accountability checklist.
+- [ ] Develop the corrective recommendation checklist.
+- [ ] Develop the source recovery and verification checklist.
+- [ ] Develop the legal obligation crosswalk template.
+- [ ] Develop the independent examination lifecycle template.
+- [ ] Develop the institutional referral lifecycle template.
+- [ ] Develop the separate disposition matrix template.
+- [ ] Provide reusable, copyable expandable templates.
+- [ ] Ensure templates can be used independently of the surrounding node.
+- [ ] Ensure the toolkit is suitable for journalists, researchers, congressional staff and independent public-interest organisations.
+
+## 19 — Complete Research Assurance And Traceability
+
+- [ ] Map all 45 primary research tasks to substantive publication content.
+- [ ] Map relevant supporting research to publication content.
+- [ ] Preserve original task identifiers.
+- [ ] Preserve original research instructions.
+- [ ] Identify which original research outputs have been recovered.
+- [ ] Identify which original sources have been recovered.
+- [ ] Identify which claims have independently verified sources.
+- [ ] Identify which claims remain provisional.
+- [ ] Identify which claims remain disputed.
+- [ ] Identify which claims remain unverified.
+- [ ] Preserve applicable V1.13 verification holds.
+- [ ] Retain unresolved residual requirements.
+- [ ] Identify questions requiring specialist review.
+- [ ] Check that recovery leads are not presented as verified evidence.
+- [ ] Check that historical context is not substituted for case-specific evidence.
+- [ ] Check that no common cause, motive or mechanism is inferred without case-specific evidence.
+- [ ] Check that missing public documentation is not automatically interpreted as institutional inaction.
+- [ ] Document remaining publication limitations.
+- [ ] Preserve the original 131-task research denominator.
+- [ ] Distinguish completed publication work from completed independent verification.
+
+## 20 — Technical And House Style Review
+
+- [ ] Preserve existing substantive content unless a documented correction is necessary.
+- [ ] Apply Title Case to every H1–H6 heading.
+- [ ] Apply Title Case to expandable summary labels.
+- [ ] Preserve UTF-8 encoding.
+- [ ] Test Unicode integrity.
+- [ ] Use an ASCII-safe delivery filename.
+- [ ] Repair malformed Markdown tables.
+- [ ] Remove literal None date values.
+- [ ] Normalise unnecessary timestamps.
+- [ ] Check all expandable opening and closing tags.
+- [ ] Check all expandable summary labels.
+- [ ] Check heading hierarchy.
+- [ ] Check Markdown rendering.
+- [ ] Check source URLs and original document locators.
+- [ ] Check privacy and anonymisation safeguards.
+- [ ] Check responsible suicide-reporting safeguards.
+- [ ] Restore planned cross-references.
+- [ ] Restore the cross-reference to Premature Closure.
+- [ ] Restore the cross-reference to Adequacy Of The Institutional Response.
+- [ ] Restore the cross-reference to Reassurance Requires Evidence.
+- [ ] Restore the cross-reference to What Good Reporting Would Ask.
+- [ ] Verify relative repository links where possible.
+- [ ] Check Return To breadcrumbs.
+- [ ] Check Constellations against the canonical palette.
+- [ ] Check Stardust against House Style.
+- [ ] Check creation and revision metadata.
+- [ ] Check the canonical Footer.
+- [ ] Preserve the survivor sovereignty statement.
+- [ ] Preserve survivor voice fidelity.
+- [ ] Complete a final gap check against the detailed V2 node plan.
+- [ ] Complete a final gap check against the expanded Sections 01–04 integration plan.
+- [ ] Document any remaining blockers or deviations from the agreed plan.
+- [ ] Generate the expanded standalone Markdown file.
+- [ ] Retain the previous draft for version comparison.
+- [ ] Submit the expanded node for authorial review.
+
+---
+
+## Governing Instructions
+
+- Recover existing research before commissioning or undertaking duplicate research.
+- Reuse previously completed specialist research wherever possible.
+- Undertake supplementary research only where genuine gaps remain.
+- Expand the existing node additively.
+- Do not impose an artificial word limit.
+- Use expandable sections to accommodate complexity rather than omit it.
+- Replace methodological placeholders with substantive recovered research wherever evidence permits.
+- Preserve material uncertainties and unresolved documentary gaps.
+- Do not silently promote unverified findings.
+- Do not modify the original evidence register.
+- Do not overwrite historical research artifacts.
+- Do not expand the original 131-task research denominator.
+- Do not contact affected families or institutions without authorisation.
+- Do not submit congressional material without authorisation.
+- Do not treat completion of the publication as certification of every underlying research claim.
+- This is complex in its literature and associated knowledge gaps; please use expertise wherever possible and treat specialist labour with the respect it deserves.
+
+--> 
+
 # 🧾 Follow The Receipts
 **First created:** 2026-12-22 | **Last updated:** 2026-12-22  
 *Following deaths, investigations and institutional commitments from initial notification to documented disposition.*
