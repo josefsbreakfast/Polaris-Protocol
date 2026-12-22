@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-22 17:20:59 UTC_
+_Generated on 2026-12-22 17:25:26 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -4610,7 +4610,12 @@ _Generated on 2026-12-22 17:20:59 UTC_
     - [**📰_Responsible_Reporting/**](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/)
       - [**🕯️_Rising_Black_Deaths_In_Public/**](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/)
         - [**⚖️_Justice/**](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/)
+          - [`README.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/README.md)
           - [`notes.txt`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/notes.txt)
+          - [`⚖️_federal_enforcement.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/⚖️_federal_enforcement.md)
+          - [`💰_institutional_capacity.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/💰_institutional_capacity.md)
+          - [`📜_existing_obligations.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/📜_existing_obligations.md)
+          - [`🔍_independent_oversight.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/🔍_independent_oversight.md)
           - [`🧮_adequacy_of_the_institutional_response.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/🧮_adequacy_of_the_institutional_response.md)
           - [`🧾_follow_the_receipts.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/🧾_follow_the_receipts.md)
           - [`🫥_premature_closure.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/🫥_premature_closure.md)
