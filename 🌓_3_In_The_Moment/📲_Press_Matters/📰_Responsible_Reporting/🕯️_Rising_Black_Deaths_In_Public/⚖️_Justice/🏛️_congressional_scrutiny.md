@@ -24,11 +24,30 @@ The people represented in this research are not interchangeable. The public sett
 - A precise distinction between recognition, scrutiny, response, implementation and outcome.
 - A legally bounded account of the Emmett Till Antilynching Act.
 - A good-faith test for universal claims about discrimination.
+- A comparative test for access, investigation, communication and oversight.
 - A direct answer to predictable whataboutism about other populations at risk of suicide.
 - A longitudinal record of congressional recognition of Black youth suicide.
 - Separate tracking of requests, responses, commitments and independent verification.
 - A handover of unresolved matters to the 120th Congress.
 - A role for white solidarity that carries work without taking authority.
+- A community-centred correction and publication-pause standard.
+
+## 🧭 Purpose And Research Allocation
+
+The primary research allocation for this node is **Section 02 — Congressional Developments Since August**, comprising thirteen original research tasks. Supporting material may be drawn from Sections 01, 03, 04, 06, 07, 10 and 11 where it is necessary to understand evidence, legal responsibilities, public communication, institutional response or future oversight.
+
+The original programme denominator remains 131 tasks. A task does not become a new task merely because its evidence supports more than one publication, and completed work should not be duplicated simply to make this node appear fuller.
+
+| Allocation | Function In This Node | Current Position |
+|---|---|---|
+| Section 02 | Primary congressional chronology, correspondence, responses and follow-up | Thirteen instructions and outputs require full reconciliation |
+| Section 01 | Case evidence and source assurance | Governed by the Evidence Base and V1.13 verification overlay |
+| Sections 03–04 | Existing obligations and federal enforcement | Used for context; detailed analysis remains in their own Justice nodes |
+| Sections 06–07 | Community impact, participation and protective access | Used where congressional recognition or scrutiny engages them |
+| Section 10 | Responsible reporting and institutional communication | Used to assess public explanations and evidential restraint |
+| Section 11 | Potential congressional policy and oversight agenda | Used for the 120th Congress handover without presenting proposals as adopted policy |
+
+Task-to-publication traceability cannot be certified until the original thirteen Section 02 instructions and their corresponding outputs have been recovered. That is an identified research dependency, not permission to change the allocation.
 
 ## 🗺️ Position Within The Research Programme
 
@@ -95,6 +114,14 @@ Congressional oversight may include:
 - legislation responding to identified gaps; and
 - continuing follow-up across congressional terms.
 
+Committee jurisdiction determines which body can authorise a hearing, issue a committee request or use compulsory process. An individual member's letter can place a concern on the record and request action; it does not automatically exercise the powers of a committee.
+
+A voluntary request and a subpoena are not equivalent. Subpoena authority depends upon chamber and committee rules, a valid legislative purpose and lawful authorisation. Enforcement may require further chamber action or litigation, and confidentiality, privilege, separation-of-powers disputes and active proceedings can limit what becomes public.
+
+Appropriations provide another form of scrutiny. Congress may require reports, attach lawful conditions to funds, examine expenditure and test whether an authorised programme received the staff and resources necessary to operate. An appropriation does not prove that money was awarded, spent appropriately or translated into protection.
+
+Congress may request work from GAO, inspectors general or other independent bodies where their jurisdiction and methodology fit the question. It may also create a temporary commission by legislation. None of these mechanisms should be described as independent assurance until the reviewer, scope, access, conflicts and reporting arrangements are known.
+
 The power to ask a question is not the same as the power to decide an individual criminal case. But jurisdictional limits do not excuse Congress from examining whether the federal system is performing its own functions.
 
 ### ⚖️ Constitutional And Jurisdictional Limits
@@ -112,6 +139,24 @@ Those limits shape the answer; they do not abolish the question. Congress can st
 The federal government's long failure to enact anti-lynching legislation is not background decoration. It is part of the institutional history against which present reassurance is assessed. Congress considered anti-lynching measures for more than a century before the Emmett Till Antilynching Act became law in 2022.[^1]
 
 Historical recognition therefore coexisted with repeated legislative failure. That history supplies a warning for the present node: recognition may be real and still be inadequate; a law may be enacted and still require scrutiny of its practical use.
+
+### ⚖️ Historical Civil-Rights Investigation
+
+Congress has previously examined racial violence, civil-rights enforcement and the performance of federal institutions. Those precedents may establish available oversight mechanisms, recurring jurisdictional disputes and the difference between a hearing that documents harm and an intervention that produces correction.
+
+This sequence remains open research. It should be populated from original committee records, hearing transcripts, reports, legislation and agency responses rather than a general history assembled from later summaries.
+
+### 🛡️ Recognition Of Discriminatory Under-Protection
+
+Equal protection concerns include discriminatory state action and discriminatory failures to provide protection. Congressional scrutiny may therefore examine not only overt misconduct but unequal access to reporting, investigation, independent review, enforcement and intelligible institutional answers.
+
+The historical record should identify when Congress recognised discriminatory under-enforcement, what comparative evidence it received, which institutions were asked to act and whether any corrective action was independently verified. Recognition of a disparity is not proof that a particular contemporary case involved discrimination.
+
+### 🔬 Congressional Scrutiny Of Death-Investigation Systems
+
+Congressional concern may also arise through federal support for forensic science, medicolegal systems, data infrastructure and quality assurance. The relevant history should examine oversight of coroners, medical examiners, forensic backlogs, professional independence, death certification, evidence handling and family communication.
+
+The current workbook contains programme and funding leads, but these remain subject to primary-source retrieval. This subsection therefore defines the research sequence without promoting held figures or asserting a historical finding not yet established.
 
 ### 🩺 Congressional Recognition Of Black Youth Suicide
 
@@ -221,6 +266,23 @@ Some cases achieved substantial social-media circulation while official informat
 
 Where a death has generated intense attention, institutions should be able to show—subject to lawful limits—what authority was responsible, what process occurred, what could be disclosed, what remained open and how family concerns were handled. The answer cannot be “social media was inaccurate” if the institution has supplied too little reliable information for the public to distinguish accuracy from speculation.
 
+### ⚖️ The Comparative Institutional Response Test
+
+The claim that protection is equal should be capable of documentary examination. The comparison is not simply whether another death also received a police file. It concerns the route into the system, the quality and independence of the work, the accessibility of the explanation and the willingness of oversight institutions to remain engaged.
+
+| Comparative Dimension | Question |
+|---|---|
+| Access | Could families and communities report concerns, identify the responsible authority and obtain an intelligible response without exceptional effort? |
+| Investigative process | Was comparable expertise, evidential preservation, supervisory review and access to independent examination available? |
+| Public communication | Was the official account timely, specific, accessible and capable of being checked? |
+| Oversight | Did repeated concerns produce briefings, hearings, review, data collection or sustained institutional attention? |
+
+Deaths receiving substantial public attention do not become suspicious merely because they are visible online. Visibility does, however, make another question unavoidable: why did the official process remain difficult to identify or understand despite widespread concern?
+
+Comparative reporting should ask whether deaths receiving a similar level of attention ordinarily produce fuller official information, whether families encounter similar barriers and whether an analogous pattern affecting another population has prompted institutional or congressional examination. It should compare like with like: equivalent investigative stages, jurisdictions, evidential conditions and lawful disclosure constraints.
+
+An imagined white comparator is not evidence. Neither is the absence of a ready-made dataset evidence that treatment was equal. Where institutions cannot show whether access, investigative effort, communication and scrutiny are distributed equitably, the missing comparison is itself an oversight and data obligation.
+
 ## ❓ Answering Whataboutism
 
 Yes, other populations face serious suicide risk.
@@ -266,19 +328,37 @@ It is also awkward. It requires conversations with people who share one's social
 
 A limited analogy helps describe the distribution of labour. Women have long asked men to talk with other men about sexual violence, misogyny and consent, including when those conversations begin clumsily. The histories and power relations are not identical. The relevant point is that people outside the most directly harmed group can carry part of the corrective labour among their own peers without declaring themselves leaders of the harmed group.
 
-Imperfect effort may still matter. It does not acquire immunity from criticism because it was effort.
+### 🫂 The Community We Are Trying To Build
+
+Solidarity is not only the redistribution of unpleasant work. It is part of constructing communities in which people can live and create together without requiring racial separation for safety, recognition or institutional concern.
+
+That does not require pretending that histories, risks or social positions are identical. It requires a shared civic expectation that nobody receives a lesser entitlement to protection, grief, explanation or public attention because their experience is unfamiliar to somebody else.
+
+The community being built should be capable of recognising difference without converting difference into distance. It should share protective work before a crisis, remain present after public attention moves elsewhere and understand equal protection as a common responsibility rather than a favour granted by the least affected group.
+
+### 🪡 Imperfect Work Can Still Matter
+
+People carrying unfamiliar work may begin awkwardly. They may use incomplete language, need correction or discover that a well-intended intervention has reproduced part of the burden it was meant to relieve. Sincere effort can still reduce the work placed upon people nearer the harm, and practice can become more competent through listening, repetition and correction.
+
+Criticism does not establish that the effort was worthless. Nor does effort create an entitlement to gratitude, leadership, access or immunity. Correction is part of solidarity rather than evidence that solidarity has failed.
+
+The analogy with men addressing sexual violence remains limited to the distribution of corrective labour. It does not make racial and gendered histories interchangeable. Its point is that people can accept responsibility for difficult conversations among their own peers without presenting themselves as authorities over those most directly affected.
 
 ## 🫂 Community Authority, Correction And Veto
 
-The author is willing to learn, amend, qualify or withdraw language that Black communities identify as harmful or misleading. No Black person owes this project a private lesson, a personalised explanation or unpaid emotional labour. Existing Black scholarship, testimony, journalism, art and organising already contain extensive instruction; the first responsibility is to engage it.
+This project will learn, amend, qualify or withdraw language that Black communities identify as harmful or misleading. No Black person owes this project a private lesson, a personalised explanation or unpaid emotional labour. Existing Black scholarship, testimony, journalism, art and organising already contain extensive instruction; the first responsibility is to engage it.
 
 “Community veto” requires care in practice. Black communities are not monolithic, and no individual can be conscripted as the representative of everyone. The operational rule is:
 
 1. substantial criticism from people directly affected triggers review rather than defensiveness;
-2. the project seeks the underlying concern across relevant Black-led sources;
-3. disputed language is paused, qualified, amended or withdrawn where warranted;
-4. the change and its reason are recorded; and
-5. disagreement is not converted into a demand that one person perform more labour.
+2. publication of the disputed material pauses while the concern is examined;
+3. the project seeks the underlying concern across relevant Black-led sources rather than asking one person to prove a collective position;
+4. where a broad, sustained and well-evidenced Black community consensus identifies the framing as harmful, the material is amended, qualified or withdrawn unless a compelling evidential and ethical reason supports retention;
+5. any decision to retain disputed language records the concern, the sources examined, the reasoning and the remaining limitation;
+6. correction does not require perfect unanimity within Black communities; and
+7. disagreement is not converted into a demand that one person perform more labour.
+
+Community authority does not require appointing one spokesperson. It requires refusing to treat directly affected communities as merely one stakeholder among institutions discussing their lives. Support from some Black contributors cannot be used mechanically to cancel criticism from others.
 
 Support does not confer ownership, access, authority, praise or immunity. Shoulder the work. Do not seize the steering wheel.
 
@@ -377,11 +457,31 @@ The publicly located record supports receipt, not a complete substantive respons
 
 The proper status is **unanswered in the public record reviewed**, not **proved ignored**.
 
+### 🩺 Department Of Health And Human Services
+
+HHS may be relevant where congressional scrutiny concerns public-health recognition, suicide prevention, research funding, treatment access or coordination across federal health agencies. That relevance does not make HHS responsible for a criminal investigation or an individual medicolegal determination.
+
+No HHS response to the 2026 death-investigation correspondence has been established in this drafting pass. Research should identify whether HHS, NIH, NIMH, SAMHSA or another component received a request; what programme or authority was engaged; what answer was given; and whether any commitment was implemented and evaluated.
+
+### 📊 Public-Health And Statistical Agencies
+
+CDC, NIH, NIMH, SAMHSA and other statistical or research bodies may hold different responsibilities for mortality data, surveillance, research, prevention and service evaluation. Their datasets should not be treated as interchangeable, and population evidence cannot determine the cause or manner of an individual death.
+
+The outstanding congressional question is whether recognised gaps in Black suicide research, prevention and data infrastructure were translated into funded, sustained and independently evaluated provision. Agency self-description is not implementation evidence.
+
+### 🔬 National Institute Of Justice
+
+The Legal Defense Fund asked Congress to authorise NIJ to track, examine and collect data concerning suspicious deaths of Black people. That is an advocacy request, not evidence that NIJ has accepted the role or that a responsive dataset exists.
+
+Any proposed NIJ function requires a defined case scope, data standard, relationship with state and local systems, privacy safeguards, quality assurance and a method that does not convert community concern into an unsupported forensic classification.
+
 ### 🏘️ State And Local Institutions
 
 Congressional interest does not automatically displace state and local authority. Nor does a local classification prevent lawful federal screening where facts may support federal jurisdiction.
 
 Any case-specific account must preserve separate records for medical certification, police investigation, prosecution, judicial process, civil proceedings, independent examination and federal review. The [📊 Evidence Base](../📊_Evidence_Base/) and [🧾 Follow The Receipts](./🧾_follow_the_receipts.md) hold that work. This node does not repeat unverified case narratives from the workbook as congressional fact.
+
+Where state or local institutions receive federal support, Congress may examine grant conditions, reporting, quality assurance and programme performance without pretending that federal funding automatically creates federal control over each case. The documentary record must distinguish direct congressional correspondence from broader scrutiny of federally supported systems.
 
 ### 🧮 Response Assessment
 
@@ -685,6 +785,57 @@ The report does not establish the manner of any later death. It establishes that
 | Congressional commission | Congress | Priority and request located | Not applicable | Open |
 | Black youth suicide implementation | Multiple agencies and Congress | Requires programme-by-programme audit | Requires outcome review | Open |
 
+### 📜 Legislative Development Matrix
+
+| Measure Or Proposal | Status At Cut-Off | Committee Or Institutional Route | Implementation Position | Verification Note |
+|---|---|---|---|---|
+| Emmett Till Antilynching Act, Public Law 117-107 | Enacted in 2022 | Federal criminal law within 18 U.S.C. § 249 | Enforcement-history review outstanding | Enacted text located; operational record incomplete |
+| 2025 Black youth mental-health resolution lead | Draft text located | Final introduction and referral require reconciliation | No implementation inferred | Office draft is not treated as enacted or adopted |
+| Congressional commission on suspicious deaths | Requested in Aug and Dec 2026 | Would require legislation defining authority and structure | No enacted commission located | Bill-text and Congressional Record search outstanding |
+| Joint congressional hearing | Requested on 9 Sep 2026 | Leadership and relevant committees | Hearing record not located | Request is not a convened hearing |
+
+### 🎙️ Hearing And Specialist Evidence Matrix
+
+| Proceeding Or Request | Specialist Or Community Evidence | Commitments | Follow-Up | Status |
+|---|---|---|---|---|
+| 2018 Black youth suicide briefing | Black researchers and practitioners | Taskforce recommended | 2019 taskforce followed | Original proceeding record requires full preservation |
+| 2019 CBC taskforce hearings | Research, faith, social-media and Black youth perspectives | Report and continuing work proposed | Implementation audit open | Report located; hearing archive incomplete |
+| 9 Sep 2026 request for joint hearing | Proposed evidence concerning reported deaths | None established | Committee search outstanding | Hearing not located |
+| Potential 120th Congress hearings | Families choosing to participate; forensic, civil-rights, public-health and investigative specialists | Prospective | Not yet applicable | Must not be reported as scheduled |
+
+### 🩺 Public-Health Recognition And Response Matrix
+
+| Protective Need | Congressional Recognition | Agency Or Programme Response | Implementation Evidence | Outstanding Question |
+|---|---|---|---|---|
+| Black youth suicide research | 2018 briefing and 2019 report | NIH/NIMH engagement and funding proposed | Award and outcome analysis outstanding | Was the recognised research gap materially reduced? |
+| Culturally effective prevention | 2019 report | Demonstration, training and guidance proposed | Programme audit outstanding | Were interventions delivered and evaluated with adequate Black participation? |
+| School and provider capacity | 2019 report | Workforce and training recommendations | Delivery not established here | Did access improve where need was recognised? |
+| National public information infrastructure | 2019 repository recommendation | No completed responsive system established here | Open | Who owns, maintains and assures the information? |
+| Community trauma following publicly resonant deaths | Recognised in 2026 correspondence and civil-rights research | No coordinated response established here | Open | Which institution provides timely, culturally competent support? |
+
+### 🔍 Independent Oversight Referral Matrix
+
+| Proposed Or Existing Mechanism | Referring Source | Question Suited To The Mechanism | Jurisdiction Or Method Limit | Current Status |
+|---|---|---|---|---|
+| Congressional commission | LDF request and 120th Congress priorities | Cross-case evidence, investigative systems and public findings | Requires legislation, defined powers and safeguards | Not established |
+| Independent autopsy or forensic review | Pressley coalition letter | Case-specific medicolegal questions with family permission | Access, consent, records and reviewer competence | Implementation not established |
+| Audit of state and local investigations | Pressley coalition letter | Investigative sufficiency, evidence handling and follow-up | Scope and authority must be defined | Implementation not established |
+| GAO examination | Potential congressional request | Federal programme, funding, data and performance questions | Cannot replace case-specific forensic determination | Specific responsive request not recovered |
+| Inspector-general examination | Potential congressional or internal referral | Agency process, integrity and implementation | Component jurisdiction and independence require review | Specific responsive referral not recovered |
+| NIJ data work | LDF request | Transparent systematic research and data standards | Classification, coverage and privacy design unresolved | Authorisation and delivery not established |
+
+### ❔ Outstanding Congressional Questions Matrix
+
+| Question | Origin | Responsible Institution | First Raised | Response Status | Next Oversight Route |
+|---|---|---|---|---|---|
+| What substantive answer followed the 8 Sep coalition letter? | Congressional correspondence | DOJ and FBI | 8 Sep 2026 | Public answer not located | Follow-up correspondence, briefing or hearing |
+| Which matters were screened for federal jurisdiction and under what criteria? | Crockett and Pressley interventions | DOJ and FBI | Sep 2026 | Not established | Committee request and process evidence |
+| Will Congress establish a commission? | LDF letter | Congress | 24 Aug 2026 | Request renewed; legislation not located | Bill introduction and committee action |
+| Will a joint hearing be held? | Green letter | Congressional leadership and committees | 9 Sep 2026 | Hearing not located | Leadership and committee follow-up |
+| Does a suitable national dataset exist? | LDF and Pressley correspondence | Congress, DOJ and NIJ as authorised | Aug–Sep 2026 | Responsive system not established | Data hearing, authorisation and methodology review |
+| How has § 249(a)(5) been operationalised? | Congressional invocation of the Act | DOJ and FBI; Congress in oversight | Sep 2026 | Systematic review outstanding | DOJ reporting and docket review |
+| Which Black youth suicide recommendations were implemented? | 2019 taskforce report | Congress, HHS and relevant components | 2019 | Programme-by-programme position open | Appropriations, agency evidence and independent evaluation |
+
 ## 🧮 Evaluating Congressional Scrutiny
 
 ### 👁️ Recognition
@@ -781,6 +932,17 @@ Renewal can then develop future mechanisms without erasing the existing record o
 
 Score no response category merely from a press statement. Preserve acknowledgement, jurisdiction, activity, answer, commitment, implementation, assurance and outcome separately.
 
+| Question | Response |
+|---|---|
+| Was receipt documented? | |
+| Was jurisdiction accepted, declined or referred with reasons? | |
+| Was substantive activity evidenced? | |
+| Did the response answer each material question? | |
+| Were commitments assigned to an owner and timetable? | |
+| Was implementation documented? | |
+| Was the account independently assured? | |
+| Was any protective or operational outcome established? | |
+
 ### 📜 Legislative Status Tracker
 
 Record bill or resolution number, Congress, sponsor, co-sponsors, text version, introduction, committee referral, hearing, markup, floor action, amendment, enactment and implementation. “Announced” and “introduced” are different states.
@@ -792,6 +954,40 @@ Preserve notice, committee jurisdiction, hearing transcript, witness statements,
 ### 🔍 Independent Recommendation Tracker
 
 For each recommendation record the issuing body, evidence base, recipient, due date, acceptance, implementation evidence, independent validation and outcome.
+
+### 📌 Congressional Commitment Tracker
+
+| Field | Entry |
+|---|---|
+| Commitment identifier | |
+| Hearing, letter or record | |
+| Exact commitment | |
+| Responsible office or institution | |
+| Date made | |
+| Due date or reporting interval | |
+| Evidence of implementation | |
+| Independent verification | |
+| Current status | |
+| Required follow-up | |
+
+Do not merge a congressional request with an agency commitment. A request becomes a commitment only when the responsible institution accepts an action or Congress formally adopts its own undertaking.
+
+### ❔ Outstanding Questions Register
+
+| Field | Entry |
+|---|---|
+| Exact unresolved question | |
+| Originating document or testimony | |
+| Responsible institution | |
+| Authority or responsibility | |
+| Date first raised | |
+| Latest follow-up | |
+| Response status | |
+| Evidence capable of answering | |
+| Next oversight route | |
+| Verification status | |
+
+Keep evidential gaps, accountability gaps and implementation gaps distinct. An inaccessible answer is not automatically a non-answer; an institutional assertion is not automatically a verified answer.
 
 ### 📦 Congressional Term Handover Record
 
@@ -847,8 +1043,15 @@ Do not use photographs of bodies or unnecessary method detail to manufacture ser
 
 ## 🔎 Research Assurance And Outstanding Work
 
+- [x] Add the Comparative Institutional Response Test.
+- [x] Strengthen the community-centred correction and publication-pause standard.
+- [x] Add The Community We Are Trying To Build.
+- [x] Add Imperfect Work Can Still Matter.
+- [x] Add Purpose And Research Allocation.
 - [ ] Recover all thirteen original Section 02 task instructions.
 - [ ] Recover and map the corresponding original outputs.
+- [ ] Populate the historical civil-rights, under-protection and death-investigation precedent sequences from primary sources.
+- [ ] Reconcile committee jurisdiction, compulsory process and appropriations authorities against original congressional materials.
 - [ ] Reconstruct the August 2026 baseline without later contamination.
 - [ ] Preserve original versions and delivery records for every letter.
 - [ ] Recover the full Crockett and Green correspondence.
@@ -858,8 +1061,12 @@ Do not use photographs of bodies or unnecessary method detail to manufacture ser
 - [ ] Complete the § 249(a)(5) enforcement-history review.
 - [ ] Reconcile FY2026 and FY2027 forensic-science funding from primary appropriations sources.
 - [ ] Audit implementation of the 2019 Black youth suicide recommendations.
+- [ ] Recover HHS and relevant public-health, research, statistical and NIJ correspondence or programme records.
 - [ ] Recover any GAO, inspector-general or NIJ examination requested or completed.
 - [ ] Link only congressionally referenced cases and verify each underlying record separately.
+- [ ] Develop the six remaining documentary case studies only from recovered research and original documents.
+- [ ] Complete all nine documentary matrices with verified evidence.
+- [ ] Maintain all eight research and oversight tools.
 - [ ] Populate response, commitment and implementation receipts.
 - [ ] Include examples of effective correction where evidence supports them.
 - [ ] Obtain legal, forensic, epidemiological and survivor-centred specialist review.
