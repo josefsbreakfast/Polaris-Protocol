@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-22 14:23:34 UTC_
+_Generated on 2026-12-22 15:09:00 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -4610,6 +4610,8 @@ _Generated on 2026-12-22 14:23:34 UTC_
     - [**📰_Responsible_Reporting/**](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/)
       - [**🕯️_Rising_Black_Deaths_In_Public/**](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/)
         - [**⚖️_Justice/**](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/)
+          - [`%F0%9F%A7%BE_follow_the_receipts.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/%F0%9F%A7%BE_follow_the_receipts.md)
+          - [`follow_the_receipts.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/follow_the_receipts.md)
           - [`notes.txt`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/notes.txt)
           - [`🧮_adequacy_of_the_institutional_response.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/🧮_adequacy_of_the_institutional_response.md)
           - [`🧾_follow_the_receipts.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/🧾_follow_the_receipts.md)
