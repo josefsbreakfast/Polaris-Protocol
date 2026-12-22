@@ -1,1 +1,14 @@
 
+
+            ├── ⚖️_Existing_Obligations_And_Institutional_Response/
+            │   ├── README.md
+            │   ├── 🗓️_Chronology/
+            │   ├── 📈_Mortality_Trends/
+            │   ├── 🏛️_Congressional_Developments/
+            │   ├── 📜_Existing_Law_And_Enforcement_Obligations/
+            │   ├── ⚖️_Federal_Civil_Rights_Enforcement/
+            │   ├── 💰_Institutional_Capacity_And_Resources/
+            │   ├── 🔍_Existing_Independent_Oversight/
+            │   ├── 🧾_follow_the_case_to_disposition.md
+            │   ├── 🫥_premature_closure.md
+            │   └── 🧮_adequacy_of_the_institutional_response.md
