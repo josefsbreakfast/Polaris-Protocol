@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-22 15:18:57 UTC_
+_Generated on 2026-12-22 15:20:52 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -4673,6 +4673,8 @@ _Generated on 2026-12-22 15:18:57 UTC_
           - [`20261218_052.PNG`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/👾_Glitches/20261218_052.PNG)
           - [`20261218_053.PNG`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/👾_Glitches/20261218_053.PNG)
           - [`20261218_054.PNG`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/👾_Glitches/20261218_054.PNG)
+          - [`20261222_001.PNG`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/👾_Glitches/20261222_001.PNG)
+          - [`20261222_002.PNG`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/👾_Glitches/20261222_002.PNG)
           - [`notes.txt`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/👾_Glitches/notes.txt)
         - [**📊_Evidence_Base/**](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/📊_Evidence_Base/)
           - [`notes.txt`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/📊_Evidence_Base/notes.txt)
