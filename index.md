@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-22 18:14:55 UTC_
+_Generated on 2026-12-22 18:17:50 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -4620,6 +4620,8 @@ _Generated on 2026-12-22 18:14:55 UTC_
             - [`📊_set_case_study_evidence_register_2010_to_2026_V1.5.xlsx`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/📊_Evidence_Base/📊_set_case_study_evidence_register_2010_to_2026_V1.5.xlsx)
             - [`📊_set_case_study_evidence_register_2010_to_2026_V1.6.xlsx`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/📊_Evidence_Base/📊_set_case_study_evidence_register_2010_to_2026_V1.6.xlsx)
             - [`📊_set_case_study_evidence_register_2010_to_2026_V1.7.xlsx`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/📊_Evidence_Base/📊_set_case_study_evidence_register_2010_to_2026_V1.7.xlsx)
+            - [`📊_set_case_study_evidence_register_2010_to_2026_V1.8.xlsx`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/📊_Evidence_Base/📊_set_case_study_evidence_register_2010_to_2026_V1.8.xlsx)
+            - [`📊_set_case_study_evidence_register_2010_to_2026_V1.9.xlsx`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/📊_Evidence_Base/📊_set_case_study_evidence_register_2010_to_2026_V1.9.xlsx)
           - [`README.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/README.md)
           - [`⚖️_federal_enforcement.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/⚖️_federal_enforcement.md)
           - [`🏛️_congressional_scrutiny.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/🏛️_congressional_scrutiny.md)
@@ -4694,8 +4696,6 @@ _Generated on 2026-12-22 18:14:55 UTC_
         - [`README.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/README.md)
         - [`notes.txt`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/notes.txt)
         - [`⚪️_why_is_a_white_lady_writing_this.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚪️_why_is_a_white_lady_writing_this.md)
-        - [`📊_set_case_study_evidence_register_2010_to_2026_V1.8.xlsx`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/📊_set_case_study_evidence_register_2010_to_2026_V1.8.xlsx)
-        - [`📊_set_case_study_evidence_register_2010_to_2026_V1.9.xlsx`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/📊_set_case_study_evidence_register_2010_to_2026_V1.9.xlsx)
         - [`🧭_what_good_reporting_would_ask.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/🧭_what_good_reporting_would_ask.md)
         - [`🫂_reassurance_requires_evidence.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/🫂_reassurance_requires_evidence.md)
       - [`README.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/README.md)
