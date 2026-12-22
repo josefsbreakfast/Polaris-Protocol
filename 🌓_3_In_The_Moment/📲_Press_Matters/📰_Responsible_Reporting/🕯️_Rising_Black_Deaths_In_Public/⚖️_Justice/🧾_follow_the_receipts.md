@@ -2723,3 +2723,2595 @@ Prepare:
 - Do not impose artificial publication brevity.
 
 This is complex in its literature and associated knowledge gaps; please use expertise wherever possible and treat specialist labour with the respect it deserves.
+
+
+- - -  
+
+## 2.1 Primary research — Detailed integration plan
+
+The four primary research sections establish the evidential,
+political, legal and operational foundations of this node.
+
+They comprise 45 of the original 131 research tasks:
+
+- Section 01 — 8 tasks.
+- Section 02 — 13 tasks.
+- Section 03 — 14 tasks.
+- Section 04 — 10 tasks.
+
+All original research requirements remain applicable.
+
+The following publication allocations expand upon those
+requirements without creating additional original research
+tasks or replacing the original research numbering.
+
+The purpose of integrating these four sections is to establish
+a continuous documentary relationship between:
+
+- Individual deaths.
+- Investigative activity.
+- Institutional awareness.
+- Institutional responsibility.
+- Congressional scrutiny.
+- Existing legal authority.
+- Operational performance.
+- Independent accountability.
+- Subsequent corrective action.
+
+---
+
+# 📊 Section 01 — Update the original evidence base
+
+Original research allocation: 8 tasks.
+
+## A. Purpose within this node
+
+Establish the underlying factual record before examining
+institutional responses.
+
+The evidence base should allow the reader to distinguish:
+
+- What happened.
+- What was initially reported.
+- What was subsequently established.
+- What changed.
+- What remains disputed.
+- What remains unknown.
+- What institutions were aware of at each stage.
+
+The register should function as a longitudinal documentary
+index rather than a static list of deaths.
+
+## B. Preserve the original August research position
+
+Recover the evidence available as of 24 August 2026.
+
+Establish:
+
+- Which deaths had been identified.
+- Which cases met the original inclusion criteria.
+- Which cases remained provisional.
+- Which official determinations were available.
+- Which investigations were reportedly continuing.
+- Which independent examinations had been requested.
+- Which independent examinations had been completed.
+- Which institutional responses had been documented.
+- Which questions remained outstanding.
+- Which hypotheses were being examined.
+
+Preserve this original research position as a historical
+snapshot.
+
+Do not silently substitute subsequently acquired information
+for what was knowable in August.
+
+This distinction is essential when examining the adequacy
+of institutional responses at particular points in time.
+
+An institution cannot necessarily be assessed against
+information that was not available to it at the relevant date.
+
+Conversely, subsequent public disclosure does not establish
+that an institution was previously unaware of the information.
+
+Institutional knowledge must be examined independently.
+
+## C. Additional qualifying deaths since 24 August 2026
+
+Recover the original research concerning newly identified
+deaths following the August checkpoint.
+
+For each newly identified case:
+
+- Establish the original source.
+- Establish the discovery date.
+- Establish the reporting date.
+- Establish the research identification date.
+- Establish the relevant jurisdiction.
+- Examine the original inclusion criteria.
+- Record the applicable evidence tier.
+- Identify the original institutional position.
+- Recover subsequent developments.
+- Establish the latest documented disposition.
+- Identify outstanding verification requirements.
+
+Distinguish:
+
+- A newly occurring death.
+- A newly reported death.
+- A previously occurring death newly identified by researchers.
+- A previously excluded case subsequently reconsidered.
+- A duplicate record.
+- A case whose eligibility changed following new evidence.
+
+These categories must not be conflated in chronological
+or statistical analysis.
+
+### Proposed expandable working
+
+<details>
+<summary>📊 Changes to the evidence base since August</summary>
+
+| Case ID | Event date | Reporting date | Research identification date | Reason for inclusion or reconsideration | Verification |
+|---|---|---|---|---|---|
+
+</details>
+
+## D. Retrospective identification of earlier deaths
+
+Recover research concerning earlier deaths identified through
+subsequent reporting, historical reconstruction or external
+register reconciliation.
+
+Examine:
+
+- Original historical reporting.
+- Retrospective journalism.
+- Archived institutional records.
+- Historical civil rights documentation.
+- Community-led documentation.
+- External case registers.
+- Duplicate and overlapping records.
+- Differences in inclusion methodology.
+- Historical gaps in public documentation.
+
+Establish whether subsequent research changes:
+
+- The earliest documented case.
+- The chronological distribution of documented cases.
+- The geographical distribution.
+- The apparent concentration of reporting.
+- The completeness of particular historical periods.
+- The interpretation of earlier research findings.
+
+Do not assume that improved historical identification
+establishes an increase in the underlying incidence.
+
+### Proposed case studies
+
+- Malcolm Harsch.
+- Additional cases from the Historical Baseline worksheet.
+- Cases recovered through the 2010–2019 reconstruction.
+- Cases identified through the 2020 recheck.
+- Cases reconciled against external civic registers.
+
+Final allocation remains subject to source recovery.
+
+## E. Subsequent investigative findings
+
+For every contemporary case, establish whether the
+documentary position changed following initial reporting.
+
+Recover:
+
+- Subsequent police statements.
+- Subsequent medical examiner statements.
+- Formal death certification.
+- Investigative updates.
+- Independent forensic findings.
+- Prosecutorial decisions.
+- Judicial developments.
+- Administrative reviews.
+- Federal referrals.
+- Federal responses.
+- Reconsideration or reopening.
+- Corrections to earlier reporting.
+
+Distinguish:
+
+- New evidence.
+- New interpretation of existing evidence.
+- Formalisation of a preliminary conclusion.
+- Correction of an earlier statement.
+- Change in institutional responsibility.
+- Change in investigative status.
+- Change in public understanding.
+- Change in formal classification.
+
+### Proposed case studies
+
+- Justice Kai James — evolving institutional position.
+- Torrance “Tory” Medley — preliminary versus final findings.
+- Kyle Bassinga — establishing actual investigative closure.
+- Tasia Fortune — separate medicolegal and legal dispositions.
+- Jerard “Jay” Jackson — public and privately communicated findings.
+
+### Proposed expandable working
+
+<details>
+<summary>🗓️ What changed after the original report?</summary>
+
+| Date | Original position | Subsequent development | Supporting document | Material significance | Verification |
+|---|---|---|---|---|---|
+
+</details>
+
+## F. Independent autopsies and forensic reviews
+
+Recover the original research concerning independent
+examination across the contemporary and historical cohorts.
+
+Examine the complete review lifecycle:
+
+- Independent review discussed.
+- Independent review requested.
+- Specialist identified.
+- Examination commissioned.
+- Access to relevant evidence established.
+- Examination undertaken.
+- Report completed.
+- Findings communicated.
+- Report disclosed.
+- Report independently recovered.
+- Findings compared with the original examination.
+- Institutional response.
+- Subsequent reconsideration.
+
+### Examine the practical conditions of independent review
+
+- Financial accessibility.
+- Availability of specialist expertise.
+- Access to original records.
+- Access to retained specimens.
+- Preservation of relevant evidence.
+- Time elapsed since the original examination.
+- Scope of the independent examination.
+- Differences between physical examination and records review.
+- Limitations affecting comparability.
+
+### Examine the evidential significance
+
+Distinguish:
+
+- Agreement between examinations.
+- Partial agreement.
+- Differences in terminology.
+- Differences in scope.
+- Differences in interpretation.
+- Material disagreement.
+- Findings that cannot be compared reliably.
+- Findings requiring additional specialist examination.
+
+An independent examination should not be represented as
+inherently more or less reliable solely because it was
+commissioned independently.
+
+Examine qualifications, methods, access to evidence,
+scope and reasoning.
+
+### Proposed case studies
+
+- Demartravion “Trey” Reed.
+- Torrance “Tory” Medley.
+- Juliana Umba Nzita.
+- Additional historical cases identified through the
+  Independent Reviews worksheet.
+
+### Proposed expandable working
+
+<details>
+<summary>🔬 Independent examination lifecycle</summary>
+
+| Review stage | Date | Responsible party | Documentary evidence | Status |
+|---|---|---|---|---|
+
+</details>
+
+<details>
+<summary>🧮 Comparing specialist findings</summary>
+
+| Question | Original examination | Independent examination | Comparable evidence | Material difference | Limitation |
+|---|---|---|---|---|---|
+
+</details>
+
+## G. Preliminary and final determination discrepancies
+
+Recover the original research concerning differences between:
+
+- Initial police interpretation.
+- Preliminary medicolegal opinion.
+- Formal cause-of-death determination.
+- Formal manner-of-death determination.
+- Subsequent certification.
+- Amended certification.
+- Independent forensic opinion.
+- Investigative closure.
+- Prosecutorial disposition.
+
+Establish whether an apparent discrepancy represents:
+
+- A substantive contradiction.
+- A difference in institutional scope.
+- A preliminary opinion subsequently formalised.
+- A difference in terminology.
+- A reporting error.
+- A chronological error.
+- An unresolved evidential question.
+
+### Proposed case studies
+
+- Earl D. Smith — conflicting dates.
+- Torrance “Tory” Medley — final certification availability.
+- Justice Kai James — evolving classification.
+- Jerard “Jay” Jackson — communication and certification.
+- Raleigh anonymised case — police and medicolegal positions.
+- Tasia Fortune — classification and criminal attribution.
+
+### Cross-case discrepancy register
+
+| Case ID | Original statement | Subsequent statement | Source difference | Materiality | Resolution status |
+|---|---|---|---|---|---|
+
+Retain unresolved discrepancies explicitly.
+
+Do not resolve a discrepancy merely by selecting the most
+recent source.
+
+## H. Updated CDC Black suicide mortality statistics
+
+Recover the original quantitative research and reconcile
+the V1.13 quantitative verification holds.
+
+### Establish the longitudinal evidence
+
+- National Black suicide mortality from 2010 onwards.
+- Annual counts.
+- Population-adjusted rates.
+- Age-adjusted rates where appropriate.
+- Age-specific rates.
+- Sex-specific rates.
+- Child and adolescent mortality.
+- Young adult mortality.
+- Adult mortality.
+- Older adult mortality.
+- Geographical variation.
+- Relevant comparison populations.
+- Relevant homicide mortality comparisons.
+
+### Establish the data lifecycle
+
+- Death certification.
+- State reporting.
+- National statistical integration.
+- Provisional publication.
+- Final publication.
+- Subsequent revision.
+- Research extraction.
+- Statistical interpretation.
+
+### Follow the statistical receipts
+
+For every consequential quantitative claim:
+
+- Identify the original dataset.
+- Identify the relevant table or query.
+- Preserve the extraction parameters.
+- Establish the observation period.
+- Establish the population.
+- Establish the numerator.
+- Establish the denominator.
+- Establish the rate calculation.
+- Establish age adjustment where applicable.
+- Establish suppression and reliability limitations.
+- Record the extraction date.
+- Record the revision status.
+
+### Examine the institutional knowledge chronology
+
+Determine when changing mortality patterns were:
+
+- First statistically identifiable.
+- Documented in specialist literature.
+- Publicly reported.
+- Recognised by federal agencies.
+- Raised in Congress.
+- Incorporated into research priorities.
+- Addressed through prevention initiatives.
+
+This material establishes the evidence base for following
+the public health response in Section 02 and examining
+institutional performance in Section 04.
+
+### Proposed expandable working
+
+<details>
+<summary>📊 Original mortality data and calculations</summary>
+
+Include reproducible extraction instructions, original
+tables, denominators, calculations and limitations.
+
+</details>
+
+<details>
+<summary>🗓️ When did the changing mortality trends become identifiable?</summary>
+
+| Observation period | Publication date | Finding | Institution or researchers | Subsequent recognition | Source |
+|---|---|---|---|---|---|
+
+</details>
+
+## I. Demographic, circumstantial and geographical research
+
+Recover the original research concerning demographic,
+circumstantial and geographical characteristics.
+
+Examine:
+
+- Age.
+- Sex.
+- Race and ethnicity classification.
+- Geographical distribution.
+- Urban and rural variation.
+- Public and private settings.
+- Relevant population-level mortality categories.
+- Investigative jurisdiction.
+- Medicolegal jurisdiction.
+- Reporting coverage.
+- Source accessibility.
+- Classification uncertainty.
+
+Where research concerning suicide methods is necessary
+for legitimate epidemiological interpretation, present
+appropriately aggregated findings.
+
+Do not reproduce unnecessary operational or graphic
+details of individual deaths.
+
+### Examine alternative explanations for observed patterns
+
+- Population distribution.
+- Differences in reporting coverage.
+- Differences in public visibility.
+- Differences in historical documentation.
+- Changes in data availability.
+- Classification practices.
+- Selection criteria.
+- Ascertainment bias.
+- Genuine changes in mortality.
+- Other relevant epidemiological factors.
+
+Do not use the selected case register as a substitute
+for a population-level mortality dataset.
+
+## J. Reassess the original research hypotheses
+
+Recover the hypotheses and research questions established
+during the August research phase.
+
+For each:
+
+- Preserve the original formulation.
+- Identify the evidence originally available.
+- Identify subsequently acquired evidence.
+- Identify evidence supporting the proposition.
+- Identify evidence inconsistent with the proposition.
+- Identify alternative explanations.
+- Establish whether the proposition remains testable.
+- Identify the specialist expertise required.
+- Record the revised research position.
+
+Possible assessment categories:
+
+- Supported within a defined evidential scope.
+- Partially supported.
+- Inconclusive.
+- Weakened by subsequent evidence.
+- Contradicted by subsequent evidence.
+- Not currently testable.
+- Requires specialist examination.
+
+### Proposed expandable working
+
+<details>
+<summary>🧮 How has the research position changed since August?</summary>
+
+| Original question | Original evidence | Subsequent evidence | Alternative explanations | Revised assessment | Outstanding requirements |
+|---|---|---|---|---|---|
+
+</details>
+
+Do not convert the existence of a research hypothesis
+into evidence supporting that hypothesis.
+
+## K. Section 01 publication outputs
+
+The node should contain:
+
+- An August evidence snapshot.
+- An updated evidence chronology.
+- All thirteen contemporary case entries, subject to
+  their respective verification and inclusion statuses.
+- Relevant historical case studies.
+- An independent examination lifecycle.
+- A certification and closure comparison.
+- A discrepancy register.
+- A reproducible quantitative evidence trail.
+- An assessment of how the research position changed.
+- An explicit inventory of unresolved documentary gaps.
+
+Primary workbook dependencies:
+
+- Cases.
+- Sources.
+- Methodology.
+- Change Log.
+- Primary Record Status.
+- Investigation Timeline.
+- Independent Reviews.
+- Historical Baseline.
+- Historical reconstruction worksheets.
+- External register reconciliation worksheets.
+- V1.7 examination and review worksheets.
+- V1.8 disposition and comparability worksheets.
+- V1.9 quantitative worksheets.
+- V1.13 Verification Overlay.
+- V1.13 Residual Queue.
+
+---
+
+# 🏛️ Section 02 — Congressional developments since August
+
+Original research allocation: 13 tasks.
+
+## A. Purpose within this node
+
+Establish how concerns documented within the evidence base
+entered the congressional and federal institutional record.
+
+Follow the relationship between:
+
+- Public reporting.
+- Community concerns.
+- Civil rights advocacy.
+- Congressional awareness.
+- Formal congressional intervention.
+- Federal departmental responsibility.
+- Institutional responses.
+- Subsequent oversight.
+- Operational consequences.
+
+The existence of congressional correspondence is evidence
+of congressional activity.
+
+It is not independently evidence that the requested
+investigation or corrective action occurred.
+
+## B. Establish the pre-intervention chronology
+
+Recover the relevant chronology preceding the September
+congressional correspondence.
+
+Include:
+
+- Contemporary deaths and reporting.
+- The August research checkpoint.
+- Relevant civil rights organisation activity.
+- Requests for investigation.
+- Public institutional statements.
+- Relevant earlier congressional activity.
+- Existing federal awareness of the underlying issues.
+- Existing public health research.
+- Existing civil rights enforcement responsibilities.
+
+Recover the August 2026 LDF correspondence identified
+within the evidence register.
+
+Establish:
+
+- Original date.
+- Original document.
+- Signatories.
+- Recipients.
+- Concerns raised.
+- Requested actions.
+- Supporting evidence.
+- Subsequent acknowledgement.
+- Subsequent response.
+
+Do not assume that chronological proximity establishes
+a causal relationship between separate interventions.
+
+## C. Recover the original September congressional letter
+
+Retrieve and preserve the complete original document.
+
+Establish:
+
+- Exact date.
+- Issuing congressional offices.
+- Original publication location.
+- Full signatory list.
+- Recipient institutions.
+- Named recipient officials.
+- Relevant committees.
+- Stated concerns.
+- Cases referenced.
+- Statistical evidence referenced.
+- Legal authorities referenced.
+- Questions asked.
+- Actions requested.
+- Response deadlines.
+- Supporting attachments.
+
+Distinguish the original letter from:
+
+- Press releases announcing it.
+- Media summaries.
+- Social media posts.
+- Subsequent commentary.
+- Later correspondence.
+
+### Proposed expandable working
+
+<details>
+<summary>📜 The original September congressional correspondence</summary>
+
+Provide the original document reference, signatories,
+recipients, questions, requests and relevant extracts.
+
+</details>
+
+## D. Signatories and committee responsibilities
+
+Examine the institutional significance of the signatories.
+
+For each relevant congressional participant:
+
+- Chamber.
+- Congressional office.
+- Committee membership at the relevant date.
+- Subcommittee membership.
+- Leadership responsibilities.
+- Relevant legislative responsibilities.
+- Relevant oversight responsibilities.
+- Previous documented work concerning civil rights,
+  public health or equitable protection.
+
+Distinguish:
+
+- Individual congressional correspondence.
+- Joint congressional correspondence.
+- Committee correspondence.
+- Formal committee investigation.
+- Subcommittee activity.
+- Congressional Black Caucus activity.
+- Party political activity.
+- Legislative action.
+
+Do not attribute formal committee authority to an
+individual intervention without establishing that authority.
+
+### Proposed expandable working
+
+<details>
+<summary>🏛️ Who was asking the questions?</summary>
+
+| Congressional participant | Role at relevant date | Committee responsibilities | Documented contribution |
+|---|---|---|---|
+
+</details>
+
+## E. Decompose the requests made of DOJ and FBI
+
+Separate each question and requested action.
+
+For every request:
+
+- Preserve its original wording or an accurate summary.
+- Identify the intended recipient.
+- Identify the relevant institutional responsibility.
+- Identify the relevant legal authority.
+- Identify the information sought.
+- Identify the action requested.
+- Identify any stated deadline.
+- Identify the evidence required to demonstrate compliance.
+
+Distinguish requests for:
+
+- Information.
+- Explanation.
+- Data.
+- Case review.
+- Investigation.
+- Inter-agency coordination.
+- Policy clarification.
+- Enforcement action.
+- Public reporting.
+- Corrective action.
+
+### Congressional request matrix
+
+| Request ID | Original question or request | Recipient | Applicable responsibility | Expected documentary receipt | Deadline |
+|---|---|---|---|---|---|
+
+Use publication-specific request identifiers where necessary.
+
+Do not represent these as original research task identifiers.
+
+## F. Follow the response deadlines
+
+Establish:
+
+- Original correspondence date.
+- Stated response deadline.
+- Applicable working-day or calendar-day convention.
+- Acknowledgement date.
+- Substantive response date.
+- Extensions.
+- Partial responses.
+- Subsequent correspondence.
+- Outstanding requests.
+
+Distinguish:
+
+- A deadline requested by Congress.
+- A legally enforceable deadline.
+- An agreed administrative deadline.
+- An internal institutional target.
+
+Do not automatically describe a missed requested deadline
+as an unlawful act.
+
+### Proposed expandable working
+
+<details>
+<summary>🗓️ Following the congressional deadlines</summary>
+
+| Request | Date issued | Deadline | Acknowledgement | Substantive response | Elapsed time | Status |
+|---|---|---|---|---|---|---|
+
+</details>
+
+## G. Recover departmental responses
+
+Retrieve the original DOJ, FBI and other relevant
+institutional responses.
+
+For each response:
+
+- Establish the issuing institution.
+- Establish the responsible office.
+- Establish the date.
+- Establish the recipient.
+- Recover attachments.
+- Recover supporting data.
+- Identify statutory or procedural explanations.
+- Identify actions reported.
+- Identify commitments made.
+- Identify disclosure limitations.
+- Identify requests not substantively addressed.
+
+Where a response is not publicly available, distinguish:
+
+- No response located.
+- Response reportedly issued.
+- Response known to exist but not obtained.
+- Response lawfully restricted.
+- Response expressly refused.
+- Confirmed absence of a response.
+
+These are different evidential positions.
+
+## H. Question-by-question response assessment
+
+Construct a comprehensive correspondence crosswalk.
+
+| Original request | Departmental response | Supporting documentation | Action reported | Independent verification | Outstanding elements |
+|---|---|---|---|---|---|
+
+Possible assessment categories:
+
+- Substantively answered.
+- Partially answered.
+- Procedurally answered.
+- Referred to another institution.
+- Deferred.
+- Restricted on stated legal grounds.
+- Not addressed in the recovered response.
+- Response unavailable.
+- Verification outstanding.
+
+Examine whether the response:
+
+- Answers the question actually asked.
+- Addresses a narrower question.
+- Provides supporting evidence.
+- Relies upon general institutional assurances.
+- Identifies existing procedures.
+- Reports actual case-specific activity.
+- Establishes responsibility.
+- Identifies subsequent action.
+- Provides a means of evaluating implementation.
+
+A description of what an institution normally does
+does not establish what it did in a particular case.
+
+## I. Follow investigations and reviews
+
+For every investigation, assessment or review mentioned
+in congressional or departmental correspondence:
+
+- Establish the original request.
+- Establish the relevant authority.
+- Establish jurisdiction.
+- Establish referral transmission.
+- Establish receipt.
+- Establish acceptance.
+- Establish assignment.
+- Establish initiation.
+- Establish scope.
+- Establish substantive activity.
+- Establish latest status.
+- Establish disposition where available.
+
+Distinguish:
+
+- Congressional request for investigation.
+- Departmental consideration.
+- Preliminary assessment.
+- Formal investigation.
+- Independent review.
+- Existing investigation referenced in a response.
+- New investigation initiated following correspondence.
+- Investigation whose existence cannot be publicly confirmed.
+
+Do not assume that an investigation was initiated merely
+because it was requested.
+
+### Proposed expandable working
+
+<details>
+<summary>📡 From congressional request to operational activity</summary>
+
+| Requested action | Receiving institution | Receipt | Acceptance | Initiation | Latest documented position |
+|---|---|---|---|---|---|
+
+</details>
+
+## J. Subsequent congressional correspondence
+
+Recover all relevant subsequent correspondence through
+the publication research cut-off.
+
+Examine:
+
+- Follow-up letters.
+- Requests for clarification.
+- Requests for missing information.
+- Renewed requests for investigation.
+- Additional signatories.
+- Additional recipients.
+- Changes in the questions asked.
+- Changes in the requested actions.
+- References to earlier departmental responses.
+- References to new evidence.
+- Continuing deadlines.
+- Outstanding matters.
+
+Establish whether the original intervention developed into:
+
+- A continuing correspondence sequence.
+- A formal oversight process.
+- A legislative proposal.
+- An independent oversight referral.
+- A documented operational response.
+- An unresolved request.
+
+## K. Congressional hearings and formal oversight
+
+Recover relevant hearings, committee proceedings and
+formal oversight documentation.
+
+Include:
+
+- Hearing notices.
+- Hearing dates.
+- Committee jurisdiction.
+- Witness lists.
+- Prepared testimony.
+- Oral questioning.
+- Questions for the record.
+- Written responses.
+- Exhibits.
+- Subsequent correspondence.
+- Commitments made during testimony.
+- Follow-up oversight activity.
+
+Distinguish:
+
+- A hearing being proposed.
+- A hearing being announced.
+- A hearing taking place.
+- Evidence being submitted.
+- A commitment being made.
+- A commitment being implemented.
+
+Where a witness undertakes to provide additional
+information, follow that undertaking to its documented
+disposition.
+
+## L. Legislation and appropriations
+
+Recover relevant legislative and financial developments
+since the August checkpoint.
+
+Examine:
+
+- Introduced bills.
+- Bill sponsors.
+- Co-sponsors.
+- Committee referrals.
+- Hearings.
+- Markups.
+- Amendments.
+- Chamber passage.
+- Enactment.
+- Appropriations.
+- Explanatory statements.
+- Reporting requirements.
+- Implementation deadlines.
+- Departmental responses.
+
+Distinguish:
+
+- Political proposal.
+- Introduced legislation.
+- Legislative passage.
+- Enacted law.
+- Appropriated funding.
+- Allocated funding.
+- Operational implementation.
+
+Do not present introduced legislation as an existing
+legal obligation.
+
+Do not present a budget proposal as available funding.
+
+### Proposed expandable working
+
+<details>
+<summary>💰 From legislative proposal to funded activity</summary>
+
+| Measure | Legislative stage | Funding stage | Responsible institution | Implementation evidence | Status |
+|---|---|---|---|---|---|
+
+</details>
+
+## M. Congressional Black Caucus and civil rights organisations
+
+Recover relevant work undertaken by:
+
+- Congressional Black Caucus.
+- Individual congressional offices.
+- Civil rights organisations.
+- Community organisations.
+- Legal advocacy organisations.
+- Relevant specialist organisations.
+
+Examine:
+
+- Original statements.
+- Original correspondence.
+- Documented concerns.
+- Evidence submitted.
+- Requests for action.
+- Legislative priorities.
+- Institutional responses.
+- Subsequent developments.
+
+Preserve proper attribution.
+
+Do not subsume independently undertaken civil rights
+research or advocacy into Polaris authorship.
+
+## N. Transition to the 120th Congress
+
+Recover the original research concerning the forthcoming
+congressional transition.
+
+Establish, as of the relevant research date:
+
+- Confirmed election outcomes.
+- Expected chamber composition.
+- Confirmed leadership arrangements.
+- Announced committee leadership.
+- Committee assignments where established.
+- Relevant oversight jurisdiction.
+- Continuing legislative priorities.
+- Outstanding correspondence.
+- Outstanding oversight commitments.
+
+Distinguish confirmed arrangements from projections.
+
+Examine which institutional questions may remain relevant
+across the congressional transition.
+
+The expiry of a Congress does not necessarily resolve
+the underlying public-interest questions.
+
+## O. Democratic commitments and political follow-through
+
+Recover relevant documented commitments concerning:
+
+- Civil rights enforcement.
+- Racial equality.
+- Equitable protection.
+- Hate crime enforcement.
+- Suicide prevention.
+- Public health disparities.
+- Federal investigative capacity.
+- Independent oversight.
+- Accountability for institutional deficiencies.
+
+For each commitment:
+
+- Identify its source.
+- Identify the issuing individual or institution.
+- Establish the date.
+- Establish the stated objective.
+- Establish the proposed mechanism.
+- Identify subsequent legislative or oversight activity.
+- Identify implementation evidence.
+- Identify outstanding elements.
+
+Distinguish:
+
+- Campaign commitment.
+- Party policy.
+- Congressional commitment.
+- Committee action.
+- Enacted legislation.
+- Departmental implementation.
+
+Apply the same evidential standards to relevant
+commitments across political parties.
+
+The purpose is documentary accountability, not partisan
+credit allocation.
+
+## P. Was the contemporary institutional response unusual?
+
+This question requires comparative research.
+
+Establish an appropriate comparison set of congressional
+interventions concerning:
+
+- Civil rights enforcement.
+- Disputed deaths.
+- Alleged discriminatory under-enforcement.
+- Federal investigative responsibility.
+- Public health disparities.
+- Institutional safeguarding failures.
+
+Compare:
+
+- Number and nature of requests.
+- Recipient institutions.
+- Response deadlines.
+- Response timing.
+- Scope of departmental responses.
+- Availability of supporting evidence.
+- Subsequent investigations.
+- Follow-up correspondence.
+- Independent oversight.
+- Continuing institutional activity.
+
+Account for:
+
+- Differences in statutory authority.
+- Differences in case complexity.
+- Differences in congressional control.
+- Differences in procedural status.
+- Lawful disclosure limitations.
+- Differences in institutional capacity.
+
+Do not describe the contemporary response as abnormal
+without an appropriate documentary basis.
+
+If meaningful comparison is not possible, explain why.
+
+## Q. Section 02 publication outputs
+
+The node should contain:
+
+- A complete congressional chronology.
+- The original September correspondence.
+- Relevant preceding civil rights correspondence.
+- A signatory and jurisdictional crosswalk.
+- A question-by-question request register.
+- A response and deadline register.
+- A referral and investigation lifecycle.
+- A subsequent correspondence chronology.
+- Relevant hearing documentation.
+- Relevant legislative and appropriations developments.
+- A commitment-to-implementation crosswalk.
+- Comparative oversight analysis.
+- Outstanding matters relevant to the 120th Congress.
+
+The purpose is to follow congressional activity beyond
+the publication of the original letter.
+
+---
+
+# ⚖️ Section 03 — Existing law and enforcement obligations
+
+Original research allocation: 14 tasks.
+
+## A. Purpose within this node
+
+Establish what public institutions were already empowered,
+required or prohibited from doing.
+
+The legal analysis should distinguish:
+
+- Existing legal authority.
+- Mandatory statutory obligations.
+- Constitutional obligations.
+- Discretionary investigative powers.
+- Professional standards.
+- Administrative requirements.
+- Funding conditions.
+- Judicially enforceable rights.
+- Policy commitments.
+- Recommended practice.
+
+A legal power is not necessarily a legal duty.
+
+A legal duty is not necessarily accompanied by a private
+right of action.
+
+A departure from professional guidance is not necessarily
+a criminal offence.
+
+The node must preserve these distinctions throughout.
+
+## B. Fourteenth Amendment and equal protection
+
+Recover the original constitutional research.
+
+Examine:
+
+- Equal Protection Clause.
+- State action.
+- Discriminatory treatment.
+- Discriminatory enforcement.
+- Discriminatory under-enforcement.
+- Intent requirements.
+- Evidential relevance of statistical disparities.
+- Similarly situated comparators.
+- Institutional decision-making.
+- Available remedies.
+- Applicable constitutional limitations.
+
+Recover relevant original judicial authorities, including
+the research concerning:
+
+- Washington v. Davis.
+- Village of Arlington Heights v. Metropolitan Housing
+  Development Corp.
+- Relevant discriminatory enforcement decisions.
+- Relevant discriminatory under-protection decisions.
+
+Establish what each authority actually determined.
+
+Do not treat a documented statistical disparity as
+automatically establishing unconstitutional intent.
+
+Equally, do not treat the absence of an established
+constitutional violation as evidence of equitable
+institutional performance.
+
+## C. Constitutional limits on affirmative protection duties
+
+Recover the original research concerning:
+
+- DeShaney v. Winnebago County.
+- Town of Castle Rock v. Gonzales.
+- Custodial relationships.
+- State-created danger doctrines where recognised.
+- Jurisdictional variation.
+- Procedural due process.
+- Substantive due process.
+- Equal protection.
+- Applicable statutory protections.
+
+Examine the distinction between:
+
+- General constitutional duties to protect.
+- Specific statutory duties.
+- Duties arising from custody.
+- Duties arising from particular relationships.
+- Discriminatory denial of protective services.
+- Professional obligations.
+- Administrative obligations.
+
+The absence of a general constitutional duty to protect
+does not establish that no other legal responsibility exists.
+
+## D. 34 USC §12601 — Pattern-or-practice enforcement
+
+Recover:
+
+- Operative statutory text.
+- Legislative history.
+- Scope of covered conduct.
+- Relevant institutional actors.
+- Applicable evidential requirements.
+- Federal enforcement authority.
+- Investigative procedures.
+- Available civil remedies.
+- Relevant judicial authorities.
+- Historical enforcement practice.
+
+Examine:
+
+- Patterns of unconstitutional policing.
+- Discriminatory enforcement.
+- Discriminatory under-enforcement where supported by
+  applicable law and evidence.
+- Investigative deficiencies.
+- Institutional supervision.
+- Training.
+- Complaint handling.
+- Accountability systems.
+- Remedial agreements.
+- Consent decrees.
+- Independent monitoring.
+
+### Documentary application
+
+For each relevant institutional concern:
+
+- Identify the alleged conduct.
+- Identify the responsible public authority.
+- Establish the relevant legal threshold.
+- Identify the available evidence.
+- Identify whether federal authority is potentially engaged.
+- Identify any documented federal assessment.
+- Identify any resulting investigation or disposition.
+
+Do not assume that an individual investigative deficiency
+independently establishes a statutory pattern or practice.
+
+## E. Title VI of the Civil Rights Act
+
+Recover:
+
+- Operative statutory text.
+- Applicable agency regulations.
+- Relevant amendments.
+- Current regulatory status.
+- Applicable judicial authorities.
+- Federal financial assistance requirements.
+- Complaint procedures.
+- Compliance examination.
+- Administrative enforcement.
+- Available remedies.
+- Retaliation protections.
+
+Distinguish:
+
+- Statutory intentional discrimination requirements.
+- Agency-specific regulatory requirements.
+- Historical regulatory provisions.
+- Current operative regulatory provisions.
+- Administrative enforcement.
+- Private litigation.
+- Evidential use of statistical disparities.
+
+Recover and verify relevant regulatory changes identified
+during the original research programme.
+
+Do not apply a superseded regulation to a contemporary
+decision without establishing its temporal relevance.
+
+### Candidate judicial authority
+
+- Alexander v. Sandoval.
+
+Examine the distinction between statutory rights,
+regulatory requirements and available enforcement routes.
+
+## F. Federal funding conditions
+
+Recover the original research concerning the obligations
+attached to relevant federal financial assistance.
+
+Examine:
+
+- Statutory programme authority.
+- Award conditions.
+- Civil rights assurances.
+- Reporting requirements.
+- Financial controls.
+- Performance requirements.
+- Record retention.
+- Monitoring.
+- Audit.
+- Corrective action.
+- Remedies for noncompliance.
+- Appeals.
+
+Relevant programmes may include:
+
+- Byrne Justice Assistance Grants.
+- COPS programmes.
+- Paul Coverdell forensic science grants.
+- Hate crime investigation grants.
+- Victim assistance programmes.
+- Relevant public health and research funding.
+
+Establish which conditions applied to which recipients
+during the relevant period.
+
+Do not assume that every institution received federal
+funding under the same programme or conditions.
+
+### Proposed expandable working
+
+<details>
+<summary>💰 What obligations accompanied the funding?</summary>
+
+| Programme | Recipient | Applicable condition | Required evidence | Monitoring authority | Documented compliance |
+|---|---|---|---|---|---|
+
+</details>
+
+## G. 18 USC §241 — Conspiracy against rights
+
+Recover:
+
+- Operative statutory text.
+- Applicable elements.
+- Required intent.
+- Protected rights.
+- Conspiracy requirements.
+- Relevant federal jurisdiction.
+- Relevant judicial authorities.
+- Evidential thresholds.
+- Available criminal enforcement.
+
+Distinguish:
+
+- Documented individual conduct.
+- Institutional association.
+- Parallel conduct.
+- Administrative coordination.
+- Established unlawful agreement.
+
+Do not infer a criminal conspiracy from institutional
+similarities, chronological proximity or shared
+administrative arrangements.
+
+## H. 18 USC §242 — Deprivation of rights under colour of law
+
+Recover:
+
+- Operative statutory text.
+- Colour-of-law requirements.
+- Protected rights.
+- Applicable willfulness requirements.
+- Relevant judicial authorities.
+- Evidential thresholds.
+- Federal prosecutorial responsibility.
+
+Examine the distinction between:
+
+- Administrative error.
+- Professional misconduct.
+- Negligence.
+- Constitutional violation.
+- Willful criminal deprivation of rights.
+
+The existence of a serious institutional deficiency
+does not independently establish the criminal intent
+required by the statute.
+
+## I. Federal hate crime legislation
+
+Recover the original research concerning:
+
+- 18 USC §245.
+- 18 USC §249.
+- Relevant protected characteristics.
+- Applicable prohibited conduct.
+- Federal jurisdictional requirements.
+- Certification requirements where applicable.
+- Evidential requirements concerning motivation.
+- Federal investigative responsibility.
+- Federal prosecutorial responsibility.
+- Relationship with state criminal law.
+
+Distinguish:
+
+- A death involving a member of a protected population.
+- A death occurring within a historically significant context.
+- Evidence suggesting discriminatory motivation.
+- Established hate crime conduct.
+- Established criminal responsibility.
+
+Historical context can establish the importance of
+investigating potential discriminatory motivation.
+
+It cannot independently establish that motivation in
+an individual case.
+
+## J. Emmett Till Antilynching Act
+
+Recover:
+
+- Original legislation.
+- Operative statutory provisions.
+- Relationship with 18 USC §249.
+- Applicable conspiracy requirements.
+- Applicable resulting-harm provisions.
+- Legislative history.
+- Federal jurisdiction.
+- Relevant enforcement guidance.
+- Documented enforcement practice.
+
+Distinguish:
+
+- Historical understandings of lynching.
+- Sociological and historical terminology.
+- Contemporary statutory definitions.
+- Evidential requirements for federal prosecution.
+
+Do not treat the visual or historical resemblance of a
+death to earlier racial terror as sufficient evidence
+that the contemporary statutory offence occurred.
+
+Cross-reference the fuller historical analysis within:
+
+⛓️‍💥_Liberation/
+
+## K. Case law concerning discriminatory under-enforcement
+
+Recover the original judicial research concerning
+unequal access to protective and investigative services.
+
+Examine:
+
+- Discriminatory police protection.
+- Discriminatory complaint handling.
+- Discriminatory non-initiation.
+- Discriminatory investigation.
+- Discriminatory allocation of resources.
+- Discriminatory closure.
+- Relevant equal protection claims.
+- Applicable evidential standards.
+- Relevant remedies.
+- Jurisdictional differences.
+
+For each judicial authority:
+
+- Establish the original facts.
+- Establish the procedural posture.
+- Establish the legal question.
+- Establish the holding.
+- Establish the applicable jurisdiction.
+- Establish subsequent treatment.
+- Identify limitations on its application.
+
+Distinguish a court allowing a claim to proceed from
+a court establishing liability.
+
+### Proposed expandable working
+
+<details>
+<summary>⚖️ Judicial authorities concerning unequal protection</summary>
+
+| Authority | Jurisdiction | Legal question | Holding | Evidential threshold | Relevance | Limitation |
+|---|---|---|---|---|---|---|
+
+</details>
+
+## L. Omission, negligence and institutional complicity
+
+Recover the original research distinguishing different
+forms of institutional conduct.
+
+Examine separately:
+
+- Absence of legal authority.
+- Absence of jurisdiction.
+- Resource limitation.
+- Administrative error.
+- Procedural noncompliance.
+- Negligence.
+- Gross negligence where legally applicable.
+- Recklessness.
+- Deliberate indifference.
+- Discriminatory omission.
+- Deliberate obstruction.
+- Active participation.
+- Criminal complicity.
+
+These terms may carry different meanings across:
+
+- Constitutional law.
+- Criminal law.
+- Civil liability.
+- Professional regulation.
+- Administrative oversight.
+- Public health.
+- Historical scholarship.
+
+Do not transfer a term from one discipline into another
+without establishing its meaning and applicable threshold.
+
+### Proposed analytical matrix
+
+| Documented conduct | Applicable responsibility | Potential legal or administrative category | Evidence required | Current evidential position |
+|---|---|---|---|---|
+
+This section should provide the terminology required
+for assessing institutional receipts without premature
+attribution of unlawful conduct.
+
+## M. Federal investigative jurisdiction
+
+Recover the original research concerning:
+
+- FBI investigative authority.
+- DOJ Civil Rights Division authority.
+- Federal criminal jurisdiction.
+- Federal civil enforcement jurisdiction.
+- State investigative authority.
+- Local investigative authority.
+- Tribal jurisdiction.
+- Concurrent jurisdiction.
+- Inter-agency assistance.
+- Referral mechanisms.
+- Federal assessment and investigation procedures.
+
+Establish:
+
+- When federal jurisdiction may arise.
+- What information is required.
+- Who may make a referral.
+- Who determines acceptance.
+- Whether investigative authority is discretionary.
+- Whether additional obligations apply.
+- What documentation may be publicly available.
+
+A request for federal involvement does not establish
+that federal jurisdiction has been accepted.
+
+The absence of a publicly confirmed federal investigation
+does not establish that no federal assessment occurred.
+
+## N. Existing victim, witness and family protections
+
+Integrate the relevant legal research concerning:
+
+- Crime Victims’ Rights Act.
+- Victim and Witness Protection legislation.
+- Victims’ Rights and Restitution Act.
+- Federal witness protection.
+- Witness tampering.
+- Retaliation.
+- Applicable accessibility requirements.
+- Relevant state protections.
+- Family communication.
+- Record access.
+- Independent review.
+- Lawful confidentiality.
+
+Establish the applicable legal status of:
+
+- Victims.
+- Bereaved relatives.
+- Complainants.
+- Witnesses.
+- Community advocates.
+- Statutory whistleblowers.
+
+These categories are not interchangeable.
+
+Examine which rights arise:
+
+- Before formal investigation.
+- During investigation.
+- Following charging.
+- During proceedings.
+- Following disposition.
+- During reconsideration.
+
+Cross-reference Section 11.9 for the fuller protection
+and participation reform proposals.
+
+## O. Existing investigative and reporting obligations
+
+Integrate the original legal research with the relevant
+supporting research concerning:
+
+- State death investigation statutes.
+- Medical examiner and coroner responsibilities.
+- Applicable examination requirements.
+- Death certification.
+- Evidence preservation.
+- Professional standards.
+- Federal reporting requirements.
+- Hate crime reporting.
+- Death in custody reporting where applicable.
+- Federal grant reporting.
+- Institutional complaint records.
+
+For each case, establish the requirements applicable:
+
+- In the relevant jurisdiction.
+- To the relevant institution.
+- At the relevant date.
+- In the relevant circumstances.
+
+Do not assume that a single national death investigation
+standard applied uniformly across all jurisdictions.
+
+## P. The legal obligation receipt
+
+Develop a reusable legal accountability crosswalk.
+
+| Authority | Responsible institution | Nature of authority | Trigger | Required or permitted action | Expected documentary receipt | Available evidence |
+|---|---|---|---|---|---|---|
+
+Classify the nature of the authority:
+
+- Mandatory.
+- Discretionary.
+- Conditional.
+- Professional.
+- Contractual.
+- Administrative.
+- Advisory.
+
+Establish:
+
+- What the institution was required to do.
+- What it was permitted to do.
+- What it was prohibited from doing.
+- What it reported doing.
+- What can independently be established.
+- What remains outside the available evidence.
+
+### Case-study application
+
+Apply the legal receipt methodology to:
+
+- Juliana Umba Nzita — applicable medicolegal obligations.
+- Trey Reed — jurisdiction and federal referral.
+- To’Nea Nicole Miller — disclosure and record accessibility.
+- Tasia Fortune — medicolegal and criminal legal processes.
+- Syriah Henderson — formal versus community-led inquiry.
+
+These are proposed analytical allocations, not findings
+that legal obligations were breached.
+
+## Q. Section 03 publication outputs
+
+The node should contain:
+
+- An existing legal authority inventory.
+- A constitutional protection analysis.
+- A federal civil rights enforcement crosswalk.
+- A federal jurisdiction and referral crosswalk.
+- A funding-condition receipt register.
+- A judicial authority inventory.
+- A differentiated institutional conduct framework.
+- Case-specific legal responsibility matrices.
+- An explanation of legal limitations.
+- An inventory of questions requiring specialist legal review.
+
+The purpose is to establish the difference between
+requiring new legislation and requiring adequate
+implementation of existing authority.
+
+---
+
+# 🏛️ Section 04 — Federal civil rights enforcement performance
+
+Original research allocation: 10 tasks.
+
+## A. Purpose within this node
+
+Examine the operational relationship between existing
+legal authority and actual institutional activity.
+
+The existence of a statute does not establish enforcement.
+
+The existence of an enforcement institution does not
+establish accessibility.
+
+The existence of a complaint process does not establish
+that complaints are adequately examined.
+
+The existence of an investigation does not establish
+investigative adequacy.
+
+The existence of a corrective recommendation does not
+establish implementation.
+
+This section should follow the receipts of federal
+civil rights enforcement itself.
+
+## B. Establish the institutional architecture
+
+Map the relevant responsibilities of:
+
+- Department of Justice.
+- Civil Rights Division.
+- Federal Bureau of Investigation.
+- United States Attorneys’ Offices.
+- Office of Justice Programs.
+- Relevant civil rights compliance offices.
+- Departmental Inspector General.
+- Government Accountability Office.
+- Relevant federal grant administrators.
+- Relevant federal public health institutions.
+
+For each institution:
+
+- Statutory authority.
+- Operational responsibilities.
+- Investigative responsibilities.
+- Prosecutorial responsibilities.
+- Administrative responsibilities.
+- Reporting responsibilities.
+- Oversight arrangements.
+- Available remedies.
+- Jurisdictional limitations.
+
+Preserve distinctions between institutions responsible
+for investigation, prosecution, grant compliance,
+independent oversight and statistical research.
+
+## C. Follow the civil rights complaint lifecycle
+
+Recover the original research concerning federal
+civil rights complaint handling.
+
+Examine:
+
+- Complaint accessibility.
+- Submission routes.
+- Registration.
+- Acknowledgement.
+- Initial screening.
+- Jurisdictional assessment.
+- Referral.
+- Acceptance.
+- Assignment.
+- Investigation.
+- Supervisory review.
+- Disposition.
+- Communication.
+- Reconsideration.
+
+### Examine barriers to participation
+
+- Digital accessibility.
+- Disability accessibility.
+- Language accessibility.
+- Geographical accessibility.
+- Documentary requirements.
+- Legal representation.
+- Trauma-related barriers.
+- Repeated disclosure requirements.
+- Confidentiality.
+- Fear of retaliation.
+- Lack of clear institutional responsibility.
+
+Do not interpret a low complaint count as evidence
+of a low underlying need for protection.
+
+### Proposed expandable working
+
+<details>
+<summary>📨 From complaint submission to documented disposition</summary>
+
+| Stage | Responsible office | Required or expected action | Documentary receipt | Available performance evidence |
+|---|---|---|---|---|
+
+</details>
+
+## D. Follow investigative initiation
+
+Examine the relationship between:
+
+- Complaints received.
+- Complaints registered.
+- Complaints within jurisdiction.
+- Complaints referred.
+- Referrals accepted.
+- Assessments initiated.
+- Investigations opened.
+- Investigations completed.
+- Investigations closed.
+
+Where reliable data exist, examine attrition between
+these stages.
+
+Distinguish:
+
+- Lawful jurisdictional exclusion.
+- Evidential insufficiency.
+- Referral to another competent institution.
+- Resource-related delay.
+- Administrative failure.
+- Inappropriate non-initiation.
+- Unresolved status.
+
+Do not infer the reason for attrition solely from
+the numerical difference between two stages.
+
+## E. Follow prosecutorial disposition
+
+Recover research concerning federal civil rights
+prosecution and case disposition.
+
+Examine:
+
+- Investigative referrals.
+- Prosecutorial assessment.
+- Charging decisions.
+- Declination decisions where documented.
+- Criminal proceedings.
+- Convictions.
+- Acquittals.
+- Dismissals.
+- Appeals.
+- Sentencing.
+- Subsequent judicial developments.
+
+Establish the relevant denominators.
+
+Distinguish:
+
+- Number of complaints.
+- Number of alleged incidents.
+- Number of investigations.
+- Number of defendants.
+- Number of charges.
+- Number of prosecutions.
+- Number of cases resolved.
+
+These quantities cannot be compared directly without
+establishing their respective definitions.
+
+A prosecution rate is not independently a measure of
+the quality or accessibility of institutional protection.
+
+## F. Historical and contemporary enforcement performance
+
+Recover the original longitudinal enforcement research.
+
+Examine:
+
+- Historical enforcement priorities.
+- Changes in departmental policy.
+- Civil rights investigative activity.
+- Federal hate crime enforcement.
+- Pattern-or-practice activity.
+- Administrative civil rights compliance.
+- Complaint handling.
+- Prosecutorial activity.
+- Independent oversight findings.
+- Changes in reporting practice.
+- Changes in institutional structure.
+
+Compare across relevant administrations and periods
+using consistent definitions where possible.
+
+Account for:
+
+- Changes in legal authority.
+- Changes in reporting systems.
+- Changes in institutional responsibilities.
+- Changes in staffing.
+- Changes in funding.
+- Changes in underlying demand.
+- Changes in case complexity.
+- Changes in enforcement priorities.
+
+Do not attribute observed changes to a particular
+administration without establishing the relevant
+documentary and causal basis.
+
+## G. Pattern-or-practice investigations
+
+Recover the original research concerning federal
+pattern-or-practice enforcement.
+
+For each selected institutional example:
+
+- Original concern.
+- Complaint or referral history.
+- Investigation initiation.
+- Investigation scope.
+- Applicable authority.
+- Evidence examined.
+- Findings.
+- Institutional response.
+- Remedial commitments.
+- Litigation where applicable.
+- Consent decree or agreement.
+- Independent monitoring.
+- Latest documented position.
+
+### Candidate comparative case study
+
+Louisville policing.
+
+Recover the original DOJ findings and subsequent
+procedural and implementation history.
+
+Distinguish findings concerning discriminatory
+enforcement from findings concerning investigative
+deficiencies or inadequate protective services.
+
+Establish the scope of each finding.
+
+### Additional comparative case studies
+
+Recover examples involving:
+
+- Discriminatory policing.
+- Discriminatory under-protection.
+- Inadequate investigation.
+- Deficient complaint handling.
+- Institutional supervision failures.
+- Successful corrective implementation.
+
+Include constructive examples where independently
+documented improvement occurred.
+
+## H. Consent decrees and remedial agreements
+
+Follow the complete remedial lifecycle.
+
+- Investigation.
+- Findings.
+- Negotiation.
+- Proposed agreement.
+- Judicial approval where applicable.
+- Implementation plan.
+- Monitoring.
+- Compliance assessment.
+- Corrective recommendations.
+- Modification.
+- Termination.
+- Subsequent performance.
+
+Distinguish:
+
+- An announced agreement.
+- A proposed consent decree.
+- An operative consent decree.
+- An independently monitored requirement.
+- Partial compliance.
+- Substantial compliance.
+- Full compliance.
+- Termination of judicial supervision.
+- Sustained operational improvement.
+
+### Proposed expandable working
+
+<details>
+<summary>🛠️ From institutional findings to verified reform</summary>
+
+| Finding | Remedial requirement | Implementation evidence | Monitor assessment | Current status | Remaining concern |
+|---|---|---|---|---|---|
+
+</details>
+
+## I. Federal enforcement resources and capacity
+
+Recover original research concerning:
+
+- Departmental appropriations.
+- Civil Rights Division resources.
+- FBI investigative resources.
+- United States Attorneys’ Offices.
+- Relevant grant compliance resources.
+- Specialist forensic capacity.
+- Data and statistical capacity.
+- Victim assistance resources.
+- Independent oversight resources.
+
+Distinguish:
+
+- Requested appropriations.
+- Enacted appropriations.
+- Departmental allocations.
+- Authorised positions.
+- Funded positions.
+- Filled positions.
+- Vacancies.
+- Operationally available staff.
+- Specialist qualifications.
+- Staff assigned to relevant functions.
+
+Examine the relationship between:
+
+- Available resources.
+- Institutional demand.
+- Investigative workload.
+- Case complexity.
+- Delays.
+- Geographic coverage.
+- Specialist availability.
+- Operational outcomes.
+
+A reduction in resources may be relevant to performance.
+
+It does not independently establish the cause of a
+particular investigative decision.
+
+## J. Follow the federal expenditure
+
+Trace:
+
+- Budget request.
+- Congressional authorisation.
+- Appropriation.
+- Departmental allocation.
+- Grant announcement.
+- Award.
+- Obligation.
+- Expenditure.
+- Procurement.
+- Recruitment.
+- Operational delivery.
+- Performance reporting.
+- Independent evaluation.
+
+### Candidate case study
+
+Paul Coverdell forensic science grants.
+
+Examine:
+
+- Programme authority.
+- Intended capacity improvements.
+- Funding allocation.
+- Recipient obligations.
+- Actual expenditure.
+- Documented capacity.
+- Performance reporting.
+- Independent audit.
+- Corrective action.
+
+Recover and verify DOJ OIG Report 25-088 and any
+subsequent recommendation status.
+
+### Financial receipt matrix
+
+| Funding stage | Fiscal year | Amount | Responsible institution | Documentary evidence | Operational consequence | Verification |
+|---|---|---|---|---|---|---|
+
+Do not add illustrative reform cost scenarios to actual
+historical expenditure.
+
+## K. Independent examination of enforcement performance
+
+Recover the original research concerning:
+
+- Departmental Inspector General examinations.
+- GAO examinations.
+- Congressional oversight.
+- Independent institutional reviews.
+- External monitoring.
+- Judicial scrutiny.
+- Grant compliance audits.
+
+### Candidate case study 1
+
+DOJ OIG Report 23-112.
+
+Examine the Office of Justice Programs civil rights
+complaint-handling process.
+
+Recover:
+
+- Audit objectives.
+- Audit methodology.
+- Relevant complaint population.
+- Findings.
+- Recommendations.
+- Institutional responses.
+- Subsequent implementation.
+- Latest recommendation status.
+
+Do not attribute findings concerning OJP complaint
+handling to the Civil Rights Division without evidence.
+
+### Candidate case study 2
+
+DOJ OIG Report 21-093 and Report 24-096.
+
+Examine institutional referral, investigative and
+safeguarding performance in the Larry Nassar case
+and the subsequent follow-up examination.
+
+Recover:
+
+- Original institutional responsibilities.
+- Documented deficiencies.
+- Referral failures.
+- Safeguarding consequences.
+- Corrective recommendations.
+- Implementation evidence.
+- Subsequent independent examination.
+
+The comparison concerns institutional processes,
+not a connection between the underlying cases.
+
+### Candidate case study 3
+
+GAO-22-106033.
+
+Examine federal death-in-custody reporting.
+
+Recover:
+
+- Statutory obligations.
+- Reporting completeness.
+- Missing information.
+- Independent findings.
+- Corrective recommendations.
+- Subsequent implementation.
+- Continuing oversight.
+
+Use as a comparator concerning the difference between
+a statutory reporting obligation and operationally
+complete reporting.
+
+### Candidate case study 4
+
+Federal prison death-review research.
+
+Recover the original GAO and DOJ OIG documentation
+identified in Section 11.
+
+Examine:
+
+- Review completeness.
+- Review timeliness.
+- Family communication.
+- Examination documentation.
+- Corrective recommendations.
+- Implementation evidence.
+
+### Candidate case study 5
+
+A verified example of sustained institutional improvement.
+
+Identify a case where:
+
+- A deficiency was documented.
+- Corrective action was implemented.
+- Independent scrutiny verified implementation.
+- Subsequent performance demonstrated improvement.
+
+The purpose is to establish what successful
+institutional follow-through looks like.
+
+## L. Follow the corrective recommendations
+
+For each relevant independent oversight report:
+
+- Preserve the original finding.
+- Preserve the original recommendation.
+- Identify the responsible institution.
+- Recover the institutional response.
+- Identify the agreed corrective action.
+- Identify implementation deadlines.
+- Recover implementation evidence.
+- Recover subsequent independent assessment.
+- Establish the latest recommendation status.
+
+Distinguish:
+
+- Recommendation accepted.
+- Recommendation resolved.
+- Recommendation implemented.
+- Recommendation closed.
+- Improvement independently verified.
+- Improvement sustained.
+
+Use the issuing oversight institution's own definitions.
+
+A closed recommendation is not necessarily evidence
+that the underlying institutional risk has permanently
+disappeared.
+
+### Proposed expandable working
+
+<details>
+<summary>🧾 Following each corrective recommendation</summary>
+
+| Recommendation ID | Original deficiency | Required action | Institutional response | Implementation evidence | Independent assessment | Current status |
+|---|---|---|---|---|---|---|
+
+</details>
+
+## M. Federal recognition of Black suicide mortality
+
+Integrate the public health research from Section 01
+with the institutional chronology from Section 02.
+
+Establish:
+
+- When changing mortality patterns were identifiable.
+- When federal agencies acknowledged them.
+- When congressional concern was documented.
+- What research was commissioned.
+- What funding was allocated.
+- What prevention programmes existed.
+- Which populations those programmes addressed.
+- What culturally responsive approaches were developed.
+- What evaluations were undertaken.
+- What needs remained outstanding.
+
+Examine the roles of:
+
+- CDC.
+- NIH.
+- NIMH.
+- SAMHSA.
+- Relevant congressional committees.
+- Relevant state and community partners.
+
+Preserve the distinction between public health
+responsibilities and criminal civil rights enforcement.
+
+The existence of a racial disparity in suicide mortality
+does not independently establish criminal conduct.
+
+It does establish a legitimate subject for epidemiological
+research, public health evaluation and institutional
+accountability.
+
+### Central documentary question
+
+Over more than a decade of changing mortality trends,
+what evidence exists of a sustained, appropriately
+targeted and independently evaluated federal response?
+
+Do not assume the absence of relevant programmes.
+
+Follow the programmes to their documented delivery
+and evaluation.
+
+## N. Institutional performance and equitable protection
+
+Develop an assessment framework that does not rely
+solely upon enforcement totals.
+
+Examine:
+
+- Accessibility.
+- Registration completeness.
+- Response timeliness.
+- Investigative initiation.
+- Appropriate referral.
+- Referral acceptance.
+- Investigative quality.
+- Evidence preservation.
+- Specialist examination.
+- Supervisory review.
+- Disposition quality.
+- Family communication.
+- Independent reconsideration.
+- Corrective action.
+- Sustained improvement.
+
+### Comparative equity
+
+Where reliable evidence permits, examine:
+
+- Comparable populations.
+- Comparable case circumstances.
+- Differences in institutional accessibility.
+- Differences in investigative initiation.
+- Differences in specialist examination.
+- Differences in timeliness.
+- Differences in disposition.
+- Differences in independent review accessibility.
+- Differences in institutional communication.
+
+Preserve:
+
+- Appropriate denominators.
+- Case-mix limitations.
+- Missing information.
+- Selection effects.
+- Statistical uncertainty.
+- Relevant legal thresholds.
+
+Do not establish arbitrary prosecution, closure or
+reclassification quotas.
+
+The objective is equitable protection and defensible
+institutional performance, not predetermined outcomes.
+
+## O. Distinguish authority, capacity and performance
+
+Construct an integrated institutional assessment.
+
+| Institutional function | Existing authority | Applicable responsibility | Available capacity | Documented activity | Independent findings | Outstanding questions |
+|---|---|---|---|---|---|---|
+
+Potential categories of institutional concern:
+
+- Insufficient legal authority.
+- Unclear responsibility.
+- Inadequate resources.
+- Inaccessible processes.
+- Administrative deficiencies.
+- Professional deficiencies.
+- Inadequate supervision.
+- Inadequate monitoring.
+- Discriminatory conduct where established.
+- Deliberate obstruction where established.
+- Criminal conduct where established.
+- Unresolved evidential questions.
+
+Do not collapse these categories into a single
+undifferentiated allegation of institutional failure.
+
+## P. Section 04 publication outputs
+
+The node should contain:
+
+- A federal institutional responsibility map.
+- A complaint lifecycle.
+- An investigative initiation and referral lifecycle.
+- A prosecutorial disposition framework.
+- A longitudinal enforcement chronology.
+- Pattern-or-practice case studies.
+- Consent decree and remedial implementation examples.
+- A resource and capacity crosswalk.
+- A financial receipt register.
+- Independent oversight case studies.
+- A corrective recommendation register.
+- A federal public health response chronology.
+- An equitable protection performance framework.
+
+The fuller assessment of whether the documented
+institutional response was adequate should also receive
+independent treatment in the companion adequacy node.
+
+Repetition is intentional where required for
+independent readability.
+
+---
+
+# 🔗 Integrated primary research synthesis
+
+## A. Follow the case upwards
+
+For each individual case, examine the following
+documentary chain:
+
+1. Death or initial notification.
+2. Public reporting.
+3. Institutional awareness.
+4. Registration.
+5. Investigative responsibility.
+6. Applicable legal obligations.
+7. Evidence preservation.
+8. Specialist examination.
+9. Investigative disposition.
+10. Independent examination.
+11. External referral.
+12. Civil rights advocacy.
+13. Congressional awareness.
+14. Congressional intervention.
+15. Federal response.
+16. Federal operational activity.
+17. Independent oversight.
+18. Corrective action.
+19. Latest documented position.
+
+Not every case will engage every stage.
+
+Absence of a particular stage must be distinguished
+from missing information concerning that stage.
+
+## B. Follow the institutional commitment downwards
+
+For each congressional, departmental or institutional
+commitment, examine:
+
+1. Original commitment.
+2. Legal authority.
+3. Responsible institution.
+4. Allocated responsibility.
+5. Available funding.
+6. Available personnel.
+7. Operational instructions.
+8. Implementation.
+9. Documented activity.
+10. Case-level or population-level consequences.
+11. Performance measurement.
+12. Independent verification.
+13. Corrective action.
+14. Sustained effectiveness.
+
+This prevents the publication from stopping at the
+announcement of institutional activity.
+
+## C. Integrated receipt matrix
+
+| Research question | Section 01 evidence | Section 02 intervention | Section 03 authority | Section 04 performance | Outstanding question |
+|---|---|---|---|---|---|
+
+Use this matrix to identify where the documentary chain
+is complete and where it remains incomplete.
+
+## D. Integrated case-study working
+
+Each substantive case study should contain the relevant
+elements of the four primary research sections.
+
+<details>
+<summary>📊 What happened?</summary>
+
+Section 01.
+
+Original documentation, chronology, examination,
+classification, subsequent developments and evidential
+limitations.
+
+</details>
+
+<details>
+<summary>🏛️ Who was asked to act?</summary>
+
+Section 02.
+
+Relevant civil rights advocacy, congressional
+correspondence, institutional requests, referrals
+and responses.
+
+</details>
+
+<details>
+<summary>⚖️ What responsibilities already existed?</summary>
+
+Section 03.
+
+Applicable jurisdiction, legal authority, statutory
+obligations, professional requirements and limitations.
+
+</details>
+
+<details>
+<summary>🏛️ What did the institutions actually do?</summary>
+
+Section 04.
+
+Documented operational activity, investigative
+performance, disposition, independent oversight
+and corrective action.
+
+</details>
+
+<details>
+<summary>🧮 Show the working</summary>
+
+Source comparison, legal reasoning, chronological
+analysis, calculations, evidential assessment and
+material limitations.
+
+</details>
+
+<details>
+<summary>❓ What remains outstanding?</summary>
+
+Missing documentation, unresolved discrepancies,
+unanswered requests, verification requirements
+and questions requiring specialist examination.
+
+</details>
+
+The visible case-study conclusion must preserve material
+uncertainty outside the expandable sections.
+
+## E. Distinguish three forms of documentary gap
+
+### Evidential gap
+
+Insufficient documentation to establish what happened.
+
+### Accountability gap
+
+Insufficient documentation to establish whether an
+applicable responsibility was discharged.
+
+### Implementation gap
+
+Evidence establishing that a commitment or requirement
+has not been fully translated into operational activity.
+
+These gaps may overlap.
+
+They are not interchangeable.
+
+A gap in publicly accessible evidence does not
+independently establish an implementation failure.
+
+## F. Primary research traceability
+
+For each original research task, recover and retain:
+
+- Original task identifier.
+- Original instruction.
+- Initial research output.
+- Source inventory.
+- Relevant workbook references.
+- Relevant case identifiers.
+- Publication destination.
+- Verification status.
+- Outstanding residual requirements.
+
+All 45 original primary research tasks must remain
+individually traceable.
+
+The publication planning headings above do not replace
+the original task identifiers.
+
+## G. Primary research completion criteria
+
+Before this node is considered ready for substantive
+publication review:
+
+- All four original primary research sections must be
+  recovered and reconciled.
+- All 45 original task allocations must be traceable.
+- All contemporary case entries must be examined.
+- Relevant historical case studies must be recovered.
+- Original congressional correspondence must be examined.
+- Consequential legal claims must be verified.
+- Consequential quantitative claims must be reproducible.
+- Institutional performance claims must be supported.
+- Independent oversight findings must be accurately
+  attributed.
+- Corrective recommendation statuses must be dated.
+- Material uncertainties must remain visible.
+- V1.13 verification holds must be respected.
+- Outstanding residual requirements must be preserved.
+
+Where a document cannot be recovered, the publication
+must explicitly identify that limitation.
+
+Documentary incompleteness is not to be concealed
+through generic prose.
+
+The purpose of this node is to demonstrate the
+documentary chain, including the places where that
+chain cannot presently be established.
+
+Follow the receipts.
