@@ -1,0 +1,80 @@
+R1–R17 — Original research gaps
+
+- R1. Telecommunications: telephone histories, operator labour, switching, phreaking, access costs and historical legal arrangements.
+- R2. Institutional computing: mainframes, time-sharing, access arrangements, occupational roles and women's contributions.
+- R3. International networking: ARPANET, NPL, CYCLADES, protocol development, JANET and NSFNET; chronology and attribution.
+- R4. Hacker ethics: MIT archives, competing ethical formulations, hacker cultures and limitations of meritocratic ideals.
+- R5. Domestic computing: BBC Computer Literacy Project, BBC Micro, ZX Spectrum, Commodore, magazines, clubs and access inequalities.
+- R6. Bulletin boards: surviving archives, sysop accounts, telephone charges, local communities and offline relationships.
+- R7. Distributed discussion: Usenet, mailing lists, IRC, moderation, identity, interpersonal conflict and community conventions.
+- R8. Spam: early unsolicited messages, commercial Usenet controversies, terminology, filtering and regulation.
+- R9. Netiquette: RFC 1855, earlier community documents, acceptable-use policies and the 1980s chronology.
+- R10. Web history: CERN, public availability, browsers, publishing and the distinction between infrastructure and services.
+- R11. Political visions: GNU, free software, open source, EFF, cypherpunks, digital commons and commercial provision.
+- R12. Eternal September: contemporary Usenet records, commercial access expansion, origins and variation in usage.
+- R13. Embodied consequences: documented early interpersonal harm and offline relationships.
+- R14. Legal history: UK and US computer misuse legislation, telecommunications, copyright, harassment and privacy.
+- R15. Historical recognition: archival bias, reporting, terminology, institutional classification and missing evidence.
+- R16. Commercialisation: NSFNET transition, international variation, ownership, public investment, service economics and platform development.
+- R17. Generational participation: historical access, contemporary digital literacy and continuity between computing generations.
+
+1–58 — Cluster-wide contextual expansion register
+
+- 1. The changing material prerequisites of computing: hardware-dependent activities, software abstraction, remote services, open source, distributed expertise and declining entry barriers; physical infrastructure remains necessary. Distinguish technical outcome sophistication from individual expertise.
+- 2. The changing object of exploitation: telephone charges, bandwidth, computation, electricity, accounts, network identifiers, apparent origin, identity, relationships and attention. Distinguish cryptojacking, botnets and residential proxy abuse; examine 911 S5 and attribution consequences.
+- 3. Historical continuity of interpersonal intrusion: prank calls, obscene calls, eavesdropping, impersonation, unwanted contact and early defensive expenditure. Investigate adolescent experimentation without assuming prevalence or excusing privacy violations.
+- 4. Gendered cultural permission: romanticisation of intrusion, possessiveness, humour, peer bonding and technical achievement; distinguish explanation from excuse and developmental sensitivity from exemption.
+- 5. Differentiating perpetrator behaviour and risk: isolated, opportunistic, repeated, person-specific, retaliatory and cross-domain conduct; FOUR recognition mnemonic; technical sophistication is not a risk measure, and isolated acts can be serious.
+- 6. Hollywood and the cultural education of the computing generation: The Stepford Wives, Blade Runner, WarGames, Electric Dreams, Revenge of the Nerds, Weird Science, Real Genius and Cherry 2000. Examine narrative rewards, artificial femininity and feminist criticism; distinguish exposure, enjoyment, endorsement and conduct.
+- 7. Industrial inheritance of cultural norms: investigate professional socialisation, recruitment, humour, design, privacy, safety, AI and governance; cultural inheritance is not individual culpability or proof of causation.
+- 8. Watergate and public visibility of surveillance: political espionage, interception, technical demystification, normalisation and opposition; Watergate did not end surveillance.
+- 9. British and American lay understandings: compare Watergate, Malone litigation, Fleet Street and official secrecy; test rather than assume differences in public familiarity, perceived technical barriers or acceptance.
+- 10. Surveillance normalisation after 9/11: nothing-to-hide rhetoric, civil liberties, privacy as an ordinary entitlement and potential stigma around reporting misuse.
+- 11. Investigative neutrality and unresolved technical experiences: distinguish faults, unintended behaviour, unauthorised activity, misinterpretation, clinical factors and unresolved causes. Non-investigation is neither confirmation nor disconfirmation.
+- 12. Stalking and asymmetric knowledge: perpetrators may be known, unknown or strangers; affected people need not know motives or all conduct. Connect historical harassment to contemporary streamer safeguarding and embodied harm.
+- 13. Internationalisation of interpersonal accessibility: remote reach, physical infrastructure, redundancy, opportunity, geographically distributed conduct and locally concentrated consequences; cross-border protection and protective economies of scale.
+- 14. Gratification, non-consent and effective refusal: unilateral rewards, consent, expressed refusal, enforceable boundaries and meaningful exit. Accessibility is not permission; observation is not intimacy.
+- 15. Moving beyond gendered and sexual exploitation: financial, medical, legal and professional information; banking credentials as a familiar educational bridge; distinguish interception from impersonation and recipient trust from channel trust.
+- 16. Banking as an accessible example of protective engineering: partial passnumbers, keypad entry, DTMF masking, authentication, encryption and recording controls; PCI guidance and Sycurio v PCI-PAL as source leads. Do not assume overseas interception is the principal motivation for safeguards.
+- 17. Differential institutional recognition of harm: compare financial security with medical, intimate, legal and other information protection; investigate differences in investment and recognition without assuming banking has solved security.
+- 18. Security without absolute invulnerability: residual risk, defence in depth, prevention, deterrence, detection, interruption, containment, recovery and adaptation.
+- 19. Economics of protective friction: time, labour, expertise, capital, coordination, detection and scalability; illustrative expected profit E(pi) = pR - C; investigate security economics literature, including Ross Anderson.
+- 20. Financial deterrence versus person-specific fixation: financial and non-financial rewards may produce different responses to costs; motivations overlap; combine technical safeguards with behavioural intervention and accountability.
+- 21. Protective friction versus defensive expenditure: increase perpetrator costs without unnecessarily increasing legitimate users' costs, exclusion or lost opportunities. Make it expensive to stalk a woman, not expensive to be a woman.
+- 22. British phone-hacking scandal: historical chronology, mainstream newspaper circulation, News of the World closure, criminal proceedings, Leveson and later Mirror Group civil findings; verify details and dates.
+- 23. Technical simplicity of intrusion: historical voicemail authentication weaknesses, not necessarily 1471; distinguish accessibility, sophistication, authorisation and harm. Illegality alone is not a security architecture.
+- 24. Established industry incorporating unlawful capability: outsourcing, private investigators, information supply chains, commercial procurement, editorial exploitation and differentiated responsibility; examine Mirror Group judicial findings.
+- 25. Piers Morgan and Rebekah Brooks: distinguish civil findings about knowledge, denials, acquittals and criminal convictions of other individuals, including Andy Coulson; verify precise legal positions.
+- 26. Press freedom and reframing accountability: distinguish public interest, public curiosity, press freedom, commercial freedom, privacy and accountability; investigate celebrity-versus-press framing and proprietors' narrative power.
+- 27. Victims were not exclusively wealthy celebrities: children, bereaved families, crime victims, relatives and people involuntarily made newsworthy; prominent claimants' litigation may expose wider practices.
+- 28. Watergate and Fleet Street as complementary cultural references: political versus commercial incentives, established institutional power and different accountability routes; compare without assuming national attitudes.
+- 29. The missing denominator: distinguish actual, detected, reported, recorded and substantiated misconduct; fragmented offence categories and international classification differences; audit existing statistics.
+- 30. Unknown distribution of perpetrator motivations: financial, political, commercial, sexual, interpersonal, social, entertainment, curiosity, institutional and retaliatory purposes; overlapping categories, not measured prevalence.
+- 31. Scandal visibility and selection bias: public cases are not representative samples; investigate detection, reporting, investigation, prominence and media attention.
+- 32. Preconceived motivations as an investigative limitation: professional categories may influence which motives are recognised, investigated and recorded; do not infer motivation from mechanism alone.
+- 33. International comparative case studies: record jurisdiction, period, technology, conduct, motivation status, participants, incentives, duration, disclosure, outcomes, safeguards and evidential limits.
+- 34. Distribution across existing nodes: retain historical foundations in Before the Normies; develop cultural, behavioural, economic, gendered, jurisdictional, institutional, evidential and exit implications in relevant specialist nodes.
+- 35. Does Britain actually measure the phenomenon? Audit cross-cutting communications intrusion statistics across fraud, computer misuse, stalking, harassment, interception and data protection; distinguish absence of comprehensive measurement from absence of any data.
+- 36. Intelligence capability versus protective capability: distinguish routing, collection, filtering, examination, recognition, dissemination and intervention. UK-US intelligence cooperation does not establish that most UK calls pass through or are examined by NSA.
+- 37. Telecommunications fraud at scale: investigate historical safeguards, intelligence coordination, network traceability and contemporary fraud strategy and Online Crime Centre source leads; verify current arrangements.
+- 38. Allocation of protective capability: examine threat recognition, available expertise, historical sharing, legal and resource barriers, operational priorities, outcomes and independent oversight without presuming knowing permission of crime.
+- 39. Non-financial motivations: compare fraud prevention arrangements with protection against persistent interpersonal abuse, cross-border stalking and harassment; investigate existing arrangements and gaps.
+- 40. Statistical absence as an oversight question: consider neglect, fragmentation, classification, measurement, resources, priorities, disclosure and institutional incentives; a gap alone does not establish deliberate concealment. Explore privacy-preserving research.
+- 41. Aggregate statistics versus differentiated criminality: distinguish information type, source, access mechanism, perpetrator relationship, motive, frequency, geography, consequences, detection, reporting and disposition.
+- 42. Under-ascertainment: distinguish under-detection, under-recognition, underreporting, under-recording, misclassification, inadequate investigation and incomplete aggregation; surveys cannot reliably capture unknown victimisation.
+- 43. Marginal cost of extending protective capability: economies of scope through shared expertise, industry relationships, international partnerships, training and authorised information-sharing; not necessarily expanded surveillance.
+- 44. Economic case for marginal-cost investigation: compare combined and existing costs; evaluate benefits, staffing, technical adaptations, legal authorisations and oversight rather than assuming extension is cheap or prohibitive.
+- 45. Capability, mandate and allocation: distinguish technical capacity, legal authority, resource assignment and measurable effectiveness.
+- 46. Extending beyond fraud: investigate proportionate protective investment against stalking, sexual exploitation, coercive control, sensitive-information acquisition and cross-border harassment; non-financial harms matter.
+- 47. Asymmetrical national security settlement: examine post-9/11 privacy restrictions, collective security justifications, distribution of protective benefits and safeguards against private misuse; investigate foreseeable threats and investment rather than assuming none were considered.
+- 48. Who safeguards safeguarding infrastructure? Metropolitan Police professional standards investigation as a contemporary case lead; verify allegations, arrest and procedural status independently. Examine conflicts, independent oversight and whistleblower protection.
+- 49. Historical economics of bulletin board participation: local and long-distance call costs, FidoNet, paid access, phreaking and cultural associations between ingenuity and participation. Phreaking was not a universal prerequisite.
+- 50. Ambient cultural exposure versus individual participation: distinguish familiarity, normalisation, endorsement, participation, professional inheritance and institutional expression; no inevitable sequence.
+- 51. Unequal distribution of formative technological power: investigate income, equipment, education, gender, race, disability, geography, leisure and networks; test demographic assumptions and document overlooked contributions.
+- 52. Cultural inheritance and technological asymmetry: proposed conditional feedback model linking access inequalities, formative cultures, professional socialisation, institutional decisions, distribution of power and subsequent cultural environments.
+- 53. Security design and the imagination of the protected person: compare threat models for terrorism, espionage, fraud, corporate intrusion, interpersonal surveillance, sexual abuse, discrimination and insider misconduct; examine investment, safeguards and measurement.
+- 54. Historical examination as contemporary repair: identify inherited assumptions, broaden governance participation, improve safeguarding and preserve individual accountability without collective retrospective guilt.
+- 55. Technological competence as a substitute for interpersonal competence: investigate cultural narratives of informational advantage, avoidance of uncertainty and rejection, and technical achievement compensating for misconduct; social awkwardness is not misconduct.
+- 56. Cultural inheritance of technological masculinity: investigate technical status, peer recognition, privacy norms and industry influence on mainstream culture; avoid treating generations as homogeneous or asserting unverified causal relationships.
+- 57. Reciprocity versus informational advantage: distinguish technical optimisation and control from interpersonal uncertainty, privacy, mutual agreement, agency and acceptance of boundaries. A woman's refusal is not a software defect.
+- 58. Unpicking cultural inheritance: promote privacy compatible with intimacy, technical competence without entitlement, tolerance of rejection, mutual affection and ingenuity directed towards human agency rather than overriding it.
