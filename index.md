@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-22 17:26:40 UTC_
+_Generated on 2026-12-22 17:31:47 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -4615,6 +4615,7 @@ _Generated on 2026-12-22 17:26:40 UTC_
           - [`README.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/README.md)
           - [`notes.txt`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/notes.txt)
           - [`⚖️_federal_enforcement.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/⚖️_federal_enforcement.md)
+          - [`🏛️_congressional_scrutiny.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/🏛️_congressional_scrutiny.md)
           - [`💰_institutional_capacity.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/💰_institutional_capacity.md)
           - [`📜_existing_obligations.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/📜_existing_obligations.md)
           - [`🔍_independent_oversight.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/🔍_independent_oversight.md)
