@@ -1,3 +1,144 @@
+<!-- 
+
+- [ ] Reconcile all thirteen contemporary case identities, identifiers, jurisdictions, headings and analytical allocations against V1.13.
+- [ ] Correct the misaligned case studies for Tasia Fortune, Syriah Henderson, Raleigh and Upper Marlboro.
+- [ ] Recover the original 37 primary research tasks across Sections 02–04, including their instructions, research outputs, source inventories and outstanding verification requirements.
+- [ ] Recover relevant supporting research from Sections 01 and 05–11.
+- [ ] Coordinate research recovery across all three Justice nodes to avoid unnecessary duplication.
+- [ ] Establish a research-to-publication crosswalk demonstrating where each original research task has been substantively integrated.
+- [ ] Expand the institutional responsibility baseline across local, state, Tribal and federal authorities.
+- [ ] Complete the legal analysis of existing constitutional, statutory, regulatory and professional obligations.
+- [ ] Recover original judicial authorities and verify the temporal applicability of relevant legal provisions.
+- [ ] Distinguish mandatory responsibilities, discretionary powers, jurisdictional limitations and operational capacity.
+- [ ] Complete the longitudinal analysis of Black suicide mortality from 2010 onwards.
+- [ ] Integrate age-specific, age-adjusted, sex-specific and geographical mortality research.
+- [ ] Integrate relevant homicide mortality research and appropriate comparison populations.
+- [ ] Examine mortality classification, ascertainment, diagnostic equity and statistical limitations.
+- [ ] Develop the standalone institutional knowledge chronology establishing when relevant population needs became identifiable and when institutions recognised them.
+- [ ] Recover the existing CDC, NIH, NIMH and SAMHSA research.
+- [ ] Establish the chronology of research commissioning, policy commitments, funding and prevention programmes.
+- [ ] Examine actual public health programme delivery, accessibility, population reach, effectiveness and continuity.
+- [ ] Assess whether public health provision kept pace with changing population needs.
+- [ ] Recover original civil rights organisation correspondence and congressional correspondence.
+- [ ] Establish congressional signatories, committee responsibilities, substantive questions, requested actions and response deadlines.
+- [ ] Recover departmental acknowledgements, substantive responses and supporting documentation.
+- [ ] Develop a question-by-question assessment of the adequacy of departmental responses.
+- [ ] Integrate subsequent congressional correspondence, hearings, testimony, legislative developments and appropriations.
+- [ ] Integrate relevant Congressional Black Caucus activity and documented political commitments.
+- [ ] Examine comparative congressional interventions and outstanding matters relevant to the 120th Congress.
+- [ ] Complete the empirical analysis of federal civil rights enforcement performance.
+- [ ] Integrate research concerning the DOJ Civil Rights Division, FBI, United States Attorneys' Offices and OJP.
+- [ ] Examine complaint accessibility, registration, screening, referral, investigative initiation, non-initiation and attrition.
+- [ ] Integrate longitudinal investigative and prosecutorial performance data.
+- [ ] Examine pattern-or-practice investigations, consent decrees, remedial agreements and independent monitoring.
+- [ ] Develop the standalone investigative adequacy analysis.
+- [ ] Recover substantive research supporting the seven diagnostic equity principles incorporated from V1.13.
+- [ ] Expand the specialist literature concerning pigmentation-independent diagnostic equity, optical contrast, examination methodology and racialised behavioural ascertainment.
+- [ ] Integrate research concerning forensic pathology, medical examiner and coroner systems, laboratory capacity, accreditation and specialist qualifications.
+- [ ] Examine geographical disparities in specialist provision and accessibility of independent examination.
+- [ ] Develop the standalone inter-agency coordination analysis.
+- [ ] Examine referral transmission, confirmed receipt, acceptance, assignment, initiation, completion and communication.
+- [ ] Expand all thirteen contemporary case studies with substantive case-specific documentary and analytical working.
+- [ ] Establish applicable legal, professional and institutional responsibilities for each contemporary case.
+- [ ] Examine actual institutional activity against applicable responsibilities.
+- [ ] Integrate original and independent specialist examinations, including scope, comparability and limitations.
+- [ ] Integrate documented family communication, participation and access to independent scrutiny.
+- [ ] Replace repeated generic case-study methodology with substantive case-specific analysis.
+- [ ] Provide differentiated case conclusions reflecting the available evidence and material limitations.
+- [ ] Complete case-specific source references and verification histories.
+- [ ] Develop the missing historical case-study section.
+- [ ] Recover and integrate the historical research concerning Malcolm Harsch, Robert Fuller, Lennon Lacy, Otis James Byrd, Ben M. Keita, Willie Andrew Jones Jr., Mikayla Miller, Yolna Lubrin, Javion Magee and Dennoriss Richardson.
+- [ ] Verify historical case allocations against the original research and applicable historical standards.
+- [ ] Develop the comparative case study of congressional scrutiny of SET concerns.
+- [ ] Develop the comparative case study of federal recognition and response to Black suicide mortality.
+- [ ] Develop the Louisville policing comparative case study.
+- [ ] Develop the OJP civil rights complaint handling comparative case study using DOJ OIG Report 23-112.
+- [ ] Develop the Death in Custody Reporting Act comparative case study using GAO-22-106033 and subsequent documentation.
+- [ ] Develop the federal prison death review comparative case study using relevant GAO and DOJ OIG findings.
+- [ ] Develop the FBI referral and safeguarding comparative case study using DOJ OIG Reports 21-093 and 24-096.
+- [ ] Develop the Paul Coverdell forensic science grant comparative case study.
+- [ ] Develop the Elijah McClain independent institutional review comparative case study.
+- [ ] Identify and develop a constructive comparator demonstrating independently verified and sustained institutional improvement.
+- [ ] Recover original comparative reports, methodologies, findings, recommendations, institutional responses and implementation evidence.
+- [ ] Provide substantive expandable working for each comparative case study.
+- [ ] Complete the analysis of actual federal appropriations, allocations, obligations, awards, expenditure and operational delivery.
+- [ ] Verify the reported FY2026 and proposed FY2027 Coverdell funding figures against original appropriations documentation.
+- [ ] Integrate actual workforce data, including authorised, funded and filled positions, vacancies, qualifications, workloads and retention.
+- [ ] Examine specialist capacity, laboratory backlogs, information infrastructure and geographical coverage.
+- [ ] Compare documented population and operational needs with actual resources and service provision.
+- [ ] Examine funding continuity, compliance monitoring and corrective mechanisms.
+- [ ] Distinguish actual historical resource provision from hypothetical future reform costs.
+- [ ] Verify illustrative cost calculations, assumptions and limitations.
+- [ ] Examine the potential consequences of financial sanctions for protective service provision.
+- [ ] Expand the standalone independent oversight analysis.
+- [ ] Examine oversight accessibility, jurisdiction, independence, specialist expertise, information access, methodology and remedial powers.
+- [ ] Integrate original GAO and Inspector General findings.
+- [ ] Develop recommendation-by-recommendation analyses of institutional responses, implementation, independent verification and sustained improvement.
+- [ ] Develop the standalone equitable protection analysis.
+- [ ] Integrate research concerning discriminatory under-enforcement, over-enforcement and institutional under-protection.
+- [ ] Examine comparable investigative provision, specialist accessibility, timeliness and reconsideration.
+- [ ] Establish appropriate comparison populations and account for relevant differences in case circumstances.
+- [ ] Develop the standalone family, witness and complainant participation analysis.
+- [ ] Integrate research concerning communication, record accessibility, written alternatives, independent advocacy and practical assistance.
+- [ ] Examine financial barriers, privacy safeguards, retaliation protections and secondary victimisation.
+- [ ] Recover supporting psychological and sociological research concerning procedural justice, institutional trust, racial trauma, unresolved loss and community-level consequences.
+- [ ] Develop the standalone evidential and informational infrastructure analysis.
+- [ ] Integrate research concerning record preservation, provenance, chain of custody, authentication and scientific validation.
+- [ ] Examine information system reliability, complaint tracking, referral tracking and record correction.
+- [ ] Integrate relevant research concerning automated analysis, specialist validation and human oversight where applicable.
+- [ ] Examine privacy-preserving public information accessibility and independent scrutiny.
+- [ ] Distinguish incomplete information, inadequate system design, documented record loss and established deliberate interference.
+- [ ] Expand the eight-dimensional institutional adequacy framework into a substantive assessment methodology.
+- [ ] Restore differentiated adequacy assessment categories and separate verification statuses.
+- [ ] Populate the adequacy assessment framework for relevant contemporary cases, historical cases, institutional comparators, public health programmes and oversight mechanisms.
+- [ ] Preserve non-compensatory assessment principles and avoid a single aggregate numerical adequacy score.
+- [ ] Complete the standalone statistical and comparative integrity analysis.
+- [ ] Examine denominators, missingness, selection effects, comparative case mix, historical classification changes and uncertainty.
+- [ ] Recover specialist research concerning Goodhart's Law, Campbell's Law and target-based performance distortion.
+- [ ] Retain and appropriately contextualise the existing hypothetical resolution-rate calculation.
+- [ ] Expand the institutional deficiency classification framework.
+- [ ] Distinguish deficiencies of authority, responsibility, capacity, accessibility, implementation, supervision and accountability.
+- [ ] Distinguish administrative inadequacy, professional deficiencies, established unlawful conduct and insufficient evidence.
+- [ ] Connect each documented deficiency to an appropriate corrective direction.
+- [ ] Develop the standalone questions for continuing congressional scrutiny.
+- [ ] Connect proposed oversight questions to documented findings, existing responsibilities and outstanding institutional questions.
+- [ ] Substantively integrate all thirteen Section 11 research areas into the bridge towards Renewal.
+- [ ] Complete the reusable existing responsibility assessment toolkit.
+- [ ] Complete the reusable population need assessment toolkit.
+- [ ] Complete the reusable institutional performance assessment toolkit.
+- [ ] Complete the reusable resource adequacy assessment toolkit.
+- [ ] Complete the reusable equitable protection assessment toolkit.
+- [ ] Complete the reusable independent oversight assessment toolkit.
+- [ ] Complete the reusable institutional deficiency classification toolkit.
+- [ ] Complete the reusable congressional oversight question toolkit.
+- [ ] Complete the reusable specialist review requirement toolkit.
+- [ ] Complete the reusable overall adequacy assessment toolkit.
+- [ ] Develop the dedicated section recognising specialist, family and community labour.
+- [ ] Recover original attribution and methodological context for Strange Fruit Map, Found Hanging and relevant independent community research.
+- [ ] Restore the original governing instruction concerning specialist expertise, complexity and respect for specialist labour.
+- [ ] Develop the standalone responsible reporting of institutional adequacy section.
+- [ ] Examine reporting distinctions between institutional activity, effectiveness, administrative deficiencies, unlawful conduct and independently established findings.
+- [ ] Recognise independently verified corrective improvements alongside documented institutional deficiencies.
+- [ ] Develop the consolidated Sources And Further Reading section.
+- [ ] Replace general source leads with original documents, precise references and relevant page or section locators.
+- [ ] Preserve all inherited source verification holds, quantitative verification holds and unresolved discrepancies.
+- [ ] Preserve the original evidence-tier distinctions and case-series limitations.
+- [ ] Preserve responsible suicide-reporting safeguards, family privacy and evidential neutrality.
+- [ ] Identify outstanding questions requiring specialist legal, forensic, epidemiological, statistical or psychological review.
+- [ ] Restore explicit supporting research allocations for Sections 08 and 09 within Research Assurance.
+- [ ] Correct malformed Markdown tables and misplaced explanatory rows.
+- [ ] Apply Title Case consistently to all H1–H6 headings and expandable summary labels.
+- [ ] Complete the Footer cross-references to Reassurance Requires Evidence and What Good Reporting Would Ask.
+- [ ] Verify all relative repository paths and Return To breadcrumbs.
+- [ ] Preserve canonical Polaris metadata, Constellations, Stardust, Footer and survivor sovereignty statement.
+- [ ] Preserve UTF-8 encoding and verify expandable Markdown rendering.
+- [ ] Undertake a final additive gap analysis against the complete original node plan.
+- [ ] Confirm that no substantive research, unresolved question or outstanding verification requirement has been lost during integration.
+- [ ] Preserve the original 131-task research denominator without treating publication completion tasks as additional original research assignments.
+- [ ] Complete final research, evidential, legal, statistical, specialist and publication assurance before treating the node as complete.
+
+-->
+
 # 🧮 Adequacy Of The Institutional Response
 **First created:** 2026-12-22 | **Last updated:** 2026-12-22  
 *Examining whether institutional protection, investigation, public health provision and independent oversight are adequate to the responsibilities and needs they address.*
