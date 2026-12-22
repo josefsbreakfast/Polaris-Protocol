@@ -1,3 +1,459 @@
+<!-- 
+
+# 🫥 Premature Closure — Outstanding Tasks
+
+## 01 — Research Recovery And Evidence Reconciliation
+
+- [ ] Recover the original research instructions, outputs, source inventories and outstanding verification requirements for Sections 03, 04, 06 and 07.
+- [ ] Recover relevant supporting research from Sections 01, 02, 05 and 08–11.
+- [ ] Establish the original individual task counts for Sections 06 and 07.
+- [ ] Coordinate shared research recovery across all three Justice nodes.
+- [ ] Establish a research-to-publication crosswalk demonstrating substantive integration of each original research task.
+- [ ] Reconcile all thirteen contemporary case studies directly against V1.13.
+- [ ] Reconcile the 31 historical research leads against the original historical cohort and contemporary case series.
+- [ ] Distinguish historical baseline cases, contemporary cases, adjacent cases, excluded cases and unresolved identification leads.
+- [ ] Preserve all inherited evidential limitations, source verification holds and quantitative verification holds.
+
+## 02 — Conceptual And Legal Foundations
+
+- [ ] Expand the distinction between administrative closure, substantive resolution and justice.
+- [ ] Develop the distinction between investigative, medicolegal, prosecutorial, judicial, administrative, journalistic and narrative closure.
+- [ ] Develop the multiple closure status matrix.
+- [ ] Establish the evidential requirements for identifying premature closure.
+- [ ] Examine circumstances in which closure remains justified despite unresolved uncertainty.
+- [ ] Recover the substantive constitutional, statutory, regulatory and professional standards research.
+- [ ] Establish applicable jurisdiction, responsibilities, discretionary powers, evidential thresholds and remedies.
+- [ ] Verify the temporal applicability of relevant legal authorities.
+- [ ] Distinguish legally permissible closure from professionally and operationally adequate closure.
+
+## 03 — Closure Before An Investigation Begins
+
+- [ ] Expand the standalone examination of investigative non-initiation.
+- [ ] Examine reporting accessibility, receipt, registration, screening and jurisdictional assessment.
+- [ ] Examine referral transmission, confirmed receipt, acceptance and assignment.
+- [ ] Establish applicable thresholds for declining to initiate investigations.
+- [ ] Examine supervisory requirements, documented reasoning and independent review.
+- [ ] Integrate empirical research concerning complaint attrition and investigative non-initiation.
+- [ ] Examine the invisible denominator of concerns that never enter institutional reporting systems.
+- [ ] Distinguish justified screening decisions from documented material deficiencies.
+
+## 04 — What Justifies Concluding Scrutiny?
+
+- [ ] Develop the legal sufficiency assessment.
+- [ ] Develop the professional sufficiency assessment.
+- [ ] Develop the evidential sufficiency assessment.
+- [ ] Develop the procedural sufficiency assessment.
+- [ ] Develop the proportionality assessment.
+- [ ] Recover applicable death investigation guidance and specialist forensic standards.
+- [ ] Recover jurisdiction-specific medicolegal examination, certification and reconsideration requirements.
+- [ ] Develop a model of a properly documented closure decision.
+- [ ] Support the model with independently verified institutional examples.
+- [ ] Distinguish publicly communicated conclusions from the underlying institutional decision record.
+
+## 05 — Classification And Independent Examination
+
+- [ ] Restore the standalone Classification Is Not Investigation section.
+- [ ] Distinguish preliminary classification, final certification, medical cause, medical manner and criminal attribution.
+- [ ] Distinguish medical determinations from investigative, prosecutorial and judicial dispositions.
+- [ ] Connect suicide determinations to separate public health, safeguarding and investigative questions.
+- [ ] Restore the standalone Independent Examination And Evidential Reconsideration section.
+- [ ] Recover original and independent specialist examination records.
+- [ ] Establish specialist qualifications, examination scope, methods and access to relevant evidence.
+- [ ] Examine comparability, limitations, agreement and disagreement between specialist findings.
+- [ ] Develop verified examples of independent confirmation.
+- [ ] Develop verified examples of material revision.
+- [ ] Develop verified examples of inconclusive independent examination.
+- [ ] Avoid treating independent examination as valuable only when it overturns an original determination.
+
+## 06 — Evidential Integrity Before Closure
+
+- [ ] Expand the standalone evidential integrity analysis.
+- [ ] Integrate relevant Section 09 and Section 11.12 research.
+- [ ] Examine original record preservation, retention requirements and documentary provenance.
+- [ ] Examine chain of custody, temporal integrity and specialist authentication.
+- [ ] Examine scientific validation, evidential neutrality and contradictory evidence.
+- [ ] Examine automated analysis and human oversight where their use is documented.
+- [ ] Distinguish evidence reasonably obtainable before closure from genuinely subsequent evidence.
+- [ ] Distinguish subsequently recovered records from later scientific developments.
+- [ ] Examine the materiality of subsequent evidence.
+- [ ] Assess original closure decisions separately from institutional responses to subsequent evidence.
+- [ ] Distinguish incomplete information, documented record loss and established deliberate interference.
+
+## 07 — Indicators Of Premature Closure
+
+- [ ] Develop the evidential indicator framework.
+- [ ] Develop the procedural indicator framework.
+- [ ] Develop the specialist indicator framework.
+- [ ] Develop the communication indicator framework.
+- [ ] Develop the participation indicator framework.
+- [ ] Assess each indicator against actual evidence and applicable standards.
+- [ ] Examine material significance, alternative explanations and subsequent corrective action.
+- [ ] Preserve the distinction between an indicator requiring examination and an established finding of premature closure.
+
+## 08 — Institutional Conditions Affecting Closure
+
+- [ ] Restore the missing standalone institutional conditions section.
+- [ ] Integrate research concerning staffing, workload and supervisory capacity.
+- [ ] Examine specialist availability, laboratory backlogs and geographical coverage.
+- [ ] Examine financial constraints and operational resources.
+- [ ] Examine administrative fragmentation and inter-agency responsibility gaps.
+- [ ] Examine documented institutional incentives and performance arrangements.
+- [ ] Examine institutional learning and correction of recurring deficiencies.
+- [ ] Distinguish potential explanatory mechanisms from independently established case-specific findings.
+- [ ] Coordinate this research with Adequacy Of The Institutional Response.
+
+## 09 — Closure As A Performance Metric
+
+- [ ] Recover original Goodhart's Law and Campbell's Law literature.
+- [ ] Integrate actual institutional performance measurement frameworks.
+- [ ] Examine closure definitions, denominator selection and investigative attrition.
+- [ ] Examine backlog management, quality assurance and independent oversight findings.
+- [ ] Retain and contextualise the existing hypothetical resolution-rate calculation.
+- [ ] Distinguish administrative completion from substantive investigative quality.
+- [ ] Examine whether documented performance arrangements create incentives for premature closure.
+- [ ] Integrate relevant Section 11.13 research.
+- [ ] Develop alternative measures of meaningful and equitable investigative performance.
+
+## 10 — Unequal Protection
+
+- [ ] Recover historical research concerning racial terror and discriminatory under-protection.
+- [ ] Integrate documented historical failures to investigate and prosecute.
+- [ ] Examine institutional participation, omission and the development of federal civil rights protections.
+- [ ] Distinguish historical continuity from historical resemblance.
+- [ ] Integrate contemporary research concerning discriminatory under-enforcement.
+- [ ] Examine comparative investigative accessibility, initiation, scope, specialist provision and timeliness.
+- [ ] Examine comparative closure reasoning and reconsideration.
+- [ ] Account for jurisdictional differences, case circumstances and relevant comparison populations.
+- [ ] Distinguish statistical disparity, administrative deficiency and established unlawful discrimination.
+- [ ] Preserve the limitations of the SET case series as a non-population-level evidence base.
+
+## 11 — Families, Bereavement And Continuing Uncertainty
+
+- [ ] Expand the standalone When The Institution Has Finished But The Family Has Not section.
+- [ ] Examine administrative finality in relation to experienced resolution.
+- [ ] Recover original specialist literature concerning traumatic bereavement and unresolved loss.
+- [ ] Recover specialist literature concerning ambiguous loss and preserve its appropriate conceptual boundaries.
+- [ ] Examine the psychological consequences of prolonged uncertainty and unanswered questions.
+- [ ] Recover substantive research concerning secondary victimisation.
+- [ ] Examine repeated disclosure, inaccessible communication and inappropriate dismissal.
+- [ ] Examine adversarial administrative processes and unnecessary public exposure.
+- [ ] Examine the administrative, financial, evidential, advocacy and emotional labour undertaken by families.
+- [ ] Examine access to independent specialist examination, legal advice and practical assistance.
+- [ ] Examine unequal financial and geographical barriers to reconsideration.
+- [ ] Examine family access to reliable information and meaningful participation.
+- [ ] Preserve voluntary psychological support as distinct from investigative scrutiny.
+- [ ] Preserve the principle that support must not require agreement with an institutional determination.
+- [ ] Develop the principle that bereaved families have the right not to become campaigners.
+
+## 12 — Ambient Fear And Terror Through Omission
+
+- [ ] Restore the missing standalone Ambient Fear And Terror Through Omission section.
+- [ ] Substantively integrate the original Section 06 research.
+- [ ] Recover specialist literature concerning individual and collective uncertainty.
+- [ ] Recover research concerning racial trauma, collective memory and historical knowledge.
+- [ ] Recover research concerning procedural justice, institutional trust and legitimacy.
+- [ ] Examine the relationship between unresolved institutional questions and perceived access to protection.
+- [ ] Examine chronic uncertainty and potential community-level consequences.
+- [ ] Examine vicarious exposure and the effects of repeated distressing public imagery.
+- [ ] Integrate research concerning children and young people.
+- [ ] Examine the relationship between institutional confidence and willingness to report concerns.
+- [ ] Examine the potential relationship between reporting barriers, incomplete institutional information and unmet protective needs.
+- [ ] Establish the empirical support and limitations of each proposed feedback relationship.
+- [ ] Distinguish established specialist findings from proposed analytical mechanisms.
+- [ ] Avoid presenting the proposed feedback process as an established causal sequence within the SET cases.
+- [ ] Establish the substantive bridge between Justice and Liberation.
+
+## 13 — Public Participation And Protection
+
+- [ ] Substantively integrate the original Section 07 research.
+- [ ] Examine complainant accessibility and meaningful participation.
+- [ ] Examine written communication alternatives and accessible information.
+- [ ] Examine access to institutional records and independent advocacy.
+- [ ] Examine practical assistance, financial barriers and specialist accessibility.
+- [ ] Examine documented retaliation risks and available protective mechanisms.
+- [ ] Examine privacy safeguards and confidentiality limitations.
+- [ ] Examine community documentation and independent public-interest research.
+- [ ] Examine whether existing review mechanisms are meaningfully accessible in practice.
+- [ ] Preserve the distinction between distress, evidential credibility and corroboration.
+- [ ] Avoid transferring institutional investigative responsibilities onto affected families and communities.
+
+## 14 — Narrative Closure And Premature Reassurance
+
+- [ ] Restore the standalone Narrative Closure section.
+- [ ] Recover original institutional statements, dates, issuing authorities and procedural scope.
+- [ ] Examine the evidential basis and qualifications of institutional statements.
+- [ ] Recover original journalistic headlines, article versions and source attribution.
+- [ ] Examine the reporting of preliminary findings and subsequent determinations.
+- [ ] Examine whether separate institutional dispositions were conflated.
+- [ ] Examine subsequent reporting, corrections and material omissions.
+- [ ] Develop the planned reporting lifecycle analysis.
+- [ ] Examine headline persistence, derivative reporting and searchable historical records.
+- [ ] Examine the archival consequences of materially outdated reporting.
+- [ ] Restore the standalone Premature Reassurance section.
+- [ ] Examine reassurance as a legitimate institutional function.
+- [ ] Examine the consequences of reassurance exceeding the available evidence.
+- [ ] Examine the constructive role of independent confirmation.
+- [ ] Recover and substantively cross-reference Reassurance Requires Evidence.
+- [ ] Avoid inferring deliberate narrative suppression without supporting evidence.
+
+## 15 — Contemporary Case Studies
+
+- [ ] Expand all thirteen contemporary case studies with substantive case-specific documentary and analytical working.
+- [ ] Recover original dated closure decisions and certification records for Earl D. Smith.
+- [ ] Recover independent examination documentation, subsequent consideration and federal disposition for Demartravion “Trey” Reed.
+- [ ] Recover original certification and communication chronology for Torrance “Tory” Medley.
+- [ ] Establish the actual investigative disposition and documented reasoning for Kyle Bassinga.
+- [ ] Recover applicable child-specific responsibilities and original specialist documentation for Juliana Umba Nzita.
+- [ ] Establish institutional confirmation and documented procedural status for Cedric Longanga Tayuhe.
+- [ ] Examine applicable disclosure restrictions and differentiated family accounts concerning To’Nea Nicole Miller.
+- [ ] Recover original classification and reconsideration chronology for Justice Kai James.
+- [ ] Recover original certification and institutional communication records for Jerard “Jay” Jackson.
+- [ ] Distinguish community inquiry from formal institutional investigation in the Syriah Henderson case.
+- [ ] Recover separate original medical and legal disposition records for Tasia Fortune.
+- [ ] Establish final certification and subsequent developments in the anonymised Raleigh case.
+- [ ] Establish distinct procedural statuses and original documentation in the anonymised Upper Marlboro case.
+- [ ] Verify all case-specific analytical allocations against V1.13 and original documentation.
+- [ ] Establish applicable legal, professional and institutional standards for each case.
+- [ ] Recover the original decision-maker's contemporaneous evidence inventory and documented reasoning where available.
+- [ ] Establish material subsequent evidential developments.
+- [ ] Examine original and independent specialist findings.
+- [ ] Examine documented family communication and participation.
+- [ ] Develop case-specific public narrative and reporting histories.
+- [ ] Examine reconsideration requests, institutional responses and subsequent outcomes.
+- [ ] Provide differentiated assessments of the justification for closure.
+- [ ] Replace generic recovery instructions with substantive case-specific working.
+- [ ] Complete case-specific source references and verification histories.
+- [ ] Address all twelve planned analytical functions wherever applicable.
+- [ ] Preserve material findings, conclusions and consequential uncertainties outside expandable sections.
+- [ ] Avoid classifying any case as prematurely closed solely because of its inclusion in the evidence register.
+
+## 16 — Historical Case Studies
+
+- [ ] Develop the substantive historical closure assessment section.
+- [ ] Develop the Malcolm Harsch independent confirmation case study.
+- [ ] Develop the Robert Fuller specialist examination comparability case study.
+- [ ] Develop the Lennon Lacy federal investigative disposition case study.
+- [ ] Develop the Otis James Byrd federal closure and independent scrutiny case study.
+- [ ] Develop the Ben M. Keita classification reconsideration case study.
+- [ ] Develop the Willie Andrew Jones Jr. medical and legal determination case study.
+- [ ] Develop the Mikayla Miller independent examination and wider investigative questions case study.
+- [ ] Develop the Yolna Lubrin specialist accessibility case study.
+- [ ] Develop the Javion Magee continuing scrutiny case study.
+- [ ] Develop the Dennoriss Richardson specialist limitations and procedural status case study.
+- [ ] Verify all proposed historical analytical allocations against original evidence.
+- [ ] Establish applicable contemporaneous legal and professional standards.
+- [ ] Distinguish evidence available at the original decision from subsequent findings.
+- [ ] Examine independent examination, reconsideration and subsequent reporting.
+- [ ] Preserve the limitations of retrospective assessment.
+- [ ] Preserve all additional historical research leads and their appropriate cohort classifications.
+
+## 17 — Comparative Institutional Case Studies
+
+- [ ] Develop the FBI referral and safeguarding comparative case study using DOJ OIG Reports 21-093 and 24-096.
+- [ ] Develop the OJP civil rights complaint handling comparative case study using DOJ OIG Report 23-112.
+- [ ] Develop the Elijah McClain independent institutional review comparative case study.
+- [ ] Develop the Death in Custody Reporting Act comparative case study using GAO-22-106033 and subsequent documentation.
+- [ ] Develop the federal prison death review comparative case study using relevant GAO and DOJ OIG findings.
+- [ ] Develop the Louisville policing comparative case study.
+- [ ] Identify and develop a verified historical civil rights reconsideration comparator.
+- [ ] Identify and develop a verified journalistic reconsideration and correction comparator.
+- [ ] Develop a verified independent confirmation comparator.
+- [ ] Identify and develop a comparator demonstrating independently verified and sustained corrective improvement.
+- [ ] Recover original institutional mandates, applicable standards and documented processes.
+- [ ] Recover original independent findings, methodologies and limitations.
+- [ ] Examine documented closure decisions and subsequent reconsideration.
+- [ ] Examine recommendations, institutional responses, implementation and independent verification.
+- [ ] Provide substantive expandable analytical working for each comparator.
+- [ ] Preserve the distinction between comparative institutional examples and SET case-specific evidence.
+- [ ] Include constructive institutional trajectories alongside documented deficiencies.
+
+## 18 — Cross-Case Analysis
+
+- [ ] Populate the multiple closure status matrix.
+- [ ] Populate the contemporaneous evidence matrix.
+- [ ] Populate the subsequent evidence matrix.
+- [ ] Populate the independent examination comparison matrix.
+- [ ] Populate the reconsideration and corrective action matrix.
+- [ ] Populate the public narrative and reporting history matrix.
+- [ ] Populate the family communication and participation matrix.
+- [ ] Distinguish missing information, unavailable records, negative findings, inapplicable fields and unresolved verification requirements.
+- [ ] Examine meaningful similarities and differences without presuming a common cause or mechanism.
+- [ ] Avoid deriving unsupported aggregate premature closure rates from the SET case series.
+
+## 19 — Seven-Dimensional Closure Assessment
+
+- [ ] Expand the authority and responsibility assessment.
+- [ ] Expand the evidential sufficiency assessment.
+- [ ] Expand the procedural sufficiency assessment.
+- [ ] Expand the specialist sufficiency assessment.
+- [ ] Expand the participation and communication assessment.
+- [ ] Expand the reconsideration assessment.
+- [ ] Expand the narrative accuracy assessment.
+- [ ] Restore and define the full planned closure assessment categories.
+- [ ] Distinguish procedural status from substantive assessment.
+- [ ] Distinguish original closure justification from subsequent reconsideration outcomes.
+- [ ] Maintain separate evidential verification statuses.
+- [ ] Apply the framework to contemporary, historical and comparative case studies.
+- [ ] Preserve non-compensatory assessment principles.
+- [ ] Avoid assigning a single aggregate numerical closure score.
+- [ ] Allow multiple compatible procedural and evidential statuses to coexist.
+
+## 20 — Meaningful Reconsideration
+
+- [ ] Expand the standalone Meaningful Reconsideration section.
+- [ ] Substantively integrate the original Section 11.5 research.
+- [ ] Recover existing jurisdiction-specific reconsideration and correction mechanisms.
+- [ ] Establish eligibility requirements, deadlines, evidential thresholds and available remedies.
+- [ ] Examine independence, financial accessibility and specialist capacity.
+- [ ] Examine written participation, practical assistance and privacy safeguards.
+- [ ] Examine material new evidence, documented errors, procedural deficiencies and specialist disagreement as potential grounds for reconsideration.
+- [ ] Recover the tiered independent disputed-death review framework.
+- [ ] Develop the preliminary documentary review tier.
+- [ ] Develop the independent specialist records review tier.
+- [ ] Develop the independent specialist examination tier.
+- [ ] Develop the full independent investigative review tier.
+- [ ] Distinguish confirmation, qualification, correction, reclassification, reopening, referral and inconclusive outcomes.
+- [ ] Examine existing powers before proposing additional institutional mechanisms.
+- [ ] Avoid treating proof of criminal wrongdoing as a universal prerequisite for preliminary review.
+- [ ] Avoid measuring reconsideration quality through overturn quotas.
+
+## 21 — Congressional Scrutiny
+
+- [ ] Recover original congressional correspondence and subsequent institutional responses.
+- [ ] Distinguish questions already asked by Congress from additional proposed oversight questions.
+- [ ] Develop congressional questions concerning investigative initiation and non-initiation.
+- [ ] Develop congressional questions concerning closure standards and documented reasoning.
+- [ ] Develop congressional questions concerning specialist examination and reconsideration.
+- [ ] Develop congressional questions concerning equitable protection.
+- [ ] Develop congressional questions concerning family participation and accessibility.
+- [ ] Develop congressional questions concerning institutional performance measurement.
+- [ ] Develop congressional questions concerning evidential integrity.
+- [ ] Develop congressional questions concerning existing independent oversight findings.
+- [ ] Connect each proposed question to documented concerns, applicable responsibilities and outstanding evidence.
+- [ ] Identify appropriate congressional and independent oversight routes.
+- [ ] Establish outstanding matters relevant to the 120th Congress.
+
+## 22 — Bridge Towards Renewal
+
+- [ ] Integrate Section 11.1 research concerning discriminatory under-enforcement hearings.
+- [ ] Integrate Section 11.2 research concerning follow-up congressional correspondence.
+- [ ] Integrate Section 11.3 research concerning GAO investigations.
+- [ ] Integrate Section 11.4 research concerning Inspector General examination.
+- [ ] Integrate Section 11.5 research concerning independent disputed-death review.
+- [ ] Integrate Section 11.6 research concerning national investigative standards.
+- [ ] Integrate Section 11.7 research concerning civil rights reporting.
+- [ ] Integrate Section 11.8 research concerning funding and compliance monitoring.
+- [ ] Integrate Section 11.9 research concerning complainant, witness and family protection.
+- [ ] Integrate Section 11.10 research concerning Black suicide and racial trauma.
+- [ ] Integrate Section 11.11 research concerning public information infrastructure.
+- [ ] Integrate Section 11.12 research concerning technological and evidential integrity.
+- [ ] Integrate Section 11.13 research concerning equitable institutional performance measures.
+- [ ] Establish the evidential justification for proposed corrective directions.
+- [ ] Distinguish deficiencies requiring additional authority from deficiencies requiring better implementation of existing responsibilities.
+- [ ] Avoid duplicating the fuller institutional reform designs intended for Renewal.
+- [ ] Preserve safeguards against indefinite investigation, arbitrary reopening, performance quotas and additional burdens upon families.
+
+## 23 — Reusable Assessment Toolkits
+
+- [ ] Review and complete the Multiple Closure Status toolkit.
+- [ ] Review and complete the Non-Initiation Assessment toolkit.
+- [ ] Review and complete the Closure Decision Assessment toolkit.
+- [ ] Review and complete the Contemporaneous Evidence Register toolkit.
+- [ ] Review and complete the Subsequent Evidence Register toolkit.
+- [ ] Review and complete the Independent Examination Comparison toolkit.
+- [ ] Review and complete the Family Communication Assessment toolkit.
+- [ ] Review and complete the Public Narrative Assessment toolkit.
+- [ ] Review and complete the Reconsideration Assessment toolkit.
+- [ ] Review and complete the Specialist Review Requirement toolkit.
+- [ ] Review and complete the Congressional Oversight Question toolkit.
+- [ ] Review and complete the Overall Closure Assessment toolkit.
+- [ ] Restore any compressed or omitted fields from the original plan.
+- [ ] Provide appropriate usage guidance.
+- [ ] Demonstrate application through substantive case-specific working.
+- [ ] Preserve the existing reusable toolkit structures rather than unnecessarily regenerating them.
+
+## 24 — Specialist, Family And Community Labour
+
+- [ ] Expand the dedicated recognition of specialist labour.
+- [ ] Recognise the distinct contributions of forensic practitioners, investigators and legal specialists.
+- [ ] Recognise the contributions of psychologists, bereavement researchers, sociologists and epidemiologists.
+- [ ] Recognise the contributions of journalists, archivists and independent community researchers.
+- [ ] Recover original attribution and methodological context for Strange Fruit Map.
+- [ ] Recover original attribution and methodological context for Found Hanging.
+- [ ] Recover attribution for other relevant independent civic research.
+- [ ] Recognise the administrative, evidential, financial and emotional labour undertaken by families.
+- [ ] Preserve the original governing instruction concerning complexity, specialist expertise and respect for specialist labour.
+- [ ] Avoid expecting families or community researchers to substitute for inadequately provided institutional functions.
+
+## 25 — Responsible Reporting Of Closure
+
+- [ ] Expand the standalone responsible reporting section.
+- [ ] Distinguish preliminary findings from final determinations.
+- [ ] Distinguish medical classification from criminal attribution.
+- [ ] Distinguish investigative, prosecutorial and administrative closure.
+- [ ] Distinguish administrative finality from substantive resolution.
+- [ ] Examine appropriate reporting of material evidential uncertainty.
+- [ ] Examine journalistic responsibilities concerning subsequent developments and corrections.
+- [ ] Recognise independently supported original determinations and verified corrective improvements.
+- [ ] Examine appropriate continuing scrutiny where material questions remain unresolved.
+- [ ] Connect reporting guidance to developed case-specific reporting histories.
+- [ ] Preserve responsible suicide-reporting safeguards and family privacy.
+- [ ] Recover and substantively cross-reference What Good Reporting Would Ask.
+
+## 26 — Sources And Further Reading
+
+- [ ] Develop the existing recovery inventory into a substantive verified source architecture.
+- [ ] Recover original case records and precise document locators.
+- [ ] Recover original judgments, statutes and operative regulations.
+- [ ] Recover applicable professional investigative and forensic standards.
+- [ ] Recover original independent oversight reports and recommendation identifiers.
+- [ ] Recover original specialist psychological and bereavement literature.
+- [ ] Recover original sociological and racial trauma literature.
+- [ ] Recover original procedural justice and institutional legitimacy research.
+- [ ] Recover original responsible reporting guidance and publication histories.
+- [ ] Recover original evidential integrity standards and specialist research.
+- [ ] Recover original community documentation and attribution.
+- [ ] Replace general source leads with original documents and precise references.
+- [ ] Reconcile duplicate case-specific URLs while preserving original register identifiers.
+- [ ] Distinguish recovered sources from independently verified claims.
+- [ ] Preserve all outstanding source recovery and verification requirements.
+
+## 27 — Technical And Polaris House Style
+
+- [ ] Correct duplicated punctuation following names ending in Jr.
+- [ ] Harmonise inherited table labels where they function as headings.
+- [ ] Apply Title Case consistently to all H1–H6 headings and expandable summary labels.
+- [ ] Verify Markdown table structure and rendering.
+- [ ] Verify balanced expandable section tags and appropriate Markdown spacing.
+- [ ] Verify expandable rendering in the intended publication environment.
+- [ ] Check Constellations against the canonical Visual Palette.
+- [ ] Complete Footer cross-references to Reassurance Requires Evidence and What Good Reporting Would Ask.
+- [ ] Verify all relative repository paths and Return To breadcrumbs.
+- [ ] Preserve canonical Polaris creation and update metadata.
+- [ ] Preserve Constellations, Stardust, Footer and the survivor sovereignty statement.
+- [ ] Preserve UTF-8 encoding and verify Unicode rendering.
+
+## 28 — Final Research And Publication Assurance
+
+- [ ] Complete direct reconciliation against V1.13.
+- [ ] Verify original closure authorities, dates, scope and documented reasoning.
+- [ ] Complete contemporaneous and subsequent evidence assurance.
+- [ ] Complete legal and jurisdictional assurance.
+- [ ] Complete forensic and specialist examination assurance.
+- [ ] Complete psychological and sociological literature assurance.
+- [ ] Complete statistical and comparative assurance.
+- [ ] Complete narrative and responsible reporting assurance.
+- [ ] Identify outstanding questions requiring independent specialist review.
+- [ ] Verify that no unsupported common cause, racial motive, institutional complicity or technological mechanism has been attributed to the SET cases.
+- [ ] Verify that no case has been classified as prematurely closed without sufficient case-specific evidence.
+- [ ] Confirm substantive integration of the original primary and supporting research allocations.
+- [ ] Undertake a final additive gap analysis against the complete original node plan.
+- [ ] Confirm that no substantive research, unresolved question or outstanding verification requirement has been lost.
+- [ ] Preserve the original 131-task research denominator without treating publication completion tasks as additional original research assignments.
+- [ ] Complete final research, evidential, legal, specialist and publication assurance before treating the node as complete.
+
+-->
+
 # 🫥 Premature Closure
 **First created:** 2026-12-22 | **Last updated:** 2026-12-22  
 *Examining the distinction between administrative finality, evidential resolution and justice.*
