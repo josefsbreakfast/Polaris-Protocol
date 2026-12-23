@@ -1,6 +1,6 @@
-# 📚👀 AA vs AI — Knowledge, labour and the commercial enclosure of the information commons
+# 📚👀 AA vs AI  
 **First created:** 2026-12-18 | **Last updated:** 2026-12-23
-*Intellectual freedom, collective knowledge, commercial concentration and intergenerational stewardship in a global digital environment.*
+*Knowledge, labour and the commercial enclosure of the information commons.*
 
 ---
 
