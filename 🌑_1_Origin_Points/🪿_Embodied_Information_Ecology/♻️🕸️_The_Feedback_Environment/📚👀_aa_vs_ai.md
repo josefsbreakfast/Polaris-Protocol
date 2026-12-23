@@ -10,9 +10,11 @@ Yet AI is fine?
 
 Anna’s Archive is the starting point, not the entirety of the argument. The question is whether the institutions acquiring, transforming and monetising collective knowledge face obligations proportionate to those imposed on people seeking independent access to it. Copyright and creative remuneration matter. So do working-class intellectual autonomy, independent verification and the ability to participate without institutional permission.
 
-This node brings together the original AA vs AI draft and The Price of Enclosure, extending their analysis into communications history, political economy, classical philosophy and institutional design. It distinguishes documented findings, inherited reporting, hypotheses and proposals. The December 2026 material and financial figures are carried forward from the recovered drafts, not independently reverified in this edition. No allegation of coordinated enforcement follows from commercial benefit.
+This node brings together communications history, political economy, classical philosophy, and institutional design. No allegation of coordinated enforcement is required for commercial benefit.
 
-The constructive question is what we can build together: an information environment that rewards labour without making intellectual life conditional on wealth or ideological affiliation.
+The constructive question is what we can build together: an information environment that rewards labour without making intellectual life conditional on wealth or ideological affiliation.  
+
+And also, once we have burned down Alexandria, from where will I receive my sweet, succulent memes?  
 
 ---
 
