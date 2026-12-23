@@ -90,7 +90,7 @@ The table below therefore distinguishes three things that must not be collapsed:
 | S02-01 | The original six-page Pressley coalition letter has been recovered. It is dated 8 September 2026 and was published by the issuing office on 10 September. | Developments Since August 2026; Master Correspondence Matrix; Sources And Further Reading | Not separately located | **Substantive output reconstructed.** Preserve the original file, publication record and version metadata. |
 | S02-02 | The letter establishes Representative Ayanna Pressley and fifty-nine colleagues as signatories. A complete signatory-to-committee-membership crosswalk has not been reconstructed. | September 2026 chronology; Master Correspondence Matrix | Not separately located | **Partial output reconstructed.** Extract all sixty names from the signed letter and verify contemporaneous committee memberships from original House and Senate records. |
 | S02-03 | The coalition requested comprehensive federal investigation; independent and documentary review with family permission; systematic data collection; reports to Congress; and continuing contact. | September 2026 chronology; Substantive Questions Raised; Correspondence And Response Matrix | Not separately located | **Substantive output reconstructed.** Complete a clause-level request matrix against the original letter before certification. |
-| S02-04 | The recovered coalition letter contains no fixed response date. It requests regular scheduled contact. Deadlines in the Crockett and Green correspondence cannot be established without their full attachments. | Deadlines And Silence; Master Correspondence Matrix | Not separately located | **Partial output reconstructed.** Preserve the negative finding for the Pressley letter and recover the other original letters. |
+| S02-04 | The Pressley coalition requested regular scheduled contact without specifying an interval or a fixed date. The Crockett and Green letters also give no fixed response deadline. | Deadlines And Silence; Master Correspondence Matrix; Letter Provenance And Delivery Register | Not separately located | **Documentary finding reconstructed.** Original agency acknowledgements and substantive responses remain open. |
 | S02-05 | Secondary reporting records DOJ receipt and reports that the lead office had not received a substantive response at that time. No original DOJ or FBI acknowledgement or comprehensive substantive answer has been recovered. | October 2026 chronology; Institutional Responses; Correspondence And Response Matrix | Not separately located | **Partial output reconstructed.** Obtain original delivery, acknowledgement, briefing and response records. |
 | S02-06 | No resulting federal investigation or review has been established in the sources presently recovered. | Institutional Responses; Commitments And Implementation Matrix; Outstanding Congressional Questions Matrix | Not separately located | **Open negative-search result.** Recover DOJ and FBI screening, referral and disposition records and check for GAO, inspector-general or NIJ work. |
 | S02-07 | Subsequent activity presently recovered includes the distinct Green request of 9 September, later reporting of DOJ receipt, the Legal Defense Fund's December priorities and the 22 December renewed public call. The full congressional follow-up chain is not established. | Developments Since August 2026; Master Correspondence Matrix | Not separately located | **Partial output reconstructed.** Search member, leadership and committee records and preserve every follow-up document separately. |
@@ -186,6 +186,69 @@ Appropriations provide another form of scrutiny. Congress may require reports, a
 Congress may request work from GAO, inspectors general or other independent bodies where their jurisdiction and methodology fit the question. It may also create a temporary commission by legislation. None of these mechanisms should be described as independent assurance until the reviewer, scope, access, conflicts and reporting arrangements are known.
 
 The power to ask a question is not the same as the power to decide an individual criminal case. But jurisdictional limits do not excuse Congress from examining whether the federal system is performing its own functions.
+
+### 🧭 Committee Jurisdiction And Available Process
+
+The governing question is not simply whether “Congress” can act. It is which chamber, committee or subcommittee possesses jurisdiction over the subject; whether the proposed act is voluntary oversight, compulsory process, authorising legislation or appropriations; and whether the applicable rules have been adopted for the Congress in which the act occurs.
+
+The following map records the principal routes available under the 119th Congress's operative materials. It does not confer exclusive jurisdiction. A single institutional problem may engage several committees, but each committee must act within its own jurisdiction and procedures.[^28]
+
+| Congressional Route | Principal Subject Within This Programme | Available Institutional Work | Boundary To Preserve |
+|---|---|---|---|
+| **House And Senate Judiciary Committees** | DOJ, FBI, federal criminal law, civil rights, constitutional protections, federal courts and relevant enforcement authorities | Hearings, document and testimony requests, committee investigation, compulsory process under applicable rules, authorising legislation and continuing enforcement oversight | Judiciary oversight can test policy, process and performance; it cannot direct a predetermined prosecution or make a medicolegal finding |
+| **House Oversight And Government Reform; Senate Homeland Security And Governmental Affairs; Permanent Subcommittee On Investigations** | Government operations, interagency coordination, records, statistics, management, expenditure, programme administration and recurring implementation failures | Cross-agency investigation, performance examination, hearings, documents, testimony, GAO-facing oversight and compulsory process under applicable committee rules | Broad government-operations jurisdiction does not itself create criminal jurisdiction or substitute for a specialist scientific examination |
+| **House Energy And Commerce; Senate Health, Education, Labor And Pensions** | HHS, CDC, public health, mental-health research and prevention, surveillance and relevant programme implementation | Public-health hearings, data and programme scrutiny, authorising legislation, implementation oversight and requests for independent evaluation | Population-level recognition and programme oversight do not determine the facts of an individual death |
+| **House Science, Space, And Technology; Senate Commerce, Science, And Transportation** | NIST, scientific standards, measurement, forensic research, technical infrastructure and relevant data systems | Scientific hearings, standards and research oversight, authorising legislation and examination of federal technical capacity | Standards oversight should not be presented as accreditation of a particular laboratory, method or case conclusion |
+| **House And Senate Appropriations — Commerce, Justice, Science** | DOJ, FBI, NIJ, NIST, the Commission on Civil Rights and related justice and science provision | Budget hearings, appropriations, lawful conditions, explanatory language, expenditure scrutiny and reporting requirements | An appropriation is not an obligation, outlay, completed programme or demonstrated protective result |
+| **House And Senate Appropriations — Labor, Health And Human Services, Education** | HHS, CDC, NIH, SAMHSA and relevant mental-health, research, surveillance and prevention provision | Budget hearings, appropriations, lawful conditions, programme reporting and examination of implementation | Funding totals alone do not establish accessibility, equity, scientific adequacy or effectiveness |
+
+House Rule X assigns the Judiciary Committee jurisdiction including civil liberties, constitutional amendments and criminal law enforcement, while Rule XI authorises committees and subcommittees to conduct investigations and require testimony or documents by subpoena or otherwise, subject to the House and committee rules.[^28] Senate Rule XXV allocates subject-matter jurisdiction and Rule XXVI requires committees to adopt and publish their own procedural rules.[^29]
+
+That chamber-level authority must be read with the committee's own rules. The 119th House Judiciary rules permit the chair to authorise and issue subpoenas under the conditions stated there.[^30] Senate Judiciary's rules separately govern committee subpoenas and depositions.[^31] House Oversight, HSGAC and other committees use their own adopted procedures; authority cannot be inferred merely from a member's committee membership or from another committee's practice.[^32]
+
+### 📜 Compulsory Process Is Institutionally Held
+
+The documentary record should distinguish each escalation step:
+
+| Process | What It Establishes | What It Does Not Establish |
+|---|---|---|
+| **Individual or coalition letter** | Members have placed questions or requested action on the record | Committee adoption, compulsory force or an agency duty to accept the letter's factual premises |
+| **Committee request** | The committee or authorised leadership has requested information within an identified oversight purpose | Legal compulsion unless the request is supported by compulsory process |
+| **Briefing or hearing invitation** | Congress seeks explanation or testimony | A finding, a compulsory appearance or an adjudicated conclusion |
+| **Committee subpoena** | Testimony or documents have been formally required under applicable chamber and committee rules | Compliance, public disclosure, waiver of lawful privilege or resolution of an enforcement dispute |
+| **Subpoena enforcement** | The institution has taken additional steps to secure compliance | Automatic success; enforcement route, authority and remedies require separate verification |
+| **Legislation** | A chamber or Congress has considered or enacted a legal response, depending on status | Implementation, appropriation, expenditure or effectiveness |
+
+House Rule XI supplies general subpoena authority, but committee rules determine who may authorise or issue a subpoena and what notice, vote or delegation is required. The distinction is visible within the same chamber: the 119th House Appropriations rules require a majority committee vote with a majority present unless the authority has been delegated to the chair, and state that enforcement occurs only as authorised or directed by the House.[^33] Committee power is therefore not a personal power that every member carries independently.
+
+Senate practice is likewise committee-specific. The standing rules authorise committees to investigate matters within their jurisdiction and require published committee rules; individual committees then prescribe their own subpoena procedures.[^29] The research register must record the rule, authorising act, issuing officer, scope, return date, service, response and any enforcement step rather than compressing all of that into the word “subpoena.”
+
+### 💰 Authorisation, Appropriation And Financial Receipts
+
+Article I's appropriations requirement makes Congress central to federal financial provision, but four different questions must remain separate:
+
+1. **Authorisation:** does law establish or permit the programme, activity, standard or reporting duty?
+2. **Appropriation:** did Congress enact budget authority for the relevant fiscal year and account?
+3. **Execution:** were funds apportioned, allocated, obligated and outlaid for the stated purpose?
+4. **Result:** did the funded activity produce accessible, equitable and independently demonstrable protection?
+
+The House Appropriations Committee describes its work as the annual allocation of discretionary federal funding accompanied by oversight of agencies and programmes.[^34] Its Commerce, Justice, Science subcommittee covers DOJ and the FBI, while its Labor, Health and Human Services, Education subcommittee covers the principal HHS institutions relevant here; the Senate uses corresponding appropriations subcommittees.[^35]
+
+Appropriations materials can require or request reports, identify staffing expectations, restrict transfers and expose differences between a budget request and enacted provision. They should be traced through bill text, enacted law, committee reports, explanatory statements, operating plans and expenditure records. Report language and explanatory statements must not be described as statutory text unless they were enacted as such. Nor should a programme-wide total be presented as funding for this concern unless the account, programme, period and use are established.
+
+### 🗓️ Authority At The Congressional Handover
+
+The 119th Congress's rules and committee records govern actions taken during its term. They do not automatically establish the leadership, membership, subcommittee structure, delegated subpoena authority or agenda of the 120th Congress.
+
+At handover, the research must therefore preserve:
+
+- the chamber and committee rules under which each 119th-Congress act occurred;
+- the member's status at the date of the act;
+- whether an act belonged to an individual member, coalition, subcommittee, full committee or chamber;
+- any unfinished request, subpoena, report, bill or appropriation question; and
+- the 120th Congress's adopted rules, organised committees and delegations once they exist.
+
+An expected chair, prospective committee assignment or stated policy commitment may indicate a route for future scrutiny. It is not operative committee authority before the new Congress constitutes the committee and adopts the applicable rules.
 
 ### ⚖️ Constitutional And Jurisdictional Limits
 
@@ -458,16 +521,77 @@ Support does not confer ownership, access, authority, praise or immunity. Should
 
 ## 📍 The August 2026 Baseline
 
-The V1.13 workbook preserves 24 August 2026 as a critical research checkpoint. The original Section 02 instructions have now been recovered, but their corresponding August outputs have not yet been completely reconstructed. This node therefore does not manufacture a false closed baseline from later material.
+The baseline contains two adjacent documentary moments which must not be collapsed:
 
-What can presently be established is that, by 24 August:
+1. **Evidence-register cut-off — 23 August 2026.** The original workbook was seeded with a study window ending on 23 August. Its later Change Log expressly records that 24 August was outside that initial coverage.
+2. **Congressional-notice cut-off — 24 August 2026.** The Legal Defense Fund's dated letter was sent by email to the four congressional leaders and copied to the House Oversight and Senate Judiciary leadership. This is the first recovered document in the present record that placed the specific cross-case concern and proposed federal response before congressional leadership.[^6]
 
-- civil-rights organisations and families had raised concerns about multiple deaths and the adequacy of state and local investigation;
-- the Legal Defense Fund had addressed congressional leadership directly;
-- the request concerned both individual scrutiny and systemic data collection; and
-- the question had moved from community and media attention into a formal congressional record.
+The later V1.13 workbook is not itself an August artefact. It preserves the seed's metadata, later amendments and a change history from which the earlier position can be bounded. It cannot be read backwards as though every case, source, conclusion or assurance field visible in December was known on 23 or 24 August.
 
-Later documents must not be backdated into that baseline. A fact learned in September or December cannot silently become something known in August.
+### 🧱 Baseline Admission Rule
+
+The baseline admits a proposition only where at least one of the following is true:
+
+- it appears in an original document dated and transmitted no later than 24 August 2026;
+- it appears in a source published and available no later than that date; or
+- a later preservation record proves the earlier document's date and contents without importing the later author's subsequent knowledge.
+
+Later reporting may be used to recover or authenticate an earlier event, but it must be labelled **retrospective confirmation**. It cannot establish that Congress, the original researchers or an institution knew the later fact at the August cut-off. A later change to an investigation may be compared with the baseline, never inserted into it.
+
+### 📚 Evidence-Register Position At 23 August
+
+The recovered workbook history establishes the following bounded research position:
+
+| Baseline Element | Position At 23 August 2026 | Assurance Limit |
+|---|---|---|
+| **Study window** | 20 January 2025 through 23 August 2026 | This was a discovery window, not an incidence denominator |
+| **Case admission** | A working register of reported Black people found deceased by hanging, with a stricter subset where a tree was reliably confirmed | Inclusion did not establish homicide, racial motive, a common mechanism or investigative failure |
+| **Search activity** | Broad exact-phrase, regional and state-group discovery searches were logged on 23 August; known cases were also source-hardened | Search-engine coverage was not exhaustive local, police, coroner or medical-examiner coverage |
+| **Source quality** | Official, local and contemporaneous sources were preferred; family, community, press and institutional accounts were preserved as separately attributed evidence | Several final medicolegal records and primary investigative documents remained unavailable |
+| **Case position** | Official conclusions, family concerns and unresolved investigative questions were kept separate | A family dispute did not disprove an official finding; an official preliminary statement did not substitute for a final competent record |
+| **Original denominator** | The December workbook does not safely certify the exact number of records present in the August seed without the original seeded file | Later additions and reclassifications must not be subtracted by guesswork |
+| **Immediate gap** | The workbook history explicitly identifies 24 August as outside the original search coverage | The LDF letter and any source first encountered through it require their own dated admission record |
+
+This is enough to reconstruct the method and epistemic boundary of the seed. It is not enough to certify an August case total from the December workbook. Preserving that unresolved denominator is more accurate than manufacturing a number by reversing later rows whose full version history is incomplete.
+
+### ✉️ Congressional Position At 24 August
+
+The LDF letter establishes that, by 24 August:
+
+- LDF had formally notified the Speaker of the House, House Minority Leader, Senate Majority Leader and Senate Minority Leader;
+- the House Oversight chair and ranking member and Senate Judiciary chair and ranking member were copied;
+- LDF alleged a cross-case problem involving suspicious or unexplained deaths of Black people and questioned the adequacy and impartiality of some state and local investigations;
+- the letter asked Congress to establish a temporary commission through enacted legislation;
+- the proposed commission would investigate qualifying deaths, review relevant state and local investigations, examine evidence handling, witness interviews and investigative resources, and publish its findings;
+- LDF also asked Congress to authorise NIJ to track, examine and collect relevant data transparently and systematically; and
+- LDF requested an opportunity to meet congressional members or staff.[^6]
+
+This was an **external civil-rights request received by congressional leadership**, not yet a congressional finding, committee investigation, hearing, bill, appropriation or use of compulsory process. The letter's case descriptions, numerical claims and characterisations of investigative conduct remained attributed advocacy claims pending source-by-source verification. Copying committee leaders did not itself place the request on a committee agenda or establish committee adoption.
+
+### 🚧 What Was Not Yet In The Baseline
+
+The following developments are excluded from the August baseline even where they concern an earlier death:
+
+| Later Development | Earliest Relevant Date In The Recovered Record | Correct Treatment |
+|---|---|---|
+| Crockett request to DOJ | 2 September 2026 | Subsequent congressional development |
+| Pressley coalition letter to DOJ and the FBI | 8 September 2026; published 10 September | Subsequent congressional development |
+| Green request for a joint hearing | 9 September 2026 | Subsequent congressional development |
+| Later medicolegal or investigative findings, including the September homicide classification in the Fortune investigation | 10 September 2026 onwards | Later case development; compare with the August pending position |
+| The Upper Marlboro death added to the register | 20 September 2026 | Post-baseline case; do not add to the seed cohort |
+| Reported DOJ receipt or the later absence of a publicly located substantive response | Reported after the September correspondence | Response chronology, not August knowledge |
+| October and November searches for hearings, reviews or agency action | October–November 2026 | Later negative-search results, not proof of the August position |
+| LDF priorities for the 120th Congress and the renewed December call | December 2026 | Later advocacy and handover evidence |
+| Incoming 120th-Congress composition, leadership expectations or rules | Established, anticipated or adopted after the baseline | Transition record only; never August authority |
+| Historical, quantitative and case records added in later workbook versions | V1.3 onwards | Later research layers with their own provenance and assurance status |
+
+### 🧾 Baseline Conclusion
+
+At the close of 24 August 2026, the defensible conclusion is narrow:
+
+> A source-limited evidence register existed through 23 August. On 24 August, LDF formally asked congressional leadership to create a commission and authorise systematic NIJ data work concerning suspicious deaths of Black people. The recovered record does not establish that Congress had adopted the factual premises, opened a committee investigation, introduced commission legislation, scheduled a hearing, exercised compulsory process or received an institutional response by that cut-off.
+
+Every later claim in this node must therefore answer two questions: **when did the underlying event occur, and when did the relevant institution or researcher first have reliable evidence of it?** Event date and knowledge date are not interchangeable.
 
 ## 📅 Developments Since August 2026
 
@@ -475,15 +599,15 @@ Later documents must not be backdated into that baseline. A fact learned in Sept
 
 On 24 August, the Legal Defense Fund wrote to the Speaker of the House, House Minority Leader, Senate Majority Leader and Senate Minority Leader. It asked Congress to create a commission to investigate unexplained or suspicious deaths of Black people, review relevant state and local investigations, make findings public and authorise the National Institute of Justice to collect data transparently and systematically.[^6]
 
-The letter proposed a review concerned with investigative thoroughness, bias, evidence handling, witness interviews, resources and family concerns. Its factual case accounts remain claims within an advocacy document until verified against primary case records. The letter itself is nevertheless primary evidence that congressional leadership was formally put on notice.
+The letter proposed a review concerned with investigative thoroughness, bias, evidence handling, witness interviews, resources and family concerns. Its factual case accounts remain claims within an advocacy document until verified against primary case records. The letter records the request and names its intended recipients. Its first page records email as the transmission method. Recipient-side confirmation remains unlocated.
 
 ### 🗓️ September 2026
 
-On 2 September, Representative Jasmine Crockett, Ranking Member of the House Judiciary Subcommittee on Oversight, asked DOJ to examine whether deaths treated as isolated incidents might disclose racial animus or systemic investigative failure. An official office summary has been located; the complete signed letter remains a recovery item for this node.[^7]
+On 2 September, Representative Jasmine Crockett, Ranking Member of the House Judiciary Subcommittee on Oversight, asked DOJ to examine whether deaths treated as isolated incidents might disclose racial animus or systemic investigative failure. The signed four-page letter also asks about DOJ data and prior inquiries, FBI criteria for reviewing local suicide determinations, and recurring forensic or investigative features. It gives no fixed reply date. The office published its release on 2 September. The full letter was inspected through the Black Male Archives copy.[^7]
 
 On 8 September, Representative Ayanna Pressley and fifty-nine colleagues wrote to the Attorney General and FBI Director. The original six-page letter has been recovered. It demanded comprehensive federal investigation, independent and documentary review with family permission, systematic data collection, reporting to Congress and continuing contact.[^5]
 
-On 9 September, Representative Al Green wrote to House and Senate leadership requesting a joint hearing into reports of possible extrajudicial killings of Black Americans found hanging. The issuing office's public record has been located; the underlying signed correspondence should be preserved in the document archive.[^8]
+On 9 September, Representative Al Green wrote to House and Senate leadership requesting a joint hearing into reports of possible extrajudicial killings of Black Americans found hanging. The office published the signed two-page letter and reported sending it that day. The letter itself is dated 9 September, although the PDF filename begins with 9.8.26. It sets no hearing date or reply deadline.[^8]
 
 These interventions are related but not identical. Crockett directed attention to DOJ pattern analysis and investigative failure. Pressley's coalition made a multi-part demand to DOJ and the FBI. Green asked congressional leadership for a hearing. They should not be collapsed into one event.
 
@@ -491,7 +615,7 @@ These interventions are related but not identical. Crockett directed attention t
 
 No original October congressional hearing, commission enactment or comprehensive agency response has been located during this drafting pass. That is a publication status, not proof of inactivity. The original Section 02 October output and committee records remain to be reconciled.
 
-Secondary reporting later stated that DOJ confirmed receipt of the Pressley letter and that the lead office had not received a substantive response at the time of reporting.[^9] The acknowledgement itself and any internal or later response should be obtained before publication.
+The Associated Press reported, citing Pressley's office, that DOJ had confirmed receipt of the Pressley letter and that the office was still awaiting a response when AP reported it. The report provides no independent FBI receipt.[^9] The acknowledgement itself and any internal or later response should be obtained before publication.
 
 ### 🗓️ November 2026
 
@@ -510,11 +634,24 @@ On 22 December, the family of Nolan Wells, the NAACP and civil-rights leaders pu
 | Date | Origin | Recipient | Principal Request | Deadline | Response Position | Source Status |
 |---|---|---|---|---|---|---|
 | 24 Aug 2026 | Legal Defense Fund | Four congressional leaders | Create commission; review investigations; public findings; NIJ data collection | None located | No completed commission located | Original located |
-| 2 Sep 2026 | Rep. Jasmine Crockett | Attorney General; Assistant Attorney General for Civil Rights | DOJ pattern and investigative-failure examination | Recover letter | Substantive response not located | Official summary located |
+| 2 Sep 2026 | Rep. Jasmine Crockett | Todd W. Blanche and Harmeet K. Dhillon, DOJ | Federal pattern review, data, inquiries and review criteria | No fixed date | Receipt and substantive reply unlocated | Office release and signed archive copy |
 | 8 Sep 2026 | Rep. Ayanna Pressley + 59 members | Attorney General; FBI Director | Federal investigations; independent reviews; data; reports to Congress; scheduled updates | No explicit date in letter | Receipt reported; substantive answer not located | Original located; response secondary |
-| 9 Sep 2026 | Rep. Al Green | House and Senate leadership | Joint hearing | Recover letter | Hearing not located | Official summary located |
+| 9 Sep 2026 | Rep. Al Green | Johnson, Thune, Jeffries and Schumer | Joint hearing | No fixed date | Recipient acknowledgement and hearing unlocated | Office release and signed House-hosted PDF |
 | Dec 2026 | Legal Defense Fund | Incoming 120th Congress | DOJ oversight; civil-rights capacity; commission legislation | Incoming term | Prospective | Original organisational priority located |
 | 22 Dec 2026 | Wells family, NAACP and civil-rights leaders | Congress | Commission and hearings | None reported | Prospective | Secondary report; original event pending |
+
+### 📨 Letter Provenance And Delivery Register
+
+Checked on 23 December 2026. Each row records the dated document, the source that made it public, and the strongest evidence of transmission or receipt. The letters establish what was asked. Delivery, a substantive answer and any action taken each require their own record.
+
+| Letter Date | Signatory And Routing | Public Record And Version | Dispatch Or Receipt Evidence | Response Timing |
+|---|---|---|---|---|
+| 24 Aug 2026 | Janai Nelson for the Legal Defense Fund to Mike Johnson, Hakeem Jeffries, John Thune and Charles Schumer. Copies listed for James Comer, Robert Garcia, Charles Grassley and Richard Durbin. | Seven-page [LDF-hosted PDF](https://www.naacpldf.org/wp-content/uploads/Letter-to-Congress-Letter-Re-Suspicious-Black-Deaths_8.24.26-1.pdf). LDF announced the congressional and UN submissions on 24 August in its [public release](https://www.naacpldf.org/press-release/ldf-calls-for-congressional-and-united-nations-investigations-into-suspicious-deaths-of-black-people-in-the-united-states/). The UN submission is a separate document. | The letter records email as the transmission method and LDF reported submitting it. Original outgoing email, delivery record and recipient acknowledgements unlocated. | No fixed deadline identified. |
+| 2 Sep 2026 | Jasmine Crockett, Ranking Member of House Judiciary's Oversight Subcommittee, to Todd W. Blanche and Harmeet K. Dhillon at DOJ. | [House office release](https://crockett.house.gov/media/press-releases/rep-crockett-demands-doj-investigate-alarming-pattern-possible-modern-day), 2 September, links an [office-supplied Drive file](https://drive.google.com/file/d/1Sl8FWGTqlKOwciPVVddl9lPAzol9ZQZY/view?usp=sharing). Verified the four pages and signature on the [Black Male Archives copy](https://blackmalearchives.org/wp-content/uploads/2026/09/rep-crockett-letter-to-doj-2026-09-02.pdf). Byte identity with the office-hosted file remains unverified. | Office announced the request. Transmission method, dispatch record and DOJ acknowledgement unlocated. | No fixed deadline. |
+| 8 Sep 2026 | Ayanna Pressley and 59 House colleagues to Todd W. Blanche at DOJ and Kash Patel at the FBI. | Six-page [Pressley-hosted PDF](https://pressley.house.gov/wp-content/uploads/2026/09/Pressley-Congressional-Letter-to-DOJ-and-FBI-on-Black-People-Found-Hanging-1.pdf), published by the [Pressley office](https://pressley.house.gov/2026/09/10/breaking-pressley-leads-nearly-60-lawmakers-demanding-investigation-into-black-people-found-hanging-invokes-legacy-of-lynching-in-america/) on 10 September. The [Clarke office release](https://clarke.house.gov/clarke-pressley-and-colleagues-demand-investigation-into-black-people-found-hanging-invokes-legacy-of-lynching-in-america/) on 10 September points to the same PDF. | The offices announced the letter on 10 September. AP attributed DOJ receipt to Pressley's office. Original acknowledgement, dispatch record and separate FBI receipt unlocated.[^9] | Regular scheduled contact requested, with no fixed date or interval. |
+| 9 Sep 2026 | Al Green to Mike Johnson, John Thune, Hakeem Jeffries and Chuck Schumer. | Signed two-page [House-hosted PDF](https://algreen.house.gov/sites/evo-subsites/algreen-evo.house.gov/files/evo-media-document/9.8.26-letter-to-congressional-leadership-re-recent-hangings-final.pdf) and [office release](https://algreen.house.gov/media/press-releases/congressman-al-green-sends-letter-house-and-senate-leadership-requesting-joint), both dated 9 September. The PDF filename retains 9.8.26. | Green's office reports dispatch on 9 September. Transmission method, original dispatch record and recipient acknowledgements unlocated. | No fixed hearing date or reply deadline. |
+
+The source links preserve the publication trail. A complete preservation record still requires archived source files with verified provenance and any available sent messages, delivery records or recipient acknowledgements. No direct DOJ or FBI acknowledgement or substantive reply to the Crockett or Pressley letters was located in this public-source pass.
 
 ### ❔ Substantive Questions Raised
 
@@ -724,7 +861,7 @@ Do not infer that every SET case received congressional attention. Do not republ
 
 ### 📨 The August-To-September Oversight Sequence
 
-The principal verified sequence begins with an external request to congressional leadership, develops through individual members' interventions and culminates in a sixty-member letter to DOJ and the FBI. It demonstrates recognition and specificity. The missing public response record prevents a conclusion about implementation or consequence.
+The principal sequence begins with LDF's request to congressional leadership on 24 August, followed by Crockett's 2 September request to DOJ. The Pressley coalition letter carries an 8 September date, Green requested a joint hearing on 9 September, and the Pressley coalition letter was published on 10 September. It demonstrates recognition and specificity. The missing public response record prevents a conclusion about implementation or consequence.
 
 <details>
 <summary>01 — Original Research Question</summary>
@@ -737,9 +874,9 @@ What concerns entered the congressional record after the August baseline, which 
 <summary>02 — Original Documentary Sources</summary>
 
 - 24 August 2026 Legal Defense Fund letter to congressional leadership — original located.
-- 2 September 2026 Crockett intervention — official summary located; attachment pending.
+- 2 September 2026 Crockett intervention — official release and signed four-page archive copy located.
 - 8 September 2026 Pressley coalition letter — original located.
-- 9 September 2026 Green request for joint hearing — official record located; attachment preservation pending.
+- 9 September 2026 Green request for joint hearing — official release and signed two-page House PDF located.
 - December 2026 LDF priorities — organisational publication located.
 
 </details>
@@ -853,10 +990,10 @@ The report does not establish the manner of any later death. It establishes that
 
 | Document | Original Recovered | Delivery/Receipt | Substantive Answer | Follow-Up | Verification Note |
 |---|---:|---:|---:|---:|---|
-| LDF to Congress, 24 Aug | Yes | Issued publicly | Not located | Renewed in Dec priorities | External request, not congressional finding |
-| Crockett to DOJ, 2 Sep | Pending attachment | Official publication | Not located | Coalition letter followed | Preserve separate intervention |
-| Pressley coalition to DOJ/FBI, 8 Sep | Yes | Secondary confirmation | Not located | Scheduled contact requested | No fixed deadline in recovered letter |
-| Green to leadership, 9 Sep | Pending attachment | Official publication | Hearing not located | Requires committee search | Request, not convened hearing |
+| LDF to Congress, 24 Aug | LDF-hosted PDF | Email stated on letter; recipient receipt unlocated | Not located | Renewed in Dec priorities | External request to Congress |
+| Crockett to DOJ, 2 Sep | Signed four-page archive copy | Office release; DOJ receipt unlocated | Not located | Coalition letter followed | Office source link identified; archive copy inspected |
+| Pressley coalition to DOJ/FBI, 8 Sep | Pressley-hosted PDF | AP reports DOJ receipt via Pressley's office; FBI receipt unlocated | Not located | Scheduled contact requested | No fixed deadline in recovered letter |
+| Green to leadership, 9 Sep | Signed House-hosted PDF | Office reports dispatch; recipient acknowledgement unlocated | Hearing not located | Requires committee search | Printed date and release both 9 Sep |
 
 ### ❔ Questions And Responsibilities Matrix
 
@@ -1126,6 +1263,19 @@ Do not use photographs of bodies or unnecessary method detail to manufacture ser
 - [Green Office Record, 9 September 2026](https://algreen.house.gov/media/press-releases/congressman-al-green-sends-letter-house-and-senate-leadership-requesting-joint)
 - [*Ring The Alarm: The Crisis Of Black Youth Suicide In America*](https://watsoncoleman.house.gov/imo/media/doc/full_taskforce_report.pdf)
 
+### 📜 Congressional Rules, Jurisdiction And Compulsory Process
+
+- [House Rules And Manual, 119th Congress](https://www.govinfo.gov/content/pkg/HMAN-119/pdf/HMAN-119.pdf)
+- [House Judiciary Committee Rules, 119th Congress](https://judiciary.house.gov/sites/evo-subsites/republicans-judiciary.house.gov/files/evo-media-document/119-hjc-rules_adopted.pdf)
+- [House Oversight And Government Reform Committee Rules, 119th Congress](https://oversight.house.gov/wp-content/uploads/2025/01/119th-Committee-Rules.pdf)
+- [House Appropriations Committee Rules, 119th Congress](https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/119th-rules.pdf)
+- [Standing Rules Of The Senate](https://www.rules.senate.gov/rules-of-the-senate)
+- [Senate Judiciary Committee Rules, 119th Congress](https://www.judiciary.senate.gov/imo/media/doc/119th_judiciary_rules.pdf)
+- [Senate Homeland Security And Governmental Affairs Committee Jurisdiction And Rules](https://www.hsgac.senate.gov/about/jurisdiction-and-rules/)
+- [House Appropriations Subcommittee On Commerce, Justice, Science Jurisdiction](https://appropriations.house.gov/subcommittees/commerce-justice-science-and-related-agencies)
+- [House Appropriations Subcommittee On Labor, Health And Human Services, Education Jurisdiction](https://appropriations.house.gov/subcommittees/labor-health-and-human-services-education-and-related-agencies)
+- [Senate Appropriations Subcommittee On Commerce, Justice, Science Jurisdiction](https://www.appropriations.senate.gov/subcommittees/commerce-justice-science-and-related-agencies/)
+
 ### 🔬 Historical Civil-Rights And Forensic Oversight
 
 - [U.S. Commission On Civil Rights, *Justice*, 1961](https://www.usccr.gov/files/historical/1961/61-004.pdf)
@@ -1164,11 +1314,11 @@ Do not use photographs of bodies or unnecessary method detail to manufacture ser
 - [ ] Recover and map the corresponding original outputs. *(All thirteen tasks are now mapped to the surviving record; the standalone original outputs remain unlocated.)*
 - [x] Create a bounded Section 02 task-to-output recovery map without treating the current synthesis as the missing original output package.
 - [x] Populate the historical civil-rights, under-protection and death-investigation precedent sequences from primary sources.
-- [ ] Reconcile committee jurisdiction, compulsory process and appropriations authorities against original congressional materials.
-- [ ] Reconstruct the August 2026 baseline without later contamination.
-- [ ] Preserve original versions and delivery records for every letter.
-- [ ] Recover the full Crockett and Green correspondence.
-- [ ] Obtain original DOJ and FBI acknowledgements and substantive responses.
+- [x] Reconcile committee jurisdiction, compulsory process and appropriations authorities against original congressional materials.
+- [x] Reconstruct the August 2026 baseline without later contamination.
+- [ ] Preserve original versions and delivery records for every letter. *(Four-letter provenance register populated. Complete source preservation and original transmission or receipt records remain open.)*
+- [x] Recover the full Crockett and Green correspondence. *(Crockett verified from a signed public archive copy. Green verified from the signed House-hosted PDF.)*
+- [ ] Obtain original DOJ and FBI acknowledgements and substantive responses. *(AP reports DOJ receipt of the Pressley letter via her office. Original receipt and response records remain unlocated.)*
 - [ ] Search committee records for hearings, briefings and requests.
 - [ ] Search bill text and the Congressional Record for commission activity.
 - [ ] Complete the § 249(a)(5) enforcement-history review.
@@ -1237,9 +1387,9 @@ congressional scrutiny, civil rights, equitable protection, Emmett Till Antilync
 [^4]: [18 U.S.C. § 249](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title18-section249&num=0&edition=prelim), including subsections (a)(5) and (b).
 [^5]: [Pressley coalition letter to DOJ and the FBI](https://pressley.house.gov/wp-content/uploads/2026/09/Pressley-Congressional-Letter-to-DOJ-and-FBI-on-Black-People-Found-Hanging-1.pdf), dated 8 September 2026 and published 10 September 2026.
 [^6]: Legal Defense Fund, [letter to congressional leadership concerning suspicious deaths of Black people](https://www.naacpldf.org/wp-content/uploads/Letter-to-Congress-Letter-Re-Suspicious-Black-Deaths_8.24.26-1.pdf), 24 August 2026.
-[^7]: Office of Representative Jasmine Crockett, [official summary of request to DOJ](https://crockett.house.gov/media/press-releases/rep-crockett-demands-doj-investigate-alarming-pattern-possible-modern-day), 2 September 2026.
-[^8]: Office of Representative Al Green, [official record of request for a joint hearing](https://algreen.house.gov/media/press-releases/congressman-al-green-sends-letter-house-and-senate-leadership-requesting-joint), 9 September 2026.
-[^9]: Associated Press reporting states that DOJ confirmed receipt and that Pressley's office had not received a substantive response at the time: [*Cases Of Black People Found Hanged In The US South Are A Reminder Of Nation's Lynching History*](https://apnews.com/article/1e48dfdcfe985506db17bbe5c4edb8dc), 2026. The original agency acknowledgement remains to be recovered.
+[^7]: Office of Representative Jasmine Crockett, [official summary of request to DOJ](https://crockett.house.gov/media/press-releases/rep-crockett-demands-doj-investigate-alarming-pattern-possible-modern-day), 2 September 2026. The [complete signed letter as archived by the Black Male Archives](https://blackmalearchives.org/wp-content/uploads/2026/09/rep-crockett-letter-to-doj-2026-09-02.pdf) is four pages.
+[^8]: Office of Representative Al Green, [official record of request for a joint hearing](https://algreen.house.gov/media/press-releases/congressman-al-green-sends-letter-house-and-senate-leadership-requesting-joint), 9 September 2026. See the [full signed House-hosted letter](https://algreen.house.gov/sites/evo-subsites/algreen-evo.house.gov/files/evo-media-document/9.8.26-letter-to-congressional-leadership-re-recent-hangings-final.pdf), two pages.
+[^9]: Associated Press reporting states that DOJ confirmed receipt and that Pressley's office had not received a substantive response at the time: [*Cases Of Black People Found Hanged In The US South Are A Reminder Of Nation's Lynching History*](https://apnews.com/article/1e48dfdcfe985506db17bbe5c4edb8dc), 2026. AP attributes its account of DOJ receipt to Pressley’s office. The original DOJ acknowledgement and any separate FBI receipt remain to be recovered.
 [^10]: Legal Defense Fund, [policy priorities for the incoming 120th Congress](https://www.naacpldf.org/press-release/ldf-releases-policy-priorities-for-incoming-congress-to-advance-the-rights-of-black-people/), 18 December 2026.
 [^11]: [*Family Of Nolan Wells Calls For Congressional Investigation Into Death*](https://www.theguardian.com/us-news/2026/dec/22/nolan-wells-congressional-investigation), *The Guardian*, 22 December 2026. This late-cut-off entry is retained as secondary reporting pending the original event record.
 [^12]: U.S. Commission on Civil Rights, [*Justice*](https://www.usccr.gov/files/historical/1961/61-004.pdf), 1961, especially findings concerning unlawful official violence, police connivance, incomplete federal investigation and deference to state authorities.
@@ -1258,5 +1408,13 @@ congressional scrutiny, civil rights, equitable protection, Emmett Till Antilync
 [^25]: Senate Committee on Commerce, Science, and Transportation, [*From The Lab Bench To The Courtroom: Advancing The Science And Standards Of Forensics*, S. Hrg. 113-274](https://www.govinfo.gov/content/pkg/CHRG-113shrg87927/html/CHRG-113shrg87927.htm), 26 June 2013, including testimony from the National Association of Medical Examiners.
 [^26]: House Committee on the Judiciary, Subcommittee on Crime, Terrorism, Homeland Security, and Investigations, [*To Examine The State Of Forensic Science In The United States*, Serial No. 115-8](https://www.govinfo.gov/content/pkg/CHRG-115hhrg26993/html/CHRG-115hhrg26993.htm), 28 March 2017.
 [^27]: U.S. Department of Justice, Civil Rights Division, [*Emmett Till Act (Cold Case Closing Memoranda)*](https://www.justice.gov/crt/emmett-till-act-cold-case-closing-memoranda), including the Department's account of the 1967 federal prosecution arising from the 1964 murders of James Chaney, Andrew Goodman and Michael Schwerner.
+[^28]: [House Rules And Manual, 119th Congress](https://www.govinfo.gov/content/pkg/HMAN-119/pdf/HMAN-119.pdf), Rule X, clause 1(l), and Rule XI, clauses 1(b) and 2(m). The House adopted its 119th-Congress rules through H. Res. 5 on 3 January 2025.
+[^29]: [Standing Rules Of The Senate](https://www.rules.senate.gov/rules-of-the-senate), especially Rules XXV and XXVI concerning committee jurisdiction, investigation and published committee procedure.
+[^30]: House Committee on the Judiciary, [Rules Of Procedure, 119th Congress](https://judiciary.house.gov/sites/evo-subsites/republicans-judiciary.house.gov/files/evo-media-document/119-hjc-rules_adopted.pdf), rule concerning subpoenas and compulsory process.
+[^31]: Senate Committee on the Judiciary, [Committee Rules, 119th Congress](https://www.judiciary.senate.gov/imo/media/doc/119th_judiciary_rules.pdf), including Rules IX and X governing subpoenas and depositions.
+[^32]: House Committee on Oversight and Government Reform, [Committee Rules, 119th Congress](https://oversight.house.gov/wp-content/uploads/2025/01/119th-Committee-Rules.pdf); Senate Committee on Homeland Security and Governmental Affairs, [Jurisdiction And Rules](https://www.hsgac.senate.gov/about/jurisdiction-and-rules/).
+[^33]: House Committee on Appropriations, [Rules, 119th Congress](https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/119th-rules.pdf), Rule 3 concerning subpoena authorisation, issuance and enforcement.
+[^34]: House Committee on Appropriations, [Committee Jurisdiction And Responsibilities](https://appropriations.house.gov/about/jurisdiction-and-responsibilities), explaining its appropriations and programme-oversight functions.
+[^35]: House Appropriations, [Commerce, Justice, Science](https://appropriations.house.gov/subcommittees/commerce-justice-science-and-related-agencies) and [Labor, Health and Human Services, Education](https://appropriations.house.gov/subcommittees/labor-health-and-human-services-education-and-related-agencies) subcommittee jurisdictions; Senate Appropriations, [Commerce, Justice, Science And Related Agencies](https://www.appropriations.senate.gov/subcommittees/commerce-justice-science-and-related-agencies/).
 
 _Last updated: 2026-12-23_
