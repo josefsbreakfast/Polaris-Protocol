@@ -1,4 +1,12 @@
+# ☎️ Before The Normies
+**First created:** 2026-12-17 | **Last updated:** 2026-12-23
+*A cultural history of networked computing, its original populations, competing aspirations and the conventions through which people learned to live together online.*
+
 <!-- 
+
+## Historical Task Snapshot — 2026-12-22
+
+The unchecked boxes below preserve the previous editorial state, not the current initial-research status. See the 2026-12-23 checkpoint before interpreting them.
 
 ## Outstanding Research Tasks
 
@@ -60,11 +68,7 @@
 ## Outstanding Source Verification
 
 
---> 
-
-# ☎️ Before The Normies
-**First created:** 2026-12-17 | **Last updated:** 2026-12-22
-*A cultural history of networked computing, its original populations, competing aspirations and the conventions through which people learned to live together online.*
+-->
 
 ## 🗺️ Introduction
 
@@ -75,6 +79,14 @@ Before the smartphone, the social media account and the commercially curated fee
 This history matters because contemporary cybercrime is not exclusively a technological phenomenon. It takes place within societies whose members have learned particular ways of communicating, acquiring status, interpreting authority and responding to opportunities. Some of those ways of behaving predate the technologies through which they are now expressed.
 
 The title is affectionate rather than exclusionary. The expansion of public access to computing was an extraordinary opportunity for education, creativity and participation. Earlier users were not inherently more intelligent or ethical. They were participants in different environments, with different constraints and expectations.
+
+### 👾 A Note For The Normies
+
+If you have never played Grand Theft Auto, written a program or encountered a bulletin board system, you are welcome here. The [parent constellation](../README.md) introduces the gaming metaphor, and the [Nerd To Normie Bilingual Dictionary](../📖_nerd_to_normie_bilingual_dictionary.md) provides terminology as you need it. You can dip in and out of the history without reading every technical explanation.
+
+Normie is rather like Muggle: a cultural distinction, with a degree of self-deprecation on the part of the people using it. We understand that you would probably have been picked first for the sports team at school. We get it. Whether it is a backhanded compliment or a backhanded insult remains under investigation.
+
+The history of computing is the substrate; the evolution of conduct is the research subject. Technological innovation, cultural innovation and criminal innovation are not interchangeable. The purpose of understanding the former two is not to criminalise them.
 
 ### A Framework For Reading The History
 
@@ -99,6 +111,27 @@ These questions recur throughout the node. The point is not simply to establish 
 Three additional dimensions deserve explicit attention: labour (whose work sustains the system), expertise (who can acquire and receive recognition for specialist knowledge), and protection (who can obtain effective safeguards and remedies). These are not interchangeable with access. A person can operate a system without owning it, understand it without being authorised to change it, and depend upon it without possessing an effective remedy when something goes wrong.
 
 The Grand Theft Metadata metaphor borrows from a game in which players navigate a simulated world and encounter escalating consequences for criminal conduct. Here the metaphor is a cultural translation device, not an allegation about gamers. The people affected by actual networked conduct are not simulated characters. Zero assumed cultural literacy is not zero assumed intelligence.
+
+### 🧬 Technological Biography And Formative Populations
+
+A technological biography asks how somebody came to know what they know: through household equipment, local industry, public infrastructure, school, employment, hobbies, friends or informal mentorship. Age alone cannot answer that question. Nor can an occupational title. These are proposed analytical dimensions, not a predictive model of conduct.
+
+| Dimension | Additional Question |
+|---|---|
+| Recognition | Whose knowledge was formally recognised? |
+| Autonomy | Who could act or learn independently? |
+| Remedies | Who could obtain correction when things went wrong? |
+
+```mermaid
+flowchart TD
+ A[Household and local infrastructure] --> F[Technological biography]
+ B[Education and employment] --> F
+ C[Play and informal learning] --> F
+ D[Time and material resources] --> F
+ E[Accessibility and mentorship] --> F
+```
+
+The populations who own, design, maintain and use a technology need not be the same. Their experiences can shape its conventions without determining the behaviour of every subsequent participant. The expanded technological biography research will examine these relationships further.
 
 ## ☎️ Before The Internet: The Telephone Network
 
@@ -143,6 +176,14 @@ Rural provision introduces a further distinction between the ability to pay and 
 Public telephone kiosks supplied access without private ownership. Their value included emergency communication and an alternative to household or employer-controlled equipment. A rarely used facility can retain substantial option value. Preserving the appearance of a telephone box is not necessarily preserving its communications function.
 
 Meaningful participation therefore includes availability, affordability, accessibility, reliability, privacy and autonomy. These are analytical dimensions, not a statement of any particular statutory universal service obligation. Account-holder statistics alone cannot establish who actually uses a service or who can use it independently.
+
+### The Financial Cost Of Curiosity
+
+For a dial-up user, buying a computer was only one component of the cost of participation. Installation, rental, equipment and metered calls could all matter. Reading a freely distributed publication, waiting for a transfer or making a technical mistake could consume paid connection time. Flat-rate and metered arrangements create different marginal costs; local and long-distance access can offer different opportunities.
+
+The relevant historical comparison is not simply price against gross earnings, but price against resources remaining after housing and essential expenditure. Household ownership does not establish that every household member can use the equipment independently. Broadcast distribution, including the historical research leads concerning teletext and broadcast software, offers a useful contrast to individually metered connections.
+
+The missing nerds are part of the history too. Genuine achievement by people who acquired expertise can coexist with unequal opportunities for others to acquire it. Historical tariffs and wage comparisons remain subject to source verification.
 
 ### The Women Who Operated The Information Infrastructure
 
@@ -208,6 +249,39 @@ Wartime engineering employment illustrates the distinction between equal wages a
 
 Workers also produce information about the institutions employing them. Collective salary comparisons, minutes and occupational testimony can reduce informational asymmetry between employer and employee. This is a historical analogue, not an identical instance, of context as collective bargaining power in contemporary loop engineering.
 
+### Engineering Work, Wartime Recruitment And Recognition
+
+Emergency recruitment can create opportunities to acquire specialist knowledge without creating permanent access to the occupation. Demobilisation can disperse technical populations and interrupt recognised careers even when their knowledge survives. Military rank, civilian grade, pay, pension entitlement and professional recognition must therefore be examined separately.
+
+The research register identifies wartime engineering assistants, women's military communications employment and the American Hello Girls as cases for documentary examination. Their precise employment and recognition histories should not be inferred from the fact of their technical contribution alone.
+
+### Automation And The Redistribution Of Labour
+
+The disappearance of a task is not necessarily the disappearance of a job; the disappearance of an opportunity for a future worker may never appear in redundancy statistics. Automation can redistribute work into maintenance, software, supervision, customer service and performance analysis. Redeployment can preserve employment without preserving the same career trajectory.
+
+The comparative research on American telephone automation by Feigenbaum and Gross is a priority full-text retrieval target for distinguishing incumbent workers from later entrants. British restructuring, international labour comparisons and offshoring require their own evidence rather than extrapolation from one national experience.
+
+### International Labour And The Geography Of Work
+
+Telecommunications can redistribute information-processing work across jurisdictions. Wage differentials, employment protections, local training and occupational classifications are relevant to who benefits from that redistribution. Inexpensive labour may influence decisions about substitution and automation, but the relative importance of labour cost and technical change must be established for particular cases.
+
+The comparative register includes Japan, India, Mexico, Uruguay and Argentina, alongside British and American histories. Race, class, disability and gender are research dimensions, not interchangeable explanations of occupational outcomes.
+
+### From Switchboards To The Analyst
+
+Private exchanges and commercial switchboards connect communications history with secretarial and administrative work. Punched-card systems, clerical records and office automation provide further routes into institutional computing. A department can inherit procedures and expertise without preserving the occupational status of the people who developed them.
+
+Analytical work also predates the professional title of analyst. Signals analysis, cryptanalysis, statistics, operations research and business systems analysis provide distinct historical routes to examine. Acquiring information, classifying it, interpreting it, recommending action and possessing authority to decide are different responsibilities. Automation can embed earlier analytical assumptions without making those assumptions correct.
+
+```mermaid
+flowchart LR
+ A[Information acquisition] --> B[Classification and interpretation]
+ B --> C[Evaluation and recommendation]
+ C --> D[Decision-making authority]
+```
+
+This is an illustrative division of responsibilities, not a claim that every institution organises work in this sequence.
+
 ### Formative Populations And Cultural Authority
 
 Ownership culture, engineering culture, workplace culture and user culture are distinct but interacting environments. Users can redefine a technology's purpose: social telephone use, community organisation and mutual assistance need not have been the purposes most valued by its original commercial designers.
@@ -231,6 +305,47 @@ Children should have opportunities to discover that they come from places that h
 Automatic switching changed the role of operators and the distribution of technical knowledge. Phreaking emerged in the context of telephone systems whose operation attracted specialist curiosity and whose charging arrangements could make access expensive. Experimentation, unauthorised charge avoidance and interpersonal intrusion are distinct activities.
 
 Unwanted calls, impersonation and eavesdropping also demonstrate that networked interpersonal harm predates the internet. A communications system can expand the ability to contact people without conferring permission to intrude upon them.
+
+### ⚙️ Switching, Signalling And The Redistribution Of Authority
+
+Switching connects communications pathways; transmission carries information; signalling coordinates the operation of the network. These functions can be organised differently. Manual, electromechanical, electronic and digital systems may coexist, and technological adoption need not be irreversible.
+
+The R01.3 register follows step-by-step and crossbar switching, electronic and hybrid exchanges, stored-program control and digitalisation. British TXE and System X, Bell System ESS, Ericsson AXE and French E10 are comparative research cases, not a verified deployment chronology in this edition. Erna Schneider Hoover's work is a source lead for examining women's participation in telecommunications computing.
+
+A programmable system can change behaviour through configuration as well as through changes to its program. Digitalisation, automation and privatisation are separate processes. Digital circuit switching is also not the same as packet switching. The distinction matters because changes in the organisation of a network can relocate authority and vulnerability without removing either.
+
+Communications networks can contain systems that govern their own operation and generate records of their performance. These records create new maintenance and analytical responsibilities. The creation of a technical occupation does not establish equal access to it.
+
+### 👾 The Phone Phreaks And Underground Publishing
+
+Phone phreaking provides a historical example of technical expertise acquired outside recognised employment. Its communities were not politically uniform. The research register identifies Joybubbles, disability-related participation, Youth International Party Line and TAP as routes into the history of accessible experimentation, political heterogeneity and underground publishing.
+
+Later electronic literary communities, including Cult of the Dead Cow, provide a route into the history of pseudonymous writing, humour, fiction, poetry and technical publication. A publication identity can survive migration between print, bulletin boards, distributed discussion and the Web. A founding date is not necessarily the date of the earliest surviving publication.
+
+Satirical performance, claims of capability, demonstrated capability and documented conduct must remain distinct. Neither media coverage nor official concern independently establishes the accuracy of an attributed capability. The detailed cultural history belongs in [👾 The Underground](./👾_the_underground.md). No operational exploitation instructions are required here.
+
+### 🔐 Confidentiality, Metering And Interception
+
+The telephone network illustrates an enduring privacy problem: an intermediary may have access to information that the communicating parties do not intend to disclose beyond the service's operational requirements. Billing records can acquire significance as information about relationships. Legitimate collection for one purpose does not establish legitimacy of subsequent use.
+
+The comparative legal research follows British administrative interception arrangements, the Birkett Report, *Malone*, subsequent interception legislation and later oversight; American research follows *Olmstead*, *Katz*, *Berger*, *Smith* and *Carpenter*, alongside statutory developments. These are retrieval routes, not a verified account of the holdings or present legal position. The later legal section retains responsibility for detailed legal interpretation.
+
+Technical permission, organisational permission and statutory authority are distinct. Even where authority exists, its conditions and the availability of independent review matter. Formal rights do not establish practical access to remedies. Aggregation may change the significance of records, but inferred relationships require evidential validation.
+
+### 🧶 What Telecommunications Bequeathed To Computing
+
+| Inheritance | Historical Question |
+|---|---|
+| Physical infrastructure | Who can connect and on what terms? |
+| Shared resources | Who allocates capacity? |
+| Switching and control | Where does operational authority reside? |
+| Occupational expertise | Who develops, transmits and receives recognition for knowledge? |
+| Tariffs | Who can afford sustained experimentation? |
+| Informal communities | How does knowledge travel outside institutions? |
+| Operational records | What information is produced about participation? |
+| Confidentiality and interception | Who can obtain protection and remedies? |
+
+These are connections to investigate, not a claim that computing simply replaced telephony. The institutional computing research begins with the people, procedures and material arrangements that already existed.
 
 ## 🧠 The Computer Before The Personal Computer
 
@@ -327,6 +442,12 @@ The distinction matters when considering generations of self-taught technical sp
 ### Domestic Access And Local Achievement
 
 Household equipment ownership does not establish independent access for every household member. Space, leisure, parental support and affordability influence participation. Local industrial and educational history can help explain how computing became available without treating later users as intellectually inferior.
+
+### 🧰 Learning By Making Things
+
+Access to a device, the ability to use it, understanding its operation, modifying it, repairing it and creating something with it are different dimensions of participation. They are not a hierarchy of users. A person need not become an engineer to have a legitimate interest in maintaining their own equipment.
+
+The proposed practical sovereignty research will examine how opportunities for independent experimentation change with technical and commercial arrangements. Play and curiosity need not be justified by commercial productivity. The proposed economic precarity research will examine affordable recreation, informal expertise and cultural refuge without assuming that deprivation produces expertise or that every community offers refuge.
 
 ## ☎️ Bulletin Board Systems
 
@@ -629,6 +750,14 @@ The resources at issue can include connectivity, computation, bandwidth, account
 
 From telegraphy through manual telephony, automatic switching, computerised services, offshoring and AI-mediated work, technological change has repeatedly altered the organisation of labour. At each stage, who performs the remaining work, how is it classified, who benefits and who bears the costs?
 
+### 🎓 Technical Education, Practical Sovereignty And Commercial Purpose
+
+A system can become easier to use while becoming harder to understand, maintain or adapt independently. That is a question for comparative historical research, not a universal judgement about newer technology. Proprietary arrangements, subscriptions, remote administration and changes in educational access may affect the opportunities through which specialist populations form.
+
+The proposed enclosure research asks who can acquire technical knowledge and on what terms. The practical sovereignty research asks what people can do independently with the technology they acquire. Commercial purpose drift asks whether changing provider incentives remain aligned with the purposes for which users originally purchased a service. These are related questions, but they should not be treated as established findings before the expanded research is undertaken.
+
+The educational treatment belongs principally in [🧶 Bridging The Digital Generation Gap](./🧶_bridging_the_digital_generation_gap.md); this node retains the historical foundations.
+
 ## 🧶 From The Original Populations To The Present
 
 The people who participated in computing cultures during the 1970s, 1980s and 1990s have not disappeared. Many are now members of older generations. Their knowledge may include technical infrastructure, historical community conventions and practical experience of earlier disputes concerning access, ownership and governance.
@@ -657,6 +786,21 @@ Understanding the history of the internet should make it easier to recognise con
 
 Knowing how to use the internet is not the same as understanding the society that built it. Equally, knowing its early infrastructure does not guarantee familiarity with contemporary digital cultures. Education should be reciprocal. Historical inheritance is not collective guilt, and technical curiosity is not evidence of criminal intent.
 
+### What Has Changed And What Has Not?
+
+| Dimension | Comparative Historical Question |
+|---|---|
+| Reach and scale | How far can conduct extend, and how many people can it affect? |
+| Persistence | How long can information remain available? |
+| Automation | How much activity requires direct human labour? |
+| Economics | Who pays, benefits and bears defensive costs? |
+| Identity | How are people represented and recognised? |
+| Authority | Who can intervene, and under what conditions? |
+| Protection | Who can obtain meaningful safeguards and remedies? |
+| Autonomy | Can people participate or disengage independently? |
+
+The distinction between a new capability and an established behaviour expressed through a new medium is central to the wider Grand Theft Metadata inquiry.
+
 ## 🗺️ Concluding Synthesis
 
 The history of computing is not simply the history of machines becoming smaller, faster and more widely available. It is also a history of people developing communities around those machines, negotiating access, inventing conventions, creating knowledge and arguing about who is entitled to do what.
@@ -681,6 +825,33 @@ flowchart TD
 This model proposes relationships to investigate, not an inevitable causal chain. The history of communications is a history of collective achievement, unequal opportunities and changing institutional arrangements. It can inform better governance without assigning individual culpability on the basis of demographic or cultural membership.
 
 ---
+
+<!--
+CURRENT RESEARCH CHECKPOINT — 2026-12-23
+Supersedes status labels in the preserved 2026-12-22 comments, not their research content.
+R01.1–R01.6: initial research undertaken; source verification and integration outstanding.
+R01.2a–s: initial research undertaken; individual deferred verification tasks remain open.
+R02–R17: initial research outstanding; next R02.
+Contextual high-water mark: 734; next entry: 735. Complete register recovery and audit outstanding.
+R01.2q entries 420–422 reconstructed; distinguish from verbatim recovery.
+RX01: 36 proposed tasks; RX02: 42; RX03: 60; RX04: 100. Total 238 proposed, not completed.
+V01–V10 and I01–I12 remain outstanding. Detailed checkpoint and source leads: notes.txt.
+No package evidence-closed. No independent source verification performed in this revision.
+Original task identifiers, historical comments and diagrams retained. New sections integrate conceptual findings and identify named cases as research leads. Full 75-section plan remains a prospective architecture, not a claim of completed research.
+
+research_checkpoint:
+  date: 2026-12-23
+  core_packages_total: 17
+  initial_pass_undertaken: [R01]
+  next_package: R02
+  contextual_high_water_mark: 734
+  next_contextual_entry: 735
+  contextual_audit_complete: false
+  expanded_proposed_tasks: {RX01: 36, RX02: 42, RX03: 60, RX04: 100}
+  verification: outstanding
+  integration: partial
+  evidence_closed: false
+-->
 
 <!--
 INTERNAL RESEARCH REGISTER — 2026-12-22
@@ -824,7 +995,7 @@ Selected direct retrieval targets (not a claim of consultation in this revision)
 ---
 
 ## ✨ Stardust
-internet history, telecommunications labour, computing culture, occupational segregation, hacker ethics, digital commons, netiquette, cultural cybernetics, embodied information, digital literacy
+internet history, telecommunications labour, computing culture, occupational segregation, hacker ethics, digital commons, netiquette, cultural cybernetics, embodied information, digital literacy, technological biography, occupational inheritance, historical under-ascertainment, technical education, practical sovereignty, commercial enclosure
 
 ---
 
@@ -852,4 +1023,4 @@ internet history, telecommunications labour, computing culture, occupational seg
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-22_
+_Last updated: 2026-12-23_
