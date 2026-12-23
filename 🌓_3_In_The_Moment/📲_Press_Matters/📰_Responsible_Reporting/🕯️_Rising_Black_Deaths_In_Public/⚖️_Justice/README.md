@@ -1,5 +1,5 @@
 # ⚖️ Justice
-**First created:** 2026-12-22 | **Last updated:** 2026-12-23
+**First created:** 2026-12-22 | **Last updated:** 2026-12-23  
 *Examining institutional responsibilities, equitable protection, investigative sufficiency and the pursuit of meaningful resolution.*
 
 ## 🛰️ Orientation
