@@ -277,11 +277,23 @@ Licensing may reward rights holders and improve lawful access. Its competition c
 
 ## 🌊 09 — Informational Empires And Linguistic Sovereignty
 
-Territorial empire and informational reach are not equivalent. Historical imperial communications linked administrative, military and commercial centres; modern media and AI can cross borders without territorial sovereignty. The comparison is useful when it asks who controls distribution, translation and access, not when it equates audience size with political dominion.
+Territorial empire and informational reach are not exactly the same. We can compare without needing to belittle either scenario.  
+
+Colonialism does, however, provide a lot of notes as to how to take resources quickly, and for maximal efficiency by the instigator. We would be remiss to ignore this history, as we would be remiss to ignore its moments of failure, as well as the history of resistance to this process.  
+
+America: you remind us every year that you do have some idea. We are sharing notes as people coming to terms with a post-colonial world, where we are still taught through a colonial lens. Dare I say it – *we can see why you made the big cup of tea in the harbour*.  
+
+Whilst colonial history often focuses on land and cash and trade assets, it does have a communications history.  
+
+Historical imperial communications linked administrative, military and commercial centres; modern media and AI can cross borders without territorial sovereignty. The comparison is useful when it asks who controls distribution, translation and access, not when it equates audience size with political dominion.  
+
+There are, of course, amazing stories of how this was evaded and resisted.  
+
+However, even today, a handful of languages have speaking dominance, due to centralisation of imperial communication, the history of colonial “education” (many systems were “reeducation” or were in large part derogatory to their students), and the lasting societal impact of those systems.  
 
 Anglophone knowledge is produced across many countries. English-language platforms can reach those populations while operating under a different jurisdiction. Minority-language communities may depend on translation, search and model support whose commercial incentives do not reflect their cultural needs. Editorial diversity can coexist with concentrated ownership.
 
-A defensible comparison would measure deduplicated audiences, language coverage, ownership, editorial autonomy and substitution options separately. No claim that a contemporary company exceeds the reach of a historical empire is established here.
+A defensible comparison would measure deduplicated audiences, language coverage, ownership, editorial autonomy and substitution options separately. No claim that a contemporary company exceeds the reach of a historical empire is established here.  
 
 ---
 
