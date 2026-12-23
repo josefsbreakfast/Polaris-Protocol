@@ -1,3 +1,379 @@
+<!-- 
+
+# 🐕 Sage For The Black Shuck — Expansion To-Do List
+
+**File:** 🐕_sage_for_the_black_shuck.md
+**Status:** First analytical skeleton — expansion required
+**Gap check:** 2026-12-23
+**Primary destination:** ♻️🧿_Observation_Becomes_Intervention
+
+## 🛡️ Production Safeguards
+
+- [ ] Preserve the existing manuscript as the baseline.
+- [ ] Restore the agreed subsection architecture.
+- [ ] Preserve original authorial reasoning, humour and survivor voice.
+- [ ] Distinguish established facts, allegations, interpretations and hypotheses.
+- [ ] Verify external sources before presenting research claims as findings.
+- [ ] Retain existing substantive material during expansion.
+- [ ] Avoid replacing developed arguments with summary paragraphs.
+- [ ] Maintain British English and title-case headings.
+- [ ] Maintain the Italian port investigation as the humanitarian anchor.
+- [ ] Preserve the nine-part architecture and primary routing.
+
+## 🔮 Batch 01 — Contemporary Corporate Spirituality
+
+### Sections 1–3
+
+- [ ] G01.1 — Establish the full December 2026 reporting chronology.
+- [ ] G01.2 — Develop individual profiles of Chamberlin, Angelo, Groover and Jeon.
+- [ ] G01.3 — Construct a practitioner–client relationship matrix distinguishing private consultations from corporate commissions.
+- [ ] G01.4 — Examine the reported OpenAI creative-team astrology session and its organisational context.
+- [ ] G01.5 — Develop historical comparisons involving John Dee, Louise McWhirter, Joan Quigley and Jane Parish's research.
+- [ ] G01.6 — Expand spirituality as a constraint upon power versus an instrument of power.
+- [ ] G01.7 — Develop a framework for evaluating the intended outcomes of spiritual consultancy.
+- [ ] Complete R01 — Contemporary Corporate Spirituality.
+- [ ] Complete R02 — Historical Spiritual Consultancy.
+- [ ] Integrate verified findings into Sections 1–3.
+
+## ☎️ Batch 02 — Technical And Subcultural History
+
+### Sections 4–8
+
+- [ ] G02.1 — Research PODSnet, FidoNet, MAGICK and digital Books of Shadows.
+- [ ] G02.2 — Distinguish early networked computing, counterculture and military-funded research.
+- [ ] G02.3 — Develop the Satanic Panic as a formative cultural experience for generations of technical workers.
+- [ ] G02.4 — Expand Cult of the Dead Cow's history, humour and technical culture.
+- [ ] G02.5 — Examine ASCII, bandwidth constraints, spam and pre-algorithmic attention economies.
+- [ ] G02.6 — Establish the circulation history and uncertain provenance of Grave Robbing For Morons.
+- [ ] G02.7 — Examine commercialised transgressive curiosity and horror-film marketing.
+- [ ] G02.8 — Develop Highgate's burial infrastructure, neglect, vandalism and subsequent stewardship.
+- [ ] G02.9 — Identify and examine the visual-facilitation practitioners and literature discussed.
+- [ ] G02.10 — Develop British/Commonwealth professional knowledge distribution versus US-centred search visibility.
+- [ ] Complete R03 — Early Networked Computing.
+- [ ] Complete R04 — Transgressive Media.
+- [ ] Complete R05 — Creative Consultancy.
+- [ ] Integrate verified findings into Sections 4–8.
+
+## ⚓ Batch 03 — Meanwhile, At An Italian Port
+
+### Sections 9–12
+
+- [ ] G03.1 — Establish the dated Italian reporting chronology from October to December 2026.
+- [ ] G03.2 — Identify original journalists, publications, parliamentary questions and complainants.
+- [ ] G03.3 — Verify ferrous scrap trade statistics, historical baselines and destination changes.
+- [ ] G03.4 — Examine Turkish trade restrictions as a possible explanatory variable.
+- [ ] G03.5 — Examine Euro-Med reporting and distinguish material recovery in Gaza from individual consignment provenance.
+- [ ] G03.6 — Examine Brindisi and Porto Marghera investigations and discrepancies between reported inspection findings.
+- [ ] G03.7 — Examine customs disclosure restrictions and reported administrative proceedings.
+- [ ] G03.8 — Construct an evidence matrix separating established facts, allegations, disputed findings and unknowns.
+- [ ] G03.9 — Develop appropriate forensic examination objectives, specialist disciplines and preservation requirements.
+- [ ] G03.10 — Examine potential offences involving the treatment, removal, transportation and commercial processing of human remains.
+- [ ] G03.11 — Examine relevant ICRC customary rules and ICJ orders.
+- [ ] G03.12 — Develop independent humanitarian access and independent site-selection requirements.
+- [ ] G03.13 — Expand Cyprus, missing persons and the fig tree as a literary witness.
+- [ ] G03.14 — Examine Spain's Amnesty Law, Historical Memory Law and Democratic Memory Law.
+- [ ] G03.15 — Develop the neuropsychological distinction between immediate survival, autobiographical memory and longer-term integration.
+- [ ] Complete R06 — Italian Scrap Investigation.
+- [ ] Complete R07 — Forensic And International Legal Obligations.
+- [ ] Complete R09 — Memory And Bereavement.
+- [ ] Integrate verified findings into Sections 9–12.
+- [ ] Recheck that suspected human remains are not presented as confirmed findings.
+- [ ] Recheck that material recovery in Gaza is not conflated with verified Italian consignment provenance.
+
+## 🕯️ Batch 04A — Religious Ethics, Language And Ursula
+
+### Sections 13–16
+
+- [ ] G04.1 — Develop kavod ha-met, tum'at met, met mitzvah, kevurah and nivul ha-met.
+- [ ] G04.2 — Examine distinctions concerning kohanim, ritual impurity and the treatment of non-Jewish dead.
+- [ ] G04.3 — Examine Jewish military religious jurisprudence and the historical treatment of enemy dead.
+- [ ] G04.4 — Develop selective religious reasoning, including the Shabbat humanitarian-access comparison.
+- [ ] G04.5 — Expand Christian burial traditions, Joseph of Arimathea, the women at the tomb and relics.
+- [ ] G04.6 — Examine human and animal remains within different magical traditions without homogenising them.
+- [ ] G04.7 — Distinguish acknowledging material significance from treating material respectfully.
+- [ ] G04.8 — Develop language, naming, manifestation, baptism and embodied linguistic practice.
+- [ ] G04.9 — Examine the material infrastructure and environmental consequences of computational language production.
+- [ ] Expand 16.9 — Poor Unfortunate Souls: The Voice As Consideration.
+- [ ] G10.1 — Develop voice as consideration and the material exchanged for access.
+- [ ] G10.2 — Develop voice as identity, expression, recognition and relational capacity.
+- [ ] G10.4 — Examine voice as an instrument of influence through Ursula's deployment of Vanessa.
+- [ ] G10.6 — Develop information asymmetry and unequal understanding of contractual consequences.
+- [ ] G10.7 — Examine conditional access and additional vulnerabilities created through participation.
+- [ ] G10.10 — Distinguish contractual entitlement from equitable exchange and moral legitimacy.
+- [ ] Complete R08 — Religious And Magical Ethics.
+- [ ] Integrate verified findings into Sections 13–16.
+
+## 🧿 Batch 04B — Spiritual Proportionality And Folklore
+
+### Sections 17–21
+
+- [ ] G04.10 — Expand preventative healthcare analogies: bone reserves, strength, pelvic-floor health and psychological resilience.
+- [ ] G04.11 — Develop post-quantum cryptography and preventative security investment.
+- [ ] G04.12 — Distinguish warding from incident response and examine retrospective intervention limitations.
+- [ ] G04.13 — Research Operation Cone Of Power, including Gardner, Valiente, Hutton, Heselton, Phillips and Callow.
+- [ ] G04.14 — Establish Lana Del Rey's involvement and the chronology of the 2017 political binding rituals.
+- [ ] G04.15 — Research WITCH's origins, subsequent revivals and competing political magical practices.
+- [ ] G04.16 — Develop feminist, queer, Black, Indigenous and sex-worker contributions to digital cultural infrastructure.
+- [ ] G04.17 — Examine data-centre development on culturally, ecologically and spiritually significant landscapes.
+- [ ] G04.18 — Develop the Irish fairy-fort analogy and distinguish apology, restitution and restraint.
+- [ ] G04.19 — Examine regional Black Shuck traditions and the limitations of reconstructing oral histories.
+- [ ] G04.20 — Examine animistic cosmologies and the limitations of cross-cultural supernatural classifications.
+- [ ] G04.21 — Distinguish beginner-level spiritual practice from institutional protective capacity.
+- [ ] Expand Where's Your Fucking Fullback? as an argument about defence in depth.
+- [ ] Expand Britain Is Not Objecting To The Robes.
+- [ ] Expand Return To Sender.
+- [ ] Expand Saruman Is Burning Sage At Orthanc.
+- [ ] Preserve the distinction between folkloric ambiguity and canonical fictional lore.
+- [ ] Examine British wolf ecology without asserting an unverified origin for Black Shuck traditions.
+- [ ] Preserve the possibility that surviving accounts concern different beings or traditions.
+- [ ] Develop restraint as a legitimate response to uncertainty.
+- [ ] Complete R15 — Political Witchcraft And Collective Agency.
+- [ ] Complete relevant elements of R16 — Folklore And Historical Ecology.
+- [ ] Integrate verified findings into Sections 17–21.
+
+## 🧠 Batch 05 — Cognitive And Cybernetic Mechanisms
+
+### Sections 22–28
+
+- [ ] G05.1 — Develop the input–processing–feedback–translation diagnostic framework.
+- [ ] G05.2 — Examine spiritual bypassing literature and limitations of organisational application.
+- [ ] G05.3 — Develop compartmentalisation, externalisation and reassurance versus integration.
+- [ ] G05.4 — Examine the corporate translation layer and what may be removed at each stage.
+- [ ] G05.5 — Develop defamiliarisation, discomfort, cognitive flexibility and moral imagination.
+- [ ] G05.6 — Examine expectancy, credibility, ritual, embodied cognition and mortality salience.
+- [ ] G05.7 — Research recommendation systems, spiritual content and women's digital participation.
+- [ ] G05.8 — Examine contextual corrections and longitudinal interactions as potentially valuable contributions.
+- [ ] G05.9 — Verify provider-specific training policies, model cards and consent mechanisms.
+- [ ] G05.10 — Verify reported executive use of LLMs as decision-support and reflective instruments.
+- [ ] G05.11 — Design a reproducible prompt-testing methodology for recursive spiritual recommendations.
+- [ ] G05.12 — Develop longer-term organisational recovery and the risks of premature return to existing operating conditions.
+- [ ] Expand 26.11 — Ursula Has Acquired A Rather Substantial Voice Portfolio.
+- [ ] G10.3 — Develop voice as productive capital and the economic value of acquired linguistic capabilities.
+- [ ] G10.5 — Examine accumulation across multiple contributors and transactions.
+- [ ] G10.8 — Develop the hypothetical recursive dependency mechanism.
+- [ ] G10.9 — Examine collective bargaining and the difference between individual and population-level negotiation.
+- [ ] Distinguish training, fine-tuning, evaluation, retrieval, memory and product feedback.
+- [ ] Distinguish learned linguistic capabilities from literal voice cloning.
+- [ ] Distinguish contribution acquisition from confiscation of expressive capacity.
+- [ ] Expand the original cybernetic Mermaid diagram.
+- [ ] Expand the Ursula feedback Mermaid diagram.
+- [ ] Mark unverified causal pathways explicitly.
+- [ ] Complete R10 — Cognitive Mechanisms.
+- [ ] Complete R17 — Cybernetic Feedback.
+- [ ] Complete R17a — Linguistic Productive Capital, Consent And Contributor Bargaining Power.
+- [ ] Integrate verified findings into Sections 22–28.
+
+## 🧮 Batch 06 — Shared Reality And Institutional Trust
+
+### Sections 29–37
+
+- [ ] G06.1 — Distinguish epistemic fragmentation, contested representation and material reality.
+- [ ] G06.2 — Construct a comparative chronology of the two December news stories.
+- [ ] G06.3 — Examine search optimisation, indexing, syndication and narrative displacement.
+- [ ] G06.4 — Develop the comparison between Satanic Panic and War on Terror classification cultures.
+- [ ] G06.5 — Examine automated classification, false positives and consequential return pathways.
+- [ ] G06.6 — Distinguish public criticism, political opposition and security threats.
+- [ ] G06.7 — Develop commercial participation versus democratic authorisation.
+- [ ] G06.8 — Develop procedural pluralism and administrative accommodation of different worldviews.
+- [ ] G06.9 — Examine HMRC and Treasury functions, public confidence evidence and administrative failures.
+- [ ] G06.10 — Distinguish trust in administration from agreement with policy.
+- [ ] G06.11 — Develop engineered affinity versus institutional trustworthiness.
+- [ ] G06.12 — Develop science as directed inquiry, creative experimentation, independent verification and correction.
+- [ ] Expand Based HMRC, Basically.
+- [ ] Expand Radical Inclusivity, Ruthless Arithmetic.
+- [ ] Expand Freedom Of Belief, Consistency Of Arithmetic.
+- [ ] Develop predictability, legibility, contestability and correctability as distinct institutional properties.
+- [ ] Preserve the distinction between predictable administration and substantively just administration.
+- [ ] Expand You Don't Actually Need Us To Like You.
+- [ ] Develop the Super Furry Animals cultural reference.
+- [ ] Explicitly connect engineered affinity to the Ursula contractual analogy.
+- [ ] Complete R11 — Information Ecology.
+- [ ] Complete R18 — Institutional Trust.
+- [ ] Integrate verified findings into Sections 29–37.
+
+## 🛑 Batch 07 — Humanitarian Safeguarding And Recovery
+
+### Sections 38–43
+
+- [ ] G07.1 — Develop cessation as a positive intervention in harmful feedback systems.
+- [ ] G07.2 — Distinguish humanitarian, industrial and technological de-escalation.
+- [ ] G07.3 — Examine pandemic-era institutional reorganisation, including benefits and harms.
+- [ ] G07.4 — Develop disability, caring responsibilities and previously excluded labour populations.
+- [ ] G07.5 — Examine organisational slack, redundancy, maintenance and recovery capacity.
+- [ ] G07.6 — Establish existing legal obligations concerning occupied Palestinian territory.
+- [ ] G07.7 — Construct a structured map of AI's operational, infrastructural, financial and political relationships with military activity.
+- [ ] G07.8 — Distinguish unresolved legal proceedings from affirmative exoneration.
+- [ ] G07.9 — Develop scrutiny without requiring political or ideological conversion.
+- [ ] G07.10 — Examine Iran and wider regional de-escalation.
+- [ ] G07.11 — Verify US military suicide surveillance, population definitions, baselines and trends.
+- [ ] G07.12 — Examine veterans' healthcare, preventable harm and continuity of care.
+- [ ] G07.13 — Identify and verify the personalised-prosthetics example and surrounding technological community.
+- [ ] G07.14 — Develop rest without exoneration as an institutional and humanitarian principle.
+- [ ] Preserve the distinction between personnel welfare and military readiness.
+- [ ] Develop technology serving identifiable human needs as a positive counterexample.
+- [ ] Expand Taking Two Fucking Seconds.
+- [ ] Complete R12 — Organisational Resilience.
+- [ ] Complete R14 — Democratic And Humanitarian Safeguarding.
+- [ ] Complete R19 — Military Personnel And Veterans.
+- [ ] Integrate verified findings into Sections 38–43.
+
+## 🌍 Batch 08 — Strategic Interdependence
+
+### Sections 44–48
+
+- [ ] G08.1 — Develop strategic endurance and competing industrial time horizons.
+- [ ] G08.2 — Examine comparative institutional and industrial capacity.
+- [ ] G08.3 — Develop the strategic consequences of self-inflicted exhaustion.
+- [ ] G08.4 — Examine Russian exploitation of vulnerabilities without assuming Russian authorship of domestic failures.
+- [ ] G08.5 — Examine Ukraine, European security and transatlantic political dependencies.
+- [ ] G08.6 — Develop private technology providers as critical national infrastructure.
+- [ ] G08.7 — Examine human reliability within security-critical systems.
+- [ ] G08.8 — Examine European basing, logistics, intelligence and diplomatic support for US operations.
+- [ ] G08.9 — Distinguish strategic independence from denial of interdependence.
+- [ ] G08.10 — Examine shareholder incentives, externalised costs and long-term commercial viability.
+- [ ] Expand Your Corporate Culture Is Becoming Our Infrastructure.
+- [ ] Expand Stevenage (Nuclear Armed).
+- [ ] Preserve the Atlantic motorway-services analogy.
+- [ ] Distinguish documented policy, political rhetoric, threatened changes and prospective concerns.
+- [ ] Expand Convenience Is A Dangerous Drug.
+- [ ] Complete R13 — Strategic Endurance.
+- [ ] Complete R20 — Transatlantic Strategic Interdependence.
+- [ ] Integrate verified findings into Sections 44–48.
+
+## 🐓 Batch 09 — Reckoning And Conclusion
+
+### Sections 49–52
+
+- [ ] G09.1 — Develop different lived histories of technological development.
+- [ ] G09.2 — Examine unequal access to information, opportunity, decision-making and institutional power.
+- [ ] G09.3 — Develop the burden of knowledge without speculative attribution of individual guilt.
+- [ ] G09.4 — Develop reckoning as acknowledgement, restitution and changed conduct.
+- [ ] G09.5 — Examine Baba Yaga's different roles across surviving Slavic traditions.
+- [ ] G09.6 — Distinguish accountability from annihilation.
+- [ ] G09.7 — Develop restraint as a legitimate response to incomplete knowledge.
+- [ ] G09.8 — Restore the fuller narrative return to the Italian port and the people whose remains may be at issue.
+- [ ] Expand Whatever Deal With The Devil You Think You've Made.
+- [ ] Expand Insurmountable Does Not Mean Irreparable.
+- [ ] Connect Ursula's bargain to the concluding discussion of reckoning.
+- [ ] Preserve the distinction between fictional bargains and actual institutional conduct.
+- [ ] Preserve You Do Not Have To Follow The Black Dog.
+- [ ] Preserve Exasperation Is Not Hatred.
+- [ ] Complete remaining elements of R16 — Folklore And Historical Ecology.
+- [ ] Integrate verified findings into Sections 49–52.
+- [ ] Preserve the final return to the unresolved cargo question.
+
+## 🧾 Batch 10 — Evidence, Glossary And Protocol Integrity
+
+### Sections 53–54
+
+- [ ] Consolidate all twenty principal research workstreams and R17a.
+- [ ] Record completed research tasks and outstanding questions.
+- [ ] Construct a claim-level source apparatus.
+- [ ] Verify publication dates, author names and source titles.
+- [ ] Distinguish primary sources, secondary interpretations and original analytical propositions.
+- [ ] Verify legal citations and procedural status.
+- [ ] Verify statistical baselines and population definitions.
+- [ ] Verify historical and folkloric claims.
+- [ ] Verify corporate training and data-use policies.
+- [ ] Preserve explicit uncertainty around unverified causal pathways.
+- [ ] Expand the conceptual vocabulary.
+- [ ] Add linguistic productive capital.
+- [ ] Add voice as consideration.
+- [ ] Add information asymmetry.
+- [ ] Add conditional access.
+- [ ] Add recursive dependency.
+- [ ] Add procedural pluralism.
+- [ ] Add institutional reliability.
+- [ ] Add engineered affinity.
+- [ ] Add preventative debt.
+- [ ] Add epistemic restraint.
+- [ ] Add cessation as intervention.
+- [ ] Add rest without exoneration.
+- [ ] Add reckoning without destruction.
+
+## 🔗 Cross-Reference And Cultural Routing
+
+- [ ] Verify the relative path to Before The Normies.
+- [ ] Verify the relative path to Embodied Information Ecology.
+- [ ] Verify the relative path to Observation Becomes Intervention.
+- [ ] Verify the relative path to Robot Weddings.
+- [ ] Verify the relative path to Nerd To Normie Bilingual Dictionary.
+- [ ] Verify the relative path to Press Matters.
+- [ ] Verify the relative path to Responsible Reporting.
+- [ ] Verify the relative path to Rising Black Deaths In Public.
+- [ ] Verify the relative path to Our Context Our Choice.
+- [ ] Verify the relative path to Every VA User Profile Has A Ring.
+- [ ] Insert the Spotify URL for 🐓 Baba Yaga.
+- [ ] Include Sage by be steadwell.
+- [ ] Include If You Don't Want Me To Destroy You by Super Furry Animals.
+- [ ] Include Poor Unfortunate Souls from The Little Mermaid.
+- [ ] Verify cultural references and attribution.
+- [ ] Preserve the rooster emoji for the Baba Yaga playlist.
+
+## 🛡️ Final Evidence Integrity Review
+
+- [ ] Confirm suspected human remains are not presented as confirmed findings.
+- [ ] Confirm individual cargo provenance is not asserted without evidence.
+- [ ] Confirm potential post-mortem offences are not presented as adjudicated offences.
+- [ ] Confirm temporal proximity is not presented as evidence of coordinated narrative displacement.
+- [ ] Confirm gendered spiritual participation is not presented as deliberate training-data targeting without evidence.
+- [ ] Confirm executive LLM consultations are not presented as established causes of spiritual procurement.
+- [ ] Confirm spiritual consultancy is not presented as replacing operational security controls without evidence.
+- [ ] Confirm individual executives are not remotely diagnosed or assigned unverified motives.
+- [ ] Confirm military suicide trends are supported by appropriate surveillance data.
+- [ ] Confirm institutional trust claims are supported by relevant evidence.
+- [ ] Confirm fictional and folkloric analogies remain distinguishable from empirical findings.
+- [ ] Confirm uncertainty is preserved within substantive sections rather than confined to endnotes.
+
+## 🎛️ Final Polaris Protocol Review
+
+- [ ] Verify emoji-prefixed H1.
+- [ ] Verify creation and update metadata.
+- [ ] Verify italic scope summary.
+- [ ] Verify orientation.
+- [ ] Add the missing dedicated Key Features section.
+- [ ] Verify title-case headings throughout.
+- [ ] Verify subsection numbering and hierarchy.
+- [ ] Verify survivor voice fidelity.
+- [ ] Verify forensic and authorial dual register.
+- [ ] Verify Mermaid syntax and rendering.
+- [ ] Verify Constellations against the visual palette.
+- [ ] Update Stardust.
+- [ ] Verify relative cross-reference links.
+- [ ] Verify return breadcrumbs.
+- [ ] Verify survivor sovereignty line.
+- [ ] Verify final update metadata.
+- [ ] Repeat the hardened EIE routing test against the completed manuscript.
+- [ ] Confirm primary destination remains justified by the dominant explanatory mechanism.
+
+## 🔍 Final Integration And Gap Check
+
+- [ ] Compare the expanded manuscript against the complete 54-section editorial plan.
+- [ ] Reconcile all 121 original identified gap items.
+- [ ] Verify completion of additional integration and protocol tasks.
+- [ ] Identify any remaining compressed arguments.
+- [ ] Identify accidental omissions introduced during expansion.
+- [ ] Remove unnecessary duplication without eliminating deliberate narrative returns.
+- [ ] Verify continuity between the nine principal parts.
+- [ ] Verify Ursula's integration across language, training, institutional power and reckoning.
+- [ ] Verify the Italian port investigation remains the humanitarian centre.
+- [ ] Verify the conclusion retains its material focus.
+- [ ] Produce a final outstanding-issues register.
+- [ ] Conduct a final survivor-voice fidelity review.
+- [ ] Generate the complete updated Markdown file.
+- [ ] Generate an identical UTF-8 plain-text download.
+- [ ] Verify both files contain the complete manuscript.
+- [ ] Verify neither file has been truncated.
+
+## 📍 Final Repository Destination
+
+🌑_1_Origin_Points/
+🪿_Embodied_Information_Ecology/
+♻️🧿_Observation_Becomes_Intervention/
+🐕_sage_for_the_black_shuck.md
+
+--> 
+
 # 🐕 Sage For The Black Shuck
 **First created:** 2026-12-23 | **Last updated:** 2026-12-23  
 *Corporate spirituality, material responsibility, institutional reliability and the possibility of reckoning without further destruction.*
