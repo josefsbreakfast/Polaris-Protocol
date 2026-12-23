@@ -91,7 +91,7 @@ The table below therefore distinguishes three things that must not be collapsed:
 | S02-02 | The letter establishes Representative Ayanna Pressley and fifty-nine colleagues as signatories. A complete signatory-to-committee-membership crosswalk has not been reconstructed. | September 2026 chronology; Master Correspondence Matrix | Not separately located | **Partial output reconstructed.** Extract all sixty names from the signed letter and verify contemporaneous committee memberships from original House and Senate records. |
 | S02-03 | The coalition requested comprehensive federal investigation; independent and documentary review with family permission; systematic data collection; reports to Congress; and continuing contact. | September 2026 chronology; Substantive Questions Raised; Correspondence And Response Matrix | Not separately located | **Substantive output reconstructed.** Complete a clause-level request matrix against the original letter before certification. |
 | S02-04 | The Pressley coalition requested regular scheduled contact without specifying an interval or a fixed date. The Crockett and Green letters also give no fixed response deadline. | Deadlines And Silence; Master Correspondence Matrix; Letter Provenance And Delivery Register | Not separately located | **Documentary finding reconstructed.** Original agency acknowledgements and substantive responses remain open. |
-| S02-05 | Secondary reporting records DOJ receipt and reports that the lead office had not received a substantive response at that time. No original DOJ or FBI acknowledgement or comprehensive substantive answer has been recovered. | October 2026 chronology; Institutional Responses; Correspondence And Response Matrix | Not separately located | **Partial output reconstructed.** Obtain original delivery, acknowledgement, briefing and response records. |
+| S02-05 | Secondary reporting records DOJ receipt and reports that the lead office had not received a substantive response at that time. No original DOJ or FBI acknowledgement or comprehensive substantive answer has been recovered. | September 2026 chronology; Institutional Responses; Correspondence And Response Matrix | Not separately located | **Partial output reconstructed.** Obtain original delivery, acknowledgement, briefing and response records. |
 | S02-06 | No resulting federal investigation or review has been established in the sources presently recovered. | Institutional Responses; Commitments And Implementation Matrix; Outstanding Congressional Questions Matrix | Not separately located | **Open negative-search result.** Recover DOJ and FBI screening, referral and disposition records and check for GAO, inspector-general or NIJ work. |
 | S02-07 | Subsequent activity presently recovered includes the distinct Green request of 9 September, later reporting of DOJ receipt, the Legal Defense Fund's December priorities and the 22 December renewed public call. The full congressional follow-up chain is not established. | Developments Since August 2026; Master Correspondence Matrix | Not separately located | **Partial output reconstructed.** Search member, leadership and committee records and preserve every follow-up document separately. |
 | S02-08 | A joint hearing was requested; commission legislation was requested; no responsive hearing record or enacted commission has been located; and appropriations follow-up remains unreconciled. | Hearings And Specialist Testimony; Legislative Developments; Legislative Development Matrix | Not separately located | **Partial output reconstructed.** Search committee calendars and archives, Congress.gov, the Congressional Record and primary appropriations materials. |
@@ -566,7 +566,9 @@ The LDF letter establishes that, by 24 August:
 - LDF also asked Congress to authorise NIJ to track, examine and collect relevant data transparently and systematically; and
 - LDF requested an opportunity to meet congressional members or staff.[^6]
 
-This was an **external civil-rights request received by congressional leadership**, not yet a congressional finding, committee investigation, hearing, bill, appropriation or use of compulsory process. The letter's case descriptions, numerical claims and characterisations of investigative conduct remained attributed advocacy claims pending source-by-source verification. Copying committee leaders did not itself place the request on a committee agenda or establish committee adoption.
+This was an **external civil-rights request addressed to congressional leadership**, not yet a congressional finding, committee investigation, hearing, bill, appropriation or use of compulsory process. The letter's case descriptions, numerical claims and characterisations of investigative conduct remained attributed advocacy claims pending source-by-source verification. Copying committee leaders did not itself place the request on a committee agenda or establish committee adoption.
+
+The baseline also includes the 12 August Congressional Black Caucus (CBC) request for an independent federal review of Nolan Wells’ disappearance and death. DOJ’s press confirmation of receipt was reported on 13 August. The CBC’s account of the administration’s reply became public in December and belongs in the later chronology. The Wells letter concerned one case and ran separately from LDF’s commission proposal.[^36][^37][^38]
 
 ### 🚧 What Was Not Yet In The Baseline
 
@@ -579,7 +581,7 @@ The following developments are excluded from the August baseline even where they
 | Green request for a joint hearing | 9 September 2026 | Subsequent congressional development |
 | Later medicolegal or investigative findings, including the September homicide classification in the Fortune investigation | 10 September 2026 onwards | Later case development; compare with the August pending position |
 | The Upper Marlboro death added to the register | 20 September 2026 | Post-baseline case; do not add to the seed cohort |
-| Reported DOJ receipt or the later absence of a publicly located substantive response | Reported after the September correspondence | Response chronology, not August knowledge |
+| Reported DOJ receipt of the Pressley letter and the CBC’s later account of the Wells reply | 17 September and 2 December 2026 | Later response chronology |
 | October and November searches for hearings, reviews or agency action | October–November 2026 | Later negative-search results, not proof of the August position |
 | LDF priorities for the 120th Congress and the renewed December call | December 2026 | Later advocacy and handover evidence |
 | Incoming 120th-Congress composition, leadership expectations or rules | Established, anticipated or adopted after the baseline | Transition record only; never August authority |
@@ -589,13 +591,15 @@ The following developments are excluded from the August baseline even where they
 
 At the close of 24 August 2026, the defensible conclusion is narrow:
 
-> A source-limited evidence register existed through 23 August. On 24 August, LDF formally asked congressional leadership to create a commission and authorise systematic NIJ data work concerning suspicious deaths of Black people. The recovered record does not establish that Congress had adopted the factual premises, opened a committee investigation, introduced commission legislation, scheduled a hearing, exercised compulsory process or received an institutional response by that cut-off.
+> A source-limited evidence register existed through 23 August. On 24 August, LDF formally asked congressional leadership to create a commission and authorise systematic NIJ data work concerning suspicious deaths of Black people. The recovered record does not establish that Congress had adopted the factual premises, opened a committee investigation, introduced commission legislation, scheduled a hearing, exercised compulsory process or received a response to LDF’s commission request by that cut-off.
 
 Every later claim in this node must therefore answer two questions: **when did the underlying event occur, and when did the relevant institution or researcher first have reliable evidence of it?** Event date and knowledge date are not interchangeable.
 
 ## 📅 Developments Since August 2026
 
 ### 🗓️ August 2026
+
+On 12 August, CBC Chair Yvette D. Clarke wrote to Attorney General Todd W. Blanche and FBI Director Kash Patel requesting an independent federal review of Nolan Wells’ disappearance and death, investigative assistance and a determination about a potential federal investigation. The two-page original requests a written response within seven days of receipt. On 13 August, Newsweek reported that a DOJ spokesperson confirmed receipt and said the department was reviewing the letter. The original acknowledgement and separate FBI receipt remain unlocated.[^36][^37]
 
 On 24 August, the Legal Defense Fund wrote to the Speaker of the House, House Minority Leader, Senate Majority Leader and Senate Minority Leader. It asked Congress to create a commission to investigate unexplained or suspicious deaths of Black people, review relevant state and local investigations, make findings public and authorise the National Institute of Justice to collect data transparently and systematically.[^6]
 
@@ -611,17 +615,19 @@ On 9 September, Representative Al Green wrote to House and Senate leadership req
 
 These interventions are related but not identical. Crockett directed attention to DOJ pattern analysis and investigative failure. Pressley's coalition made a multi-part demand to DOJ and the FBI. Green asked congressional leadership for a hearing. They should not be collapsed into one event.
 
+On 17 September, the Associated Press reported, citing Pressley’s office, that DOJ had confirmed receipt of the coalition letter and that the office had yet to receive a reply. The date belongs to the report. The precise date and form of the acknowledgement remain unknown, and the report gives no separate FBI receipt.[^9]
+
 ### 🗓️ October 2026
 
 No original October congressional hearing, commission enactment or comprehensive agency response has been located during this drafting pass. That is a publication status, not proof of inactivity. The original Section 02 October output and committee records remain to be reconciled.
-
-The Associated Press reported, citing Pressley's office, that DOJ had confirmed receipt of the Pressley letter and that the office was still awaiting a response when AP reported it. The report provides no independent FBI receipt.[^9] The acknowledgement itself and any internal or later response should be obtained before publication.
 
 ### 🗓️ November 2026
 
 The November research allocation requires recovery of any hearing, appropriations, inspector-general, GAO or agency follow-up. No such original record has been certified here. The absence of a populated entry is deliberately visible.
 
 ### 🗓️ December 2026
+
+On 2 December, Clarke said the CBC had received a response to its 12 August Wells letter and judged it inadequate. The CBC’s 4 December account confirms the disclosure. The reply itself, its date, its signatory and what it said about federal jurisdiction or investigative steps remain unlocated. The event was a Capitol Hill press conference with the Wells family, counsel and members, including CAPAC Chair Grace Meng.[^38]
 
 In December, the Legal Defense Fund's priorities for the incoming 120th Congress included DOJ oversight, full funding for federal civil-rights enforcement and legislation establishing a congressional commission to investigate suspicious deaths of Black people.[^10] The renewed request indicates that the August proposal had not become a completed oversight mechanism visible in the sources reviewed for this node.
 
@@ -633,6 +639,7 @@ On 22 December, the family of Nolan Wells, the NAACP and civil-rights leaders pu
 
 | Date | Origin | Recipient | Principal Request | Deadline | Response Position | Source Status |
 |---|---|---|---|---|---|---|
+| 12 Aug 2026 | Congressional Black Caucus Chair Yvette D. Clarke | Todd W. Blanche and Kash Patel | Independent federal review of Nolan Wells’ disappearance and death | Written reply within seven days of receipt | DOJ receipt reported in August. Clarke disclosed an inadequate reply in December. Reply text unlocated. | House-hosted letter and CBC event account[^36][^37][^38] |
 | 24 Aug 2026 | Legal Defense Fund | Four congressional leaders | Create commission; review investigations; public findings; NIJ data collection | None located | No completed commission located | Original located |
 | 2 Sep 2026 | Rep. Jasmine Crockett | Todd W. Blanche and Harmeet K. Dhillon, DOJ | Federal pattern review, data, inquiries and review criteria | No fixed date | Receipt and substantive reply unlocated | Office release and signed archive copy |
 | 8 Sep 2026 | Rep. Ayanna Pressley + 59 members | Attorney General; FBI Director | Federal investigations; independent reviews; data; reports to Congress; scheduled updates | No explicit date in letter | Receipt reported; substantive answer not located | Original located; response secondary |
@@ -646,9 +653,10 @@ Checked on 23 December 2026. Each row records the dated document, the source tha
 
 | Letter Date | Signatory And Routing | Public Record And Version | Dispatch Or Receipt Evidence | Response Timing |
 |---|---|---|---|---|
+| 12 Aug 2026 | Yvette D. Clarke, CBC Chair, to Todd W. Blanche at DOJ and Kash Patel at the FBI. | Two-page [CBC-hosted PDF](https://cbc.house.gov/uploadedfiles/cbcletter_dojfbi_wells.pdf) and [same-day CBC release](https://cbc.house.gov/news/documentsingle.aspx?DocumentID=3228). | DOJ spokesperson confirmed receipt to Newsweek on 13 August. Clarke confirmed a reply at the 2 December press conference. Original acknowledgement, reply text and separate FBI receipt remain unlocated.[^37][^38] | Written response requested within seven days of receipt. Reply date and timeliness remain unverified. |
 | 24 Aug 2026 | Janai Nelson for the Legal Defense Fund to Mike Johnson, Hakeem Jeffries, John Thune and Charles Schumer. Copies listed for James Comer, Robert Garcia, Charles Grassley and Richard Durbin. | Seven-page [LDF-hosted PDF](https://www.naacpldf.org/wp-content/uploads/Letter-to-Congress-Letter-Re-Suspicious-Black-Deaths_8.24.26-1.pdf). LDF announced the congressional and UN submissions on 24 August in its [public release](https://www.naacpldf.org/press-release/ldf-calls-for-congressional-and-united-nations-investigations-into-suspicious-deaths-of-black-people-in-the-united-states/). The UN submission is a separate document. | The letter records email as the transmission method and LDF reported submitting it. Original outgoing email, delivery record and recipient acknowledgements unlocated. | No fixed deadline identified. |
 | 2 Sep 2026 | Jasmine Crockett, Ranking Member of House Judiciary's Oversight Subcommittee, to Todd W. Blanche and Harmeet K. Dhillon at DOJ. | [House office release](https://crockett.house.gov/media/press-releases/rep-crockett-demands-doj-investigate-alarming-pattern-possible-modern-day), 2 September, links an [office-supplied Drive file](https://drive.google.com/file/d/1Sl8FWGTqlKOwciPVVddl9lPAzol9ZQZY/view?usp=sharing). Verified the four pages and signature on the [Black Male Archives copy](https://blackmalearchives.org/wp-content/uploads/2026/09/rep-crockett-letter-to-doj-2026-09-02.pdf). Byte identity with the office-hosted file remains unverified. | Office announced the request. Transmission method, dispatch record and DOJ acknowledgement unlocated. | No fixed deadline. |
-| 8 Sep 2026 | Ayanna Pressley and 59 House colleagues to Todd W. Blanche at DOJ and Kash Patel at the FBI. | Six-page [Pressley-hosted PDF](https://pressley.house.gov/wp-content/uploads/2026/09/Pressley-Congressional-Letter-to-DOJ-and-FBI-on-Black-People-Found-Hanging-1.pdf), published by the [Pressley office](https://pressley.house.gov/2026/09/10/breaking-pressley-leads-nearly-60-lawmakers-demanding-investigation-into-black-people-found-hanging-invokes-legacy-of-lynching-in-america/) on 10 September. The [Clarke office release](https://clarke.house.gov/clarke-pressley-and-colleagues-demand-investigation-into-black-people-found-hanging-invokes-legacy-of-lynching-in-america/) on 10 September points to the same PDF. | The offices announced the letter on 10 September. AP attributed DOJ receipt to Pressley's office. Original acknowledgement, dispatch record and separate FBI receipt unlocated.[^9] | Regular scheduled contact requested, with no fixed date or interval. |
+| 8 Sep 2026 | Ayanna Pressley and 59 House colleagues to Todd W. Blanche at DOJ and Kash Patel at the FBI. | Six-page [Pressley-hosted PDF](https://pressley.house.gov/wp-content/uploads/2026/09/Pressley-Congressional-Letter-to-DOJ-and-FBI-on-Black-People-Found-Hanging-1.pdf), published by the [Pressley office](https://pressley.house.gov/2026/09/10/breaking-pressley-leads-nearly-60-lawmakers-demanding-investigation-into-black-people-found-hanging-invokes-legacy-of-lynching-in-america/) on 10 September. The [Clarke office release](https://clarke.house.gov/clarke-pressley-and-colleagues-demand-investigation-into-black-people-found-hanging-invokes-legacy-of-lynching-in-america/) on 10 September points to the same PDF. | The offices announced the letter on 10 September. On 17 September, AP attributed DOJ receipt to Pressley’s office. Original acknowledgement, dispatch record and separate FBI receipt unlocated.[^9] | Regular scheduled contact requested, with no fixed date or interval. |
 | 9 Sep 2026 | Al Green to Mike Johnson, John Thune, Hakeem Jeffries and Chuck Schumer. | Signed two-page [House-hosted PDF](https://algreen.house.gov/sites/evo-subsites/algreen-evo.house.gov/files/evo-media-document/9.8.26-letter-to-congressional-leadership-re-recent-hangings-final.pdf) and [office release](https://algreen.house.gov/media/press-releases/congressman-al-green-sends-letter-house-and-senate-leadership-requesting-joint), both dated 9 September. The PDF filename retains 9.8.26. | Green's office reports dispatch on 9 September. Transmission method, original dispatch record and recipient acknowledgements unlocated. | No fixed hearing date or reply deadline. |
 
 The source links preserve the publication trail. A complete preservation record still requires archived source files with verified provenance and any available sent messages, delivery records or recipient acknowledgements. No direct DOJ or FBI acknowledgement or substantive reply to the Crockett or Pressley letters was located in this public-source pass.
@@ -677,7 +685,9 @@ Equally, indefinite silence should not be normalised merely because a letter omi
 
 ### ⚖️ Department Of Justice And Federal Bureau Of Investigation
 
-The publicly located record supports receipt, not a complete substantive response. No original agency document recovered in this pass establishes:
+A public-source check through 23 December 2026 covered indexed DOJ Civil Rights Division, DOJ Office of Public Affairs, FBI, Pressley and Crockett office records, along with contemporaneous reporting and the CBC’s public follow-up. AP’s reporting of the Pressley receipt was syndicated. Those copies trace to the same account from Pressley’s office. The search located no original DOJ acknowledgement, separate FBI receipt or subsequent substantive answer to the Pressley coalition letter, and no acknowledgement or reply to Crockett’s 2 September request.
+
+The separate Wells request has evidence of both receipt and a reply. The August press confirmation records DOJ receipt, and the CBC’s December account records that a response came back. Without the reply, its scope, timeliness and effect remain open. For document recovery, the relevant records are the sent packages, each recipient’s acknowledgement or tracking entry, the Wells reply that Clarke described, and any associated briefing notes or written follow-up. For the Pressley letter, no original agency document recovered in this pass establishes:
 
 - whether the coalition request was accepted in whole or in part;
 - which cases, if any, were screened for federal jurisdiction;
@@ -686,7 +696,7 @@ The publicly located record supports receipt, not a complete substantive respons
 - whether DOJ or the FBI agreed to report to Congress; or
 - what data capability exists.
 
-The proper status is **unanswered in the public record reviewed**, not **proved ignored**.
+The Pressley request remains **unanswered in the public record reviewed through 23 December**. Agency activity outside the reviewed record remains unknown.
 
 ### 🩺 Department Of Health And Human Services
 
@@ -861,7 +871,7 @@ Do not infer that every SET case received congressional attention. Do not republ
 
 ### 📨 The August-To-September Oversight Sequence
 
-The principal sequence begins with LDF's request to congressional leadership on 24 August, followed by Crockett's 2 September request to DOJ. The Pressley coalition letter carries an 8 September date, Green requested a joint hearing on 9 September, and the Pressley coalition letter was published on 10 September. It demonstrates recognition and specificity. The missing public response record prevents a conclusion about implementation or consequence.
+The cross-case oversight sequence begins with LDF's request to congressional leadership on 24 August, followed by Crockett's 2 September request to DOJ. The Pressley coalition letter carries an 8 September date, Green requested a joint hearing on 9 September, and the Pressley coalition letter was published on 10 September. It demonstrates recognition and specificity. The missing public response record prevents a conclusion about implementation or consequence.
 
 <details>
 <summary>01 — Original Research Question</summary>
@@ -980,6 +990,7 @@ The report does not establish the manner of any later death. It establishes that
 | Activity | Recognition | Formal Scrutiny | Response | Implementation | Independent Outcome |
 |---|---:|---:|---:|---:|---:|
 | 2019 Black youth suicide taskforce | Yes | Yes | Report and recommendations | Partly unreconciled | Open |
+| 12 Aug CBC request on Nolan Wells | Yes | Caucus letter | Reply disclosed 2 Dec; text unlocated | Open | Open |
 | 24 Aug commission request | Yes | Request to Congress | No completed response located | Not established | Open |
 | 2 Sep DOJ request | Yes | Member intervention | Not located | Not established | Open |
 | 8 Sep coalition letter | Yes | Sixty-member request | Receipt reported | Not established | Open |
@@ -990,6 +1001,7 @@ The report does not establish the manner of any later death. It establishes that
 
 | Document | Original Recovered | Delivery/Receipt | Substantive Answer | Follow-Up | Verification Note |
 |---|---:|---:|---:|---:|---|
+| CBC to DOJ/FBI on Nolan Wells, 12 Aug | CBC-hosted PDF | DOJ press confirmation reported 13 Aug; separate FBI receipt unlocated | Reply received according to CBC; adequacy challenged and original text unlocated | 2 Dec Capitol Hill press conference | Seven-day request runs from receipt; reply date unknown |
 | LDF to Congress, 24 Aug | LDF-hosted PDF | Email stated on letter; recipient receipt unlocated | Not located | Renewed in Dec priorities | External request to Congress |
 | Crockett to DOJ, 2 Sep | Signed four-page archive copy | Office release; DOJ receipt unlocated | Not located | Coalition letter followed | Office source link identified; archive copy inspected |
 | Pressley coalition to DOJ/FBI, 8 Sep | Pressley-hosted PDF | AP reports DOJ receipt via Pressley's office; FBI receipt unlocated | Not located | Scheduled contact requested | No fixed deadline in recovered letter |
@@ -1316,9 +1328,9 @@ Do not use photographs of bodies or unnecessary method detail to manufacture ser
 - [x] Populate the historical civil-rights, under-protection and death-investigation precedent sequences from primary sources.
 - [x] Reconcile committee jurisdiction, compulsory process and appropriations authorities against original congressional materials.
 - [x] Reconstruct the August 2026 baseline without later contamination.
-- [ ] Preserve original versions and delivery records for every letter. *(Four-letter provenance register populated. Complete source preservation and original transmission or receipt records remain open.)*
+- [ ] Preserve original versions and delivery records for every letter. *(Five-letter provenance register populated. Complete source preservation and original transmission or receipt records remain open.)*
 - [x] Recover the full Crockett and Green correspondence. *(Crockett verified from a signed public archive copy. Green verified from the signed House-hosted PDF.)*
-- [ ] Obtain original DOJ and FBI acknowledgements and substantive responses. *(AP reports DOJ receipt of the Pressley letter via her office. Original receipt and response records remain unlocated.)*
+- [ ] Obtain original DOJ and FBI acknowledgements and substantive responses. *(The 23 December public-source check dated AP’s Pressley receipt report to 17 September and recovered the CBC’s separate account of its Wells reply. The original agency documents and a separate FBI receipt remain unlocated.)*
 - [ ] Search committee records for hearings, briefings and requests.
 - [ ] Search bill text and the Congressional Record for commission activity.
 - [ ] Complete the § 249(a)(5) enforcement-history review.
@@ -1389,7 +1401,7 @@ congressional scrutiny, civil rights, equitable protection, Emmett Till Antilync
 [^6]: Legal Defense Fund, [letter to congressional leadership concerning suspicious deaths of Black people](https://www.naacpldf.org/wp-content/uploads/Letter-to-Congress-Letter-Re-Suspicious-Black-Deaths_8.24.26-1.pdf), 24 August 2026.
 [^7]: Office of Representative Jasmine Crockett, [official summary of request to DOJ](https://crockett.house.gov/media/press-releases/rep-crockett-demands-doj-investigate-alarming-pattern-possible-modern-day), 2 September 2026. The [complete signed letter as archived by the Black Male Archives](https://blackmalearchives.org/wp-content/uploads/2026/09/rep-crockett-letter-to-doj-2026-09-02.pdf) is four pages.
 [^8]: Office of Representative Al Green, [official record of request for a joint hearing](https://algreen.house.gov/media/press-releases/congressman-al-green-sends-letter-house-and-senate-leadership-requesting-joint), 9 September 2026. See the [full signed House-hosted letter](https://algreen.house.gov/sites/evo-subsites/algreen-evo.house.gov/files/evo-media-document/9.8.26-letter-to-congressional-leadership-re-recent-hangings-final.pdf), two pages.
-[^9]: Associated Press reporting states that DOJ confirmed receipt and that Pressley's office had not received a substantive response at the time: [*Cases Of Black People Found Hanged In The US South Are A Reminder Of Nation's Lynching History*](https://apnews.com/article/1e48dfdcfe985506db17bbe5c4edb8dc), 2026. AP attributes its account of DOJ receipt to Pressley’s office. The original DOJ acknowledgement and any separate FBI receipt remain to be recovered.
+[^9]: Associated Press reporting states that DOJ confirmed receipt and that Pressley's office had not received a substantive response at the time: [*Cases Of Black People Found Hanged In The US South Are A Reminder Of Nation's Lynching History*](https://apnews.com/article/1e48dfdcfe985506db17bbe5c4edb8dc), 17 September 2026, [AP syndication with timestamp](https://www.inquirer.com/news/nation-world/black-hanging-deaths-lynching-history-20260917.html). AP attributes its account of DOJ receipt to Pressley’s office. The original DOJ acknowledgement and any separate FBI receipt remain to be recovered.
 [^10]: Legal Defense Fund, [policy priorities for the incoming 120th Congress](https://www.naacpldf.org/press-release/ldf-releases-policy-priorities-for-incoming-congress-to-advance-the-rights-of-black-people/), 18 December 2026.
 [^11]: [*Family Of Nolan Wells Calls For Congressional Investigation Into Death*](https://www.theguardian.com/us-news/2026/dec/22/nolan-wells-congressional-investigation), *The Guardian*, 22 December 2026. This late-cut-off entry is retained as secondary reporting pending the original event record.
 [^12]: U.S. Commission on Civil Rights, [*Justice*](https://www.usccr.gov/files/historical/1961/61-004.pdf), 1961, especially findings concerning unlawful official violence, police connivance, incomplete federal investigation and deference to state authorities.
@@ -1416,5 +1428,9 @@ congressional scrutiny, civil rights, equitable protection, Emmett Till Antilync
 [^33]: House Committee on Appropriations, [Rules, 119th Congress](https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/119th-rules.pdf), Rule 3 concerning subpoena authorisation, issuance and enforcement.
 [^34]: House Committee on Appropriations, [Committee Jurisdiction And Responsibilities](https://appropriations.house.gov/about/jurisdiction-and-responsibilities), explaining its appropriations and programme-oversight functions.
 [^35]: House Appropriations, [Commerce, Justice, Science](https://appropriations.house.gov/subcommittees/commerce-justice-science-and-related-agencies) and [Labor, Health and Human Services, Education](https://appropriations.house.gov/subcommittees/labor-health-and-human-services-education-and-related-agencies) subcommittee jurisdictions; Senate Appropriations, [Commerce, Justice, Science And Related Agencies](https://www.appropriations.senate.gov/subcommittees/commerce-justice-science-and-related-agencies/).
+
+[^36]: Congressional Black Caucus, [original letter on Nolan Wells to DOJ and the FBI](https://cbc.house.gov/uploadedfiles/cbcletter_dojfbi_wells.pdf), 12 August 2026, pp. 1–2, and [issuing release](https://cbc.house.gov/news/documentsingle.aspx?DocumentID=3228).
+[^37]: Newsweek reporting, [syndicated copy quoting the DOJ spokesperson’s confirmation of receipt](https://us.headtopics.com/news/congressional-black-caucus-pushes-for-federal-review-of-86609706), 13 August 2026.
+[^38]: Congressional Black Caucus, [4 December account of the 2 December press conference](https://cbc.house.gov/news/documentsingle.aspx?DocumentID=3277). See also [Mississippi Free Press reporting on Clarke’s disclosure](https://www.mississippifreepress.org/five-months-after-nolan-wells-death-his-family-turns-to-congress-for-help/).
 
 _Last updated: 2026-12-23_
