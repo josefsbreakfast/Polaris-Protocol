@@ -94,8 +94,8 @@ The table below therefore distinguishes three things that must not be collapsed:
 | S02-05 | Secondary reporting records DOJ receipt and reports that the lead office had not received a substantive response at that time. No original DOJ or FBI acknowledgement or comprehensive substantive answer has been recovered. | September 2026 chronology; Institutional Responses; Correspondence And Response Matrix | Not separately located | **Partial output reconstructed.** Obtain original delivery, acknowledgement, briefing and response records. |
 | S02-06 | No resulting federal investigation or review has been established in the sources presently recovered. | Institutional Responses; Commitments And Implementation Matrix; Outstanding Congressional Questions Matrix | Not separately located | **Open negative-search result.** Recover DOJ and FBI screening, referral and disposition records and check for GAO, inspector-general or NIJ work. |
 | S02-07 | Subsequent activity presently recovered includes the distinct Green request of 9 September, later reporting of DOJ receipt, the Legal Defense Fund's December priorities and the 22 December renewed public call. The full congressional follow-up chain is not established. | Developments Since August 2026; Master Correspondence Matrix | Not separately located | **Partial output reconstructed.** Search member, leadership and committee records and preserve every follow-up document separately. |
-| S02-08 | A joint hearing was requested; commission legislation was requested; no responsive hearing record or enacted commission has been located; and appropriations follow-up remains unreconciled. | Hearings And Specialist Testimony; Legislative Developments; Legislative Development Matrix | Not separately located | **Partial output reconstructed.** Search committee calendars and archives, Congress.gov, the Congressional Record and primary appropriations materials. |
-| S02-09 | Earlier CBC work is established through the 2019 Emergency Taskforce on Black Youth Suicide and Mental Health. No additional CBC action responsive to the 2026 death-investigation concerns has been established. | Historical Recognition Before August 2026; Black Youth Suicide Recognition Sequence | Not separately located | **Partial output reconstructed.** Search CBC publications, member records, resolutions, briefings and correspondence for the relevant period. |
+| S02-08 | A joint hearing was requested; commission legislation was requested; no responsive hearing record or enacted commission has been located; and appropriations follow-up remains unreconciled. | Hearings And Specialist Testimony; Legislative Developments; Legislative Development Matrix | Not separately located | **Partial output reconstructed.** The public hearing and briefing search is documented below. Commission bill and floor searches and primary appropriations work remain open. |
+| S02-09 | Earlier CBC work is established through the 2019 Emergency Taskforce on Black Youth Suicide and Mental Health. The 2026 record now includes the CBC’s August Wells letter and December CBC/CAPAC press conference. The separately organised September panel contributed specialist and community evidence. | Historical Recognition Before August 2026; Black Youth Suicide Recognition Sequence | Not separately located | **Partial output reconstructed.** Search CBC publications, member records, resolutions, briefings and correspondence for the relevant period. |
 | S02-10 | Relevant Legal Defense Fund statements of 24 August and December 2026 have been recovered. A 22 December call involving the Wells family, NAACP and civil-rights leaders is preserved only through secondary reporting. | August and December 2026 chronology; Civil-Rights And Community Research | Not separately located | **Partial output reconstructed.** Preserve the original 22 December event record and conduct a bounded search for other relevant organisations. |
 | S02-11 | The current node carries unresolved matters into the 120th Congress but does not establish a verified composition of the incoming House and Senate. | Transition To The 120th Congress | Not separately located | **Output not recovered.** Build a dated composition record from official election, Clerk and Senate sources, preserving vacancies, unresolved contests and the date at which each fact became confirmable. |
 | S02-12 | The node explains general oversight powers and identifies Representative Crockett's September subcommittee role, but does not contain a verified incoming leadership and jurisdiction matrix. | Congressional Responsibilities And Powers; Transition To The 120th Congress | Not separately located | **Output not recovered.** Verify incoming committee leadership, membership, jurisdiction, subpoena rules and appropriations authority from original chamber and committee materials. |
@@ -617,9 +617,15 @@ These interventions are related but not identical. Crockett directed attention t
 
 On 17 September, the Associated Press reported, citing Pressley’s office, that DOJ had confirmed receipt of the coalition letter and that the office had yet to receive a reply. The date belongs to the report. The precise date and form of the acknowledgement remain unknown, and the report gives no separate FBI receipt.[^9]
 
+On 18 September, civil-rights attorney Lee Merritt and the Rev. Dr. Jamal Bryant convened a specialist and community panel, “Stop the Lynchings”, alongside the Congressional Black Caucus Foundation’s Annual Legislative Conference. Reporting describes a separately organised event at the Westin covering suspicious death investigations and Black suicide prevention.[^40]
+
+On 28 September, Representative Frederica Wilson wrote to the National Park Service requesting an investigation into Nolan Wells’ death, according to *Mississippi Today*, which quoted the letter on 5 October. The account also names FBI Director Kash Patel and Interior Secretary Doug Burgum as addressees. Ben Crump reported that Representative Maxine Waters joined the request. The original signed version and dispatch record remain to be preserved.[^41]
+
 ### 🗓️ October 2026
 
 No original October congressional hearing, commission enactment or comprehensive agency response has been located during this drafting pass. That is a publication status, not proof of inactivity. The original Section 02 October output and committee records remain to be reconciled.
+
+On 6 October, *People* published an FBI statement saying the bureau had assisted the local investigation of Nolan Wells’ death and agreed with local authorities’ assessment that they had found no evidence of foul play or a crime. The statement gives an attributed public account of the FBI’s role. It supplies neither the written reply sought by the CBC nor the terms or scope of a separate federal review.[^39]
 
 ### 🗓️ November 2026
 
@@ -627,7 +633,7 @@ The November research allocation requires recovery of any hearing, appropriation
 
 ### 🗓️ December 2026
 
-On 2 December, Clarke said the CBC had received a response to its 12 August Wells letter and judged it inadequate. The CBC’s 4 December account confirms the disclosure. The reply itself, its date, its signatory and what it said about federal jurisdiction or investigative steps remain unlocated. The event was a Capitol Hill press conference with the Wells family, counsel and members, including CAPAC Chair Grace Meng.[^38]
+On 2 December, Clarke said the CBC had received a response to its 12 August Wells letter and judged it inadequate. The [CBC’s own recording at 2:05](https://www.youtube.com/watch?v=71siHiN0UGc&t=125s) captures the disclosure, which the caucus confirmed in its 4 December account. The recording does not identify a date, signatory or reference for the reply, and the text and any attachments remain unlocated. The event was a Capitol Hill press conference with the Wells family, counsel and members, including CAPAC Chair Grace Meng.[^38]
 
 In December, the Legal Defense Fund's priorities for the incoming 120th Congress included DOJ oversight, full funding for federal civil-rights enforcement and legislation establishing a congressional commission to investigate suspicious deaths of Black people.[^10] The renewed request indicates that the August proposal had not become a completed oversight mechanism visible in the sources reviewed for this node.
 
@@ -643,7 +649,7 @@ On 22 December, the family of Nolan Wells, the NAACP and civil-rights leaders pu
 | 24 Aug 2026 | Legal Defense Fund | Four congressional leaders | Create commission; review investigations; public findings; NIJ data collection | None located | No completed commission located | Original located |
 | 2 Sep 2026 | Rep. Jasmine Crockett | Todd W. Blanche and Harmeet K. Dhillon, DOJ | Federal pattern review, data, inquiries and review criteria | No fixed date | Receipt and substantive reply unlocated | Office release and signed archive copy |
 | 8 Sep 2026 | Rep. Ayanna Pressley + 59 members | Attorney General; FBI Director | Federal investigations; independent reviews; data; reports to Congress; scheduled updates | No explicit date in letter | Receipt reported; substantive answer not located | Original located; response secondary |
-| 9 Sep 2026 | Rep. Al Green | Johnson, Thune, Jeffries and Schumer | Joint hearing | No fixed date | Recipient acknowledgement and hearing unlocated | Office release and signed House-hosted PDF |
+| 9 Sep 2026 | Rep. Al Green | Johnson, Thune, Jeffries and Schumer | Joint hearing | No fixed date | Leadership acknowledgement, referral, briefing and hearing unlocated in the public search | Office release and signed House-hosted PDF |
 | Dec 2026 | Legal Defense Fund | Incoming 120th Congress | DOJ oversight; civil-rights capacity; commission legislation | Incoming term | Prospective | Original organisational priority located |
 | 22 Dec 2026 | Wells family, NAACP and civil-rights leaders | Congress | Commission and hearings | None reported | Prospective | Secondary report; original event pending |
 
@@ -687,7 +693,7 @@ Equally, indefinite silence should not be normalised merely because a letter omi
 
 A public-source check through 23 December 2026 covered indexed DOJ Civil Rights Division, DOJ Office of Public Affairs, FBI, Pressley and Crockett office records, along with contemporaneous reporting and the CBC’s public follow-up. AP’s reporting of the Pressley receipt was syndicated. Those copies trace to the same account from Pressley’s office. The search located no original DOJ acknowledgement, separate FBI receipt or subsequent substantive answer to the Pressley coalition letter, and no acknowledgement or reply to Crockett’s 2 September request.
 
-The separate Wells request has evidence of both receipt and a reply. The August press confirmation records DOJ receipt, and the CBC’s December account records that a response came back. Without the reply, its scope, timeliness and effect remain open. For document recovery, the relevant records are the sent packages, each recipient’s acknowledgement or tracking entry, the Wells reply that Clarke described, and any associated briefing notes or written follow-up. For the Pressley letter, no original agency document recovered in this pass establishes:
+The separate Wells request has evidence of both receipt and a reply. The August press confirmation records DOJ receipt, and the CBC’s December account records that a response came back. Without the reply, its scope, timeliness and effect remain open. For the Pressley letter, no original agency document recovered in this pass establishes:
 
 - whether the coalition request was accepted in whole or in part;
 - which cases, if any, were screened for federal jurisdiction;
@@ -697,6 +703,21 @@ The separate Wells request has evidence of both receipt and a reply. The August 
 - what data capability exists.
 
 The Pressley request remains **unanswered in the public record reviewed through 23 December**. Agency activity outside the reviewed record remains unknown.
+
+### 📨 Recovering The Reply To The CBC’s Nolan Wells Letter
+
+| Record | Public Evidence | Still To Recover |
+|---|---|---|
+| CBC request dated 12 August | Two-page House-hosted PDF requests a written response within seven days of receipt.[^36] | Sent copy and proof of receipt sufficient to date the requested response window. |
+| DOJ receipt reported 13 August | Newsweek attributed confirmation of receipt and review to a DOJ spokesperson.[^37] | Agency acknowledgement or tracking entry. Separate FBI acknowledgement remains unlocated. |
+| FBI statement published 6 October | *People* quoted the FBI on its assistance to the local investigation and its agreement with the local authorities’ assessment.[^39] | Any underlying record describing the scope of assistance. No source reviewed connects the press statement to the CBC reply. |
+| Reply disclosed 2 December | In the [CBC recording at 1:52–2:17](https://www.youtube.com/watch?v=71siHiN0UGc&t=112s), Clarke identifies the August letter and says the response the CBC received was inadequate. The CBC’s 4 December account confirms the disclosure.[^38] | The written reply if one was sent, its date and signatory, any enclosures, sender and recipient transmission records, and any subsequent written follow-up. |
+
+On 23 December, a targeted search of indexed CBC and Clarke office publications, DOJ and FBI public material, congressional records and contemporaneous reporting located the event recording and the October press statement. The reviewed record still does not establish whether the reply was written, when it arrived during the period from the 12 August request to the 2 December disclosure, or whether there was a reply within seven days of receipt.
+
+The most direct record request is to the receiving office, the CBC or the office of Rep. Yvette D. Clarke. The sending office can be confirmed from the incoming communication or routing record. A request can identify the record as follows.
+
+> Please provide the response that Chair Yvette D. Clarke said the Congressional Black Caucus received in connection with its 12 August 2026 letter to Attorney General Todd W. Blanche and FBI Director Kash Patel about Nolan Xavier Wells. Chair Clarke referred to the response at approximately 2:05 in the caucus’s 2 December press conference recording. If available, please include its sent and received dates, the sender and signatory, any reference number, any enclosures and any follow-up. If the response was oral, please identify the date, participating office and any contemporaneous record of the communication.
 
 ### 🩺 Department Of Health And Human Services
 
@@ -741,7 +762,25 @@ Where state or local institutions receive federal support, Congress may examine 
 
 The 2018–2019 Black youth suicide sequence supplies an established model: convene specialists, hear affected young people, publish the evidence, identify research and service gaps, propose action and commit to continuing oversight.
 
-For the 2026 death-investigation concerns, a hearing record has not yet been located. If the 120th Congress proceeds, a responsible witness architecture would include:
+### 📨 Disposition Of Green’s Joint Hearing Request
+
+Green’s signed 9 September letter asked House Speaker Mike Johnson, House Democratic Leader Hakeem Jeffries, Senate Majority Leader John Thune and Senate Democratic Leader Chuck Schumer to convene a joint hearing. The request names both chambers and identifies no committee of referral or proposed hearing date.[^8]
+
+A public-record pass from 9 September through 23 December 2026 found no recipient acknowledgement, routing or referral record, matching hearing notice or minutes, or evidence of a public committee briefing responding to the request. The search used the House Committee Repository weekly listings, available House and Senate committee archives, sampled Daily Digests, and indexed releases from the four recipient leadership offices. Search terms included Green’s name, the language of the letter, “found hanging”, “extrajudicial killings”, “suspicious deaths”, “joint hearing”, and “Nolan Wells”.[^42]
+
+| Record Searched | Coverage And Result |
+|---|---|
+| House Committee Repository and House committee sources | Reviewed visible weekly listings across the date range and checked relevant entries against their meeting records. Two September week views for 6–12 and 20–26 September were unavailable through direct retrieval. Sampled GovInfo Daily Digests as a cross-check. The House Oversight hearing archive and indexed House Judiciary records yielded no responsive item. |
+| Senate committee sources | Senate Judiciary and Homeland Security and Governmental Affairs published hearing listings and targeted searches yielded no responsive notice or briefing. |
+| Leadership offices | Targeted public searches across the Speaker, House Democratic Leader, Senate Majority Leader and Senate Democratic Leader offices yielded no acknowledgement or routing record. Private staff correspondence and unpublished briefings remain outside the search. |
+
+The adjacent records establish distinct kinds of activity. The 18 September event was a specialist and community panel.[^40] Wilson’s 28 September letter was a case-specific agency request.[^41] The CBC and CAPAC held a Capitol Hill press conference on 2 December.[^38] The House repository also records a different proceeding that morning titled “Surveillance Without Safeguards”, convened jointly by two House Judiciary subcommittees. Its notice and purpose are distinct from Green’s requested House–Senate hearing.[^43]
+
+The public search is complete for this pass. Any direct status request should identify the 9 September letter and ask Green’s office or the recipients’ clerks for receipt, routing, any committee or staff assignment, and any briefing or hearing decision.
+
+### 👥 Witnesses And Evidence For A Future Hearing
+
+If the 120th Congress proceeds, a responsible witness architecture would include:
 
 - families who choose to participate, with trauma-informed support;
 - Black-led civil-rights organisations and community archivists;
@@ -1005,7 +1044,7 @@ The report does not establish the manner of any later death. It establishes that
 | LDF to Congress, 24 Aug | LDF-hosted PDF | Email stated on letter; recipient receipt unlocated | Not located | Renewed in Dec priorities | External request to Congress |
 | Crockett to DOJ, 2 Sep | Signed four-page archive copy | Office release; DOJ receipt unlocated | Not located | Coalition letter followed | Office source link identified; archive copy inspected |
 | Pressley coalition to DOJ/FBI, 8 Sep | Pressley-hosted PDF | AP reports DOJ receipt via Pressley's office; FBI receipt unlocated | Not located | Scheduled contact requested | No fixed deadline in recovered letter |
-| Green to leadership, 9 Sep | Signed House-hosted PDF | Office reports dispatch; recipient acknowledgement unlocated | Hearing not located | Requires committee search | Printed date and release both 9 Sep |
+| Green to leadership, 9 Sep | Signed House-hosted PDF | Office reports dispatch; recipient acknowledgement unlocated | Referral, public briefing and hearing unlocated | Bounded public search through 23 Dec; recipient-office records open | Printed date and release both 9 Sep |
 
 ### ❔ Questions And Responsibilities Matrix
 
@@ -1043,7 +1082,9 @@ The report does not establish the manner of any later death. It establishes that
 |---|---|---|---|---|
 | 2018 Black youth suicide briefing | Black researchers and practitioners | Taskforce recommended | 2019 taskforce followed | Original proceeding record requires full preservation |
 | 2019 CBC taskforce hearings | Research, faith, social-media and Black youth perspectives | Report and continuing work proposed | Implementation audit open | Report located; hearing archive incomplete |
-| 9 Sep 2026 request for joint hearing | Proposed evidence concerning reported deaths | None established | Committee search outstanding | Hearing not located |
+| 9 Sep 2026 Green request for joint hearing | Proposed evidence concerning reported deaths | None established | Public search through 23 Dec found no acknowledgement, referral, public briefing or responsive hearing | Signed request located; disposition unverified |
+| 18 Sep 2026 “Stop the Lynchings” panel | Civil-rights, forensic, community and mental-health perspectives | No committee commitment established | Preserve organiser materials and any recording | Separately organised specialist and community event[^40] |
+| 2 Dec 2026 Wells press conference | Family, counsel and members reported on the case and called for federal review | CBC/CAPAC members renewed advocacy | CBC disclosed a reply to the separate August letter | Recorded Capitol Hill press conference[^38] |
 | Potential 120th Congress hearings | Families choosing to participate; forensic, civil-rights, public-health and investigative specialists | Prospective | Not yet applicable | Must not be reported as scheduled |
 
 ### 🩺 Public-Health Recognition And Response Matrix
@@ -1330,8 +1371,8 @@ Do not use photographs of bodies or unnecessary method detail to manufacture ser
 - [x] Reconstruct the August 2026 baseline without later contamination.
 - [ ] Preserve original versions and delivery records for every letter. *(Five-letter provenance register populated. Complete source preservation and original transmission or receipt records remain open.)*
 - [x] Recover the full Crockett and Green correspondence. *(Crockett verified from a signed public archive copy. Green verified from the signed House-hosted PDF.)*
-- [ ] Obtain original DOJ and FBI acknowledgements and substantive responses. *(The 23 December public-source check dated AP’s Pressley receipt report to 17 September and recovered the CBC’s separate account of its Wells reply. The original agency documents and a separate FBI receipt remain unlocated.)*
-- [ ] Search committee records for hearings, briefings and requests.
+- [ ] Obtain original DOJ and FBI acknowledgements and substantive responses. *(The 23 December checks dated AP’s Pressley receipt report, located the CBC’s recorded Wells disclosure at 2:05 and logged the distinct 6 October FBI press statement. The original agency records, including the Wells reply itself, remain unlocated.)*
+- [x] Search committee records for hearings, briefings and requests. *(Bounded public search through 23 December. No matching hearing, public briefing, referral or leadership acknowledgement located. Nonpublic disposition remains open.)*
 - [ ] Search bill text and the Congressional Record for commission activity.
 - [ ] Complete the § 249(a)(5) enforcement-history review.
 - [ ] Reconcile FY2026 and FY2027 forensic-science funding from primary appropriations sources.
@@ -1431,6 +1472,13 @@ congressional scrutiny, civil rights, equitable protection, Emmett Till Antilync
 
 [^36]: Congressional Black Caucus, [original letter on Nolan Wells to DOJ and the FBI](https://cbc.house.gov/uploadedfiles/cbcletter_dojfbi_wells.pdf), 12 August 2026, pp. 1–2, and [issuing release](https://cbc.house.gov/news/documentsingle.aspx?DocumentID=3228).
 [^37]: Newsweek reporting, [syndicated copy quoting the DOJ spokesperson’s confirmation of receipt](https://us.headtopics.com/news/congressional-black-caucus-pushes-for-federal-review-of-86609706), 13 August 2026.
-[^38]: Congressional Black Caucus, [4 December account of the 2 December press conference](https://cbc.house.gov/news/documentsingle.aspx?DocumentID=3277). See also [Mississippi Free Press reporting on Clarke’s disclosure](https://www.mississippifreepress.org/five-months-after-nolan-wells-death-his-family-turns-to-congress-for-help/).
+[^38]: Congressional Black Caucus, [4 December account of the 2 December press conference](https://cbc.house.gov/news/documentsingle.aspx?DocumentID=3277). See the [CBC recording at 2:05](https://www.youtube.com/watch?v=71siHiN0UGc&t=125s) and [Mississippi Free Press reporting on Clarke’s disclosure](https://www.mississippifreepress.org/five-months-after-nolan-wells-death-his-family-turns-to-congress-for-help/).
+
+[^39]: *People*, [6 October reporting quoting the FBI’s statement on Nolan Wells](https://people.com/nolan-wells-parents-cannot-move-on-from-his-strange-death-fbi-says-no-foul-play-12161099), [syndicated copy with timestamp](https://www.aol.ca/articles/fbi-pushes-back-nolan-wells-181501000.html). The statement concerns FBI assistance and its assessment as described to the press.
+
+[^40]: Congressional Black Caucus Foundation, [55th Annual Legislative Conference event gallery](https://www.cbcfinc.org/event-gallery/2026-annual-legislative-conference/), dates the main conference 16–20 September. The [NewsOne account republished by TV One](https://tvone.tv/1970452/cbc-stop-the-lynching-panel-lee-merritt-jamal-bryant/) includes the organiser’s dated 18 September event image and describes the separate Westin panel. See also [Texas Metro News reporting](https://texasmetronews.com/whats-going-on-the-loud-silence-of-modern-day-lynchings/).
+[^41]: Mina Corpuz, [reporting on Wilson’s 28 September request to the National Park Service](https://mississippitoday.org/2026/10/05/national-park-service-investigate-nolan-wells-death/), *Mississippi Today*, 5 October 2026. The article quotes the letter and attributes Waters’ participation to Ben Crump.
+[^42]: Public sources consulted include the [House Committee Repository weekly calendar](https://docs.house.gov/Committee/Calendar/ByWeek.aspx), [House Judiciary schedule](https://judiciary.house.gov/schedule), [House Oversight hearings archive](https://oversight.house.gov/hearing/), [Senate Judiciary hearing listings](https://www.judiciary.senate.gov/committee-activity/hearings/upcoming-hearings), [Senate Homeland Security and Governmental Affairs hearings](https://www.hsgac.senate.gov/hearings/) and the sampled GovInfo Daily Digests from [10 September](https://www.govinfo.gov/content/pkg/CREC-2026-09-10/html/CREC-2026-09-10-pt1-PgD874.htm) and [24 September](https://www.govinfo.gov/content/pkg/CREC-2026-09-24/html/CREC-2026-09-24-pt1-PgD936.htm). The search also used indexed releases from the four recipient offices.
+[^43]: U.S. House Committee Repository, [2 December joint House Judiciary subcommittee hearing on government monitoring and the Constitution](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119621).
 
 _Last updated: 2026-12-23_
