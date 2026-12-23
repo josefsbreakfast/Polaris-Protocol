@@ -1,5 +1,5 @@
 # 🏛️ Congressional Scrutiny
-**First created:** 2026-12-22 | **Last updated:** 2026-12-22  
+**First created:** 2026-12-22 | **Last updated:** 2026-12-23  
 *The documentary history of congressional recognition, scrutiny and continuing oversight of Black deaths, unequal protection and institutional responsibilities in the United States.*
 
 ---
@@ -16,7 +16,7 @@ It also restores the longer record. Congress had already received specialist evi
 
 The people represented in this research are not interchangeable. The public setting and visual resonance of some deaths create a shared community impact without establishing a common cause, common perpetrator or common manner of death. A death classified as suicide is not made less serious by that classification. A death suspected to involve violence is not established as a lynching by its imagery alone. The obligation is to investigate competently, communicate honestly and preserve the difference between concern, evidence and conclusion.
 
-> **Evidence position:** This is a substantive working node, not a certified congressional case report. Primary congressional and civil-rights correspondence identified below has been retrieved. The uploaded V1.13 evidence register remains subject to its verification overlay: held observations and source leads are not promoted by inclusion here. The thirteen original Section 02 research instructions and their corresponding outputs have not yet been fully reconciled. Publicly unavailable material is recorded as unavailable, not silently converted into non-response.
+> **Evidence position:** This is a substantive working node, not a certified congressional case report. Primary congressional and civil-rights correspondence identified below has been retrieved. The uploaded V1.13 evidence register remains subject to its verification overlay: held observations and source leads are not promoted by inclusion here. The thirteen original Section 02 research instructions were recovered from the author-held original allocation on 23 December 2026. Their corresponding outputs have not yet been fully recovered and mapped. Publicly unavailable material is recorded as unavailable, not silently converted into non-response.
 
 ## ✨ Key Features
 
@@ -40,14 +40,38 @@ The original programme denominator remains 131 tasks. A task does not become a n
 
 | Allocation | Function In This Node | Current Position |
 |---|---|---|
-| Section 02 | Primary congressional chronology, correspondence, responses and follow-up | Thirteen instructions and outputs require full reconciliation |
+| Section 02 | Primary congressional chronology, correspondence, responses and follow-up | Thirteen instructions recovered; corresponding outputs require recovery and mapping |
 | Section 01 | Case evidence and source assurance | Governed by the Evidence Base and V1.13 verification overlay |
 | Sections 03–04 | Existing obligations and federal enforcement | Used for context; detailed analysis remains in their own Justice nodes |
 | Sections 06–07 | Community impact, participation and protective access | Used where congressional recognition or scrutiny engages them |
 | Section 10 | Responsible reporting and institutional communication | Used to assess public explanations and evidential restraint |
 | Section 11 | Potential congressional policy and oversight agenda | Used for the 120th Congress handover without presenting proposals as adopted policy |
 
-Task-to-publication traceability cannot be certified until the original thirteen Section 02 instructions and their corresponding outputs have been recovered. That is an identified research dependency, not permission to change the allocation.
+The original thirteen Section 02 instructions have now been recovered. Task-to-publication traceability cannot be certified until their corresponding outputs have also been recovered and mapped. That is an identified research dependency, not permission to change the allocation.
+
+### 🧾 Recovered Original Section 02 Instructions
+
+The following wording was recovered on 23 December 2026 from author-supplied screenshots of the original programme allocation. The `S02` identifiers are recovery labels added for stable traceability; they were not visible in the original checklist and do not alter the thirteen-task denominator.
+
+| Recovery ID | Original Instruction |
+|---|---|
+| S02-01 | Retrieve the original September 2026 congressional letter and verify its contents. |
+| S02-02 | Identify all signatories and their relevant committee memberships. |
+| S02-03 | Establish precisely what was requested of the DOJ and FBI. |
+| S02-04 | Identify any deadlines for responses. |
+| S02-05 | Establish whether substantive responses have been received. |
+| S02-06 | Identify any resulting federal investigations or reviews. |
+| S02-07 | Check for subsequent congressional correspondence. |
+| S02-08 | Check for relevant hearings, legislative proposals or appropriations amendments. |
+| S02-09 | Establish whether the Congressional Black Caucus has undertaken additional work. |
+| S02-10 | Identify relevant statements from civil rights organisations. |
+| S02-11 | Establish the confirmed composition of the incoming 120th Congress. |
+| S02-12 | Identify relevant incoming committee leadership and oversight powers. |
+| S02-13 | Review existing Democratic legislative and civil rights enforcement commitments. |
+
+> **Original key question:** What has already been requested, what has been delivered, and what remains outstanding?
+
+The screenshots establish the instructions and their order. They do not independently establish which earlier research outputs answered each task. Output recovery, source verification and task-to-publication mapping remain separate work.
 
 ## 🗺️ Position Within The Research Programme
 
@@ -364,7 +388,7 @@ Support does not confer ownership, access, authority, praise or immunity. Should
 
 ## 📍 The August 2026 Baseline
 
-The V1.13 workbook preserves 24 August 2026 as a critical research checkpoint. The original Section 02 research package has not yet been completely reconstructed, so this node does not manufacture a false closed baseline from later material.
+The V1.13 workbook preserves 24 August 2026 as a critical research checkpoint. The original Section 02 instructions have now been recovered, but their corresponding August outputs have not yet been completely reconstructed. This node therefore does not manufacture a false closed baseline from later material.
 
 What can presently be established is that, by 24 August:
 
@@ -1036,7 +1060,8 @@ Do not use photographs of bodies or unnecessary method detail to manufacture ser
 ### 🧭 Supporting Research
 
 - The SET case study evidence register 2010–2026 V1.13.
-- Original Section 02 research instructions and outputs, once recovered.
+- Author-supplied screenshots preserving the original Section 02 research instructions, recovered 23 December 2026; archival placement remains outstanding.
+- Original Section 02 research outputs, once recovered and mapped.
 - DOJ hate-crime annual reports, federal dockets and agency implementation records.
 - Committee records, appropriations materials, GAO and inspector-general reports.
 - Original family, specialist and community records where participation and publication are appropriate.
@@ -1048,7 +1073,7 @@ Do not use photographs of bodies or unnecessary method detail to manufacture ser
 - [x] Add The Community We Are Trying To Build.
 - [x] Add Imperfect Work Can Still Matter.
 - [x] Add Purpose And Research Allocation.
-- [ ] Recover all thirteen original Section 02 task instructions.
+- [x] Recover all thirteen original Section 02 task instructions.
 - [ ] Recover and map the corresponding original outputs.
 - [ ] Populate the historical civil-rights, under-protection and death-investigation precedent sequences from primary sources.
 - [ ] Reconcile committee jurisdiction, compulsory process and appropriations authorities against original congressional materials.
@@ -1118,8 +1143,6 @@ congressional scrutiny, civil rights, equitable protection, Emmett Till Antilync
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-22_
-
 [^1]: The enacted text is [Public Law 117-107](https://www.govinfo.gov/content/pkg/PLAW-117publ107/pdf/PLAW-117publ107.pdf). The legislative history is summarised in [House Report 117-251](https://www.congress.gov/117/crpt/hrpt251/CRPT-117hrpt251.pdf).
 [^2]: Congressional Black Caucus Emergency Taskforce on Black Youth Suicide and Mental Health, [*Ring The Alarm: The Crisis Of Black Youth Suicide In America*](https://watsoncoleman.house.gov/imo/media/doc/full_taskforce_report.pdf), 2019.
 [^3]: Representative Bonnie Watson Coleman's office, [draft resolution recognising continuing disparities in Black youth mental-health access and treatment](https://watsoncoleman.house.gov/imo/media/doc/resolution_recognizing_the_continuing_disparities_in_black_youth_mental_health_access_and_treatment.pdf), 23 July 2025. Legislative status requires final reconciliation.
@@ -1131,3 +1154,5 @@ _Last updated: 2026-12-22_
 [^9]: Associated Press reporting states that DOJ confirmed receipt and that Pressley's office had not received a substantive response at the time: [*Cases Of Black People Found Hanged In The US South Are A Reminder Of Nation's Lynching History*](https://apnews.com/article/1e48dfdcfe985506db17bbe5c4edb8dc), 2026. The original agency acknowledgement remains to be recovered.
 [^10]: Legal Defense Fund, [policy priorities for the incoming 120th Congress](https://www.naacpldf.org/press-release/ldf-releases-policy-priorities-for-incoming-congress-to-advance-the-rights-of-black-people/), 18 December 2026.
 [^11]: [*Family Of Nolan Wells Calls For Congressional Investigation Into Death*](https://www.theguardian.com/us-news/2026/dec/22/nolan-wells-congressional-investigation), *The Guardian*, 22 December 2026. This late-cut-off entry is retained as secondary reporting pending the original event record.
+
+_Last updated: 2026-12-23_
