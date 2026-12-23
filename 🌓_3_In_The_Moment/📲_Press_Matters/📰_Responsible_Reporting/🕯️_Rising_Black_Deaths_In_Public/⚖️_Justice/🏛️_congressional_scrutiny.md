@@ -205,21 +205,52 @@ Historical recognition therefore coexisted with repeated legislative failure. Th
 
 ### ⚖️ Historical Civil-Rights Investigation
 
-Congress has previously examined racial violence, civil-rights enforcement and the performance of federal institutions. Those precedents may establish available oversight mechanisms, recurring jurisdictional disputes and the difference between a hearing that documents harm and an intervention that produces correction.
+Congress has previously moved from recognition of racially motivated killing to a defined investigation, reporting and records architecture. The sequence is instructive precisely because each stage did something different.
 
-This sequence remains open research. It should be populated from original committee records, hearing transcripts, reports, legislation and agency responses rather than a general history assembled from later summaries.
+| Date | Primary Record | Congressional Or Federal Action | What The Precedent Establishes | What It Does Not Establish |
+|---|---|---|---|---|
+| 1964–1967 | DOJ's record of the Philadelphia, Mississippi, civil-rights-worker murders and federal prosecution | Federal investigators and prosecutors used then-available criminal civil-rights authority; seven of nineteen defendants were convicted in the 1967 federal prosecution[^27] | Federal intervention could address racially motivated killing where state processes had failed and a federal offence could be proved | It did not create general federal jurisdiction over every inadequately investigated death |
+| 12 Jun 2007 | Joint House Judiciary subcommittee hearing on H.R. 923 | Members heard family, civil-rights, prosecutorial and departmental evidence; the bill proposed designated coordination, resources, grants and annual reporting to Congress | Congress treated unresolved civil-rights-era deaths as an institutional programme requiring coordination and reporting, not merely isolated historical cases | A hearing and authorisation did not guarantee that every case remained prosecutable or that every family would receive resolution |
+| 8 Oct 2008 | Emmett Till Unsolved Civil Rights Crime Act, Public Law 110-344 | Congress directed DOJ and the FBI to coordinate investigation and prosecution of covered civil-rights-era homicides, authorised support and required Attorney General reporting[^18] | A death-focused civil-rights review mechanism can combine federal coordination, state and local support, community information and congressional receipts | The Act was temporally and legally bounded; it was not a general disputed-death review statute |
+| 16 Dec 2016 | Emmett Till Act reauthorisation, Public Law 114-325 | Congress extended the covered period through 1979, required regular engagement with eligible entities, strengthened public-information duties and permitted review of certain cases previously closed without in-person investigation or review[^19] | Congress recognised that closure itself may require reconsideration and that community engagement and accessible records are part of accountability | Reopening authority did not remove evidential, limitation-period or offence-at-the-time constraints |
+| 8 Jan 2019 | Civil Rights Cold Case Records Collection Act, Public Law 115-426 | Congress required a National Archives collection preserving provenance, created an independent review board and established a presumption of disclosure subject to defined safeguards[^20] | Investigation and prosecution are not the only accountability functions; preservation, provenance and structured public access also matter | Disclosure may lawfully be postponed to protect privacy, safety, national security, confidentiality or ongoing proceedings |
+
+The 2007 hearing is especially relevant to the present programme. Members expressly confronted the combination of racial terror, historic law-enforcement failure, aged evidence, finite prosecutorial opportunity and the need for an institutionalised effort. The resulting model joined specialist investigation to annual congressional reporting rather than treating renewed attention as self-verifying.[^17]
+
+The applicable lesson is architectural, not analogical. These measures demonstrate that Congress can create a bounded review programme, require receipts, support state and local work and preserve records. They do not establish that contemporary SET cases fall within the Till Act, share a common cause or would support federal criminal charges.
 
 ### 🛡️ Recognition Of Discriminatory Under-Protection
 
-Equal protection concerns include discriminatory state action and discriminatory failures to provide protection. Congressional scrutiny may therefore examine not only overt misconduct but unequal access to reporting, investigation, independent review, enforcement and intelligible institutional answers.
+The United States Commission on Civil Rights was created by Congress in 1957 and reports its findings and recommendations to Congress and the President. Its early administration-of-justice work supplies unusually direct primary evidence of federal recognition of discriminatory under-protection.
 
-The historical record should identify when Congress recognised discriminatory under-enforcement, what comparative evidence it received, which institutions were asked to act and whether any corrective action was independently verified. Recognition of a disparity is not proof that a particular contemporary case involved discrimination.
+| Date | Primary Record | Finding Or Institutional Response | Continuing Significance |
+|---|---|---|---|
+| 1961 | Commission report, *Justice* | The Commission found continuing police brutality, police connivance in private violence, fear of both police and mob violence, failures by police commanders and prosecutors to use their powers, and federal cases closed without complete investigation or deferred until evidence risked becoming stale | Under-protection was documented as a combination of omission, institutional relationships, inaccessible complaint pathways and weak federal remedies—not only overt official violence[^12] |
+| 1965 | Commission report, *Law Enforcement: A Report On Equal Protection In The South* | A full chapter examined “Failure To Protect Or Prosecute.” The Commission documented violence occurring where officers were present or protection had been repeatedly requested, and concluded that failure to protect people exercising federal rights could interfere as decisively as direct prohibition | The federal record connected non-protection with the practical denial of federally protected participation while still examining facts, jurisdiction and available remedies case by case[^13] |
+| 1981 | Commission report, *Who Is Guarding The Guardians?* | Following a national consultation, hearings and state advisory work, the Commission recommended federal authority for the Attorney General to seek relief against proven patterns or practices of police misconduct | Specialist oversight identified a structural remedial gap and addressed Congress directly rather than assuming individual litigation was sufficient[^14] |
+| 1994 | Violent Crime Control and Law Enforcement Act, now codified at 34 U.S.C. § 12601 | Congress made governmental patterns or practices of law-enforcement conduct that deprive people of federal rights unlawful and authorised the Attorney General to seek equitable or declaratory relief | Congress converted one long-standing recommendation into systemic civil enforcement authority; the authority concerns patterns or practices and does not itself decide an individual death investigation[^15] |
+| 2000 | Commission report, *Revisiting Who Is Guarding The Guardians?* | The Commission recorded enactment of pattern-or-practice authority but found that many earlier recommendations remained unimplemented and continued to examine complaint systems, data, supervision and remedies | Enactment was treated as one stage in institutional correction, not proof that oversight, implementation or community protection had become adequate[^16] |
+
+This history gives the phrase **discriminatory under-protection** a documentary foundation. It can include unequal access to police protection, failures to arrest or prosecute, incomplete investigation, inaccessible complaint systems and remedies unable to address systemic conduct. But the framework remains evidentially disciplined: an historical pattern, a present disparity and an individual case are three different propositions. Each requires its own evidence.
+
+For congressional scrutiny, the practical questions are therefore comparative. Were materially similar reports received, preserved, assessed and referred through materially equivalent processes? Were differences explained by lawful jurisdiction, evidence and professional judgement, or did access to protection vary with race or other protected status? Those questions can be asked without presuming the answer.
 
 ### 🔬 Congressional Scrutiny Of Death-Investigation Systems
 
-Congressional concern may also arise through federal support for forensic science, medicolegal systems, data infrastructure and quality assurance. The relevant history should examine oversight of coroners, medical examiners, forensic backlogs, professional independence, death certification, evidence handling and family communication.
+Congressional scrutiny of forensic science has repeatedly reached medicolegal death investigation. The primary hearing record shows that Congress was given specialist evidence about geographical inequality, professional standards, accreditation, independence, workforce and funding across coroner and medical-examiner systems.
 
-The current workbook contains programme and funding leads, but these remain subject to primary-source retrieval. This subsection therefore defines the research sequence without promoting held figures or asserting a historical finding not yet established.
+| Date | Primary Congressional Record | Evidence Placed Before Congress | Documentary Consequence |
+|---|---|---|---|
+| 31 Jul 2003 | Senate Judiciary hearing, *Department Of Justice Oversight: Funding Forensic Sciences—DNA And Beyond* | Forensic practitioners, including a medicolegal-investigation specialist, addressed funding and scientific capacity beyond DNA | The congressional forensic-capacity record included death investigation before the later National Research Council review[^21] |
+| 2006–2009 | Senate Appropriations request for the National Research Council study; House Science and Technology hearing of 10 Mar 2009 | The congressionally requested study assessed forensic science nationally. House testimony addressed inconsistent local systems, uneven quality, accreditation, research, the coroner–medical-examiner divide and the need for competent death-scene investigation and post-mortem standards | Congress possessed a system-level diagnosis linking scientific reliability to institutional structure, qualifications and resources[^22] |
+| 7 Dec 2011 | Senate Commerce hearing, *Turning The Investigation On The Science Of Forensics* | The hearing record incorporated proposals concerning medicolegal death investigation, standards, staffing, education, training and post-mortem examination | Death investigation was treated as part of national forensic reform rather than an entirely local matter beyond federal concern[^23] |
+| 18 Jul 2012 | Senate Judiciary hearing, *Improving Forensic Science In The Criminal Justice System* | Congress continued examination of implementation following the National Research Council report | The 2009 diagnosis had entered a continuing oversight sequence rather than ending with publication of the report[^24] |
+| 26 Jun 2013 | Senate Commerce hearing, *From The Lab Bench To The Courtroom* | The National Association of Medical Examiners described fragmented state and local systems, limited accreditation, scarce federal support, autonomy concerns, loss of an information-sharing programme, workforce constraints and the fiscal consequences of examinations not performed | Congress received concrete specialist evidence connecting funding and institutional design to the consistency and evidential value of death investigation[^25] |
+| 28 Mar 2017 | House Judiciary hearing, *To Examine The State Of Forensic Science In The United States* | Members revisited scientific standards, institutional reform and the federal role | The record demonstrates continuing scrutiny, while also requiring a separate implementation audit before claiming that earlier recommendations were fulfilled[^26] |
+
+The figures reported in these hearings belong to their reporting dates and witnesses. They are not contemporary workforce or accreditation estimates. Their importance here is longitudinal: Congress had been told that where a person dies can affect the qualifications, infrastructure and standards applied to the examination; that many relevant systems rely upon state and local arrangements; and that federal funding, standards, research and information infrastructure can influence practical quality.
+
+The recovered hearing sequence does not yet establish a comparable congressional record on family communication, access to second examination or correction of death certification. Those questions remain open and should not be inserted into historical testimony that did not address them. Nor does general forensic-system evidence prove that any SET case was wrongly examined. It establishes a documented reason for Congress to ask about capacity, independence and territorial diagnostic equivalence.
 
 ### 🩺 Congressional Recognition Of Black Youth Suicide
 
@@ -1085,11 +1116,28 @@ Do not use photographs of bodies or unnecessary method detail to manufacture ser
 ### 🏛️ Original Congressional And Legislative Documents
 
 - [Emmett Till Antilynching Act, Public Law 117-107](https://www.govinfo.gov/content/pkg/PLAW-117publ107/pdf/PLAW-117publ107.pdf)
+- [Emmett Till Unsolved Civil Rights Crime Act Joint House Hearing, 12 June 2007](https://www.govinfo.gov/content/pkg/CHRG-110hhrg36017/html/CHRG-110hhrg36017.htm)
+- [Emmett Till Unsolved Civil Rights Crime Act, Public Law 110-344](https://www.govinfo.gov/content/pkg/PLAW-110publ344/pdf/PLAW-110publ344.pdf)
+- [Emmett Till Unsolved Civil Rights Crimes Reauthorisation Act, Public Law 114-325](https://www.govinfo.gov/content/pkg/PLAW-114publ325/pdf/PLAW-114publ325.pdf)
+- [Civil Rights Cold Case Records Collection Act, Public Law 115-426](https://www.govinfo.gov/content/pkg/PLAW-115publ426/pdf/PLAW-115publ426.pdf)
 - [8 September 2026 Pressley Coalition Letter To DOJ And FBI](https://pressley.house.gov/wp-content/uploads/2026/09/Pressley-Congressional-Letter-to-DOJ-and-FBI-on-Black-People-Found-Hanging-1.pdf)
 - [Pressley Office Publication Of The Coalition Letter](https://pressley.house.gov/2026/09/10/breaking-pressley-leads-nearly-60-lawmakers-demanding-investigation-into-black-people-found-hanging-invokes-legacy-of-lynching-in-america/)
 - [Crockett Office Summary, 2 September 2026](https://crockett.house.gov/media/press-releases/rep-crockett-demands-doj-investigate-alarming-pattern-possible-modern-day)
 - [Green Office Record, 9 September 2026](https://algreen.house.gov/media/press-releases/congressman-al-green-sends-letter-house-and-senate-leadership-requesting-joint)
 - [*Ring The Alarm: The Crisis Of Black Youth Suicide In America*](https://watsoncoleman.house.gov/imo/media/doc/full_taskforce_report.pdf)
+
+### 🔬 Historical Civil-Rights And Forensic Oversight
+
+- [U.S. Commission On Civil Rights, *Justice*, 1961](https://www.usccr.gov/files/historical/1961/61-004.pdf)
+- [U.S. Commission On Civil Rights, *Law Enforcement: A Report On Equal Protection In The South*, 1965](https://www.usccr.gov/files/historical/1965/65-005-U.pdf)
+- [U.S. Commission On Civil Rights, *State Of Civil Rights 1957–1983: The Final Report*](https://www.usccr.gov/files/historical/1983/83-001-H.pdf)
+- [U.S. Commission On Civil Rights, *Revisiting Who Is Guarding The Guardians?*, 2000](https://www.usccr.gov/files/pubs/guard/main.htm)
+- [34 U.S.C. § 12601 — Police Pattern Or Practice](https://www.govinfo.gov/content/pkg/USCODE-2023-title34/html/USCODE-2023-title34-subtitleI-chap121-subchapVIII-partB-sec12601.htm)
+- [House Hearing 111-8, *Strengthening Forensic Science In The United States*, 10 March 2009](https://www.govinfo.gov/content/pkg/CHRG-111hhrg47720/html/CHRG-111hhrg47720.htm)
+- [Senate Hearing 112-673, *Turning The Investigation On The Science Of Forensics*, 7 December 2011](https://www.govinfo.gov/content/pkg/CHRG-112shrg77805/html/CHRG-112shrg77805.htm)
+- [Senate Hearing 112-519, *Improving Forensic Science In The Criminal Justice System*, 18 July 2012](https://www.govinfo.gov/app/details/CHRG-112shrg75711)
+- [Senate Hearing 113-274, *From The Lab Bench To The Courtroom*, 26 June 2013](https://www.govinfo.gov/content/pkg/CHRG-113shrg87927/html/CHRG-113shrg87927.htm)
+- [House Hearing 115-8, *To Examine The State Of Forensic Science In The United States*, 28 March 2017](https://www.govinfo.gov/content/pkg/CHRG-115hhrg26993/html/CHRG-115hhrg26993.htm)
 
 ### ⚖️ Civil-Rights And Community Research
 
@@ -1115,7 +1163,7 @@ Do not use photographs of bodies or unnecessary method detail to manufacture ser
 - [x] Recover all thirteen original Section 02 task instructions.
 - [ ] Recover and map the corresponding original outputs. *(All thirteen tasks are now mapped to the surviving record; the standalone original outputs remain unlocated.)*
 - [x] Create a bounded Section 02 task-to-output recovery map without treating the current synthesis as the missing original output package.
-- [ ] Populate the historical civil-rights, under-protection and death-investigation precedent sequences from primary sources.
+- [x] Populate the historical civil-rights, under-protection and death-investigation precedent sequences from primary sources.
 - [ ] Reconcile committee jurisdiction, compulsory process and appropriations authorities against original congressional materials.
 - [ ] Reconstruct the August 2026 baseline without later contamination.
 - [ ] Preserve original versions and delivery records for every letter.
@@ -1194,5 +1242,21 @@ congressional scrutiny, civil rights, equitable protection, Emmett Till Antilync
 [^9]: Associated Press reporting states that DOJ confirmed receipt and that Pressley's office had not received a substantive response at the time: [*Cases Of Black People Found Hanged In The US South Are A Reminder Of Nation's Lynching History*](https://apnews.com/article/1e48dfdcfe985506db17bbe5c4edb8dc), 2026. The original agency acknowledgement remains to be recovered.
 [^10]: Legal Defense Fund, [policy priorities for the incoming 120th Congress](https://www.naacpldf.org/press-release/ldf-releases-policy-priorities-for-incoming-congress-to-advance-the-rights-of-black-people/), 18 December 2026.
 [^11]: [*Family Of Nolan Wells Calls For Congressional Investigation Into Death*](https://www.theguardian.com/us-news/2026/dec/22/nolan-wells-congressional-investigation), *The Guardian*, 22 December 2026. This late-cut-off entry is retained as secondary reporting pending the original event record.
+[^12]: U.S. Commission on Civil Rights, [*Justice*](https://www.usccr.gov/files/historical/1961/61-004.pdf), 1961, especially findings concerning unlawful official violence, police connivance, incomplete federal investigation and deference to state authorities.
+[^13]: U.S. Commission on Civil Rights, [*Law Enforcement: A Report On Equal Protection In The South*](https://www.usccr.gov/files/historical/1965/65-005-U.pdf), 1965, especially Chapter 3, “Failure To Protect Or Prosecute.”
+[^14]: U.S. Commission on Civil Rights, [*State Of Civil Rights 1957–1983: The Final Report*](https://www.usccr.gov/files/historical/1983/83-001-H.pdf), 1983, summarising the 1981 *Who Is Guarding The Guardians?* national study, hearings and recommendations.
+[^15]: [34 U.S.C. § 12601](https://www.govinfo.gov/content/pkg/USCODE-2023-title34/html/USCODE-2023-title34-subtitleI-chap121-subchapVIII-partB-sec12601.htm), enacted as § 210401 of Public Law 103-322 in 1994.
+[^16]: U.S. Commission on Civil Rights, [*Revisiting Who Is Guarding The Guardians?*](https://www.usccr.gov/files/pubs/guard/main.htm), 2000, especially Chapter 5 concerning the 1981 recommendations, enactment of pattern-or-practice authority and continuing remedial gaps.
+[^17]: House Committee on the Judiciary, Subcommittee on the Constitution, Civil Rights, and Civil Liberties and Subcommittee on Crime, Terrorism, and Homeland Security, [joint hearing on H.R. 923](https://www.govinfo.gov/content/pkg/CHRG-110hhrg36017/html/CHRG-110hhrg36017.htm), 12 June 2007.
+[^18]: [Emmett Till Unsolved Civil Rights Crime Act of 2007, Public Law 110-344](https://www.govinfo.gov/content/pkg/PLAW-110publ344/pdf/PLAW-110publ344.pdf), 8 October 2008.
+[^19]: [Emmett Till Unsolved Civil Rights Crimes Reauthorisation Act of 2016, Public Law 114-325](https://www.govinfo.gov/content/pkg/PLAW-114publ325/pdf/PLAW-114publ325.pdf), 16 December 2016.
+[^20]: [Civil Rights Cold Case Records Collection Act of 2018, Public Law 115-426](https://www.govinfo.gov/content/pkg/PLAW-115publ426/pdf/PLAW-115publ426.pdf), approved 8 January 2019.
+[^21]: Senate Committee on the Judiciary, [*Department Of Justice Oversight: Funding Forensic Sciences—DNA And Beyond*, S. Hrg. 108-323](https://www.govinfo.gov/app/details/CHRG-108shrg91831/CHRG-108shrg91831), 31 July 2003.
+[^22]: House Committee on Science and Technology, Subcommittee on Technology and Innovation, [*Strengthening Forensic Science In The United States: The Role Of The National Institute Of Standards And Technology*, Serial No. 111-8](https://www.govinfo.gov/content/pkg/CHRG-111hhrg47720/html/CHRG-111hhrg47720.htm), 10 March 2009. The hearing records that the National Research Council study was sponsored by NIJ at the Senate Appropriations Committee's request and includes specialist medicolegal evidence.
+[^23]: Senate Committee on Commerce, Science, and Transportation, [*Turning The Investigation On The Science Of Forensics*, S. Hrg. 112-673](https://www.govinfo.gov/content/pkg/CHRG-112shrg77805/html/CHRG-112shrg77805.htm), 7 December 2011.
+[^24]: Senate Committee on the Judiciary, [*Improving Forensic Science In The Criminal Justice System*, S. Hrg. 112-519](https://www.govinfo.gov/app/details/CHRG-112shrg75711), 18 July 2012.
+[^25]: Senate Committee on Commerce, Science, and Transportation, [*From The Lab Bench To The Courtroom: Advancing The Science And Standards Of Forensics*, S. Hrg. 113-274](https://www.govinfo.gov/content/pkg/CHRG-113shrg87927/html/CHRG-113shrg87927.htm), 26 June 2013, including testimony from the National Association of Medical Examiners.
+[^26]: House Committee on the Judiciary, Subcommittee on Crime, Terrorism, Homeland Security, and Investigations, [*To Examine The State Of Forensic Science In The United States*, Serial No. 115-8](https://www.govinfo.gov/content/pkg/CHRG-115hhrg26993/html/CHRG-115hhrg26993.htm), 28 March 2017.
+[^27]: U.S. Department of Justice, Civil Rights Division, [*Emmett Till Act (Cold Case Closing Memoranda)*](https://www.justice.gov/crt/emmett-till-act-cold-case-closing-memoranda), including the Department's account of the 1967 federal prosecution arising from the 1964 murders of James Chaney, Andrew Goodman and Michael Schwerner.
 
 _Last updated: 2026-12-23_
