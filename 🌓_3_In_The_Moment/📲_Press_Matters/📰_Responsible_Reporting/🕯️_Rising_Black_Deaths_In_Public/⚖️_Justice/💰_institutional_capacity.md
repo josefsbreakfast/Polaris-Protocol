@@ -245,6 +245,26 @@ This is a consistency test, not a claim about the private motive of every conser
 
 Institutional capacity is distributed across federal departments, state bodies, county and municipal institutions, Tribal nations, shared regional services, contractors and grant recipients. Resources may pass through several levels before becoming a service.
 
+### 🇺🇸 Federal Institutional Provision
+
+Map the capacity functions of the Department of Justice, Civil Rights Division, Federal Bureau of Investigation, United States Attorneys’ Offices, federal grant-making bodies, federal public-health institutions and federal statistical institutions. For each function, distinguish direct federal provision from funding, technical assistance, regulation, coordination and oversight.
+
+### 🏛️ State Institutional Provision
+
+Map state law-enforcement, investigative, forensic, medicolegal, public-health, victim-assistance and grant-administration capacity. State responsibility should not be inferred from the presence of federal funding, and federal financial participation should not be mistaken for federal operational ownership.
+
+### 🏘️ Local Institutional Provision
+
+Map county and municipal law enforcement, coroners and medical examiners, local laboratories, public-health services, family liaison and community-facing reporting systems. Local provision should be assessed against local workload, geography and access to regional or state specialists.
+
+### 🪶 Tribal Institutional Provision
+
+Examine Tribal sovereignty, investigative and protective institutions, federal funding relationships, jurisdictional interfaces, infrastructure, geography and specialist accessibility. Tribal provision must not be treated as a variant of ordinary state-local administration.
+
+### 🔗 Shared, Regional And Contracted Provision
+
+Examine regional laboratories, shared medicolegal services, mutual-assistance arrangements, contracted specialists and cross-jurisdictional referral networks. Record responsibility for procurement, quality assurance, continuity, records, delay and failure at each interface.
+
 The architecture should distinguish:
 
 - the institution legally responsible;
@@ -305,11 +325,43 @@ If baseline funding is $100 million, current nominal funding is $110 million and
 
 These are hypothetical quantities. Actual analysis must use an appropriate index and consistent period. Specialist salaries, equipment, construction and maintenance may change differently from consumer prices.
 
+## 🗓️ Longitudinal Institutional Funding
+
+### 🕰️ Historical Funding Baseline
+
+Recover changes in institutional responsibilities, programme design, funding routes, staffing models and specialist costs over time. Historical comparisons should preserve changes in statutory scope, accounting categories, organisational structure and data coverage.
+
+### 🗂️ The August 2026 Research Baseline
+
+Recover the financial and capacity evidence used in the original August research, including its reporting periods, institutional assumptions and unresolved questions. Do not silently replace that baseline with later information; retain a traceable account of what was known then.
+
+### 📅 Fiscal Year 2026
+
+Establish enacted appropriations, programme allocations, awards, obligations, expenditure and operational consequences. Separate an available funding opportunity from an award and separate an award from staffed or delivered provision.
+
+### 📆 Fiscal Year 2027
+
+Recover executive requests, departmental justifications, congressional action, continuing resolutions and organisational proposals. Preserve the status of each item at the research cut-off. Requested posts are not filled posts, and proposed reductions or increases are not enacted changes.
+
+### 📊 Longitudinal Resource Change
+
+Compare real purchasing power with:
+
+- changing legal and professional responsibilities;
+- population-level protective need;
+- registered and estimated unmet demand;
+- specialist salaries, recruitment and retention costs;
+- equipment, laboratory and infrastructure costs;
+- geographical provision; and
+- the cost of maintaining minimum viable specialist services.
+
+Nominal funding change should never stand alone as the measure of changing institutional capacity.
+
 ## 🧾 Existing Funding Mechanisms
 
-### ⚖️ Justice Assistance And Enforcement
+### ⚖️ Edward Byrne Memorial Justice Assistance Grants
 
-Relevant programmes may support law enforcement, investigation, data, victims and compliance. Each programme should be connected to a defined capacity function rather than cited as generic evidence that money exists.
+Recover the applicable statutory framework, allocation method, eligible expenditure, award conditions, performance reporting and operational uses of Byrne JAG funding. Connect each award to a defined investigative or protective function rather than citing the programme as generic evidence that money exists.
 
 ### 🔬 Paul Coverdell Forensic Science Improvement Grants
 
@@ -320,6 +372,14 @@ The public funding page records 69 awards totalling about $28.6 million in FY202
 ### 🧬 DNA And Specialist Provision
 
 Recover capacity-enhancement, backlog-reduction, post-conviction and specialist-examination programmes. Identify whether funding supports staff, equipment, validation, outsourcing, evidence storage or testing—and whether the particular discipline matters to the case question.
+
+### ⚖️ Civil-Rights And Hate-Crime Capacity
+
+Recover federal civil-rights enforcement appropriations, hate-crime prevention and enforcement programmes, historical civil-rights investigation resources, reporting initiatives and specialist assistance. Separate federal workforce provision from grants made to state, local, Tribal or community institutions.
+
+### 👥 Community-Oriented Policing Provision
+
+Examine relevant Community Oriented Policing Services programmes, workforce support, technical assistance, community participation requirements and compliance conditions. A policing grant should not be treated as protective provision without identifying what it funded and for whom.
 
 ### 🫂 Victim Assistance
 
@@ -511,6 +571,18 @@ flowchart TD
 
 Capacity pressure can create incentives for premature closure, but it does not prove that a particular decision was improper.
 
+### ⚙️ Capacity Utilisation
+
+Measure available personnel time, specialist facilities, equipment availability, administrative support and capacity reserved for urgent or exceptional work. High utilisation may reflect efficient deployment, chronic shortage or both. Low utilisation may reflect restricted funding, vacancies, procurement failure, unsuitable infrastructure or genuinely lower demand.
+
+Utilisation should therefore be interpreted alongside timeliness, quality, accessibility and unmet need rather than treated as an independent performance score.
+
+### 🔭 Demand Forecasting
+
+Forecasting should consider historical workload, changes in responsibilities, demographic and geographical change, specialist-cost inflation, workforce pipelines, service accessibility and plausible scenarios for unmet demand becoming visible.
+
+Forecasts should identify assumptions, low, central and high scenarios and the consequences of error. Recorded demand alone will understate future need where reporting systems are inaccessible or institutional confidence is low.
+
 ## ⚖️ Equitable Distribution Of Resources
 
 Resource allocation should be examined relative to population, geography, victimisation, public-health need, registered workload, estimated unmet need, case complexity, specialist requirements, minimum viable infrastructure and accessibility.
@@ -522,6 +594,14 @@ Recorded demand is not complete demand. Communities with low institutional confi
 Resources directed towards surveillance, arrest and prosecution are not the same as resources supporting reporting, investigation, prevention and victim protection. Aggregate law-enforcement expenditure cannot establish that a population receives adequate protective provision.
 
 Equal allocation is not necessarily equity. Neither population size nor mortality alone can determine allocation. The node should use multiple denominators and explain each one.
+
+### 🕰️ Historical Resource Inequalities
+
+Recover documented histories of investment, exclusion, institutional location and specialist availability where they are relevant to present capacity. Examine contemporary consequences only where supported by evidence. Historical association should not be converted into an unsupported causal claim, but present allocations should not be assessed as though every jurisdiction began from an equal baseline.
+
+### 🧮 Illustrative Distribution Test
+
+Where two regions receive equal specialist provision but have materially different workload, geography, minimum infrastructure or unmet need, the equality of the allocation does not establish equitable capacity. The research should compare several denominators and show how the result changes under each one.
 
 ## 🧾 Funding Compliance And Accountability
 
@@ -554,16 +634,35 @@ Constructive evidence should include increased specialist access, reduced avoida
 ```mermaid
 flowchart TD
     A["Documented Capacity Deficiency"]
-    B["Financial And Workforce Analysis"]
-    C["Allocation And Organisation Analysis"]
-    D["Corrective Programme"]
-    E["Independent Evaluation"]
+    B["Financial Provision"]
+    C["Workforce And Specialists"]
+    D["Allocation And Access"]
+    E["Organisation And Authority"]
+    F["Additional Investment"]
+    G["Workforce Development"]
+    H["Reallocation"]
+    I["Organisational Correction"]
+    J["Legal Or Regulatory Reform"]
+    K["Evidence-Based Corrective Programme"]
+    L["Independent Evaluation"]
     A --> B
     A --> C
-    B --> D
-    C --> D
-    D --> E
+    A --> D
+    A --> E
+    B --> F
+    C --> G
+    D --> H
+    E --> I
+    E --> J
+    F --> K
+    G --> K
+    H --> K
+    I --> K
+    J --> K
+    K --> L
 ```
+
+The branches are not mutually exclusive. An institution may need stable funding, specialist recruitment, different allocation, administrative repair and legal change simultaneously. Conversely, additional expenditure may fail where the binding constraint is authority, organisation, accessibility or professional culture.
 
 Classify deficiencies as:
 
@@ -583,9 +682,21 @@ More money may be necessary without being sufficient. Organisational reform with
 
 ## 💷 Costing Institutional Improvement
 
+### 📍 Establishing The Existing Baseline
+
+Record existing financial provision, workforce, infrastructure, workload, accessibility and identifiable unmet need before estimating improvement. A proposal cannot be costed coherently if the starting provision is unknown.
+
+### ➕ Incremental Resource Requirements
+
+Identify additional personnel, specialist provision, facilities, equipment, administrative support, information infrastructure and independent assurance required by the proposed change. Distinguish new work from work already funded but not delivered.
+
 ### 🧾 Direct Costs
 
 Personnel, recruitment, training, facilities, equipment, maintenance, systems, administration, supervision, quality assurance and evaluation.
+
+### 🔁 Recurring And Non-Recurring Costs
+
+Separate establishment and capital costs from salaries, maintenance, replacement, continuing professional development, supervision, licensing, data storage and longitudinal evaluation. Temporary establishment money should not be presented as sustainable operational provision.
 
 ### 🛠️ Avoided Failure Costs
 
@@ -608,6 +719,27 @@ Do not monetise grief or human suffering merely to make an economic case.
 Compare resources devoted to bias recognition, accessible intake, supervision, community competence, early specialist advice and structured challenge with later expenditure on investigation of failure, litigation, emergency retraining, public relations, settlement, monitoring and reconstruction.
 
 Avoided costs require a credible counterfactual. The node must not assume that every failure would have been prevented by training.
+
+## 🎯 Priority Comparative Research
+
+Recover these anchors before commissioning additional work:
+
+| Comparative Research | Principal Relevance |
+|---|---|
+| Federal FY2026 appropriations | Enacted financial baseline |
+| Federal FY2027 budget proposals and congressional action | Proposed financial and organisational change |
+| BJS medicolegal census research | National infrastructure, workforce and data limitations |
+| Federal forensic-laboratory research | Workload, specialist provision and scientific infrastructure |
+| Paul Coverdell programmes | Federal support for forensic and medicolegal improvement |
+| Coverdell compliance audits | Financial use, monitoring and corrective action |
+| Federal civil-rights enforcement resources | Workforce, workload and investigative capacity |
+| DOJ OIG complaint and investigative-performance reviews | Operational, supervisory and registration capacity |
+| Death in Custody Reporting Act oversight | Reporting infrastructure and institutional compliance |
+| Federal prison-death oversight | Specialist examination, records, communication and correction |
+| Black-suicide research and prevention funding | Relationship between recognised need and provision |
+| Independently verified constructive examples | Effective investment and sustained improvement |
+
+These are research leads, not pre-verified conclusions. Earlier figures concerning proposed FY2027 changes, Coverdell awards, medicolegal staffing and programme performance must be checked against original documents and dated precisely. Historical workforce census figures must not be represented as contemporary staffing estimates.
 
 ## 📚 Documentary And Institutional Case Studies
 
@@ -632,16 +764,40 @@ Selection should include effective investment and sustained improvement. An adve
 ### 🧰 Case-Study Working Structure
 
 <details>
-<summary>01 — Research Question, Need And Responsibility</summary>
+<summary>01 — Original Research Question</summary>
 
 - Original allocation and reason for inclusion.
-- Identifiable protective need.
-- Responsible institutions, authority and standards.
-- Jurisdictional and evidential limits.
+- Relationship with the wider programme.
+- Original research denominator and traceability.
 </details>
 
 <details>
-<summary>02 — Financial Sources And Provision</summary>
+<summary>02 — Original Financial And Institutional Sources</summary>
+
+- Budget documents and appropriations legislation.
+- Grant, contract, award and expenditure records.
+- Workforce, workload and institutional records.
+- Independent reports, precise source references and reporting periods.
+</details>
+
+<details>
+<summary>03 — Identifiable Protective Need</summary>
+
+- Population-level evidence and investigative demand.
+- Existing unmet or inaccessible need.
+- Specialist requirements and evidential limitations.
+</details>
+
+<details>
+<summary>04 — Existing Institutional Responsibilities</summary>
+
+- Responsible institutions and applicable authority.
+- Professional standards and operational responsibilities.
+- Jurisdictional interfaces and limitations.
+</details>
+
+<details>
+<summary>05 — Financial Provision</summary>
 
 - Budget request, appropriation, allocation, obligation and award.
 - Expenditure, restrictions and reporting period.
@@ -650,25 +806,49 @@ Selection should include effective investment and sustained improvement. An adve
 </details>
 
 <details>
-<summary>03 — Workforce, Infrastructure And Workload</summary>
+<summary>06 — Workforce And Specialist Provision</summary>
 
 - Authorised, funded, filled and available positions.
-- Qualifications, vacancies and retention.
-- Infrastructure, equipment and specialist provision.
-- Incoming, weighted and pending workload.
+- Full-time-equivalent and direct-casework capacity.
+- Qualifications, vacancies, recruitment, retention and wellbeing.
 </details>
 
 <details>
-<summary>04 — Accessibility, Quality And Preventive Capacity</summary>
+<summary>07 — Operational Workload And Capacity</summary>
+
+- Incoming, registered, weighted and pending workload.
+- Complexity, specialist dependencies and timeliness.
+- Capacity utilisation, administrative support and operational constraints.
+</details>
+
+<details>
+<summary>08 — Accessibility And Resource Distribution</summary>
 
 - Geographic, financial, disability and communication access.
-- Scientific and operational quality.
-- Equity competence, cognitive safeguards and protected challenge.
+- Population, need and workload denominators.
 - Resource-distribution comparisons.
 </details>
 
 <details>
-<summary>05 — Independent Findings And Corrective Action</summary>
+<summary>09 — Scientific, Operational And Preventive Quality</summary>
+
+- Applicable quality standards, accreditation and supervision.
+- Scientific reliability and independent examination.
+- Equity competence, cognitive safeguards and protected challenge.
+- Documented quality deficiencies and corrective controls.
+</details>
+
+<details>
+<summary>10 — Quantitative And Economic Working</summary>
+
+- Original financial quantities and inflation adjustment.
+- Workforce, workload and unit-cost calculations.
+- Assumptions, comparative methods and sensitivity analysis.
+- Reproducible working and non-monetised consequences.
+</details>
+
+<details>
+<summary>11 — Independent Findings And Corrective Action</summary>
 
 - Audits, inspections, accreditation and specialist review.
 - Findings, recommendations and institutional response.
@@ -676,7 +856,7 @@ Selection should include effective investment and sustained improvement. An adve
 </details>
 
 <details>
-<summary>06 — Consequences, Costs And Sustainability</summary>
+<summary>12 — Protective Consequences And Sustainability</summary>
 
 - Operational and protective consequences.
 - Costs transferred onto other institutions or affected people.
@@ -685,12 +865,12 @@ Selection should include effective investment and sustained improvement. An adve
 </details>
 
 <details>
-<summary>07 — Analytical Working And Outstanding Review</summary>
+<summary>13 — Outstanding Research And Specialist Review</summary>
 
-- Calculations, assumptions and sensitivity analysis.
 - Alternative explanations.
-- Outstanding financial, workforce and operational evidence.
-- Required economic, scientific and community review.
+- Outstanding financial, workforce, operational and accessibility evidence.
+- Required economic, scientific, legal, operational and community review.
+- Continuing institutional questions and update requirements.
 </details>
 
 Expandable blocks must contain actual research rather than repeated generic instructions. Inapplicable fields should be marked as such.
@@ -716,7 +896,32 @@ Maintain fourteen matrices:
 
 ### 📋 Institutional Capacity Master Record
 
-Each record should identify: stable reference; institution; jurisdiction; period; responsibility; need; requested resources; enacted provision; allocations and obligations; expenditure; workforce; specialist infrastructure; workload; accessibility; preventive mechanisms; documented deficiencies; corrective action; operational consequences; protective outcomes; limitations; and verification status.
+| Field | Purpose |
+|---|---|
+| Record identifier | Stable research reference |
+| Responsible institution | Body receiving, administering or using resources |
+| Jurisdiction | Geographic and legal scope |
+| Reporting period | Financial or operational period |
+| Relevant responsibility | Existing duty, power or professional expectation |
+| Identifiable need | Population, workload or operational requirement |
+| Requested resources | Original financial or staffing request |
+| Enacted provision | Approved budget authority or other provision |
+| Allocations and obligations | Documented financial commitments |
+| Awards and contracts | Applicable delivery arrangements |
+| Actual expenditure | Recorded utilisation or outlay |
+| Workforce provision | Personnel, availability and qualifications |
+| Specialist infrastructure | Scientific, technical and information provision |
+| Operational workload | Incoming, weighted and pending work |
+| Accessibility | Geographic, financial, disability and communication access |
+| Preventive mechanisms | Equity competence, cognitive safeguards and protected challenge |
+| Documented deficiencies | Independently supported capacity concerns |
+| Corrective action | Documented institutional response |
+| Operational consequences | Evidence concerning practical provision |
+| Protective outcomes | Independently examined consequences |
+| Data limitations | Missingness, coverage and comparability |
+| Verification status | Documentary and specialist assurance |
+
+Financial, workforce and operational records should be linkable without assuming that their periods, jurisdictions or units of analysis are interchangeable.
 
 ## 🧮 Evaluating Institutional Capacity
 
@@ -754,6 +959,21 @@ The ninth dimension asks whether staff can recognise bias, challenge an early cl
 - Preventive Capacity And Cost-Displacement Assessment.
 
 Interactive controls are unnecessary. Models should use transparent tables, equations and worked examples.
+
+## 🔗 Relationship With The Other Publications
+
+| Publication | Material Supplied By Institutional Capacity |
+|---|---|
+| 🧾 Follow The Receipts | Financial commitments, specialist provision and documented operational activity |
+| 🧮 Adequacy Of The Institutional Response | Resources relative to responsibility, need, accessibility and quality |
+| 🫥 Premature Closure | Workload, supervision, specialist access and institutional pressure |
+| 🏛️ Congressional Scrutiny | Appropriations, budget execution and outstanding resource questions |
+| 📜 Existing Obligations | Practical provision required to discharge existing responsibilities |
+| ⚖️ Federal Enforcement | Workforce, operational workload and enforcement infrastructure |
+| 🔍 Independent Oversight | Financial, scientific and operational matters requiring independent examination |
+| 📊 Evidence Base | Capacity evidence relevant to identified investigative and protective needs |
+| ⛓️‍💥 Liberation | Barriers to protection and costs transferred onto families and communities |
+| 🌱 Renewal | Verified baselines, capacity requirements and economic-appraisal foundations |
 
 ## 🏛️ Continuing Congressional Scrutiny
 
@@ -842,36 +1062,56 @@ Community participation is not a substitute for professional responsibility. The
 - [ ] Recover original capacity-related tasks and outputs.
 - [ ] Establish task-to-publication traceability.
 - [ ] Reconcile the August and December baselines.
+- [ ] Establish federal, state, local, Tribal, regional and contracted funding relationships.
+- [ ] Recover the historical financial and institutional baseline.
 - [ ] Verify FY2026 enacted appropriations, programme authority and awards.
 - [ ] Verify FY2027 request and legislative status without treating proposals as enacted.
 - [ ] Distinguish every stage of budget execution.
 - [ ] Verify fiscal periods, nominal values and inflation methods.
 - [ ] Reconcile grants across federal, state and local transfers without double-counting.
+- [ ] Recover Byrne JAG funding, conditions, allocations and operational uses.
+- [ ] Recover Coverdell formula and competitive funding, awards and compliance evidence.
+- [ ] Recover DNA, backlog-reduction and specialist-examination funding.
+- [ ] Recover civil-rights, hate-crime and historical-investigation resources.
+- [ ] Recover Community Oriented Policing Services capacity-related funding.
+- [ ] Recover victim-assistance funding and practical provision.
 - [ ] Recover civil-rights, forensic, victim-assistance and public-health funding records.
+- [ ] Recover statistical, death-reporting and civil-rights information-infrastructure funding.
 - [ ] Distinguish authorised, funded, filled and available workforce.
 - [ ] Develop weighted workload and specialist-time methods.
 - [ ] Examine recruitment, retention, training, supervision and wellbeing.
+- [ ] Examine institutional knowledge, succession and workforce continuity.
 - [ ] Recover current medicolegal census releases and date every historical estimate.
 - [ ] Examine forensic-pathology and death-investigator provision.
 - [ ] Examine facilities, ancillary testing, accreditation and backlogs.
 - [ ] Recover forensic laboratory workforce, workload and quality data.
 - [ ] Examine geographic and territorial diagnostic equivalence.
+- [ ] Examine urban, rural, remote and Tribal specialist accessibility.
 - [ ] Recover Black suicide research and prevention funding history.
 - [ ] Distinguish research, award, implementation and evaluated outcome.
+- [ ] Examine surveillance, mental-health workforce and research-to-implementation capacity.
 - [ ] Examine family liaison, advocacy, protection and independent-specialist access.
 - [ ] Document institutional labour and costs transferred onto families.
 - [ ] Examine case-management, evidence, statistics and public-information infrastructure.
 - [ ] Examine automated systems only where deployment is documented.
+- [ ] Examine technological resilience, backup, recovery and continuity.
 - [ ] Distinguish registered demand, unmet need, pending work and avoidable backlog.
+- [ ] Examine capacity utilisation and operational bottlenecks.
+- [ ] Develop bounded demand-forecasting scenarios.
 - [ ] Examine over-enforcement and under-protection as separate resource questions.
+- [ ] Examine historical resource inequalities without assuming causation.
 - [ ] Examine federal funding compliance and proportionate corrective action.
+- [ ] Examine protection of essential services during funding remedies.
 - [ ] Recover independent findings and implementation status.
+- [ ] Recover independent specialist-workforce and public-health evaluations.
 - [ ] Identify DEI, equity, critical-thinking and bias-awareness functions.
 - [ ] Distinguish programme branding from substantive function.
 - [ ] Examine whether preventive work was embedded operationally.
 - [ ] Examine removal, reduction or renaming of preventive capacity.
 - [ ] Identify cognitive safeguards and protected challenge.
 - [ ] Examine direct, downstream, transferred and opportunity costs.
+- [ ] Distinguish baseline, incremental, recurring and non-recurring costs.
+- [ ] Develop low, central and high costing scenarios with sensitivity analysis.
 - [ ] Distinguish private benefit from social cost.
 - [ ] Distinguish genuine efficiency from cost displacement.
 - [ ] Develop bounded avoided-cost methods and preserve causal limits.
@@ -882,12 +1122,32 @@ Community participation is not a substitute for professional responsibility. The
 - [ ] Develop the thirteen case-study families from primary sources.
 - [ ] Include independently verified constructive examples.
 - [ ] Obtain financial, economic, operational, forensic, epidemiological, cognitive and community review.
-- [ ] Verify every source, link, heading, diagram and expandable block.
+- [ ] Verify every source, legal and financial classification, link, heading, diagram and expandable block.
+- [ ] Complete publication-relationship and breadcrumb assurance.
 - [ ] Maintain a dated correction and update history.
 
 The present conclusion is deliberately bounded. Institutions require money, but money alone cannot investigate, think, communicate, challenge, preserve evidence or protect people. Capacity exists only where resources become qualified, accessible, reliable and accountable provision.
 
 The cheapest system is not necessarily the one with the smallest preventive budget. It may simply be the one that has not yet accounted for the harm it exported.
+
+## 🧭 Planning Decisions And Integrity Checkpoint
+
+This node is deliberately broader than a public-expenditure inventory. It distinguishes financial provision, practical capacity, operational performance, equitable accessibility, preventive competence and protective consequences.
+
+The architecture retains:
+
+- six plain Mermaid diagrams without colour-dependent meaning;
+- fourteen cross-cutting matrices;
+- fourteen research tools;
+- thirteen case-study families;
+- a thirteen-part expandable case-study structure; and
+- a nine-dimensional capacity assessment.
+
+The funding and workload examples are hypothetical and remain labelled as such. They are explanatory models, not validated estimates or proposed appropriations. Static tables, equations and worked examples are used because interactive controls are not required for the Markdown publication.
+
+The preventive-capacity analysis does not claim that training alone prevents institutional failure. It examines whether critical thinking, bias awareness, community competence, protected challenge and comparative review were embedded in operational systems. The economic analysis does not make human rights conditional upon productivity, and the conservative-policy consistency test does not infer the private motive of every person who opposes DEI.
+
+The named funding programmes and institutional sources are research anchors. Their legal status, award history, financial execution, reporting periods and present operational consequences require original-source verification. The original programme denominator remains unchanged.
 
 ---
 
