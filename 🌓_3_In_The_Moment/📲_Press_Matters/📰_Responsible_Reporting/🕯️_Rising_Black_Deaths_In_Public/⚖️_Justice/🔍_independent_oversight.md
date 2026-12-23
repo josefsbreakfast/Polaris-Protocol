@@ -182,9 +182,25 @@ The Department of Justice OIG and Office of Professional Responsibility have dif
 
 Systemic programme review, individual professional misconduct and criminal referral must therefore remain separate categories.
 
-### 🏢 State, Local And Tribal Oversight
+### 🧑‍⚖️ Departmental Professional Responsibility
 
-Map state inspectors general, auditors, civilian bodies, professional regulators, prosecutors, courts, Tribal institutions and independent investigative mechanisms. Authority and access vary substantially. A national statement should not flatten jurisdiction-specific differences.
+Departmental professional-responsibility mechanisms examine conduct against the professional and institutional standards within their jurisdiction. For every record, identify the covered personnel, excluded conduct, referral route, investigatory powers, available outcomes, publication rules and relationship with external review. Internal location does not make a finding valueless, but it must remain distinguishable from structurally external examination.
+
+### 🏛️ State Oversight
+
+Map state inspectors general, auditors, attorneys general, legislative bodies, courts, professional regulators and any independent investigatory institutions. Authority, public access, compulsory powers and remedies differ by state and by subject matter.
+
+### 🏙️ Local And Civilian Oversight
+
+Map municipal inspectors general, civilian review boards, independent monitors, local auditors, prosecutors and other locally constituted mechanisms. Establish whether each body can receive complaints, compel or obtain records, investigate, make findings, recommend discipline, publish and follow implementation. The title *civilian oversight* does not by itself establish independence, authority or accessibility.
+
+### 🪶 Tribal Oversight
+
+Examine Tribal oversight arrangements on their own legal and institutional terms, respecting Tribal sovereignty. Record the relationship between Tribal, federal and state jurisdiction; the availability of independent review; geographical and specialist access; and any limitations on information sharing or remedy.
+
+### 🏢 Coordination Across Oversight Systems
+
+Oversight may cross federal, state, local, Tribal, judicial, professional and scientific systems. Record responsibility before and after every referral. A correct referral is not a completed examination, and overlapping jurisdiction is not the same as coordinated accountability.
 
 ### 🧪 Professional And Scientific Oversight
 
@@ -207,11 +223,51 @@ For each oversight mechanism, establish:
 
 Particular attention should be given to fragmented responsibility. A complaint can be referred correctly and still disappear from practical accountability if the receiving institution does not acknowledge, assess or communicate what followed.
 
+### 📊 Government Accountability Office Authority And Limits
+
+Recover the statutory and congressional basis for each examination, the requesting authority where recorded, access rights, audit and evaluation methods, reporting obligations and recommendation follow-up. GAO can expose deficiencies and support congressional scrutiny, but its recommendations are not generally self-executing enforcement orders.
+
+### 🔎 Inspector General Authority And Limits
+
+For each inspector general, establish the applicable statutory framework, department-specific jurisdiction, leadership arrangements, audit, investigation, inspection and evaluation powers, access to records, subpoena authority where applicable, referral duties, publication obligations and legal restrictions. Do not generalise one inspector general’s powers to every office.
+
+### ⚖️ DOJ OIG And OPR Jurisdiction
+
+Record whether a matter concerns a DOJ programme or operation, employee misconduct, an attorney’s exercise of investigative, litigation or legal-advice authority, or overlapping conduct. Preserve referrals between OIG and OPR and identify the body that ultimately examined the substance. Jurisdictional routing must not be mistaken for a merits decision.
+
+### 💵 Oversight Of Federal Financial Assistance
+
+Establish the authority to audit grants and contracts, examine recipient and subrecipient compliance, test financial and performance reporting, question costs, impose or recommend corrective action and refer possible violations. Distinguish a recipient-specific audit from a national finding about the programme.
+
+### 🔬 Scientific And Professional Authority
+
+Identify whether standards arise through statute, regulation, licence, accreditation, contract, grant condition, professional code or voluntary practice. Record who may inspect, discipline, require correction or withdraw recognition, and whether case-specific scientific conclusions can be reconsidered.
+
+### 🔐 Confidentiality And Information Access
+
+Record privacy, grand-jury, classified-information, law-enforcement, personnel and professional restrictions precisely. Establish what the examining body could access, what could be published, whether redacted or aggregate reporting was possible and whether another lawful oversight route existed.
+
+### 🛠️ Corrective And Enforcement Powers
+
+Separate powers to recommend, require a plan, condition funding, discipline, refer, litigate, enforce an order or monitor compliance. A body may possess strong investigatory powers but weak remedial authority, or enforceable remedial authority without an accessible complaint route.
+
 ## 🗓️ Historical And Contemporary Oversight
 
-### 🕰️ Historical Examination
+### 🕰️ Historical Civil-Rights Examination
 
 Recover historical civil-rights investigations, congressional commissions, later reconsideration, documented institutional resistance and changes in federal oversight authority. Historical evidence should be connected to present mechanisms without assuming identical law, practice or institutional structure.
+
+### 🗃️ Historical Reconsideration
+
+Examine cases, programmes and institutional accounts revisited after new evidence, changed methods, declassification, later testimony or recognition of earlier deficiencies. Preserve what the later examination could and could not resolve, including lost evidence, deceased witnesses, changed law and expired remedies.
+
+### 🏗️ Development Of Federal Oversight
+
+Trace the creation and development of relevant congressional, GAO, inspector-general, judicial, professional and scientific mechanisms. Record changes in statutory authority, organisational independence, reporting, public access, specialist capacity and implementation follow-up.
+
+### 📈 Longitudinal Oversight Findings
+
+Identify recurring and changing findings across time while preserving differences in institution, jurisdiction, sample, terminology and method. Trace constructive improvement as well as recurring deficiency.
 
 ### 🗂️ The August 2026 Baseline
 
@@ -220,6 +276,14 @@ Preserve the reports then identified, the findings and statuses then recovered, 
 ### 📅 August–December 2026
 
 Recover new reports, congressional requests, institutional responses, recommendation updates, organisational changes and publication developments. Do not silently overwrite the earlier baseline.
+
+### 🧱 Oversight Independence And Institutional Change
+
+Examine changes in leadership, appointment and removal, vacancies, staffing, budget, jurisdiction, evidential access, specialist provision and publication. Record documented restrictions or interference without inferring consequences that the evidence does not establish.
+
+### 📍 The December 2026 Position
+
+State the cut-off date, reports located, recommendation statuses checked, implementation evidence recovered, inaccessible materials and unresolved questions. Preserve a dated snapshot capable of later comparison.
 
 ### 🏛️ The 120th Congress
 
@@ -274,6 +338,66 @@ DOJ published findings in March 2023, identifying a pattern or practice of const
 In May 2025, DOJ announced that it was beginning dismissal of the Louisville lawsuit. DOJ’s current Special Litigation Section inventory lists the Louisville matter as closed and links to an unopposed motion to dismiss.
 
 This sequence must be represented as a chronology, not flattened into either “a decree fixed it” or “the findings never existed”. The findings, proposed corrective architecture, later federal enforcement decision, legal status, local activity and any independently verified operational changes are distinct questions.
+
+## 📊 Government Accountability Office Research Portfolio
+
+### 📚 Report Inventory
+
+Recover each relevant report page, full report, appendices, accessible data, agency comments, recommendation pages, later status records and congressional request information. Preserve exact report numbers, titles, dates and versions.
+
+### 🔬 Methodology
+
+Record the evaluated programmes, periods, datasets, comparison methods, samples, interviews, site visits, legal criteria and limitations. GAO findings must remain attached to the scope and methods that support them.
+
+### ⚖️ Civil Rights And Equitable Protection — GAO-22-104456
+
+Recover the complete analysis of DOJ use-of-force data, grant activity and handling and sharing of civil-rights allegations. Track all 11 recommendations individually, including the different statuses concerning annual publication and victim demographic information. Determine what the report establishes about federal information and oversight, not what it does not establish about every local incident.
+
+### 📊 Death Reporting — GAO-22-106033
+
+Recover the state-submission comparison, missing-record method, required-element analysis, DOJ response, compliance guidelines, implementation-plan evidence and the open congressional consideration. Examine whether formal implementation improved completeness, timeliness and practical use after closure.
+
+### 🏥 Federal-Prison Death Review — GAO-27-108744
+
+Recover the population of natural deaths examined, BOP mortality-review materials, healthcare-deficiency classification, notification documentation, family-communication evidence, recommendation tracking and BOP response. Do not translate institutional healthcare deficiencies into independently established preventability without the necessary case evidence.
+
+### 💰 Institutional Capacity
+
+Identify GAO findings concerning staffing, specialist access, information systems, grants, workload, monitoring and resources. Link them to Institutional Capacity while preserving GAO’s original units, periods and limitations.
+
+### 🔄 Recommendation Follow-Up
+
+For every GAO recommendation, preserve exact wording, responsible institution, concurrence, reported action, official status, status date, supporting evidence, independent assurance level and any evidence of operational effectiveness or sustainability.
+
+## 🔎 Department Of Justice Inspector General Research Portfolio
+
+### 🧾 Civil-Rights Complaint Processes — Report 23-112
+
+Recover the OJP civil-rights complaint pathway from receipt and registration through referral, assessment, administrative enforcement, communication and supervision. Preserve the audit population, methodology, precise findings, recommendation wording, OJP response and current status.
+
+### 🧒 FBI Investigative Performance — Reports 21-093 And 24-096
+
+Treat the Nassar review and later child-sexual-abuse-tip audit as connected but distinct examinations. Trace the earlier findings, FBI commitments, later sample design, 42 flagged incidents, 11 recommendations and evidence of continuing or corrected practice. Preserve the difference between sample findings and national prevalence.
+
+### 🏥 Federal Custodial Deaths — Report 24-041
+
+Recover the examined death records, institutional processes, methods, findings and all 12 recommendations. Track the meaning of *resolved*, the evidence supplied, subsequent operational review and any evidence of sustained change.
+
+### 🔬 Forensic And Scientific Examination
+
+Recover relevant audits, evaluations and investigations concerning laboratory practice, scientific quality assurance, evidence handling, digital forensics, specialist staffing and corrective action. Keep systemic capacity findings separate from case-specific scientific conclusions.
+
+### 💵 Grant Compliance — Report 25-088
+
+Recover the Oregon State Police Coverdell award records, audit criteria, expenditures examined, findings, three recommendations, institutional response and current implementation evidence. Preserve the recipient-specific scope.
+
+### 💾 Information Security And Evidential Integrity
+
+Recover relevant examinations of records management, evidence preservation, access controls, information security, system resilience and publication. Distinguish documented vulnerabilities from documented exploitation and respect lawful publication limits.
+
+### 🔄 Recommendation Follow-Up
+
+For every DOJ OIG recommendation, record whether it is unresolved, resolved, closed or described through another term; recover the office’s definition, the institution’s corrective evidence, the date checked and any later independent operational examination.
 
 ## 🔬 Oversight Methodology
 
@@ -380,24 +504,33 @@ Some examinations make findings without recommendations. Some recommendations ar
 
 A report containing ten recommendations does not have one meaningful binary status.
 
-Each recommendation record should contain:
+Use the following reusable record for every recommendation:
 
-- report and recommendation identifiers;
-- publication date;
-- responsible institution;
-- exact wording;
-- intended corrective outcome;
-- institutional response;
-- implementation deadline;
-- reported action;
-- official oversight status;
-- date of latest status verification;
-- evidence supporting closure;
-- independent implementation verification;
-- operational effectiveness;
-- sustained improvement;
-- outstanding questions; and
-- research verification status.
+```markdown
+### [Original Recommendation Identifier]
+
+**Original Report:**  
+**Publication Date:**  
+**Responsible Institution:**  
+**Original Recommendation Wording:**  
+**Intended Corrective Outcome:**  
+**Institutional Response:**  
+**Implementation Deadline:**  
+**Reported Corrective Action:**  
+**Official Oversight Status:**  
+**Date Of Latest Status Verification:**  
+**Evidence Supporting Resolution Or Closure:**  
+**Independent Implementation Verification:**  
+**Assurance Level:**  
+**Assurance Source:**  
+**Assurance Date:**  
+**Operational Effectiveness:**  
+**Evidence Of Sustained Improvement:**  
+**Outstanding Questions:**  
+**Research Verification Status:**
+```
+
+Official status and research verification status must remain separate. Verifying that a recommendation is officially closed is not the same as verifying that institutional practice improved.
 
 ### 🧮 Illustrative Corrective-Action Tracker
 
@@ -410,6 +543,40 @@ Each recommendation record should contain:
 | Operational improvement demonstrated | 7 | 35% |
 
 These are hypothetical nested values. Actual recommendations may have alternative actions, different closure criteria and overlapping outcomes. An agreement rate of 90% and a demonstrated-improvement rate of 35% answer different questions.
+
+## 🔄 Recommendations And Corrective Action
+
+### 🧾 Original Recommendations
+
+Preserve the exact wording, identifier, intended outcome, responsible institution and relationship to the underlying finding. Do not paraphrase away conditions or scope.
+
+### 🏢 Institutional Response
+
+Record concurrence, partial concurrence, non-concurrence, alternative action, factual correction and methodological disagreement. Institutional disagreement is neither proof of error nor disproof of the oversight finding.
+
+### 🗂️ Corrective-Action Plans
+
+Record actions, ownership, deadlines, resources, dependencies, performance measures, participation and monitoring. Identify whether the plan addresses the finding itself or only an administrative symptom.
+
+### ✅ Recommendation Resolution
+
+Recover the applicable body’s definition of resolution and the evidence required. Resolution may mean agreement on a proposed action rather than completion.
+
+### 🔒 Recommendation Closure
+
+Recover closure criteria, evidence submitted, date, decision-maker and later reopening arrangements. Closure is an administrative status whose substantive meaning depends on those criteria.
+
+### 🔍 Implementation Verification
+
+Distinguish institutional assertion, internal checking, independent documentary examination and independent operational testing. Match the assurance method to the nature of the recommendation.
+
+### 📈 Effectiveness
+
+Examine whether implemented action changed practice, accessibility, investigative sufficiency, scientific quality, communication or other intended outcomes. Preserve competing explanations and causal limits.
+
+### 🌱 Sustainability
+
+Examine whether change became institutional practice, survived leadership and staffing changes, remained resourced and was still present at later review. Identify recurrence and continuing monitoring.
 
 ## 🪜 Independent Assurance Levels
 
@@ -458,6 +625,38 @@ flowchart TD
 
 Recurrence may reflect incomplete implementation, weak design, insufficient capacity, lost institutional knowledge, changed conditions or deliberate noncompliance. Evidence is required to distinguish them.
 
+### 📥 Complaint Registration And Assessment
+
+Compare findings concerning accessibility, acknowledgement, registration, classification, jurisdiction, triage, reasons and communication. Establish whether later systems capture concerns previously excluded from published statistics.
+
+### 🔎 Investigative Initiation And Referral
+
+Compare decisions to initiate, decline, transfer or close; responsibility after referral; receipt by the next institution; urgency; and timeliness. Referral counts do not establish completed examination.
+
+### 🧭 Supervision And Quality Assurance
+
+Trace supervisory review, escalation, specialist consultation, audit, reconsideration and correction. Examine whether later assurance tested substance or only file completion.
+
+### 🔬 Scientific And Specialist Provision
+
+Compare specialist availability, independence, validation, peer review, accreditation, preservation and access to second examination. Preserve discipline-specific standards and scientific uncertainty.
+
+### 💾 Records And Information Integrity
+
+Compare findings concerning incomplete records, inconsistent classifications, correction histories, retention, data transfer, statistical reporting and public access. Documentation failure is not automatically proof that the underlying act did not occur, but it may prevent verification.
+
+### 🫂 Family Communication And Participation
+
+Trace notification, explanation, continuity of contact, access to records, complaint participation, specialist access and protection from retaliation. Establish whether correction reduced the administrative and evidential labour imposed on families.
+
+### 💰 Financial And Operational Capacity
+
+Compare staffing, workload, specialist access, information systems, financial provision, administrative fragmentation and continuity. Do not assume that every recurrence is caused by insufficient funding or that funding alone will correct it.
+
+### 🔁 Recurrence Following Correction
+
+For every later finding, identify the earlier recommendation, reported action, assurance level, interval, institutional changes and methodological comparability. Ask whether the correction was incomplete, misdesigned, unsustained, displaced or overtaken by changed conditions.
+
 ## ⚖️ Judicial Findings And Independent Monitoring
 
 Recover original opinions, findings reports, agreements, orders and monitoring reports. Identify:
@@ -502,6 +701,24 @@ The node should trace when evidence of need became available, when institutions 
 
 Population evidence belongs to prevention and institutional-responsiveness analysis. It should not be turned into individual criminal attribution.
 
+## 📰 Public And Democratic Oversight
+
+### 🗞️ Independent Journalism
+
+Journalism can locate records, connect institutions, preserve testimony and prompt formal scrutiny. Record source methods, corroboration, corrections and legal constraints. Journalistic reporting may be strong evidence, but it is not automatically a statutory finding or judicial determination.
+
+### ⚖️ Civil-Rights Organisations
+
+Recover complaints, investigations, public records, litigation, research and monitoring produced by civil-rights organisations. Preserve expertise, methodology, organisational position and limits rather than treating advocacy as either disqualifying or self-validating.
+
+### 🫂 Community-Based Examination
+
+Recognise community documentation, participatory research, memorialisation and family-led evidence recovery. Examine consent, safety, attribution, representativeness, specialist support and the cost of labour transferred from institutions.
+
+### 🏛️ Relationship With Statutory Oversight
+
+Trace how public findings reach Congress, GAO, inspectors general, enforcement bodies, courts and professional regulators; whether they are acknowledged; and what follows. Public examination may reveal a gap, supply evidence or trigger action without acquiring the recipient institution’s powers.
+
 ## 🫂 Participation, Accessibility And Protection
 
 Meaningful oversight depends upon whether affected people can reach it safely.
@@ -523,6 +740,18 @@ Examine:
 Families and communities should not be turned into unpaid oversight administrators. Persistence is not proof that a system was accessible; it may show that people privately compensated for institutional absence.
 
 Reported retaliation and established retaliation must remain distinct. So must absence of a finding and proof that retaliation did not occur.
+
+### 🤝 Independent Advocacy
+
+Establish whether affected people can obtain independent, accessible and appropriately skilled assistance; whether advocacy is financially and geographically available; and whether advocates can access records and participate without becoming institutional substitutes.
+
+### 🩹 Secondary Victimisation
+
+Examine independent research and documented findings concerning disbelief, repeated disclosure, hostile communication, unexplained delay, procedural exclusion, exposure, retaliation and prolonged unresolved processes. Preserve the difference between individual experience, qualitative findings and population-level inference.
+
+### 🧾 Oversight Labour Transferred Onto Families
+
+Record the work families undertake to locate records, reconstruct timelines, commission specialists, navigate referrals, correct errors, pursue statuses and maintain institutional memory. That labour is evidence of cost and system design; it must not be counted as institutional capacity.
 
 ## 💾 Information And Evidential Integrity
 
@@ -624,6 +853,22 @@ Independent findings should be cross-referenced rather than copied into altered 
 | Medicolegal reconsideration | Scientific independence | Preserve access, method and disagreement |
 | Public-health evaluation | Translation from knowledge to provision | Preserve causal limits |
 | Constructive examples | Successful institutional learning | Identify enabling conditions |
+
+### 📋 Minimum Report Population
+
+| Record | Minimum Working To Populate |
+|---|---|
+| DOJ OIG 23-112 | Scope, complaint population, method, findings, exact recommendations, OJP response, official status, implementation evidence |
+| DOJ OIG 21-093 | Authority, Nassar chronology, evidence, findings, recommendations, FBI response, later corrective commitments |
+| DOJ OIG 24-096 | Relationship to 21-093, sample construction, 327 incidents, 42 referrals for review, findings, 11 recommendations, later status |
+| GAO-22-104456 | Scope, data sources, allegation-handling analysis, 11 recommendations, recommendation-level status, publication gaps |
+| GAO-22-106033 | Comparison method, missing records, required elements, DOJ response, implementation plan, closure evidence, open congressional matter |
+| DOJ OIG 24-041 | Death population, review methods, findings, 12 recommendations, meaning of resolved, operational verification |
+| GAO-27-108744 | Fiscal-year 2024 natural-death population, healthcare-deficiency method, family communication, 13 recommendations, BOP response |
+| DOJ OIG 25-088 | Award scope, audit criteria, expenditure population, findings, three recommendations, recipient response, implementation |
+| Louisville | 2023 findings, evidential basis, 2024 consent decree, monitoring architecture, 2025 dismissal, legal status, local and operational aftermath |
+
+This is the minimum viable population, not a substitute for the wider portfolio. Each record must be capable of supporting report-level, recommendation-level and later-outcome analysis.
 
 ## 📚 Documentary And Institutional Case Studies
 
@@ -824,6 +1069,28 @@ Do not combine these into a compensatory score. A methodologically strong report
 11. Oversight Accessibility Assessment.
 12. Accountability Gap Assessment.
 
+### 📋 Oversight Constraint Record
+
+The Oversight Independence Assessment should include a reusable constraint record rather than creating a thirteenth tool:
+
+| Field | Required Record |
+|---|---|
+| Leadership status | Appointment, acting status, tenure and relevant changes |
+| Appointment and removal protection | Formal safeguards and material limits |
+| Vacancies | Leadership, investigative, audit, scientific and administrative gaps |
+| Budget | Requested, enacted, allocated and available resources |
+| Staffing | Authorised, funded, filled and deployable capacity |
+| Specialist access | Legal, scientific, statistical, investigative and technical expertise |
+| Evidential access | Records, systems, witnesses, sites and testing authority |
+| Scope restrictions | Jurisdictional, temporal, subject-matter or imposed limits |
+| Publication restrictions | Review, redaction, withholding and release authority |
+| Delayed release | Duration, stated reason and operational consequence |
+| Confidentiality | Applicable legal or professional restriction |
+| Documented interference | Source, conduct, institutional response and finding status |
+| Retaliation or chilling | Reported or established impact on staff, witnesses or complainants |
+| Institutional response | Explanation, correction, disagreement or other action |
+| Verification | Evidence source, date and assurance level |
+
 ## 🔗 Relationship With The Other Publications
 
 | Publication | Material Supplied By Independent Oversight |
@@ -936,24 +1203,58 @@ Participation informs oversight; it does not transfer professional oversight res
 
 ## 🔎 Research Assurance And Outstanding Work
 
+### 🧭 Allocation And Traceability
+
 - [ ] Recover original oversight tasks and outputs.
 - [ ] Establish original task-to-publication traceability.
 - [ ] Reconcile August and December research baselines.
 - [ ] Recover original Section 11.3 and Section 11.4 work.
+
+### 📜 Authority, Independence And Capacity
+
 - [ ] Verify federal, state, local and Tribal oversight authority.
+- [ ] Verify congressional and GAO request and access arrangements.
+- [ ] Verify inspector-general audit, investigation, inspection and evaluation authority.
 - [ ] Verify DOJ OIG and OPR jurisdiction for each relevant matter.
+- [ ] Verify state, local, civilian, Tribal, professional and scientific jurisdiction without national generalisation.
+- [ ] Populate the six dimensions of independence for every principal mechanism.
+- [ ] Populate the Oversight Constraint Record where institutional change or restriction is relevant.
+- [ ] Verify leadership, appointment, removal, vacancy, budget and staffing information.
+- [ ] Verify evidential, specialist and publication access.
+
+### 📚 Report And Method Recovery
+
 - [ ] Verify report identifiers, titles, dates and versions.
+- [ ] Recover every item in the minimum report population.
 - [ ] Recover original methodologies, samples and limitations.
 - [ ] Verify quantitative denominators and calculations.
+- [ ] Verify interview, documentary, legal, scientific and technical sources.
+- [ ] Preserve examined and excluded populations.
 - [ ] Recover exact finding and recommendation wording.
+
+### 🔄 Recommendation And Implementation Recovery
+
 - [ ] Establish recommendation-level identifiers.
 - [ ] Recover institutional responses and corrective plans.
 - [ ] Verify resolution and closure terminology for each body.
 - [ ] Date every recommendation-status verification.
 - [ ] Recover evidence supporting official closure.
 - [ ] Separate self-report, internal review and independent assurance.
+- [ ] Record assurance source and assurance date.
+- [ ] Match the form of verification to the recommendation.
 - [ ] Examine operational effectiveness and sustainability.
+
+### 🗓️ Historical And Contemporary Recovery
+
 - [ ] Recover historical civil-rights examination and reconsideration.
+- [ ] Trace development of the relevant federal oversight architecture.
+- [ ] Recover longitudinal findings and constructive improvements.
+- [ ] Establish the August 2026 baseline and August–December change record.
+- [ ] Establish the dated December 2026 position.
+- [ ] Examine documented changes in oversight independence and institutional capacity.
+
+### 📊 Portfolio Recovery
+
 - [ ] Recover GAO civil-rights and equitable-protection work.
 - [ ] Recover DOJ OIG civil-rights complaint-process work.
 - [ ] Recover FBI/Nassar and Report 24-096 recommendation histories.
@@ -961,16 +1262,30 @@ Participation informs oversight; it does not transfer professional oversight res
 - [ ] Recover federal custodial-death and mortality-review evidence.
 - [ ] Recover Coverdell grant-compliance working.
 - [ ] Recover judicial findings, agreements, dismissals and monitor reports.
+
+### 🔬 Specialist, Participatory And Information Assurance
+
 - [ ] Examine independent medicolegal review and accessibility.
 - [ ] Examine independent public-health programme evaluation.
 - [ ] Examine complaint accessibility, family participation and retaliation protection.
+- [ ] Examine independent advocacy and secondary victimisation evidence.
+- [ ] Record oversight labour transferred onto families and communities.
+- [ ] Recover relevant journalism, civil-rights and community-based examinations.
 - [ ] Examine records, statistical integrity and evidential preservation.
 - [ ] Examine automated systems only where deployment is documented.
+
+### 📉 Recurrence, Outcomes And SET Application
+
 - [ ] Identify recurring findings and preserve alternative explanations.
+- [ ] Compare recurrence only where institutions, populations, methods and standards are sufficiently comparable.
+- [ ] Link recurring findings to earlier recommendations and assurance levels.
 - [ ] Identify examples of effective oversight and sustained correction.
 - [ ] Recover documented independent examination of SET cases.
 - [ ] Preserve original evidence-register identifiers.
 - [ ] Preserve cases with unknown independent-examination status.
+
+### 🧰 Publication Completion
+
 - [ ] Populate all twelve matrices.
 - [ ] Develop all twelve research tools.
 - [ ] Complete the eight-dimensional evaluation.
@@ -987,9 +1302,41 @@ The present conclusion is deliberately bounded. Independent oversight can identi
 
 The measure of an oversight system is not how many reports it can produce. It is whether it can examine the right questions, protect the people bringing them forward, preserve what it finds, secure correction and return later to see whether the institution actually learned.
 
+## 🧭 Updated Completion Sequence
+
+### 01 — Authority And Architecture
+
+Map the institutions, jurisdictions, independence, interfaces, constraints and available remedies before interpreting their outputs.
+
+### 02 — Report Recovery
+
+Recover the minimum report population, full methods, findings, limitations, institutional responses and relevant source records.
+
+### 03 — Recommendation Population
+
+Create one record per recommendation with exact wording, official status, status date, supporting evidence and independent assurance.
+
+### 04 — Effectiveness And Sustainability
+
+Trace documented implementation into operational practice, outcomes, recurrence and longitudinal evaluation. Include constructive correction.
+
+### 05 — SET Application
+
+Apply independently established findings to the SET evidence architecture only within their jurisdictional, methodological and evidential limits.
+
+### 06 — Publication Assurance
+
+Complete matrices, case studies, tools, source and link checks, heading and diagram checks, specialist review flags, correction history and dated cut-off statement.
+
 ## 🧭 Planning Decisions And Integrity Checkpoint
 
-This node is structured around the entire accountability lifecycle rather than a catalogue of reports.
+This node is structured around three connected questions:
+
+1. What was independently established?
+2. What happened afterward?
+3. Did anything improve, and was that improvement sustained?
+
+**A completed report is evidence that oversight activity occurred. It is not, by itself, evidence that accountability was completed.**
 
 The architecture retains:
 
@@ -1004,7 +1351,7 @@ The architecture retains:
 
 The recommendation and sample calculations are hypothetical and remain labelled as such. They are explanatory working, not federal statistics. Static tables and equations are used because interactive controls are unnecessary.
 
-The named reports are verified public research anchors, but only the bounded facts stated here should be treated as recovered. Full methodology, recommendation histories, status evidence and case-specific relevance still require systematic source recovery. Official status is not silently converted into the programme’s assessment of effectiveness.
+The named reports are verified public research anchors, but only the bounded facts stated here should be treated as recovered. The expanded GAO and DOJ OIG portfolios, minimum report population, constraint record and recommendation template specify the working still required. Full methodology, recommendation histories, status evidence and case-specific relevance still require systematic source recovery. Official status is not silently converted into the programme’s assessment of effectiveness.
 
 The node does not infer criminality from audit findings, deliberate misconduct from recurrence, concealment from inaccessibility or case-specific SET findings from comparative research.
 
