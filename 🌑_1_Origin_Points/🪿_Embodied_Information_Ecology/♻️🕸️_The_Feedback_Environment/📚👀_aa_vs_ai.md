@@ -89,9 +89,23 @@ The full *Kadrey v Meta* order, Anthropic settlement and 2026 publisher/music ju
 
 ## 🕸️ 03 — What Was The Internet Supposed To Do?
 
-### Distributed Communications And Shared Resources
+### Distributed Communications And Shared Resources  
 
-Paul Baran’s 1964 RAND study distinguished centralised, decentralised and distributed communications. Redundant routes could preserve communication when individual nodes failed. This is not identical to the historical purpose of ARPANET, which also addressed sharing expensive computational resources. Donald Davies at the National Physical Laboratory independently developed packet-switching concepts; the French CYCLADES project contributed to the development of datagram and end-to-end networking. TCP/IP enabled heterogeneous networks to interoperate.
+In short: be able to text across countries if we got nuked, regardless of what was nuked.  
+
+Remember when telephone lines could go down in a storm, or one of the BBC channels went fuzzy after gale-force winds?  
+
+What we understand as the internet was to get around that.  
+
+Paul Baran’s 1964 RAND study distinguished centralised, decentralised and distributed communications.  
+
+So you could still chat to another place if part of the network went down.  
+
+If we all hosted, all connected, we could preserve the structure.  
+
+In other words: Redundant routes could preserve communication when individual nodes failed.  
+
+This is not identical to the historical purpose of ARPANET, which also addressed sharing expensive computational resources. Donald Davies at the National Physical Laboratory independently developed packet-switching concepts; the French CYCLADES project contributed to the development of datagram and end-to-end networking. TCP/IP enabled heterogeneous networks to interoperate.
 
 | Milestone | Significance |
 |---|---|
@@ -104,9 +118,13 @@ Paul Baran’s 1964 RAND study distinguished centralised, decentralised and dist
 | 1995 — NSFNET backbone retirement | Transition towards commercial backbone provision |
 | 1996 — RFC 1958 | Architectural principles articulated |
 
+This was not “private property” Internet.  
+
 RFC 1958 emphasises end-to-end functions, heterogeneity, modularity and avoidance of circular dependencies. CERN’s release of Web software did not abolish copyright in material subsequently published on the Web. GNU and free software likewise demonstrate that permissions to use, study, modify and redistribute software can coexist with copyright and paid labour.
 
 The engineering lesson extends beyond cables. A network can have many routes and still depend upon a single organisation for authentication, payments or information discovery. Distributed technical competence is therefore a complement to distributed infrastructure.
+
+We had to maintain it, and that meant having local experts, and together we got a web of connected people and nodes.  
 
 Sources: [Baran, RAND study](https://nsarchive.gwu.edu/document/21970-document-01); [Internet Society history](https://www.internetsociety.org/internet/history-internet/brief-history-internet/); [RFC 1958](https://www.rfc-editor.org/rfc/rfc1958.html); [CERN Web licensing](https://home.cern/science/computing/the-birth-of-the-web/licensing-web); [GNU philosophy](https://www.gnu.org/philosophy/free-sw.html).
 
