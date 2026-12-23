@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-23 11:21:53 UTC_
+_Generated on 2026-12-23 14:45:54 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1817,6 +1817,7 @@ _Generated on 2026-12-23 11:21:53 UTC_
       - [`➰_horror_in_the_loop.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🧿_Observation_Becomes_Intervention/➰_horror_in_the_loop.md)
       - [`🌹_burnham_brecht.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🧿_Observation_Becomes_Intervention/🌹_burnham_brecht.md)
       - [`🌹🫏_repeating_2024_dems_shortsightedness.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🧿_Observation_Becomes_Intervention/🌹🫏_repeating_2024_dems_shortsightedness.md)
+      - [`🐕_sage_for_the_black_shuck.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🧿_Observation_Becomes_Intervention/🐕_sage_for_the_black_shuck.md)
       - [`💐_robot_weddings.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🧿_Observation_Becomes_Intervention/💐_robot_weddings.md)
       - [`🚀_nationalise_lady_catherine_and_her_rockets_already.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🧿_Observation_Becomes_Intervention/🚀_nationalise_lady_catherine_and_her_rockets_already.md)
       - [`🧵_community_vulnerability_and_early_canaries.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🧿_Observation_Becomes_Intervention/🧵_community_vulnerability_and_early_canaries.md)
