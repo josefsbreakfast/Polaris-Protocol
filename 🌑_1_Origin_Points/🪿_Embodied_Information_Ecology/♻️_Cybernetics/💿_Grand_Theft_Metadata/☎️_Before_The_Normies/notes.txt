@@ -586,3 +586,2076 @@ In particular:
 * No existing node has been modified.
 
 The major outstanding research call is now consolidated. We can proceed with it while preserving the much more granular historical research requirements separately.
+
+——————
+
+
+# 📋 Before The Normies — Research Register
+**First created:** 2026-12-23 | **Last updated:** 2026-12-23  
+*Running research register, contextual preservation record and outstanding research call for Before The Normies.*
+
+---
+
+## 🛰️ 00 — Orientation
+
+This register accompanies `☎️_before_the_normies.md` within the Grand Theft Metadata cluster.
+
+Its purpose is to preserve the research undertaken into the technological, occupational, economic, institutional and cultural environments preceding mass internet participation.
+
+The research examines the populations that developed specialist technical knowledge before the widespread availability of domestic computing and public internet access, the material circumstances enabling their participation, and the cultural and institutional arrangements subsequently inherited by larger digital populations.
+
+The investigation is not solely a chronology of technological inventions.
+
+It is also a history of:
+
+- Human labour.
+- Specialist knowledge.
+- Occupational inheritance.
+- Institutional authority.
+- Economic accessibility.
+- Technological participation.
+- Informal education.
+- Cultural production.
+- Communications privacy.
+- Technical exploration.
+- Criminal adaptation.
+- Regulatory development.
+- Collective historical agency.
+
+The research register is maintained separately from the substantive publication node to prevent outstanding archival questions, production instructions and verification requirements from overwhelming the narrative.
+
+---
+
+## 🧭 01 — Current Research Position
+
+**Research checkpoint:** 2026-12-23  
+**Project week:** W074  
+**Current research package:** R02  
+**Previous research package:** R01  
+**Contextual register high-water mark:** 734  
+**Next contextual register entry:** 735  
+
+### 01.1 — Research Disposition
+
+- Major research packages: 17.
+- Major packages receiving completed initial research sequences: 1.
+- Major packages awaiting formal research sequences: 16.
+- Principal R01 research packages undertaken: 6 of 6.
+- R01.2 labour research subpackages undertaken: 19.
+- Contextual observations and analytical concepts accumulated: 734.
+- Consolidated verification: outstanding.
+- Editorial integration: outstanding.
+- Existing publication node modification during this research sequence: none.
+
+Earlier drafting and preliminary investigations contain material relevant to several outstanding packages.
+
+An outstanding formal research pass does not necessarily indicate the complete absence of existing research.
+
+### 01.2 — Status Terminology
+
+Research status must distinguish:
+
+- **Pending:** formal research pass not yet undertaken.
+- **In progress:** substantive research underway.
+- **Initial research undertaken:** principal research questions addressed provisionally.
+- **Verification outstanding:** sources, quotations, figures or interpretations require further examination.
+- **Evidence verified:** relevant source material directly examined and claims reconciled.
+- **Integrated:** material incorporated into the publication node.
+- **Closed:** outstanding research, verification and integration requirements resolved or explicitly dispositioned.
+
+Completion of an initial research pass must not be represented as evidential closure.
+
+Contextual register entries include documented observations, analytical distinctions, conceptual models and research hypotheses.
+
+They must not collectively be described as independently verified empirical findings.
+
+---
+
+## 📊 02 — Master Research Status
+
+| ID | Research Package | Initial Research | Verification | Integration |
+|---|---|---|---|---|
+| R01 | Telecommunications Foundations | Undertaken | Outstanding | Outstanding |
+| R02 | Institutional Computing | Pending | Outstanding | Outstanding |
+| R03 | Formative Computer Networks | Pending | Outstanding | Outstanding |
+| R04 | Original Hacker Cultures | Pending | Outstanding | Outstanding |
+| R05 | Domestic Computing | Pending | Outstanding | Outstanding |
+| R06 | Bulletin Board Systems | Pending | Outstanding | Outstanding |
+| R07 | Usenet, Mailing Lists And IRC | Pending | Outstanding | Outstanding |
+| R08 | Spam | Pending | Outstanding | Outstanding |
+| R09 | Netiquette | Pending | Outstanding | Outstanding |
+| R10 | World Wide Web | Pending | Outstanding | Outstanding |
+| R11 | Competing Visions Of The Internet | Pending | Outstanding | Outstanding |
+| R12 | Eternal September | Pending | Outstanding | Outstanding |
+| R13 | Embodied Consequences | Pending | Outstanding | Outstanding |
+| R14 | Legal Responses | Pending | Outstanding | Outstanding |
+| R15 | Historical Under-Ascertainment | Pending | Outstanding | Outstanding |
+| R16 | Commercialisation | Pending | Outstanding | Outstanding |
+| R17 | Technological Generations | Pending | Outstanding | Outstanding |
+
+---
+
+## ☎️ 03 — R01: Telecommunications Foundations
+
+### 03.1 — R01.1: Ownership, Infrastructure And Access
+
+**Disposition:** Initial research undertaken.
+
+Research undertaken:
+
+- British telecommunications ownership and nationalisation.
+- The General Post Office as a telecommunications institution.
+- Separation of postal and telecommunications responsibilities.
+- British Telecom privatisation.
+- Telecommunications market liberalisation.
+- American Bell System ownership and restructuring.
+- Hull's independent municipal telecommunications network.
+- Swedish public and private telecommunications development.
+- Finnish cooperative telecommunications infrastructure.
+- Japanese telecommunications development.
+- French telecommunications development.
+- German telecommunications development.
+- Rural telecommunications infrastructure.
+- Geographical inequalities in service provision.
+- Public telephone infrastructure.
+- Universal service obligations.
+- Household telecommunications access.
+- Material prerequisites for technological participation.
+- Formation of specialist technical populations through institutional arrangements.
+
+Principal analytical contributions:
+
+- Infrastructure ownership is distinct from infrastructure operation.
+- Infrastructure operation is distinct from governance.
+- Governance is distinct from public accessibility.
+- Commercial availability does not establish universal access.
+- National telecommunications development followed multiple institutional trajectories.
+- Public, private, municipal and cooperative ownership arrangements require separate examination.
+- Technological participation depends upon material and institutional prerequisites.
+- The populations acquiring specialist technical knowledge are influenced by infrastructure policy.
+
+### 03.2 — R01.2: Labour, Expertise And Occupational Inheritance
+
+**Disposition:** Initial research sequence undertaken across nineteen subpackages.
+
+#### R01.2a — Workforce Composition
+
+- Women's employment within telecommunications.
+- Historical workforce composition.
+- Occupational classifications.
+- Gendered allocation of technical responsibilities.
+- Distinctions between employment totals and particular occupational populations.
+- Statistical visibility of women's technical labour.
+
+#### R01.2b — Remuneration And Working Conditions
+
+- Historical wage schedules.
+- Occupational grades.
+- Technical allowances.
+- Working hours.
+- Training requirements.
+- Gendered remuneration.
+- Differences between nominal pay and total compensation.
+- Comparability of historical wage figures.
+
+#### R01.2c — Equal Pay And Occupational Exclusion
+
+- Equal pay campaigns.
+- Civil Service equal pay arrangements.
+- Occupational exclusions.
+- Equal work and work of equal value.
+- Gendered classifications of technical work.
+- Legal and administrative enforcement.
+- Professional recognition.
+- Devaluation of feminised technical occupations.
+
+#### R01.2d — Trade Unions And Collective Bargaining
+
+- Early telecommunications labour organisation.
+- Women's occupational associations.
+- Trade-union development.
+- Collective bargaining.
+- Whitley arrangements.
+- Representation within technical institutions.
+- Collective preservation of occupational knowledge.
+- Bargaining power associated with specialist expertise.
+
+#### R01.2e — Marriage Bars, Gratuities And Pensions
+
+- Marriage-related employment restrictions.
+- Compulsory resignation.
+- Marriage gratuities.
+- Pension eligibility.
+- Recognised service.
+- Transfer between employing institutions.
+- Administrative conditions governing accumulated employment rights.
+- Individual employment cases.
+- Benefit-conditioned archival visibility.
+
+#### R01.2f — Permanent Engineering Grades
+
+- Women's admission to engineering responsibilities.
+- Wartime technical recruitment.
+- Temporary engineering classifications.
+- Restricted duties.
+- Remuneration differentials.
+- Post-war termination of temporary arrangements.
+- Engineering scholarships.
+- Access to permanent technical grades.
+- Technical competence preceding professional recognition.
+
+#### R01.2g — Automation And Restructuring
+
+- British telephone exchange automation.
+- Changes in operator requirements.
+- Redeployment.
+- Redundancy.
+- Natural wastage.
+- Early retirement.
+- Occupational retraining.
+- Telecommunications privatisation and workforce restructuring.
+- Distinctions between technological and commercial restructuring.
+
+#### R01.2h — American Telephone Automation
+
+- Feigenbaum and Gross's research into telephone automation.
+- Effects on incumbent telephone operators.
+- Effects on subsequent labour-market entrants.
+- Occupational substitution.
+- Employment recovery.
+- Occupational income measures.
+- Demographic and methodological limitations.
+- Disappearance of opportunities without corresponding recorded job losses.
+
+#### R01.2i — Intersectional Participation
+
+- Racial exclusion.
+- Ethnic discrimination.
+- Class and educational prerequisites.
+- Disability-related employment.
+- Adapted telephone switchboards.
+- Accessible technical interfaces.
+- Blind telecommunications workers.
+- Disabled workers as producers of specialist knowledge.
+- Occupational discrimination and institutional remedies.
+
+#### R01.2j — International Labour Comparisons
+
+- Japanese telecommunications labour.
+- Canadian telephone operators.
+- German telecommunications employment.
+- French postal and telecommunications employment.
+- Swedish telecommunications employment.
+- Australian telecommunications labour.
+- Indian telecommunications employment.
+- Mexican telephone operators.
+- Uruguayan telecommunications labour organisation.
+- Argentine telecommunications labour organisation.
+- International circulation of occupational models.
+- Local variation in remuneration and employment conditions.
+
+#### R01.2k — Physical Workplace Organisation
+
+- Roller-skating telephone operators.
+- Physical organisation of telephone exchanges.
+- Movement between workstations.
+- Workload and efficiency.
+- Occupational health and safety.
+- Embodied requirements of telecommunications labour.
+- Physical consequences of administrative and technical optimisation.
+
+#### R01.2l — Inexpensive Female Labour
+
+- Gendered remuneration as an economic incentive.
+- Labour substitution.
+- Occupational feminisation.
+- Cost-reduction strategies.
+- Relationship between labour costs and automation.
+- Technical responsibility without equivalent economic authority.
+
+#### R01.2m — Offshoring And Labour Arbitrage
+
+- Geographical redistribution of information-processing work.
+- International labour arbitrage.
+- Wage differentials.
+- Employment protections.
+- Telecommunications infrastructure enabling remote labour.
+- Redistribution of economic value between jurisdictions.
+
+#### R01.2n — Wartime Telecommunications Employment
+
+- Women's wartime telecommunications responsibilities.
+- Emergency recruitment.
+- Technical training.
+- Military and civilian communications.
+- Specialist occupational formation.
+- Expansion of responsibilities under wartime conditions.
+
+#### R01.2o — Post-War Demobilisation
+
+- Termination of wartime appointments.
+- Occupational displacement.
+- Transfer of specialist knowledge.
+- Loss of professional opportunities.
+- Institutional dispersal of technical populations.
+- Emergency inclusion without permanent occupational inclusion.
+
+#### R01.2p — Private Exchanges And Commercial Switchboards
+
+- Private branch exchanges.
+- Commercial telecommunications environments.
+- Institutional switchboards.
+- Administrative and secretarial responsibilities.
+- Technical crossover between public and private communications.
+- Changing responsibilities within commercial organisations.
+
+#### R01.2q — Administration And Early Computing
+
+- Telecommunications and secretarial crossover.
+- Clerical information processing.
+- Administrative records.
+- Punched-card systems.
+- Office automation.
+- Early computing departments.
+- Transfer of people, procedures and institutional knowledge.
+- Computerisation without equivalent preservation of contextual expertise.
+- Administrative responsibility without equivalent economic authority.
+
+A portion of the original R01.2q response requires recovery and reconciliation.
+
+Contextual entries 420–422 were reconstructed following partial recovery of the original material. Their provenance must remain distinguishable from verbatim recovered text.
+
+#### R01.2r — Military Telecommunications And Recognition
+
+- Women's military telecommunications employment.
+- Military rank and occupational classification.
+- Technical responsibilities.
+- Remuneration differentials.
+- Allowances.
+- Pension arrangements.
+- Recognised service.
+- Military and civilian employment regimes.
+- Professional recognition.
+- Veteran status.
+- Delayed recognition of women's communications work.
+- The American Hello Girls.
+- Distinctions between technical substitution and employment equality.
+
+#### R01.2s — Occupational Genealogy Of The Analyst
+
+- Analytical activity preceding the professional designation of analyst.
+- Telecommunications traffic analysis.
+- Cryptanalysis.
+- Signals analysis.
+- Statistical analysis.
+- Operations research.
+- Administrative systems research.
+- Business systems analysis.
+- Scientific computing.
+- Occupational crossover between technical environments.
+- Domain expertise.
+- Situated expertise.
+- Information acquisition.
+- Classification.
+- Correlation.
+- Interpretation.
+- Evaluation.
+- Recommendation.
+- Decision-making authority.
+- Professionalisation of analytical responsibilities.
+- Automation of analytical procedures.
+- Inheritance of assumptions through automated systems.
+
+### 03.3 — R01.2: Principal Analytical Contributions
+
+- Technical participation can precede professional recognition.
+- Occupational classifications can obscure existing expertise.
+- Access to technical occupations influences access to technical knowledge.
+- Transfer of knowledge does not necessarily produce corresponding professional advancement.
+- Emergency recruitment does not necessarily establish permanent inclusion.
+- Administrative classifications influence access to employment rights.
+- Benefit eligibility influences archival visibility.
+- Collective bargaining can preserve specialist knowledge and economic value.
+- Automation can affect incumbent workers and subsequent generations differently.
+- The disappearance of an opportunity is not necessarily recorded as the loss of a job.
+- Employment recovery does not necessarily restore an individual career.
+- Occupational exclusion may precede technological displacement.
+- Disabled workers can contribute to the development of technical capabilities.
+- Occupational models circulate internationally and undergo local adaptation.
+- Offshoring redistributes information-processing responsibilities geographically.
+- Wartime mobilisation can produce specialist technical populations.
+- Demobilisation can disperse those populations.
+- Computing departments inherited people, procedures and institutional relationships from earlier administrative environments.
+- Analytical expertise and domain expertise are distinguishable.
+- Information production, interpretation, recommendation and decision-making are distinct institutional activities.
+- Professionalisation can redistribute economic opportunity and institutional authority.
+- Technical capability must not be inferred solely from occupational title.
+- Administrative responsibility does not necessarily confer equivalent economic authority.
+
+### 03.4 — R01.3: Manual And Automated Switching
+
+**Disposition:** Initial research undertaken.
+
+Research undertaken:
+
+- Manual telephone exchanges.
+- Human information-processing systems.
+- Allocation of finite communications resources.
+- Strowger switching.
+- Step-by-step automatic switching.
+- Evidential limitations of the Strowger origin story.
+- British automatic switching chronology.
+- Epsom and reversible technological adoption.
+- Coexistence of technological generations.
+- Crossbar switching.
+- Common-control architecture.
+- Swedish-American technological development.
+- Separation of physical switching and control architecture.
+- Register-controlled switching.
+- Machine-readable destination information.
+- Electronic and hybrid switching.
+- British TXE development.
+- TXE2 deployment.
+- TXE4 modularity.
+- Teletraffic engineering.
+- Computational modelling.
+- Public-private industrial research coordination.
+- Stored-program control.
+- Bell System No. 1 ESS.
+- Real-time computing.
+- Operating instructions and configuration information.
+- Material architecture of computational memory.
+- Information integrity.
+- Erna Schneider Hoover.
+- Women's participation in telecommunications computing.
+- British Empress and Moorgate experiments.
+- Software defects and infrastructure failures.
+- Ericsson AXE development.
+- PLEX and telecommunications-specific programming languages.
+- Analogue and digital interoperability.
+- Backward compatibility.
+- Incremental infrastructure migration.
+- Pulse-code modulation.
+- Sampling, quantisation and encoding.
+- Time-division multiplexing.
+- International digital transmission standards.
+- French PLATON and E10 development.
+- British System X.
+- Ericsson System Y.
+- National digitalisation.
+- Voice and data convergence.
+- Integrated digital services.
+- In-band signalling.
+- Out-of-band signalling.
+- Common-channel signalling.
+- Historical mechanical common-channel signalling.
+- Computerised signalling networks.
+- Signalling System No. 7.
+- Specialist software engineering requirements.
+- Computerised performance reporting.
+- Network maintenance and administration.
+- Occupational transition.
+- Redistribution of technical authority.
+- Changing architectural vulnerabilities.
+- Comparative international technological development.
+
+Principal analytical contributions:
+
+- Automation of labour is distinct from redistribution of labour.
+- Technological novelty is distinct from operational suitability.
+- Functional substitution does not necessarily reproduce contextual understanding.
+- Control, switching and transmission are distinguishable infrastructure functions.
+- Programmability, digitalisation and automation are distinguishable processes.
+- Configuration information can alter system behaviour without modification of the underlying program.
+- Domain knowledge can become embedded in technical systems and programming environments.
+- Physical infrastructure is distinct from logical communications pathways.
+- Digital circuit switching is distinct from packet switching.
+- International standards enable coordination between distributed technical populations.
+- Standardised interfaces can coordinate industrial labour.
+- Digitalisation is distinct from privatisation.
+- Shared digital representation does not eliminate differences between communications requirements.
+- Communications content is distinct from operational signalling.
+- Logical channel separation does not necessarily require physical infrastructure separation.
+- Common-channel signalling can predate economically viable widespread implementation.
+- Communications networks can contain networks governing their own operation.
+- Automated infrastructure can generate information concerning its own performance.
+- Automation can generate new analytical responsibilities alongside displacement.
+- Creation of technical occupations is distinct from access to those occupations.
+- Occupational transition is distinct from individual occupational progression.
+- Technical capability is distinct from permission and legitimacy.
+- Technological change redistributes rather than necessarily eliminates vulnerability.
+- Telecommunications development is a history of distributed human expertise.
+
+### 03.5 — R01.4: Phone Phreaking
+
+**Disposition:** Initial research undertaken.
+
+Research undertaken:
+
+- Historical emergence of phone phreaking.
+- Telephone infrastructure as an environment for recreational technical exploration.
+- Architectural conditions enabling unauthorised interaction with signalling.
+- Formative technical communities.
+- Informal technical education.
+- Disability-related participation.
+- Josef Carl Engressia Jr., subsequently Joybubbles.
+- Acoustic expertise.
+- Accessible communications environments.
+- Geographical and social exploration.
+- Political heterogeneity within phreaking communities.
+- New Left influences.
+- Later libertarian interpretations.
+- Youth International Party Line.
+- TAP.
+- Underground printed publications.
+- Cultural antecedents of electronic publishing.
+- Cult of the Dead Cow.
+- Distinction between founding dates and surviving publication dates.
+- Electronic literary communities.
+- Fiction, poetry, humour and technical writing.
+- Pseudonymous participation.
+- Deliberate hyperbole.
+- Distribution through bulletin boards.
+- Distribution through Usenet.
+- Distribution through FTP and Gopher.
+- Distribution through the World Wide Web.
+- Telecommunications costs associated with electronic publication access.
+- Economic incentives for decentralised distribution.
+- Corporate and governmental responses.
+- Contemporary media reporting.
+- Historical legal classifications.
+- Technical exploration versus unauthorised exploitation.
+- Cultural inheritance within subsequent computer communities.
+
+Principal analytical contributions:
+
+- Freely distributed information is not necessarily free to access.
+- Technical knowledge can develop outside recognised employment.
+- Accessible interfaces can enable independent specialist exploration.
+- Technical communities can also be literary and cultural communities.
+- Shared technical practices do not establish shared political ideology.
+- Political interpretations of technological subcultures can change.
+- Publication identities can survive migration between infrastructures.
+- Technical capability is distinct from claims of technical capability.
+- Satirical performance is distinct from demonstrated activity.
+- Government concern does not establish the accuracy of attributed capabilities.
+- Historical legal classifications require jurisdictional and temporal precision.
+- Cultural practices can survive the disappearance of their originating technologies.
+
+### 03.6 — R01.5: Historical Telecommunications Affordability
+
+**Disposition:** Initial research undertaken.
+
+Research undertaken:
+
+- Total cost of telecommunications participation.
+- Telephone installation and rental.
+- Historical service bundles.
+- Usage-dependent telephone charges.
+- Computer purchase prices.
+- Modem purchase prices.
+- Storage and display equipment.
+- Software and interface expenditure.
+- Historical British telecommunications tariffs.
+- February 1984 local-call benchmark.
+- Contemporary gross earnings.
+- Household housing expenditure.
+- Manual and non-manual household expenditure.
+- Discretionary resources.
+- Geographical variation in calling areas.
+- Local, regional and national call charges.
+- Historical tariff discrepancies.
+- American flat-rate local telecommunications.
+- International differences in marginal connection costs.
+- Modem speed and transfer expenditure.
+- Capital expenditure and recurring participation costs.
+- BT tariff restructuring.
+- Telecommunications privatisation.
+- Public telephone charges.
+- Universal service policy.
+- Low-user rebates.
+- Alternative distribution infrastructures.
+- Broadcast software and information distribution.
+- Teletext.
+- Preliminary implications for the BBC Computer Literacy Project.
+- Socioeconomic composition of formative technical populations.
+- Material prerequisites underlying informal meritocracy.
+
+Principal analytical contributions:
+
+- Commercial availability is distinct from meaningful affordability.
+- Occasional access is distinct from sustained opportunity to experiment.
+- Gross earnings are distinct from available discretionary resources.
+- Equal nominal tariffs do not necessarily produce equal practical opportunities.
+- Geography can influence the number of accessible technical communities.
+- Metered connectivity can impose a financial cost on curiosity.
+- Reading, conversation, experimentation and technical mistakes can generate recurring expenditure.
+- More expensive equipment can potentially reduce the cost of subsequent information access.
+- Lower marginal costs can also encourage greater total consumption.
+- Tariff restructuring redistributes expenditure between user populations.
+- Universal telephone service does not establish universal digital participation.
+- Broadcast distribution can remove individual marginal reception charges.
+- Genuine individual competence can coexist with structural inequality in opportunities to acquire that competence.
+- Informal meritocratic recognition can obscure unequal material prerequisites.
+- The accessibility of information depends partly upon the accessibility of its distribution infrastructure.
+
+The missing nerds are part of the history too.
+
+### 03.7 — R01.6: Telecommunications Privacy And Interception Law
+
+**Disposition:** Initial research undertaken.
+
+Research undertaken:
+
+- Historical telecommunications confidentiality.
+- Intermediary access to communications infrastructure.
+- Professional and occupational confidentiality.
+- Technical and organisational access controls.
+- British executive interception arrangements.
+- Birkett Report, 1957.
+- British interception White Paper, 1980.
+- Administrative safeguards.
+- Statutory safeguards.
+- Malone v. United Kingdom, 1984.
+- Telephone metering.
+- Communications-associated information.
+- Interception of Communications Act 1985.
+- American constitutional privacy development.
+- Olmstead v. United States, 1928.
+- Communications Act 1934.
+- Katz v. United States, 1967.
+- Berger v. New York, 1967.
+- Wiretap Act 1968.
+- Smith v. Maryland, 1979.
+- Pen registers.
+- Third-party doctrine.
+- Comparative American and European privacy jurisprudence.
+- Electronic Communications Privacy Act 1986.
+- Stored communications.
+- Information lifecycle.
+- Operational records.
+- Aggregation and contextual significance.
+- Carpenter v. United States, 2018.
+- Regulation of Investigatory Powers Act 2000.
+- Investigatory Powers Act 2016.
+- Independent authorisation.
+- Necessity and proportionality.
+- Big Brother Watch and Others v. United Kingdom, 2021.
+- End-to-end safeguards.
+- Institutional responsibilities.
+- Distinct forms of authorisation.
+- Formal rights and practical remedies.
+- Evidential accessibility.
+- Independent review.
+- International communications and territorial jurisdiction.
+
+Principal analytical contributions:
+
+- Communications access is distinct from control over communications.
+- Intermediaries may possess capabilities exceeding those required by communicating parties.
+- Confidentiality is an enduring infrastructure obligation.
+- Administrative safeguards are distinct from enforceable statutory safeguards.
+- Institutional assurances are distinct from independently established compliance.
+- Legitimate collection for one purpose does not establish legitimacy of subsequent use.
+- Billing infrastructure can generate information concerning human relationships.
+- Technological intrusion need not involve physical trespass.
+- Constitutional protection is distinct from statutory protection.
+- Necessary disclosure to an intermediary is distinct from consent to subsequent use.
+- Technical classification is distinct from legal classification.
+- Communications can move between different technical and legal states.
+- Aggregation can change the informational significance of individual records.
+- Inferred relationships require independent evidential validation.
+- Information production, aggregation, interpretation and decision-making carry distinguishable responsibilities.
+- Technological development can challenge inherited legal doctrines.
+- Privacy safeguards may be required throughout the information lifecycle.
+- The existence of oversight institutions does not establish adequate protection at every stage.
+- Technical permission, organisational permission and statutory authority are distinguishable.
+- Possession of statutory authority is distinct from satisfying the conditions governing its exercise.
+- Formal rights are distinct from practical accessibility of remedies.
+- International communications complicate territorial legal authority.
+- Technological, commercial and legal restructuring are distinguishable processes.
+
+---
+
+## 🧶 04 — Contextual Register Preservation
+
+### 04.1 — High-Water Marks
+
+| Research Checkpoint | Final Entry |
+|---|---:|
+| R01.2q | 422 |
+| R01.2r | 453 |
+| R01.2s | 503 |
+| R01.3 — Initial Switching Pass | 512 |
+| R01.3 — Crossbar And Electronic Switching | 541 |
+| R01.3 — Stored-Program Control | 576 |
+| R01.3 — Final Digital Switching Pass | 620 |
+| R01.4 — Phone Phreaking | 651 |
+| R01.5 — Affordability | 689 |
+| R01.6 — Privacy And Interception | 734 |
+
+The contextual register must continue from entry 735.
+
+Existing entries must not be renumbered solely to accommodate later editorial restructuring.
+
+### 04.2 — Preservation Requirements
+
+- [ ] Recover the complete original contextual register.
+- [ ] Preserve entries 001–734.
+- [ ] Preserve original research-package associations.
+- [ ] Recover original R01.2q material where available.
+- [ ] Distinguish reconstructed entries from verbatim recovered entries.
+- [ ] Identify duplicated contextual observations.
+- [ ] Preserve meaningful distinctions between apparently similar entries.
+- [ ] Distinguish empirical observations from analytical concepts.
+- [ ] Distinguish analytical concepts from research hypotheses.
+- [ ] Associate empirical observations with supporting sources.
+- [ ] Associate conceptual models with their originating research context.
+- [ ] Preserve unresolved questions.
+- [ ] Preserve contradictory evidence.
+- [ ] Maintain the high-water mark independently of editorial consolidation.
+- [ ] Continue contextual numbering from 735.
+
+This register preserves thematic summaries and high-water marks rather than reproducing the complete numbered contextual register.
+
+---
+
+## 🌱 05 — Consolidated R01 Findings
+
+### 05.1 — Technological Populations Are Historically Produced
+
+Specialist technical populations do not arise independently of their material and institutional environments.
+
+They develop through access to infrastructure, education, employment, informal learning, professional communities and opportunities for repeated experimentation.
+
+### 05.2 — Computing Inherited Existing Human Labour
+
+Computing institutions inherited people, procedures, occupational classifications, administrative responsibilities and specialist knowledge from earlier information-processing environments.
+
+Telecommunications, statistical work, cryptanalysis, operations research, clerical administration and commercial systems research all contributed to this inheritance.
+
+### 05.3 — Automation Redistributes Authority
+
+Automation does not necessarily eliminate human authority.
+
+It can relocate authority into technical design, software, configuration, institutional permissions and administrative arrangements.
+
+The resulting distribution of responsibility requires examination independently of the technical capability of the system.
+
+### 05.4 — Technical Competence And Structural Inequality Can Coexist
+
+Individual technical achievement can be genuine while opportunities to acquire expertise remain unequally distributed.
+
+Economic resources, occupational access, geography, education, disability accommodations and institutional arrangements influence participation.
+
+### 05.5 — The Financial Cost Of Curiosity
+
+Metered telecommunications can impose recurring financial costs upon exploration, learning, social participation and recovery from technical mistakes.
+
+A publication can be freely distributed while the infrastructure necessary to obtain it remains expensive.
+
+### 05.6 — Cultural Inheritance Is Not Technological Determinism
+
+Communities can retain identities, conventions, humour, political commitments and publication practices across successive technological environments.
+
+Technical architecture influences cultural development without completely determining it.
+
+### 05.7 — Privacy Questions Precede Digital Computing
+
+The legal and ethical questions associated with digital information processing were already present within earlier telecommunications infrastructures.
+
+Operational information could acquire significance beyond its original purpose.
+
+Technological change subsequently altered the scale, persistence and interpretability of that information.
+
+### 05.8 — Capability, Permission And Legitimacy
+
+Technical capability establishes what an actor or system can do.
+
+It does not establish whether the actor is authorised to do it, whether applicable legal conditions have been satisfied or whether the activity is appropriate.
+
+These distinctions are foundational to the wider Grand Theft Metadata cluster.
+
+---
+
+## 📙 06 — Priority Source Register
+
+The following is a consolidated source-lead register, not an assertion that every listed source has been independently retrieved, read in full or verified against every associated claim.
+
+Earlier research outputs contain additional references requiring recovery.
+
+### 06.1 — Telecommunications Ownership And Labour
+
+- BT, 1984 Privatisation Prospectus.
+- British parliamentary debates and written answers concerning Post Office employment, telecommunications charges and privatisation.
+- The Postal Museum collections.
+- BT Archives.
+- Post Office Electrical Engineers' Journal.
+- Venus Green, historical research into race, gender and telecommunications labour.
+- Janet Hunter, research into Japanese telecommunications labour.
+- Michèle Martin, Hello, Central?
+- Claude S. Fischer, America Calling.
+- James Feigenbaum and Daniel P. Gross, Answering the Call of Automation.
+- Helen Glew, research into gender and Civil Service employment.
+- Marie Hicks, research into gender and British computing labour.
+- Kathleen Sherit, research into women's Royal Air Force employment.
+- Royal Signals Museum.
+- Royal Air Force Air Historical Branch.
+- United States National Archives, Hello Girls collections.
+- US Bureau of Labor Statistics, historical Occupational Outlook Handbooks.
+- US Women's Bureau, Job Horizons for College Women.
+- Royal Statistical Society historical material.
+- Operational Research Society historical material.
+- University of Warwick Modern Records Centre, LEO collections.
+
+### 06.2 — Switching And Digitalisation
+
+- Bell System Technical Journal, No. 1 ESS engineering publications, 1964.
+- Erna Schneider Hoover, Telephone Switching by Computer, 1965.
+- Post Office Electrical Engineers' Journal, TXE engineering publications.
+- Ericsson historical material concerning crossbar switching and AXE.
+- Ericsson Review, analogue and digital AXE development.
+- François Tallegas, Commutation électronique temporelle système E 10, 1977.
+- CCITT Recommendations, Geneva, 1976.
+- BT Archives, Digital Exchanges Timeline.
+- Communications Museum Trust, digital switching collections.
+- Collected System X engineering articles, 1979–1981.
+- Cooper and Helleur, System X Software Engineering, 1980.
+- Bell System Technical Journal, CCIS publications, 1978.
+- ITU-T Recommendation Q.700.
+
+### 06.3 — Phone Phreaking And Underground Publishing
+
+- Phil Lapsley, Exploding the Phone.
+- Jacob A. Bruggeman, Phreaking Politics in Modern America.
+- Ron Rosenbaum, Secrets of the Little Blue Box, 1971.
+- FBI memorandum dated 5 November 1971.
+- Joybubbles oral histories and biographical records.
+- Youth International Party Line publications.
+- TAP publications.
+- Cult of the Dead Cow original textfiles.
+- Cult of the Dead Cow, Global Domination Updates.
+- Jason Scott's textfile archives.
+- Kevin Driscoll, The Modem World.
+
+### 06.4 — Affordability
+
+- Hansard, Telecommunications Bill, 13 February 1984.
+- Historical New Earnings Survey.
+- Historical Family Expenditure Survey.
+- Radio & Electronics World, March 1984.
+- Acorn User, May 1984.
+- Acorn User, June 1984.
+- Acorn User, December 1984.
+- BT, 1984 Privatisation Prospectus.
+- Montgomery Phister Jr., Data Processing Technology and Economics, 1979.
+- Historical telecommunications tariff compilations.
+
+### 06.5 — Privacy And Interception
+
+- Birkett Report, Cmnd. 283, 1957.
+- The Interception of Communications in Great Britain, Cmnd. 7873, 1980.
+- Malone v. United Kingdom, application no. 8691/79.
+- Interception of Communications Act 1985.
+- Olmstead v. United States, 277 U.S. 438.
+- Communications Act 1934.
+- Katz v. United States, 389 U.S. 347.
+- Berger v. New York, 388 U.S. 41.
+- Omnibus Crime Control and Safe Streets Act 1968.
+- Smith v. Maryland, 442 U.S. 735.
+- Electronic Communications Privacy Act 1986.
+- Regulation of Investigatory Powers Act 2000.
+- Investigatory Powers Act 2016.
+- Carpenter v. United States, 585 U.S. 296.
+- Big Brother Watch and Others v. United Kingdom, Grand Chamber, 2021.
+
+### 06.6 — Source Integrity Requirements
+
+- [ ] Recover exact bibliographic details.
+- [ ] Recover original source URLs.
+- [ ] Identify primary and secondary sources.
+- [ ] Record publication dates.
+- [ ] Record page and paragraph references.
+- [ ] Record retrieval status.
+- [ ] Record inaccessible or incomplete sources.
+- [ ] Preserve original historical terminology.
+- [ ] Verify direct quotations.
+- [ ] Verify statistical denominators.
+- [ ] Reconcile conflicting evidence.
+- [ ] Identify claims supported only by secondary accounts.
+- [ ] Identify claims not yet supported by recovered evidence.
+- [ ] Remove unsupported claims of completed source retrieval.
+- [ ] Preserve unresolved source leads without presenting them as verified findings.
+
+---
+
+## ☔️ 07 — R01 Deferred Research And Verification
+
+### 07.1 — R01.1: Ownership, Infrastructure And Access
+
+- [ ] R01.1.V01 — Verify British telecommunications ownership chronology.
+- [ ] R01.1.V02 — Verify nationalisation and institutional restructuring.
+- [ ] R01.1.V03 — Verify British Telecom privatisation chronology.
+- [ ] R01.1.V04 — Verify American Bell System ownership and restructuring.
+- [ ] R01.1.V05 — Examine original Hull municipal telecommunications records.
+- [ ] R01.1.V06 — Verify Swedish public and private infrastructure development.
+- [ ] R01.1.V07 — Examine Finnish cooperative telecommunications arrangements.
+- [ ] R01.1.V08 — Verify Japanese institutional chronology.
+- [ ] R01.1.V09 — Verify French institutional chronology.
+- [ ] R01.1.V10 — Verify German institutional chronology.
+- [ ] R01.1.V11 — Reconstruct rural telecommunications provision.
+- [ ] R01.1.V12 — Verify historical household access figures.
+- [ ] R01.1.V13 — Examine public telephone provision.
+- [ ] R01.1.V14 — Examine universal service obligations.
+- [ ] R01.1.V15 — Consolidate international ownership comparisons.
+- [ ] R01.1.V16 — Integrate findings into the publication node.
+
+### 07.2 — R01.2: Labour, Expertise And Occupational Inheritance
+
+#### Workforce Composition
+
+- [ ] R01.2a.V01 — Recover original workforce statistics.
+- [ ] R01.2a.V02 — Verify occupational definitions.
+- [ ] R01.2a.V03 — Distinguish telecommunications employment from combined postal and telecommunications employment.
+- [ ] R01.2a.V04 — Reconcile full-time, part-time, temporary and established workforce figures.
+- [ ] R01.2a.V05 — Verify gender-disaggregated workforce estimates.
+
+#### Remuneration And Working Conditions
+
+- [ ] R01.2b.V01 — Recover original wage schedules.
+- [ ] R01.2b.V02 — Verify technical allowances.
+- [ ] R01.2b.V03 — Verify working hours.
+- [ ] R01.2b.V04 — Reconcile occupational grade definitions.
+- [ ] R01.2b.V05 — Distinguish basic remuneration from total compensation.
+- [ ] R01.2b.V06 — Verify historical wage comparisons.
+
+#### Equal Pay
+
+- [ ] R01.2c.V01 — Recover original Civil Service equal pay arrangements.
+- [ ] R01.2c.V02 — Verify occupational exclusions.
+- [ ] R01.2c.V03 — Examine equal work and work of equal value.
+- [ ] R01.2c.V04 — Examine relevant European legal developments.
+- [ ] R01.2c.V05 — Verify relevant legislation and judgments.
+- [ ] R01.2c.V06 — Examine institutional implementation.
+
+#### Trade Unions
+
+- [ ] R01.2d.V01 — Verify telecommunications trade-union chronology.
+- [ ] R01.2d.V02 — Reconcile women's occupational association founding dates.
+- [ ] R01.2d.V03 — Recover collective bargaining records.
+- [ ] R01.2d.V04 — Examine women's representation within trade unions.
+- [ ] R01.2d.V05 — Examine Whitley arrangements.
+- [ ] R01.2d.V06 — Verify union membership and density figures.
+
+#### Marriage Bars And Employment Rights
+
+- [ ] R01.2e.V01 — Reconcile historical marriage-bar commencement dates.
+- [ ] R01.2e.V02 — Recover original marriage gratuity regulations.
+- [ ] R01.2e.V03 — Verify qualifying service requirements.
+- [ ] R01.2e.V04 — Examine pension treatment of transferred employees.
+- [ ] R01.2e.V05 — Recover individual employment cases.
+- [ ] R01.2e.V06 — Examine abolition of marriage bars.
+- [ ] R01.2e.V07 — Examine reinstatement and restoration of employment rights.
+
+#### Engineering Grades
+
+- [ ] R01.2f.V01 — Recover original Female Assistant grade regulations.
+- [ ] R01.2f.V02 — Verify wartime engineering remuneration.
+- [ ] R01.2f.V03 — Verify restricted duties and occupational classifications.
+- [ ] R01.2f.V04 — Examine original Dollis Hill employment records.
+- [ ] R01.2f.V05 — Examine POST30/5692 and POST33/5820.
+- [ ] R01.2f.V06 — Verify termination of temporary wartime arrangements.
+- [ ] R01.2f.V07 — Verify access to engineering scholarships.
+- [ ] R01.2f.V08 — Verify admission to permanent engineering grades.
+
+#### Automation And Restructuring
+
+- [ ] R01.2g.V01 — Recover historical operator redeployment records.
+- [ ] R01.2g.V02 — Examine redundancy and natural wastage.
+- [ ] R01.2g.V03 — Verify automation-related workforce estimates.
+- [ ] R01.2g.V04 — Examine historical retraining programmes.
+- [ ] R01.2g.V05 — Reconcile privatisation-era workforce classifications.
+- [ ] R01.2g.V06 — Distinguish disposals from redundancies and other departures.
+
+#### American Telephone Automation
+
+- [ ] R01.2h.V01 — Complete full-text review of Feigenbaum and Gross.
+- [ ] R01.2h.V02 — Verify historical city and exchange samples.
+- [ ] R01.2h.V03 — Verify reported employment effect estimates.
+- [ ] R01.2h.V04 — Verify occupational income measures.
+- [ ] R01.2h.V05 — Examine demographic and linkage limitations.
+- [ ] R01.2h.V06 — Distinguish aggregate employment outcomes from individual occupational outcomes.
+
+#### Intersectional Participation
+
+- [ ] R01.2i.V01 — Recover original racial exclusion records.
+- [ ] R01.2i.V02 — Verify individual telecommunications employment histories.
+- [ ] R01.2i.V03 — Examine BT archival references.
+- [ ] R01.2i.V04 — Recover original adapted switchboard documentation.
+- [ ] R01.2i.V05 — Examine St Dunstan's employment programmes.
+- [ ] R01.2i.V06 — Recover accessible engineering publications.
+- [ ] R01.2i.V07 — Verify American telecommunications discrimination proceedings.
+- [ ] R01.2i.V08 — Examine intersectional occupational crossover.
+
+#### International Labour Comparisons
+
+- [ ] R01.2j.V01 — Complete Japanese telecommunications labour research.
+- [ ] R01.2j.V02 — Complete Canadian telecommunications labour research.
+- [ ] R01.2j.V03 — Complete German telecommunications labour research.
+- [ ] R01.2j.V04 — Complete French telecommunications labour research.
+- [ ] R01.2j.V05 — Complete Swedish telecommunications labour research.
+- [ ] R01.2j.V06 — Complete Australian telecommunications labour research.
+- [ ] R01.2j.V07 — Complete Indian telecommunications labour research.
+- [ ] R01.2j.V08 — Complete Mexican telecommunications labour research.
+- [ ] R01.2j.V09 — Complete Uruguayan telecommunications labour research.
+- [ ] R01.2j.V10 — Complete Argentine telecommunications labour research.
+- [ ] R01.2j.V11 — Reconcile international occupational definitions.
+- [ ] R01.2j.V12 — Preserve limitations on cross-national comparability.
+
+#### Physical Workplace Organisation
+
+- [ ] R01.2k.V01 — Recover original roller-skating telephone operator footage.
+- [ ] R01.2k.V02 — Verify workplace location and date.
+- [ ] R01.2k.V03 — Examine physical exchange organisation.
+- [ ] R01.2k.V04 — Recover occupational health and safety evidence.
+- [ ] R01.2k.V05 — Examine workload and efficiency claims.
+
+#### Labour Substitution
+
+- [ ] R01.2l.V01 — Verify historical labour-cost comparisons.
+- [ ] R01.2l.V02 — Examine employer substitution policies.
+- [ ] R01.2l.V03 — Distinguish technical substitution from economic substitution.
+- [ ] R01.2l.V04 — Examine interaction between wage structures and automation.
+
+#### Offshoring
+
+- [ ] R01.2m.V01 — Recover historical offshoring research.
+- [ ] R01.2m.V02 — Examine international wage differentials.
+- [ ] R01.2m.V03 — Examine jurisdictional employment protections.
+- [ ] R01.2m.V04 — Examine telecommunications infrastructure enabling remote labour.
+- [ ] R01.2m.V05 — Examine redistribution of economic value.
+
+#### Wartime Employment
+
+- [ ] R01.2n.V01 — Recover wartime recruitment records.
+- [ ] R01.2n.V02 — Verify occupational training requirements.
+- [ ] R01.2n.V03 — Verify military and civilian responsibilities.
+- [ ] R01.2n.V04 — Distinguish designated staffing proportions from actual workforce composition.
+
+#### Demobilisation
+
+- [ ] R01.2o.V01 — Recover post-war demobilisation records.
+- [ ] R01.2o.V02 — Examine termination of temporary appointments.
+- [ ] R01.2o.V03 — Examine transfer of specialist personnel.
+- [ ] R01.2o.V04 — Examine retention and loss of specialist knowledge.
+
+#### Commercial Switchboards
+
+- [ ] R01.2p.V01 — Recover historical private exchange documentation.
+- [ ] R01.2p.V02 — Examine commercial switchboard occupational classifications.
+- [ ] R01.2p.V03 — Examine secretarial and administrative crossover.
+- [ ] R01.2p.V04 — Examine occupational accessibility.
+
+#### Administration And Computing
+
+- [ ] R01.2q.REC01 — Recover the original R01.2q response.
+- [ ] R01.2q.REC02 — Reconcile original and regenerated versions.
+- [ ] R01.2q.REC03 — Verify contextual entries 420–422 against recovered material.
+- [ ] R01.2q.V01 — Examine historical clerical information-processing environments.
+- [ ] R01.2q.V02 — Examine punched-card occupational classifications.
+- [ ] R01.2q.V03 — Examine early computing departments.
+- [ ] R01.2q.V04 — Examine transfer of administrative personnel.
+- [ ] R01.2q.V05 — Examine occupational knowledge inherited by computer departments.
+- [ ] R01.2q.V06 — Examine computerisation without equivalent preservation of contextual expertise.
+
+#### Military Telecommunications
+
+- [ ] R01.2r.V01 — Verify historical military remuneration ratios.
+- [ ] R01.2r.V02 — Recover original substitution schedules.
+- [ ] R01.2r.V03 — Distinguish prescribed and actual workforce proportions.
+- [ ] R01.2r.V04 — Verify military rank and occupational classifications.
+- [ ] R01.2r.V05 — Verify marriage and family allowances.
+- [ ] R01.2r.V06 — Verify pension qualifying periods.
+- [ ] R01.2r.V07 — Examine military equal pay arrangements.
+- [ ] R01.2r.V08 — Examine enforcement and referral mechanisms.
+- [ ] R01.2r.V09 — Reconcile Hello Girls recruitment and deployment figures.
+- [ ] R01.2r.V10 — Verify recognition and veteran entitlement chronology.
+
+#### Occupational Genealogy Of The Analyst
+
+- [ ] R01.2s.V01 — Examine historical telecommunications traffic analysis.
+- [ ] R01.2s.V02 — Examine signals analysis occupational grades.
+- [ ] R01.2s.V03 — Examine cryptanalysis occupational development.
+- [ ] R01.2s.V04 — Recover Agnes Meyer Driscoll's occupational history.
+- [ ] R01.2s.V05 — Recover Elizebeth Smith Friedman's occupational history.
+- [ ] R01.2s.V06 — Examine Ann Caracristi's professional development.
+- [ ] R01.2s.V07 — Examine Joan Clarke and Mavis Batey's professional histories.
+- [ ] R01.2s.V08 — Examine historical intelligence analysis classifications.
+- [ ] R01.2s.V09 — Examine Sherman Kent's contribution to analytical professionalisation.
+- [ ] R01.2s.V10 — Examine British intelligence occupational grades.
+- [ ] R01.2s.V11 — Examine statistical workforces.
+- [ ] R01.2s.V12 — Examine human computers.
+- [ ] R01.2s.V13 — Recover original operations research publications.
+- [ ] R01.2s.V14 — Examine Blackett's memoranda.
+- [ ] R01.2s.V15 — Examine women's operations research responsibilities.
+- [ ] R01.2s.V16 — Recover Goggin and Lang-Brown material.
+- [ ] R01.2s.V17 — Examine civilian operations research development.
+- [ ] R01.2s.V18 — Examine operations research within nationalised industries.
+- [ ] R01.2s.V19 — Examine Lyons administrative systems research.
+- [ ] R01.2s.V20 — Recover David Caminer's occupational history.
+- [ ] R01.2s.V21 — Recover Ernest Lenaerts's occupational history.
+- [ ] R01.2s.V22 — Complete review of Computing Cultures.
+- [ ] R01.2s.V23 — Verify historical Lyons workforce figures and dates.
+- [ ] R01.2s.V24 — Reconcile American systems analyst employment estimates.
+- [ ] R01.2s.V25 — Recover British occupational statistics.
+- [ ] R01.2s.V26 — Examine professional accreditation.
+- [ ] R01.2s.V27 — Examine intersectional occupational crossover.
+- [ ] R01.2s.V28 — Examine automated analysis and accountability.
+- [ ] R01.2s.V29 — Consolidate occupational genealogy findings.
+
+#### R01.2 Integration
+
+- [ ] Recover all nineteen original research outputs.
+- [ ] Recover all subsidiary archival leads.
+- [ ] Reconcile overlapping occupational histories.
+- [ ] Preserve individual employment cases.
+- [ ] Preserve methodological limitations.
+- [ ] Integrate labour and occupational inheritance findings into the publication node.
+
+### 07.3 — R01.3: Manual And Automated Switching
+
+- [ ] R01.3.V01 — Verify earlier manual and automatic switching milestones.
+- [ ] R01.3.V02 — Examine Strowger's original patent and corroborate biographical claims.
+- [ ] R01.3.V03 — Verify Epsom's return to manual switching against original records.
+- [ ] R01.3.V04 — Reconcile TXE1 development, installation and operational dates.
+- [ ] R01.3.V05 — Complete full-text review of TXE engineering publications.
+- [ ] R01.3.V06 — Complete full-text review of the 1964 Bell ESS publications.
+- [ ] R01.3.V07 — Reconstruct Erna Schneider Hoover's professional and patent history.
+- [ ] R01.3.V08 — Retrieve original Empress and Moorgate experimental reports.
+- [ ] R01.3.V09 — Review the collected System X engineering publications.
+- [ ] R01.3.V10 — Verify national digitalisation figures and statistical denominators.
+- [ ] R01.3.V11 — Retrieve historical specialist recruitment and training records.
+- [ ] R01.3.V12 — Examine occupational reclassification and retraining outcomes.
+- [ ] R01.3.V13 — Verify international comparative chronology.
+- [ ] R01.3.V14 — Consolidate and verify citations from all R01.3 passes.
+- [ ] R01.3.V15 — Integrate findings into before_the_normies.md.
+
+### 07.4 — R01.4: Phone Phreaking
+
+- [ ] R01.4.V01 — Full-text review of Bruggeman.
+- [ ] R01.4.V02 — Full-text review of Lapsley.
+- [ ] R01.4.V03 — Examine Joybubbles's surviving oral histories.
+- [ ] R01.4.V04 — Review original YIPL and TAP publications.
+- [ ] R01.4.V05 — Reconstruct British and international phreaking communities.
+- [ ] R01.4.V06 — Verify historical prosecutions and applicable statutory provisions.
+- [ ] R01.4.V07 — Examine documented connections between phreaking and BBS participation.
+- [ ] R01.4.V08 — Recover earliest cDc publications and distribution records.
+- [ ] R01.4.V09 — Investigate historical use of w00t and related underground vocabulary.
+- [ ] R01.4.V10 — Verify actual telecommunications costs associated with BBS participation.
+- [ ] R01.4.V11 — Integrate R01.4 findings into before_the_normies.md.
+
+### 07.5 — R01.5: Historical Telecommunications Affordability
+
+- [ ] R01.5.V01 — Reconstruct historical telephone installation charges.
+- [ ] R01.5.V02 — Recover complete contemporary local, regional and national tariff schedules.
+- [ ] R01.5.V03 — Reconcile billing units and retrospective tariff discrepancies.
+- [ ] R01.5.V04 — Examine historical household telephone ownership by income and geography.
+- [ ] R01.5.V05 — Compare equipment prices with gender-disaggregated earnings.
+- [ ] R01.5.V06 — Examine disposable income and discretionary expenditure distributions.
+- [ ] R01.5.V07 — Quantify international differences in local-call pricing.
+- [ ] R01.5.V08 — Examine public telephone provision and historical accessibility.
+- [ ] R01.5.V09 — Recover contemporary BBS participation expenditure records.
+- [ ] R01.5.V10 — Examine Prestel, Micronet and alternative distribution costs.
+- [ ] R01.5.V11 — Investigate institutional, educational and subsidised access.
+- [ ] R01.5.V12 — Integrate affordability findings into before_the_normies.md.
+
+### 07.6 — R01.6: Telecommunications Privacy And Interception Law
+
+- [ ] R01.6.V01 — Examine original historical Post Office confidentiality regulations.
+- [ ] R01.6.V02 — Review the complete Birkett Report and its appendices.
+- [ ] R01.6.V03 — Recover the original 1980 interception White Paper.
+- [ ] R01.6.V04 — Examine Malone's domestic litigation and subsequent statutory response.
+- [ ] R01.6.V05 — Review original American Communications Act provisions and case law.
+- [ ] R01.6.V06 — Examine the original 1968 Wiretap Act and 1986 ECPA.
+- [ ] R01.6.V07 — Compare historical criminal, civil and administrative remedies.
+- [ ] R01.6.V08 — Examine historical telecommunications-provider obligations.
+- [ ] R01.6.V09 — Examine historical international interception arrangements.
+- [ ] R01.6.V10 — Reconcile historical and contemporary statutory terminology.
+- [ ] R01.6.V11 — Examine accessibility of remedies for covert privacy infringements.
+- [ ] R01.6.V12 — Integrate findings into before_the_normies.md.
+
+---
+
+## 💻 08 — R02: Institutional Computing Before Personal Computers
+
+**Disposition:** Next substantive research package.
+
+- [ ] R02.01 — Mainframe computing.
+- [ ] R02.02 — Institutional computing environments.
+- [ ] R02.03 — Time-sharing systems.
+- [ ] R02.04 — Human computers and machine operators.
+- [ ] R02.05 — Occupational classifications.
+- [ ] R02.06 — Women's computing labour.
+- [ ] R02.07 — Access to technical education.
+- [ ] R02.08 — Programming and professional recognition.
+- [ ] R02.09 — Occupational crossover from telecommunications and administration.
+- [ ] R02.10 — Institutional access to computing resources.
+- [ ] R02.11 — Formation of specialist computing populations.
+
+### Research Inheritance
+
+R02 should reuse the substantial occupational research already undertaken in R01.2.
+
+Particular attention should be given to:
+
+- Computing as an institutional activity preceding domestic ownership.
+- Existing administrative and technical populations entering computing.
+- Distinctions between operating, programming, maintaining and administering computers.
+- Institutional control over access to computing time.
+- Gendered allocation of computing responsibilities.
+- Professionalisation and occupational exclusion.
+- Technical knowledge acquired through employment.
+- Technical knowledge acquired through educational institutions.
+- Technical knowledge acquired through informal access.
+- Economic and organisational conditions determining who could experiment.
+
+Do not repeat the entirety of R01.2.
+
+Recover and integrate relevant findings where they already address the research question.
+
+---
+
+## 🌐 09 — R03: Formative Computer Networks
+
+- [ ] R03.01 — ARPANET.
+- [ ] R03.02 — National Physical Laboratory network.
+- [ ] R03.03 — CYCLADES.
+- [ ] R03.04 — JANET.
+- [ ] R03.05 — NSFNET.
+- [ ] R03.06 — Comparative networking histories.
+- [ ] R03.07 — Public research and infrastructure investment.
+- [ ] R03.08 — Packet-switching development.
+- [ ] R03.09 — Interoperability and technical standards.
+- [ ] R03.10 — Institutional networking populations.
+- [ ] R03.11 — International circulation of expertise.
+
+Research should distinguish:
+
+- The internet from the World Wide Web.
+- Packet switching from digital circuit switching.
+- Experimental networks from operational infrastructure.
+- Institutional access from public access.
+- Public research investment from subsequent commercial ownership.
+- Technical decentralisation from institutional decentralisation.
+- Network interoperability from equality of participation.
+
+---
+
+## 👾 10 — R04: Original Hacker Cultures
+
+- [ ] R04.01 — MIT and other formative environments.
+- [ ] R04.02 — Institutional access to computing.
+- [ ] R04.03 — Original hacker ethics.
+- [ ] R04.04 — Competing political interpretations.
+- [ ] R04.05 — Technical exploration and experimentation.
+- [ ] R04.06 — Meritocracy and informal authority.
+- [ ] R04.07 — Gendered participation and exclusion.
+- [ ] R04.08 — Cultural inheritance from earlier telecommunications communities.
+- [ ] R04.09 — Distinguish historical hacker cultures from subsequent criminal classifications.
+
+Research should distinguish technical exploration, cultural identity, political activity, criminal conduct and retrospective media classification.
+
+The term hacker must not be treated as synonymous with criminal.
+
+Equally, cultural identification with technical exploration must not be treated as evidence that particular activities were harmless or authorised.
+
+---
+
+## 🕹️ 11 — R05: Domestic Computing
+
+- [ ] R05.01 — BBC Computer Literacy Project.
+- [ ] R05.02 — BBC Micro.
+- [ ] R05.03 — ZX Spectrum.
+- [ ] R05.04 — Commodore.
+- [ ] R05.05 — Household computer affordability.
+- [ ] R05.06 — Educational access.
+- [ ] R05.07 — Domestic technological participation.
+- [ ] R05.08 — Gaming and informal technical education.
+- [ ] R05.09 — Gendered marketing.
+- [ ] R05.10 — Gendered participation.
+- [ ] R05.11 — Intergenerational distribution of technical knowledge.
+
+Research should examine domestic computing as a redistribution of opportunities to acquire technical knowledge.
+
+Reuse R01.5 affordability findings.
+
+Examine broadcast education, shared equipment, public access, educational subsidies and alternative distribution arrangements.
+
+---
+
+## 💾 12 — R06: Bulletin Board Systems
+
+- [ ] R06.01 — Historical development of BBS infrastructure.
+- [ ] R06.02 — Dial-up economics.
+- [ ] R06.03 — Local and regional communities.
+- [ ] R06.04 — FidoNet.
+- [ ] R06.05 — Sysop responsibilities and authority.
+- [ ] R06.06 — Community moderation.
+- [ ] R06.07 — Pseudonymity.
+- [ ] R06.08 — Technical and cultural prerequisites.
+- [ ] R06.09 — Informal exchange and trading practices.
+- [ ] R06.10 — Cultural inheritance within later internet communities.
+
+Research should examine the material costs of operating communities as well as participating in them.
+
+Particular attention should be given to:
+
+- Volunteer infrastructure labour.
+- Local calling areas.
+- Metered and flat-rate telecommunications.
+- Community scale.
+- Shared distribution costs.
+- Informal governance.
+- Publication circulation.
+- Technical and interpersonal literacy.
+- Access restrictions.
+- Community authority.
+
+---
+
+## 💬 13 — R07: Usenet, Mailing Lists And IRC
+
+- [ ] R07.01 — Historical development of Usenet.
+- [ ] R07.02 — Mailing-list communities.
+- [ ] R07.03 — Internet Relay Chat.
+- [ ] R07.04 — Community governance.
+- [ ] R07.05 — Informal moderation.
+- [ ] R07.06 — Cultural migration between platforms.
+- [ ] R07.07 — Gendered participation.
+- [ ] R07.08 — Documented interpersonal harm.
+- [ ] R07.09 — Community norms and their enforcement.
+- [ ] R07.10 — Early marketplace and exchange practices.
+
+Research should distinguish technical infrastructure, community membership, moderation authority and enforceable institutional obligations.
+
+---
+
+## 📬 14 — R08: Spam
+
+- [ ] R08.01 — Historical chronology.
+- [ ] R08.02 — Unsolicited communications.
+- [ ] R08.03 — Appropriation of shared network resources.
+- [ ] R08.04 — Attention economics.
+- [ ] R08.05 — Commercial incentives.
+- [ ] R08.06 — Filtering technologies.
+- [ ] R08.07 — Community responses.
+- [ ] R08.08 — Regulatory responses.
+- [ ] R08.09 — Redistribution of defensive labour.
+
+Research should examine spam as a redistribution of costs between senders, recipients, infrastructure operators and community administrators.
+
+Distinguish the technical cost of sending information from the collective cost of receiving, processing, filtering and removing it.
+
+---
+
+## 🤝 15 — R09: Netiquette
+
+- [ ] R09.01 — Historical development of informal norms.
+- [ ] R09.02 — RFC 1855.
+- [ ] R09.03 — Community conventions.
+- [ ] R09.04 — Technical versus interpersonal literacy.
+- [ ] R09.05 — Deliberate non-compliance.
+- [ ] R09.06 — Informal enforcement mechanisms.
+- [ ] R09.07 — Limitations of voluntary compliance.
+- [ ] R09.08 — Transition towards enforceable governance.
+
+Research should distinguish unfamiliarity with community conventions from deliberate exploitation of those conventions.
+
+Examine the circumstances under which informal norms cease to provide adequate protection.
+
+---
+
+## 🕸️ 16 — R10: Development Of The World Wide Web
+
+- [ ] R10.01 — CERN.
+- [ ] R10.02 — Development of the World Wide Web.
+- [ ] R10.03 — Browser development.
+- [ ] R10.04 — Open dissemination of Web technology.
+- [ ] R10.05 — Reduction of specialist prerequisites.
+- [ ] R10.06 — Expansion of public participation.
+- [ ] R10.07 — Comparative histories of mass digital participation.
+- [ ] R10.08 — French Minitel.
+- [ ] R10.09 — Changing relationships between users and infrastructure.
+
+Research should distinguish the availability of network infrastructure from the availability of interfaces enabling non-specialist participation.
+
+Examine the reduction of technical prerequisites without assuming the simultaneous elimination of economic or institutional barriers.
+
+---
+
+## 🏛️ 17 — R11: Competing Visions Of The Internet
+
+- [ ] R11.01 — GNU.
+- [ ] R11.02 — Free software.
+- [ ] R11.03 — Open-source development.
+- [ ] R11.04 — Electronic Frontier Foundation.
+- [ ] R11.05 — Cypherpunk communities.
+- [ ] R11.06 — Digital commons.
+- [ ] R11.07 — Civil liberties.
+- [ ] R11.08 — Commercial authority.
+- [ ] R11.09 — Competing ownership models.
+- [ ] R11.10 — Competing understandings of freedom.
+- [ ] R11.11 — Distinguish technical decentralisation from decentralisation of power.
+
+Research should preserve political heterogeneity.
+
+Different communities could share technological capabilities while advocating substantially different arrangements for ownership, privacy, governance and economic participation.
+
+---
+
+## 🍂 18 — R12: Eternal September
+
+- [ ] R12.01 — Historical chronology.
+- [ ] R12.02 — Expansion of commercial access.
+- [ ] R12.03 — Changing community populations.
+- [ ] R12.04 — AOL and chronological discrepancies.
+- [ ] R12.05 — Changing moderation requirements.
+- [ ] R12.06 — Institutional capacity.
+- [ ] R12.07 — Cultural conflict.
+- [ ] R12.08 — Democratisation of cultural authority.
+- [ ] R12.09 — Distinguish expansion of participation from deterioration of community governance.
+- [ ] R12.10 — Historical and retrospective interpretations of Eternal September.
+
+Research must not reproduce the assumption that broader public participation was inherently harmful.
+
+The expansion of participation, inadequacy of governance arrangements and deliberate exploitation of communities are distinguishable phenomena.
+
+The historical experiences of existing participants should be examined without treating their cultural authority as inherently superior to that of subsequent populations.
+
+---
+
+## 🫂 19 — R13: Embodied Consequences Of Networked Participation
+
+- [ ] R13.01 — Historical telecommunications harassment.
+- [ ] R13.02 — Interpersonal intrusion.
+- [ ] R13.03 — Cultural normalisation of harm.
+- [ ] R13.04 — Consent and communications access.
+- [ ] R13.05 — Gendered exposure to harassment.
+- [ ] R13.06 — Defensive expenditure.
+- [ ] R13.07 — Defensive labour.
+- [ ] R13.08 — Technological retreat.
+- [ ] R13.09 — Withdrawal from communications environments.
+- [ ] R13.10 — Embodied consequences of ostensibly virtual interactions.
+- [ ] R13.11 — Distribution of participation costs.
+
+Research should examine the consequences of unwanted communications and technological intrusion for the people receiving them.
+
+Particular attention should be given to:
+
+- Time.
+- Financial expenditure.
+- Emotional and cognitive labour.
+- Changes in communications behaviour.
+- Reduced access to communities.
+- Withdrawal from educational or occupational opportunities.
+- Unequal defensive responsibilities.
+- Institutional responses.
+- Limitations of historical evidence.
+
+Absence from a technical community must not automatically be interpreted as absence of interest or capability.
+
+---
+
+## ⚖️ 20 — R14: British And American Legal Responses
+
+- [ ] R14.01 — Telecommunications interference.
+- [ ] R14.02 — Watergate.
+- [ ] R14.03 — Malone and communications privacy.
+- [ ] R14.04 — Computer misuse legislation.
+- [ ] R14.05 — Fleet Street phone hacking.
+- [ ] R14.06 — Development of investigative capabilities.
+- [ ] R14.07 — Criminal and civil remedies.
+- [ ] R14.08 — Institutional accountability.
+- [ ] R14.09 — Regulatory adaptation.
+- [ ] R14.10 — Multidimensional regulatory lag.
+- [ ] R14.11 — Distinguish technological novelty from novelty of underlying harm.
+
+Reuse R01.6.
+
+Research should distinguish:
+
+- The existence of legal prohibitions.
+- Institutional knowledge of prohibited conduct.
+- Investigative capacity.
+- Evidential accessibility.
+- Enforcement practice.
+- Criminal remedies.
+- Civil remedies.
+- Regulatory remedies.
+- Institutional accountability.
+
+The absence of a technology-specific offence does not necessarily establish that underlying conduct was lawful.
+
+Conversely, subsequent legal classifications must not be applied retrospectively without examining the applicable historical law.
+
+---
+
+## 🔍 21 — R15: Historical Under-Ascertainment
+
+- [ ] R15.01 — Archival bias.
+- [ ] R15.02 — Administrative classifications.
+- [ ] R15.03 — Missing denominators.
+- [ ] R15.04 — Under-reporting.
+- [ ] R15.05 — Occupational and demographic exclusion.
+- [ ] R15.06 — Historical recording practices.
+- [ ] R15.07 — Perpetrator motivations.
+- [ ] R15.08 — Investigative neutrality.
+- [ ] R15.09 — Comparative historical evidence.
+- [ ] R15.10 — Distinguish absence of evidence from evidence of absence.
+- [ ] R15.11 — Evidential limitations of retrospective cultural histories.
+
+Research should distinguish documented prevalence from the prevalence of surviving documentation.
+
+Historical records may reflect institutional priorities, administrative classifications, access to reporting mechanisms and the circumstances under which records were retained.
+
+These limitations justify evidential caution, not unsupported reconstruction of missing events.
+
+---
+
+## 💸 22 — R16: Commercialisation Of The Internet
+
+- [ ] R16.01 — Commercial connectivity.
+- [ ] R16.02 — Early online marketplaces.
+- [ ] R16.03 — Development of online payment infrastructure.
+- [ ] R16.04 — Advertising.
+- [ ] R16.05 — Attention economies.
+- [ ] R16.06 — Historical data brokerage.
+- [ ] R16.07 — Commercial platform authority.
+- [ ] R16.08 — Labour substitution.
+- [ ] R16.09 — Commercialisation of user participation.
+- [ ] R16.10 — Changing objects of technological exploitation.
+- [ ] R16.11 — Redistribution of economic value.
+- [ ] R16.12 — Distinguish commercialisation of access from commercialisation of users.
+
+Research should examine changes in the object of commercial activity.
+
+The sale of access to communications infrastructure is distinguishable from the monetisation of attention, participation, behavioural information and associated data.
+
+These arrangements may coexist.
+
+Examine the institutional incentives created by different commercial models without assuming that a particular model necessarily establishes unlawful conduct.
+
+---
+
+## 🧶 23 — R17: Technological Generations
+
+- [ ] R17.01 — Institutional inheritance.
+- [ ] R17.02 — Cultural inheritance.
+- [ ] R17.03 — Occupational inheritance.
+- [ ] R17.04 — Changing material prerequisites.
+- [ ] R17.05 — Changing specialist prerequisites.
+- [ ] R17.06 — Reciprocal digital literacy.
+- [ ] R17.07 — Local industrial history.
+- [ ] R17.08 — Intergenerational knowledge transfer.
+- [ ] R17.09 — Recognition of distributed expertise.
+- [ ] R17.10 — Collective historical agency.
+- [ ] R17.11 — Synthesis of the formative populations preceding mass internet participation.
+
+Research should synthesise the relationships between successive technological populations without treating technological generations as homogeneous demographic groups.
+
+The knowledge required to participate in a particular technological environment may change substantially over time.
+
+Earlier populations can possess expertise unfamiliar to later populations, while later populations develop expertise unavailable to their predecessors.
+
+Reciprocal digital literacy requires recognition of both.
+
+---
+
+## 🔬 24 — Cross-Cutting Verification Call
+
+### V01 — Ownership, Governance And Access
+
+- [ ] V01.01 — Verify institutional chronologies.
+- [ ] V01.02 — Verify ownership arrangements.
+- [ ] V01.03 — Verify governance arrangements.
+- [ ] V01.04 — Verify infrastructure access arrangements.
+- [ ] V01.05 — Verify geographical coverage.
+- [ ] V01.06 — Verify public and private institutional responsibilities.
+
+### V02 — Workforce Statistics
+
+- [ ] V02.01 — Verify workforce figures.
+- [ ] V02.02 — Verify statistical denominators.
+- [ ] V02.03 — Verify occupational definitions.
+- [ ] V02.04 — Reconcile combined and disaggregated employment figures.
+- [ ] V02.05 — Distinguish employment stocks from recruitment and departure flows.
+- [ ] V02.06 — Preserve demographic limitations.
+
+### V03 — Remuneration And Working Conditions
+
+- [ ] V03.01 — Verify wage schedules.
+- [ ] V03.02 — Verify allowances.
+- [ ] V03.03 — Verify working hours.
+- [ ] V03.04 — Verify historical currency conversions.
+- [ ] V03.05 — Verify remuneration comparisons.
+- [ ] V03.06 — Distinguish nominal prices from affordability.
+
+### V04 — Equal Pay And Legal Protection
+
+- [ ] V04.01 — Verify equal pay provisions.
+- [ ] V04.02 — Verify occupational exclusions.
+- [ ] V04.03 — Verify relevant judgments.
+- [ ] V04.04 — Verify commencement and implementation dates.
+- [ ] V04.05 — Examine enforcement arrangements.
+- [ ] V04.06 — Distinguish statutory protection from observed outcomes.
+
+### V05 — Collective Bargaining
+
+- [ ] V05.01 — Verify trade-union chronology.
+- [ ] V05.02 — Verify collective bargaining arrangements.
+- [ ] V05.03 — Verify occupational representation.
+- [ ] V05.04 — Verify membership figures.
+- [ ] V05.05 — Examine exclusions and limitations.
+
+### V06 — Employment Rights
+
+- [ ] V06.01 — Verify marriage bars.
+- [ ] V06.02 — Verify gratuity arrangements.
+- [ ] V06.03 — Verify pension arrangements.
+- [ ] V06.04 — Verify recognised service requirements.
+- [ ] V06.05 — Verify individual employment cases.
+- [ ] V06.06 — Examine administrative remedies.
+
+### V07 — Primary Sources And Full-Text Review
+
+- [ ] V07.01 — Recover outstanding primary sources.
+- [ ] V07.02 — Complete outstanding full-text reviews.
+- [ ] V07.03 — Record inaccessible material.
+- [ ] V07.04 — Record incomplete archival copies.
+- [ ] V07.05 — Identify alternative legitimate access routes.
+- [ ] V07.06 — Preserve bibliographic leads pending recovery.
+
+### V08 — Conflicting Evidence
+
+- [ ] V08.01 — Reconcile conflicting historical dates.
+- [ ] V08.02 — Reconcile occupational definitions.
+- [ ] V08.03 — Reconcile quantitative estimates.
+- [ ] V08.04 — Reconcile historical tariff discrepancies.
+- [ ] V08.05 — Reconcile institutional terminology.
+- [ ] V08.06 — Preserve unresolved conflicts explicitly.
+
+### V09 — Citation Integrity
+
+- [ ] V09.01 — Verify direct quotations.
+- [ ] V09.02 — Verify citations.
+- [ ] V09.03 — Verify bibliographic information.
+- [ ] V09.04 — Verify archival references.
+- [ ] V09.05 — Verify source URLs.
+- [ ] V09.06 — Verify page and paragraph references.
+- [ ] V09.07 — Identify unsupported claims of source retrieval.
+- [ ] V09.08 — Distinguish source leads from verified evidence.
+- [ ] V09.09 — Remove or qualify unsupported factual claims.
+
+### V10 — Evidential Classification
+
+- [ ] V10.01 — Identify documented empirical findings.
+- [ ] V10.02 — Identify original analytical distinctions.
+- [ ] V10.03 — Identify conceptual models.
+- [ ] V10.04 — Identify research hypotheses.
+- [ ] V10.05 — Identify unresolved research questions.
+- [ ] V10.06 — Identify illustrative calculations.
+- [ ] V10.07 — Identify historical analogies.
+- [ ] V10.08 — Distinguish causal evidence from chronological coincidence.
+- [ ] V10.09 — Distinguish observed outcomes from proposed mechanisms.
+- [ ] V10.10 — Complete final evidential classification review.
+
+---
+
+## 🛠️ 25 — Editorial Integration Call
+
+### I01 — Research Recovery
+
+- [ ] Recover all original research outputs.
+- [ ] Recover all original task instructions.
+- [ ] Recover missing and truncated research material.
+- [ ] Reconcile regenerated research outputs.
+- [ ] Preserve original research-package associations.
+
+### I02 — Contextual Register
+
+- [ ] Preserve contextual entries 001–734.
+- [ ] Continue numbering from 735.
+- [ ] Preserve original provenance.
+- [ ] Distinguish recovered and reconstructed entries.
+- [ ] Associate contextual entries with supporting research.
+
+### I03 — Outstanding Subsidiary Research
+
+- [ ] Recover all outstanding subsidiary archival tasks.
+- [ ] Consolidate duplicated verification requirements.
+- [ ] Preserve task aliases and original identifiers.
+- [ ] Identify tasks requiring further specialist examination.
+- [ ] Record explicit dispositions for deferred questions.
+
+### I04 — R01 Integration
+
+- [ ] Integrate telecommunications ownership histories.
+- [ ] Integrate international institutional comparisons.
+- [ ] Integrate rural and public access histories.
+- [ ] Integrate workforce histories.
+- [ ] Integrate remuneration and employment protections.
+- [ ] Integrate marriage bars, gratuities and pensions.
+- [ ] Integrate trade-union histories.
+- [ ] Integrate wartime technical employment.
+- [ ] Integrate occupational inheritance.
+- [ ] Integrate switching architecture.
+- [ ] Integrate phone phreaking.
+- [ ] Integrate affordability.
+- [ ] Integrate privacy and interception law.
+- [ ] Preserve source-specific limitations.
+
+### I05 — R02–R17 Integration
+
+- [ ] Integrate institutional computing.
+- [ ] Integrate formative computer networks.
+- [ ] Integrate original hacker cultures.
+- [ ] Integrate domestic computing.
+- [ ] Integrate bulletin board systems.
+- [ ] Integrate Usenet, mailing lists and IRC.
+- [ ] Integrate spam.
+- [ ] Integrate netiquette.
+- [ ] Integrate the World Wide Web.
+- [ ] Integrate competing visions of the internet.
+- [ ] Integrate Eternal September.
+- [ ] Integrate embodied consequences.
+- [ ] Integrate legal responses.
+- [ ] Integrate historical under-ascertainment.
+- [ ] Integrate commercialisation.
+- [ ] Integrate technological generations.
+
+### I06 — Semantic Integrity
+
+- [ ] Remove unnecessary duplication.
+- [ ] Preserve substantive historical context.
+- [ ] Preserve distinctions between related concepts.
+- [ ] Preserve conflicting evidence.
+- [ ] Preserve individual historical cases.
+- [ ] Preserve methodological limitations.
+- [ ] Preserve survivor-authored framing.
+- [ ] Avoid replacing specific arguments with generic summaries.
+- [ ] Avoid conflating technological capability with criminal conduct.
+- [ ] Avoid conflating technical expertise with institutional authority.
+
+### I07 — Visual And Structural Integration
+
+- [ ] Integrate telecommunications ownership timelines.
+- [ ] Integrate comparative national development tables.
+- [ ] Integrate occupational progression diagrams.
+- [ ] Integrate occupational inheritance diagrams.
+- [ ] Integrate switching architecture diagrams.
+- [ ] Integrate affordability comparisons.
+- [ ] Integrate communications privacy chronology.
+- [ ] Integrate formative computer-network chronology.
+- [ ] Integrate community migration diagrams.
+- [ ] Integrate Eternal September analytical models.
+- [ ] Integrate evidence and reporting pathways.
+- [ ] Distinguish illustrative diagrams from empirical data visualisations.
+- [ ] Verify Mermaid syntax.
+- [ ] Verify accessibility of visual explanations.
+
+### I08 — Grand Theft Metadata Terminology
+
+- [ ] Reconcile terminology with the wider cluster.
+- [ ] Cross-reference the Nerd To Normie Bilingual Dictionary.
+- [ ] Preserve distinctions between hacker, phreak and criminal actor.
+- [ ] Preserve distinctions between infrastructure and community.
+- [ ] Preserve distinctions between technical and cultural authority.
+- [ ] Preserve distinctions between metadata and communications content.
+- [ ] Preserve distinctions between observation and intervention.
+- [ ] Preserve distinctions between capability, permission and legitimacy.
+- [ ] Reconcile terminology concerning occupational inheritance.
+- [ ] Reconcile terminology concerning technological generations.
+
+### I09 — Hidden Research Register
+
+- [ ] Retain outstanding research questions in the publication node's hidden register.
+- [ ] Preserve links to this running research note.
+- [ ] Preserve verification requirements.
+- [ ] Preserve source limitations.
+- [ ] Preserve editorial dispositions.
+- [ ] Remove production language from the public-facing narrative.
+- [ ] Retain substantive evidential uncertainty within the public-facing narrative.
+
+### I10 — Citations And Cross-References
+
+- [ ] Verify external citations.
+- [ ] Verify internal relative links.
+- [ ] Verify cross-references within Grand Theft Metadata.
+- [ ] Verify return-to hierarchy.
+- [ ] Verify source attribution.
+- [ ] Verify archival identifiers.
+- [ ] Verify quotation fidelity.
+
+### I11 — Polaris Integrity Review
+
+- [ ] Complete house-style review.
+- [ ] Complete visual palette review.
+- [ ] Complete survivor-voice fidelity review.
+- [ ] Complete semantic integrity review.
+- [ ] Complete protocol integrity review.
+- [ ] Preserve authorship boundaries.
+- [ ] Preserve distinctions between source material and generated analysis.
+- [ ] Verify document metadata.
+- [ ] Verify mandatory closing sections.
+- [ ] Verify final update date.
+
+### I12 — Publication Node Generation
+
+- [ ] Recover the latest authoritative version of before_the_normies.md.
+- [ ] Compare against previous versions.
+- [ ] Preserve existing substantive material.
+- [ ] Integrate verified research.
+- [ ] Preserve outstanding research requirements.
+- [ ] Generate updated publication node.
+- [ ] Perform structural comparison.
+- [ ] Perform semantic comparison.
+- [ ] Record editorial decisions.
+- [ ] Obtain survivor-author review.
+- [ ] Save authoritative updated version to repository.
+
+---
+
+## 🧿 26 — Research Operating Rules
+
+### 26.1 — Preventing Recursive Scope Expansion
+
+The substantive research call should proceed through R02–R17 without requiring every subsidiary archival question to be resolved immediately.
+
+New archival leads, biographical investigations, quantitative discrepancies and additional historical questions should be entered into the deferred register.
+
+They should interrupt the principal research sequence only where their resolution materially affects the validity or direction of the research.
+
+R01.2 expanded into nineteen subpackages because the occupational history required substantial reconstruction.
+
+That expansion should not automatically become the production model for every subsequent research package.
+
+We are, eventually, supposed to reach the internet.
+
+### 26.2 — Reuse Of Existing Research
+
+Subsequent packages should reuse relevant findings from earlier packages.
+
+In particular:
+
+- R02 should reuse R01.2 occupational inheritance.
+- R03 should reuse R01.1 infrastructure governance and R01.3 switching.
+- R04 should reuse R01.4 phone phreaking and R01.5 affordability.
+- R05 should reuse R01.5 affordability.
+- R06 should reuse R01.4 and R01.5.
+- R07 should reuse earlier community and infrastructure findings.
+- R08 should reuse participation-cost analysis.
+- R09 should reuse community governance distinctions.
+- R10 should reuse accessibility and infrastructure research.
+- R11 should reuse ownership, privacy and political heterogeneity.
+- R12 should reuse community formation and accessibility research.
+- R13 should reuse labour, privacy and participation-cost research.
+- R14 should reuse R01.6.
+- R15 should reuse methodological and archival limitations identified throughout.
+- R16 should reuse infrastructure ownership, labour and affordability research.
+- R17 should synthesise the complete research sequence.
+
+### 26.3 — Evidence Before Attribution
+
+Historical technological capabilities must not be treated as evidence that particular actors exercised those capabilities.
+
+Institutional concern must not be treated as proof of the accuracy of allegations.
+
+Technical similarity must not be treated as proof of shared motivation.
+
+Chronological coincidence must not be treated as proof of causation.
+
+Missing records must not be reconstructed as established historical events.
+
+### 26.4 — Preservation Of Human Context
+
+The research must preserve the people whose labour, knowledge and participation made technological development possible.
+
+This includes people excluded from conventional professional recognition, people whose opportunities were constrained by economic circumstances and people whose contributions became obscured by subsequent occupational classifications.
+
+The history of computing must not be reduced to the history of computing machinery.
+
+### 26.5 — Accessibility As A Historical Question
+
+Accessibility should be examined across:
+
+- Infrastructure availability.
+- Equipment affordability.
+- Recurring participation costs.
+- Educational opportunities.
+- Occupational access.
+- Disability accommodations.
+- Geographical location.
+- Available time.
+- Institutional permissions.
+- Community inclusion.
+- Exposure to interpersonal harm.
+- Access to effective remedies.
+
+The availability of a technology does not establish the accessibility of the activities it enables.
+
+### 26.6 — Historical And Contemporary Legal Distinctions
+
+Legal analysis must identify the relevant jurisdiction and historical period.
+
+Original enacted legislation must be distinguished from amended legislation.
+
+Historical legal classifications must be distinguished from contemporary terminology.
+
+Judicial decisions must be interpreted within their factual and legal scope.
+
+---
+
+## 📡 27 — Machine-Readable Handover
+
+    project: Polaris Protocol
+    project_week: W074
+    checkpoint_date: 2026-12-23
+    cluster: Grand Theft Metadata
+    subcluster: Before The Normies
+    publication_node: "☎️_before_the_normies.md"
+    research_register: "📋_before_the_normies_research_register.md"
+
+    research:
+      major_packages_total: 17
+      initial_major_packages_complete: 1
+      initial_major_packages_remaining: 16
+      current_package: R02
+      current_package_title: Institutional Computing Before Personal Computers
+      previous_package: R01
+      previous_package_status: initial_research_undertaken
+      verification_status: outstanding
+      integration_status: outstanding
+
+    telecommunications:
+      R01.1: initial_research_undertaken
+      R01.2: initial_research_undertaken
+      R01.3: initial_research_undertaken
+      R01.4: initial_research_undertaken
+      R01.5: initial_research_undertaken
+      R01.6: initial_research_undertaken
+      labour_subpackages_total: 19
+      labour_subpackages_undertaken: 19
+
+    contextual_register:
+      high_water_mark: 734
+      next_entry: 735
+      complete_original_register_recovered: false
+      preserve_existing_numbering: true
+      reconstructed_material:
+        - R01.2q
+        - contextual_entries_420_to_422
+
+    outstanding:
+      - R02
+      - R03
+      - R04
+      - R05
+      - R06
+      - R07
+      - R08
+      - R09
+      - R10
+      - R11
+      - R12
+      - R13
+      - R14
+      - R15
+      - R16
+      - R17
+      - R01_deferred_verification
+      - V01_to_V10
+      - I01_to_I12
+
+    operating_rules:
+      preserve_original_research: true
+      reuse_existing_findings: true
+      avoid_unnecessary_recursive_scope_expansion: true
+      distinguish_initial_research_from_evidential_closure: true
+      distinguish_source_leads_from_verified_evidence: true
+      preserve_unresolved_conflicts: true
+      preserve_survivor_authorship: true
+      preserve_contextual_numbering: true
+
+    next_action:
+      package: R02
+      title: Institutional Computing Before Personal Computers
+      approach: consolidated_substantive_research_pass
+      reuse:
+        - R01.2
+        - R01.3
+        - R01.5
+      defer_nonessential_archival_questions: true
+      next_contextual_entry: 735
+
+---
+
+## 📝 28 — Checkpoint Integrity Note
+
+This checkpoint consolidates the research sequence undertaken through R01.6.
+
+It preserves the principal research areas, analytical contributions, contextual register high-water marks, outstanding major research packages and deferred verification requirements.
+
+It is not a verbatim reproduction of every earlier research output.
+
+The detailed R01.1 and R01.2 deferred verification identifiers have been reconstructed and regularised for tracking purposes. They must be reconciled against the original research outputs before being treated as the authoritative historical task register.
+
+The R01.3–R01.6 deferred verification sequences preserve their established identifiers.
+
+The R02–R17 task sequences preserve the previously consolidated major research call, with individual task identifiers added for future tracking.
+
+The complete original contextual register remains to be recovered.
+
+Source leads retained from earlier research must not be assumed to have been independently verified merely because they appeared in a previous research response.
+
+Historical numerical estimates, quotations, source references and legal interpretations remain subject to consolidated verification.
+
+No existing publication node has been modified through preparation of this checkpoint.
+
+---
+
+## 🌌 Constellations
+
+🧠 🧶 🧿 🛰️ — Occupational inheritance, technological populations, information governance and historical infrastructure.
+
+---
+
+## ✨ Stardust
+
+telecommunications history, computing history, occupational inheritance, digital accessibility, hacker cultures, research register, contextual preservation, technological generations, information governance
+
+---
+
+## 🏮 Footer
+
+*Before The Normies — Research Register* is a living node of the **Polaris Protocol**.
+
+It contributes to the archive by preserving the research sequence, outstanding archival requirements, contextual observations and evidential distinctions supporting the historical investigation of formative digital populations.
+
+> 📡 Cross-references:
+>
+> - [☎️ Before The Normies](./☎️_before_the_normies.md) — *principal publication node*
+> - [☎️ Before The Normies — Cluster](./README.md) — *historical research architecture*
+> - [💿 Grand Theft Metadata](../README.md) — *wider research programme*
+>
+> 🏮 Return To:
+>
+> - [☎️ Before The Normies](./README.md) — *1up*
+> - [💿 Grand Theft Metadata](../README.md) — *2up*
+> - [♻️ Cybernetics](../../README.md) — *3up*
+> - [🪿 Embodied Information Ecology](../../../README.md) — *4up*
+> - [🌑 Origin Points](../../../../README.md) — *5up*
+> - [🌌 Polaris Protocol — Root](../../../../../README.md) — *root*
+
+*Survivor authorship is sovereign. Containment is never neutral.*
+
+_Last updated: 2026-12-23_
