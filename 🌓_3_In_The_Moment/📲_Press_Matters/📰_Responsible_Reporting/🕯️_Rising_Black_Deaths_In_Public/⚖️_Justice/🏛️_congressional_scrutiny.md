@@ -73,6 +73,45 @@ The following wording was recovered on 23 December 2026 from author-supplied scr
 
 The screenshots establish the instructions and their order. They do not independently establish which earlier research outputs answered each task. Output recovery, source verification and task-to-publication mapping remain separate work.
 
+### 🗂️ Section 02 Output Recovery And Mapping
+
+The original thirteen-output package has not been located as a separate surviving artefact. A focused Library search located this publication and successive evidence-register workbooks, but no standalone file containing the complete original Section 02 answers. The V1.13 workbook and the December handover preserve selected leads and status notes rather than thirteen complete outputs.
+
+The table below therefore distinguishes three things that must not be collapsed:
+
+- **recoverable output** — an answer or bounded finding that can be reconstructed from the present documentary record;
+- **original artefact status** — whether the earlier output itself has been located; and
+- **residual work** — what remains necessary before the task can be certified against primary sources.
+
+“No public record located” records the result of the present recovery work. It is not proof that no activity occurred.
+
+| Recovery ID | Recoverable Output | Current Publication Location | Original Output Artefact | Recovery Status And Residual Work |
+|---|---|---|---|---|
+| S02-01 | The original six-page Pressley coalition letter has been recovered. It is dated 8 September 2026 and was published by the issuing office on 10 September. | Developments Since August 2026; Master Correspondence Matrix; Sources And Further Reading | Not separately located | **Substantive output reconstructed.** Preserve the original file, publication record and version metadata. |
+| S02-02 | The letter establishes Representative Ayanna Pressley and fifty-nine colleagues as signatories. A complete signatory-to-committee-membership crosswalk has not been reconstructed. | September 2026 chronology; Master Correspondence Matrix | Not separately located | **Partial output reconstructed.** Extract all sixty names from the signed letter and verify contemporaneous committee memberships from original House and Senate records. |
+| S02-03 | The coalition requested comprehensive federal investigation; independent and documentary review with family permission; systematic data collection; reports to Congress; and continuing contact. | September 2026 chronology; Substantive Questions Raised; Correspondence And Response Matrix | Not separately located | **Substantive output reconstructed.** Complete a clause-level request matrix against the original letter before certification. |
+| S02-04 | The recovered coalition letter contains no fixed response date. It requests regular scheduled contact. Deadlines in the Crockett and Green correspondence cannot be established without their full attachments. | Deadlines And Silence; Master Correspondence Matrix | Not separately located | **Partial output reconstructed.** Preserve the negative finding for the Pressley letter and recover the other original letters. |
+| S02-05 | Secondary reporting records DOJ receipt and reports that the lead office had not received a substantive response at that time. No original DOJ or FBI acknowledgement or comprehensive substantive answer has been recovered. | October 2026 chronology; Institutional Responses; Correspondence And Response Matrix | Not separately located | **Partial output reconstructed.** Obtain original delivery, acknowledgement, briefing and response records. |
+| S02-06 | No resulting federal investigation or review has been established in the sources presently recovered. | Institutional Responses; Commitments And Implementation Matrix; Outstanding Congressional Questions Matrix | Not separately located | **Open negative-search result.** Recover DOJ and FBI screening, referral and disposition records and check for GAO, inspector-general or NIJ work. |
+| S02-07 | Subsequent activity presently recovered includes the distinct Green request of 9 September, later reporting of DOJ receipt, the Legal Defense Fund's December priorities and the 22 December renewed public call. The full congressional follow-up chain is not established. | Developments Since August 2026; Master Correspondence Matrix | Not separately located | **Partial output reconstructed.** Search member, leadership and committee records and preserve every follow-up document separately. |
+| S02-08 | A joint hearing was requested; commission legislation was requested; no responsive hearing record or enacted commission has been located; and appropriations follow-up remains unreconciled. | Hearings And Specialist Testimony; Legislative Developments; Legislative Development Matrix | Not separately located | **Partial output reconstructed.** Search committee calendars and archives, Congress.gov, the Congressional Record and primary appropriations materials. |
+| S02-09 | Earlier CBC work is established through the 2019 Emergency Taskforce on Black Youth Suicide and Mental Health. No additional CBC action responsive to the 2026 death-investigation concerns has been established. | Historical Recognition Before August 2026; Black Youth Suicide Recognition Sequence | Not separately located | **Partial output reconstructed.** Search CBC publications, member records, resolutions, briefings and correspondence for the relevant period. |
+| S02-10 | Relevant Legal Defense Fund statements of 24 August and December 2026 have been recovered. A 22 December call involving the Wells family, NAACP and civil-rights leaders is preserved only through secondary reporting. | August and December 2026 chronology; Civil-Rights And Community Research | Not separately located | **Partial output reconstructed.** Preserve the original 22 December event record and conduct a bounded search for other relevant organisations. |
+| S02-11 | The current node carries unresolved matters into the 120th Congress but does not establish a verified composition of the incoming House and Senate. | Transition To The 120th Congress | Not separately located | **Output not recovered.** Build a dated composition record from official election, Clerk and Senate sources, preserving vacancies, unresolved contests and the date at which each fact became confirmable. |
+| S02-12 | The node explains general oversight powers and identifies Representative Crockett's September subcommittee role, but does not contain a verified incoming leadership and jurisdiction matrix. | Congressional Responsibilities And Powers; Transition To The 120th Congress | Not separately located | **Output not recovered.** Verify incoming committee leadership, membership, jurisdiction, subpoena rules and appropriations authority from original chamber and committee materials. |
+| S02-13 | The Legal Defense Fund's incoming-congress priorities are recovered, but a bounded review of Democratic legislative and civil-rights enforcement commitments has not been reconstructed. | December 2026 chronology; Transition To The 120th Congress | Not separately located | **Output not recovered.** Define the relevant commitment set, recover original party, caucus, member and committee documents and distinguish proposals from adopted positions. |
+
+#### 📌 Recovery Position
+
+At this checkpoint:
+
+- two tasks have substantive outputs reconstructed from recovered documents;
+- eight tasks have partial outputs or bounded negative-search results;
+- three tasks do not yet have corresponding outputs; and
+- none of the thirteen earlier standalone output artefacts has been separately located.
+
+This map restores task-to-publication traceability without representing the current synthesis as the missing original research package. If an earlier output is later recovered, it should be preserved as its own dated artefact, compared against this reconstruction and linked to the relevant `S02` identifier without silently replacing either record.
+
 ## 🗺️ Position Within The Research Programme
 
 ```mermaid
@@ -1074,7 +1113,8 @@ Do not use photographs of bodies or unnecessary method detail to manufacture ser
 - [x] Add Imperfect Work Can Still Matter.
 - [x] Add Purpose And Research Allocation.
 - [x] Recover all thirteen original Section 02 task instructions.
-- [ ] Recover and map the corresponding original outputs.
+- [ ] Recover and map the corresponding original outputs. *(All thirteen tasks are now mapped to the surviving record; the standalone original outputs remain unlocated.)*
+- [x] Create a bounded Section 02 task-to-output recovery map without treating the current synthesis as the missing original output package.
 - [ ] Populate the historical civil-rights, under-protection and death-investigation precedent sequences from primary sources.
 - [ ] Reconcile committee jurisdiction, compulsory process and appropriations authorities against original congressional materials.
 - [ ] Reconstruct the August 2026 baseline without later contamination.
