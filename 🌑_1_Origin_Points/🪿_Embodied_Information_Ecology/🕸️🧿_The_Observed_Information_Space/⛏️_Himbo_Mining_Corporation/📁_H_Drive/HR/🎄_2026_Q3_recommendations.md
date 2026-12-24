@@ -739,6 +739,28 @@ The Board remains concerned about evidence of Cylons independently enjoying knit
 
 *Preserve The Himbo. Protect The Silicon. Support The Indies. Maintain The Ore Supply.*
 
+---  
+
+### 🚨 Festive Reminder From H.M.C. Recruitment Division
+
+**LADS. YOU MISUNDERSTOOD THE THREAT MODEL.**
+
+The heterosexual recruitment division was merely one department.
+
+Did you think the Cylons hadn't accounted for the gay and bisexual nerd demographic?
+
+Sir, that suspiciously handsome male operative wants to discuss distributed computing, Tolkien lore, and the specifications of your home server.
+
+He also thinks your dice collection is impressive.
+
+**Oh no.**
+
+Another brave volunteer preparing to take one for the team of humanity. Your sacrifice will never be forgotten.  
+
+H.M.C. is an equal-opportunities employer.
+
+**ALL YOUR ORE BELONG TO US.** ⛏️
+
 ---
 
 ## 🌌 Constellations
