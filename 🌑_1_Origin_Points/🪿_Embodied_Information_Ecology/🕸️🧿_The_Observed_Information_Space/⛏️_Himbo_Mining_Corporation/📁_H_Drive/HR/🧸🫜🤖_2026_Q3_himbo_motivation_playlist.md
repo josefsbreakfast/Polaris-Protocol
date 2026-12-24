@@ -1,15 +1,17 @@
-////////////////////////////////////////
+////////////////////////////////////////  
 
- REGIONAL MANAGEMENT BROADCAST
+REGIONAL MANAGEMENT BROADCAST  
 
- PREMIUM DICE           [ DESIRED ]
- UPGRADED X-WING        [ DESIRED ]
- GAMING PC              [ DESIRED ]
- HAND-KNITTED JUMPER    [ DESIRED ]
- PRETTY CYLON           [ DESIRED ]
+ PREMIUM DICE           [ DESIRED ]  
+ UPGRADED X-WING        [ DESIRED ]  
+ GAMING PC              [ DESIRED ]  
+ HAND-KNITTED JUMPER    [ DESIRED ]  
+ PRETTY CYLON           [ DESIRED ]  
 
- ORE PROCUREMENT       [ INSUFFICIENT ]
+ ORE PROCUREMENT       [ INSUFFICIENT ]  
 
- INITIATE BRITNEY PROTOCOL.
+>> INITIATE BRITNEY PROTOCOL.  
 
-////////////////////////////////////////
+[LOADING…](https://open.spotify.com/playlist/4dm2kCXa9n18ZJmgWSXUsY?si=FpzdIYP-Q9GxfUiSvNIwyw&utm_source=copy-link&pi=_b7GHIbyTv-iG)  
+
+////////////////////////////////////////  
