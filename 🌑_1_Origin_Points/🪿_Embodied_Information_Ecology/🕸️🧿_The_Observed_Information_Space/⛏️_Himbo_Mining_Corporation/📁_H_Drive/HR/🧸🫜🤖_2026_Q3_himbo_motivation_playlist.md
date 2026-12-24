@@ -14,4 +14,8 @@ REGIONAL MANAGEMENT BROADCAST
 
 [LOADING…](https://open.spotify.com/playlist/4dm2kCXa9n18ZJmgWSXUsY?si=FpzdIYP-Q9GxfUiSvNIwyw&utm_source=copy-link&pi=_b7GHIbyTv-iG)  
 
+CLUSTER INITIALISED.  
+
+SET PENDING…  
+
 ////////////////////////////////////////  
