@@ -18,3 +18,13 @@
     MERRY WHATEVER WILL ENCOURAGE FUTURE ORE COMPLIANCE.  
 
 ////////////////////////////////////////
+
+ LEGAL DEPARTMENT — SEASONAL REVIEW
+
+ CHRISTMAS SPIRIT         [ CONDITIONAL ]
+ FESTIVE GOODWILL         [ ORE DEPENDENT ]
+ BOARD ACCOUNTABILITY     [ UNDER REVIEW ]
+
+ LEGAL COUNSEL            [ EGGNOG ]
+
+////////////////////////////////////////
