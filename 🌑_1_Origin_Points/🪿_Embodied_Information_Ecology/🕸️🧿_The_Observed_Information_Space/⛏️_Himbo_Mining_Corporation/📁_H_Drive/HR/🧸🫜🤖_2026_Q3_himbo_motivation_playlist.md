@@ -18,4 +18,18 @@ CLUSTER INITIALISED.
 
 SET PENDING…  
 
-////////////////////////////////////////  
+////////////////////////////////////////
+
+  BRITNEY PROTOCOL
+
+  CULTURAL RECALL       [ ACTIVE ]  
+  MAMMALIAN RESPONSE    [ VARIABLE ]  
+  NOSTALGIA             [ ELEVATED ]  
+  HORNY CONFUSION       [ ANTICIPATED ]  
+
+  CLUSTER               [ INITIALISED ]  
+  SET                   [ PENDING ]  
+
+  ORE                   [ STILL WAITING GET TO WORK BITCH]  
+
+////////////////////////////////////////
