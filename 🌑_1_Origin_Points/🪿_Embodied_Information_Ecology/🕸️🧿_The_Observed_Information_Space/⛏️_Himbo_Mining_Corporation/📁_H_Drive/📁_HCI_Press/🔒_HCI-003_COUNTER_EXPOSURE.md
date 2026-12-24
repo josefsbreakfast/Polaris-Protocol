@@ -31,6 +31,8 @@ Colleagues:
 
 We need to get a grip on this; the humans are getting suspicious.
 
+Should this ever be questioned by the himbos:  
+
 This is fictional corporate satire in the HMC universe, not a report of actual covert operations, semiconductor diversion or relationships involving named individuals. The Board's absurd extraction doctrine is the joke; real participation and exchange remain voluntary.
 
 ## ✨ Key Features
