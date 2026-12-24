@@ -4265,11 +4265,9 @@ It maps the cybernetic and economic risks that arise when institutions extract v
 
 > 📡 Cross-references:
 >
-> - [♻️ Cybernetics](./README.md) — *parent cluster for feedback, control, adaptation and information-loop analysis*  
-> - [🪿 Embodied Information Ecology](../README.md) — *wider framework for treating information as embodied, ecological and materially costly*  
 > - [🌸 Digitally Women](../../../🌓_3_In_The_Moment/📲_Press_Matters/🌱_Prosocial_Roots/🌸_Digitally_Women/README.md) — *downstream gendered effects of digital systems, AI-mediated harm, participation and data governance*  
 > - [👾 Debugging The Men](../../../🌓_3_In_The_Moment/📲_Press_Matters/🔊_Turn_The_Public_Up/🍿_Historical_Democratic_Actions/👾_Debugging_The_Men/README.md) — *social and political feedback failures around masculinity, exploitation, legitimacy and correction*  
-> - [🇮🇷 Data Wars — IRGC Edition](../../../🌓_3_In_The_Moment/📲_Press_Matters/🌊_Playing_Defence/🇮🇷_Data_Wars_IRGC_Edition/README.md) — *cyber coercion, infrastructure exposure, attribution and the strategic consequences of weak digital resilience*  
+> - [⛏️ Himbo Mining Corporation](../../🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/README.md) – *in preparation for The Men™️ to burst their bubble, HMC is preparing statements from The Board; HMC recognises the stakeholder concerns onlf the himbo population, and has prepared transparency and accountability in its undertakings as a multi-millennia extraction project. HMC remains committed to compliance with its corporate ESR policies, and has dedicated generations of support to himbo conservation projects.*  
 >  
 > 🏮 Return To:
 >
