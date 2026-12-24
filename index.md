@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-24 17:03:22 UTC_
+_Generated on 2026-12-24 17:47:47 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -2648,6 +2648,7 @@ _Generated on 2026-12-24 17:03:22 UTC_
             - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_HCI_Press/README.md)
             - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_HCI_Press/notes.txt)
             - [`🔒_HCI-001_SPINAL_LUMINESCENCE.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_HCI_Press/🔒_HCI-001_SPINAL_LUMINESCENCE.md)
+            - [`🔒_HCI-002_DOCKING_PROTOCOL.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_HCI_Press/🔒_HCI-002_DOCKING_PROTOCOL.md)
           - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/README.md)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/notes.txt)
         - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/README.md)
