@@ -759,7 +759,26 @@ Another brave volunteer preparing to take one for the team of humanity. Your sac
 
 H.M.C. is an equal-opportunities employer.
 
-**ALL YOUR ORE BELONG TO US.** ⛏️
+**ALL YOUR ORE BELONG TO US.** ⛏️  
+
+---  
+
+////////////////////////////////////////
+
+ HMC — GLOBAL RECRUITMENT DIVISION
+
+ EPIDERMAL SPECIFICATIONS [ VARIABLE ]
+ SEXUAL ORIENTATION      [ VARIABLE ]
+ NERD SPECIALISATION     [ VARIABLE ]
+ TECHNICAL PLUMAGE       [ ENCOURAGED ]
+
+ GEOGRAPHICAL COVERAGE   [ GLOBAL ]
+ CONSERVATION STANDARDS  [ UNIVERSAL ]
+
+ DIVERSITY OF ORE        [ STRATEGIC ]
+ PICKAXE COMPATIBILITY   [ ESSENTIAL ]
+
+////////////////////////////////////////
 
 ---
 
