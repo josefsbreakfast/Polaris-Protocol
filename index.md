@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-24 20:22:44 UTC_
+_Generated on 2026-12-24 20:35:11 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -2653,6 +2653,7 @@ _Generated on 2026-12-24 20:22:44 UTC_
           - [**📁_Legal/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_Legal/)
             - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_Legal/README.md)
             - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_Legal/notes.txt)
+            - [`📄_LEG-001_POLYHEDRAL_OWNERSHIP.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_Legal/📄_LEG-001_POLYHEDRAL_OWNERSHIP.md)
           - [**📁_R&D/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_R&D/)
             - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_R&D/README.md)
             - [`🔒_HER-001_HIMBO_EROTIC_REEDUCATION.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_R&D/🔒_HER-001_HIMBO_EROTIC_REEDUCATION.md)
