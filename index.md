@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-24 20:14:51 UTC_
+_Generated on 2026-12-24 20:20:25 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -2650,6 +2650,9 @@ _Generated on 2026-12-24 20:14:51 UTC_
             - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_HR/README.md)
             - [`🎄_2026_Q3_recommendations.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_HR/🎄_2026_Q3_recommendations.md)
             - [`🧸🫜🤖_2026_Q3_himbo_motivation_playlist.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_HR/🧸🫜🤖_2026_Q3_himbo_motivation_playlist.md)
+          - [**📁_Legal/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_Legal/)
+            - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_Legal/README.md)
+            - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_Legal/notes.txt)
           - [**📁_R&D/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_R&D/)
             - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_R&D/README.md)
             - [`🔒_HER-001_HIMBO_EROTIC_REEDUCATION.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_R&D/🔒_HER-001_HIMBO_EROTIC_REEDUCATION.md)
