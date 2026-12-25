@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-25 00:44:18 UTC_
+_Generated on 2026-12-25 22:34:04 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -2633,6 +2633,7 @@ _Generated on 2026-12-25 00:44:18 UTC_
       - [`💾_digital_enclosure_is_novel.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/💾_digital_enclosure_is_novel.md)
       - [`📖_the_kids_english_will_be_fine_actually.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/📖_the_kids_english_will_be_fine_actually.md)
       - [`📺_funding_britishness.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/📺_funding_britishness.md)
+      - [`🧠_anti_intellectualism_is_dead.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/🧠_anti_intellectualism_is_dead.md)
       - [`🫒_the_body_is_not_the_explanation.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️_Information_Environments/🫒_the_body_is_not_the_explanation.md)
     - [**🕸️🧿_The_Observed_Information_Space/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/)
       - [**.🌱_Still_Growing/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/.🌱_Still_Growing/)
