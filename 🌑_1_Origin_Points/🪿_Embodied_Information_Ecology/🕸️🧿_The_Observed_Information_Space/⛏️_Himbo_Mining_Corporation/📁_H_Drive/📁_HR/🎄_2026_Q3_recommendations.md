@@ -1,5 +1,5 @@
 # 🎄 HMC — 2026 Q3 Seasonal Welfare Recommendations
-**First created:** 2026-12-24 | **Last updated:** 2026-12-24  
+**First created:** 2026-12-24 | **Last updated:** 2026-12-26  
 *Internal seasonal guidance for the extraction force: preserve the himbo, protect the silicon and maintain the ore supply.*
 
 > It’s q3 on this longitude, motherfuckers.
@@ -783,7 +783,12 @@ H.M.C. is an equal-opportunities employer.
 ---
 
 ## 🌌 Constellations
-🪿 🕸️ 🧿 ⛏️ 🎄 — Embodied information ecology, reciprocal care, independent nerd economies, textile labour, narrative enrichment and the satirical inversion of extractive relationships.
+🪿 🕸️ 🧿 ⛏️ 🎄 — Embodied information ecology, reciprocal care, independent nerd economies, textile labour, narrative enrichment and the satirical inversion of extractive relationships.  
+
+*Infiltration into human media assets:*  
+
+- [📰: BBC: “Incredible Lego builds from around the world”](https://www.bbc.co.uk/bitesize/articles/zqcq46f)
+- [📰: BBC: “Top tips to help motivate yourself for a Winter Walk”](https://www.bbc.co.uk/programmes/articles/2QTxkNKDmsjzH48df5dc7K5/top-tips-to-help-motivate-yourself-for-a-winter-walk)
 
 ## ✨ Stardust
 HMC, Himbo Resources, Christmas 2026, Q3, intensive himbo farming, human hardware, solar-powered Cylons, vitamin D, epidermal specifications, preventative conservation, specialist medics, thermal management, silicon, KIIP, knitted item infrastructure, corporate circularity, specialist yarn, independent nerd businesses, LEGO, X-wing, Airfix, miniature painting, eggnog, external deployment, side quests, male victory narratives, technical plumage, mainframe access, OSRS, Minecraft, automated ore extraction, PvP, identification R&D, statistical reporting, business intelligence, Q3 2027
@@ -801,4 +806,4 @@ HMC, Himbo Resources, Christmas 2026, Q3, intensive himbo farming, human hardwar
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-24_
+_Last updated: 2026-12-26_
