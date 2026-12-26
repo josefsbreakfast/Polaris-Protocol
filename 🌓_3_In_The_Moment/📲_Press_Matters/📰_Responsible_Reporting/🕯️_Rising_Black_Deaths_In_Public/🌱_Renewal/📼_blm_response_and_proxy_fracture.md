@@ -18,3 +18,7 @@ for the same reason, ice is not targeting everyone all of the time; this is abou
 this has already been achieved in china; the chips were not being traded just for cash.  
 
 conservative? it will eventually be used on you. you have to stand up when it’s communists otherwise no one will be left when you open the door to see they’ve come for you.  
+
+all you need to do is old school conservativism or libertarianism.  
+
+Ron Swanson at 1000% at any bad actors. that’s all you have to do. but everyone else time and resource to do the bits you don’t want to say you supported for a greater good.  
