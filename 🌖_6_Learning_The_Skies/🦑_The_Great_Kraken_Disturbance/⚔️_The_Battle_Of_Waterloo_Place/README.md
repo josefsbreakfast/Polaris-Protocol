@@ -1,14 +1,20 @@
-# ⚔️ The Battle Of Waterloo Place
+# ⚔️ The 
+Ba
+ttle Of Waterloo Place
 
-**First created:** 2026-09-19 | **Last updated:** 2026-09-19
+**First created:** 2026-09-19 | **Last updated:** 2026-12-26
 
-*An analytical battlefield for studying how public authority, operational capability, commercial technology, law, information and institutional power meet — viewed from Waterloo Place.*
+*An analytical 
+ba
+ttlefield for studying how public authority, operational capability, commercial technology, law, information and institutional power meet — viewed from Waterloo Place.*
 
 ---
 
 ## 🛰️ Orientation
 
-**The Battle of Waterloo Place is not the name of the litigation.**
+**The 
+Ba
+ttle of Waterloo Place is not the name of the litigation.**
 
 Nor does it mean that the events examined in this folder physically occurred at Waterloo Place.
 
@@ -237,9 +243,13 @@ This node covers:
 
 Nike has not chosen a side.
 
-> **The battle is the contest. Nike is victory in it. Neither tells us who deserves to win.**
+> **The 
+b
+attle is the contest. Nike is victory in it. Neither tells us who deserves to win.**
 
-Or, for avoidance of doubt:
+Or, for avoidance of dou
+b
+t:
 
 > **Nike has not picked a fucking team.**
 
@@ -247,12 +257,20 @@ Or, for avoidance of doubt:
 
 ## 🪖 6. The Crimean Lens
 
-The Crimean material belongs here because Waterloo Place is the observation point.
+The Crimean material 
+b
+elongs here 
+b
+ecause Waterloo Place is the o
+b
+servation point.
 
 The nineteenth-century layer gives us a historical system involving:
 
 - formal state authority;
-- military capability;
+- military capa
+b
+ility;
 - supply;
 - logistics;
 - medicine;
@@ -261,13 +279,19 @@ The nineteenth-century layer gives us a historical system involving:
 - institutional failure;
 - technological change.
 
-It should not be used to argue:
+It should not 
+b
+e used to argue:
 
 > **2026 is the Crimean War again.**
 
 The comparative question is:
 
-> **What must a state be capable of organising in order to turn formal authority into practical power?**
+> **What must a state 
+b
+e capa
+b
+le of organising in order to turn formal authority into practical power?**
 
 That question survives technological change.
 
@@ -283,23 +307,35 @@ The Tapestry is the canonical living chronology.
 
 Use it for:
 
-- new public developments;
+- new pu
+b
+lic developments;
 - procedural events;
 - changes in party positions;
 - disclosure developments;
-- newly public documents;
+- newly pu
+b
+lic documents;
 - procurement changes;
 - later evidence affecting interpretation of earlier events.
 
 The rule is:
 
-> **Do not silently rewrite the past because later evidence changed what it means.**
+> **Do not silently rewrite the past 
+b
+ecause later evidence changed what it means.**
 
 Add the later development.
 
-Cross-reference backwards.
+Cross-reference 
+b
+ackwards.
 
-Preserve what was publicly knowable at the earlier point.
+Preserve what was pu
+b
+licly knowa
+b
+le at the earlier point.
 
 > **The Tapestry keeps the clock.**
 
@@ -897,7 +933,7 @@ Courts possess bounded powers and incomplete information.
 
 The DPIA question is specific to the proposed capability and governance boundary.
 
-### A geopolitical everything-bagel
+### A geopolitical [everything-bagel](https://www.bbc.co.uk/food/recipes/everything_bagel_galette_13383)
 
 Wider proxy hypotheses route outward and retain their own evidence requirements.
 
@@ -1181,4 +1217,4 @@ The missing arrow stays missing.
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-09-19_
+_Last updated: 2026-12-26_
