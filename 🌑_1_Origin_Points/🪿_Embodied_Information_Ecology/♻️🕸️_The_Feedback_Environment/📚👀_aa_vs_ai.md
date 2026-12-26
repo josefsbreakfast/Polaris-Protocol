@@ -1,5 +1,5 @@
 # 📚👀 AA vs AI  
-**First created:** 2026-12-18 | **Last updated:** 2026-12-23  
+**First created:** 2026-12-18 | **Last updated:** 2026-12-26  
 *Knowledge, labour and the commercial enclosure of the information commons.*
 <!-- There are several jokes in this that I am too tired to make because we are honestly enduring the most widespread ransacking of the commons and burning of libraries and books in our lifetimes. And yet: yes, after the ending, the them for The Young Ones is in my head.-->
 ---
@@ -607,7 +607,9 @@ Sources inspected through public search extracts; full filings and dockets requi
 ---
 
 ## 🌌 Constellations
-🧿 🕸️ ♻️ ⚖️ 🌱 — independent knowledge, distributed power and intellectual stewardship.
+🧿 🕸️ ♻️ ⚖️ 🌱 — independent knowledge, distributed power and intellectual stewardship.  
+
+*In case you saw the film instead of being a British school child:* [📺: Research Is Optional: “They Erased George Orwell's Real Ending”](https://youtu.be/mPWGzvw3vik?is=VOy0rHtrK5hhdfNe)  
 
 ---
 
@@ -638,4 +640,4 @@ Breadcrumbs follow the supplied canonical path; repository resolution has not be
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-23_
+_Last updated: 2026-12-26_
