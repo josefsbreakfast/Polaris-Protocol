@@ -98,3 +98,8 @@ so choose.
 
 one requires sacrifice to retain the other.  
 
+“but I don’t want to take about modern day lynchings and why they happen…”  
+
+cool. pretty sure black people dont want to be lynched in the modern day. glad you agree. now please can we invite you to go get some unsuspecting white sheriffs to have to call you by your full time and take them step by step through their paperwork and it’s inconsistencies and hold their budget accountable.  
+
+how the fuck do you expect us to be able to argue against defending the police, if they are not accountable to their budget?  
