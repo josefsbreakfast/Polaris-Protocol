@@ -71,3 +71,7 @@ what we tolerate matters.
 I also choose it in particular because it’s usefully decentralised if that link goes.  
 
 any version is fine.  
+
+one might point to the relatively untapped resource in us tech; ie: how come you have so little senior leadership from such a widely early adopting community on your own economy?  
+
+seems like there may be some unacknowledged barriers to the American dream for all there 🤔.  
