@@ -51,3 +51,5 @@ fine. do that.
 
 
 we’ll reconvene when nato is more secure.  
+
+I’m not going to stop anyone pushing through defunding pressure – some of you need this to do your fucking jobs.  
