@@ -91,3 +91,7 @@ why isn’t the American dream being actualised for everybody? If it’s so good
 and all of that ^^^^  
 
 that is what China exploits.  
+
+now: are you a defence hawk or a racist? I need you to choose what’s most important, and between homeland security and white supremacy? you can only have one.  
+
+so choose.  
