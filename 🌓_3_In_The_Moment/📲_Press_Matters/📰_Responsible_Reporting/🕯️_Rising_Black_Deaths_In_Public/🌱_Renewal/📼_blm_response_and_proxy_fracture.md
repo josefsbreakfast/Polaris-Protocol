@@ -75,3 +75,19 @@ any version is fine.
 one might point to the relatively untapped resource in us tech; ie: how come you have so little senior leadership from such a widely early adopting community on your own economy?  
 
 seems like there may be some unacknowledged barriers to the American dream for all there 🤔.  
+
+and the funniest thing is that you’re importing the knowledge that already exists in your own population of Americans at home.  
+
+weird choice for fiscal conservativism, honestly.  
+
+shouldn’t you have several black American versions of Bill Gates?  
+
+i’m seeing as you don’t, why is that?  
+
+… hiring from a different group of people that you don’t regard as white? it’s not enough.  
+
+why isn’t the American dream being actualised for everybody? If it’s so good that that’s what you’re relying on is political, why can’t every American access the American dream?  
+
+and all of that ^^^^  
+
+that is what China exploits.  
