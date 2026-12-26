@@ -67,3 +67,7 @@ that sunny patterson (we made it) link has been available for 19 years with 720k
 and push it.  
 
 what we tolerate matters.  
+
+I also choose it in particular because it’s usefully decentralised if that link goes.  
+
+any version is fine.  
