@@ -1,6 +1,4 @@
-# ⚔️ The 
-Ba
-ttle Of Waterloo Place
+# ⚔️ The Battle Of Waterloo Place
 
 **First created:** 2026-09-19 | **Last updated:** 2026-12-26
 
