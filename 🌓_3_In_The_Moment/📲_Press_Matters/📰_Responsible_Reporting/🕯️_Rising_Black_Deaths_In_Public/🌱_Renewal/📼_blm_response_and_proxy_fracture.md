@@ -30,3 +30,24 @@ suspension deaths?
 I thought you loved the police and law and order.  
 
 this is your time to be columbo at committee.  
+
+racism helps china; it gives them something to find exploitable Americans within.  
+
+Americans who will look the other way, while they acquire American tech.  
+
+don’t be exploitable; holes in democracy are exploits for imperialism calling itself communism.  
+
+an increase in deaths of one demographic that was historically so marginalised that law enforcement was part of many lynchings where they were murdered?  
+
+that’s exploitable as fuck.  
+
+I’d rather you believed Black Lives Matter as much as everyone else’s and united with those terms even if you want to increase police funding.  
+
+but if what you need to do is to criticise the already available funding to the police?  
+
+“ how did you fuck this up so badly, how do you think we can justify getting more of the taxpayers money to you? What are you going to do next? Here are my incredibly anal set of questions to try and work out what happened here.”  
+
+fine. do that.  
+
+
+we’ll reconvene when nato is more secure.  
