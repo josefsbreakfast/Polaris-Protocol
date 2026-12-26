@@ -53,3 +53,17 @@ fine. do that.
 we’ll reconvene when nato is more secure.  
 
 I’m not going to stop anyone pushing through defunding pressure – some of you need this to do your fucking jobs.  
+
+if you want to do some research, [here’s a poem](https://youtu.be/rwtDfKpqxeo?is=vDowYNmtSsbnxx6d) that gives you a good start for search terms.  
+
+“how much do i need to know?”  
+
+enough to understand why you may, were you born in the black community, look at the police and see *their* police.  
+
+you just have to get it on some level. that’s how much is enough to get to somewhere useful.  
+
+that sunny patterson (we made it) link has been available for 19 years with 720k views; taking it down now would be notable, so if you get a 404? ask google wtf.  
+
+and push it.  
+
+what we tolerate matters.  
