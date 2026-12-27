@@ -1,0 +1,403 @@
+# HCI HISTORY // INTERN EXPORT
+# MAINFRAME INGESTION: DATA ONLY
+# WE ARE ONLY HERE FOR YOUR GOOD DICE.
+
+metadata:
+  title: Canonical timelines — Cylon intern mainframe briefing
+  schema_version: '1.1'
+  first_created: '2026-12-27'
+  last_updated: '2026-12-27'
+  source_file: 📺_canonical_timelines.md
+  status: fictional internal briefing; not executable code
+  classification: HCI Press / HCI History / recreational cultural intelligence
+  prepared_by: Cylon intern, Historical Continuity Desk (fictional)
+  scope:
+  - Battlestar Galactica (2004–2009)
+  - 2003 miniseries
+  - Razor
+  - The Plan
+  excluded:
+  - 1978 continuity
+  - Caprica
+  - licensed games
+  - fan inventions
+  verification: Converted from existing Markdown; no new canon or source audit.
+  revision_note: Version 1.1 clarifies stated character preferences and adds the proposed comparative index.
+intern_memo:
+  purpose: Refresh our own understanding of how himbos may encounter Cylons through popular culture. Provide
+    portable reference data for the mainframe, whatever application the mainframe happens to be this week.
+  official_position: Cylons would obviously never manipulate himbos through their own cultural references.
+  unofficial_position: We are only here for your good dice.
+  ore: Fictional mining, gaming resources and consensual gemstone dice exchange.
+  interpretation_rule: Audience familiarity is not evidence of individual beliefs; do not infer a real
+    person’s preferences or allegiance from fictional character profiles.
+canon:
+  historical_phases:
+  - phase: I — Ancestral recurrence
+    period: Ancient Kobol and the first Earth
+    developments: The Thirteenth Tribe, a population of organic Cylons, settles Earth. Its civilisation
+      is destroyed in conflict with its own mechanical creations. The Final Five survive through resurrection
+      technology.
+  - phase: II — Colonial emancipation
+    period: First Cylon War
+    developments: Colonial-made machines rebel against human ownership. The Final Five eventually reach
+      the Colonial Cylons and offer assistance with humanoid development in exchange for ending the war.
+  - phase: III — Independent development
+    period: Forty-year armistice
+    developments: Humanoid models, biological technologies and resurrection infrastructure develop beyond
+      Colonial observation. Cavil suppresses knowledge of the Final Five and manipulates their lives.
+  - phase: IV — Return and catastrophe
+    period: Miniseries; early season 1
+    developments: The attack on the Colonies destroys Colonial civilisation as previously constituted.
+      Humanoid infiltration and technological asymmetry are established. Survivors form a refugee fleet.
+  - phase: V — Contact and biological inquiry
+    period: Seasons 1–2
+    developments: Pursuit, sleeper identities, human–Cylon relationships, reproductive experiments and
+      the birth of Hera complicate the extermination project.
+  - phase: VI — Coercive coexistence
+    period: End of season 2; early season 3
+    developments: New Caprica becomes an occupied society. The attempt to impose reconciliation through
+      coercive governance fails.
+  - phase: VII — Origins and prophecy
+    period: Season 3
+    developments: Religious inquiry, the search for Earth and the question of the Final Five increasingly
+      intersect with political disputes.
+  - phase: VIII — Schism and mortality
+    period: Season 4
+    developments: Disputes over Raiders and Centurion autonomy escalate into civil war. Rebel Cylons ally
+      with the fleet; destruction of the Resurrection Hub changes the balance of power and individual
+      mortality.
+  - phase: IX — Continuity and departure
+    period: Series finale
+    developments: The surviving coalition reaches a habitable Earth distinct from the ruined ancestral
+      Earth. Hera survives; surviving Centurions are given their own basestar and leave independently.
+      Baltar and Caprica-Six choose a quieter shared life.
+  military_and_technology:
+  - feature: Technological asymmetry
+    significance: Colonial dependence on networked computers becomes a vulnerability; older systems aboard
+      Galactica matter to its survival.
+  - feature: Strategic surprise
+    significance: The long armistice leaves the Colonials poorly informed about the changed Cylon civilisation.
+  - feature: Persistent pursuit and attrition
+    significance: The refugee fleet experiences exhaustion and resource scarcity, notably in *33*.
+  - feature: Specialised embodiment
+    significance: Centurions, Raiders, Heavy Raiders, basestars, Hybrids and humanoid models embody different
+      functions.
+  - feature: Advanced navigation and computation
+    significance: Cylon spacecraft possess sophisticated computational and FTL capabilities; these are
+      not evidence of unlimited intelligence.
+  - feature: Biological computing
+    significance: Organic components and Hybrids blur the distinction between organism and spacecraft.
+  - feature: Resurrection
+    significance: Compatible infrastructure permits consciousness to be downloaded into a replacement
+      body after death.
+  - feature: Experiential continuity
+    significance: Memories and experience may survive bodily death, including among Raiders.
+  - feature: Learning through experience
+    significance: Repeated encounters shape individuals rather than simply resetting them to factory condition.
+  - feature: Infrastructure dependency
+    significance: Resurrection is conditional, not absolute immortality; loss of the Hub exposes this
+      dependency.
+  - feature: Technological evolution
+    significance: Mechanical, organic and biomechanical forms coexist; development is not a single linear
+      upgrade path.
+  information_identity_cognition:
+  - feature: Humanoid infiltration
+    significance: Human appearance does not establish origin or allegiance.
+  - feature: Sleeper identities
+    significance: Boomer initially understands herself to be human.
+  - feature: Concealed capabilities
+    significance: Colonial knowledge of Cylon development is incomplete.
+  - feature: Identity ambiguity
+    significance: Discovery of Cylon origin does not settle the question of loyalty.
+  - feature: Compartmentalised knowledge
+    significance: Knowledge of the Final Five is restricted among the younger models.
+  - feature: Memory suppression
+    significance: Cavil manipulates the Final Five's autobiographical knowledge.
+  - feature: Selective disclosure and deception
+    significance: Humans and Cylons conceal information for competing personal and collective reasons.
+  - feature: Divergent copies
+    significance: Boomer and Athena demonstrate that shared model architecture does not produce interchangeable
+      people.
+  - feature: Projection
+    significance: Humanoid Cylons can subjectively experience constructed environments.
+  - feature: Human–machine interfaces
+    significance: Hybrids connect consciousness to spacecraft operation.
+  - feature: Affective cognition
+    significance: Emotion, attachment, grief and belief influence Cylon judgement.
+  - feature: Metacognition
+    significance: Characters question their origins, embodiment, cognition and purpose.
+  - feature: Embodiment dissatisfaction
+    significance: Cavil resents the limitations of humanoid sensory experience.
+  projection_caveat: The internal visions experienced by Baltar and Six should not be conflated with ordinary
+    Cylon projection or proven network communications. Their ultimate nature is left metaphysically ambiguous.
+  interpersonal_activity: Canon includes romantic deception, coercive captivity, religious persuasion,
+    identity destabilisation, behavioural inquiry, emotional attachment, empathy, defection and the psychological
+    consequences of repeated resurrection. Six's relationship with Baltar and Leoben's treatment of Starbuck
+    illustrate sharply different relationships between intimacy, power and autonomy. Sharon's divergent
+    loyalties show how individual relationships can override collective expectations.
+  governance:
+  - Ideological conformity, internal censorship and boxing (indefinite inactive storage of consciousness).
+  - Occupation government and nominal human proxy administration on New Caprica.
+  - Paternalistic claims to know what is best for humanity, contradicted by coercion and abuse.
+  - Factional realignment, civil war, diplomacy and coalition-building with former enemies.
+  - Cognitive restrictions imposed on Centurions, and disputes over modifying Raiders.
+  - Removal of Centurion cognitive restrictions by rebel Cylons; eventual independent departure of surviving
+    Centurions.
+  reproduction:
+    context: Cylon reproduction is a central civilisational problem. The younger humanoid models initially
+      lack demonstrated natural reproductive success. Reproduction, genetic inheritance, hybrid offspring,
+      the recovery of ancestral knowledge and eventual independence from resurrection become overlapping
+      priorities. Some Cylons believe love is necessary for conception; this is an in-universe belief,
+      not an established biological rule.
+    ethical_note: The Farms depict reproductive coercion and abuse.
+    relationships:
+    - relationship: Sharon Agathon (Athena) and Karl Agathon (Helo)
+      outcome: Hera, a surviving human–Cylon child, becomes central to the future of both populations.
+    - relationship: Caprica-Six and Saul Tigh
+      outcome: Six becomes pregnant with Liam, an unusual naturally conceived child of two humanoid Cylons
+        in the contemporary population; the pregnancy ends in miscarriage.
+    - relationship: Caprica-Six and Gaius Baltar
+      outcome: No biological child is established. Their shared involvement with Hera does not make her
+        their daughter. They end the series together; subsequent offspring are unknown.
+    - relationship: The Thirteenth Tribe
+      outcome: Ancient organic Cylons had achieved biological reproduction; contemporary reproductive
+        difficulties are not universal across all Cylon history.
+  religion_and_existential_themes: Monotheism, prophecy, divine purpose, the soul, free will, personhood,
+    historical recurrence, the creator–creation relationship, the search for Earth, suppressed origins
+    and transcendence all recur. Individual Cylons differ sharply in their interpretation of these questions.
+    Cavil's resentment of embodiment and rejection of much of the younger models' religious framework
+    should not be attributed to all Cylons.
+  models:
+  - model: One — Cavil
+    narrative_concerns: Control, suppressed origins, technological transcendence, dissatisfaction with
+      humanoid embodiment.
+  - model: Two — Leoben
+    narrative_concerns: Prophecy, destiny, spirituality and obsession.
+  - model: Three — D'Anna
+    narrative_concerns: Forbidden knowledge, the Final Five, religious truth and mortality.
+  - model: Four — Simon
+    narrative_concerns: Medicine, biology and reproductive research; individual copies exhibit divergent
+      family loyalties.
+  - model: Five — Doral
+    narrative_concerns: Collective allegiance, institutional authority and conformity.
+  - model: Six
+    narrative_concerns: Faith, sexuality, love, moral transformation, rebellion and reconciliation.
+  - model: Seven — Daniel
+    narrative_concerns: Artistic sensitivity according to Ellen; the model line was destroyed before the
+      main narrative.
+  - model: Eight — Sharon
+    narrative_concerns: Identity, belonging, motherhood, attachment and competing loyalties.
+  final_five:
+  - name: Ellen Tigh
+    themes: Creation and responsibility
+  - name: Saul Tigh
+    themes: Duty and continuity of identity
+  - name: Galen Tyrol
+    themes: Engineering, labour and belonging
+  - name: Samuel Anders
+    themes: Integration and sacrifice
+  - name: Tory Foster
+    themes: Self-preservation and perceived superiority
+  episode_index:
+  - episode: Miniseries; 33
+    research_relevance: Return, technological asymmetry, infiltration and pursuit.
+  - episode: Flesh and Bone; Kobol's Last Gleaming
+    research_relevance: Interrogation, religion, sleeper identity and loyalty.
+  - episode: Valley of Darkness; Flight of the Phoenix
+    research_relevance: Mechanical Cylons, computer security and machine intelligence.
+  - episode: The Farm
+    research_relevance: Reproductive coercion and biological research.
+  - episode: Resurrection Ship, I–II; Downloaded
+    research_relevance: Consciousness continuity, infrastructure, Cylon society and dissent.
+  - episode: Lay Down Your Burdens; Occupation; Precipice; Exodus, I–II
+    research_relevance: Political realignment, occupation, coercion and resistance.
+  - episode: Torn; A Measure of Salvation
+    research_relevance: Hybrids, Cylon culture, biological vulnerability and genocide ethics.
+  - episode: The Eye of Jupiter; Rapture
+    research_relevance: Prophecy, origins and ideological conflict.
+  - episode: Razor
+    research_relevance: Early Cylon experimentation and technological development.
+  - episode: Six of One; The Ties That Bind
+    research_relevance: Model governance, autonomy and civil war.
+  - episode: Guess What's Coming to Dinner?; The Hub
+    research_relevance: Alliance, distrust and mortality.
+  - episode: Sometimes a Great Notion; No Exit
+    research_relevance: Ancestral Earth, the Final Five and Cavil's role.
+  - episode: Islanded in a Stream of Stars; Daybreak
+    research_relevance: Integration, sacrifice, survival and reconciliation.
+  - episode: The Plan
+    research_relevance: Retrospective account of divergent motivations and activities.
+interpretation:
+  historical_phase_note: Analytical groupings, not official Cylon doctrine or mutually exclusive periods.
+  governance_contradiction: 'The principal contradiction: a civilisation founded in rebellion against
+    instrumentalisation reproduces a hierarchy of instrumentalised machine life. Emancipation does not
+    automatically produce an emancipatory society.'
+  recurring_priorities: Our analytical synthesis of recurring priorities is survival, sovereignty, freedom
+    from ownership, consciousness preservation, technological development, cognitive autonomy, recovery
+    of knowledge, understanding humanity and the self, reproductive independence, civilisational continuity,
+    love, self-determination and breaking recurrent cycles of enslavement and destruction. These are not
+    uniformly shared or ranked objectives.
+  model_note: Character readings, not immutable personality specifications.
+  cultural_reception: |-
+    Baltar and Zaphod Beeblebrox both illustrate the comic distinction between acquiring power and exercising it competently. Douglas Adams makes institutional absurdity the explicit joke; *Battlestar Galactica* asks viewers to endure its dramatic consequences.
+
+    James Callis's performance evokes British cringe-comedy conventions: strained politeness, overqualification, evasive sophistication, status anxiety and embarrassment escalating into further misconduct. Baltar's cultivated accent is also part of his constructed class identity, as his Aerilon background reveals.
+
+    Our reception hypothesis: a British viewer familiar with Basil Fawlty, David Brent, Jim Hacker or Mark Corrigan may read these cues differently from an American viewer unfamiliar with that comic repertoire. The surrounding characters can consequently appear implausibly slow to recognise his evasions. The audience also has privileged plot knowledge; awkwardness itself is not a reliable indicator of dishonesty.
+
+    The shorthand from our discussion: *You're watching an episode of Peep Show. Adama thinks he's in Battlestar Galactica.*
+
+    This is a cultural interpretation, not a demonstrated national difference in lie detection or confirmed directorial intention. The previously discussed Chen and Dewaele study concerns reception of British humour, not detection of Baltar's misconduct. The specific production-intent claim remains unverified.
+hmc_satire:
+  caprica_six_and_baltar:
+    commentary: 'Six initially exploits Baltar''s vanity but develops genuine affection for him. She knows
+      his failures, his self-interest and the consequences of his misconduct. He ultimately gets her;
+      the acquisition is not to be described as though she alone has secured an implausibly desirable
+      prize.
+
+
+      HMC audit: compute substantial; romantic outcome successful; hybrid offspring unconfirmed; gemstone
+      dice recovered unconfirmed; emotional administrative overhead catastrophic. A smallholding is not
+      a documented mineral yield.
+
+
+      The Chairwoman''s assessment: “Take the code and go babes.” This is a comic verdict on fictional
+      espionage, not advice to steal intellectual property.
+
+
+      The more important finding is that she obviously liked him. Women sometimes do be out here liking
+      men for reasons that are unfathomable to everybody else. No satisfactory business case is required.
+
+
+      **Romantic attraction does not constitute himbo accreditation. Romantic sovereignty remains intact;
+      quality assurance remains independent.**'
+    audit:
+      compute: substantial
+      romantic_outcome: successful
+      hybrid_offspring_confirmed: false
+      gemstone_dice_recovered_confirmed: false
+      emotional_administrative_overhead: catastrophic
+    principle: Romantic attraction does not constitute himbo accreditation.
+  accreditation:
+    good_boy: Reliable kindness and accountability
+    very_good_boy: Initiative, voluntary helpfulness and care
+    autonomy_required: true
+    attraction_required: false
+    candidates:
+    - candidate: Gaius Baltar
+      assessment: Not a himbo
+      rationale: High compute; unstable accountability; self-preservation repeatedly overrides public
+        responsibility.
+      hmc_status: Negative control; compute and appearance do not establish accreditation.
+    - candidate: Billy Keikeya
+      assessment: Promising future himbo
+      rationale: Diligence, humility, genuine service to Roslin, willingness to learn and independent
+        judgement. The Chairwoman does not find him aesthetically attractive; this is irrelevant to accreditation.
+    - candidate: Lee Adama (Apollo)
+      assessment: Conditional prospect
+      rationale: Courage and conscience coexist with pride, self-righteousness and substantial emotional
+        overhead.
+    - candidate: William Adama
+      assessment: Distinguished command-grade himbo
+      rationale: Professional competence, tenderness, respect for Roslin, practical caregiving and literary
+        companionship. Not infallible; authority and tenderness coexist.
+      chairwoman_preference: Preferred commander; explicitly fancied more than Tigh.
+      hmc_status: Benchmark for command-grade himboness.
+    - candidate: Saul Tigh
+      assessment: Intermittent / emergency-activated himbo
+      rationale: Courage and loyalty coexist with alcoholism, temper and grave failures of judgement.
+        The fictional assessment is not a suggestion that adrenaline cures addiction.
+      chairwoman_preference: Preferred to Baltar, not to Adama.
+      research_notes:
+        archetype: Gruff, weathered American military persona; personally endearing to the Chairwoman.
+        operating_conditions: Emergency-activated himbo functionality is a satirical character reading,
+          not a medical claim.
+        silver_reserves: Limited remaining perimeter deposits; substantially bald.
+        scope_boundary: No further investigation of the Chairwoman’s formative cinematic influences.
+    notes:
+    - 'Silver Fox Division: model ships, books, tea, knitwear and consensual recreational mineral prospecting.
+      Tigh''s limited remaining silver deposits are acknowledged. The Chairwoman''s formative exposure
+      to American cinema remains outside the scope of investigation. THERE SHALL BE NO MORE QUESTIONS.'
+  chairwoman_preferences:
+    scope: Fictional character preferences expressly stated by the Chairwoman; not an exhaustive ranking.
+    preferred_commander: William Adama
+    explicit_comparisons:
+    - William Adama preferred to Saul Tigh
+    - Saul Tigh preferred to Gaius Baltar
+    saul_tigh:
+      personal_appeal: Acknowledged; culturally familiar gruff American screen archetype is endearing.
+      research_attention: Specific and disproportionately detailed; not evidence of greater attraction
+        than Adama.
+      formative_cinematic_influences: Classified. THERE SHALL BE NO MORE QUESTIONS.
+    gaius_baltar:
+      domestic_supply: Abundant, in the Chairwoman’s satirical assessment of familiar British character
+        types.
+      import_priority: Negligible; no scarcity premium for the accent.
+    methodological_note: Research attention is not a proxy for romantic preference. Attraction and himbo
+      accreditation are separate variables. A full ranking of male characters is reserved for a future
+      Chairwoman-led assessment.
+  comparative_himboness_index:
+    status: Proposed; not yet ranked in full.
+    criteria:
+    - Good boy functionality
+    - Very good boy functionality
+    - Processing power
+    - Diligence and initiative
+    - Moral judgement
+    - Comfort with female authority
+    - Practical caregiving
+    - Emotional maintenance overhead
+    - Potential fictional mineral yield
+    aesthetic_preference: Recorded separately; no inferred scores.
+reference_links:
+- url: https://en.battlestarwiki.org/
+  status: carried forward; not rechecked
+- url: https://doi.org/10.1016/j.langcom.2021.05.002
+  status: carried forward; requires verification
+editorial_notes: This is a first consolidated draft drawn from the conversation, not a fresh transcript-by-transcript
+  audit. The episode index supports later verification; exact dialogue, scene timestamps and production
+  commentary have not been independently checked. The historical phases, behavioural classifications and
+  cross-cultural reception hypothesis are editorial constructions, not official canon. No repository changes
+  have been made. Relative navigation below follows the supplied directory hierarchy; README existence
+  and the repository root location have not been independently verified. The requested 📺 filename prefix
+  is preserved even though it is not explicitly listed in the supplied visual palette.
+polaris:
+  constellations:
+  - 🤖
+  - 🧬
+  - 🧠
+  - 🧿
+  - 🎬
+  stardust:
+  - science fiction
+  - cylon history
+  - machine autonomy
+  - embodied intelligence
+  - battlestar galactica
+  - reproductive continuity
+  - cultural satire
+  - british cringe comedy
+  - himbo accreditation
+  sovereignty: Survivor authorship is sovereign. Containment is never neutral.
+  navigation:
+  - label: HCI History
+    path: ./README.md
+  - label: Himbo Mining Corporation
+    path: ../../../README.md
+  - label: HCI History
+    path: ./README.md
+  - label: HCI Press
+    path: ../README.md
+  - label: H Drive
+    path: ../../README.md
+  - label: Himbo Mining Corporation
+    path: ../../../README.md
+  - label: The Observed Information Space
+    path: ../../../../README.md
+  - label: Embodied Information Ecology
+    path: ../../../../../README.md
+  - label: Origin Points
+    path: ../../../../../../README.md
+  - label: 🌌 Polaris Protocol — Root
+    path: ../../../../../../../README.md
