@@ -10,6 +10,20 @@ if you’re interested - spies socks & soldiers - https://youtu.be/XCQVJfEdO6k?i
 
 apparently this is what happens when I drift from cylon satire.  
 
+anyway - 🌕 My country did not put a man on the Moon - so yes I can trace what would logically inform your excitement over this f word but the colonial adjuncts we have are somewhat dated, so I do need you to start explaining what this means on a deeper emotional register; the word doesn’t inspire the same emotional meaning for us. pls translate.  
+
+we might even start wanting ai. that’s my carrot.  
+
+so far this all just looks like a weird “you” project.  
+
+so what does “the frontier” *mean* for you?  
+
+we don’t get it. not in a way that seems to get us to the same emotional place you’re getting to.  
+
+otherwise the answer remains #TheAmericansAreBeingWeirdAgain  
+
+which is possible.  
+
 
 # 🏝️ The frontier and the island
 
