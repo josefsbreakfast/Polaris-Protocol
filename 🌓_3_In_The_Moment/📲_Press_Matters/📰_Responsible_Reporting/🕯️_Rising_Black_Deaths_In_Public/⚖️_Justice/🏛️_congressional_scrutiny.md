@@ -1520,13 +1520,31 @@ The handover should preserve document identifiers, dates, responsible offices, q
 
 Renewal can then develop future mechanisms without erasing the existing record or presenting an advocacy request as enacted policy.
 
-| Follow-Up | Office Or Record Holder | Evidence Already In Hand | Outstanding Record |
+The IDs below are shared by the eight tools. Each row identifies a record holder and the evidence needed to resolve the question. Congressional routes are proposed for the incoming term. Confirm referral, committee assignment and rules when they are published. Items remain open until the record is recovered and checked, or a documented decision explains its scope and what remains unresolved.
+
+| ID And Open Question | Responsible Office Or Custodian | Evidence In Hand | Closure Record And Next Route |
 |---|---|---|---|
-| Coalition letter and Wells reply | DOJ, FBI, Pressley’s office and the CBC | Reported DOJ receipt of the coalition letter and the CBC’s recorded disclosure of a separate Wells reply | Original acknowledgements, reply, routing and any subsequent action |
-| Youth follow-up after discharge | CMS and state Medicaid agencies | HHS OIG evaluation and CMS concurrence | Assistance delivered, state action, seven-day follow-up by age and race where publishable, and OIG’s next recommendation update, expected 11 March 2027[^66] |
-| School and OMH delivery | Education Department, HHS OMH and grantees | School appropriations, partial oversight and targeted OMH award records | Subsequent awards and continuation, staffing and completed referrals, and programme evaluation[^55][^56][^57][^65] |
-| Forensic funding and grant assurance | Appropriations committees, BJA and DOJ OIG | FY2026 enacted lines, FY2027 proposals and interim authority, and the Oregon award audit | Full-year CJS enactment, individual obligations and spending, and evidence supporting OIG recommendation closure[^48][^50][^51][^73] |
-| Custody data and independent review | DOJ, NIJ, BJA, GAO and relevant state reviewers | Published DCRA study, one closed process recommendation, and Maryland audit and follow-up instruments | Repeat tests of data completeness and documented case correction and family notice[^69][^74][^75] |
+| **H01 · What followed the Pressley coalition letter?** | Pressley’s office and co-signing office records. DOJ correspondence office, Civil Rights Division and FBI. | Signed 8 Sep request. Public receipt reported through Pressley’s office. | Recover sent copy, attachments, dispatch and separate agency acknowledgements. Match substantive reply, screening or investigation decision, periodic updates and final reports to each requested action. Renew unanswered items through lead office.[^5][^9][^112] |
+| **H02 · What followed Crockett’s DOJ request?** | Crockett’s office, DOJ Civil Rights Division and relevant FBI records office. | Signed 2 Sep request. | Recover transmission and receipt, reply on prior reviews and criteria, any pattern-analysis instruction and completed work or disposition. Carry outstanding questions to successor oversight staff as appropriate.[^7][^112] |
+| **H03 · What reply did the CBC receive about Wells?** | CBC and Rep. Yvette D. Clarke’s office first. Match to DOJ and FBI sending offices. | 12 Aug request, reported DOJ receipt and 2 Dec disclosure. FBI public account concerned local assistance. | Recover exact reply, signatory or participants, dates, attachments and routing. Compare dates to the seven-day request from receipt. Seek separate FBI receipt and jurisdiction and independent-review decisions.[^36][^37][^38][^39][^112] |
+| **H04 · Did NPS open the Wells inquiry Wilson requested?** | Wilson’s office and NPS records and law-enforcement offices. NAACP for its separate records exchange. | Signed 28 Sep request. Wilson reported acknowledgement. NAACP counsel separately described an NPS records response. | Obtain Wilson’s acknowledgement and signed ISB referral, opening or closure disposition. Request NAACP request and NPS response, tracking ID and case reference. Compare scope, responsible office and case number before relating the two.[^81][^111][^112] |
+| **H05 · Did leadership act on Green’s hearing request?** | Green’s office, House and Senate leadership and any receiving committees. | Signed 9 Sep letter. | Recover sent copy, acknowledgements, referral, any briefing, hearing notice or written disposition. Renew with incoming leadership if the request remains live.[^8][^42] |
+| **H06 · Did the commission proposal advance?** | Incoming leadership, sponsoring office if designated, legislative clerks and receiving committees. LDF for submitted materials. | August request and December renewal. | Obtain any draft made available, formal introduction, bill number, text, referral and later action. Renew proposal where appropriate. Recover original transmission or recipient acknowledgement for the August letter.[^6][^44][^45] |
+| **H07 · What federal screening, enforcement and reporting occurred?** | DOJ Civil Rights Division, EOUSA and FBI. | Enacted text and bounded public charging review. | Request existing extracts separately for § 249(a)(5) and (a)(6) from 29 Mar 2022. Obtain referrals, assessments, certifications, counts, cases and defendants, alternate or superseding charges, declinations and dispositions, with data dictionary, coverage limits and releasable dockets. Request screening criteria and dispositions of reviewed deaths separately.[^76][^77][^112][^113] |
+| **H08 · Is there a suitable suspicious-deaths dataset or independent review?** | DOJ, FBI and NIJ. Congress for authorisation or referral; GAO or relevant inspector general if assigned. | Coalition and LDF proposals. Adjacent DCRA, grant and public-health examinations. | Obtain any responsive protocol, designation, authorisation, data dictionary, scope, completeness assessment, referral, audit or report. Seek a decision and ownership if the work is declined. Establish family consent and safeguards before counting individual reviews as delivered.[^5][^6][^69][^73][^74] |
+| **H09 · What follow-up after discharge reached Black youth?** | CMS and state Medicaid agencies. HHS OIG for recommendation assurance. | HHS OIG evaluation and CMS concurrence. | Obtain assistance and state implementation records, age- and race-disaggregated seven-day follow-up where publishable and recommendation status. OIG update expected 11 Mar 2027.[^66] |
+| **H10 · Which youth research, services and workforce gains continued?** | NIH/NIMH, HHS OMH, SAMHSA, CDC, Education Department, responsible state or local agencies and grantees. Congressional and CBC offices for recurring oversight. | *Ring the Alarm*, HHS reply, grants and pilots, coverage audits and litigation history. | Obtain funded research and investigator participation, actual school staffing and continuation payments including litigation compliance, verified access and completed referrals, crisis and campaign reach, durable OMH delivery, repository coverage and outcomes with privacy safeguards. Recover any regular CBC review and public-health response to community trauma.[^2][^53][^54][^55][^56][^57][^59][^60][^61][^64][^65] |
+| **H11 · What forensic funding was enacted and delivered?** | Appropriations committees and public legislative records for enactment. BJA, award recipients and DOJ OIG for delivery and assurance. | FY2026 lines, FY2027 interim authority and proposals, grant notices and Oregon audit. | Recheck full-year CJS enactment and explanatory statement against the continuing authority through 19 Mar 2027, subject to earlier enactment. Match Coverdell and related awards and obligations to expenditure and medicolegal deliverables. Obtain correction evidence on Oregon findings.[^48][^49][^50][^51][^52][^73] |
+| **H12 · Did the custody-reporting and independent-review corrections reach practice?** | DOJ/BJA and state grant recipients, GAO, Maryland reviewing authorities and OCME within their respective mandates. | NIJ DCRA report, GAO-verified compliance-plan change, Maryland audit and follow-up framework. | Obtain repeat completeness and quality tests, recommendation status, Maryland progress report, and lawful confirmation of case amendments and family notices. Track programme change and case outcome separately.[^69][^74][^75] |
+| **H13 · Wells local record and family follow-up.** | Jackson County investigators and court clerk. Examining offices and family counsel for authorised records. | County redacted grand jury report and both medical reports. | Obtain any releasable final investigation disposition and documented communication to family. Federal questions remain under H03 and H04.[^82][^110] |
+| **H14 · Fortune state proceedings and local follow-up.** | Jackson Municipal Court, Hinds County clerks and District Attorney, Jackson Police and Mississippi State Medical Examiner. | Reported interim rulings and police announcements. | Obtain signed medical findings, charging papers, 30 Sep, 17 Nov and 8 Dec orders and current dockets. Match actual family notifications and advocate appointment to the announced steps. Check Stokes’ letter with his office and the U.S. Attorney.[^86][^92][^93][^94][^95] |
+| **H15 · Reed final medical records and federal file disposition.** | Cleveland Police, Delta State, state examiner, FBI and U.S. Attorney. Family-authorised pathologist or counsel for independent report. | Police announcement of state finding and federal file transfer. Family commissioned a second autopsy. | Obtain signed final state report, toxicology, local disposition and federal receipt/review outcome. Ask what recording evidence was preserved and shared. Verify completion and delivery of the independent report with family authorisation.[^87][^96][^97][^98][^99][^100] |
+| **H16 · Magee final state and independent findings.** | North Carolina OCME, Vance County Sheriff and SBI. Family-authorised reviewer if applicable. | Sheriff timeline and reports from journalists who obtained medical documents. | Obtain signed autopsy and toxicology, closure and SBI role or disposition. Establish completion and availability of any independent review through the family-authorised route.[^83][^102][^103][^104] |
+| **H17 · Bassinga certified determination and closure.** | Cobb County Police and Medical Examiner. | 24 Mar police and family statements. | Obtain releasable certification and final case disposition via institutional records routes. Honour the family’s request for privacy.[^84][^105][^106] |
+| **H18 · Nzita closure, committee record and autopsy request.** | CMPD, Charlotte-Mecklenburg Community Relations Committee and the relevant examiner. | Reported closure, committee questioning and offer of file access. | Obtain signed closure, 30 Jul minutes or recording and subsequent action. Verify police file access and medical examiner decision on the family’s autopsy request through applicable family-authorised channels.[^85][^107][^108][^109] |
+| **H19 · Other cited case leads.** | Mississippi Attorney General and MBI for Wiley. Roanoke Rapids Police and relevant examiner for Fleming. Dallas County court and examiner for Erving. Miami-Dade sheriff and examiner for Miller. | Attributed reporting and source trail recorded above. | Obtain original decisions, case records or releasable dispositions corresponding to each cited claim. Preserve distinct reference routes for the member’s letter, its citations and LDF’s submission.[^88][^89][^90] |
+| **H20 · Can the original Section 02 outputs and incoming congressional baseline be recovered?** | Project source archive for S02-01–S02-13. House Clerk, Senate and incoming committees for official composition, assignments and rules. Issuing offices for adopted positions. | Recovery map and bounded public and archive searches. | Obtain a separately attributable earlier output or thread for each original. For the 120th Congress obtain dated rosters, vacancies, adopted rules and referrals, plus source records for commitments. Preserve the August baseline.[^44] |
+| **H21 · What remains before publication?** | Project editor and independent legal, forensic, epidemiological and survivor-centred reviewers. | Drafted studies, reconciled matrices and dated source notes. | Record specialist feedback and disposition, validate relative links and verification dates, and retain a dated corrections record. Honour consent and applicable restrictions on release. |
 
 ## 🛠️ Research And Oversight Tools
 
@@ -1546,6 +1564,8 @@ Renewal can then develop future mechanisms without erasing the existing record o
 | Follow-up | |
 | Source and verification status | |
 
+**Working entries.** H01 (Pressley), H02 (Crockett), H03 (CBC), H04 (Wilson), H05 (Green) and H06 (LDF) carry their original dates and source links in the Letter Provenance and Delivery Register. Track the two recipients of H01 and H03 separately. In H04 give the Wilson letter and NAACP records request separate rows. Keep Thompson and Stokes under H15 and H14, with their request and any agency file transfer recorded separately.
+
 ### 📨 Institutional Response Assessment
 
 Score no response category merely from a press statement. Preserve acknowledgement, jurisdiction, activity, answer, commitment, implementation, assurance and outcome separately.
@@ -1561,17 +1581,41 @@ Score no response category merely from a press statement. Preserve acknowledgeme
 | Was the account independently assured? | |
 | Was any protective or operational outcome established? | |
 
+| Handover ID | Documented Stage | Evidence Needed For The Next Stage |
+|---|---|---|
+| H01–H02 | H01 receipt reported via lead office. H02 signed request recovered. | Original receipt by recipient and a reply matched to each request. |
+| H03–H04 | CBC disclosed a reply. FBI described local assistance. Wilson reported NPS receipt. NAACP counsel described a separate NPS records response. | Original reply and acknowledgement, separate inquiry and records dispositions, and evidence of any delivered follow-up. |
+| H07–H08 | Bounded public enforcement and oversight passes complete. | Agency screening and decision records, enforcement extracts, or independently traceable commissioned outputs. |
+| H09–H12 | Published actions and findings assessed in the matrices. | Delivery receipts, recommendation validation and outcome measures appropriate to each programme. |
+
 ### 📜 Legislative Status Tracker
 
 Record bill or resolution number, Congress, sponsor, co-sponsors, text version, introduction, committee referral, hearing, markup, floor action, amendment, enactment and implementation. “Announced” and “introduced” are different states.
+
+| Handover ID | Verified Legislative Stage | Next Record |
+|---|---|---|
+| H06 | Commission requested and renewed. No matching public introduction located at the recorded cut-off. | Introduced text and referral, or documented decision from leadership or sponsoring office. |
+| H07 | Public Law 117-107 enacted. | Implementation data for the two statutory paragraphs. |
+| H10 | Related bills and resolutions introduced. | Later action, appropriation or implementation authority, if any. |
+| H11 | FY2026 enacted. FY2027 proposals and continuing authority recorded. | Full-year enacted text, explanatory statement and award delivery. |
+| H20 | 119th Congress rules retained for the historical record. | Dated 120th Congress rules, rosters and referrals. |
 
 ### 🎙️ Hearing And Testimony Record
 
 Preserve notice, committee jurisdiction, hearing transcript, witness statements, exhibits, questions for the record, agency commitments and later corrections.
 
+**Working entries.** H05 remains a hearing request awaiting disposition. H03 tracks the CBC/CAPAC 2 December press conference and H04 tracks the separate NAACP account at the 22 December event. H18 records the reported 30 July local committee questioning. Preserve event type, original recording or minutes where available, relevant excerpts and any written question or promised follow-up under the matching ID. Request official notice, testimony, exhibits and questions for the record once a committee proceeding is verified.
+
 ### 🔍 Independent Recommendation Tracker
 
 For each recommendation record the issuing body, evidence base, recipient, due date, acceptance, implementation evidence, independent validation and outcome.
+
+| Handover ID | Recommendation Or Finding | Implementation And Next Check |
+|---|---|---|
+| H09 | HHS OIG Medicaid follow-up recommendation | CMS concurred. Obtain delivered assistance and outcome evidence. Check the expected 11 Mar 2027 status update.[^66] |
+| H10 | Education OIG school grant assurance and cancelled evaluation | Seek subsequent monitoring, continuity and outcome assurance through Education and grantees.[^55][^56][^57] |
+| H11 | DOJ OIG Oregon Coverdell recommendations | Obtain evidence supporting each corrective action and the OIG’s closure decision.[^73] |
+| H12 | GAO DCRA state-plan recommendation and Maryland audit follow-up | GAO verified the process change. Obtain repeat quality tests and separate Maryland case amendment and notice evidence.[^74][^75] |
 
 ### 📌 Congressional Commitment Tracker
 
@@ -1590,6 +1634,8 @@ For each recommendation record the issuing body, evidence base, recipient, due d
 
 Do not merge a congressional request with an agency commitment. A request becomes a commitment only when the responsible institution accepts an action or Congress formally adopts its own undertaking.
 
+**Working entries.** H09 records CMS concurrence and H12 records DOJ’s verified compliance-plan change. H14 records Jackson Police’s announced family communication steps, with appointment and notification delivery still to check. H01’s update requests, H04’s inquiry request, H05’s hearing request and H06’s commission proposal stay recorded as requests pending evidence of acceptance or adoption.
+
 ### ❔ Outstanding Questions Register
 
 | Field | Entry |
@@ -1607,9 +1653,11 @@ Do not merge a congressional request with an agency commitment. A request become
 
 Keep evidential gaps, accountability gaps and implementation gaps distinct. An inaccessible answer is not automatically a non-answer; an institutional assertion is not automatically a verified answer.
 
+**Working register.** The 21 ID rows in the handover each state the question, current evidence, custodian and closure record. Use the originating document or case study for the first-raised date. When a reply arrives, record its date and reference on the same ID, assess which questions it answers, and carry any unresolved part forward.
+
 ### 📦 Congressional Term Handover Record
 
-Export open matters before the end of the term. Identify which must be renewed, reintroduced, re-requested or transferred to successor committee staff.
+Export H01–H21 with the source notes, provenance register, nine documentary matrices and six case studies. Carry H01–H05 and H07–H08 as correspondence and oversight follow-up. Renew H06 with incoming leadership where appropriate. Carry H09–H12 with the relevant programme and appropriations offices. Use the named custodians and family-authorised routes for H13–H19. Keep H20–H21 with the project editor and source archive, with originating and successor offices recorded only when verified. Record receipt of any handover and the recipient responsible for the next step.
 
 ## 🩺 Respect For Specialist And Community Labour
 
@@ -1718,7 +1766,7 @@ Do not use photographs of bodies or unnecessary method detail to manufacture ser
 - [ ] Obtain the outstanding original case records and follow-up dispositions listed in the case-reference table. *(The table distinguishes records inspected from findings available through attributed reporting.)*
 - [x] Draft the six documentary case studies from recovered research and original documents. *(Nolan Xavier Wells, Tasia Fortune, De’Martravion “Trey” Reed, Javion Magee, Kyle Bassinga and Juliana Umba Nzita drafted through 27 December. Outstanding original records and independent specialist review remain tracked separately.)*
 - [x] Reconcile all nine documentary matrices against the completed case, funding, enforcement and oversight passes. *(27 December. Missing receipts and final records remain listed.)*
-- [ ] Maintain all eight research and oversight tools.
+- [x] Update all eight research and oversight tools and populate the 120th Congress handover. *(27 December. Continue maintaining the handover as responses and dispositions are verified.)*
 - [ ] Obtain the missing original response, commitment and implementation receipts. *(Known evidence and its limits are now mapped in the matrices.)*
 - [x] Include examples of verified correction and record where follow-through remains open.
 - [ ] Obtain legal, forensic, epidemiological and survivor-centred specialist review.
@@ -1742,6 +1790,7 @@ The V1.13 workbook contains held quantitative observations, held source leads an
 | 27 December 2026 | Drafted the Juliana Umba Nzita study and completed the six-study drafting pass. Recorded local committee scrutiny, the family’s request for an autopsy and the outstanding case records. |
 | 27 December 2026 | Reconciled all nine documentary matrices against the six studies and the funding, enforcement and oversight passes. Recorded verified corrections and kept missing responses and delivery records visible. |
 | 27 December 2026 | Rechecked priority correspondence and case records, recovered the county-published Wells grand jury report, recorded the separately reported NAACP–NPS exchange, and identified the records needed for paragraph-level counts and original Section 02 recovery. |
+| 27 December 2026 | Populated the eight research and oversight tools and mapped 21 open questions to custodians, existing evidence and the records needed for closure in the 120th Congress handover. |
 
 Congress was told. HHS’s 2020 response and subsequent targeted awards establish action on parts of the youth suicide agenda. The record also documents gaps in continuity of care, oversight and sustained reach. The later death-investigation correspondence still lacks a verified full agency disposition or cross-case independent examination. The 120th Congress inherits both documented action and unanswered questions.
 
