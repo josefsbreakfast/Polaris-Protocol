@@ -1135,6 +1135,41 @@ The Jackson County grand jury’s report, sworn on 18 September and publicly rep
 
 **Current conclusion:** federal assistance to the local investigation, the CBC’s report of a reply and NPS’s reported acknowledgement are documented. Whether an independent federal review took place remains unresolved. The medical cause and manner remain undetermined on the reports reviewed.
 
+### 🧾 Tasia Fortune — Federal Requests And State Proceedings
+
+Tasia Fortune, a 29-year-old mother of four, was found dead in west Jackson, Mississippi, on 3 August 2026. Her mother, Christy Spivey, asked for answers about the death and criticised the information the family was receiving from police. The available correspondence traces requests for federal assistance and congressional scrutiny. The reported Mississippi proceedings show three separate evidentiary decisions.[^86][^92][^93][^94]
+
+#### What Elected Officials Asked For
+
+| Date And Record | Request And Public Follow-Up |
+|---|---|
+| **5 August. Jackson City Councilmember Kenneth Stokes.** | In a signed letter to U.S. Attorney Baxter Kruger for the Southern District of Mississippi, Stokes asked for federal assistance with the death at the west Jackson site. The letter described the woman as unidentified. Later reporting confirms that the inquiry concerned Fortune. The letter predates the public identification. No original dispatch, federal acknowledgement or case disposition was located.[^92] |
+| **24 August. Legal Defense Fund submission.** | LDF named Fortune in the letter asking congressional leaders to establish a commission and review suspicious deaths and the investigations of them. LDF recorded that a cause of death had yet to be publicly reported at that point.[^6] |
+| **2 September. Representative Jasmine Crockett.** | Crockett named Fortune among her Mississippi examples. Her letter to DOJ sought examination of recurring features across cases, the department’s prior work and the criteria for independent federal review.[^7] |
+| **9 September. Representative Al Green.** | Green named Fortune in his letter asking House and Senate leadership to convene a joint hearing. A responsive referral, briefing or hearing remained unlocated in the public record.[^8][^42] |
+
+#### Medical Examiner Report And The Three State Proceedings
+
+At the 8 September City Council meeting, Jackson Police Chief RaShall Brackney said police had treated the death as a homicide investigation from the outset and were still awaiting the autopsy findings. At the 11 September police briefing she announced that the Mississippi state medical examiner had classified the manner as homicide. A detective subsequently testified that police believed the scene had been staged and alleged a drug-related motive. Those claims remain attributed to police. Spivey disputed the allegation that her daughter had stolen drugs. The signed medical examiner report was not located, so the exact certified cause and the report’s supporting findings could not be checked directly.[^86][^93]
+
+| Reported Proceeding | Result At That Stage | Record Still Needed |
+|---|---|---|
+| **Jarques Ratliff, 30 September.** Jackson Municipal Court. | Judge Lilli Evans Bass found probable cause and bound the case over for Hinds County grand-jury consideration. The public source pass did not locate a later publicly filed indictment or other disposition. | Charging instrument, probable-cause order and any public grand-jury disposition or subsequent docket entry.[^86] |
+| **Earnest Lloyd Jr., 17 November.** Hinds County Court. | Judge Johnnie McDaniels returned the case to Jackson Municipal Court for further investigation after police lacked sufficient evidence to advance it at that stage. Later reporting records the judge revisiting whether Lloyd ought to have been discharged. | Remand order and subsequent municipal or county docket, including custody and charging status.[^94] |
+| **Eric Clark, 8 December.** Hinds County Court. | McDaniels ordered Clark released after prosecutors said the evidence was insufficient to proceed at that time. AP reported the judge’s explanation that the discharge left the case available for further investigation. | Written discharge order and docket confirmation of the scope of the ruling and any later action.[^94] |
+
+These are reported interim decisions. The indexed public search through 27 December located no later dispositive ruling. The charging papers, orders and underlying dockets themselves remain outstanding.[^86][^94][^95]
+
+#### Family Communication And Oversight Follow-Up
+
+Spivey raised concerns about communication in a letter discussed at the September council meeting and again after the November proceedings. On 18 November, Brackney said police were coordinating with the Hinds County District Attorney’s Office and awaiting state crime-lab work. She also announced that an investigations coordinator would notify families of upcoming proceedings and that the department was hiring a trauma-responsive victims’ advocate. The announced steps are publicly documented. Evidence of actual notification in Fortune’s case, the advocate’s appointment and the status of the laboratory work remains outstanding.[^93][^94]
+
+1. **Jackson Municipal Court, Hinds County clerks and District Attorney.** Obtain docket identifiers, public charging records, the 30 September, 17 November and 8 December orders, and any later publicly accessible disposition. Check dates and custody status separately for each proceeding.[^86][^94][^95]
+2. **Mississippi State Medical Examiner and Jackson Police Department.** Seek the signed findings through the applicable access route and, with the family’s involvement where appropriate, the record of notification and subsequent updates. Verify which promised communication steps the police actually put into use.[^93][^94][^95]
+3. **U.S. Attorney and congressional offices.** Seek any acknowledgement or action on Stokes’ request and any case-specific follow-up arising from the Crockett or Green correspondence. Record the responsible office, scope and date of any review that can be verified.[^7][^8][^92]
+
+**Current conclusion:** the public record documents a police-announced homicide classification and three distinct preliminary proceedings. The signed medical report, court orders and any federal action on the case remain unverified.
+
 ### 🩺 The Black Youth Suicide Recognition Sequence
 
 The taskforce record demonstrates that Congress can bring Black specialist knowledge, community perspectives, research gaps and policy proposals into one documentary programme. It also demonstrates the weakness of recognition without implementation tracking.
@@ -1541,7 +1576,7 @@ Do not use photographs of bodies or unnecessary method detail to manufacture ser
 - [x] Recover any GAO, inspector-general or NIJ examination requested or completed. *(Published and planned work documented through 26 December. No direct responsive 2026 cross-case examination or federal audit of all seven youth recommendations located.)*
 - [x] Map named cases in the recovered congressional documents and check each against the available underlying record. *(Public-source pass through 27 December. Seven expressly named cases mapped. Pressley’s case-specific citation and LDF’s submissions are attributed separately.)*
 - [ ] Obtain the outstanding original case records and follow-up dispositions listed in the case-reference table. *(The table distinguishes records inspected from findings available through attributed reporting.)*
-- [ ] Develop the six documentary case studies from recovered research and original documents. *(Nolan Xavier Wells study drafted through 27 December. Five further studies and independent source assurance remain open.)*
+- [ ] Develop the six documentary case studies from recovered research and original documents. *(Nolan Xavier Wells and Tasia Fortune studies drafted through 27 December. Four further studies and independent source assurance remain open.)*
 - [ ] Complete all nine documentary matrices with verified evidence.
 - [ ] Maintain all eight research and oversight tools.
 - [ ] Populate response, commitment and implementation receipts.
@@ -1560,6 +1595,7 @@ The V1.13 workbook contains held quantitative observations, held source leads an
 | 27 December 2026 | Corrected the scope of the two federal conspiracy offences and added the public-record enforcement pass, three charging-document comparisons and the national figures still needed from DOJ and FBI. |
 | 27 December 2026 | Checked the named case references against the underlying record, recovered Wilson’s office-published NPS letter and documented the agency acknowledgement reported by her office. Added the outstanding original records to the assurance checklist. |
 | 27 December 2026 | Drafted the Nolan Xavier Wells case study. Checked the congressional requests, medical findings and grand-jury disposition against recovered originals. Added the organiser’s December press-conference notice and updated agency follow-up. |
+| 27 December 2026 | Drafted the Tasia Fortune study. Recovered the signed 5 August local request to the U.S. Attorney and traced the three reported state proceedings and outstanding records. |
 
 Congress was told. HHS’s 2020 response and subsequent targeted awards establish action on parts of the youth suicide agenda. The record also documents gaps in continuity of care, oversight and sustained reach. The later death-investigation correspondence still lacks a verified full agency disposition or cross-case independent examination. The 120th Congress inherits both documented action and unanswered questions.
 
@@ -1705,5 +1741,10 @@ congressional scrutiny, civil rights, equitable protection, Emmett Till Antilync
 [^90]: NBC Dallas–Fort Worth, [reporting on the Erving autopsy](https://www.nbcdfw.com/news/local/daniel-ervings-death-autopsy/4051896/) and [the reported evidence-tampering indictment](https://www.nbcdfw.com/news/local/lucas-roper-19-indicted-in-the-death-of-daniel-erving-at-lake-ray-hubbard/4056686/). NBC South Florida, [reporting on the Miller finding and family response](https://www.nbcmiami.com/news/local/naacp-to-speak-on-death-of-michigan-woman-found-in-miami-park/3826214/).
 
 [^91]: Ben Crump Law, [18 December organiser’s notice for the 22 December press conference](https://bencrump.com/press/ben-crump-dr-bernice-a-king-to-join-nolan-wells-parents-as-forensic-pathologist-explains-both-autopsies/), including the family’s request to the incoming Congress. CBS Atlanta, [same-day account of the event at The King Center](https://www.cbsnews.com/atlanta/news/nolan-wells-family-dr-bernice-king-call-for-congressional-investigation-into-mississippi-teens-death/), 22 December 2026.
+
+[^92]: Jackson City Councilmember Kenneth I. Stokes, [signed 5 August letter to U.S. Attorney Baxter Kruger](https://www.mississippifreepress.org/wp-content/uploads/2026/09/stokes-letter-to-us-att-6a74ec4d69aaf.pdf), a copy hosted by Mississippi Free Press. See that outlet’s [account linking the request to Fortune’s case](https://www.mississippifreepress.org/arrest-made-in-the-fortune-hanging-death-after-homicide-ruling-jackson-police-say/) and Mississippi Today’s [6 August account of the public identification](https://mississippitoday.org/2026/08/06/coroner-ids-woman-hanging-from-tree-behind-jackson-home/).
+[^93]: Mississippi Today, [report on the 8 September Jackson City Council meeting and the family’s letter](https://mississippitoday.org/2026/09/09/tasia-fortune-death-homicide-autopsy/). Mississippi Free Press, [account of the 11 September police briefing and reported examiner finding](https://www.mississippifreepress.org/arrest-made-in-the-fortune-hanging-death-after-homicide-ruling-jackson-police-say/).
+[^94]: Mississippi Today, [17 November hearing and remand](https://mississippitoday.org/2026/11/17/tasia-fortune-more-evidence-needed-jackson/), [18 November police announcement](https://mississippitoday.org/2026/11/18/tasia-fortune-jackson-police-stronger-case/) and [8 December court reporting](https://mississippitoday.org/2026/12/08/judge-finds-evidence-lacking-in-another-suspect-in-tasia-fortunes-death/). Associated Press, [8 December discharge reporting syndicated by CBS](https://www.cbsnews.com/news/tasia-fortune-death-judge-orders-release-man-accused-woman-hanging-tree/).
+[^95]: Public recovery routes include the [Hinds County Circuit Clerk](https://www.hindscountyms.com/elected-offices/circuit-clerk), [Mississippi Electronic Courts directory](https://courts.ms.gov/mec/MEC%20County%20Court%20Directory.pdf) and [Mississippi State Medical Examiner’s report guidance](https://www.dps.ms.gov/forensic-laboratories/medical-examiner/reports). The public-source pass searched the three reported names and case terms against indexed city and county sources, state court sources and local reporting. It did not establish a complete court register.
 
 _Last updated: 2026-12-27_
