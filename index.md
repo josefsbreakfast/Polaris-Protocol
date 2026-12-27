@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-27 12:23:45 UTC_
+_Generated on 2026-12-27 12:30:01 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -2644,6 +2644,7 @@ _Generated on 2026-12-27 12:23:45 UTC_
           - [**📁_Finance/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_Finance/)
             - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_Finance/notes.txt)
             - [`🧾_FIN-001_CYBERNETIC_LAVA_SOCK_LOOP.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_Finance/🧾_FIN-001_CYBERNETIC_LAVA_SOCK_LOOP.md)
+            - [`🧾_FIN-002_CYBERNETIC_LAVA_SOCK_LOOP.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_Finance/🧾_FIN-002_CYBERNETIC_LAVA_SOCK_LOOP.md)
           - [**📁_HCI_Press/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_HCI_Press/)
             - [**📁_HCI_History/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_HCI_Press/📁_HCI_History/)
               - [`📺_canonical_timelines.yaml`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_HCI_Press/📁_HCI_History/📺_canonical_timelines.yaml)
