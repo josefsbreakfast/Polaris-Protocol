@@ -1769,9 +1769,10 @@ Do not use photographs of bodies or unnecessary method detail to manufacture ser
 - [x] Update all eight research and oversight tools and populate the 120th Congress handover. *(27 December. Continue maintaining the handover as responses and dispositions are verified.)*
 - [ ] Obtain the missing original response, commitment and implementation receipts. *(Known evidence and its limits are now mapped in the matrices.)*
 - [x] Include examples of verified correction and record where follow-through remains open.
-- [ ] Obtain legal, forensic, epidemiological and survivor-centred specialist review.
-- [ ] Verify every relative link and source at publication cut-off.
-- [ ] Maintain a dated correction and update record.
+- [x] Identify public guidance and document the independent reviews needed before publication.
+- [ ] Obtain legal, forensic, epidemiological and survivor-centred specialist review. *(Publisher or commissioning editor. Outside Polaris’ remit. See H21 and the conclusion.)*
+- [ ] Verify every relative link and source at publication cut-off. *(Preliminary workspace path check completed. The final repository and publication version must be checked together.)*
+- [ ] Maintain a dated correction and update record. *(Draft log populated. Publication-stage decisions and later corrections remain with the responsible editor.)*
 
 The V1.13 workbook contains held quantitative observations, held source leads and residual assurance work. Highest version does not mean certified. This node does not promote those holds.
 
@@ -1791,8 +1792,24 @@ The V1.13 workbook contains held quantitative observations, held source leads an
 | 27 December 2026 | Reconciled all nine documentary matrices against the six studies and the funding, enforcement and oversight passes. Recorded verified corrections and kept missing responses and delivery records visible. |
 | 27 December 2026 | Rechecked priority correspondence and case records, recovered the county-published Wells grand jury report, recorded the separately reported NAACP–NPS exchange, and identified the records needed for paragraph-level counts and original Section 02 recovery. |
 | 27 December 2026 | Populated the eight research and oversight tools and mapped 21 open questions to custodians, existing evidence and the records needed for closure in the 120th Congress handover. |
+| 27 December 2026 | Added a publication conclusion grounded in public guidance. Recorded the independent reviews, publication-cut-off checks and corrections process required from the responsible publisher. |
 
 Congress was told. HHS’s 2020 response and subsequent targeted awards establish action on parts of the youth suicide agenda. The record also documents gaps in continuity of care, oversight and sustained reach. The later death-investigation correspondence still lacks a verified full agency disposition or cross-case independent examination. The 120th Congress inherits both documented action and unanswered questions.
+
+## 🧾 Conclusion And Publication Requirements
+
+Polaris can assemble the public record, check it against published guidance, explain what each source establishes, and identify the evidence and review still required. Independent specialist review, access to underlying records where restricted, family engagement on publication terms and the final publication decision are outside Polaris’ remit. Those responsibilities sit with a publisher or commissioning editor who can arrange qualified review and respond to what it finds. The public guidance below informs the preparation of this draft. Independent review remains outstanding.
+
+| Review Required | Public Guidance Available | What The Responsible Reviewer Should Check |
+|---|---|---|
+| **Legal and editorial** | Reporters Committee for Freedom of the Press guidance on pre-publication review.[^114] | A qualified media lawyer familiar with the relevant jurisdictions should check allegations and attribution, privacy and identification, any restrictions on publishing case records, and whether responses are sought or fairly reflected where appropriate. Review the copy, headlines and captions together. |
+| **Forensic and medicolegal** | NIJ’s 2024 death investigation guide and the National Academies’ review of the US medicolegal system.[^68][^75] | An independent death-investigation specialist should check which records support each claim, who made each determination, and how preliminary findings, certified cause and manner, investigative closure and charging decisions are described. Identify any question that can only be answered with the full case file. |
+| **Epidemiological** | STROBE guidance for reporting observational research and the surveillance sources cited in this node.[^61][^115] | An epidemiologist should check case ascertainment, definitions, denominators, age and race categories, record coverage, selection and missingness. Review which comparisons the data support and what the evidence can establish about prevalence, trends or programme effects. |
+| **Survivor-centred and suicide reporting** | WHO guidance for media professionals and the Dart Center’s guidance on interviewing victims and survivors.[^116] | A trauma-informed reviewer should check family privacy, consent and attribution, treatment of minors, unnecessary method details, imagery and how uncertainty is communicated. Where engagement is appropriate, the editor should offer families and affected people a meaningful choice about participation and a clear way to raise concerns. |
+
+At the publication cut-off, the editor should freeze the reviewed version and recheck each cited source for the exact claim it supports. Confirm current court, agency and congressional status, and test every relative link and section anchor from the final repository. The preliminary check found 5 of 17 distinct relative paths in this workspace. The other 12 could not be verified from this working copy and need checking in the publication tree. Keep a dated record of the version, the correction or gap, its source and its effect on the published wording. Carry unresolved items into that record and pause affected passages where the evidence or permission needed to publish is still missing.[^117]
+
+The six studies and their supporting matrices are ready to hand to reviewers. Publication assurance remains open under H21.
 
 ---
 
@@ -1964,5 +1981,10 @@ congressional scrutiny, civil rights, equitable protection, Emmett Till Antilync
 [^111]: WLOX, [22 December event coverage and full press-conference video link](https://www.wlox.com/2026/12/22/news-conference-independent-pathologist-discusses-nolan-wells-autopsies/). *Clarion Ledger*, [22 December reporting syndicated by AOL](https://www.aol.com/articles/mlks-daughter-calls-congress-investigate-183243000.html), for NAACP General Counsel Kristen Clarke’s account of the NPS records response.
 [^112]: [DOJ component records directory](https://www.justice.gov/oip/find-foia-contact-doj/list), [EOUSA request guidance](https://www.justice.gov/usao/resources/making-foia-request), [FBI records guidance](https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/freedom-of-information-privacy-act/requesting-fbi-records), [NPS records guidance](https://www.nps.gov/aboutus/foia/index.htm) and [NPS published FOIA logs](https://www.nps.gov/aboutus/foia/foia-frd.htm).
 [^113]: BJS, [Federal Criminal Case Processing Statistics User’s Guide](https://bjs.ojp.gov/document/fccps_users_guide.pdf) and [Federal Justice Statistics Program](https://bjs.ojp.gov/data-collection/federal-justice-statistics-program-fjsp). US Sentencing Commission, [2025 sentencing sourcebook](https://www.ussc.gov/research/sourcebook-2025) and [data files](https://www.ussc.gov/research-and-publications/commission-datafiles).
+
+[^114]: Reporters Committee for Freedom of the Press, [*A Reporter’s Guide to Pre-Publication Review*](https://reporterscommittee.org/resources/pre-publication-review-guide).
+[^115]: STROBE Initiative, [*Strengthening the Reporting of Observational Studies in Epidemiology*](https://www.strobe-statement.org/), and EQUATOR Network, [STROBE reporting guideline](https://www.equator-network.org/reporting-guidelines/strobe/). Used here as a reporting reference where observational evidence is discussed.
+[^116]: World Health Organization, [*Preventing Suicide: A Resource for Media Professionals*, 2023 update](https://www.who.int/publications/i/item/9789240076846). Dart Center for Journalism and Trauma, [*Interviewing Victims and Survivors*](https://dartcenter.org/sites/default/files/Interviewing%20Victims%20%26%20Survivors.pdf).
+[^117]: Society of Professional Journalists, [*Code of Ethics*](https://www.spj.org/spj-code-of-ethics/), on verification, updating and correction.
 
 _Last updated: 2026-12-27_
