@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-27 12:03:08 UTC_
+_Generated on 2026-12-27 12:10:47 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -2645,6 +2645,9 @@ _Generated on 2026-12-27 12:03:08 UTC_
             - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_Finance/notes.txt)
             - [`🧾_FIN-001_CYBERNETIC_LAVA_SOCK_LOOP.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_Finance/🧾_FIN-001_CYBERNETIC_LAVA_SOCK_LOOP.md)
           - [**📁_HCI_Press/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_HCI_Press/)
+            - [**📁_HCI_History/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_HCI_Press/📁_HCI_History/)
+              - [`📺_canonical_timelines.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_HCI_Press/📁_HCI_History/📺_canonical_timelines.md)
+              - [`📺_canonical_timelines.yaml`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_HCI_Press/📁_HCI_History/📺_canonical_timelines.yaml)
             - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_HCI_Press/README.md)
             - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_HCI_Press/notes.txt)
             - [`🔒_HCI-001_SPINAL_LUMINESCENCE.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🕸️🧿_The_Observed_Information_Space/⛏️_Himbo_Mining_Corporation/📁_H_Drive/📁_HCI_Press/🔒_HCI-001_SPINAL_LUMINESCENCE.md)
