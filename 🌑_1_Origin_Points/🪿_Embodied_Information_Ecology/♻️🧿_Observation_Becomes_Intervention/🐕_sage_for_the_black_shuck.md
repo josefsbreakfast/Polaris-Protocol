@@ -375,7 +375,7 @@
 --> 
 
 # 🐕 Sage For The Black Shuck
-**First created:** 2026-12-23 | **Last updated:** 2026-12-23  
+**First created:** 2026-12-23 | **Last updated:** 2026-12-27  
 *Corporate spirituality, material responsibility, institutional reliability and the possibility of reckoning without further destruction.*
 
 > 🎶 Accompanying playlist: 🐓 Baba Yaga (link pending). Additional listening: Super Furry Animals, *If You Don't Want Me to Destroy You*; be steadwell, *Sage*.
@@ -383,6 +383,15 @@
 **Editorial status:** First analytical draft. Contemporary reporting and proposed causal pathways require the source-level checks in Section 53. This is not a completed forensic or legal investigation.
 
 ---
+
+## ✨ Key Features
+
+- Material consequences as the test of institutional intervention.
+- The Italian scrap inquiry as a humanitarian anchor, with provenance and the presence of human remains unresolved.
+- Distinct scientific, administrative, legal and humanitarian questions, and the preservation of opportunities to answer them.
+- Corporate spirituality, cultural history, cybernetic feedback and institutional recovery as interconnected analytical threads.
+
+**Research checkpoint (27 December 2026):** Passes 01–02 have undergone thematic research and gap checking. The expansions below integrate analytical frameworks and provisional legal reference leads, not newly authenticated consignment findings. Claim-level verification remains open. The original editorial status and checklist are retained as historical baseline records.
 
 ## Part 1 — What Are The Boys Doing Now?
 
@@ -430,13 +439,88 @@ Visual facilitation and executive coaching already use representation to help pe
 
 Alongside the corporate spirituality coverage, reports discussed in this project's preparation raised concerns about Israeli ferrous scrap imported into Italy and the possibility of material originating in the destruction of Gaza. The proposed chronology runs from autumn reporting through parliamentary scrutiny and December complaints. It must be reconstructed from original sources, customs records and inspection documents. Evidence of metal recovery in Gaza is not evidence that a particular Italian cargo came from Gaza. Neither the presence of human remains nor deliberate unlawful trafficking has been established in this draft. The question is sufficiently serious to warrant examination without embellishment.
 
+#### 9.1 — The Material Has A History
+
+A shipment has several histories. Where material was physically recovered is not necessarily where it was bought, sorted, loaded or declared for customs purposes. A supplier's address is not the recovery location. A ship's itinerary is not the itinerary of every object aboard it. Customs origin, including preferential origin, is a legal classification rather than a complete account of an object's biography.
+
+The reported Brindisi and Porto Marghera inquiries therefore require separate consignment records. A trade diversion following changes in Turkish–Israeli trade may explain an increase in Italian imports without establishing where any individual piece of scrap originated. Conversely, an aggregate explanation cannot exclude a particular provenance. Neither proposition establishes that material from Gaza entered Italy.
+
+| Question | Evidence Needed |
+|---|---|
+| Physical recovery | Recovery site, dated photographs, collection and demolition records |
+| Commercial transfer | Supplier, ownership, authority to dispose, contracts and payments |
+| Transport | Unique consignment identifier, manifest, loading and discharge records |
+| Classification | Customs declaration, waste status, applicable shipment procedure or end-of-waste conformity |
+| Examination | Inspection mandate, sample selection, laboratory methods and results |
+| Subsequent disposition | Transport, receiving facility, sorting, processing, residue and retained samples |
+
+#### 9.2 — When Administrative Sufficiency Is Mistaken For Evidential Completeness
+
+The administrative question may be whether a consignment meets a defined regulatory requirement. The humanitarian question may be whether anything within it belongs to a missing person. A satisfactory answer to the former is not automatically an answer to the latter. Nor does the absence of a humanitarian examination establish that a customs officer failed to perform a statutory duty.
+
+The legal research leads include Regulation (EU) 333/2011 on end-of-waste criteria for certain metal scrap; Regulation (EU) 2024/1157 on shipments of waste and its transitional relationship with Regulation (EC) 1013/2006; and the Union Customs Code, Regulation (EU) 952/2013. The applicable regime depends on the material's classification, the transaction and relevant dates. Italian environmental legislation, customs origin rules, RENTRI and DIWASS records may provide different documentary routes. Exact duties, exemptions, retention periods and commencement provisions require verification against the operative texts.
+
+#### 9.3 — The Location Of The Question
+
+A port is a passage, not necessarily an endpoint. If material has moved before an inspection, the next question is where it went and what records or samples remain. That is not an assertion that any material was deliberately removed to obstruct examination.
+
+The research notes contain inconsistent accounts of inspection and sampling, vessel identities and disclosure proceedings. They cannot be reconciled by selecting the more alarming account. Obtain the original inspection records, sampling reports, manifests and administrative decisions; distinguish a court order from a voluntary withdrawal of a refusal, and distinguish environmental testing from examination for human material. No original consignment-level forensic result has been authenticated in this integration.
+
 ### 10. 🔬 Can We Please Just Test It?
 
 Independent specialists should determine whether suspect material is human, animal or neither, where evidence permits. Preserve samples, provenance records and chain of custody; avoid destructive processing before appropriate examination. You do not have to believe a genocide has occurred to recognise the humanitarian significance of one person's remains. If evidence points to multiple consignments, the scope of inquiry should follow that evidence. Potential offences after death require separate analysis of applicable law, knowledge, conduct and jurisdiction. Passenger screening and commercial cargo oversight operate under different regimes, but the contrast raises a legitimate question about institutional priorities. Sustained scrutiny matters more than a single news cycle.
 
+#### 10.1 — What Was Actually Examined?
+
+An examination has a purpose, a population of material, a selection method and a limit of inference. Detection of a fragment, classification as human, identification of an individual, reconstruction of geographical provenance and interpretation of the circumstances of death are separate questions. A result addressing one does not necessarily address the others.
+
+Environmental sampling and forensic recovery may legitimately use different methods. A sample intended to estimate an aggregate contaminant concentration may not be suitable for detecting rare, clustered biological material. Conversely, targeted examination of suspicious objects cannot ordinarily establish the prevalence of such objects throughout a heterogeneous cargo. Neither approach is intrinsically defective; the question is whether it fits the stated objective.
+
+A negative result must distinguish no material detected in the examined samples, no suitable sample obtained, no usable genetic profile, no identification and evidence sufficient to exclude a specified proposition. These are not synonyms. Heat, fragmentation, commingling, contamination and industrial handling can constrain examination. The appropriate specialists and validated methods depend on what is actually recovered.
+
+#### 10.2 — The Examination Must Not Destroy The Question
+
+A qualified examination may consume part of a sample. Industrial processing may transform it beyond recognition. Sorting may separate objects whose association matters. Preservation therefore concerns not only physical material but the relationships between material, photographs, locations, containers, labels, samples and records. This is relational preservation.
+
+Where lawful and proportionate, document the original condition, selection process, transfers, examination methods, limitations and retained material before irreversible intervention. Independent review requires more than repeating a laboratory test: the reviewer must be able to understand how the tested material was selected. Appropriate accreditation must cover the relevant method; a laboratory's general accreditation is not proof of competence for every degraded or fragmentary specimen.
+
+The Minnesota Protocol, INTERPOL disaster victim identification guidance, ICRC forensic guidance and method-specific accreditation provide research starting points. Waste sampling standards and forensic recovery standards should be compared without treating either as a universal protocol for this particular case.
+
+#### 10.3 — The Duty To Preserve The Question
+
+The proposed pathway is conditional: establish an evidential basis; obtain lawful access; commission appropriate independent specialists; document examination and limitations; preserve material and records proportionately; and, if human remains are confirmed, establish the appropriate identification and humanitarian referral pathway. An inconclusive finding should be reported as such. Confirmation of human material would not by itself establish Gaza provenance, unlawful conduct or an individual's identity.
+
+Italian Penal Code provisions concerning the dead (including Articles 410–413), environmental offences under Legislative Decree 152/2006, criminal procedural provisions on seizure and expert examination, and entity liability under Legislative Decree 231/2001 are relevant legal research leads. Their elements, amendments, jurisdictional requirements and applicability at the relevant dates must be checked. Potential offences are not adjudicated offences. Preservation and examination require lawful authority; this proposal is not a claim of automatic entitlement to enter premises, seize cargo or suspend industrial operations.
+
+The scientific uncertainty may be temporary. The consequences of an irreversible administrative decision may not be.
+
 ### 11. ⚖️ The Dead Do Not Lose Their Significance
 
 International humanitarian law includes duties concerning the search for, collection, protection and identification of the dead. ICRC customary rules 112–116 provide a starting point. The ICJ's provisional measures in the South Africa v Israel proceedings include evidence-preservation obligations; they are not a final merits judgement. Human remains are not merely evidence. Families have interests in recovery, identification and dignified treatment independently of the usefulness of a sample to litigation. Commercial classification does not extinguish human significance.
+
+#### 11.1 — The Evidence Cannot Wait For The Judgment
+
+The ICRC customary-law study also identifies Rule 117 concerning missing persons and information for families. The Geneva Conventions and Additional Protocol I contain provisions concerning the dead, missing persons and remains, including Articles 32–34 of the Protocol. The duties of conflict parties and third states are not interchangeable. Treaty participation, conflict classification, territorial application and the circumstances of recovery must be established before deriving a specific Italian obligation. The ICRC study is an important interpretative resource, not itself a treaty.
+
+The ICJ advisory opinion of 19 July 2024 concerning the Occupied Palestinian Territory addresses territorial differentiation, non-recognition and non-assistance. Its implications for trade must be distinguished from a general prohibition on imports from Israel. The provisional measures in the separate South Africa v Israel proceedings concern, among other matters, preservation of evidence. They are not an Italian cargo seizure order. The existence of an international proceeding does not establish the provenance or legal status of a shipment.
+
+Industrial processing, documentary retention and international proceedings operate on different timescales. This is asynchronous institutional time. A future determination may be more reliable than a present allegation, but it may arrive after material has been irreversibly transformed. Proportionate preservation can serve the possibility of a future answer without prejudging that answer.
+
+#### 11.2 — The Information May Exist Somewhere Else
+
+Relevant information may be distributed across customs, port operators, transporters, receiving facilities, environmental authorities, prosecutors, forensic laboratories and missing-person institutions. No single institution necessarily possesses the complete history. Distributed observability is not proof of concealment or of shared legal responsibility.
+
+Italian judicial cooperation legislation, including Law 237/2012 concerning cooperation with the International Criminal Court, and European mechanisms including Eurojust and the European Investigation Order warrant examination. The latter is an intra-European mechanism, not a general route to compel action in Israel or Palestine. The ICC's jurisdiction, cooperation requests and individual criminal responsibility are distinct from domestic corporate liability. No case-specific request or institutional involvement has been established here.
+
+#### 11.3 — The Dead Are Not Merely Evidence
+
+If human remains were confirmed, humanitarian identification would have a purpose independent of criminal attribution. The family may need an answer even where a prosecution cannot proceed. Identification may require reconciliation of ante-mortem and post-mortem information, carefully governed genetic comparisons, cultural and religious consultation, and appropriate arrangements for return or disposition.
+
+A potential pathway would connect lawful Italian custody and qualified forensic examination with Palestinian-led missing-person and identification capacity, subject to competent authorities, consent where applicable, appropriate information governance and humanitarian coordination. Research notes identify an EU–UNDP debris-management and forensic-capacity initiative as a source lead; its financing, implementation and operational status have not been independently verified for this revision. No existing agreement for these consignments is asserted.
+
+Genetic and family information requires safeguards appropriate to its purpose and applicable law. Humanitarian confidentiality and judicial disclosure cannot be assumed to operate under identical rules. Participation must not become an unnecessary condition of receiving information or support.
+
+An institution's inability to identify someone today should not, without further consideration, become a decision that nobody will ever be able to identify them. The humanitarian significance of the question does not disappear merely because it has not yet found an institutional home.
 
 ### 12. 🌳 The Island Of Missing Trees
 
@@ -449,6 +533,14 @@ Elif Shafak's novel offers a literary route into the missing of Cyprus and the p
 ### 13. 🕯️ Kavod Ha-Met
 
 Jewish obligations towards the dead include dignity and burial. Ritual impurity is not a judgement of moral worth. Gittin 61a discusses burial of non-Jewish dead alongside other obligations of peaceful relations. The application of religious law during armed conflict requires specialist interpretation; Jewish ethics, Israeli domestic law, secular morality and international law are distinct frameworks. Jewish people are not collectively responsible for the conduct of a state. Selective invocation of religious obligations warrants scrutiny where the obligations of care are neglected.
+
+#### 13.1 — The Dead Do Not Become A Commodity
+
+If a fragment of human remains were found in commercially classified material, the commercial classification would not determine whether it belonged to a person. The ethical question would survive the administrative category. Dignity is not contingent on successful identification, nationality or the evidential usefulness of a fragment.
+
+This is why the distinction between recovery and identification matters. Recovery may preserve an opportunity for later identification; identification may restore a relationship between a family and a person whose whereabouts have been unknown. Neither is reducible to the market value of the surrounding material. The argument is conditional on the evidence, not an assertion that human remains have been found in these consignments.
+
+Where a question concerns the identity, whereabouts or recovery of the dead, preserving the possibility of an answer is itself a meaningful humanitarian objective. The religious jurisprudence of burial and treatment of the dead remains a separate research obligation under R08.
 
 ### 14. 🪦 You Have A Religion Organised Around A State Execution
 
@@ -742,6 +834,52 @@ The following register records outstanding verification, not completed research.
 
 Primary legal reference starting points: [ICJ South Africa v Israel case docket](https://www.icj-cij.org/case/192), [ICJ Occupied Palestinian Territory advisory proceedings](https://www.icj-cij.org/case/186), [ICRC customary IHL database](https://ihl-databases.icrc.org/en/customary-ihl). These are reference leads, not a newly completed legal review.
 
+### 53.1 — Research Passes 01–02: Verification Register (27 December 2026)
+
+The original checklist above is retained. R06 and R07 have undergone thematic research, but neither is marked complete. This integration does not authenticate earlier search citations or convert reported allegations into findings. The following primary-source URLs are reference leads; their operative versions, relevant passages and applicability require source-level confirmation.
+
+| Source Lead | Verification Required |
+|---|---|
+| [La Repubblica, Italian report, 16 December 2026](https://www.repubblica.it/esteri/2026/12/16/news/rottami_gaza_israele_brindisi_inchiesta-425798427/) and [English report](https://www.repubblica.it/en/world/2026/12/16/news/scrap_unloaded_from_israel_investigation_into_four_ships_in_brindisi_the_suspicion_rubble_from_gaza_exclusive_photos-425798428/) | Full text, underlying photographs and documentary evidence; user-supplied URLs, not newly authenticated |
+| [Italian Chamber sitting 767](https://www.camera.it/leg19/410?idSeduta=0767&tipo=stenografico) | Original question and ministerial response; exact date and wording |
+| [Regulation 333/2011](https://eur-lex.europa.eu/eli/reg/2011/333/oj) | End-of-waste criteria, conformity and retention |
+| [Regulation 2024/1157](https://eur-lex.europa.eu/eli/reg/2024/1157/oj) | Shipment obligations, commencement and transitions |
+| [Regulation 952/2013](https://eur-lex.europa.eu/eli/reg/2013/952/oj) | Customs origin, verification and retention |
+| [Directive 2024/1203](https://eur-lex.europa.eu/eli/dir/2024/1203/oj) | Environmental criminal law and Italian implementation |
+| [ICRC customary IHL](https://ihl-databases.icrc.org/en/customary-ihl) | Rules 112–117 and supporting practice |
+| [ICJ case 186](https://www.icj-cij.org/case/186) and [case 192](https://www.icj-cij.org/case/192) | Original opinions, orders, operative paragraphs and procedural status |
+| [Minnesota Protocol](https://www.ohchr.org/sites/default/files/Documents/Publications/MinnesotaProtocol.pdf) | Scope, independence, documentation and forensic safeguards |
+| [EU–UNDP programme lead](https://www.undp.org/papp/press-releases/undp-and-european-union-launch-new-project-support-debris-management-and-nationally-led-forensics-capacities-gaza-strip) | Authenticate announcement, financing, timetable and implementation |
+
+### 53.2 — Consolidated Outstanding Obligations
+
+The following parent registers retain the earlier research architecture. Ranges are identifiers, not counts of completed tasks. A full item-level crosswalk to historical G03 verification entries and subsequent batch registers remains outstanding; do not treat this consolidation as superseding them.
+
+| Register | Outstanding Scope |
+|---|---|
+| PSR.01–20 | Original reporting, inspection and laboratory reports, customs and downstream records, disclosure decisions, legislation, judgments, treaty commentary, forensic standards, accreditation and humanitarian programme documentation |
+| LCR.01–10 | Italian criminal and environmental law, amendment dates, EU shipment transitions, RENTRI/DIWASS, retention, ICC cooperation, trade measures, bilateral assistance and procedural developments |
+| FVR.01–12 | Fragmentary and thermally altered remains, degraded DNA, provenance, commingling, sampling, rare material, destructive testing, laboratory competence, reproducibility and actual findings |
+| CER.01–16 | Consignment identifiers, dates, suppliers, recovery, ownership, classification, origin, inspection, photographs, sampling, reports, onward movement, processing, retained material, decisions and responses |
+| ICR.01–11 | Competent authorities, experts, accreditation, international assistance, Eurojust/CICED, IHFFC, EU–UNDP implementation, Palestinian forensic capacity, secondary recovery and resources |
+| HGR.01–10 | Genetic information, privacy, humanitarian confidentiality, consent, judicial transfers, identification, family communication, cultural consultation, disposition and preservation |
+| HDR.01–14 | Humanitarian programme documents, financing, centre mandate and status, recovery procedures, transfers, identification cooperation, domestic implementation and family safeguards |
+| PDR.01–10 | Ownership, demolition and clearance authority, consent, contracts, disposal, proceeds, export, humanitarian safeguards and restitution |
+| IDR.01–18 | Inspection and sampling, disposition, seizure, environmental reports, complaints, prosecutor records, customs inquiries, parliamentary records, disclosure decisions and receiving facilities |
+| ODR.01–12 | Entity registration, governance, delegation, organisational models, risk assessment, supervision, supplier qualification, incidents, nonconformity, corrective action, audit and training |
+| DR.01–09 | Sampling accounts, disclosure proceedings, statistical discrepancies, vessel flags, destinations, monetary categories, examination scope, trade diversion and inspection dates |
+| MIR | Manuscript integration, source reconciliation, glossary, routing, version integrity and final audit |
+
+Priority unresolved legal leads include the operative Italian Penal Code and criminal procedure provisions, the 2025 environmental reform and subsequent implementation of Directive 2024/1203, consolidated entity liability, and the reported Italian Constitutional Court judgment 143/2026 concerning ICC cooperation. The judgment identifier and reported holding are not authenticated here. Verify the original before relying on either. Priority case-specific leads include conflicting vessel lists, inspection dates, sampling accounts, customs disclosure outcomes and trade statistics. Do not merge these into a single chronology until the underlying records are reconciled.
+
+### 53.3 — Integration Changelog And Continuity
+
+- 2026-12-23: original analytical skeleton and expansion checklist retained.
+- 2026-12-27: cumulative analytical expansion of Sections 9–11 and 13; dedicated Key Features; provisional source and research registers; glossary and Stardust expanded. No original substantive passage removed.
+- Pass 01 (R06) and Pass 02 (R07): initial thematic research undertaken; primary-source verification and item-level reconciliation remain open. Integration is partial, not final research closure.
+- Next thematic pass: 03 of 26 — occupied territory, AI providers and military applications (cross-reference G07.6–G07.9, R14 and Section 41). Subsequent claim-level audit must retain all unresolved R06/R07 obligations.
+- Repository-relative links, external source accessibility, original batch-by-batch register completeness, entity review and final routing remain unverified. No repository files have been changed.
+
 ## 📙 54. Conceptual Vocabulary
 
 | Concept | Working Definition |
@@ -761,6 +899,21 @@ Primary legal reference starting points: [ICJ South Africa v Israel case docket]
 | Linguistic productive capital | Reusable economic capability potentially developed through linguistic and contextual contributions. |
 | Reckoning without destruction | Addressing harm without unnecessarily producing more harm. |
 
+| Practical irreversibility | Loss of a realistic opportunity to recover information or reverse an intervention. |
+| Distributed observability | Relevant information distributed across multiple observational or institutional environments. |
+| Forensic continuity | Preservation of the relationship between material, documentation and examination. |
+| Relational preservation | Preservation of associations between objects, people, places and events. |
+| Administrative sufficiency | Information sufficient for a defined administrative purpose. |
+| Evidential completeness | Information sufficient to address a specified evidential question. |
+| Humanitarian stewardship | Responsible preservation of material and information serving humanitarian recovery. |
+| Asynchronous institutional time | Differences between the timescales of material change and institutional decision-making. |
+| Recovery completeness | Extent to which relevant material or individuals have been recovered. |
+| Identification completeness | Extent to which recovered individuals have been identified. |
+| Secondary recovery | Recovery after material has moved from its original location. |
+| Biographical geography | Geographical information associated with a person's life. |
+| Recovery geography | Location from which material was physically recovered. |
+| Commercial geography | Locations through which material subsequently moved. |
+
 ---
 
 ## 🌌 Constellations
@@ -769,7 +922,7 @@ Primary legal reference starting points: [ICJ South Africa v Israel case docket]
 ---
 
 ## ✨ Stardust
-corporate spirituality, technological governance, institutional trust, british folklore, human remains, humanitarian safeguarding, cybernetic feedback, strategic interdependence, preventative debt, black shuck, ursula, poor unfortunate souls, linguistic productive capital, expressive agency, contractual asymmetry
+corporate spirituality, technological governance, institutional trust, british folklore, human remains, humanitarian safeguarding, cybernetic feedback, strategic interdependence, preventative debt, black shuck, ursula, poor unfortunate souls, linguistic productive capital, expressive agency, contractual asymmetry, forensic continuity, relational preservation, humanitarian stewardship, consignment provenance, practical irreversibility, asynchronous institutional time
 
 ---
 
@@ -791,4 +944,4 @@ corporate spirituality, technological governance, institutional trust, british f
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-23_
+_Last updated: 2026-12-27_
