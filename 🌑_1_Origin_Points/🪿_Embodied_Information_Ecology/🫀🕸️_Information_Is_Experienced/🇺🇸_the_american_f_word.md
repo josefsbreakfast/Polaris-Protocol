@@ -24,6 +24,8 @@ otherwise the answer remains #TheAmericansAreBeingWeirdAgain
 
 which is possible.  
 
+but if we can’t get it, we can’t hype you up to Europe. it clearly doesn’t translate for any English speaking Europeans either.  
+
 
 # 🏝️ The frontier and the island
 
