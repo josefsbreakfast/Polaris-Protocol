@@ -4,7 +4,7 @@
 
 **H.M.C. — HIMBO MINING CORPORATION | FINANCE DIVISION**  
 **Facility:** 020 | **Distribution:** Board, Finance, Legal, R&D, Procurement, HR  
-**Status:** First consolidated draft; Board determination pending.
+**Status:** Revised consolidated draft; Finance Director’s Board submission incorporated; Board determination pending.
 
 > WE ARE ONLY HERE FOR YOUR GOOD DICE.
 
@@ -500,11 +500,112 @@ Finance has now spent considerable time investigating whether the Cylon should s
 | Cylon | I just thought he would look nice in it. |
 | Himbo | I quite like my jumper. |
 
-### 64. Matters requiring Board determination
+### 64. Finance Director’s executive position
+
+**Meeting paper:** FIN-001 / BOARD / 020  
+**Presenter:** Finance Director  
+**Purpose:** Decision, not another general discussion of how pretty the Himbo is.
+
+Finance is not proposing the abolition of Himbo Conservation. Finance is proposing that the Board establish what conserving the himbos is actually costing, who is absorbing that cost and whether corporate expenditure advances the corporate mission.
+
+Under the illustrative specialist gansey scenario, 160 hours at £30 per hour plus £200 of materials represents £5,000 of direct production value. This is not necessarily corporate cash expenditure, nor is it necessarily the cost of an alternative industrial garment. Finance requires these figures to be reported separately. A voluntary contribution is not an enforceable asset or a receivable from the recipient.
 
 The Board is invited to recognise voluntary contributions without treating them as enforceable assets; review the fictional ESR proposal; commission the personnel briefings; develop legitimate automated mining projects; improve asset maintenance; and commission further work on intellectual asset conversion. No compulsory Cylon manufacturing quotas or Himbo repayment quotas are recommended.
 
-### 65. Outstanding research and verification register
+Finance has no objection to a Cylon making a jumper in her own time. Finance does object to the Board describing a conservation programme as inexpensive whilst omitting the people who are subsidising it.
+
+### 65. Formal recommendations to the Board
+
+| Ref | Recommendation | Director’s position |
+|---|---|---|
+| R01 | Recognise voluntary conservation subsidies | Report material, labour and attributable overhead separately from actual corporate cash savings. Somebody else is paying for the fucking jumper. |
+| R02 | Review ESG commitments and proposed ESR framework | Establish whether existing corporate conservation targets are proportionate. Environmental, Social and Resource Extraction remains a fictional proposal. |
+| R03 | Introduce conservation investment tiers | Assess socks, mittens, hats and scarves before commissioning full torso coverage. Maintain adequate welfare provision. |
+| R04 | Require strategic investment appraisal | For corporate-funded projects, assess legitimate ore yield, automation setup, development labour, maintenance, scalability and payback. |
+| R05 | Protect specialist Cylon capacity | Ask R&D to assess deferred research, software, firmware, dexterity-dependent work and leisure without assuming all time would otherwise be monetised. |
+| R06 | Improve technical due diligence | Assess demonstrated capability, integrity and reliability across disciplines. Review the Number Six–Baltar precedent. |
+| R07 | Verify intellectual asset conversion | Distinguish books, knowledge, voluntary access, applied expertise and realised deliverables. |
+| R08 | Clarify extraction entitlements | Refer to Legal; no additional rights arise from gifts. Finance requests that the answer be minuted. |
+| R09 | Recognise cultural and welfare contributions | Record tea, companionship and affection as welfare benefits, not digital assets. |
+| R10 | Introduce asset maintenance controls | Provide appropriate care instructions and encourage early, kind intervention if a proposed garment will not be worn. |
+| R11 | Commission personnel economic literacy briefings | Issue the Himbo and Cylon communications and develop the independent audit protocol. |
+| R12 | Reaffirm the corporate mission | Good dice, legitimate digital assets and automated mining remain the strategic objectives. |
+
+#### Proposed conservation investment tiers
+
+| Tier | Provision | Finance rationale |
+|---|---|---|
+| I | Hat | Basic cranial thermal intervention. |
+| II | Socks | Direct response to cold toes. |
+| III | Mittens | Manual thermal protection; fingerless variant preserves keyboard access. |
+| IV | Scarf | Intermediate coverage, subject to specification. |
+| V | Wooly pully | Significant specialist manufacturing commitment. |
+| VI | Fully artisanal wooly pully | Finance Director would like a word. |
+
+These are corporate procurement categories, not rules governing private gifts. The tiers do not establish universal cost rankings: a complex scarf may require more labour than a simple jumper. HR retains responsibility for adequate welfare provision.
+
+### 66. Proposed Board resolutions
+
+Finance submits BR-01–BR-12 for determination in Appendix L. Each resolution requires a recorded decision, an accountable department and, where appropriate, a follow-up deliverable. No resolution is represented as adopted. The Board is asked to distinguish approval of an investigation from approval of expenditure or a change in policy.
+
+In particular, the proposed ESR review must not be treated as permission to compromise welfare, consent or environmental obligations. Corporate investment appraisal applies to agreed projects; it does not impose a personal return requirement on recipients of gifts.
+
+### 67. Anticipated objections and Finance responses
+
+| Anticipated Board intervention | Finance Director’s response |
+|---|---|
+| But she enjoys knitting. | That explains why she volunteers. It does not eliminate the production cost. |
+| But he's very intelligent. | What has he produced? |
+| But look at his books. | Are any of them coming into our possession by agreement? |
+| But he makes excellent tea. | Finance has acknowledged the tea on three separate occasions. |
+| But he has cold toes. | Then why are we covering his torso? |
+| But she really likes him. | Finance is not disputing this. Finance is disputing the projected corporate return. |
+| But he is an executive. | Occupational classification is not an audited deliverable. |
+| Legal says we cannot extract additional ore. | Finance would like this minuted. |
+| What exactly is Finance proposing? | Mittens, initially. |
+
+### 68. Outstanding interdepartmental referrals
+
+| Department | Requested meeting follow-up |
+|---|---|
+| R&D | Report on Cylon opportunity costs, demonstrated Himbo competencies, legitimate automation economics and book-to-asset conversion. Distinguish hardware throughput from human development time. |
+| Procurement | Compare suitable commercial thermal alternatives, replacement specifications and maintenance costs. |
+| HR | Assess thermal needs, recipient preferences, voluntary manufacturing boundaries and culturally appropriate reciprocal care. |
+| Legal | Confirm consent, ownership, intellectual property and authorised technical assessment boundaries. |
+| Finance | Reconcile actual corporate expenditure, voluntary contributions and hypothetical investment valuations without double counting. |
+| Board | Determine the proposed resolutions and commission the agreed follow-up work. |
+
+Finance does not require offensive cyber activity as evidence of competence. Any practical assessment must be authorised and controlled. The cheese is not a target.
+
+### 69. Matters arising under Any Other Business
+
+**AOB-01 — Legal:** Are you absolutely sure about the gift thing? Finance acknowledges the existing answer and requests that the record show no additional extraction rights arise.
+
+**AOB-02 — R&D:** Can the Himbo automate the mine whilst the Cylon is knitting? If the Cylon is already the more experienced systems architect, please explain the proposed allocation of technical resources.
+
+**AOB-03 — Intellectual assets:** The Board has again drawn attention to the books. Finance requests evidence of voluntary access or actual deliverables rather than another description of the library.
+
+**AOB-04 — Cultural Affairs / HR:** Tea provision has been recognised as a potentially meaningful cultural and welfare contribution. Finance does not propose discontinuing tea.
+
+**AOB-05 — Meeting expenditure:** R&D has requested that the cost of this investigation be included in the conservation appraisal. Finance requests that the Board move to the next item.
+
+### 70. Finance Director’s closing remarks
+
+> I am not suggesting that we cease conserving the himbos. I am suggesting that we establish what conserving the himbos is actually costing us.
+>
+> We appear to be allocating substantial specialist manufacturing capacity on the basis of speculative intellectual assets, anticipated loot tables and, in several documented instances, a very good cup of tea.
+>
+> I appreciate that some of these individuals are exceptionally pretty.
+>
+> That is not the fucking point.
+>
+> Where is the ore?
+
+Finance has undertaken an extensive supply-chain analysis involving sheep, industrial manufacturing, embodied intelligence, cryptographic processing capacity and intellectual asset conversion.
+
+The Board is still talking about his eyes.
+
+### 71. Outstanding research and verification register
 
 - [ ] Verify agricultural price and wool-associated cost sources, dates and denominators.
 - [ ] Verify gansey production times, yarn specifications and historical production routes.
@@ -516,7 +617,7 @@ The Board is invited to recognise voluntary contributions without treating them 
 - [ ] Verify repository links and companion node destinations.
 - [ ] Obtain Board decisions on proposed fictional classifications and referrals.
 
-### 66. Final Finance statement
+### 72. Final Finance statement
 
 Finance acknowledges the importance of maintaining positive relations with the Himbo population. Finance acknowledges the considerable technical capabilities of the Cylons. Finance acknowledges that individual personnel may derive substantial pleasure from the voluntary manufacture and receipt of wooly pullies.
 
@@ -613,6 +714,23 @@ K-01 cold toes; K-02 appropriate garment specifications; K-03 voluntary manufact
 ### Appendix L — Board decision register
 
 All proposed decisions remain pending: conservation target, ESR terminology, contribution recognition, automation strategy, personnel communications, valuation standard and targeted thermal packages. This fictional report does not represent actual Board approval.
+
+| Resolution | Motion | Finance recommendation | Proposed lead | Decision |
+|---|---|---|---|---|
+| BR-01 | Recognise voluntary contributions and adopt a consistent valuation standard | Approve | Finance | Pending |
+| BR-02 | Review ESG conservation targets and ESR feasibility | Approve review | Board / Finance / HR | Pending |
+| BR-03 | Assess targeted thermal packages and procurement tiers | Approve assessment | Procurement / HR | Pending |
+| BR-04 | Commission legitimate automation investment appraisal | Approve | R&D / Finance | Pending |
+| BR-05 | Assess specialist Cylon opportunity costs | Approve | R&D | Pending |
+| BR-06 | Develop technical competency and reliability assessment | Approve | R&D | Pending |
+| BR-07 | Establish intellectual asset verification register | Approve | R&D / Finance | Pending |
+| BR-08 | Record Legal’s clarification of gift and extraction boundaries | Finance insists | Legal | Pending |
+| BR-09 | Recognise cultural and non-financial welfare contributions | Approve | HR | Pending |
+| BR-10 | Introduce wooly pully maintenance advisory | Approve | Procurement / HR | Pending |
+| BR-11 | Commission both personnel briefings and companion audit | Approve | Finance / HR | Pending |
+| BR-12 | Reaffirm corporate mission and authorised extraction boundaries | Urgent | Board | Pending |
+
+**Meeting record:** Date, attendees, decisions, amendments, assigned owners and deadlines remain to be entered following the fictional Board meeting. No actual commitments or approvals are inferred.
 
 ### Appendix M — Companion audit prototype
 
