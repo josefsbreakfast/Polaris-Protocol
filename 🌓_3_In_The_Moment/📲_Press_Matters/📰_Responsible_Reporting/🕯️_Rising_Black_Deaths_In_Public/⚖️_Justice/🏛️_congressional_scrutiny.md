@@ -1301,23 +1301,30 @@ The report does not establish the manner of any later death. It establishes that
 
 ## 📊 Cross-Cutting Documentary Matrices
 
+Reconciled on 27 December 2026 against the six case studies and the funding, enforcement and oversight passes. The underlying searches retain their stated cut-offs. A reported receipt, statement, interim ruling, award or recommendation closure carries the scope of its source. The matrices identify the record needed to verify the next stage.
+
 ### 🏛️ Congressional Activity Matrix
 
-| Activity | Recognition | Formal Scrutiny | Response | Implementation | Independent Outcome |
-|---|---:|---:|---:|---:|---:|
-| 2019 Black youth suicide taskforce | Yes | Yes | Report and recommendations | Partly unreconciled | Open |
-| 16 Sep 2025 Thompson request on Trey Reed | Yes | Public member request | Cleveland police reported sending files for federal review. Federal receipt, decision and link to the request remain unverified. | Open | Open[^87][^96] |
-| 12 Aug CBC request on Nolan Wells | Yes | Caucus letter | Reply disclosed 2 Dec; text unlocated | Open | Open |
-| 24 Aug commission request | Yes | Request to Congress | No completed response located | Not established | Open |
-| 2 Sep DOJ request | Yes | Member intervention | Not located | Not established | Open |
-| 8 Sep coalition letter | Yes | Sixty-member request | Receipt reported | Not established | Open |
-| 9 Sep hearing request | Yes | Request to leadership | Hearing not located | Not established | Open |
-| Dec 120th Congress priorities | Yes | Prospective agenda | Not yet applicable | Not yet applicable | Open |
+| Activity | Request Or Formal Scrutiny | Documented Response | Action Or Implementation | Evidence Still Needed |
+|---|---|---|---|---|
+| 2019 Black youth suicide taskforce | Recommendations in seven areas | HHS reported to Congress in 2020 | Targeted research and demonstrations delivered in part | Sustained reach, equitable access and outcome assurance[^2][^54][^64][^65] |
+| 16 Sep 2025 Thompson request on Trey Reed | DOJ/FBI investigation | Cleveland police reported transferring files for federal review | State finding announced. Family commissioned a second autopsy. | Federal disposition, final state and independent reports, toxicology and local closure[^87][^96][^98][^99] |
+| 12 Aug CBC and 28 Sep Wilson requests on Nolan Wells | Independent DOJ review, federal assistance and NPS inquiry | CBC disclosed an inadequate reply. Wilson reported NPS receipt. FBI described local assistance. | State and independent reports classified cause and manner as undetermined. Grand jury returned no true bill. | Original CBC reply and NPS acknowledgement, federal inquiry decisions and family follow-up[^36][^38][^39][^81][^82] |
+| Crockett and Green references to Tasia Fortune | Cross-case DOJ analysis and joint hearing. Stokes separately sought U.S. Attorney assistance. | No matching federal answer located. Jackson police announced a homicide classification. | Reported state proceedings reached three distinct interim positions. | Signed medical report, orders, current dockets and federal disposition[^7][^8][^86][^92][^93][^94] |
+| Green reference to Javion Magee | Joint hearing. Family separately sought independent review. | Sheriff published timeline. Reporters who obtained state reports described suicide classification. | State reports were released to reporters. The family announced it would pursue independent review. | Signed reports, local and SBI dispositions, any independent findings and hearing response[^8][^83][^102][^103] |
+| Green reference to Kyle Bassinga | Joint hearing | Police reported no indication of foul play. Family requested privacy. | Police issued an update while investigation was nearing completion. | Certified medical examiner determination, police disposition and hearing response[^8][^84][^105][^106] |
+| Green reference to Juliana Umba Nzita | Joint hearing. Family separately requested an autopsy. | Local committee questioned police. Police maintained closure and offered file access. | Local questioning documented in reporting. Delivery of access remains unverified. | Case closure and medical records, committee record, access and autopsy decisions[^8][^85][^107][^108] |
+| 24 Aug commission request and December priorities | LDF asked leaders for a commission and renewed the request for the incoming Congress | Public legislative search through 23 Dec located no matching measure | No commission established in the reviewed record | Recipient response, draft, introduction or referral[^6][^44][^45] |
+| 2 Sep Crockett request | DOJ pattern analysis, prior reviews and federal screening criteria | No acknowledgement or substantive reply located | Implementation unverified | DOJ response and evidence of screening or commissioned analysis[^7] |
+| 8 Sep coalition letter | Nationwide review, data collection, reporting and regular updates | DOJ receipt reported via Pressley’s office | Coordinated programme or reporting unverified | Original agency records and implementation receipts[^5][^9] |
+| 9 Sep Green request | Joint House–Senate hearing | No referral, briefing or hearing located in the 23 Dec public search | Hearing unverified | Leadership disposition, committee notice or briefing record[^8][^42] |
 
 ### 📨 Correspondence And Response Matrix
 
 | Document | Original Recovered | Delivery/Receipt | Substantive Answer | Follow-Up | Verification Note |
 |---|---:|---:|---:|---:|---|
+| Thompson to DOJ/FBI on Trey Reed, 16 Sep 2025 | House office release | Public call verified. Separate signed dispatch unlocated. | No agency reply located. Police separately reported transferring files. | Reed study | Link between the request and file transfer remains unverified[^87][^96] |
+| Stokes to U.S. Attorney, 5 Aug 2026, concerning Tasia Fortune | Signed copy hosted by Mississippi Free Press | Dispatch and acknowledgement unlocated | No federal disposition located | Fortune study | Letter predates public identification and reporting links it to Fortune[^92] |
 | CBC to DOJ/FBI on Nolan Wells, 12 Aug | CBC-hosted PDF | DOJ press confirmation reported 13 Aug; separate FBI receipt unlocated | Reply received according to CBC; adequacy challenged and original text unlocated | 2 Dec Capitol Hill press conference | Seven-day request runs from receipt; reply date unknown |
 | LDF to Congress, 24 Aug | LDF-hosted PDF | Email stated on letter; recipient receipt unlocated | Not located | Renewed in Dec priorities | External request to Congress |
 | Crockett to DOJ, 2 Sep | Signed four-page archive copy | Office release; DOJ receipt unlocated | Not located | Coalition letter followed | Office source link identified; archive copy inspected |
@@ -1335,6 +1342,8 @@ The report does not establish the manner of any later death. It establishes that
 | Were family concerns addressed? | Investigating institution | Examine policy and performance | Dated communication and answer |
 | Does a national dataset exist? | Designated federal body | Authorise, fund and oversee | Published method and data |
 | Were commitments implemented? | Named agency | Follow up | Implementation evidence |
+| Did the forensic funding result in local capacity? | BJA, grantees and Congress | Track appropriation, award and performance | Award, obligation, expenditure, staff and deliverable records[^48][^51][^52] |
+| Did a documented corrective change reach cases or families? | DOJ, Maryland reviewing authorities and local custodians in their respective jurisdictions | Examine implementation and assurance | Repeat completeness checks, amendment and notification records as releasable[^74][^75] |
 
 ### 🌱 Commitments And Implementation Matrix
 
@@ -1345,6 +1354,10 @@ The report does not establish the manner of any later death. It establishes that
 | Systematic data collection | Congress/DOJ/NIJ as authorised | No responsive system established here | None located | Open |
 | Congressional commission | Congress | Priority and request located | Not applicable | Open |
 | Black youth suicide implementation | NIH, SAMHSA, Education Department, Congress and state authorities | Targeted research and limited demonstrations documented. Broader school funding had monitoring and continuity failures. | Programme-level outcome and continuity receipts remain incomplete | Public-record audit completed through 26 Dec. See the seven recommendation areas above. |
+| FY2026 Coverdell grant delivery | BJA and award recipients | $32.5m enacted. Formula and competitive notices advertised combined ceilings of about $28.64m. | Notices establish proposed availability and conditions within their scope. | Award, expenditure, completion and local capacity records remain unverified[^48][^52] |
+| Justice Department DCRA state reporting compliance | DOJ and state grant recipients | DOJ issued compliance guidelines and required state plans in annual JAG applications. | GAO closed its recommendation as implemented. | Verify whether the changes improved completeness and reporting quality[^74] |
+| Maryland restraint-death review and notice | Maryland reviewing authorities | Independent audit completed. Executive order and family-notification framework issued. | Published audit established classification disagreements in a selected case set. | Verify amended determinations and notice in individual cases through appropriate channels[^75] |
+| Fortune family communication | Jackson Police Department | Police announced a family notification process and recruitment of a victims’ advocate. | No independent confirmation of local delivery located. | Case notification, appointment and operational records remain open[^94] |
 
 ### 📜 Legislative Development Matrix
 
@@ -1354,7 +1367,8 @@ The report does not establish the manner of any later death. It establishes that
 | 2025 Black youth mental-health resolution, H.Res. 764 | Introduced text located | House resolution on continuing disparities | No service funding or implementation established | Official introduced text verified[^63] |
 | Congressional commission on suspicious deaths | LDF requested legislation in August and renewed the request in its December 120th Congress priorities | No matching bill, amendment, referral or floor entry identified through 23 Dec | No public implementation record | GovInfo bill-text and floor search completed for this cut-off[^44][^45] |
 | Civil Rights Cold Case Records Collection Reauthorization Act, S. 1510 | Passed both chambers and enrolled 17 Dec 2026. Presidential approval unverified at cut-off. | Existing Civil Rights Cold Case Records Review Board | Would extend and strengthen historical records review and disclosure | Separate mandate covering qualifying 1940–1979 cases[^47] |
-| Joint congressional hearing | Requested on 9 Sep 2026 | Leadership and relevant committees | Hearing record not located | Request is not a convened hearing |
+| Joint congressional hearing | Requested on 9 Sep 2026 | Leadership and relevant committees | Hearing record not located | Notice, referral or proceedings remain open[^8][^42] |
+| Forensic science appropriations | FY2026 enacted $32.5m Coverdell and $138m DNA-related and forensic programmes. FY2027 continuing authority documented through 19 Mar 2027, subject to earlier applicable enactment. | CJS appropriations, OMB and BJA | FY2027 President’s request proposed $34m Coverdell. The House committee bill proposed $28m, including $2.5m for medicolegal capacity. Both proposed $148m for DNA-related and forensic programmes. | Full-year enactment and award-level delivery pending as of the funding pass. Track NamUs and the proposed House opioid-forensics direction in their respective accounts.[^48][^49][^50][^51][^52] |
 
 ### 🎙️ Hearing And Specialist Evidence Matrix
 
@@ -1365,6 +1379,8 @@ The report does not establish the manner of any later death. It establishes that
 | 9 Sep 2026 Green request for joint hearing | Proposed evidence concerning reported deaths | None established | Public search through 23 Dec found no acknowledgement, referral, public briefing or responsive hearing | Signed request located; disposition unverified |
 | 18 Sep 2026 “Stop the Lynchings” panel | Civil-rights, forensic, community and mental-health perspectives | No committee commitment established | Preserve organiser materials and any recording | Separately organised specialist and community event[^40] |
 | 2 Dec 2026 Wells press conference | Family, counsel and members reported on the case and called for federal review | CBC/CAPAC members renewed advocacy | CBC disclosed a reply to the separate August letter | Recorded Capitol Hill press conference[^38] |
+| 30 Jul 2026 Charlotte-Mecklenburg Community Relations Committee | Committee questioned CMPD about the Nzita investigation and family communication. | Police reportedly offered the family access to its file. | Verify file access and the family’s autopsy request separately. | Local questioning reported by WBTV. Dated committee record and subsequent action unlocated.[^85][^108] |
+| 22 Dec 2026 Wells family press conference | Family, counsel and civil-rights leaders called for congressional investigation. | No committee commitment established. | Seek any referral or response. | Organiser notice and same-day reporting located.[^11][^91] |
 | Potential 120th Congress hearings | Families choosing to participate; forensic, civil-rights, public-health and investigative specialists | Prospective | Not yet applicable | Must not be reported as scheduled |
 
 ### 🩺 Public-Health Recognition And Response Matrix
@@ -1377,17 +1393,23 @@ The report does not establish the manner of any later death. It establishes that
 | Follow-up after suicide-related discharge | 2019 report raised treatment engagement and barriers | CMS concurred with HHS OIG's recommendation to assist low-performing states. | About half of the 2023 discharge cases studied had no visit within seven days. The corrective recommendation is open. | Can CMS verify improvement and publish appropriately disaggregated access data?[^66] |
 | National public information infrastructure | 2019 repository recommendation | CDC, SAMHSA and HHS provide surveillance, resources and a national action plan. | Parts of the proposed function are available. A complete dedicated repository remains unverified. | Who owns and assures the missing functions, and how will the youngest children be represented?[^60][^61][^67] |
 | Community trauma following publicly resonant deaths | Recognised in 2026 correspondence and civil-rights research | No coordinated response established here | Open | Which institution provides timely, culturally competent support? |
+| Crisis support and screening | 2019 practice recommendations | NIMH screening resources and national crisis services available. | WeCare and CA-LINC tested detection and support or follow-up in defined settings. | What proportion of referrals reached sustained care for Black youth, including Black LGBTQ+/SGL youth?[^54][^58][^59] |
+| Awareness and recurring oversight | 2019 campaign and continuing CBC recommendations | SAMHSA initiative and public materials documented. Bills and a House resolution were introduced. | Awareness activities and legislative recognition verified at their respective stages. | Campaign coverage, dedicated funding, annual oversight and sustained outcomes remain open.[^60][^63] |
+| State and local engagement | 2019 recommendation on taskforces and technical support | New York’s targeted 2023 bill was vetoed. A successor was introduced. | Related federal programmes offer support. | Verify any funded local network and long-run capacity.[^55][^60][^62] |
 
 ### 🔍 Independent Oversight Referral Matrix
 
 | Proposed Or Existing Mechanism | Referring Source | Question Suited To The Mechanism | Jurisdiction Or Method Limit | Current Status |
 |---|---|---|---|---|
 | Congressional commission | LDF request and 120th Congress priorities | Cross-case evidence, investigative systems and public findings | Requires legislation, defined powers and safeguards | Not established |
-| Independent autopsy or forensic review | Pressley coalition letter | Case-specific medicolegal questions with family permission | Access, consent, records and reviewer competence | Implementation not established |
+| Independent autopsy or forensic review | Pressley coalition letter | Case-specific medicolegal questions with family permission | Access, consent, records and reviewer competence | Coalition-wide delivery unverified. Wells and Reed family-commissioned examinations are distinct case records.[^82][^87][^98] |
 | Audit of state and local investigations | Pressley coalition letter | Investigative sufficiency, evidence handling and follow-up | Scope and authority must be defined | Implementation not established |
 | GAO examination | Potential congressional request | Federal programme, funding, data and performance questions | Cannot replace case-specific forensic determination | Adjacent published examinations located. Specific responsive 2026 request unlocated. |
 | Inspector-general examination | Potential congressional or internal referral | Agency process, integrity and implementation | Component jurisdiction and independence require review | Completed and planned examinations logged above. Specific responsive 2026 referral unlocated. |
 | NIJ data work | LDF request and separate DCRA statutory mandate | Transparent research, data standards and completeness | DCRA studies cover custody deaths. The LDF proposal has a different case scope. | NIJ DCRA final report published in 2025. Authorisation or delivery under the LDF proposal remains unverified.[^69] |
+| DCRA reporting and federal prison reviews | GAO, DOJ OIG and NIJ published work | Reporting compliance, data completeness and family communications | Work covers defined custody populations and periods | State-plan recommendation closed. Other published studies and follow-up questions remain within their stated scope.[^69][^74] |
+| Programme assurance and corrective action | HHS and DOJ inspectors general | Medicaid follow-up and Coverdell grant controls | Separate programmes and populations | CMS follow-up recommendation and Oregon Coverdell corrective actions remain open in reviewed trackers.[^66][^73] |
+| Independent medicolegal re-review | Maryland Attorney General audit and executive order | Disputed classification and family notice | Selected Maryland restraint-death cohort | Audit and follow-up framework documented. Case amendments and notice delivery remain to be verified.[^75] |
 
 ### ❔ Outstanding Congressional Questions Matrix
 
@@ -1400,6 +1422,12 @@ The report does not establish the manner of any later death. It establishes that
 | Does a suitable national dataset exist? | LDF and Pressley correspondence | Congress, DOJ and NIJ as authorised | Aug–Sep 2026 | Responsive system not established | Data hearing, authorisation and methodology review |
 | How have § 249(a)(5) and (a)(6) been used? | Congressional invocation of the Act | DOJ Civil Rights Division, EOUSA and FBI | Sep 2026 | No filed count under either paragraph verified in the public pass | Obtain paragraph-specific referrals, certifications, charging and disposition records[^76][^77] |
 | Which Black youth suicide recommendations reached children and were sustained? | 2019 taskforce report | Congress, HHS and relevant components | 2019 | Public audit covers all seven areas. Award-by-award reach and outcomes remain open. | Obtain provider, referral, follow-up and continuation evidence, including the CMS corrective action record.[^55][^56][^65][^66] |
+| What followed the two Wells requests? | CBC and Wilson | DOJ, FBI and NPS | Aug–Sep 2026 | Reply disclosed and NPS receipt reported | Obtain original communications, case decision and documented family follow-up[^36][^38][^81] |
+| Which case records can establish the actions and findings in the six studies? | Case-specific and cross-case requests | Federal, state and local custodians listed in the studies | 2025–26 congressional record | Mixed original and attributed evidence | Obtain the decisions and reports listed in each study, with family-authorised access where applicable |
+| What did federal forensic appropriations deliver locally? | CJS funding and grant passes | DOJ, BJA and grantees | FY2026–27 | Enacted, continuing and proposed amounts distinguished. Notices recovered. | Reconcile awards, obligations, expenditures and medicolegal capacity outcomes[^48][^49][^50][^51][^52] |
+| Did the documented corrections improve practice? | GAO and Maryland independent review | DOJ and Maryland authorities | 2022–26 | Process changes documented | Verify completeness, amendments and family notice through applicable records[^74][^75] |
+
+**Examples of correction supported by the record.** GAO verified a specific process change after DOJ issued state compliance guidance and required implementation plans for custody-death reporting. Repeat data-quality checks are needed to establish the effect. Maryland’s independent audit and follow-up framework demonstrate a documented route for examining and addressing classification disagreements. Case amendments and family-notification delivery require their own evidence. Within this node, the underlying sources support corrections to Javion Magee’s age and Kyle Bassinga’s surname and discovery date, while the original congressional citations are preserved for provenance.[^8][^74][^75][^83][^84][^101][^105]
 
 ## 🧮 Evaluating Congressional Scrutiny
 
@@ -1673,10 +1701,10 @@ Do not use photographs of bodies or unnecessary method detail to manufacture ser
 - [x] Map named cases in the recovered congressional documents and check each against the available underlying record. *(Public-source pass through 27 December. Seven expressly named cases mapped. Pressley’s case-specific citation and LDF’s submissions are attributed separately.)*
 - [ ] Obtain the outstanding original case records and follow-up dispositions listed in the case-reference table. *(The table distinguishes records inspected from findings available through attributed reporting.)*
 - [x] Draft the six documentary case studies from recovered research and original documents. *(Nolan Xavier Wells, Tasia Fortune, De’Martravion “Trey” Reed, Javion Magee, Kyle Bassinga and Juliana Umba Nzita drafted through 27 December. Outstanding original records and independent specialist review remain tracked separately.)*
-- [ ] Complete all nine documentary matrices with verified evidence.
+- [x] Reconcile all nine documentary matrices against the completed case, funding, enforcement and oversight passes. *(27 December. Missing receipts and final records remain listed.)*
 - [ ] Maintain all eight research and oversight tools.
-- [ ] Populate response, commitment and implementation receipts.
-- [ ] Include examples of effective correction where evidence supports them.
+- [ ] Obtain the missing original response, commitment and implementation receipts. *(Known evidence and its limits are now mapped in the matrices.)*
+- [x] Include examples of verified correction and record where follow-through remains open.
 - [ ] Obtain legal, forensic, epidemiological and survivor-centred specialist review.
 - [ ] Verify every relative link and source at publication cut-off.
 - [ ] Maintain a dated correction and update record.
@@ -1696,6 +1724,7 @@ The V1.13 workbook contains held quantitative observations, held source leads an
 | 27 December 2026 | Drafted the Javion Magee study, traced the age discrepancy to the reporting cited by Green and checked the family’s response to the May 2025 state findings. |
 | 27 December 2026 | Drafted the Kyle Bassinga study, corrected the spelling and discovery date in the citation trail, and documented the March police and family statements and outstanding final records. |
 | 27 December 2026 | Drafted the Juliana Umba Nzita study and completed the six-study drafting pass. Recorded local committee scrutiny, the family’s request for an autopsy and the outstanding case records. |
+| 27 December 2026 | Reconciled all nine documentary matrices against the six studies and the funding, enforcement and oversight passes. Recorded verified corrections and kept missing responses and delivery records visible. |
 
 Congress was told. HHS’s 2020 response and subsequent targeted awards establish action on parts of the youth suicide agenda. The record also documents gaps in continuity of care, oversight and sustained reach. The later death-investigation correspondence still lacks a verified full agency disposition or cross-case independent examination. The 120th Congress inherits both documented action and unanswered questions.
 
