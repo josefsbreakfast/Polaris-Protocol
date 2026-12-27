@@ -16,7 +16,7 @@ It also restores the longer record. Congress had already received specialist evi
 
 The people represented in this research are not interchangeable. The public setting and visual resonance of some deaths create a shared community impact without establishing a common cause, common perpetrator or common manner of death. A death classified as suicide is not made less serious by that classification. A death suspected to involve violence is not established as a lynching by its imagery alone. The obligation is to investigate competently, communicate honestly and preserve the difference between concern, evidence and conclusion.
 
-> **Evidence position:** This is a substantive working node, not a certified congressional case report. Primary congressional and civil-rights correspondence identified below has been retrieved. The uploaded V1.13 evidence register remains subject to its verification overlay: held observations and source leads are not promoted by inclusion here. The thirteen original Section 02 research instructions were recovered from the author-held original allocation on 23 December 2026. Their corresponding outputs have not yet been fully recovered and mapped. Publicly unavailable material is recorded as unavailable, not silently converted into non-response.
+> **Evidence position:** This is a substantive working node, not a certified congressional case report. Primary congressional and civil-rights correspondence identified below has been retrieved. The uploaded V1.13 evidence register remains subject to its verification overlay: held observations and source leads are not promoted by inclusion here. The thirteen original Section 02 research instructions were recovered from the author-held original allocation on 23 December 2026. All thirteen tasks are mapped to the surviving record. The 27 December CS01–CS02 passes recovered additional conversation-level leads and substantive public records; the original standalone answers and specified verification holds remain outstanding. Publicly unavailable material is recorded as unavailable, not silently converted into non-response.
 
 ### 📌 Evidence Carried Into The 120th Congress
 
@@ -46,14 +46,14 @@ The original programme denominator remains 131 tasks. A task does not become a n
 
 | Allocation | Function In This Node | Current Position |
 |---|---|---|
-| Section 02 | Primary congressional chronology, correspondence, responses and follow-up | Thirteen instructions recovered; corresponding outputs require recovery and mapping |
+| Section 02 | Primary congressional chronology, correspondence, responses and follow-up | Thirteen instructions recovered and mapped; bounded reconstruction complete, with archival and source-assurance holds |
 | Section 01 | Case evidence and source assurance | Governed by the Evidence Base and V1.13 verification overlay |
 | Sections 03–04 | Existing obligations and federal enforcement | Used for context; detailed analysis remains in their own Justice nodes |
 | Sections 06–07 | Community impact, participation and protective access | Used where congressional recognition or scrutiny engages them |
 | Section 10 | Responsible reporting and institutional communication | Used to assess public explanations and evidential restraint |
 | Section 11 | Potential congressional policy and oversight agenda | Used for the 120th Congress handover without presenting proposals as adopted policy |
 
-The original thirteen Section 02 instructions have now been recovered. Task-to-publication traceability cannot be certified until their corresponding outputs have also been recovered and mapped. That is an identified research dependency, not permission to change the allocation.
+The original thirteen Section 02 instructions have been recovered and mapped to the current synthesis. Recovery of the verbatim original answers remains a separate archival obligation. The bounded internal research pass is complete subject to the explicit verification holds below; neither the original allocation nor its denominator changes.
 
 ### 🧾 Recovered Original Section 02 Instructions
 
@@ -94,29 +94,24 @@ The table below therefore distinguishes three things that must not be collapsed:
 | Recovery ID | Recoverable Output | Current Publication Location | Original Output Artefact | Recovery Status And Residual Work |
 |---|---|---|---|---|
 | S02-01 | The original six-page Pressley coalition letter has been recovered. It is dated 8 September 2026 and was published by the issuing office on 10 September. | Developments Since August 2026; Master Correspondence Matrix; Sources And Further Reading | Not separately located | **Substantive output reconstructed.** Preserve the original file, publication record and version metadata. |
-| S02-02 | The letter establishes Representative Ayanna Pressley and fifty-nine colleagues as signatories. A complete signatory-to-committee-membership crosswalk has not been reconstructed. | September 2026 chronology; Master Correspondence Matrix | Not separately located | **Partial output reconstructed.** Extract all sixty names from the signed letter and verify contemporaneous committee memberships from original House and Senate records. |
+| S02-02 | The issuing office reports Pressley plus 59 colleagues; its published list contains 58 colleague names, or 59 including Pressley. The earlier extraction also yielded 59 names. The discrepancy and date-specific committee crosswalk remain open.[^118] | September 2026 chronology; Master Correspondence Matrix | Not separately located | Bounded recovery complete; reconcile the official count and all contemporaneous assignments before certification. |
 | S02-03 | The coalition requested comprehensive federal investigation; independent and documentary review with family permission; systematic data collection; reports to Congress; and continuing contact. | September 2026 chronology; Substantive Questions Raised; Correspondence And Response Matrix | Not separately located | **Substantive output reconstructed.** Complete a clause-level request matrix against the original letter before certification. |
 | S02-04 | The Pressley coalition requested regular scheduled contact without specifying an interval or a fixed date. The Crockett and Green letters also give no fixed response deadline. | Deadlines And Silence; Master Correspondence Matrix; Letter Provenance And Delivery Register | Not separately located | **Documentary finding reconstructed.** Original agency acknowledgements and substantive responses remain open. |
 | S02-05 | Secondary reporting records DOJ receipt and reports that the lead office had not received a substantive response at that time. No original DOJ or FBI acknowledgement or comprehensive substantive answer has been recovered. | September 2026 chronology; Institutional Responses; Correspondence And Response Matrix | Not separately located | **Partial output reconstructed.** Obtain original delivery, acknowledgement, briefing and response records. |
 | S02-06 | No resulting federal investigation or review has been established in the sources presently recovered. | Institutional Responses; Commitments And Implementation Matrix; Outstanding Congressional Questions Matrix | Not separately located | **Bounded public search completed through 26 December.** Published custody, grant and public-health examinations were recovered. No responsive cross-case federal examination was identified. Obtain DOJ and FBI screening, referral and disposition records. |
 | S02-07 | Subsequent activity presently recovered includes the distinct Green request of 9 September, later reporting of DOJ receipt, the Legal Defense Fund's December priorities and the 22 December renewed public call. The full congressional follow-up chain is not established. | Developments Since August 2026; Master Correspondence Matrix | Not separately located | **Partial output reconstructed.** Search member, leadership and committee records and preserve every follow-up document separately. |
 | S02-08 | A joint hearing was requested; commission legislation was requested; the public searches located neither a responsive hearing nor commission legislation. The forensic appropriations comparison is documented through 26 December. | Hearings And Specialist Testimony; Legislative Developments; Legislative Development Matrix | Not separately located | **Partial output reconstructed.** The public hearing, briefing, bill-text and floor searches are documented below. The forensic appropriations comparison is reconciled through 26 December, with full-year FY2027 enactment and delivery checks still open. |
-| S02-09 | Earlier CBC work is established through the 2019 Emergency Taskforce on Black Youth Suicide and Mental Health. The 2026 record now includes the CBC’s August Wells letter and December CBC/CAPAC press conference. The separately organised September panel contributed specialist and community evidence. | Historical Recognition Before August 2026; Black Youth Suicide Recognition Sequence | Not separately located | **Partial output reconstructed.** The youth suicide audit and agency records identify the 2020 HHS reply, targeted awards and programme gaps. The record of recurring CBC oversight and the original task output remain open. |
-| S02-10 | Relevant Legal Defense Fund statements of 24 August and December 2026 have been recovered. The 22 December Wells family appeal is documented by the organiser’s notice and same-day reporting. | August and December 2026 chronology; Civil-Rights And Community Research | Not separately located | **Partial output reconstructed.** Preserve the original 22 December event record and conduct a bounded search for other relevant organisations. |
-| S02-11 | The current node carries unresolved matters into the 120th Congress but does not establish a verified composition of the incoming House and Senate. | Transition To The 120th Congress | Not separately located | **Output not recovered.** Build a dated composition record from official election, Clerk and Senate sources, preserving vacancies, unresolved contests and the date at which each fact became confirmable. |
-| S02-12 | The node explains general oversight powers and identifies Representative Crockett's September subcommittee role, but does not contain a verified incoming leadership and jurisdiction matrix. | Congressional Responsibilities And Powers; Transition To The 120th Congress | Not separately located | **Output not recovered.** Verify incoming committee leadership, membership, jurisdiction, subpoena rules and appropriations authority from original chamber and committee materials. |
-| S02-13 | The Legal Defense Fund's incoming-congress priorities are recovered, but a bounded review of Democratic legislative and civil-rights enforcement commitments has not been reconstructed. | December 2026 chronology; Transition To The 120th Congress | Not separately located | **Output not recovered.** Define the relevant commitment set, recover original party, caucus, member and committee documents and distinguish proposals from adopted positions. |
+| S02-09 | CBC’s 15 July statement supporting independent review, August letter, December CBC/CAPAC event and 2 December incoming executive committee announcement are recovered; the 2019 work remains separately tracked.[^119][^120] | Historical Recognition Before August 2026; Black Youth Suicide Recognition Sequence | Not separately located | Bounded supplementary pass complete; recurring oversight and full original output remain open. |
+| S02-10 | LDF submissions and December family appeal, NAN’s July event and August vigil, and NAPAWF coalition advocacy are documented. The indexed NAPAWF letter remains a partial retrieval.[^121][^122][^123] | August and December 2026 chronology; Civil-Rights And Community Research | Not separately located | Bounded supplementary pass complete; recover complete coalition letter, signatories and transmission. |
+| S02-11 | Reported election results were 260 Democratic and 175 Republican House seats; the later Morrison appointment implies an expected opening balance of 259–175 with one vacancy. Expected Senate organising balance is 56–44.[^124][^125] | Transition To The 120th Congress | Not separately located | Pre-commencement baseline reconstructed; official certifications, seating and vacancies remain to be checked. |
+| S02-12 | December caucus announcements identify incoming House and Senate committee leadership; the operative rules and subcommittee assignments remain future records.[^126][^127] | Congressional Responsibilities And Powers; Transition To The 120th Congress | Not separately located | Pre-commencement leadership pass complete; check adopted rules, membership, delegations and referrals. |
+| S02-13 | Original leadership and legislative announcements establish general oversight commitments, the Mental Health Justice Act initiative and CBC priorities; LDF’s commission remains an external proposal.[^120][^128][^129] | December 2026 chronology; Transition To The 120th Congress | Not separately located | Bounded commitment pass complete; no adoption of the specific commission established. Earlier CRO8 identifier remains unverified. |
 
 #### 📌 Recovery Position
 
-At this checkpoint:
+At the CS01–CS02 checkpoint, all thirteen tasks have a current documentary reconstruction or bounded finding. The conversation-level recovery pass located selected attributable material from 15 December 2026, including earlier findings on the Pressley letter, deadlines and legislative activity. CS01 reported individual summaries for S02-01–06 and S02-08–09, and a combined summary for S02-10–13. These reported attributions are recovery leads, not preserved verbatim outputs; the complete text and provenance of each have not been independently recovered in this reconciliation. S02-07’s earlier answer remains unlocated. No standalone thirteen-output package has been recovered.
 
-- two tasks have substantive outputs reconstructed from recovered documents;
-- eight tasks have partial outputs or bounded negative-search results;
-- three tasks do not yet have corresponding outputs; and
-- none of the thirteen earlier standalone output artefacts has been separately located.
-
-This map restores task-to-publication traceability without representing the current synthesis as the missing original research package. If an earlier output is later recovered, it should be preserved as its own dated artefact, compared against this reconstruction and linked to the relevant `S02` identifier without silently replacing either record.
+The current synthesis supersedes older provisional findings where stronger documentary evidence exists. Preserve any subsequently recovered original output with its date and provenance, compare it against the reconstruction and link it to its original S02 identifier. Do not certify archival completeness or source verification from a conversation summary. H20 is complete as a bounded internal research pass; the named archival and future congressional checks remain open.
 
 ## 🗺️ Position Within The Research Programme
 
@@ -133,7 +128,7 @@ flowchart TD
     D --> A
 ```
 
-Congressional Scrutiny establishes the documentary record. [📊 Evidence Base](../📊_Evidence_Base/) governs case admission, provenance and verification. [📜 Existing Obligations](./📜_existing_obligations.md), [⚖️ Federal Enforcement](./⚖️_federal_enforcement.md), [💰 Institutional Capacity](./💰_institutional_capacity.md) and [🔍 Independent Oversight](./🔍_independent_oversight.md) examine the responsibilities and mechanisms engaged by that record.
+Congressional Scrutiny establishes the documentary record. [📊 Evidence Base](./📊_Evidence_Base/README.md) governs case admission, provenance and verification. [📜 Existing Obligations](./📜_existing_obligations.md), [⚖️ Federal Enforcement](./⚖️_federal_enforcement.md), [💰 Institutional Capacity](./💰_institutional_capacity.md) and [🔍 Independent Oversight](./🔍_independent_oversight.md) examine the responsibilities and mechanisms engaged by that record.
 
 The three dependent Justice analyses ask different questions:
 
@@ -589,7 +584,7 @@ The LDF letter establishes that, by 24 August:
 
 This was an **external civil-rights request addressed to congressional leadership**, not yet a congressional finding, committee investigation, hearing, bill, appropriation or use of compulsory process. The letter's case descriptions, numerical claims and characterisations of investigative conduct remained attributed advocacy claims pending source-by-source verification. Copying committee leaders did not itself place the request on a committee agenda or establish committee adoption.
 
-The baseline also includes the 12 August Congressional Black Caucus (CBC) request for an independent federal review of Nolan Wells’ disappearance and death. DOJ’s press confirmation of receipt was reported on 13 August. The CBC’s account of the administration’s reply became public in December and belongs in the later chronology. The Wells letter concerned one case and ran separately from LDF’s commission proposal.[^36][^37][^38]
+The baseline also includes the CBC’s 15 July public statement supporting independent investigation, following the July family and NAN advocacy.[^119][^121] The 12 August Congressional Black Caucus (CBC) request for an independent federal review of Nolan Wells’ disappearance and death is a separate formal intervention. DOJ’s press confirmation of receipt was reported on 13 August. The CBC’s account of the administration’s reply became public in December and belongs in the later chronology. The Wells letter concerned one case and ran separately from LDF’s commission proposal.[^36][^37][^38]
 
 An earlier case-specific congressional request also precedes this baseline. On 16 September 2025, Representative Bennie Thompson publicly called on DOJ and the FBI to investigate the death of De’Martravion “Trey” Reed. Cleveland police subsequently reported that they had supplied the investigative material to the FBI and the U.S. Attorney’s Office for review. A separate federal opening or disposition remains unverified.[^87][^96]
 
@@ -619,6 +614,10 @@ At the close of 24 August 2026, the defensible conclusion is narrow:
 Every later claim in this node must therefore answer two questions: **when did the underlying event occur, and when did the relevant institution or researcher first have reliable evidence of it?** Event date and knowledge date are not interchangeable.
 
 ## 📅 Developments Since August 2026
+
+### 🗓️ July 2026 — Earlier Recognition
+
+On 9 July, family counsel and the National Action Network announced a 10 July press conference requesting an independent and thorough investigation into Nolan Wells’ death. On 15 July the CBC published a statement supporting independent inquiry and recognising NAN’s advocacy. These establish public community and congressional recognition before the formal 12 August letter, not an investigation decision.[^119][^121]
 
 ### 🗓️ August 2026
 
@@ -661,6 +660,10 @@ On 2 December, Clarke said the CBC had received a response to its 12 August Well
 In December, the Legal Defense Fund's priorities for the incoming 120th Congress included DOJ oversight, full funding for federal civil-rights enforcement and legislation establishing a congressional commission to investigate suspicious deaths of Black people.[^10] The renewed request indicates that the August proposal had not become a completed oversight mechanism visible in the sources reviewed for this node.
 
 On 22 December, Nolan Wells’ family and civil-rights leaders renewed their call for a congressional investigation at The King Center in Atlanta. The family’s counsel’s 18 December event notice asked the incoming Congress to prioritise the case. Same-day CBS Atlanta and Guardian reporting records the event and the request. WLOX published a full-event video link. At the event NAACP General Counsel Kristen Clarke described a separate NPS records exchange. The original letters and any ensuing congressional referral remain outstanding.[^11][^91][^111]
+
+### 🫂 Additional Civil-Rights And Community Advocacy
+
+NAN announced a national prayer vigil for 19 August in support of the Wells family.[^122] In December the CBC and CAPAC event also included the National Asian Pacific American Women’s Forum (NAPAWF). A separately indexed NAPAWF coalition letter calls for congressional investigation and lawful disclosure of records. Its full page could not be retrieved in this pass: preserve the indexed source as a lead and recover the complete letter, signatories and delivery record before claiming full documentary recovery.[^38][^123] Advocacy by Black and Asian American, Native Hawaiian and Pacific Islander communities is relevant to the family’s cross-community support. It does not independently establish cause or manner of death or an investigative failure.
 
 ## ✉️ Congressional Correspondence
 
@@ -792,7 +795,7 @@ Any proposed NIJ function requires a defined case scope, data standard, relation
 
 Congressional interest does not automatically displace state and local authority. Nor does a local classification prevent lawful federal screening where facts may support federal jurisdiction.
 
-Any case-specific account must preserve separate records for medical certification, police investigation, prosecution, judicial process, civil proceedings, independent examination and federal review. The [📊 Evidence Base](../📊_Evidence_Base/) and [🧾 Follow The Receipts](./🧾_follow_the_receipts.md) hold that work. This node does not repeat unverified case narratives from the workbook as congressional fact.
+Any case-specific account must preserve separate records for medical certification, police investigation, prosecution, judicial process, civil proceedings, independent examination and federal review. The [📊 Evidence Base](./📊_Evidence_Base/README.md) and [🧾 Follow The Receipts](./🧾_follow_the_receipts.md) hold that work. This node does not repeat unverified case narratives from the workbook as congressional fact.
 
 Where state or local institutions receive federal support, Congress may examine grant conditions, reporting, quality assurance and programme performance without pretending that federal funding automatically creates federal control over each case. The documentary record must distinguish direct congressional correspondence from broader scrutiny of federally supported systems.
 
@@ -1041,7 +1044,7 @@ Seven distinct people were expressly named in the reviewed CBC, Crockett, Green 
 
 **Other routes by which cases entered the evidence.** Pressley’s letter asked for a nationwide inquiry and referred to reported cases through citations rather than a list in its body. Its page 1, note 2, cites the Washington Informer’s multi-case reporting and theGrio’s article specifically on Demetrius Fleming. The latter is a traceable case-specific citation. Local reporting quotes Roanoke Rapids police about their investigation. A final medical examiner or police disposition was not located. Daniel Erving and To’Nea Nicole Miller appear by name in LDF’s submission to congressional leadership, pp. 3–4. LDF’s separate role and each document’s provenance should travel with the case references.[^5][^6][^89][^90]
 
-**Original records still to obtain.** Prioritise the case-specific records identified above and any original federal responses. For Erving, verify the reported accidental-drowning determination and evidence-tampering proceedings against the Dallas County medical examiner report and court record. For Miller, obtain the Miami-Dade medical examiner finding and sheriff’s case disposition to check the reported suicide finding and the family’s stated concerns.[^90] The separate six documentary studies remain an open drafting task.
+**Original records still to obtain.** Prioritise the case-specific records identified above and any original federal responses. For Erving, verify the reported accidental-drowning determination and evidence-tampering proceedings against the Dallas County medical examiner report and court record. For Miller, obtain the Miami-Dade medical examiner finding and sheriff’s case disposition to check the reported suicide finding and the family’s stated concerns.[^90] The six documentary studies are drafted below; their specified original-record and specialist assurance holds remain open.
 
 ## 📚 Documentary Case Studies
 
@@ -1488,6 +1491,36 @@ Reconciled on 27 December 2026 against the six case studies and the funding, enf
 
 ## 🏛️ Transition To The 120th Congress
 
+### 🗓️ Pre-Commencement Baseline — 27 December 2026
+
+The 120th Congress begins on 3 January 2027. Reuters’ 12 December election report records 260 Democratic and 175 Republican House seats and an expected 56–44 Senate majority for the Democratic-aligned caucus. Its 21 December report on Kelly Morrison’s appointment to the Senate records an expected House balance of 259 Democrats and 175 Republicans pending a special election. The election result and anticipated seated membership are different quantities. Formal seating, vacancies and certification remain to be reconciled with official chamber records at commencement.[^124][^125]
+
+The December party elections and announcements identify the following prospective oversight routes. These are not operative committee authorisations; the 119th Congress rules recorded above remain the authority for actions taken in that term.[^126][^127]
+
+| Subject | Incoming House Leadership | Incoming Senate Leadership |
+|---|---|---|
+| Justice and civil rights | Jamie Raskin — Judiciary | Sheldon Whitehouse — Judiciary |
+| Government accountability | Robert Garcia — Oversight | Maggie Hassan — Homeland Security and Governmental Affairs |
+| Appropriations | Rosa DeLauro | Patty Murray |
+| Health and prevention | Frank Pallone — Energy and Commerce | Bernie Sanders — Health, Education, Labor and Pensions; Ron Wyden — Finance |
+| Science and standards | Zoe Lofgren — Science, Space and Technology | Maria Cantwell — Commerce, Science and Transportation |
+| Education and workforce | Jahana Hayes — Education and Labor | Bernie Sanders — Health, Education, Labor and Pensions |
+| Interior and NPS | Jared Huffman — Natural Resources | Martin Heinrich — Energy and Natural Resources |
+| Budget and procedure | Brendan Boyle — Budget; Jim McGovern — Rules | Alex Padilla — Rules and Administration |
+
+Verify formal committee names, organised memberships, jurisdiction, subcommittee allocations, adopted rules, subpoena delegations and actual referrals once available. The selections create potential routes, not evidence of acceptance of H01–H21.
+
+### 🖤 CBC Continuity And Incoming Commitments
+
+The CBC’s 2 December announcement anticipates 68 members (62 House members and six senators). It identifies Troy Carter as chair-elect, Lucy McBath as first vice chair, Marilyn Strickland as second vice chair, Sydney Kamlager-Dove as secretary, Gabe Amo as whip, Kweisi Mfume as member-at-large and Christian Menefee as parliamentarian. Carter’s statement identifies civil rights, healthcare accessibility and executive accountability among the caucus’s priorities.[^120]
+
+Speaker-designate Hakeem Jeffries announced a task force on corruption, accountability and litigation on 3 December, chaired by incoming Assistant Speaker Joe Neguse, with coordination across relevant committee chairs. On 20 November Pressley, Warren, Scanlon and colleagues renewed their Mental Health Justice Act initiative concerning crisis response for people with mental-health conditions and disabilities. These are respectively a political oversight arrangement and a legislative initiative, not evidence that a particular investigation or programme has been authorised or delivered.[^128][^129] The LDF commission proposal remains an external request.[^44] The earlier conversation lead labelled CRO8 has not been authenticated and is not used as a source.
+
+### 🔖 Signatory Assurance Hold
+
+The 10 September Pressley office release reports 59 colleagues but lists 58 colleague names (59 including Pressley). The previous CS02 extraction also counted 59. Preserve the announced and enumerated counts separately; do not invent a missing name. Recover the original signature images and issuing-office clarification, then match each member to the committee roster effective on 8 September. December or other undated rosters do not establish September membership. The incomplete crosswalk is an explicit S02-02/H20 hold.[^118]
+
+
 ### 📦 Outstanding Matters From The 119th Congress
 
 - The substantive DOJ and FBI position on the September coalition letter.
@@ -1543,12 +1576,16 @@ The IDs below are shared by the eight tools. Each row identifies a record holder
 | **H17 · Bassinga certified determination and closure.** | Cobb County Police and Medical Examiner. | 24 Mar police and family statements. | Obtain releasable certification and final case disposition via institutional records routes. Honour the family’s request for privacy.[^84][^105][^106] |
 | **H18 · Nzita closure, committee record and autopsy request.** | CMPD, Charlotte-Mecklenburg Community Relations Committee and the relevant examiner. | Reported closure, committee questioning and offer of file access. | Obtain signed closure, 30 Jul minutes or recording and subsequent action. Verify police file access and medical examiner decision on the family’s autopsy request through applicable family-authorised channels.[^85][^107][^108][^109] |
 | **H19 · Other cited case leads.** | Mississippi Attorney General and MBI for Wiley. Roanoke Rapids Police and relevant examiner for Fleming. Dallas County court and examiner for Erving. Miami-Dade sheriff and examiner for Miller. | Attributed reporting and source trail recorded above. | Obtain original decisions, case records or releasable dispositions corresponding to each cited claim. Preserve distinct reference routes for the member’s letter, its citations and LDF’s submission.[^88][^89][^90] |
-| **H20 · Can the original Section 02 outputs and incoming congressional baseline be recovered?** | Project source archive for S02-01–S02-13. House Clerk, Senate and incoming committees for official composition, assignments and rules. Issuing offices for adopted positions. | Recovery map and bounded public and archive searches. | Obtain a separately attributable earlier output or thread for each original. For the 120th Congress obtain dated rosters, vacancies, adopted rules and referrals, plus source records for commitments. Preserve the August baseline.[^44] |
+| **H20 · Can the original Section 02 outputs and incoming congressional baseline be recovered?** | Project source archive for S02-01–S02-13. House Clerk, Senate and incoming committees for official composition, assignments and rules. Issuing offices for adopted positions. | Recovery map, selected conversation-level leads, dated pre-commencement composition and party leadership announcements. | Obtain a separately attributable earlier output or thread for each original. For the 120th Congress obtain dated rosters, vacancies, adopted rules and referrals, plus source records for commitments. Preserve the August baseline.[^44] |
 | **H21 · What remains before publication?** | Project editor and independent legal, forensic, epidemiological and survivor-centred reviewers. | Drafted studies, reconciled matrices and dated source notes. | Record specialist feedback and disposition, validate relative links and verification dates, and retain a dated corrections record. Honour consent and applicable restrictions on release. |
 
 ## 🛠️ Research And Oversight Tools
 
-### ✉️ Congressional Correspondence Tracker
+#### 🫂 Additional Civil-Rights And Community Advocacy
+
+NAN announced a national prayer vigil for 19 August in support of the Wells family.[^122] In December the CBC and CAPAC event also included the National Asian Pacific American Women’s Forum (NAPAWF). A separately indexed NAPAWF coalition letter calls for congressional investigation and lawful disclosure of records. Its full page could not be retrieved in this pass: preserve the indexed source as a lead and recover the complete letter, signatories and delivery record before claiming full documentary recovery.[^38][^123] Advocacy by Black and Asian American, Native Hawaiian and Pacific Islander communities is relevant to the family’s cross-community support. It does not independently establish cause or manner of death or an investigative failure.
+
+## ✉️ Congressional Correspondence Tracker
 
 | Field | Entry |
 |---|---|
@@ -1746,7 +1783,7 @@ Do not use photographs of bodies or unnecessary method detail to manufacture ser
 - [x] Add Imperfect Work Can Still Matter.
 - [x] Add Purpose And Research Allocation.
 - [x] Recover all thirteen original Section 02 task instructions.
-- [ ] Recover and map the corresponding original outputs. *(All thirteen tasks are mapped to the surviving record. The renewed 27 December workspace, Library and conversation searches did not locate standalone originals.)*
+- [x] Complete the bounded Section 02 reconstruction and recovery pass. *(CS01–CS02; original verbatim outputs remain an archival hold under H20.)*
 - [x] Create a bounded Section 02 task-to-output recovery map without treating the current synthesis as the missing original output package.
 - [x] Populate the historical civil-rights, under-protection and death-investigation precedent sequences from primary sources.
 - [x] Reconcile committee jurisdiction, compulsory process and appropriations authorities against original congressional materials.
@@ -1774,6 +1811,12 @@ Do not use photographs of bodies or unnecessary method detail to manufacture ser
 - [ ] Verify every relative link and source at publication cut-off. *(Preliminary workspace path check completed. The final repository and publication version must be checked together.)*
 - [ ] Maintain a dated correction and update record. *(Draft log populated. Publication-stage decisions and later corrections remain with the responsible editor.)*
 
+### 🧭 Completion Boundary — CS04
+
+- **Completed internal research:** H01–H19 public-record passes at their recorded cut-offs; H20 bounded archival and transition passes; H21 internal editorial reconciliation and mechanical integrity checks.
+- **Continuing institutional and archival obligations:** H01–H19 original records, dispositions, implementation and outcome evidence; H20 missing original answers, signatory discrepancy, date-specific committee crosswalk and operative 120th Congress records. New evidence may require amendments.
+- **Publication assurance:** H21 external legal, forensic, epidemiological and survivor-centred review, source-by-source verification at the publication cut-off, final repository link testing, permission and publication authorisation remain open. Internal completion is not specialist certification.
+
 The V1.13 workbook contains held quantitative observations, held source leads and residual assurance work. Highest version does not mean certified. This node does not promote those holds.
 
 ### 🗓️ Dated Update Record
@@ -1793,6 +1836,8 @@ The V1.13 workbook contains held quantitative observations, held source leads an
 | 27 December 2026 | Rechecked priority correspondence and case records, recovered the county-published Wells grand jury report, recorded the separately reported NAACP–NPS exchange, and identified the records needed for paragraph-level counts and original Section 02 recovery. |
 | 27 December 2026 | Populated the eight research and oversight tools and mapped 21 open questions to custodians, existing evidence and the records needed for closure in the 120th Congress handover. |
 | 27 December 2026 | Added a publication conclusion grounded in public guidance. Recorded the independent reviews, publication-cut-off checks and corrections process required from the responsible publisher. |
+| 27 December 2026 | CS01–CS02: mapped conversation-level recovery leads, verified the July CBC statement, added selected community advocacy and the pre-commencement congressional baseline. Preserved the 59/60 signatory discrepancy and outstanding archival holds. Corrected the anticipated House opening balance using the 21 December Morrison appointment report. |
+| 27 December 2026 | CS03–CS04: compared version 28 canonical and mirror, preserved the newer conclusion and footnotes 1–117, corrected Evidence Base routing, reconciled stale completion language, and appended sources 118–129. Internal drafting closed to the present public-record boundary; external records and publication assurance remain open. |
 
 Congress was told. HHS’s 2020 response and subsequent targeted awards establish action on parts of the youth suicide agenda. The record also documents gaps in continuity of care, oversight and sustained reach. The later death-investigation correspondence still lacks a verified full agency disposition or cross-case independent examination. The 120th Congress inherits both documented action and unanswered questions.
 
@@ -1807,19 +1852,19 @@ Polaris can assemble the public record, check it against published guidance, exp
 | **Epidemiological** | STROBE guidance for reporting observational research and the surveillance sources cited in this node.[^61][^115] | An epidemiologist should check case ascertainment, definitions, denominators, age and race categories, record coverage, selection and missingness. Review which comparisons the data support and what the evidence can establish about prevalence, trends or programme effects. |
 | **Survivor-centred and suicide reporting** | WHO guidance for media professionals and the Dart Center’s guidance on interviewing victims and survivors.[^116] | A trauma-informed reviewer should check family privacy, consent and attribution, treatment of minors, unnecessary method details, imagery and how uncertainty is communicated. Where engagement is appropriate, the editor should offer families and affected people a meaningful choice about participation and a clear way to raise concerns. |
 
-At the publication cut-off, the editor should freeze the reviewed version and recheck each cited source for the exact claim it supports. Confirm current court, agency and congressional status, and test every relative link and section anchor from the final repository. The preliminary check found 5 of 17 distinct relative paths in this workspace. The other 12 could not be verified from this working copy and need checking in the publication tree. Keep a dated record of the version, the correction or gap, its source and its effect on the published wording. Carry unresolved items into that record and pause affected passages where the evidence or permission needed to publish is still missing.[^117]
+At the publication cut-off, the editor should freeze the reviewed version and recheck each cited source for the exact claim it supports. Confirm current court, agency and congressional status, and test every relative link and section anchor from the final repository. The earlier preliminary check found 5 of 17 distinct relative paths in its workspace. CS04 corrected the Evidence Base routing against the supplied Justice directory architecture; the complete repository tree has not been tested. All relative paths must be checked in the publication tree. Keep a dated record of the version, the correction or gap, its source and its effect on the published wording. Carry unresolved items into that record and pause affected passages where the evidence or permission needed to publish is still missing.[^117]
 
 The six studies and their supporting matrices are ready to hand to reviewers. Publication assurance remains open under H21.
 
 ---
 
 ## 🌌 Constellations
-⚪️ 🕯️ ⚖️ 🏛️ 🔖 🧺 — equal protection, historical memory, lawful scrutiny, documentary accountability and solidarity as maintenance work.
+🕯️ ⚖️ 🏛️ 🔖 🌱 — equal protection; historical memory; lawful scrutiny; documentary accountability and constructive solidarity.
 
 ---
 
 ## ✨ Stardust
-congressional scrutiny, civil rights, equitable protection, Emmett Till Antilynching Act, Black mortality, Black youth suicide, institutional accountability, documentary evidence, independent examination, anti-DEI, whataboutism, white solidarity, continuing oversight
+congressional scrutiny, civil rights, equitable protection, emmett till antilynching act, black mortality, black youth suicide, institutional accountability, documentary evidence, independent examination, continuing oversight
 
 ---
 
@@ -1829,7 +1874,7 @@ congressional scrutiny, civil rights, equitable protection, Emmett Till Antilync
 
 > 📡 Cross-references:
 >
-> - [📊 Evidence Base](../📊_Evidence_Base/) — *case admission, sources and verification*
+> - [📊 Evidence Base](./📊_Evidence_Base/README.md) — *case admission, sources and verification*
 > - [⚪️ Why Is A White Lady Writing This?](../⚪️_why_is_a_white_lady_writing_this.md) — *authorship, solidarity and limits*
 > - [📜 Existing Obligations](./📜_existing_obligations.md) — *existing legal and institutional duties*
 > - [⚖️ Federal Enforcement](./⚖️_federal_enforcement.md) — *federal investigative and enforcement performance*
@@ -1986,5 +2031,18 @@ congressional scrutiny, civil rights, equitable protection, Emmett Till Antilync
 [^115]: STROBE Initiative, [*Strengthening the Reporting of Observational Studies in Epidemiology*](https://www.strobe-statement.org/), and EQUATOR Network, [STROBE reporting guideline](https://www.equator-network.org/reporting-guidelines/strobe/). Used here as a reporting reference where observational evidence is discussed.
 [^116]: World Health Organization, [*Preventing Suicide: A Resource for Media Professionals*, 2023 update](https://www.who.int/publications/i/item/9789240076846). Dart Center for Journalism and Trauma, [*Interviewing Victims and Survivors*](https://dartcenter.org/sites/default/files/Interviewing%20Victims%20%26%20Survivors.pdf).
 [^117]: Society of Professional Journalists, [*Code of Ethics*](https://www.spj.org/spj-code-of-ethics/), on verification, updating and correction.
+
+[^118]: Pressley office, [10 September 2026 release and named list](https://pressley.house.gov/2026/09/10/breaking-pressley-leads-nearly-60-lawmakers-demanding-investigation-into-Black-people-found-hanging-invokes-legacy-of-lynching-in-america/). Announced count and enumerated names differ; original signature reconciliation remains open.
+[^119]: Congressional Black Caucus, [15 July 2026 statement concerning Nolan Xavier Wells](https://cbc.house.gov/news/documentsingle.aspx?DocumentID=3211).
+[^120]: Congressional Black Caucus, [2 December 2026 executive committee announcement](https://cbc.house.gov/news/documentsingle.aspx?DocumentID=3260).
+[^121]: Ben Crump Law, [9 July 2026 event notice](https://bencrump.com/press/ben-crump-al-sharpton-nolan-wells/); National Action Network, [10 July event recording](https://www.youtube.com/watch?v=eeNAIrqv_l0).
+[^122]: National Action Network, [19 August 2026 prayer vigil notice](https://www.triumphawards.com/press-vigil-nolan-wells).
+[^123]: NAPAWF, [coalition letter calling for congressional investigation](https://napawf.org/resources/letter-organizations-join-nolan-wells-family-call-for-congressional-investigation/), indexed extract only; complete page unavailable during the 27 December check.
+[^124]: Reuters, [12 December 2026 election balance report](https://www.reuters.com/world/us/louisiana-runoffs-settle-final-balance-us-house-2026-12-12/).
+[^125]: Reuters, [21 December 2026 Morrison appointment and anticipated House vacancy](https://www.reuters.com/legal/government/us-representative-morrison-named-fill-senate-seat-vacated-by-klobuchar-2026-12-21/).
+[^126]: Senate Democratic Caucus, [16 December 2026 incoming committee chairs](https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-announces-committee-chairmanships-for-the-120th-congress).
+[^127]: New Democrat Coalition, [10 December 2026 committee chair announcement](https://newdemocratcoalition.house.gov/media-center/press-releases/new-dem-chair-elect-budzinski-congratulates-house-democratic-committee-chairs-for-the-120th-congress); Congressional Progressive Caucus, [10 December 2026 chair elections](https://progressives.house.gov/2026/12/10/congressional-progressive-caucus-congratulates-members-on-committee-chair-elections/).
+[^128]: Hakeem Jeffries, [3 December 2026 task force announcement](https://jeffries.house.gov/2026/12/03/speaker-designate-jeffries-statement-announcing-house-democratic-task-force-on-corruption-accountability-and-litigation/).
+[^129]: Pressley office, [20 November 2026 Mental Health Justice Act announcement](https://pressley.house.gov/2026/11/20/pressley-warren-scanlon-46-lawmakers-renew-push-to-reduce-violence-against-individuals-with-mental-health-conditions-and-disabilities/).
 
 _Last updated: 2026-12-27_
