@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-28 18:35:59 UTC_
+_Generated on 2026-12-28 18:51:26 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -5419,7 +5419,6 @@ _Generated on 2026-12-28 18:35:59 UTC_
   - [**🧶_Stashing_Context/**](🌓_3_In_The_Moment/🧶_Stashing_Context/)
     - [**⚖️_Our_Context_Our_Choice/**](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/)
       - [`README.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/README.md)
-      - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/notes.txt)
       - [`⚖️_regulation_and_negotiating_conditions.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/⚖️_regulation_and_negotiating_conditions.md)
       - [`🌍_international_craft_representation.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/🌍_international_craft_representation.md)
       - [`🏛️_cooperative_governance_models.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/🏛️_cooperative_governance_models.md)
@@ -5431,7 +5430,9 @@ _Generated on 2026-12-28 18:35:59 UTC_
       - [`🧠_recognising_domain_engineering.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/🧠_recognising_domain_engineering.md)
       - [`🧪_fair_wages_for_quality_workers.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/🧪_fair_wages_for_quality_workers.md)
     - [**🏛️_Historical_Lineages/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🏛️_Historical_Lineages/)
+      - [`README.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🏛️_Historical_Lineages/README.md)
       - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/🏛️_Historical_Lineages/notes.txt)
+      - [`🏛️_the_arts_and_crafts_movement.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🏛️_Historical_Lineages/🏛️_the_arts_and_crafts_movement.md)
     - [**💾_Hacker_Maker_Crafter/**](🌓_3_In_The_Moment/🧶_Stashing_Context/💾_Hacker_Maker_Crafter/)
       - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/💾_Hacker_Maker_Crafter/notes.txt)
     - [**🔐_Context_Sovereignty/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🔐_Context_Sovereignty/)
