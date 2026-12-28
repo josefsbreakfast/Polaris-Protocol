@@ -171,6 +171,22 @@ Tribal nations possess sovereign authority within distinct statutory and treaty 
 
 Referral does not make responsibility disappear. A referring institution should record what was referred, to whom, why, when, what material accompanied it and what responsibility it retained. The receiving institution should record jurisdiction, screening and disposition. Otherwise, fragmentation becomes a method by which each body can truthfully say it did only its own small part while nobody can establish whether the protective function was performed.
 
+### Federal land, Tribal and territorial jurisdiction
+
+Horn Island is part of Gulf Islands National Seashore. [54 U.S.C. § 102701](https://www.law.cornell.edu/uscode/text/54/102701) gives designated NPS personnel law-enforcement functions while preserving applicable other federal and state jurisdiction. Ownership, legislative jurisdiction, criminal investigation and medicolegal responsibility are distinct. In the Wells study the actual location, land or water status, incident registration, coordination and NPS screening disposition must be established rather than inferred from park ownership.
+
+Indian country jurisdiction involves [18 U.S.C. §§ 1151–1153](https://www.law.cornell.edu/uscode/text/18/part-I/chapter-53), Public Law 280, Tribal sovereign authority and intergovernmental agreements. *Oklahoma v. Castro-Huerta*, 597 U.S. 629 (2022), recognised concurrent state and federal jurisdiction over crimes by non-Indians against Indians in Indian country, subject to pre-emption; it does not extinguish Tribal sovereignty. Criminal jurisdiction alone does not establish the responsible death investigator, certifier or laboratory. Tribal data governance, religious and cultural requirements and community expertise require distinct treatment.
+
+| Territory | Initial jurisdictional finding |
+|---|---|
+| Puerto Rico | [Instituto de Ciencias Forenses](https://www.icf.pr.gov/), Act 135-2020 as amended; integrated forensic and medicolegal institution. |
+| Guam | [Office of Chief Medical Examiner](https://ocme.guam.gov/about-us/), Title 10 Chapter 81; commission oversight. |
+| US Virgin Islands | [Office of Medical Examiner](https://usvidoj.com/service/office-of-medical-examiner/), Title 3 § 115; territorial DOJ arrangements. |
+| American Samoa | [§ 13.0522](https://asbar.org/code-annotated/13-0522-autopsies/); specified Attorney General or Director of Health authorisation routes. |
+| Northern Mariana Islands | Detailed framework not established in the material examined. |
+
+*Research note: These are initial jurisdictional anchors, not a comprehensive national or Tribal inventory; amended territorial instruments and individual jurisdictional agreements remain unverified.*
+
 ## ⚖️ Constitutional Protections And Their Limits
 
 ### ⚪️ Equal Protection
@@ -192,6 +208,25 @@ The First Amendment protects petitioning government, subject to applicable doctr
 ### 🧾 Constitutional Remedies
 
 Potential remedies differ between state, local and federal defendants. Claims under 42 U.S.C. § 1983, municipal-liability doctrine, qualified or absolute immunity, sovereign immunity, standing, causation and limits on implied federal remedies all require specialist analysis. The existence of theoretical litigation must not be described as an accessible remedy without examining cost, delay, evidence, representation and the relief actually available.
+
+### Comparative constitutional jurisprudence
+
+The federal equal-protection principle in *Bolling v. Sharpe*, 347 U.S. 497 (1954), operates through Fifth Amendment due process; state and local action is governed by the Fourteenth Amendment. In [*Yick Wo v. Hopkins*, 118 U.S. 356 (1886)](https://supreme.justia.com/cases/federal/us/118/356/), a facially neutral licensing measure was administered discriminatorily. [*Washington v. Davis*, 426 U.S. 229 (1976)](https://supreme.justia.com/cases/federal/us/426/229/) distinguished disproportionate effect from the discriminatory purpose necessary for the constitutional claim. [*Arlington Heights*, 429 U.S. 252 (1977)](https://supreme.justia.com/cases/federal/us/429/252/) identifies historical background, sequence, departures from normal procedure and decision-making history as evidence relevant to intent. Statistics are neither irrelevant nor automatically sufficient.
+
+The following appellate comparators concern allegations of unequal police protection, principally in domestic violence. They are relevant to the administration of protective services, not direct evidence about the deaths in this series.
+
+| Decision | Significance and procedural limit |
+|---|---|
+| *Watson v. City of Kansas City*, 857 F.2d 690 (10th Cir. 1988) | Evidence of differential domestic-violence arrest practices supported further consideration of an equal-protection claim; not a universal duty to arrest. |
+| *Hynson v. City of Chester*, 864 F.2d 1026 (3d Cir. 1988) | Examined discriminatory police policies and qualified immunity; the claimant must establish the applicable discriminatory purpose and responsibility. |
+| *Balistreri v. Pacifica Police Department*, 901 F.2d 696 (9th Cir. 1990) | Allegations of sex-based police indifference were sufficient to permit amendment of an equal-protection claim; not a final finding of discrimination. |
+| *Ricketts v. City of Columbia*, 36 F.3d 775 (8th Cir. 1994) | Comparative enforcement evidence must support the asserted discriminatory classification and municipal responsibility; differential outcomes alone are insufficient. |
+| *Navarro v. Block*, 72 F.3d 712 (9th Cir. 1995) | Differential handling of domestic-violence emergency calls was relevant to equal protection; the appellate decision concerned whether claims could proceed. |
+| *Estate of Macias v. Ihde*, 219 F.3d 1018 (9th Cir. 2000) | Discriminatory denial of police protection is a distinct injury; the equal-protection enquiry is not identical to proving that police caused the death. |
+
+Municipal liability under [*Monell*, 436 U.S. 658 (1978)](https://supreme.justia.com/cases/federal/us/436/658/) requires an attributable policy or custom rather than mere employment of the wrongdoer. *Pembaur*, 475 U.S. 469 (1986), recognises that a qualifying final policymaker's decision can constitute municipal policy. *City of Canton*, 489 U.S. 378 (1989), and *Connick*, 563 U.S. 51 (2011), impose demanding fault and causation requirements for failure-to-train claims. [*Daniels*, 474 U.S. 327 (1986)](https://supreme.justia.com/cases/federal/us/474/327/) distinguishes negligence from constitutional deprivation. *Linda R.S.*, 410 U.S. 614 (1973), limits a private person's judicial interest in another person's prosecution; *Egbert*, 596 U.S. 482 (2022), limits implied federal damages remedies. Neither eliminates separate statutory or administrative accountability.
+
+*Research note: The cited decisions are comparative legal authorities; individual procedural histories and subsequent treatment require specialist verification. Earlier research identified panel and en banc proceedings in Sterling v. City of Jackson (2025–2026); the panel position must not be treated as controlling without checking the later disposition. No circuit-wide state-created-danger conclusion is asserted here.*
 
 ## 📜 Federal Criminal Civil-Rights Authority
 
@@ -227,6 +262,28 @@ The Act is neither decorative proof that the problem was solved in 2022 nor a ma
 
 The Emmett Till Unsolved Civil Rights Crime Act and its reauthorisations support federal work concerning certain pre-1980 civil-rights-era crimes. Temporal scope, available evidence, prosecution limits and reporting duties must be kept distinct from authority concerning contemporary deaths.
 
+### Criminal elements, certification and federal screening
+
+*Screws v. United States*, 325 U.S. 91 (1945), addresses the specific intent required for deprivation under colour of law; *United States v. Lanier*, 520 U.S. 259 (1997), addresses fair warning concerning the protected right. *United States v. Price*, 383 U.S. 787 (1966), explains how private actors jointly participating with state officials may act under colour of law. *United States v. Guest*, 383 U.S. 745 (1966), addresses conspiracy to interfere with federal rights, whose state-action requirements depend upon the right in question. These authorities help distinguish an agreement under § 241, wilful deprivation under § 242 and bias-motivated conduct under § 249. Section 245 concerns enumerated protected activities and has its own certification requirement; it is not interchangeable with § 249.
+
+The [Emmett Till Antilynching Act, Public Law 117-107](https://www.congress.gov/bill/117th-congress/house-bill/55), enacted 29 March 2022, added two conspiracy provisions. Under [18 U.S.C. § 249(a)(5)](https://uscode.house.gov/us/usc/t18/s249/), death or serious bodily injury resulting from a qualifying conspiracy triggers the lynching provision. Paragraph (6) covers qualifying conspiracies resulting in death or serious bodily injury or involving the specified aggravated conduct, including kidnapping or aggravated sexual abuse and specified attempts. Both carry a maximum of 30 years' imprisonment. The underlying offences in paragraphs (1)–(3) differ in protected characteristics and jurisdictional elements. Section 249(d) provides no limitations period where death results and a seven-year period for other offences under the section.
+
+Section 249(b)(1) permits prosecution following written certification on one of four grounds: lack of state jurisdiction; state request for federal assumption of jurisdiction; a state verdict or sentence that demonstrably leaves the federal interest unvindicated; or a federal prosecution in the public interest necessary to secure substantial justice. Subsection (b)(2) preserves investigative authority independently of certification. The absence of a prosecution certificate does not establish that federal screening was unavailable.
+
+The federal investigative and prosecutorial architecture includes [28 U.S.C. § 533](https://www.law.cornell.edu/uscode/text/28/533), [28 C.F.R. § 0.85](https://www.law.cornell.edu/cfr/text/28/0.85) and [28 U.S.C. § 547](https://www.law.cornell.edu/uscode/text/28/547). Attorney General investigative guidelines distinguish assessments from predicated investigations; earlier guidelines permitted assessments for authorised purposes without a particular factual predicate. The precise applicable version must be established. The [Justice Manual, § 8-3.000](https://www.justice.gov/jm/jm-8-3000-enforcement-civil-rights-criminal-statutes), contains national-interest criteria (§ 8-3.130), high-profile coordination (§ 8-3.135), authorisation procedures and closure arrangements (§ 8-3.150). Fatal civil-rights matters warrant particular coordination under the applicable provisions. These are departmental arrangements, not an individual entitlement to an investigation or indictment.
+
+| Documentary stage | What it establishes |
+|---|---|
+| Receipt and referral | Information reached a particular institution; not acceptance of investigative responsibility. |
+| Assessment | Screening occurred within a recorded scope; not necessarily a full investigation. |
+| Independent examination or assistance | Whether federal personnel examined evidence themselves or supported another body. |
+| Prosecution review and certification | Separate assessment of statutory requirements and federal interest. |
+| Charge, declination or closure | Recorded disposition, with its reasons and any applicable concurrence. |
+
+Where a federal assessment relies substantially upon disputed local findings, the independence and scope of federal examination are separate questions. The historical civil-rights cold-case framework provides a precedent for review and reporting, not automatic jurisdiction over contemporary cases.
+
+*Research note: A bounded public-source search did not establish a verified national count of charges under § 249(a)(5) or (6). This is not proof of zero charges. The current Justice Manual landing page was retrieved; exact historical guideline editions, paragraph-specific concurrence requirements and individual federal dispositions remain unverified.*
+
 ## 🏢 Institutional Civil-Rights Enforcement
 
 ### 🚔 Pattern-Or-Practice Authority — 34 U.S.C. § 12601
@@ -252,6 +309,48 @@ An administrative complaint can produce investigation, technical assistance, vol
 ### Existing systemic enforcement and remedy
 
 Under §12601, federal civil enforcement is distinct from individual criminal responsibility and private litigation. Entered decrees, proposed decrees, negotiated settlements and local voluntary programmes differ in legal effect. The [Lexington settlement announcement](https://www.justice.gov/opa/pr/justice-department-reaches-settlement-agreement-city-lexington-mississippi-regarding) confirms an out-of-court remedy in October 2026; implementation is not established by announcement. See the case study on pattern-or-practice enforcement below for comparative examples.
+
+### Systemic enforcement in practice
+
+Section 12601 originated as former § 14141 in 1994. The Attorney General may seek equitable and declaratory relief on reasonable cause to believe a prohibited pattern or practice exists. It does not provide a general private damages action and does not automatically cover every medicolegal institution. *United States v. City of Los Angeles*, 288 F.3d 391 (9th Cir. 2002), concerned intervention in consent-decree litigation, not an adjudication of all underlying allegations. *Rufo*, 502 U.S. 367 (1992), and *Frew*, 540 U.S. 431 (2004), concern modification or enforcement of institutional decrees; Rule 60(b)(5) provides a distinct judicial route to relief from prospective orders.
+
+| Comparator | Documentary chronology and significance |
+|---|---|
+| Missoula | Federal investigation of sexual-assault response began in 2012; police agreement followed in 2013 and DOJ announced compliance in 2015. This illustrates negotiated correction and verification, not proof of permanently adequate service. |
+| Seattle | Investigation began in 2011 and a judicial decree followed in 2012. Most provisions terminated in 2023; earlier research identified a September 2025 order terminating remaining oversight after sustained compliance. The final order and subsequent local oversight require confirmation. |
+| Minneapolis | Federal investigation began in April 2021, findings issued June 2023, proposed decree January 2025. The federal case was dismissed in May 2025. A separate Minnesota Department of Human Rights settlement remained a distinct state-law mechanism; its current monitoring status requires checking. |
+| Louisville | March 2023 federal findings and proposed decree were followed by federal withdrawal. Earlier research identified a December 2025 dismissal and voluntary local Community Commitment arrangements; legal force and monitoring must be distinguished from an entered federal decree. |
+| Lexington, Mississippi | March 2023 investigation, 26 September 2024 findings and [October 2026 out-of-court settlement](https://www.justice.gov/opa/pr/justice-department-reaches-settlement-agreement-city-lexington-mississippi-regarding) are documented by DOJ. The agreement's detailed duration, monitoring and enforcement terms require examination of the executed instrument. |
+| Rankin County, Mississippi | DOJ opened a civil investigation on 19 September 2024. Its [December 2026 closure letter](https://www.justice.gov/crt/media/1475621/dl) records closure without further action. DOJ stated that its civil enforcement statutes required evidence of an ongoing or readily repeatable unlawful pattern or practice. Closure is not equivalent to a finding that every practice was satisfactory or to reversal of individual criminal convictions. |
+
+On 21 May 2025, [DOJ announced](https://www.justice.gov/opa/pr/us-department-justices-civil-rights-division-dismisses-biden-era-police-investigations-and) dismissal of the Louisville and Minneapolis litigation and closure/retraction of findings concerning Phoenix, Trenton, Memphis, Mount Vernon, Oklahoma City and Louisiana State Police. The Department attributed its decision to concerns about methodology, evidential sufficiency and remedial breadth. Those are its stated reasons, not a judicial determination disproving every historical finding. Preserve historical reports as historical documents, distinguish withdrawal from compliance, and identify separate state or local arrangements.
+
+*Research note: DOJ's May 2025 announcement and Lexington settlement announcement were rechecked; the Rankin closure letter was located in indexed text. Executed agreements, Seattle and Louisville court orders, current monitoring reports and the full Rankin letter have not all been independently authenticated. The comparative chronology is not a finding about any individual death in this series.*
+
+### Title VI: statutory protection and the changing agency rules
+
+[*Alexander v. Sandoval*, 532 U.S. 275 (2001)](https://www.law.cornell.edu/supct/html/99-1908.ZO.html), held that no implied private right of action exists to enforce disparate-impact regulations under § 602. It assumed their validity for the question presented; it did not decide their validity generally. Section 601's statutory prohibition on intentional discrimination remains. Statistical disparities may still inform discriminatory-purpose evidence, professional quality review and public-health planning.
+
+The Civil Rights Restoration Act's [42 U.S.C. § 2000d-4a](https://www.law.cornell.edu/uscode/text/42/2000d-4a) defines programme or activity to include all operations of specified entities when the statutory conditions are met. An ordinary procurement contract is not necessarily federal financial assistance. Trace the direct recipient, pass-through entity, subrecipient, organisational boundary and material-date award. Section 2000d-3 limits employment coverage; § 2000d-7 addresses state sovereign immunity. Section 2000d-2 provides for judicial review of qualifying agency action.
+
+[Executive Order 14281, 23 April 2025](https://www.whitehouse.gov/presidential-actions/2025/04/restoring-equality-of-opportunity-and-meritocracy/), directed agencies to reduce disparate-impact liability consistent with law. The administration's rationale is a policy and legal position, not an uncontested judicial conclusion. The following agency-specific final rules were identified:
+
+| Department or agency | Effective date or publication | Primary record |
+|---|---|---|
+| Justice | 10 December 2025 | [Final rule](https://www.govinfo.gov/content/pkg/FR-2025-12-10/html/2025-22448.htm) |
+| Interior | 22 May 2026 | [Final rule](https://www.govinfo.gov/content/pkg/FR-2026-05-22/html/2026-10258.htm) |
+| Transportation | 11 June 2026 | [Final rule](https://www.govinfo.gov/content/pkg/FR-2026-06-11/html/2026-11790.htm) |
+| Agriculture | 17 June 2026 | [Final rule](https://www.govinfo.gov/content/pkg/FR-2026-06-17/html/2026-12139.htm) |
+| Homeland Security | 22 June 2026 | [Final rule](https://www.govinfo.gov/content/pkg/FR-2026-06-22/html/2026-12399.htm) |
+| Labor | 2 July 2026 | [Final rule](https://www.govinfo.gov/content/pkg/FR-2026-07-02/html/2026-13371.htm) |
+| NASA | July 2026 publication | [Final rule](https://www.govinfo.gov/content/pkg/FR-2026-07-06/html/2026-13624.htm) |
+| Education | 24 July 2026 | [Final rule](https://www.govinfo.gov/content/pkg/FR-2026-07-24/html/2026-15019.htm) |
+| Health and Human Services | 24 July 2026 | [Final rule](https://www.govinfo.gov/content/pkg/FR-2026-07-24/html/2026-15000.htm) |
+| Treasury | 3 August 2026 | [Final rule](https://www.govinfo.gov/content/pkg/FR-2026-08-03/html/2026-15720.htm) |
+
+EPA presents a distinct judicial mechanism. Its [current guidance](https://www.epa.gov/external-civil-rights/federal-civil-rights-laws-including-title-vi-and-epas-non-discrimination) cites a 15 September 2026 order restricting enforcement of disparate-impact and cumulative-impact analysis requirements; its [notice of compliance](https://www.epa.gov/external-civil-rights/notice-compliance-permanent-injunction-louisiana-v-epa-et-al) separately discusses the August 2024 Louisiana injunction. Regulatory text, judicial restrictions and the continuing statute must not be conflated.
+
+*Research note: Transportation, Agriculture, Labor, Education, Treasury and EPA guidance were rechecked in this revision. Other entries are retained from earlier documentary research; precise effective dates, subsequent litigation and the full EPA orders require further assurance. This is not an exhaustive federal agency inventory.*
 
 ## 🔎 Existing Investigative Responsibilities
 
@@ -297,6 +396,26 @@ Cause of death, physiological mechanism and manner of death are different concep
 
 Routes may include amendment of a death certificate, administrative reconsideration, review by a chief medical examiner, independent specialist opinion, judicial process or a new examination where law and preservation permit. Financial cost, access to records, deterioration of evidence and uneven local rules can make a formal route practically unavailable. Those barriers are part of the protection analysis.
 
+### Priority medicolegal jurisdictions and routes to correction
+
+**Mississippi.** The Medical Examiner Act (§§ 41-61-51–79) distributes responsibility between county officers and the state medical examiner; the investigator coordinating a scene need not be the forensic pathologist performing an examination. §§ 41-61-59 and 61 address reportable deaths, notification and scene jurisdiction, including transfers; §§ 41-61-63 and 65 distinguish investigative duties from examination authority. In *Federinko v. Forrest County*, No. 2023-CA-00204-SCT (2024), the state Supreme Court affirmed summary judgment, distinguishing generally discretionary autopsy decisions from specified duties to obtain or attempt to obtain postmortem samples where no autopsy is performed. This is not immunity from all investigation duties. § 41-57-13 provides for medical certification amendment by authorised certifiers or the State Medical Examiner. The [state report service](https://www.dps.ms.gov/forensic-laboratories/medical-examiner/reports) distinguishes preliminary and final reports and provides a next-of-kin request route. A pending certificate may be valid without a final determination.
+
+**North Carolina.** [Chapter 130A, Article 16](https://ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_130A/Article_16.html) provides statewide supervision and local medical examiners. § 130A-383 addresses notification and jurisdiction; § 130A-389 identifies examiner judgement, district attorney and superior court judge requests, specified mandatory circumstances and conditional discretionary next-of-kin requests. § 130A-390 provides for further investigation after burial in qualifying circumstances. [Session Law 2025-70](https://www3.ncleg.gov/EnactedLegislation/SessionLaws/HTML/2025-2026/SL2025-70.html), effective 1 October 2025, amended § 130A-385 concerning confidentiality, including criminal investigation and paediatric records. Subsection (d7) provides a conditional superior court disclosure proceeding where qualifying closure or public trial conditions are met but the relevant notification has not occurred. The law at death and that governing a later request may differ. The [OCME FAQ](https://www.ocme.dhhs.nc.gov/faq/index.shtml) describes a route for written concerns through Decedent Affairs; a request, revised opinion and vital-record amendment are separate outcomes.
+
+**Georgia.** The Death Investigation Act (§§ 45-16-24, 25, 27 and 32) addresses notification, examination, inquests and permanent preservation of specified reports. The latter does not establish indefinite retention of every specimen or digital exhibit. [Cobb County](https://www.cobbcounty.gov/medical-examiner/about-medical-examiner) operates its own medical examiner office, distinct from [GBI specialist services](https://dofs-gbi.georgia.gov/departments/medical-examiners-office/me-faq). Acceptance or declination of jurisdiction, examination and family communication must be separately documented. [Vital-records regulations](https://rules.sos.ga.gov/gac/511-1-3) distinguish ordinary amendments from authorised medical certification changes. No general right to compel a second autopsy has been established.
+
+| Type of reconsideration | Distinct outcome |
+|---|---|
+| Investigative | New evidence assessed by police or another competent investigator |
+| Medicolegal | Original medical opinion reviewed |
+| Independent specialist | Separate expert opinion, not automatic amendment |
+| Certification | Authorised change to registered vital record |
+| Preventive or institutional | Service deficiencies and future prevention examined |
+
+A grand jury disposition is not a medical opinion; criminal closure need not end preventive review. The Wells, Fortune and Reed Mississippi studies, Magee and Nzita North Carolina studies and Bassinga Georgia study require individual jurisdiction and record checks. These general frameworks establish no finding of case compliance.
+
+*Research note: Statutory frameworks and published procedures were located during the earlier research. Historical versions, amended provisions, the complete Federinko opinion and the exact scope of individual records requests require specialist checking.*
+
 ## 🔬 Professional And Scientific Standards
 
 Relevant standards may arise from NIJ guidance, professional bodies, accreditation organisations, forensic-laboratory requirements, scientific validation and local policy. Every claimed standard should identify the edition and whether it was binding, incorporated or advisory at the material time.
@@ -318,6 +437,28 @@ The United Nations' 2016 Minnesota Protocol describes international good practic
 ### Version and scope of professional assurance
 
 Professional assurance distinguishes individual licensing and certification, organisational accreditation, discipline-specific laboratory scope, method validation and case review. *Research note: the October 2026 NAME autopsy standards were located in indexed [original publication text](https://name.memberclicks.net/assets/docs/2026%20NAME%20Forensic%20Autopsy%20Standards.pdf); visual authentication and historical editions remain outstanding.* The Maryland selected-case independent audit is a comparator, not a national error rate.
+
+### Professional assurance, capacity and independent reconsideration
+
+The [NIJ 2024 scene-investigation guide](https://nij.ojp.gov/library/publications/death-investigation-guide-scene-investigator-2024) organises work into six stages: initial notification and response; arrival; scene assessment; assessment of the deceased; decedent profile; completion. Independent but collaborative medicolegal work means shared information does not substitute for independent conclusions. [ANSI/ASB Standard 125](https://www.aafs.org/asb-standard/organizational-and-foundational-standard-medicolegal-death-investigation) concerns organisational foundations, personnel, facilities and procedures. The [OSAC Registry](https://www.nist.gov/osac/registry) identifies reviewed standards; proposed, published, registered, incorporated and superseded standards have different status. Incorporation by law, contract or award may change their force.
+
+[NAME accreditation](https://www.thename.org/inspection-accreditation) distinguishes full-service and autopsy-service scopes in its 2024–2029 checklists. Its [2026 autopsy standards](https://name.memberclicks.net/assets/docs/2026%20NAME%20Forensic%20Autopsy%20Standards.pdf) were located in earlier indexed research, with amendments recorded in 2022–24, approval in October 2025 and further amendments in October 2026. The areas include investigation, autopsy interpretation, identification, general and specific examination, internal examination, ancillary testing and documentation. Apply the historical edition to historical practice, not the newest edition retrospectively. Individual medical licensure, ABPath specialist certification, ABMDI investigator certification, NAME or IACME office accreditation and method validation are distinct.
+
+[ISO/IEC 17025](https://www.iso.org/standard/17025) concerns testing and calibration laboratories; ISO/IEC 17020 concerns inspection bodies. A 2026 revision of the latter was identified in earlier research; publication of a new edition does not mean every accreditation immediately transitions. Obtain certificate, scope, location, dates, validation, proficiency tests and corrective actions. The [FBI DNA quality framework](https://www.fbi.gov/how-we-can-help-you/dna-fingerprint-act-of-2005-expungement-policy/codis-and-ndis-fact-sheet), under 34 U.S.C. § 12591, includes a July 2025 update identified in earlier research; it applies to relevant DNA laboratories, not every forensic discipline. Federal Rule of Evidence 702, amended December 2023, requires the proponent to demonstrate admissibility requirements more likely than not, including reliable application; *Daubert*, 509 U.S. 579 (1993), addresses gatekeeping. [DOJ uniform testimony language](https://www.justice.gov/olp/uniform-language-testimony-and-reports) addresses departmental forensic communication, not all state experts.
+
+| Facility | Documentary position |
+|---|---|
+| Mississippi state ME | § 41-61-55 establishes state ME licensing and specialist certification; earlier reporting indicated absence of NAME office accreditation, not directly confirmed with accreditor. |
+| NC Raleigh OCME | Institutional fellowship material identifies NAME accreditation; regional and contracted sites require separate checks. |
+| NC toxicology | State service describes laboratory accreditation; obtain scope and validity. |
+| Georgia GBI | Official descriptions identify ME and laboratory accreditation; disciplines and locations require separate scope checks. |
+| Cobb County | Historical full-accreditation letter identified; renewal and dates unconfirmed. |
+
+The [BJS 2018 census](https://bjs.ojp.gov/library/publications/medical-examiner-and-coroner-offices-2018) identified more than 1.3 million referrals, about 605,000 accepted for investigation and accreditation of approximately 17% of all offices, 14% of coroner offices and 29% of local/regional ME offices in the earlier research. These are historical office-level measures, not population coverage or examination quality.
+
+Maryland's [2025 independent audit](https://oag.maryland.gov/) examined 87 selected restraint-related deaths from 2003–2019 using twelve independent pathologists, three per case. Earlier extracted findings identified 36 unanimous and five majority recommendations for homicide classification, with 41 cases referred for further legal review. These are review recommendations, not criminal findings or proof that certificates were amended. Selection precludes national extrapolation. *Research note: The precise audit categories and figures, BJS tabulations, NAME edition and accreditation certificates require original-document reconciliation; they are reported here as earlier documentary findings, not newly authenticated figures.*
+
+[Dror et al. (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8451910/) examined contextual effects on forensic pathology decisions, including an experiment with 133 pathologists. Racial and caregiver contextual information varied together, so the independent effect of race cannot be isolated. [NIST human factors](https://www.nist.gov/forensic-science/human-factors-forensic-science) supports examining contextual bias, confirmation bias, fatigue, workload and independent review. Appropriate contextual information is necessary for clinical interpretation; bias mitigation is not indiscriminate removal of relevant facts. This evidence identifies possible mechanisms, not findings about individual cases.
 
 ## 💾 Evidential Preservation And Technological Integrity
 
@@ -341,6 +482,20 @@ Accidental loss, poor retention, negligent destruction, deliberate obstruction a
 
 [NARA AC 11.2026, 21 August 2026](https://www.archives.gov/records-mgmt/memos/ac-11-2026) addresses federal AI materials and approved disposition schedules. Record status depends on institutional use. This is not a universal duty to retain all prompts or a finding that AI was used in these cases. The evidential analysis distinguishes technical authenticity, accuracy, disclosure and correction.
 
+### Records, preservation and automated decision provenance
+
+[18 U.S.C. § 3600A](https://www.law.cornell.edu/uscode/text/18/3600A) requires preservation of qualifying biological evidence in federal criminal cases involving imprisonment, with exceptions and separate continuing obligations. [§ 1519](https://www.law.cornell.edu/uscode/text/18/1519) requires specified knowing conduct and obstructive intent in relation to a federal matter, including contemplated matters; loss alone is not obstruction. *Brady v. Maryland*, 373 U.S. 83 (1963), concerns material favourable evidence for defendants; *Trombetta*, 467 U.S. 479 (1984), concerns apparently exculpatory evidence lacking reasonably available equivalents; *Youngblood*, 488 U.S. 51 (1988), requires bad faith for merely potentially useful evidence. These are defendant protections, not general family disclosure rights. [Civil Rule 37(e)](https://www.law.cornell.edu/rules/frcp/rule_37) addresses electronically stored information required to be preserved for litigation, reasonable steps, inability to restore, prejudice and intent to deprive for specified severe sanctions.
+
+[44 U.S.C. Chapter 31](https://www.archives.gov/about/laws/fed-agencies.html) requires federal agency documentation of functions and decisions (§ 3101), with notification and recovery responsibilities for unlawful loss or destruction (§ 3106). § 3301 defines federal records; approved schedules govern authorised disposition. [Privacy Act § 552a](https://www.law.cornell.edu/uscode/text/5/552a) addresses accuracy, relevance, timeliness and completeness for fair determinations and qualifying access/amendment, subject to definitions and exemptions. Authentic retention of an inaccurate record does not make it true.
+
+[NARA AC 11.2026](https://www.archives.gov/records-mgmt/memos/ac-11-2026) addresses AI inputs, outputs, data, audit trails and software; record status depends on actual use in government business and disposition requires an applicable schedule. OMB M-25-21 and M-25-22 address federal AI use and acquisition, including higher-impact uses and governance; exceptions and current agency implementation matter. A proposed decision-provenance record should identify responsible operator, tool/version, source material, inputs, outputs, human review, final decision, retention and correction. This is a suggested research control, not a universal legal requirement. No AI use in an individual case is established.
+
+[18 U.S.C. § 2703(f)](https://www.law.cornell.edu/uscode/text/18/2703) provides governmental preservation requests for provider-held records for 90 days, renewable for another 90; preservation is not disclosure. [NISTIR 8387](https://doi.org/10.6028/NIST.IR.8387) addresses digital preservation, integrity, interpretability and obsolescence. [Evidence Rules 901](https://www.law.cornell.edu/rules/fre/rule_901) and [902](https://www.law.cornell.edu/rules/fre/rule_902) address authentication and qualifying electronic certifications; identical hashes establish identical digital content, not truth. Proposed Rules 707 and 901(c) concerning AI evidence and fabrication were identified in earlier judicial agendas; consult [pending amendments](https://www.uscourts.gov/forms-rules/pending-rules-and-forms-amendments) before treating them as operative.
+
+Mississippi county schedules identify coroner documentation, property inventories and autopsy records. [North Carolina archives](https://archives.ncdcr.gov/government/local-government-agencies/erecs-local-government) describes format-neutral retention: the underlying function matters, not the storage format. [Georgia schedules](https://www.georgiaarchives.org/records/state_print_all/) distinguish video categories including certain investigation-related recordings; state-agency schedules cannot automatically be applied to counties. Federal [FOIA guidance](https://www.justice.gov/oip/oip-guidance-applying-presumption-openness-and-foreseeable-harm-standard) addresses exemptions, segregability and foreseeable harm. Distinguish release, partial withholding, full refusal, no responsive records located, other custodian, authorised disposition, non-creation and pending search. None independently establishes deliberate interference.
+
+*Research note: The earlier research established the general legal and technical frameworks; local record series, litigation holds, actual AI use, original evidence and the current status of proposed judicial rules remain case- or source-specific.*
+
 ## 🫂 Complainant, Witness And Family Protections
 
 ### 🚪 Access To Reporting
@@ -363,6 +518,22 @@ Witness protection, intimidation offences, whistleblower rules, employment law, 
 
 A right behind unaffordable counsel, an expert fee, inaccessible records, geographic distance, procedural complexity or personal risk is formally present and practically weak. Existing Obligations records both. The question is not merely whether a door exists but who can reach the handle without losing their income, safety or health.
 
+### Practical family, witness and accessibility protections
+
+[18 U.S.C. § 3771](https://www.law.cornell.edu/uscode/text/18/3771) provides qualifying federal victims ten rights: reasonable protection; timely accurate notice; attendance subject to exceptions; being heard at specified proceedings; consultation with government counsel; lawful restitution; proceedings without unreasonable delay; fairness, dignity and privacy; information about specified plea/deferred prosecution agreements; information about rights and services. Representatives may exercise rights for deceased victims under (e)(2)(B). Judicial assertion and mandamus are distinct from damages or control of prosecutorial decisions. *In re Wild*, 994 F.3d 1244 (11th Cir. 2021) (en banc), rejected freestanding judicial enforcement in the absence of an existing criminal proceeding; it did not eliminate all pre-charge services. [34 U.S.C. § 20141](https://www.law.cornell.edu/uscode/text/34/20141) provides investigative-stage identification and services at the earliest opportunity consistent with investigation, without creating a private action for failure to provide information. The 2022 Attorney General guidelines identify best-efforts consultation before major case decisions, including non-prosecution agreements. [DOJ administrative complaints](https://www.justice.gov/usao/resources/crime-victims-rights-ombudsman/doj-procedures) have a 60-day knowledge deadline and one-year outer limit under the published procedure; verify current applicability.
+
+| State | Practical rights and conditions |
+|---|---|
+| Mississippi | Constitution § 26A and Title 99 Ch. 43; qualifying offence/probable cause, representative arrangements and written request to exercise rights. |
+| North Carolina | Constitution Art. I § 37 and [Ch. 15A Art. 46](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_15A/Article_46.html); statutory family priority; specified transfer of victim information within 72 hours of arrest notification and written rights information generally within 21 days of arrest and at least 24 hours before first scheduled probable-cause hearing. Motion route, with preliminary written complaint for qualifying police violations. |
+| Georgia | Constitution Art. I § I ¶ XXX and Title 17 Ch. 17; specified notification opt-in and representative arrangements; § 17-17-15 motion within relevant proceeding, not ordinary party status or general damages. |
+
+Eligibility cannot be inferred from bereavement; arrest-triggered duties cannot be inferred without arrest. Under [18 U.S.C. §§ 1512–1513](https://www.law.cornell.edu/uscode/text/18/1513), witness tampering and retaliation require specific conduct, intent and federal connection; § 1513(e) includes specified harmful retaliation for truthful information about possible federal offences. § 3521 witness security requires specific authorisation, not automatic admission. [§ 3509](https://www.law.cornell.edu/uscode/text/18/3509) addresses qualifying child victims and witnesses, including confidentiality, testimony arrangements, multidisciplinary support and guardian ad litem provisions.
+
+ADA Title II and § 504 of the Rehabilitation Act provide distinct coverage and reasonable modification/effective communication responsibilities. DOJ's [effective communication guidance](https://www.ada.gov/resources/effective-communication/) explains primary consideration of requested aids under Title II subject to applicable limitations. The 2024 digital accessibility rule uses WCAG 2.1 AA; an April 2026 interim rule was previously identified extending deadlines to April 2027 for larger entities and April 2028 for smaller entities/special districts. Existing access duties continue before technical compliance deadlines. Executive Order 14224 (March 2025) revoked the earlier language-access order; it does not repeal Title VI or disability communication and court interpretation duties. Agency-specific policy remains relevant.
+
+Victim compensation, restitution, civil damages, legal assistance and independent specialist funding are different. The [Office for Victims of Crime](https://ovc.ojp.gov/topics/victim-compensation) identifies qualifying compensation programmes; independent autopsy costs cannot be presumed covered. The resource paradox is that uncertainty about criminal victimisation may limit access to funds needed to establish what happened. *Research note: General rights and procedures were examined; actual eligibility, current policy editions, deadlines, compensation coverage and delivery require individual and material-date verification.*
+
 ## 🩺 Public-Health Responsibilities
 
 Federal, state and local bodies possess authority concerning surveillance, research, suicide prevention, health services, funding, data and nondiscrimination. Programme authority does not necessarily create an individual entitlement to a particular intervention. That limitation should be stated without allowing it to erase population responsibility.
@@ -370,6 +541,28 @@ Federal, state and local bodies possess authority concerning surveillance, resea
 Suicide prevention and criminal investigation are distinct. They can coexist. A death may require competent determination of manner, examination of possible third-party involvement, review of prior care or access to lethal means, accurate certification, family communication and population learning. Calling it suicide does not answer every one of those questions.
 
 Racial trauma, discrimination and unequal access to culturally competent care can be relevant to population need. Population association must not be presented as proof of individual causation. The programme should ask what institutions knew, what provision existed, who could access it and whether outcomes were evaluated.
+
+### Prevention, healthcare access and existing surveillance
+
+[42 U.S.C. § 241](https://www.law.cornell.edu/uscode/text/42/241) concerns public-health research; [§ 242k](https://www.law.cornell.edu/uscode/text/42/242k) establishes health-statistics functions. [§ 290bb-34](https://www.law.cornell.edu/uscode/text/42/290bb-34) establishes suicide-prevention technical assistance, including populations at elevated risk, and a report to Senate HELP and House Energy and Commerce within two years of the December 2022 amendments (original deadline December 2024). §§ 290bb-36–36d address youth strategies, community and higher-education programmes, crisis services and referral. The national crisis network under § 290bb-36c provides assistance, referral, follow-up and aggregate information for state/local prevention. Contact answered, assessment, referral offered, service accessed and continuity are distinct measures. A crisis line cannot substitute for unavailable local care.
+
+[Medicaid EPSDT](https://www.medicaid.gov/medicaid/benefits/early-and-periodic-screening-diagnostic-and-treatment), §§ 1396a(a)(43), 1396d(r), covers eligible enrolled people under 21, including screening, diagnosis and medically necessary federally coverable services to correct or ameliorate conditions, even when not otherwise included in the state plan. Coverage, authorisation, provider availability and delivery are different. [EMTALA § 1395dd](https://www.law.cornell.edu/uscode/text/42/1395dd) requires covered hospitals to provide appropriate screening and stabilisation or appropriate transfer when statutory conditions apply, including qualifying psychiatric emergencies; not a general longitudinal treatment guarantee. Mental-health parity (§ 300gg-26 and parallel provisions) concerns comparative financial and treatment limitations, including prior authorisation and network restrictions. The [May 2025 departmental statement](https://www.dol.gov/index.php/agencies/ebsa/laws-and-regulations/laws/mental-health-parity/statement-regarding-enforcement-of-the-final-rule-on-requirements-related-to-mhpaea) announced relief regarding newly introduced 2024 rule requirements during litigation and for a specified subsequent period, not repeal of statutory parity. A later bulletin identified in earlier research was not fully retrieved.
+
+The [2024 National Strategy](https://www.hhs.gov/programs/prevention-and-wellness/mental-health-substance-use-disorder/national-strategy-suicide-prevention/index.html) has fifteen goals and a federal action plan with more than 200 actions, spanning community prevention, treatment/crisis services, surveillance/research/evaluation and equity. These are commitments requiring ownership, resources, implementation and evaluation, not individually enforceable entitlements. [CDC prevention resources](https://www.cdc.gov/violence-prevention/php/resources-for-action/) span healthcare and wider community conditions. Social Security Act Title V (§§ 701–706) links maternal and child health assistance to needs assessment, expenditure, service and performance reporting. The separate Congressional Scrutiny publication addresses the wider Black youth suicide recommendations audit.
+
+[CDC NVDRS](https://www.cdc.gov/nvdrs/about/) combines certificates, medical examiner/coroner reports, law-enforcement information and toxicology, covering suicides, homicides, qualifying legal intervention and firearm deaths and undetermined intent. All states, DC and Puerto Rico participate, with period-specific coverage limitations. [Public WISQARS and restricted data access](https://www.cdc.gov/nvdrs/about/nvdrs-data-access.html) offer different research routes. Surveillance does not independently validate underlying examinations; suitability for the narrower public-death question remains untested. Case discovery is not incidence.
+
+CDC's [2018–2023 analysis](https://www.cdc.gov/mmwr/volumes/74/wr/mm7435a2.htm) identified a 25.2% increase in age-adjusted suicide rates among non-Hispanic Black people, compared with a 3.1% decline among non-Hispanic White people in the earlier extracted data. [2024 CDC data](https://www.cdc.gov/suicide/data/) were previously examined: rates per 100,000 standard population included 22.5 American Indian/Alaska Native, 17.2 White, 13.7 Native Hawaiian/Pacific Islander, 10.1 multiracial, 8.7 Black, 8.0 Hispanic and 6.4 Asian (racial categories non-Hispanic). *Research note: Reconcile the precise tabulations before reusing these figures; current absolute rate, percentage change and age-specific risk are different measures. Neither establishes the cause of individual deaths or a trend in a narrowly defined public-death category.*
+
+| State | Existing preventive functions |
+|---|---|
+| Mississippi | § 41-20-53 addresses crisis coordination and reporting; [24 Miss. Admin. Code 2-19.1](https://www.law.cornell.edu/regulations/mississippi/24-Miss-Code-R-SS-2-19-1) identifies covered crisis-provider assessment, referral and daily follow-up between stabilisation and ordinary care. Verify operative edition and covered provider. |
+| North Carolina | [§ 130A-1.1](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_130A/GS_130A-1.1.html) identifies essential local public-health functions; § 130A-41 local director responsibilities. [2026–2030 prevention plan](https://www.ncdhhs.gov/news/press-releases/2025/09/30/ncdhhs-releases-state-suicide-prevention-action-plan-suicide-awareness-month-comes-close) addresses coordinated services and disparities, not proof of delivery. |
+| Georgia | [§ 37-1-27](https://law.justia.com/codes/georgia/title-37/chapter-1/article-2/section-37-1-27/) addresses interagency data, education and development of standardised suicide death investigation review protocols. [§ 20-2-779.1](https://law.justia.com/codes/georgia/title-20/chapter-2/article-16/part-3/section-20-2-779-1/) addresses school training and model policies, including a January 2026 materials deadline identified earlier. Protocol development is not mandatory individual review of every death. |
+
+North Carolina's [Chapter 7B Article 14](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_7B/Article_14.html), § 7B-1406.5, includes mandatory review categories for qualifying child deaths, including suicide and undetermined cause, subject to age and residency. The local multidisciplinary team, State Office and Task Force have distinct responsibilities. § 7B-1407.10 provides for findings, service deficiencies and annual recommendations to county commissioners. Local teams have confidentiality and limits on family interviews and criminal investigation interference. Mecklenburg County has a local team; national case-reporting system requirements were identified for January 2026. This is prevention, not criminal adjudication. Actual eligibility and review of the Nzita death remain unestablished.
+
+*Research note: The required federal centre report and Georgia review protocols were not located in the earlier material; this does not establish non-production. Individual healthcare contact, service eligibility, implementation and outcomes have not been established.*
 
 ## 📊 Reporting, Transparency And Funding
 
@@ -391,6 +584,32 @@ Remedies can include technical assistance, corrective plans, special conditions,
 
 [34 U.S.C. §10562(4)](https://uscode.house.gov/us/usc/t34/s10562/) requires a qualifying Coverdell applicant to certify an independent external-investigation mechanism for serious misconduct or negligence substantially affecting forensic integrity at covered funded facilities. Subsection (2) distinguishes medical examiner/coroner offices from the laboratory accreditation requirement. Certification is not proof of operation, accessibility or actual award coverage.
 
+### Funding procedure and forensic accountability
+
+Under [2 C.F.R. Part 200](https://www.ecfr.gov/current/title-2/subtitle-A/chapter-II/part-200), § 200.208 concerns specific conditions, § 200.303 internal controls, § 200.329 performance monitoring, § 200.332 pass-through duties, §§ 200.334 and 200.337 retention and access, and §§ 200.339–342 remedies, termination and review. Award terms and applicable editions matter. Title VI has its own safeguards under [42 U.S.C. § 2000d-1](https://www.law.cornell.edu/uscode/text/42/2000d-1): attempt voluntary compliance; for funding termination, an express finding after opportunity for hearing, limitation to the relevant recipient and programme, a report to the relevant congressional committees and a thirty-day period before effectiveness. Ordinary award remedies are not interchangeable with this statutory termination process.
+
+OJP's [Civil Rights Office](https://www.ojp.gov/program/civil-rights-office) handles covered recipient complaints involving OJP, OVW and COPS assistance; applicable deadlines may include 180 days. HHS, Education and other awarding agencies have their own complaint routes. Identify the recipient and funding agency before assuming jurisdiction.
+
+Coverdell certifications under § 10562(2) and (4) concern generally accepted forensic practices, applicable laboratory accreditation and an independent external-investigation mechanism for serious negligence or misconduct substantially affecting forensic integrity. Covered funded facilities include forensic laboratories, medical examiner and coroner offices, law-enforcement evidence storage and medical facilities; the accreditation provision expressly excepts medical examiner and coroner offices. See [BJA certifications](https://bja.ojp.gov/program/coverdell/certifications). Earlier DOJ Inspector General scrutiny examined certifications across 87 FY2006 award recipients, providing a historical precedent for testing whether mechanisms were genuinely constituted and capable of investigation. [Inspector General testimony](https://oig.justice.gov/node/737).
+
+| Receipt | Assurance question |
+|---|---|
+| Award, allocation and subaward | Did the actual facility receive the relevant assistance? |
+| Signed certification and governing instrument | Which independent body was designated, and what authority did it possess? |
+| Staffing, expertise and procedures | Could it actually perform an independent investigation? |
+| Public complaint route and referral records | Could qualifying concerns reach it? |
+| Investigation, disposition and monitoring | Was the mechanism used competently and was correction verified? |
+
+*Research note: The statutory certification framework was identified; individual awards, local mechanisms and their operation have not been established. The historical OIG comparator requires checking against the original report before drawing quantitative conclusions about compliance.*
+
+### Reporting uncertainty and correcting downstream records
+
+[34 U.S.C. § 41305](https://www.law.cornell.edu/uscode/text/34/41305) establishes federal hate-crime statistical collection and protects individual victim identity. Agency participation and classification affect completeness. Earlier research identified FBI 2025 figures of 10,881 incidents, 13,438 victims and 13,026 offences, against 11,679 incidents in 2024; these require reconciliation with the [official annual release](https://www.justice.gov/hatecrimes/hate-crime-statistics) before reuse, and are reported events, not underlying incidence.
+
+[34 U.S.C. § 60105](https://www.law.cornell.edu/uscode/text/34/60105) requires quarterly qualifying state custody/arrest death reporting in connection with specified assistance, with discretionary reduction up to 10% of relevant allocation for noncompliance. [BJA DCRA](https://bja.ojp.gov/program/dcra/overview) accommodates pending investigations and unresolved manner; confirmed zero, known event, missing field, pending classification, no submission and amended submission must be distinguished. An unresolved classification need not prevent registering an otherwise reportable event. DCRA does not cover all public deaths.
+
+[NCHS mortality methodology](https://www.cdc.gov/nchs/nvss/vsrr/mortality-technical-notes.htm) distinguishes certification, jurisdictional registration, federal receipt/coding, provisional and final publication. Amendments may require downstream propagation. Preserve event period, extraction date, dataset version, residence/occurrence, classification, denominator, completeness and revision history. A corrected certificate is not proof every downstream dataset has changed. *Research note: Reporting architecture was examined; individual submissions, corrections and the latest national tabulations require separate checks.*
+
 ## 🔍 Independent Oversight, Review And Correction
 
 GAO may examine federal programmes and expenditure within its authority, often for Congress. Federal inspectors general conduct audits, investigations and evaluations under the Inspector General Act and department-specific arrangements. Internal professional-responsibility offices examine defined misconduct. State inspectors general, civilian oversight, professional boards, courts and administrative bodies have jurisdiction-specific roles.
@@ -411,6 +630,32 @@ Existing correction routes may include reopening, amended certification, supervi
 ### Correction and independent programme assurance
 
 The [November 2026 GAO federal prison mortality review](https://www.gao.gov/products/gao-27-108744) demonstrates why natural-cause classification does not preclude institutional learning. The reported 45% healthcare-deficiency figure concerns FY2024 natural-death records examined, not the entire FY2016–2025 population. [GAO’s DCRA review](https://www.gao.gov/products/gao-22-106033) distinguishes an executive compliance recommendation from a congressional matter concerning recurring study and publication. These are comparators, not findings about the individual deaths examined in this series.
+
+### Oversight powers and documented corrective pathways
+
+[Title 5 Chapter 4](https://uscode.house.gov/us/usc/t5/partI-chapter4.html) provides inspector-general appointment (§ 403), duties (§ 404), reports (§ 405), evidence access and subpoena powers (§ 406), employee complaints (§ 407) and DOJ-specific arrangements (§ 413). § 404(d) requires prompt reporting to the Attorney General on reasonable grounds of federal criminal violation. Audits, investigations, criminal referrals, recommendations and verified correction are distinct. § 405 distinguishes management decisions from completed corrective action. DOJ [OIG and OPR jurisdiction](https://oig.justice.gov/jurisdiction-and-relationship-office-professional-responsibility) differs: programme administration, FBI operations and grant compliance are potential OIG matters, while qualifying attorney professional conduct connected to legal functions belongs to OPR. The OIG has sought wider statutory jurisdiction; the specialist allocation also has a departmental rationale. An [18 December 2026 evaluation announcement](https://oig.justice.gov/news/doj-oig-initiates-evaluation-doj-office-professional-responsibility) concerns OPR staffing, structure and procedures; not a finding of misconduct or completed evaluation. CIGIE under § 424 has an Integrity Committee for qualifying oversight misconduct, not a general appellate body. Independence includes appointment, tenure, funding, operational discretion, evidence access, publication and corrective authority.
+
+[31 U.S.C. Chapter 7](https://uscode.house.gov/us/usc/t31/subtitleI-chapter7.html) provides GAO expenditure investigation (§ 712), access (§ 716), evaluation (§ 717), reports (§ 719) and agency responses (§ 720). Written action taken or planned is due before the 181st day after a recommendation report to designated committees and GAO, with applicable subsequent appropriations reporting. A response does not guarantee adoption or implementation.
+
+[GAO-27-108744](https://www.gao.gov/products/gao-27-108744), November 2026, examines federal prison natural deaths and family communication. Approximately 3,000 natural-cause deaths were reported across FY2016–2025. The 45% healthcare deficiency figure concerns 111 of 244 FY2024 records for deaths classified as natural or unknown, not all ten years or a proportion proved preventable. Thirteen recommendations address notification documentation and monitoring, information for families including autopsy requests, timely mortality reviews, corrective recommendations, tracking and national trend analysis. GAO also identified 42 FY2024 natural or unknown death cases in which facility mortality reviews contained recommendations but secondary physician reviews contained none. This establishes a documentation gap, not necessarily a failure to implement every recommendation. Natural-cause determination can coexist with healthcare deficiencies. This federal comparator is not a finding about local deaths.
+
+The [GAO DCRA report, GAO-22-106033](https://www.gao.gov/products/gao-22-106033), illustrates two distinct responses to one reporting problem: OJP's compliance-plan recommendation was reported closed–implemented after December 2023 guidelines and grant implementation-plan requirements; the congressional matter concerning recurring analysis/publication remained open in earlier research, with H.R. 5361 (119th Congress) identified as a potential vehicle. Verify current dispositions and legislative status. Closing a recommendation does not prove nationwide compliance.
+
+APA §§ 701, 702, 704 and 706 address reviewability, sovereign immunity, final action and relief. *Norton v. Southern Utah Wilderness Alliance*, 542 U.S. 55 (2004), limits § 706(1) compulsion to discrete legally required actions. *Heckler v. Chaney*, 470 U.S. 821 (1985), establishes a presumption against review of enforcement inaction subject to relevant exceptions. 28 U.S.C. § 1361 mandamus is exceptional, not a general means of compelling criminal investigation. *Trump v. Mazars*, 591 U.S. 848 (2020), addresses congressional inquiry tied to legitimate legislative purpose; correspondence, authorised subpoena, statutory reporting, appropriations and enacted law have different legal force. See Congressional Scrutiny for chronology.
+
+North Carolina [Chapter 147 Article 5A](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_147/Article_5A.html) provides audit and programme examination, including § 147-64.6; not medical appeal. [Georgia OIG](https://oig.georgia.gov/about-office/frequently-asked-questions) excludes various county and municipal matters. Mississippi local oversight requires further jurisdiction-specific examination. Financial audit, professional discipline, independent medical review, police accountability and grant enforcement are separate.
+
+| Correction stage | Documentary evidence |
+|---|---|
+| Finding and recommendation | Original evidence, scope and required action |
+| Management decision | Owner, response, deadline and resources |
+| Implementation | Changed policy and actual operational practice |
+| Independent verification | Evidence, closure reasons and residual deficiencies |
+| Sustainability | Subsequent outcomes and continued protection |
+
+Potential reform questions include independent DOJ attorney oversight, recurring custody-death analysis, equitable access to forensic review, pre-charge participation remedies, accreditation, surveillance, AI evidence rules, discriminatory-effects protection and continuing correction. First establish whether existing authority, accessibility, capacity, coordination, enforceability or oversight is deficient; only then identify any genuinely absent authority. Unknown remains a valid classification.
+
+*Research note: The GAO mortality report, FY2024 denominator and 42-case finding were rechecked during the restoration work. Earlier oversight announcements, recommendation dispositions and legislative status are not all newly verified. No audit recommendation is treated as completed merely because it was accepted.*
 
 ## 🧮 How Error And Racial Disparity Compound Through A System
 
@@ -616,6 +861,8 @@ These comparative legal and institutional studies illustrate the scope and limit
 
 ### Constitutional Limits On Affirmative Protection
 
+The comparative police-protection decisions distinguish discriminatory provision of services from causation of the underlying death; municipal policy and training liability have separate elements. See **Comparative constitutional jurisprudence** in the main discussion for the substantive findings and source limitations.
+
 <details>
 <summary>01 — Research Question And Primary Sources</summary>
 
@@ -654,6 +901,8 @@ Examine intake, comparable responses, applicable statutory duties, clinical serv
 </details>
 
 ### Discriminatory Administration Of Existing Law
+
+Disparity may inform purpose, but constitutional liability requires the applicable proof of discriminatory intent. The forensic experiment does not isolate race from other context. See **Comparative constitutional jurisprudence** in the main discussion for the substantive findings and source limitations.
 
 <details>
 <summary>01 — Research Question And Primary Sources</summary>
@@ -694,6 +943,8 @@ Compare similarly situated reports, urgency, staff allocation, specialist examin
 
 ### Federal Criminal Civil-Rights Investigative Authority
 
+The statutory certification requirement does not extinguish investigation; receipt, assessment, referral, prosecution and closure are separate dispositions. See **Criminal elements, certification and federal screening** in the main discussion for the substantive findings and source limitations.
+
 <details>
 <summary>01 — Research Question And Primary Sources</summary>
 
@@ -732,6 +983,8 @@ Seek intake, assessment, assistance, referral, opening, certification, declinati
 </details>
 
 ### Pattern-Or-Practice Enforcement
+
+Seattle, Minneapolis, Louisville, Lexington and Rankin County illustrate distinct remedial and closure positions; withdrawal is not verified compliance. See **Systemic enforcement in practice** in the main discussion for the substantive findings and source limitations.
 
 <details>
 <summary>01 — Research Question And Primary Sources</summary>
@@ -772,6 +1025,8 @@ Seattle: judicial termination comparator; Minneapolis: separate state settlement
 
 ### Federal Financial Assistance And Nondiscrimination
 
+Title VI termination safeguards and Coverdell external-investigation certification provide concrete documentary routes, contingent on recipient coverage. See **Funding procedure and forensic accountability** in the main discussion for the substantive findings and source limitations.
+
 <details>
 <summary>01 — Research Question And Primary Sources</summary>
 
@@ -810,6 +1065,8 @@ Trace award, pass-through, subaward, assurance, complaint, monitoring and correc
 </details>
 
 ### Medicolegal Reconsideration And Independent Examination
+
+Mississippi, North Carolina and Georgia distinguish examination, reconsideration and certification amendment; Maryland provides a selected-case independent review comparator. See **Priority medicolegal jurisdictions and routes to correction** in the main discussion for the substantive findings and source limitations.
 
 <details>
 <summary>01 — Research Question And Primary Sources</summary>
@@ -850,6 +1107,8 @@ Maryland audit is a selected-case comparator, not a national error rate. NC OCME
 
 ### Family And Victim Participation Rights
 
+Pre-charge services, procedural rights, administrative complaints and state notification triggers must be examined separately. See **Practical family, witness and accessibility protections** in the main discussion for the substantive findings and source limitations.
+
 <details>
 <summary>01 — Research Question And Primary Sources</summary>
 
@@ -888,6 +1147,8 @@ Check state-specific activation, notifications, accessible communication, protec
 </details>
 
 ### Evidential Preservation And Scientific Reliability
+
+Record creation, retention, technical authentication, substantive accuracy and independent correction are different assurance functions. See **Records, preservation and automated decision provenance** in the main discussion for the substantive findings and source limitations.
 
 <details>
 <summary>01 — Research Question And Primary Sources</summary>
@@ -928,6 +1189,8 @@ Identify original material, custodian, retention, chain of custody, validation, 
 
 ### Independent Oversight And Corrective Action
 
+GAO mortality review illustrates deficiencies and recommendation propagation even where the cause of death is natural; a response is not completed correction. See **Oversight powers and documented corrective pathways** in the main discussion for the substantive findings and source limitations.
+
 <details>
 <summary>01 — Research Question And Primary Sources</summary>
 
@@ -966,6 +1229,8 @@ GAO November 2026 prison review identifies shortcomings in family communication 
 </details>
 
 ### Existing Authority Producing Effective Institutional Improvement
+
+The DCRA comparator distinguishes a reported implemented executive recommendation from an open congressional matter; current disposition requires verification. See **Oversight powers and documented corrective pathways** in the main discussion for the substantive findings and source limitations.
 
 <details>
 <summary>01 — Research Question And Primary Sources</summary>
@@ -1680,6 +1945,7 @@ The research brings together constitutional and statutory authority, judicial de
 | 2026-12-28 | Distinguished research already undertaken from remaining source, applicability and independent review requirements. |
 | 2026-12-28 | Added individual explanatory research notes to the authority index and clarified the scope of the institutional matrices. |
 | 2026-12-28 | Replaced blank assessment forms with research-informed guidance, distinguishing established frameworks from case-specific findings. |
+| 2026-12-28 | Restored detailed legal, medicolegal, scientific, family, records, public-health and oversight research; retained source-specific limitations and expanded comparative studies. |
 
 The present conclusion is deliberately exact. Substantial authority already exists. That does not prove that it applied in every case, that institutions used it adequately or that existing law is sufficient. It means the research must not let institutions hide an implementation failure inside a demand for another statute, or hide a genuine legal gap behind a list of powers that affected people cannot reach.
 
