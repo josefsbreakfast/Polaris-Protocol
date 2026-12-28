@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-28 19:09:29 UTC_
+_Generated on 2026-12-28 19:14:07 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -5470,9 +5470,20 @@ _Generated on 2026-12-28 19:09:29 UTC_
       - [`🧶_index_openly_disclose_deliberately.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🔐_Context_Sovereignty/🧶_index_openly_disclose_deliberately.md)
     - [**🕸️_Reindexing_The_Commons/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/)
       - [`README.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/README.md)
-      - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/notes.txt)
+      - [`🌍_multilingual_craft_indexing.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/🌍_multilingual_craft_indexing.md)
+      - [`🌐_independent_domains.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/🌐_independent_domains.md)
+      - [`🏷️_hashtags_taxonomies_and_metadata.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/🏷️_hashtags_taxonomies_and_metadata.md)
+      - [`📋_community_indexing_projects.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/📋_community_indexing_projects.md)
+      - [`📚_community_curated_directories.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/📚_community_curated_directories.md)
       - [`🔍_reclaiming_the_indexing_layer.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/🔍_reclaiming_the_indexing_layer.md)
+      - [`🔍_seo_for_the_commons.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/🔍_seo_for_the_commons.md)
+      - [`🕸️_modern_webrings.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/🕸️_modern_webrings.md)
       - [`🕸️_where_there_is_slop_reindex.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/🕸️_where_there_is_slop_reindex.md)
+      - [`🗃️_consensual_archiving.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/🗃️_consensual_archiving.md)
+      - [`🛠️_directory_building_toolkit.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/🛠️_directory_building_toolkit.md)
+      - [`🧪_physically_verified_resources.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/🧪_physically_verified_resources.md)
+      - [`🧭_discoverability_is_not_extractability.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/🧭_discoverability_is_not_extractability.md)
+      - [`🧿_provenance_and_technical_authority.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/🧿_provenance_and_technical_authority.md)
     - [**🛠️_Engineering_Our_Own_Tools/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🛠️_Engineering_Our_Own_Tools/)
       - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/🛠️_Engineering_Our_Own_Tools/notes.txt)
     - [**🤖_Teaching_Machines_Craft/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/)
