@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-28 15:07:17 UTC_
+_Generated on 2026-12-28 16:23:07 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -2924,6 +2924,7 @@ _Generated on 2026-12-28 15:07:17 UTC_
       - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀♻️_The_Body_In_The_Loop/notes.txt)
       - [`🌳_old_man_willow_is_just_a_fairy.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀♻️_The_Body_In_The_Loop/🌳_old_man_willow_is_just_a_fairy.md)
       - [`🌺_the_opium_empire_has_telemetry.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀♻️_The_Body_In_The_Loop/🌺_the_opium_empire_has_telemetry.md)
+      - [`🍅_edna_and_her_tomatoes.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀♻️_The_Body_In_The_Loop/🍅_edna_and_her_tomatoes.md)
       - [`🎼_musical_hierarchies.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀♻️_The_Body_In_The_Loop/🎼_musical_hierarchies.md)
       - [`🔮_how_to_vibe_summon_a_code_demon.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀♻️_The_Body_In_The_Loop/🔮_how_to_vibe_summon_a_code_demon.md)
     - [**🫀🕸️_Information_Is_Experienced/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/)
