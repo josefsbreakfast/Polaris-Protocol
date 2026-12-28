@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-28 21:17:36 UTC_
+_Generated on 2026-12-28 21:18:54 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1909,7 +1909,26 @@ _Generated on 2026-12-28 21:17:36 UTC_
           - [`📋_outstanding_financial_architecture_research.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💰_Financial_Architecture/📋_outstanding_financial_architecture_research.md)
           - [`📚_financial_architecture_evidence_register.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💰_Financial_Architecture/📚_financial_architecture_evidence_register.md)
         - [**📜_Constitutional_Consolidation/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/)
+          - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/README.md)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/notes.txt)
+          - [`⚖️_corporate_powers_and_commercialisation.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/⚖️_corporate_powers_and_commercialisation.md)
+          - [`⚖️_independence_and_financial_dependence.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/⚖️_independence_and_financial_dependence.md)
+          - [`⚖️_systemic_accountability_and_governance_rights.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/⚖️_systemic_accountability_and_governance_rights.md)
+          - [`⚖️_transaction_validity_and_legal_remedies.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/⚖️_transaction_validity_and_legal_remedies.md)
+          - [`🏛️_democratic_and_cultural_functions.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/🏛️_democratic_and_cultural_functions.md)
+          - [`🏛️_participatory_governance_and_editorial_independence.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/🏛️_participatory_governance_and_editorial_independence.md)
+          - [`👑_the_royal_charter.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/👑_the_royal_charter.md)
+          - [`👥_public_engagement_and_audience_representation.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/👥_public_engagement_and_audience_representation.md)
+          - [`📉_cumulative_depletion_and_practical_irreversibility.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/📉_cumulative_depletion_and_practical_irreversibility.md)
+          - [`📋_outstanding_constitutional_research.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/📋_outstanding_constitutional_research.md)
+          - [`📚_constitutional_evidence_register.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/📚_constitutional_evidence_register.md)
+          - [`📜_the_constitutional_position_of_the_bbc.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/📜_the_constitutional_position_of_the_bbc.md)
+          - [`📡_audience_disengagement_and_minority_alienation.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/📡_audience_disengagement_and_minority_alienation.md)
+          - [`🔤_semantic_and_information_integrity.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/🔤_semantic_and_information_integrity.md)
+          - [`🛠️_preventative_constitutional_safeguards.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/🛠️_preventative_constitutional_safeguards.md)
+          - [`🛡️_constitutional_continuity.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/🛡️_constitutional_continuity.md)
+          - [`🧬_institutional_capital_and_capability_transfers.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/🧬_institutional_capital_and_capability_transfers.md)
+          - [`🧿_constitutional_position_assessment.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/🧿_constitutional_position_assessment.md)
         - [**🔤_Semantic_Integrity_Consolidation/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🔤_Semantic_Integrity_Consolidation/)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🔤_Semantic_Integrity_Consolidation/notes.txt)
         - [**🕸️_Information_Sovereignty/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🕸️_Information_Sovereignty/)
