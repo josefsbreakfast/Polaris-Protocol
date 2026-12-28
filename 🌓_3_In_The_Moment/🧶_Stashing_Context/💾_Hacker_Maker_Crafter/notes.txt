@@ -1,0 +1,40 @@
+💾_Hacker_Maker_Crafter/notes.txt
+
+README.md
+Introduce the overlapping histories and technical practices of hacker, maker and craft communities.
+
+💾_we_were_always_here.md
+Recover women's and marginalised communities' historical participation in computing and technical making.
+
+📠_faxing_patterns.md
+Investigate pre-web pattern exchange through fax, post and other distributed communication technologies.
+
+📡_usenet_and_mailing_lists.md
+Document early online craft communities, technical discussion, troubleshooting and knowledge exchange.
+
+📓_the_livejournal_generation.md
+Examine LiveJournal-era craft communities, personal documentation, tutorials and informal technical education.
+
+🧵_craftster_and_the_indie_craft_web.md
+Investigate Craftster and independent craft websites as infrastructures for experimentation and peer education.
+
+🧶_the_emergence_of_ravelry.md
+Trace Ravelry's development, practitioner-informed technical design and contribution to pattern discovery and project documentation.
+
+🗃️_the_lost_craft_internet.md
+Investigate disappearing websites, abandoned platforms, broken links and the loss of independently produced craft knowledge.
+
+🛠️_shared_technical_cultures.md
+Compare debugging, repair, experimentation and iterative development across computing, electronics and textile practice.
+
+💻_from_usenet_to_cyberdecks.md
+Explore continuities between early computing communities and contemporary independent hardware experimentation.
+
+🐧_open_source_and_hardware_autonomy.md
+Examine open-source software, open hardware, repairability and independent technical infrastructure.
+
+📰_women_in_technology_journalism.md
+Recover women's documented contributions to technology journalism, technical communication and computing culture.
+
+🧿_participation_is_not_visibility.md
+Distinguish technical participation from public visibility, institutional recognition, commercial dominance and historical documentation.
