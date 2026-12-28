@@ -1,10 +1,23 @@
 # 💎 Context as collective bargaining power
-**First created:** 2026-12-19 | **Last updated:** 2026-12-19  
+**First created:** 2026-12-19 | **Last updated:** 2026-12-28  
 *An examination of operational context within physical and computational loop engineering, the labour required to make that context computationally usable, and the potential collective bargaining power of craft communities.*
 
 ---
 
-## 🧬 What we mean by context in loop engineering
+## 🛰️ Orientation
+
+This node begins with knitting because it gives us a material system in which the consequences of contextual decisions can be inspected. Its argument extends to the terms on which specialist communities participate in computational development. We are not proposing that every community possesses the same kind of knowledge, or that all knowledge must become a commercial asset. We are asking who determines the purpose, conditions and beneficiaries of additional work that makes knowledge computationally usable.
+
+The revision integrates the analytical work of the seven-phase Stashing Context programme. Completion of research-task coverage is not completion of empirical verification. The models below are explanatory or proposed evaluation frameworks; no new physical trials, model benchmarks, commercial negotiations or practitioner surveys have been conducted for this revision.
+
+## ✨ Key Features
+
+- Operational context, contextual selection and embodied engineering as distinct from mere information possession.
+- The costs of codification, corrective engineering and validation, and the conditions under which these may create negotiating leverage.
+- Purpose-specific disclosure, distributed stewardship and independent productive capacity.
+- Legitimate representation, accessible participation and the right to decline commercial collaboration without abandoning the commons.
+
+## 🧬 What We Mean by Context in Loop Engineering
 
 Before we discuss the economic value of context, we need to be rather specific about what we mean by it. We are not simply talking about the history of knitting, the contents of somebody's pattern library or the general knowledge accumulated by a community. We mean context in the operational sense: the relevant conditions, relationships and constraints that inform the selection, execution and evaluation of an operation within a system.
 
@@ -28,7 +41,7 @@ Throughout this essay, operational context refers to the conditions and relation
 
 A context window, by contrast, is the capacity available for model input during inference. It is one possible means of supplying contextual information, not a synonym for operational context itself. Model parameters, external memory, retrieval systems and physical sensors are also distinct mechanisms. We will need these distinctions if we are to discuss what we are actually being asked to give away.
 
-## 🧠 Context selection is a technical operation
+## 🧠 Context Selection Is a Technical Operation
 
 Consider the instruction *knit two together*. It is short enough to fit into a very small context window. That does not mean that the engineering problem it addresses is equally small.
 
@@ -55,7 +68,13 @@ The expertise is not simply the ability to perform the stitch. It includes knowi
 
 This is why we should be careful when somebody describes the work of an experienced craftsperson as supplying content. Identifying the dependencies that matter to a technical operation is itself technical work. A useful explanation of why one decrease works in one construction but not another may be considerably more valuable to an engineering project than another thousand photographs of decreases.
 
-## 💎 Recognising the contextual resources we already possess
+### Context Selection And Material Feedback
+
+A representation of the state is not the state itself. An observation can be incomplete, noisy or dependent on the instrument and practitioner. We can express this schematically as $O_t=H(S_t,Q_t)+\epsilon_t$, where $Q_t$ denotes observation conditions. The next decision may depend on what has been learnt from that observation, not merely on the previous instruction. A working record can be updated as $K_{t+1}=U(K_t,O_t,A_t,S_{t+1})$. Neither equation implies that a machine has learnt simply because it has received feedback.
+
+The distinction matters when a computational system proposes an operation and a person carries it out. A successful result after practitioner intervention is evidence about the combined process, not necessarily about the unassisted system. The original proposal, intervention, physical outcome and remaining uncertainty should be recorded separately. A stitch-count check may establish arithmetic consistency without establishing orientation, connectivity, material suitability or fit.
+
+## 💎 Recognising the Contextual Resources We Already Possess
 
 Craft communities have accumulated operational expertise through repeated interaction with physical materials. Some of it is explicitly taught. Some is acquired through observation, imitation and experimentation. Some is sufficiently habitual that the practitioner may struggle to explain how she knows that something is about to go wrong.
 
@@ -67,7 +86,13 @@ There is a reason why watching somebody perform an operation is not necessarily 
 
 We should not confuse the absence of formal technical credentials with the absence of technical expertise. Nor should we assume that the people who have historically been paid to describe engineering are necessarily the only people capable of doing it. Our argument is not that one gender possesses superior intelligence. It is that social recognition and technical competence have never been interchangeable measurements.
 
-## 🧶 The stash is not the product
+### Competence Before Credentials
+
+The historical research programme places the Arts and Crafts movement, swadeshi and khadi, punk DIY and the early craft internet alongside the changing classification of textile work. These are distinct histories, not interchangeable political movements. Their relevance is the question of who controls productive knowledge, tools and distribution, and who is recognised as a technical worker. Historical claims about particular trades, gender transitions and regional institutions still require source-specific verification.
+
+A practitioner can reason proportionally, geometrically or topologically without using the notation employed in a mathematics department. Conversely, familiarity with notation does not establish material competence. We should recognise the ability to explain, demonstrate, diagnose and validate a relationship without making an academic credential the sole admissible evidence of expertise. Nor should recognition require a person to undertake unpaid commercially useful tests.
+
+## 🧶 The Stash Is not the Product
 
 Fortunately, we already have considerable experience in accumulating valuable resources without any immediate intention of putting them into production. Buying yarn and using yarn are, as many of us have established through extensive independent research, two entirely separate hobbies.
 
@@ -81,7 +106,24 @@ None of this means that machines cannot acquire the necessary competence. It mea
 
 The existence of our knowledge does not mean that we have already undertaken that additional work. The existence of our stash does not constitute consent to somebody else's project.
 
-## 🤖 A bigger stash does not make you a better knitter
+### From Possession To Productive Capability
+
+| Stage | Distinct work or condition |
+|---|---|
+| Possession | Knowledge held by a person or community. |
+| Articulation | Making an implicit relationship explicit. |
+| Codification | Expressing it in a representation suitable for a specified purpose. |
+| Implementation | Incorporating the representation into a working process or tool. |
+| Validation | Establishing what works, under which conditions, and with what limitations. |
+| Deployment | Making the capability available in an operational setting. |
+| Maintenance | Correcting, updating and preserving the capability. |
+| Utilisation | Actual application of the capability to a task. |
+
+These stages can overlap or recur. None establishes the next by itself. An annotated pattern is not necessarily executable; an executable pattern is not necessarily physically valid; a validated tool is not necessarily commercially deployed. The labour and permissions associated with each stage may differ.
+
+This is also why a tutorial freely offered to another knitter need not be treated as an offer to undertake every subsequent stage for a commercial developer. The tutorial can remain free. The research commission can still be paid.
+
+## 🤖 A Bigger Stash Does not Make You a Better Knitter
 
 There is a particularly entertaining complication in the computational acquisition of context: having more information available does not necessarily mean that a system becomes better at using it.
 
@@ -97,7 +139,15 @@ The proposition worth investigating is that increasing access to information may
 
 A bigger yarn stash does not automatically produce a better jumper. Apparently, this is a lesson civilisation may need to learn in more than one department.
 
-## 💰 The cost of acquiring operational context
+### Effective Context And Dependency Preservation
+
+For a specified task family $T$, system configuration and reliability threshold $\tau$, we can define a conservative effective capacity as the largest tested input length for which performance meets the threshold at that length and all shorter tested lengths. This is a proposed measurement convention, not a universal property of a model. Repeated trials, input composition, position of relevant evidence, retrieval conditions and uncertainty must be reported. Performance need not decline monotonically with length.
+
+A useful context-selection process preserves units, dependencies, exceptions, material conditions, version information, practitioner decisions and unresolved contradictions. Compression that retains a stitch count but loses the condition under which it applies may preserve words whilst destroying operational usefulness. Retrieval success, arithmetic success, structural success and physical success therefore need separate measures.
+
+The relevant comparison is between complete workflows: conventional practice, specialist deterministic tools, language-model assistance and integrated systems. Count preparation, operation, verification, correction and recovery, including physical work where it differs. An apparently rapid answer that requires an afternoon of corrective labour is not necessarily a rapid solution. No comparative performance result is claimed here.
+
+## 💰 The Cost of Acquiring Operational Context
 
 Consider a tool we might actually want: software that helps us adapt a garment to our own measurements, needle tension, chosen yarn, stitch architecture and preferred fit. It would be rather nice to have such a tool. We do not need to pretend otherwise in order to discuss the terms under which it is developed.
 
@@ -120,7 +170,21 @@ That does not mean we own the laws of physics. It means that identifying, repres
 
 The value of a contribution cannot be inferred solely from the cost of producing it. Commercial demand, alternatives and the reliability of the contribution also matter. Nevertheless, the cost of acquiring equivalent expertise is a reasonable starting point for investigating its economic significance.
 
-## ♻️ Do not negotiate against yourself
+### Acquisition Cost Is Not The Price Of Knowledge
+
+A provisional cost model for a specified codification project is
+
+$$
+C_{cod}=\sum_i h_i r_i+M+E+V+O
+$$
+
+where hours and rates describe distinct labour activities, $M$ materials, $E$ equipment, $V$ separately accounted validation and $O$ overhead. Avoid double counting validation labour already included in the sum. This is a costing framework, not an estimate of market value or a prescribed wage.
+
+For illustration, eighteen hours of specialist work at an assumed £30 per hour, £45 of materials and £15 of equipment costs total £600. This is a fictional commission, not evidence of prevailing rates. It excludes any separately negotiated licence, exclusivity, maintenance or benefit-sharing arrangement.
+
+Replacement cost asks what equivalent capability would cost to obtain elsewhere. Opportunity cost asks what the practitioner forgoes. Commercial value depends on demand and the application. Compensation is what is actually agreed and paid. Bargaining power concerns the ability to influence those terms. These are related but not interchangeable quantities. An expensive failed experiment can be commercially unhelpful; a short diagnostic intervention can save considerable development work. Neither observation establishes a universal price.
+
+## ♻️ Do not Negotiate Against Yourself
 
 Suppose an AI-generated knitting pattern contains an instruction that cannot produce the intended structure. A practitioner attempts it, discovers the problem and explains the failure. She identifies the missing contextual relationship, proposes a correction and tests it physically.
 
@@ -152,7 +216,25 @@ We should continue to teach one another, protect consumers and share useful info
 
 Where there is slop, we can re-index. We can direct people towards reliable resources, strengthen our own networks and decide what problems we actually want to solve. We do not have to allow the failures of somebody else's product to determine the entire direction of our technical labour.
 
-## 🕸️ Individual expertise, collective engineering capacity
+### Corrective Engineering And The Evidence Chain
+
+Record the original output and version, initial assessment, physical attempt, intervention, revised operation, validation conditions and limitations. Distinguish a negative finding from an inconclusive trial. Competently performed work should not become unpaid merely because the result is negative. An unsuccessful experiment is not necessarily unsuccessful work.
+
+The commercial question requires five separately evidenced stages:
+
+| Stage | Evidence required |
+|---|---|
+| E1 — Contribution | What was actually produced or disclosed, by whom and when? |
+| E2 — Collection | Was the contribution acquired by the relevant organisation or system? |
+| E3 — Authorisation | What permission, licence, agreement or other applicable legal basis governed the relevant activity? |
+| E4 — Utilisation | Was it used for retrieval, evaluation, training, product correction or another specified purpose? |
+| E5 — Benefit | What attributable benefit, if any, resulted, and to whom? |
+
+These are evidential distinctions, not a claim that authorisation always occurs after collection or that consent is the only possible legal basis. Evidence at one stage does not establish the others. No particular developer's collection, utilisation or benefit is established by the examples in this node. There is no evidence here that defective patterns are intentionally generated to induce unpaid correction, and no calculated cost constitutes a debt owed by a particular company.
+
+A consumer warning, a voluntary community explanation and a commissioned comparative engineering report can coexist. We can protect one another without treating every defective product as a research assignment.
+
+## 🕸️ Individual Expertise, Collective Engineering Capacity
 
 The contextual expertise of craft communities is distributed. One practitioner may understand a particular fibre exceptionally well. Another may have extensive experience of adapting garments for different bodies. Another may know construction techniques that are rarely documented in the language of the commercial developer.
 
@@ -164,7 +246,15 @@ We can make it easier for a person to find a reliable teacher, a specialist patt
 
 This is also why collective capacity does not require a single institution to possess everybody's knowledge. A distributed commons can remain distributed. The relationships between its participants are part of its strength, and those relationships should not be confused with a mandate to sell their expertise.
 
-## ⚖️ What actually creates bargaining power?
+### Discoverability Without Compulsory Disclosure
+
+A directory may identify a specialist, language, technique, resource version and access route without publishing the underlying technical archive. Provenance should distinguish the source of an assertion, the version examined, the operation tested and the conditions of validation. A link is not a licence; a licence is not a physical validation certificate.
+
+Independent domains, portable records and community-curated indexes are possible ways to reduce dependence on a single discovery intermediary. Metadata-only indexing is a useful default where appropriate, not a requirement to expose private metadata. Archiving, full-text redistribution, embedding generation, retrieval and training require separate consideration. Existing lawful uses and licences remain relevant. The objective is reliable discovery and meaningful choice, not deceptive indexing or obstruction of independent research.
+
+A collective can provide shared discovery, commissioning administration, translation and validation infrastructure without claiming ownership of its members' background knowledge. Membership does not constitute a mandate to negotiate every use of that knowledge.
+
+## ⚖️ What Actually Creates Bargaining Power?
 
 Possessing valuable operational expertise does not automatically give us bargaining power. We need to examine the conditions under which the expertise matters to a prospective collaborator and the conditions under which we can meaningfully decline an offer.
 
@@ -189,7 +279,17 @@ Formal collective bargaining in employment law is not identical to collective co
 
 The purpose of recognising operational context as a resource is to make negotiation possible where appropriate. It is not to announce that we have already established a monopoly over it.
 
-## 🌌 The strategic value of waiting
+### The Practical Capacity To Decline
+
+A prospective collaborator compares the cost and reliability of obtaining equivalent capability through independent discovery, existing resources, commissioned expertise or a different technical approach. Compare like outcomes, including validation, maintenance and intervention costs. A cheap but unreliable substitute is not equivalent merely because it produces an answer.
+
+For the practitioner, the relevant alternative may be paid work elsewhere, an independent project or simply not undertaking the commission. A simplified financial runway model is $T=R/(E-I)$ for reserves $R$, expenditure $E$ and recurring income $I$, when $E>I$ and the assumptions remain stable. This is an illustration of liquidity constraints, not a prescription that anyone should wait or sacrifice income. When income covers expenditure, this particular depletion model does not apply.
+
+Shared infrastructure may reduce administrative burdens, but it has costs of its own. For example, an entirely hypothetical annual budget of £18,000, offset by £6,000 of other income and shared equally by 250 members, would require £4 per member per month. It is not a forecast or an agreed membership fee. Accessibility, maintenance, governance and legal support must be included rather than treated as free labour. If collective arrangements cost more than the benefits they deliver, or reduce members' control, they require revision.
+
+The economic proposition is conditional: independent alternatives and legitimate organisation may improve negotiating capacity. It would be weakened by evidence of readily available equivalent substitutes, absent demand, excessive administrative burdens or better existing arrangements.
+
+## 🌌 The Strategic Value of Waiting
 
 We are not obliged to undertake every possible act of computational codification at the earliest moment at which it becomes technically feasible. We can continue making things, teaching one another and developing our own tools whilst we consider the conditions of additional commercial participation.
 
@@ -203,7 +303,13 @@ We should distinguish a decision not to accelerate additional commercial codific
 
 The strategy does not require the AI industry to collapse. It does not require computational systems to remain incapable of knitting. It requires us to consider whether our choices are better served by undertaking particular work now, later, independently or under negotiated conditions.
 
-## 🌍 Whose context are we negotiating with?
+### Waiting As A Choice, Not A Duty
+
+Distinguish retaining unpublished work, continuing ordinary education, preserving knowledge for future generations, undertaking independent development and accepting a commission. These choices need not be made collectively or at the same time. A community may choose open publication; an individual may need immediate paid work. Neither should be treated as betraying the other.
+
+Waiting is valuable only in relation to alternatives, costs and objectives. It may improve terms or preserve options, but it may also lose opportunities or impose hardship. No prediction about AI investment, market correction or future capability is required for the right to decline additional work.
+
+## 🌍 Whose Context Are We Negotiating With?
 
 The expertise relevant to textile engineering is not confined to affluent, English-speaking online craft communities. It is distributed across regions, materials, languages, occupations and traditions. The global distribution of textile production and the distribution of its economic rewards are not necessarily the same thing.
 
@@ -217,7 +323,15 @@ The same principle of contextual sovereignty that we claim for ourselves must ap
 
 International representation, accessible participation, translation and legitimate governance are therefore substantive engineering and economic concerns, not decorative additions to a compensation policy. Excluding practitioners can exclude the very contextual relationships a system needs to understand.
 
-## 🗝️ Sovereignty without enclosure
+### Representation, Language And Accessibility
+
+Even apparently simple notation can conceal contextual differences: UK crochet double crochet corresponds to US single crochet. Translation therefore involves operational equivalence, not just substituting words. Preserve original terminology, regional conventions, alternative labels and the conditions under which equivalence holds. Translation and validation are specialist labour.
+
+Accessible participation may require written or asynchronous communication, flexible milestones, alternative demonstrations of competence, accessible formats and advance provision of materials. A practitioner should not have to disclose a diagnosis to establish a functional requirement. International arrangements must also consider currency, payment access, connectivity, time zones and local costs rather than treating lower wages as the sole reason to commission work abroad.
+
+The same analytical questions extend to linguistic, cultural, creative and other specialist communities, but authority and rights must be determined in their own contexts. Indigenous and customary knowledge governance must not be collapsed into a generic model of individual copyright. No organisation is presumed to represent a community merely because it can locate its members.
+
+## 🗝️ Sovereignty Without Enclosure
 
 The commons is not the problem. The ability to learn from one another is one of the reasons we possess the expertise we are discussing. We should not dismantle that infrastructure in an attempt to protect ourselves from an economic model that undervalues it.
 
@@ -231,7 +345,21 @@ We should not claim ownership of mathematics, physics or the basic mechanics of 
 
 Contextual sovereignty, as used here, is the capacity to exercise meaningful discretion over additional contextual disclosure, codification and use. It is an objective for governance, not a claim that existing law already provides complete control.
 
-## 🛠️ Our alternative to somebody else's business model
+### Purpose-Specific Stewardship
+
+| Activity | Question to settle separately |
+|---|---|
+| Private project record | Who can access it, and can it remain local? |
+| Public educational resource | What has actually been published and under which terms? |
+| Research or evaluation | What material, purpose, recipients and reporting are authorised? |
+| Commercial development | What work, payment, rights and subsequent uses are agreed? |
+| Maintenance and withdrawal | What can be corrected, removed from an index or discontinued, and what cannot be recalled? |
+
+Inference, retrieval, evaluation, fine-tuning, foundation-model training, synthetic-data generation and deployment are not interchangeable purposes. Agreements should distinguish them where relevant. Background knowledge, newly commissioned work, personal information and shared infrastructure may be governed differently. Existing public-domain material, lawful independent learning and previously granted licences must be respected. Withdrawal of a listing does not guarantee deletion of copies or reversal of model influence; an open licence may not be revocable for existing compliant uses.
+
+This is a proposed governance framework, not a statement that current law supplies every requested control. Copyright, design rights, database rights, confidentiality, data protection, contract, employment and competition law require jurisdiction-specific examination. Individual consent, collective mandate and cultural authority are distinct. Detailed legal analysis belongs in the regulation and knowledge-transfer nodes.
+
+## 🛠️ Our Alternative to Somebody Else's Business Model
 
 We can use our operational expertise to develop technologies that we actually want. There is no requirement that the most useful application of computational craft should be the one currently being proposed by a large technology company.
 
@@ -245,7 +373,17 @@ We can also decide that a particular tool should be open source. Open collaborat
 
 Independent productive capacity matters even if we never negotiate with a commercial AI developer. It gives us tools, strengthens our communities and allows us to pursue the pleasure of making things. The ability to make a ridiculous handbag without becoming an unpaid research department is a perfectly respectable technological objective.
 
-## 💎 Our context, our choice
+### Independent Tools As A Credible Alternative
+
+Begin with the practitioner's problem and retain the authoritative project record separately from generated recommendations. A local-first architecture could combine structured context, deterministic arithmetic, structural checks, optional language-model assistance and physical reconciliation. Open source, open formats, open content and open governance are separate decisions.
+
+For example, a target circumference of 104 cm at 22 stitches per 10 cm implies 228.8 stitches before repeat constraints. With a repeat of eight and no other constraints, 224 stitches give approximately 101.8 cm and 232 give 105.5 cm. Neither is automatically correct: the practitioner must decide which fit and construction constraints matter, and the actual fabric must be checked. The arithmetic is illustrative, not a validated garment pattern.
+
+A proposed tool should expose assumptions, preserve versions, distinguish confirmed actions from suggestions, support correction and export, and abstain when the required context is missing. Physical validation, accessibility, privacy and maintenance belong in the design rather than being deferred until deployment. Compare existing tools before commissioning new ones; independent capacity need not mean reinventing everything.
+
+The garment should be adapted to the person. The person should not have to become a dataset in order to obtain the garment.
+
+## 💎 Our Context, Our Choice
 
 The economic argument begins with the engineering. We understand relationships between operations, physical conditions, system states and intended outcomes. We understand that the next operation occurs within a context altered by the previous one. We know how to select relevant information, respond to feedback and correct failures.
 
@@ -261,9 +399,24 @@ Our loops. Our labour. Our context. Our choice.
 
 ---
 
-## 🔬 Research and verification route
+## 🧭 From Principle To Negotiating Conditions
 
-This is a foundational argument, not a completed empirical or legal assessment. The following questions belong within the existing research programme rather than a competing roadmap.
+The following sequence is a proposed route for voluntary collaboration, not an established representative institution or a mandate to negotiate.
+
+1. Identify the problem, the required expertise and the people authorised to decide about it.
+2. Distinguish existing public resources from additional work and separately held knowledge.
+3. Agree scope, payment, materials, access, permitted purposes and reporting before useful commissioned work begins.
+4. Record original outputs, interventions, negative findings and validation limits without making payment contingent on favourable results.
+5. Agree any secondary use, maintenance, attribution, termination and subsequent commercial arrangements separately where necessary.
+6. Preserve independent alternatives, portability and the ability to decline future work.
+
+A shared service, producer cooperative, worker cooperative, federation or licensing administrator may support parts of this sequence. None is assumed to be the appropriate legal form. Representation must be voluntary, bounded and accountable. The ability to leave, the costs of administration and the risk of funder capture are design constraints. No universal mandate, exclusive claim to a technique or compulsory commercialisation follows from the argument.
+
+The nine sister nodes develop these questions in detail. This node establishes why they belong together.
+
+## 🔬 Research and Verification Route
+
+This remains a foundational argument, now expanded through analytical research integration, not a completed empirical or legal assessment. The following questions belong within the existing research programme rather than a competing roadmap.
 
 | ID | Question | Roadmap route |
 |---|---|---|
@@ -287,6 +440,41 @@ The subsequent nodes will address recognition of domain engineering, compensatio
 
 ---
 
+### Research Integration And Outstanding Evidence
+
+The seven-phase programme has completed its initial analytical coverage (84 tasks) and accelerated synthesis (21 tasks). These counts describe task coverage, not verified source counts. The CB identifiers above remain the routing keys for the original questions.
+
+| CB route | Integrated analytical work | Remaining verification |
+|---|---|---|
+| CB01–CB03 | State, operation, material feedback, contextual selection and embodied competence | Textile mechanics, historical and cognition literature; physical demonstrations |
+| CB04–CB05 | Codification lifecycle, effective context and dependency preservation | Primary computational papers, benchmark methods and task-specific results |
+| CB06–CB07 | Corrective engineering, evidence chain, acquisition and substitution costs | Documented commissions, labour rates, commercial use and benefit evidence |
+| CB08–CB09 | Distributed discovery, provenance and alternative acquisition routes | Infrastructure case studies, comparative capability and maintenance evidence |
+| CB10–CB11 | Liquidity, waiting, accessible and international participation | Labour economics, practitioner preferences and cultural authority |
+| CB12–CB13 | Purpose limitation, independent tools and anti-enclosure governance | Current jurisdiction-specific law, licensing, feasibility and practitioner-led evaluation |
+
+Preliminary literature leads for further verification include McCann and colleagues on machine knitting compilation; Liu and colleagues on *Lost in the Middle*; RULER and NoLiMa; Gebru and colleagues on *Datasheets for Datasets*; Kleppmann and colleagues on local-first software; von Hippel on sticky information; and Ostrom on commons governance. The historical and feminist economics strands require their own source apparatus. These are leads, not a verified bibliography. No benchmark percentage, prevailing wage, legal entitlement or commercial acquisition claim is derived from them here.
+
+The central propositions remain open to counterevidence: contextual expertise may be easier to acquire than anticipated; independent tools may fail to improve autonomy; collective administration may outweigh benefits; practitioners may prefer existing arrangements. The right to choose does not depend upon any particular economic hypothesis succeeding.
+
+### Sister-Node Routing
+
+| Node | Detailed responsibility |
+|---|---|
+| [🧠 Recognising Domain Engineering](./🧠_recognising_domain_engineering.md) | Competence, credentials and recognition. |
+| [💰 Compensation For Technical Knowledge](./💰_compensation_for_technical_knowledge.md) | Costing, valuation and compensation. |
+| [🧪 Fair Wages For Quality Workers](./🧪_fair_wages_for_quality_workers.md) | Testing, evaluation and corrective labour. |
+| [📜 Commercial Knowledge Transfer](./📜_commercial_knowledge_transfer.md) | Commissioning, rights and secondary uses. |
+| [🌍 International Craft Representation](./🌍_international_craft_representation.md) | Language, cultural authority and international participation. |
+| [🕸️ Protections For Marginalised Practitioners](./🕸️_protections_for_marginalised_practitioners.md) | Accessibility and unequal negotiating conditions. |
+| [⚖️ Regulation And Negotiating Conditions](./⚖️_regulation_and_negotiating_conditions.md) | Applicable law and proposed safeguards. |
+| [🏛️ Cooperative Governance Models](./🏛️_cooperative_governance_models.md) | Shared infrastructure and accountable representation. |
+| [🐦‍🔥 Terms Of Future Collaboration](./🐦‍🔥_terms_of_future_collaboration.md) | Practical terms for voluntary partnerships. |
+
+Sibling filenames are confirmed by the author's folder inventory of 28 December; manuscript completion is not implied. Parent and foundational links retain their original destinations pending repository verification.
+
+---
+
 ## 🌌 Constellations
 💎 🧬 🧠 ⚖️ 🧶 — operational context, loop engineering, collective intellectual resources and negotiating sovereignty.
 
@@ -303,16 +491,16 @@ craft, collective bargaining, context sovereignty, operational context, loop eng
 
 > 📡 Cross-references:
 >
-> - [🧿 The importance of stashing context](../🧿_the_importance_of_stashing_context.md) — *foundational argument for retaining contextual agency*
+> - [🧿 The importance of stashing context](../🧿_the_importance_of_stashing_context.md) — *foundational argument for retaining contextual agency; original destination pending verification*
 > - [🗺️ Research roadmap](../🗺️_research_roadmap.md) — *research and verification programme*
 >
 > 🏮 Return To:
 >
-> - [⚖️ Our Context, Our Choice](./README.md) — *1up; planned*
+> - [⚖️ Our Context, Our Choice](./README.md) — *1up; folder inventory confirmed*
 > - [🧶 Stashing Context](../README.md) — *2up*
 > - [🌓 In The Moment](../../README.md) — *3up; repository destination*
 > - [🌌 Polaris Protocol — Root](../../../README.md) — *root; repository destination*
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-19_
+_Last updated: 2026-12-28_
