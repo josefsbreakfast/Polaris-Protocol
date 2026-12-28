@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-28 18:04:45 UTC_
+_Generated on 2026-12-28 18:10:10 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -5430,6 +5430,8 @@ _Generated on 2026-12-28 18:04:45 UTC_
       - [`🕸️_protections_for_marginalised_practitioners.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/🕸️_protections_for_marginalised_practitioners.md)
       - [`🧠_recognising_domain_engineering.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/🧠_recognising_domain_engineering.md)
       - [`🧪_fair_wages_for_quality_workers.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/🧪_fair_wages_for_quality_workers.md)
+    - [**🏛️_Historical_Lineages/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🏛️_Historical_Lineages/)
+      - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/🏛️_Historical_Lineages/notes.txt)
     - [`README.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/README.md)
     - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/notes.txt)
     - [`🗺️_research_roadmap.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🗺️_research_roadmap.md)
