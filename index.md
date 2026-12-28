@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-28 19:39:30 UTC_
+_Generated on 2026-12-28 19:45:24 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -5512,7 +5512,19 @@ _Generated on 2026-12-28 19:39:30 UTC_
       - [`🧮_the_cost_of_codification.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/🧮_the_cost_of_codification.md)
       - [`🧶_personalised_garment_engineering.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/🧶_personalised_garment_engineering.md)
     - [**🧬_Loop_Engineering/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🧬_Loop_Engineering/)
-      - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧬_Loop_Engineering/notes.txt)
+      - [`README.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧬_Loop_Engineering/README.md)
+      - [`♾️_mobius_construction.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧬_Loop_Engineering/♾️_mobius_construction.md)
+      - [`⚖️_friction_elasticity_and_deformation.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧬_Loop_Engineering/⚖️_friction_elasticity_and_deformation.md)
+      - [`🌀_tension_and_material_feedback.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧬_Loop_Engineering/🌀_tension_and_material_feedback.md)
+      - [`📐_gauge_as_a_mechanical_relationship.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧬_Loop_Engineering/📐_gauge_as_a_mechanical_relationship.md)
+      - [`🧩_boundary_conditions.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧬_Loop_Engineering/🧩_boundary_conditions.md)
+      - [`🧬_construction_sequence_and_state.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧬_Loop_Engineering/🧬_construction_sequence_and_state.md)
+      - [`🧬_the_physics_of_a_loop.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧬_Loop_Engineering/🧬_the_physics_of_a_loop.md)
+      - [`🧭_stitch_orientation_and_directionality.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧬_Loop_Engineering/🧭_stitch_orientation_and_directionality.md)
+      - [`🧵_from_loop_engineering_to_textile_engineering.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧬_Loop_Engineering/🧵_from_loop_engineering_to_textile_engineering.md)
+      - [`🧶_one_stitch_many_implementations.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧬_Loop_Engineering/🧶_one_stitch_many_implementations.md)
+      - [`🪡_the_mechanics_of_crochet.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧬_Loop_Engineering/🪡_the_mechanics_of_crochet.md)
+      - [`🪢_knots_loops_and_interlocking_structures.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧬_Loop_Engineering/🪢_knots_loops_and_interlocking_structures.md)
     - [**🧮_The_Maths_We_Already_Know/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🧮_The_Maths_We_Already_Know/)
       - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧮_The_Maths_We_Already_Know/notes.txt)
     - [**🧷_Punk_DIY_And_Fabriculture/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🧷_Punk_DIY_And_Fabriculture/)
