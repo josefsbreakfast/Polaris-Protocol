@@ -1,5 +1,5 @@
 # 👾 The Underground
-**First created:** 2026-12-17 | **Last updated:** 2026-12-28
+**First created:** 2026-12-17 | **Last updated:** 2026-12-28  
 *The cultural organisation of underground computing, alternative identities and prestige, technical experimentation, transgressive humour and the migration of specialist internet cultures into mainstream society.*
 
 ## 🛰️ Introduction
