@@ -1,0 +1,40 @@
+🪡_Class_Gender_And_Craft/notes.txt
+
+README.md
+Introduce the gendered and classed social classification of technical competence, labour and intellectual recognition.
+
+🧶_when_knitting_was_a_mans_trade.md
+Investigate documented male participation in professional knitting across particular historical periods and regions.
+
+⚓_fishermen_nets_and_ganseys.md
+Examine maritime textile knowledge, net construction, garment production and coastal occupational cultures.
+
+🏛️_guilds_and_apprenticeships.md
+Investigate textile guilds, apprenticeship systems, professional standards and historical recognition of competence.
+
+🪡_craft_as_feminine_accomplishment.md
+Examine needlework as a gendered accomplishment associated with particular social classes and educational expectations.
+
+🏚️_craft_as_economic_necessity.md
+Investigate textile production, repair and household making as economic necessities rather than exclusively recreational activities.
+
+🪖_knitting_for_the_troops.md
+Examine wartime knitting programmes, technical requirements, material logistics and voluntary textile production.
+
+✂️_make_do_and_mend.md
+Investigate wartime repair, rationing, resource management and material education.
+
+🏭_the_wartime_woman_as_technical_worker.md
+Examine women's wartime industrial participation, technical training, productive responsibilities and institutional recognition.
+
+🏠_the_postwar_domestication_of_expertise.md
+Investigate postwar changes in employment, domestic expectations and recognition of women's technical competence.
+
+🌍_the_global_distribution_of_textile_labour.md
+Examine international textile production, labour conditions and unequal economic recognition of productive expertise.
+
+🧮_the_social_classification_of_intelligence.md
+Investigate how gender, class, credentials and occupational categories influence perceptions of mathematical and technical intelligence.
+
+🪡_the_uncredentialled_engineer.md
+Distinguish demonstrated engineering competence from formal professional recognition and regulated qualifications.
