@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-28 20:17:08 UTC_
+_Generated on 2026-12-28 20:18:29 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -4658,7 +4658,6 @@ _Generated on 2026-12-28 20:17:08 UTC_
             - [`📊_set_case_study_evidence_register_2010_to_2026_V1.7.xlsx`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/📊_Evidence_Base/📊_set_case_study_evidence_register_2010_to_2026_V1.7.xlsx)
             - [`📊_set_case_study_evidence_register_2010_to_2026_V1.8.xlsx`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/📊_Evidence_Base/📊_set_case_study_evidence_register_2010_to_2026_V1.8.xlsx)
             - [`📊_set_case_study_evidence_register_2010_to_2026_V1.9.xlsx`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/📊_Evidence_Base/📊_set_case_study_evidence_register_2010_to_2026_V1.9.xlsx)
-          - [`%F0%9F%93%9C_existing_obligations.md.txt`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/%F0%9F%93%9C_existing_obligations.md.txt)
           - [`README.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/README.md)
           - [`⚖️_federal_enforcement.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/⚖️_federal_enforcement.md)
           - [`🏛️_congressional_scrutiny.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/🏛️_congressional_scrutiny.md)
