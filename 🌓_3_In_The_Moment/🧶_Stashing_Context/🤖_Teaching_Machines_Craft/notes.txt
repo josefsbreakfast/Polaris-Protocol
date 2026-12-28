@@ -1,0 +1,40 @@
+🤖_Teaching_Machines_Craft/notes.txt
+
+README.md
+Introduce computational acquisition, representation, execution and validation of specialist practitioner knowledge.
+
+🤖_what_ai_actually_needs_to_learn.md
+Examine the information and capabilities required for reliable computational craft.
+
+🧬_context_dependent_operations.md
+Formalise how identical instructions can require different operations depending on construction state, materials and intended outcomes.
+
+🧠_the_unwritten_pattern.md
+Investigate information omitted from conventional patterns because practitioners supply it through prior knowledge and judgement.
+
+🎮_bot_farming_is_not_gaming.md
+Use gaming automation to distinguish repetitive execution from adaptive competence and broader task capability.
+
+💃_choreography_is_not_improvisation.md
+Distinguish reproduction of prescribed sequences from adaptation to changing conditions.
+
+🌀_automating_actions_and_feedback_loops.md
+Examine operation automation, adaptive control, observation, error detection and iterative correction.
+
+👁️_multimodal_learning_and_spatial_reasoning.md
+Investigate computational interpretation of visual, textual, spatial and material information.
+
+🛠️_robotics_and_material_interaction.md
+Review textile robotics and machine knitting, distinguishing autonomous capability from assisted demonstrations.
+
+🧮_the_cost_of_codification.md
+Examine specialist labour, formalisation, experimentation, documentation and validation required for computational representation.
+
+🧪_physical_testing_and_model_validation.md
+Develop validation hierarchies, comparative benchmarks and intervention records distinguishing independent and assisted success.
+
+🧶_personalised_garment_engineering.md
+Develop garment adaptation as a constrained engineering problem involving measurements, materials, preferences and accessibility.
+
+⏳_the_limits_of_current_capability.md
+Examine contemporary computational limitations, effective context capacity and task-specific reliability while remaining open to technological progress.
