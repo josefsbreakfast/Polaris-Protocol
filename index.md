@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-28 19:14:07 UTC_
+_Generated on 2026-12-28 19:21:58 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -5485,9 +5485,32 @@ _Generated on 2026-12-28 19:14:07 UTC_
       - [`🧭_discoverability_is_not_extractability.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/🧭_discoverability_is_not_extractability.md)
       - [`🧿_provenance_and_technical_authority.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/🧿_provenance_and_technical_authority.md)
     - [**🛠️_Engineering_Our_Own_Tools/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🛠️_Engineering_Our_Own_Tools/)
-      - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/🛠️_Engineering_Our_Own_Tools/notes.txt)
+      - [`README.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🛠️_Engineering_Our_Own_Tools/README.md)
+      - [`♿_accessible_computational_craft.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🛠️_Engineering_Our_Own_Tools/♿_accessible_computational_craft.md)
+      - [`🌀_engineering_our_own_feedback_loops.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🛠️_Engineering_Our_Own_Tools/🌀_engineering_our_own_feedback_loops.md)
+      - [`🐧_open_source_craft_infrastructure.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🛠️_Engineering_Our_Own_Tools/🐧_open_source_craft_infrastructure.md)
+      - [`👗_tools_for_fashion_sovereignty.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🛠️_Engineering_Our_Own_Tools/👗_tools_for_fashion_sovereignty.md)
+      - [`💻_local_first_craft_software.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🛠️_Engineering_Our_Own_Tools/💻_local_first_craft_software.md)
+      - [`📐_gauge_and_garment_geometry.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🛠️_Engineering_Our_Own_Tools/📐_gauge_and_garment_geometry.md)
+      - [`🛠️_computational_diy.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🛠️_Engineering_Our_Own_Tools/🛠️_computational_diy.md)
+      - [`🧪_deterministic_pattern_validation.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🛠️_Engineering_Our_Own_Tools/🧪_deterministic_pattern_validation.md)
+      - [`🧬_textile_simulation.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🛠️_Engineering_Our_Own_Tools/🧬_textile_simulation.md)
+      - [`🧮_community_owned_calculators.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🛠️_Engineering_Our_Own_Tools/🧮_community_owned_calculators.md)
+      - [`🧶_personalised_pattern_adaptation.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🛠️_Engineering_Our_Own_Tools/🧶_personalised_pattern_adaptation.md)
     - [**🤖_Teaching_Machines_Craft/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/)
-      - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/notes.txt)
+      - [`README.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/README.md)
+      - [`⏳_the_limits_of_current_capability.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/⏳_the_limits_of_current_capability.md)
+      - [`🌀_automating_actions_and_feedback_loops.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/🌀_automating_actions_and_feedback_loops.md)
+      - [`🎮_bot_farming_is_not_gaming.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/🎮_bot_farming_is_not_gaming.md)
+      - [`👁️_multimodal_learning_and_spatial_reasoning.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/👁️_multimodal_learning_and_spatial_reasoning.md)
+      - [`💃_choreography_is_not_improvisation.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/💃_choreography_is_not_improvisation.md)
+      - [`🛠️_robotics_and_material_interaction.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/🛠️_robotics_and_material_interaction.md)
+      - [`🤖_what_ai_actually_needs_to_learn.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/🤖_what_ai_actually_needs_to_learn.md)
+      - [`🧠_the_unwritten_pattern.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/🧠_the_unwritten_pattern.md)
+      - [`🧪_physical_testing_and_model_validation.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/🧪_physical_testing_and_model_validation.md)
+      - [`🧬_context_dependent_operations.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/🧬_context_dependent_operations.md)
+      - [`🧮_the_cost_of_codification.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/🧮_the_cost_of_codification.md)
+      - [`🧶_personalised_garment_engineering.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/🧶_personalised_garment_engineering.md)
     - [**🧠_Embodied_Information/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🧠_Embodied_Information/)
       - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧠_Embodied_Information/notes.txt)
     - [**🧬_Loop_Engineering/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🧬_Loop_Engineering/)
