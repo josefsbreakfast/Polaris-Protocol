@@ -36,4 +36,4 @@ SET PENDING…
 
 ////////////////////////////////////////
 
-<!-- May go back to Deezer due to links breaking; if profile already available, playlist one is 🧸🫜🤖, playlist 2 🫗🍌🍜. Moving between apps whenever link integrity attacked. Apparently music is just that powerful. Also Mad Tsai’s “Stacey’s Brother” is so darkly toned and an absolute bop if you liked how killer queen went. -->
+<!-- May go back to Deezer due to links breaking; if profile already available, playlist one is 🧸🫜🤖, playlist 2 🫗🍌🍜. Moving between apps whenever link integrity attacked. Apparently music is just that powerful. Also Mad Tsai’s “stacy’s brother” is so darkly toned and an absolute bop if you liked how killer queen went, and a great mirror for the pop punk era on 🧸🫜🤖. -->
