@@ -1,0 +1,37 @@
+🧮_The_Maths_We_Already_Know/notes.txt
+
+README.md
+Introduce craft as a setting for mathematical reasoning, beginning with existing competence rather than presumed deficiency.
+
+🧮_the_woman_who_thinks_she_cannot_do_maths.md
+Develop the distinction between operational mathematical competence and familiarity with formal mathematical notation.
+
+🧠_ethnomathematics.md
+Introduce ethnomathematical scholarship and culturally situated mathematical practices.
+
+🔢_numbers_notation_and_representation.md
+Distinguish mathematical relationships from their symbolic, verbal, visual and operational representations.
+
+🧬_mathematics_as_physical_relationships.md
+Examine dimensions, repetition, symmetry, proportionality and structural constraints through material practice.
+
+🪢_the_mathematics_of_celtic_cables.md
+Analyse cable crossings, strand relationships, symmetry and repeat structures.
+
+🧶_the_mathematics_of_fair_isle.md
+Examine stranded colourwork through modularity, symmetry, repeat structures and colour distribution.
+
+📐_geometry_and_garment_construction.md
+Develop worked examples of garment dimensions, ease, shaping and geometric construction.
+
+🌀_topology_in_everyday_craft.md
+Introduce topological reasoning through loops, connectivity, orientation and textile construction.
+
+🧩_modular_arithmetic_and_pattern_repeats.md
+Formalise repeat compatibility, divisibility, remainder calculations and stitch-count constraints.
+
+⚖️_proportional_reasoning_and_scaling.md
+Examine gauge conversion, resizing, proportional adaptation and the limitations of linear scaling.
+
+🎓_teaching_the_maths_we_already_know.md
+Develop educational approaches connecting existing practitioner competence with formal mathematical representations.
