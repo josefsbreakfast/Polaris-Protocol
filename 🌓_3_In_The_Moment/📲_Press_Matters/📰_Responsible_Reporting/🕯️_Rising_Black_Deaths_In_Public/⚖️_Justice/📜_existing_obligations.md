@@ -1417,169 +1417,159 @@ This subject index identifies relevant legal authorities, professional standards
 
 ## 🛠️ Legal And Institutional Research Tools
 
-Reusable Markdown forms. Copy an individual tool into a working record; a completed enquiry is not a finding of compliance.
+Research-informed assessment guides for journalists and researchers. The tables summarise the enquiries and relevant findings developed in this publication; they are not blank progress trackers. Use them to examine particular records without treating general legal research as proof of individual compliance.
 
 **For each assessment, record:** subject; material date; jurisdiction; institution; full legal citation or authority; source; finding; limitation; verification status; outstanding action; reviewer; amendment history.
 
 ### Legal Authority Assessment
 
-| Enquiry | Evidence / finding | Status / outstanding action |
-|---|---|---|
-| Exact source and edition | — | Not examined |
-| Legal classification | — | Not examined |
-| Jurisdiction and protected population | — | Not examined |
-| Trigger and threshold | — | Not examined |
-| Required or permitted action | — | Not examined |
-| Remedy and accessibility | — | Not examined |
+| Enquiry | Research-informed guidance |
+|---|---|
+| Exact source and edition | Use the authority index and historical editions; check the operative text. |
+| Legal classification | Distinguish statutes, regulations, judgments, policy and professional guidance. |
+| Jurisdiction and protected population | Federal, state, local and Tribal coverage differs; identify the covered body and person. |
+| Trigger and threshold | Match statutory conditions to documented facts; do not assume activation. |
+| Required or permitted action | Distinguish mandatory reporting from discretionary investigation or examination. |
+| Remedy and accessibility | Identify review route, eligibility, deadlines and practical access. |
 
-**Disposition:** —  
-**Limitations and review required:** —
+*Research note: The general framework has been examined in this publication. Applying it to a particular case requires the relevant records; no individual compliance finding is implied.*
 
 ### Institutional Responsibility Record
 
-| Enquiry | Evidence / finding | Status / outstanding action |
-|---|---|---|
-| Original responsibility | — | Not examined |
-| Delegation | — | Not examined |
-| Retained responsibility | — | Not examined |
-| Responsible personnel | — | Not examined |
-| Performance evidence | — | Not examined |
-| Handover | — | Not examined |
+| Enquiry | Research-informed guidance |
+|---|---|
+| Original responsibility | Identify initial police, coroner, medical examiner or healthcare responsibility under applicable law. |
+| Delegation | Check documented transfers or specialist referrals; authority does not necessarily transfer in full. |
+| Retained responsibility | Identify functions retained after referral, including records and communication. |
+| Responsible personnel | Identify the responsible office and material-date professional qualifications. |
+| Performance evidence | Examine actual actions, reports and decisions rather than institutional descriptions alone. |
+| Handover | Distinguish dispatch, receipt, acceptance and completed action. |
 
-**Disposition:** —  
-**Limitations and review required:** —
+*Research note: The general framework has been examined in this publication. Applying it to a particular case requires the relevant records; no individual compliance finding is implied.*
 
 ### Jurisdiction And Referral Assessment
 
-| Enquiry | Evidence / finding | Status / outstanding action |
-|---|---|---|
-| Location and material date | — | Not examined |
-| Legal basis | — | Not examined |
-| Referral threshold | — | Not examined |
-| Dispatch | — | Not examined |
-| Receipt | — | Not examined |
-| Acceptance | — | Not examined |
-| Disposition | — | Not examined |
+| Enquiry | Research-informed guidance |
+|---|---|
+| Location and material date | Use the jurisdiction matrix; federal land and state jurisdiction may overlap. |
+| Legal basis | Identify applicable state law or federal criminal and civil-rights authority. |
+| Referral threshold | Distinguish mandatory notification from discretionary federal assessment. |
+| Dispatch | Obtain dated transmission and scope of referral. |
+| Receipt | Seek acknowledgement or registration; dispatch alone is insufficient. |
+| Acceptance | Establish which function was accepted and which remained with the originating body. |
+| Disposition | Distinguish assessment, investigation, prosecution review, declination and closure. |
 
-**Disposition:** —  
-**Limitations and review required:** —
+*Research note: The general framework has been examined in this publication. Applying it to a particular case requires the relevant records; no individual compliance finding is implied.*
 
 ### Mandatory Duty And Discretion Assessment
 
-| Enquiry | Evidence / finding | Status / outstanding action |
-|---|---|---|
-| Operative wording | — | Not examined |
-| Activation | — | Not examined |
-| Decision-maker | — | Not examined |
-| Exercise | — | Not examined |
-| Reasons | — | Not examined |
-| Constraints | — | Not examined |
-| Review | — | Not examined |
+| Enquiry | Research-informed guidance |
+|---|---|
+| Operative wording | Read the operative provision and relevant judicial interpretation. |
+| Activation | Establish whether the triggering circumstances existed. |
+| Decision-maker | Identify the officer or institution authorised to act. |
+| Exercise | Compare documented action with the applicable duty or discretion. |
+| Reasons | Examine recorded reasons; missing reasons are not proof of improper motive. |
+| Constraints | Check statutory exceptions, resources and applicable jurisdictional limits. |
+| Review | Identify supervisory, administrative or judicial review routes and their limitations. |
 
-**Disposition:** —  
-**Limitations and review required:** —
+*Research note: The general framework has been examined in this publication. Applying it to a particular case requires the relevant records; no individual compliance finding is implied.*
 
 ### Investigative Standards Checklist
 
-| Enquiry | Evidence / finding | Status / outstanding action |
-|---|---|---|
-| Receipt | — | Not examined |
-| Initiation | — | Not examined |
-| Planning | — | Not examined |
-| Documentation | — | Not examined |
-| Specialist involvement | — | Not examined |
-| Scientific reliability | — | Not examined |
-| Supervisory review | — | Not examined |
-| Closure | — | Not examined |
-| Reopening | — | Not examined |
+| Enquiry | Research-informed guidance |
+|---|---|
+| Receipt | Check intake and notification records against applicable state law and NIJ 2024 guidance. |
+| Initiation | Establish acceptance of jurisdiction, assessment threshold and recorded decision. |
+| Planning | Examine investigative plans and whether relevant alternative explanations were considered. |
+| Documentation | Check contemporaneous records, provenance, retention and hand-offs. |
+| Specialist involvement | Verify specialist referrals, qualifications and scope of examination. |
+| Scientific reliability | Compare methods, validation and interpretation with applicable NAME and laboratory standards. |
+| Supervisory review | Identify actual review, independence and corrective recommendations; approval alone is insufficient. |
+| Closure | Obtain the disposition and reasons; distinguish criminal closure from medicolegal determination. |
+| Reopening | Identify new evidence, applicable reconsideration powers and actual response. |
 
-**Disposition:** —  
-**Limitations and review required:** —
+*Research note: The general framework has been examined in this publication. Applying it to a particular case requires the relevant records; no individual compliance finding is implied.*
 
 ### Medicolegal Responsibility Assessment
 
-| Enquiry | Evidence / finding | Status / outstanding action |
-|---|---|---|
-| Jurisdiction | — | Not examined |
-| Qualifications | — | Not examined |
-| Examination authority | — | Not examined |
-| Historical standards | — | Not examined |
-| Ancillary testing | — | Not examined |
-| Interpretation | — | Not examined |
-| Uncertainty | — | Not examined |
-| Certification | — | Not examined |
-| Reconsideration | — | Not examined |
+| Enquiry | Research-informed guidance |
+|---|---|
+| Jurisdiction | Apply the state medicolegal framework and any documented transfer of jurisdiction. |
+| Qualifications | Distinguish medical licensing, specialist certification and office accreditation. |
+| Examination authority | Apply the relevant autopsy statute; mandatory and discretionary routes differ. |
+| Historical standards | Identify the edition applicable at examination; later standards inform improvement, not automatic historical breach. |
+| Ancillary testing | Examine supporting laboratory reports, method scope and limitations. |
+| Interpretation | Distinguish cause, mechanism and manner of death; preserve competing opinions. |
+| Uncertainty | Record unresolved findings rather than converting uncertainty into a definitive classification. |
+| Certification | Compare original and amended certificates with final examination reports. |
+| Reconsideration | Identify competent review, independent examination and certificate-amendment routes separately. |
 
-**Disposition:** —  
-**Limitations and review required:** —
+*Research note: The general framework has been examined in this publication. Applying it to a particular case requires the relevant records; no individual compliance finding is implied.*
 
 ### Family And Witness Rights Assessment
 
-| Enquiry | Evidence / finding | Status / outstanding action |
-|---|---|---|
-| Eligibility | — | Not examined |
-| Representation | — | Not examined |
-| Information | — | Not examined |
-| Participation | — | Not examined |
-| Accessibility | — | Not examined |
-| Safety | — | Not examined |
-| Financial access | — | Not examined |
-| Review | — | Not examined |
-| Delivery | — | Not examined |
+| Enquiry | Research-informed guidance |
+|---|---|
+| Eligibility | Apply federal or state crime-victim definitions; bereavement alone does not establish statutory status. |
+| Representation | Identify lawful representatives and applicable priority rules. |
+| Information | Check notification of rights, records access and explanations. |
+| Participation | Distinguish investigative-stage services from enforceable rights in proceedings. |
+| Accessibility | Apply relevant ADA, Section 504 and communication requirements. |
+| Safety | Record reported threats and institutional response; assess applicable retaliation protections. |
+| Financial access | Check compensation eligibility and whether independent expertise is covered. |
+| Review | Identify available complaints, reconsideration and review, including deadlines. |
+| Delivery | Verify actual notification, assistance and accommodations, not merely their availability. |
 
-**Disposition:** —  
-**Limitations and review required:** —
+*Research note: The general framework has been examined in this publication. Applying it to a particular case requires the relevant records; no individual compliance finding is implied.*
 
 ### Evidential Integrity Assessment
 
-| Enquiry | Evidence / finding | Status / outstanding action |
-|---|---|---|
-| Creation | — | Not examined |
-| Custodian | — | Not examined |
-| Collection | — | Not examined |
-| Preservation | — | Not examined |
-| Provenance | — | Not examined |
-| Accuracy | — | Not examined |
-| Automated processing | — | Not examined |
-| Disclosure | — | Not examined |
-| Correction | — | Not examined |
+| Enquiry | Research-informed guidance |
+|---|---|
+| Creation | Check whether required documentation was made; federal record duties are not universal local rules. |
+| Custodian | Identify the responsible record holder and applicable jurisdiction. |
+| Collection | Distinguish original material from copies and summaries. |
+| Preservation | Identify relevant retention schedule and any overriding preservation duty. |
+| Provenance | Examine custody, transfers, versions and digital authentication. |
+| Accuracy | Distinguish authentic records from substantively accurate records. |
+| Automated processing | Establish actual system use, human review and applicable records rules; do not presume AI involvement. |
+| Disclosure | Distinguish withheld, missing, never-created and lawfully disposed material. |
+| Correction | Trace amendments and whether downstream records were updated. |
 
-**Disposition:** —  
-**Limitations and review required:** —
+*Research note: The general framework has been examined in this publication. Applying it to a particular case requires the relevant records; no individual compliance finding is implied.*
 
 ### Existing Remedies Assessment
 
-| Enquiry | Evidence / finding | Status / outstanding action |
-|---|---|---|
-| Protective outcome | — | Not examined |
-| Responsible institution | — | Not examined |
-| Existing remedy | — | Not examined |
-| Eligibility | — | Not examined |
-| Procedure and deadline | — | Not examined |
-| Accessibility | — | Not examined |
-| Scope of relief | — | Not examined |
-| Enforcement | — | Not examined |
-| Residual gap | — | Not examined |
+| Enquiry | Research-informed guidance |
+|---|---|
+| Protective outcome | Define the correction sought: information, review, examination, amendment or institutional change. |
+| Responsible institution | Identify the body with authority to deliver that specific correction. |
+| Existing remedy | Use the remedies matrix to distinguish professional, administrative and judicial routes. |
+| Eligibility | Check standing, statutory coverage and representative status. |
+| Procedure and deadline | Verify applicable filing deadlines and preliminary complaint requirements. |
+| Accessibility | Assess cost, disability, language and safety barriers. |
+| Scope of relief | Distinguish recommendation, binding order, review and prosecution discretion. |
+| Enforcement | Examine implementation evidence and independent verification. |
+| Residual gap | Identify remaining protection unavailable through existing mechanisms. |
 
-**Disposition:** —  
-**Limitations and review required:** —
+*Research note: The general framework has been examined in this publication. Applying it to a particular case requires the relevant records; no individual compliance finding is implied.*
 
 ### Implementation, Capacity Or Reform Assessment
 
-| Enquiry | Evidence / finding | Status / outstanding action |
-|---|---|---|
-| Protective need | — | Not examined |
-| Existing authority | — | Not examined |
-| Implementation | — | Not examined |
-| Accessibility | — | Not examined |
-| Capacity | — | Not examined |
-| Coordination | — | Not examined |
-| Assurance | — | Not examined |
-| Enforceability | — | Not examined |
-| Residual authority gap | — | Not examined |
+| Enquiry | Research-informed guidance |
+|---|---|
+| Protective need | Specify the protective function and documented unmet need. |
+| Existing authority | Identify existing legal, administrative and professional authority. |
+| Implementation | Compare actual performance with activated duties and applicable standards. |
+| Accessibility | Examine whether affected people could reach and use the protection. |
+| Capacity | Examine funding, staffing, specialist availability and service delivery. |
+| Coordination | Trace referrals, ownership and retained responsibility. |
+| Assurance | Assess reviewer independence, competence, evidence access and corrective authority. |
+| Enforceability | Distinguish existing responsibility from a directly enforceable remedy. |
+| Residual authority gap | Classify a genuine legal gap only after examining existing authority and implementation. |
 
-**Disposition:** —  
-**Limitations and review required:** —
+*Research note: The general framework has been examined in this publication. Applying it to a particular case requires the relevant records; no individual compliance finding is implied.*
 
 ### Gap classification
 
@@ -1689,6 +1679,7 @@ The research brings together constitutional and statutory authority, judicial de
 | 2026-12-28 | Added the note on approaching expertise and clarified the scope and limitations of the research. |
 | 2026-12-28 | Distinguished research already undertaken from remaining source, applicability and independent review requirements. |
 | 2026-12-28 | Added individual explanatory research notes to the authority index and clarified the scope of the institutional matrices. |
+| 2026-12-28 | Replaced blank assessment forms with research-informed guidance, distinguishing established frameworks from case-specific findings. |
 
 The present conclusion is deliberately exact. Substantial authority already exists. That does not prove that it applied in every case, that institutions used it adequately or that existing law is sufficient. It means the research must not let institutions hide an implementation failure inside a demand for another statute, or hide a genuine legal gap behind a list of powers that affected people cannot reach.
 
