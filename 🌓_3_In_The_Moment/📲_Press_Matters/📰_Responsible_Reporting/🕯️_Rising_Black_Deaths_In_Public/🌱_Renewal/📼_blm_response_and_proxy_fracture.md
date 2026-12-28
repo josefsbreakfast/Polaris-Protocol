@@ -21,7 +21,7 @@ conservative? it will eventually be used on you. you have to stand up when it’
 
 all you need to do is old school conservativism or libertarianism.  
 
-Ron Swanson at 1000% at any bad actors. that’s all you have to do. but everyone else time and resource to do the bits you don’t want to say you supported for a greater good.  
+Ron Swanson at 1000% at any bad actors. that’s all you have to do. buy everyone else time and resource to do the bits you don’t want to say you supported for a greater good.  
 
 we will take care of the “lol I can’t believe you fell for that weird litter box shit dude”.  
 
