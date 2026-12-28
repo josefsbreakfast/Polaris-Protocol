@@ -35,3 +35,5 @@ SET PENDING…
   ORE                   [ STILL WAITING GET TO WORK BITCH]  
 
 ////////////////////////////////////////
+
+<!-- May go back to Deezer due to links breaking; if profile already available, playlist one is 🧸🫜🤖, playlist 2 🫗🍌🍜. Moving between apps whenever link integrity attacked. Apparently music is just that powerful. -->
