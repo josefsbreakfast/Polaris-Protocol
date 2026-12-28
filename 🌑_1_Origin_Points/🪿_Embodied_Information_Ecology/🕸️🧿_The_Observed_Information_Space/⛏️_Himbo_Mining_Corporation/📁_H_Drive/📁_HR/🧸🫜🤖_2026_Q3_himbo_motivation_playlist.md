@@ -27,7 +27,7 @@ SET PENDING…
   NOSTALGIA             [ ELEVATED ]  
   HORNY CONFUSION       [ ANTICIPATED ]  
 
-  [MONITORING ACCEPTABLE HIMBO OUTPUTS…](https://open.spotify.com/playlist/7elP7njv4IBAYe0NVO1yBs?si=HH0WqyvfTPqfognj2eyePw&utm_source=copy-link&pi=d9a7C3qcSJmjf)  
+  [MONITORING ACCEPTABLE HIMBO OUTPUTS…](https://open.spotify.com/playlist/7elP7njv4IBAYe0NVO1yBs?si=mq00ecLbRBqEkBcj9ABnug&utm_source=copy-link&pi=lVLzBLeDTkOp4)  
 
   CLUSTER               [ INITIALISED ]  
   SET                   [ PENDING ]  
