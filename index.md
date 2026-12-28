@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-28 18:10:10 UTC_
+_Generated on 2026-12-28 18:13:18 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -5432,6 +5432,12 @@ _Generated on 2026-12-28 18:10:10 UTC_
       - [`🧪_fair_wages_for_quality_workers.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/🧪_fair_wages_for_quality_workers.md)
     - [**🏛️_Historical_Lineages/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🏛️_Historical_Lineages/)
       - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/🏛️_Historical_Lineages/notes.txt)
+    - [**💾_Hacker_Maker_Crafter/**](🌓_3_In_The_Moment/🧶_Stashing_Context/💾_Hacker_Maker_Crafter/)
+      - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/💾_Hacker_Maker_Crafter/notes.txt)
+    - [**🧷_Punk_DIY_And_Fabriculture/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🧷_Punk_DIY_And_Fabriculture/)
+      - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧷_Punk_DIY_And_Fabriculture/notes.txt)
+    - [**🪡_Class_Gender_And_Craft/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🪡_Class_Gender_And_Craft/)
+      - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/🪡_Class_Gender_And_Craft/notes.txt)
     - [`README.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/README.md)
     - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/notes.txt)
     - [`🗺️_research_roadmap.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🗺️_research_roadmap.md)
