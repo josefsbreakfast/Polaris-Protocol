@@ -1,5 +1,5 @@
 # 📜 Existing Obligations
-**First created:** 2026-12-22 | **Last updated:** 2026-12-22  
+**First created:** 2026-12-22 | **Last updated:** 2026-12-28  
 *The existing legal, investigative, professional and institutional responsibilities underpinning equitable protection, civil-rights enforcement and meaningful resolution in the United States.*
 
 ---
@@ -20,7 +20,7 @@ This node therefore separates five questions that are too often collapsed:
 
 The deaths examined by this programme have different facts, locations, classifications and evidential positions. Public setting, disturbing imagery and historical resonance can create a shared community impact without establishing a shared cause, perpetrator or manner of death. A suicide classification does not remove public-health, investigative or communication responsibilities. Visual resemblance to lynching does not satisfy the statutory elements of the federal lynching offence. The answer is neither careless equivalence nor dismissive reassurance. It is careful investigation, accessible review, preserved evidence and an intelligible record of who did what.
 
-> **Legal and evidential position:** This is a substantive research framework, not legal advice and not a judicial finding. Federal authorities identified below have been checked against official sources current to the 22 December 2026 research cut-off. State, local and Tribal duties vary and require jurisdiction-specific verification. The fourteen original Section 03 tasks and their outputs still require full reconciliation. A cited power is not proof that it applied to a particular death; a professional standard is not automatically an individually enforceable right.
+> **Legal and evidential position:** This is a substantive research framework, not legal advice and not a judicial finding. The EO01–EO10 bounded research passes address all fourteen recovered Section 03 subjects. This assembly has selectively rechecked primary sources on 28 December 2026; the remaining earlier research claims are provisional pending source and material-date assurance. State, local and Tribal duties vary. Original verbatim task instructions and outputs remain unreconciled. A cited power is not proof that it applied to a particular death; a professional standard is not automatically an individually enforceable right.
 
 ## ✨ Key Features
 
@@ -43,9 +43,10 @@ The primary allocation is **Section 03 — Existing Law And Enforcement Obligati
 
 | Allocation | Function In This Node | Present Position |
 |---|---|---|
-| Section 03 | Primary legal and institutional framework | Fourteen instructions and outputs require full reconciliation |
+| Section 03 | Primary legal and institutional framework | Fourteen subjects addressed; verbatim instructions and outputs outstanding |
 | Section 02 | Congressional interpretation and scrutiny | Context only; the documentary chronology remains in Congressional Scrutiny |
-| Sections 04–05 | Federal enforcement and institutional capacity | Used to distinguish authority from exercise and resources |
+| Section 04 | Federal enforcement and institutional capacity | Authority, exercise and resources |
+| Section 05 | Historical context | Historical resonance and institutional development |
 | Sections 06–07 | Community impact, participation and protection | Used to test effective accessibility |
 | Section 09 | Evidential and technological integrity | Used where existing rules govern records, analysis and automation |
 | Section 10 | Responsible reporting | Used for communication, correction and public-record duties |
@@ -68,7 +69,7 @@ flowchart TD
     J --> R
 ```
 
-[📊 Evidence Base](../📊_Evidence_Base/) establishes what case material may be used and at what verification status. [🏛️ Congressional Scrutiny](./🏛️_congressional_scrutiny.md) records what Congress knew and asked. [⚖️ Federal Enforcement](./⚖️_federal_enforcement.md) examines how federal powers were exercised. [💰 Institutional Capacity](./💰_institutional_capacity.md) asks whether responsibility was matched by people, expertise, time and money. [🔍 Independent Oversight](./🔍_independent_oversight.md) examines assurance outside the institution whose work is disputed.
+[📊 Evidence Base](./📊_Evidence_Base/README.md) establishes what case material may be used and at what verification status. [🏛️ Congressional Scrutiny](./🏛️_congressional_scrutiny.md) records what Congress knew and asked. [⚖️ Federal Enforcement](./⚖️_federal_enforcement.md) examines how federal powers were exercised. [💰 Institutional Capacity](./💰_institutional_capacity.md) asks whether responsibility was matched by people, expertise, time and money. [🔍 Independent Oversight](./🔍_independent_oversight.md) examines assurance outside the institution whose work is disputed.
 
 This node supplies the baseline for three dependent analyses:
 
@@ -133,7 +134,7 @@ Equal protection is not exhausted by the rule that an institution must not use a
 
 *DeShaney v. Winnebago County* establishes the general federal constitutional rule that the Due Process Clause does not require the state to protect a person from private violence merely because officials knew of danger. *Town of Castle Rock v. Gonzales* holds that the plaintiff did not possess the claimed constitutional property interest in police enforcement of a restraining order. Custody, certain special relationships and circuit-specific state-created-danger doctrines require separate analysis.
 
-Those cases are limits on particular constitutional claims. They are not declarations that police, health bodies, death investigators or other institutions have no statutory, regulatory, professional or moral responsibilities. They do not convert a constitutional remedial barrier into evidence of adequate institutional performance.
+In *DeShaney*, 489 U.S. 189, 197 n.3 (1989), the Court expressly preserved equal-protection scrutiny of selective denial of protective services. See [judgment](https://supreme.justia.com/cases/federal/us/489/189/) and [*Castle Rock*, 545 U.S. 748 (2005)](https://supreme.justia.com/cases/federal/us/545/748/). Those cases are limits on particular constitutional claims. They are not declarations that police, health bodies, death investigators or other institutions have no statutory, regulatory, professional or moral responsibilities. They do not convert a constitutional remedial barrier into evidence of adequate institutional performance.
 
 ### 🗣️ Petition, Participation And Retaliation
 
@@ -169,6 +170,8 @@ This matters, and precision matters with it:
 - Suspicious circumstances, a pattern of concern or community alarm may justify careful screening, preservation and referral without satisfying the elements of the offence.
 - Whether DOJ or the FBI acted under this or related authority is an enforcement question for [⚖️ Federal Enforcement](./⚖️_federal_enforcement.md), not something the mere existence of the Act answers.
 
+The Act also added § 249(a)(6), covering qualifying conspiracies involving resulting death or serious bodily injury or specified additional aggravated conduct. The two paragraphs overlap. Section 249(b)(2) expressly preserves federal investigative authority independently of prosecution certification. [Current statutory text](https://uscode.house.gov/us/usc/t18/s249/).
+
 The Act is neither decorative proof that the problem was solved in 2022 nor a magic incantation that federalises every death. It is existing law whose scope, referral pathways, screening, use and limits can be examined.
 
 ### 🗃️ Historical Civil-Rights Cases
@@ -187,7 +190,7 @@ Title VI, 42 U.S.C. § 2000d et seq., prohibits race, colour and national-origin
 
 The regulatory position changed during this research period. DOJ announced a final rule on 9 December 2025 eliminating disparate-impact liability from its own Title VI regulations. Its public Title VI materials also record a 2024 injunction restricting enforcement of specified disparate-impact requirements in Louisiana. The underlying statutory prohibition on intentional discrimination remains. Agency-specific regulations, other departments' rules, pending litigation and the effect of later executive or judicial action require current verification before publication or case application.
 
-The responsible research response is not to pretend the uncertainty does not exist. Each analysis should state which agency's regulation, which date, which recipient and which theory of discrimination are being used.
+Subsequent final rules include [DHS, 22 June 2026](https://www.govinfo.gov/content/pkg/FR-2026-06-22/html/2026-12399.htm), [Education, 24 July 2026](https://www.govinfo.gov/content/pkg/FR-2026-07-24/html/2026-15019.htm) and [HHS, 24 July 2026](https://www.govinfo.gov/content/pkg/FR-2026-07-24/html/2026-15000.htm). These change agency-specific regulatory provisions; they do not repeal Title VI. Other agency changes and the EPA judicial restriction identified in EO04 require separate final checks. The responsible research response is not to pretend the uncertainty does not exist. Each analysis should state which agency's regulation, which date, which recipient and which theory of discrimination are being used.
 
 ### ♿ Disability And Accessibility
 
@@ -196,6 +199,10 @@ Title II of the Americans with Disabilities Act applies to state and local gover
 ### 🧭 Administrative Enforcement Is Not A Consolation Prize
 
 An administrative complaint can produce investigation, technical assistance, voluntary compliance, specific conditions, referral, suspension or termination processes. It can also be slow, opaque or inaccessible. The programme should record receipt, jurisdiction, investigative steps, findings, remedy and monitoring rather than counting the existence of a complaint form as protection.
+
+### Existing systemic enforcement and remedy
+
+Under §12601, federal civil enforcement is distinct from individual criminal responsibility and private litigation. Entered decrees, proposed decrees, negotiated settlements and local voluntary programmes differ in legal effect. The [Lexington settlement announcement](https://www.justice.gov/opa/pr/justice-department-reaches-settlement-agreement-city-lexington-mississippi-regarding) confirms an out-of-court remedy in October 2026; implementation is not established by announcement. EO03 comparators are developed in CS04.
 
 ## 🔎 Existing Investigative Responsibilities
 
@@ -259,6 +266,10 @@ The last question is **diagnostic equity**. A nominally neutral standard cannot 
 
 The United Nations' 2016 Minnesota Protocol describes international good practice for potentially unlawful deaths, including independence, impartiality, promptness, effectiveness, transparency and family participation. It is an important comparative standard, not automatically enforceable United States domestic law.
 
+### Version and scope of professional assurance
+
+EO06 distinguishes individual licensing and certification, organisational accreditation, discipline-specific laboratory scope, method validation and case review. The October 2026 NAME autopsy standards were located in indexed [original publication text](https://name.memberclicks.net/assets/docs/2026%20NAME%20Forensic%20Autopsy%20Standards.pdf); visual authentication and historical editions remain outstanding. The Maryland selected-case independent audit is a comparator, not a national error rate.
+
 ## 💾 Evidential Preservation And Technological Integrity
 
 ### 📦 Physical And Documentary Evidence
@@ -276,6 +287,10 @@ If automated triage, transcription, classification, facial recognition, risk sco
 ### 🕳️ Loss, Destruction And Spoliation
 
 Accidental loss, poor retention, negligent destruction, deliberate obstruction and lawful disposal are different findings. The programme should identify the applicable preservation rule, knowledge, timing, control, explanation and remedy rather than using *evidence was destroyed* as a conclusion without proof.
+
+### Existing AI recordkeeping
+
+[NARA AC 11.2026, 21 August 2026](https://www.archives.gov/records-mgmt/memos/ac-11-2026) addresses federal AI materials and approved disposition schedules. Record status depends on institutional use. This is not a universal duty to retain all prompts or a finding that AI was used in these cases. EO08 distinguishes technical authenticity, accuracy, disclosure and correction.
 
 ## 🫂 Complainant, Witness And Family Protections
 
@@ -323,6 +338,10 @@ Grant and assistance frameworks may impose civil-rights assurances, financial co
 
 Remedies can include technical assistance, corrective plans, special conditions, suspension, termination or referral. Cutting funds can also reduce already inadequate protective capacity. Compliance action should therefore identify how discrimination will be remedied without transferring the cost to the population that needed the service.
 
+### Existing forensic funding assurance
+
+[34 U.S.C. §10562(4)](https://uscode.house.gov/us/usc/t34/s10562/) requires a qualifying Coverdell applicant to certify an independent external-investigation mechanism for serious misconduct or negligence substantially affecting forensic integrity at covered funded facilities. Subsection (2) distinguishes medical examiner/coroner offices from the laboratory accreditation requirement. Certification is not proof of operation, accessibility or actual award coverage.
+
 ## 🔍 Independent Oversight, Review And Correction
 
 GAO may examine federal programmes and expenditure within its authority, often for Congress. Federal inspectors general conduct audits, investigations and evaluations under the Inspector General Act and department-specific arrangements. Internal professional-responsibility offices examine defined misconduct. State inspectors general, civilian oversight, professional boards, courts and administrative bodies have jurisdiction-specific roles.
@@ -339,6 +358,10 @@ Independence is not established by the word *review*. Record:
 - who monitored recommendations.
 
 Existing correction routes may include reopening, amended certification, supervisory review, administrative complaint, judicial review, civil action, compliance agreement and monitored remedial action. A mechanism is not complete when it issues a recommendation. Completion requires implementation evidence and, where appropriate, independent verification.
+
+### Correction and independent programme assurance
+
+The [November 2026 GAO federal prison mortality review](https://www.gao.gov/products/gao-27-108744) demonstrates why natural-cause classification does not preclude institutional learning. The reported 45% healthcare-deficiency figure concerns FY2024 natural-death records examined, not the entire FY2016–2025 population. [GAO’s DCRA review](https://www.gao.gov/products/gao-22-106033) distinguishes an executive compliance recommendation from a congressional matter concerning recurring study and publication. These are comparators, not SET case findings.
 
 ## 🧮 How Error And Racial Disparity Compound Through A System
 
@@ -540,96 +563,920 @@ An institution may simultaneously possess sufficient legal power, too few specia
 
 ## 📚 Documentary And Legal Case Studies
 
-The substantive case-study programme should include:
+These ten comparative studies synthesise EO01–EO10. They do not add deaths to the case register. Source links are preservation anchors, not a claim that every cited judgment or historical version was independently authenticated during assembly.
 
-1. Constitutional Limits On Affirmative Protection.
-2. Discriminatory Administration Of Existing Law.
-3. Federal Criminal Civil-Rights Investigative Authority.
-4. Pattern-Or-Practice Enforcement.
-5. Federal Financial Assistance And Nondiscrimination.
-6. Medicolegal Reconsideration And Independent Examination.
-7. Family And Victim Participation Rights.
-8. Evidential Preservation And Scientific Reliability.
-9. Independent Oversight And Corrective Action.
-10. Existing Authority Producing Effective Institutional Improvement.
-
-Each case study should use this expandable structure:
+### CS01 — Constitutional Limits On Affirmative Protection
 
 <details>
 <summary>01 — Research Question And Primary Sources</summary>
 
-- Original task and reason for inclusion.
-- Constitutional provision, statute, regulation, case, standard or institutional record.
-- Exact date, version, jurisdiction and citation.
+S03-01, 09, 10; EO01, EO09, EO10. [*DeShaney*, 489 U.S. 189 (1989)](https://supreme.justia.com/cases/federal/us/489/189/); *Castle Rock*, 545 U.S. 748 (2005); *Daniels*, 474 U.S. 327 (1986).
+
 </details>
 
 <details>
 <summary>02 — Jurisdiction, Classification And Trigger</summary>
 
-- Responsible institution and protected population.
-- Geographic, subject-matter and temporal scope.
-- Mandatory duty, discretionary power, standard, condition or guidance.
-- Conditions activating the authority.
+State action; due process and equal protection are distinct constitutional requirements. Custody and circuit-specific exceptions require separate assessment.
+
 </details>
 
 <details>
 <summary>03 — Elements, Interpretation And Limits</summary>
 
-- Required elements, mental state and evidential threshold.
-- Judicial or administrative interpretation.
-- Exceptions, immunity, standing and unresolved questions.
+No general affirmative due-process duty against private harm. Selective discriminatory denial remains a separate equal-protection question. Negligence is not automatically a constitutional violation.
+
 </details>
 
 <details>
 <summary>04 — Institutional Application And Access</summary>
 
-- Documented use or non-use.
-- Records, reasons and comparative treatment.
-- Practical accessibility and barriers.
-- Independent findings and corrective action.
+Examine intake, comparable responses, applicable statutory duties, clinical services and documented decisions rather than infer liability from a death.
+
 </details>
 
 <details>
 <summary>05 — Relevance, Limitations And Outstanding Work</summary>
 
-- Relevance to the three Justice analyses.
-- Limits of analogy to individual SET cases.
-- Missing evidence, current-status check and specialist review.
+Receipts and Adequacy: controlling circuit, material-date exceptions, standing, state duties and remedy require specialist review. EO-A01–A12, A165–A168, A197–A203.
+
 </details>
 
-Expandable working must contain recovered research, not generic promises repeated underneath every heading.
+### CS02 — Discriminatory Administration Of Existing Law
+
+<details>
+<summary>01 — Research Question And Primary Sources</summary>
+
+S03-01, 08, 09; EO01, EO04, EO06. *Yick Wo*, 118 U.S. 356 (1886); *Davis*, 426 U.S. 229 (1976); *Arlington Heights*, 429 U.S. 252 (1977); *Watson*, 857 F.2d 690; *Navarro*, 72 F.3d 712.
+
+</details>
+
+<details>
+<summary>02 — Jurisdiction, Classification And Trigger</summary>
+
+Public protective services; constitutional discriminatory purpose and agency-specific nondiscrimination rules must be distinguished.
+
+</details>
+
+<details>
+<summary>03 — Elements, Interpretation And Limits</summary>
+
+Neutral wording is not proof of neutral administration. Disparity alone is not ordinarily proof of constitutional intent. Historical background, departures and comparators may matter.
+
+</details>
+
+<details>
+<summary>04 — Institutional Application And Access</summary>
+
+Compare similarly situated reports, urgency, staff allocation, specialist examination and closure. Dror et al. (2021) altered race and caregiver context together; it cannot isolate race as the causal variable.
+
+</details>
+
+<details>
+<summary>05 — Relevance, Limitations And Outstanding Work</summary>
+
+Adequacy: test credibility discount and cumulative error without presuming coordinated intent or individual case causation. EO-A01–A09, A39–A51; [study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8451910/).
+
+</details>
+
+### CS03 — Federal Criminal Civil-Rights Investigative Authority
+
+<details>
+<summary>01 — Research Question And Primary Sources</summary>
+
+S03-05, 06, 07, 11; EO02. [18 U.S.C. §§ 241–249](https://uscode.house.gov/us/usc/t18/partI-chapter13.html); [Justice Manual 8-3.000](https://www.justice.gov/jm/jm-8-3000-enforcement-civil-rights-criminal-statutes).
+
+</details>
+
+<details>
+<summary>02 — Jurisdiction, Classification And Trigger</summary>
+
+Federal offence-specific authority; distinguish investigative purpose, statutory elements and prosecution certification.
+
+</details>
+
+<details>
+<summary>03 — Elements, Interpretation And Limits</summary>
+
+Agreement, wilfulness, colour of law, motive and federal nexus vary by offence. Both §249 conspiracy paragraphs must be distinguished. Certification is not a prerequisite to investigation under §249(b)(2).
+
+</details>
+
+<details>
+<summary>04 — Institutional Application And Access</summary>
+
+Seek intake, assessment, assistance, referral, opening, certification, declination and applicable fatal-case closure concurrence. National-interest and high-profile coordination procedures require material-date checks.
+
+</details>
+
+<details>
+<summary>05 — Relevance, Limitations And Outstanding Work</summary>
+
+Receipts and Closure: no verified filed count in the inherited bounded search is not a national zero. EO-A13–A27.
+
+</details>
+
+### CS04 — Pattern-Or-Practice Enforcement
+
+<details>
+<summary>01 — Research Question And Primary Sources</summary>
+
+S03-02; EO03. [34 U.S.C. §12601](https://uscode.house.gov/us/usc/t34/s12601/); *United States v. City of Los Angeles*, 288 F.3d 391 (2002); *Rufo*, 502 U.S. 367; *Frew*, 540 U.S. 431.
+
+</details>
+
+<details>
+<summary>02 — Jurisdiction, Classification And Trigger</summary>
+
+Attorney General discretionary systemic enforcement; covered law-enforcement conduct depriving federal rights; equitable and declaratory relief.
+
+</details>
+
+<details>
+<summary>03 — Elements, Interpretation And Limits</summary>
+
+No private statutory action; distinguish Monell litigation. Entered decree, proposed decree, out-of-court agreement and voluntary reform differ in enforceability.
+
+</details>
+
+<details>
+<summary>04 — Institutional Application And Access</summary>
+
+Seattle: judicial termination comparator; Minneapolis: separate state settlement; Louisville: local voluntary reform; [Lexington October 2026 settlement](https://www.justice.gov/opa/pr/justice-department-reaches-settlement-agreement-city-lexington-mississippi-regarding); Rankin County closure letter indexed but visual authentication outstanding.
+
+</details>
+
+<details>
+<summary>05 — Relevance, Limitations And Outstanding Work</summary>
+
+Closure and Oversight: distinguish verified compliance from closure without further enforcement. Continuing outcomes and original orders need assurance. EO-A28–A38.
+
+</details>
+
+### CS05 — Federal Financial Assistance And Nondiscrimination
+
+<details>
+<summary>01 — Research Question And Primary Sources</summary>
+
+S03-03, 04; EO04, EO09. [Title VI](https://uscode.house.gov/us/usc/t42/chapter21.html); *Sandoval*, 532 U.S. 275; [2 CFR Part 200](https://www.ecfr.gov/current/title-2/subtitle-A/chapter-II/part-200); [34 USC 10562](https://uscode.house.gov/us/usc/t34/s10562/).
+
+</details>
+
+<details>
+<summary>02 — Jurisdiction, Classification And Trigger</summary>
+
+Covered recipient and programme; award conditions and agency-specific regulations; material-date rule changes.
+
+</details>
+
+<details>
+<summary>03 — Elements, Interpretation And Limits</summary>
+
+No implied private action for disparate-impact regulations under Sandoval. Statutory intentional-discrimination protection remains. Coverdell external-investigation certification applies to qualifying funded facilities; accreditation exception for ME/coroner offices.
+
+</details>
+
+<details>
+<summary>04 — Institutional Application And Access</summary>
+
+Trace award, pass-through, subaward, assurance, complaint, monitoring and corrective action. Distinguish accepted certification from an operational independent mechanism.
+
+</details>
+
+<details>
+<summary>05 — Relevance, Limitations And Outstanding Work</summary>
+
+Receipts and Capacity: verify actual award and certified entity; do not presume coverage. EO-A39–A57, A165–A175.
+
+</details>
+
+### CS06 — Medicolegal Reconsideration And Independent Examination
+
+<details>
+<summary>01 — Research Question And Primary Sources</summary>
+
+EO05, EO06, EO09. Mississippi Code §§41-61-59–65; [NC Chapter 130A Article 16](https://ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_130A/Article_16.html); Georgia Death Investigation Act; Maryland independent audit.
+
+</details>
+
+<details>
+<summary>02 — Jurisdiction, Classification And Trigger</summary>
+
+State and local medicolegal jurisdiction; applicable professional edition and funding conditions.
+
+</details>
+
+<details>
+<summary>03 — Elements, Interpretation And Limits</summary>
+
+Separate reconsideration, independent examination, certification amendment, criminal reopening and preventive review. Autopsy discretion does not erase other statutory investigative duties.
+
+</details>
+
+<details>
+<summary>04 — Institutional Application And Access</summary>
+
+Maryland audit is a selected-case comparator, not a national error rate. NC OCME has a published challenge route; verify the actual examination, credentials and amended certification separately.
+
+</details>
+
+<details>
+<summary>05 — Relevance, Limitations And Outstanding Work</summary>
+
+Closure: authenticate reports, historical NAME editions and material-date law; no individual forensic conclusion reassessed here. EO-A54–A80, A89–A105, A181.
+
+</details>
+
+### CS07 — Family And Victim Participation Rights
+
+<details>
+<summary>01 — Research Question And Primary Sources</summary>
+
+S03-13; EO05, EO07. [18 USC 3771](https://uscode.house.gov/us/usc/t18/s3771/); [34 USC 20141](https://www.law.cornell.edu/uscode/text/34/20141); *In re Wild*, 994 F.3d 1244; ADA Title II.
+
+</details>
+
+<details>
+<summary>02 — Jurisdiction, Classification And Trigger</summary>
+
+Qualifying crime victim, representative, witness, family member or disabled participant; different eligibility and stages.
+
+</details>
+
+<details>
+<summary>03 — Elements, Interpretation And Limits</summary>
+
+No general entitlement to prosecution. Investigative-stage services and administrative policy differ from judicial CVRA remedies. Family interests are not exhausted by criminal victim status.
+
+</details>
+
+<details>
+<summary>04 — Institutional Application And Access</summary>
+
+Check state-specific activation, notifications, accessible communication, protection and records requests; independent expertise and compensation eligibility require evidence.
+
+</details>
+
+<details>
+<summary>05 — Relevance, Limitations And Outstanding Work</summary>
+
+Adequacy and Receipts: preserve family voice and privacy; no eligibility or breach inferred. EO-A64–A80, A106–A129.
+
+</details>
+
+### CS08 — Evidential Preservation And Scientific Reliability
+
+<details>
+<summary>01 — Research Question And Primary Sources</summary>
+
+EO06, EO08. [Federal Records Act](https://www.archives.gov/about/laws/fed-agencies.html); FRE 702, 901, 902; FRCP 37(e); [NARA AC 11.2026](https://www.archives.gov/records-mgmt/memos/ac-11-2026).
+
+</details>
+
+<details>
+<summary>02 — Jurisdiction, Classification And Trigger</summary>
+
+Federal agency records, litigation duties, forensic standards and local retention rules have distinct scope.
+
+</details>
+
+<details>
+<summary>03 — Elements, Interpretation And Limits</summary>
+
+Preservation is not disclosure; authenticity is not truth; AI-related records follow applicable approved disposition schedules. Pending evidence-rule proposals are not operative law.
+
+</details>
+
+<details>
+<summary>04 — Institutional Application And Access</summary>
+
+Identify original material, custodian, retention, chain of custody, validation, human review and corrections. Distinguish not collected, lost, withheld and destroyed.
+
+</details>
+
+<details>
+<summary>05 — Relevance, Limitations And Outstanding Work</summary>
+
+Receipts and Closure: obtain actual records and audit trails; no AI use or tampering finding. EO-A89–A105, A130–A155.
+
+</details>
+
+### CS09 — Independent Oversight And Corrective Action
+
+<details>
+<summary>01 — Research Question And Primary Sources</summary>
+
+S03-12; EO03, EO04, EO10. [5 USC Chapter 4](https://uscode.house.gov/us/usc/t5/partI-chapter4.html); [GAO-27-108744](https://www.gao.gov/products/gao-27-108744); APA §§701–706.
+
+</details>
+
+<details>
+<summary>02 — Jurisdiction, Classification And Trigger</summary>
+
+IG, OPR, GAO, courts and state reviewers have distinct jurisdiction, independence and remedy.
+
+</details>
+
+<details>
+<summary>03 — Elements, Interpretation And Limits</summary>
+
+GAO response requirement is not a duty to accept every recommendation. APA compulsion generally requires a discrete legally required action.
+
+</details>
+
+<details>
+<summary>04 — Institutional Application And Access</summary>
+
+GAO November 2026 prison review identifies shortcomings in family communication and corrective tracking; 45% figure relates to FY2024 natural-death records examined, not all 2,997 deaths over FY2016–25.
+
+</details>
+
+<details>
+<summary>05 — Relevance, Limitations And Outstanding Work</summary>
+
+Oversight and Closure: obtain responses and track implementation; comparator is not proof of deficiencies in SET cases. EO-A55–A57, A183–A206.
+
+</details>
+
+### CS10 — Existing Authority Producing Effective Institutional Improvement
+
+<details>
+<summary>01 — Research Question And Primary Sources</summary>
+
+S03-14; EO01, EO03, EO10. Missoula and Seattle remedial comparators; [GAO-22-106033](https://www.gao.gov/products/gao-22-106033).
+
+</details>
+
+<details>
+<summary>02 — Jurisdiction, Classification And Trigger</summary>
+
+Existing administrative and statutory authority can support correction; courts, monitors and auditors have different powers.
+
+</details>
+
+<details>
+<summary>03 — Elements, Interpretation And Limits</summary>
+
+A completed recommendation is not a guarantee of future protection. A legislative recommendation is not enacted law.
+
+</details>
+
+<details>
+<summary>04 — Institutional Application And Access</summary>
+
+DCRA example separates state reporting-compliance planning from congressional consideration of recurring analysis and publication. Verify current disposition and subsequent outcomes.
+
+</details>
+
+<details>
+<summary>05 — Relevance, Limitations And Outstanding Work</summary>
+
+Renewal: establish residual gap after implementation, capacity and access tests. EO-A28–A38, A153–A154, A192–A196.
+
+</details>
 
 ## 📊 Cross-Cutting Legal And Institutional Matrices
 
-The research should maintain ten linked matrices:
+### MX01 — Existing Legal Authority Matrix
 
-1. **Existing Legal Authority Matrix** — source, version, classification, trigger and remedy.
-2. **Institutional Responsibility Matrix** — responsibility at each layer and hand-off.
-3. **Mandatory And Discretionary Responsibilities Matrix** — duty, power and reviewability.
-4. **Investigative Stage And Standards Matrix** — receipt through closure and reopening.
-5. **Medicolegal Jurisdiction Matrix** — state and local variation.
-6. **Family And Witness Protection Matrix** — rights, access and retaliation protection.
-7. **Evidential Preservation Matrix** — material, holder, retention and disclosure.
-8. **Funding And Compliance Matrix** — award, conditions, monitoring and remedy.
-9. **Remedies And Review Matrix** — eligibility, cost, timescale and available relief.
-10. **Cumulative Protection Matrix** — where error, racial disparity and correction travel.
+This consolidated index preserves the 206 provisional identifiers. It is not 206 separate laws or a certified citator. Entries without a fresh source check retain inherited, provisional status. The full record requires edition, jurisdiction, trigger, actor, classification, remedy, access and specialist review.
 
-The master authority record should include: stable identifier; original citation; version; jurisdiction; responsible body; protected population; activation conditions; classification; required or permitted action; threshold; limitations; enforcement; remedy; accessibility; interpretation; research relevance; verification status; and specialist reviewer.
+| ID | Authority or mechanism | Batch | Assurance |
+|---|---|---|---|
+| EO-A01 | Fourteenth Amendment | EO01 | Inherited; assurance open |
+| EO-A02 | Fifth Amendment; Bolling | EO01 | Inherited; assurance open |
+| EO-A03 | Yick Wo | EO01 | Inherited; assurance open |
+| EO-A04 | Davis; Arlington Heights | EO01 | Inherited; assurance open |
+| EO-A05 | DeShaney | EO01 | Inherited; assurance open |
+| EO-A06 | Castle Rock | EO01 | Inherited; assurance open |
+| EO-A07 | Daniels | EO01 | Inherited; assurance open |
+| EO-A08 | Monell; Pembaur | EO01 | Inherited; assurance open |
+| EO-A09 | Canton; Connick | EO01 | Inherited; assurance open |
+| EO-A10 | Sterling en banc 2026 (check) | EO01 | Inherited; assurance open |
+| EO-A11 | Linda R. S. | EO01 | Inherited; assurance open |
+| EO-A12 | Egbert | EO01 | Inherited; assurance open |
+| EO-A13 | 18 USC 241 | EO02 | Inherited; assurance open |
+| EO-A14 | 18 USC 242 | EO02 | Inherited; assurance open |
+| EO-A15 | Screws; Lanier | EO02 | Inherited; assurance open |
+| EO-A16 | Price; Guest | EO02 | Inherited; assurance open |
+| EO-A17 | 18 USC 245 | EO02 | Inherited; assurance open |
+| EO-A18 | 18 USC 249(a)(1)–(3) | EO02 | Inherited; assurance open |
+| EO-A19 | 249(a)(5) | EO02 | Selected source rechecked; applicability open |
+| EO-A20 | 249(a)(6) | EO02 | Selected source rechecked; applicability open |
+| EO-A21 | 249(b) | EO02 | Selected source rechecked; applicability open |
+| EO-A22 | 28 USC 533; 28 CFR 0.85 | EO02 | Inherited; assurance open |
+| EO-A23 | 28 USC 547 | EO02 | Inherited; assurance open |
+| EO-A24 | JM 8-3.130 | EO02 | Selected source rechecked; applicability open |
+| EO-A25 | JM 8-3.135 | EO02 | Selected source rechecked; applicability open |
+| EO-A26 | JM 8-3.141 | EO02 | Inherited; assurance open |
+| EO-A27 | JM 8-3.150 | EO02 | Selected source rechecked; applicability open |
+| EO-A28 | 34 USC 12601(a) | EO03 | Inherited; assurance open |
+| EO-A29 | 12601(b) | EO03 | Inherited; assurance open |
+| EO-A30 | DOJ Special Litigation procedures | EO03 | Inherited; assurance open |
+| EO-A31 | US v City of Los Angeles | EO03 | Inherited; assurance open |
+| EO-A32 | FRCP 60(b)(5) | EO03 | Inherited; assurance open |
+| EO-A33 | Rufo; Frew | EO03 | Inherited; assurance open |
+| EO-A34 | Entered consent decree | EO03 | Inherited; assurance open |
+| EO-A35 | Out-of-court settlement | EO03 | Inherited; assurance open |
+| EO-A36 | State enforcement settlement | EO03 | Inherited; assurance open |
+| EO-A37 | Independent monitoring | EO03 | Inherited; assurance open |
+| EO-A38 | Voluntary municipal reform | EO03 | Inherited; assurance open |
+| EO-A39 | 42 USC 2000d | EO04 | Inherited; assurance open |
+| EO-A40 | 2000d-1 | EO04 | Inherited; assurance open |
+| EO-A41 | 2000d-2 | EO04 | Inherited; assurance open |
+| EO-A42 | 2000d-3 | EO04 | Inherited; assurance open |
+| EO-A43 | 2000d-4a | EO04 | Inherited; assurance open |
+| EO-A44 | 2000d-7 | EO04 | Inherited; assurance open |
+| EO-A45 | Sandoval | EO04 | Inherited; assurance open |
+| EO-A46 | EO 14281 | EO04 | Inherited; assurance open |
+| EO-A47 | 28 CFR Part 42 | EO04 | Selected source rechecked; applicability open |
+| EO-A48 | 45 CFR Part 80 | EO04 | Selected source rechecked; applicability open |
+| EO-A49 | 34 CFR Part 100 | EO04 | Selected source rechecked; applicability open |
+| EO-A50 | 2026 departmental rule changes | EO04 | Selected source rechecked; applicability open |
+| EO-A51 | Louisiana v EPA orders | EO04 | Inherited; assurance open |
+| EO-A52 | 2 CFR Part 200 | EO04 | Inherited; assurance open |
+| EO-A53 | 200.339 | EO04 | Inherited; assurance open |
+| EO-A54 | 34 USC 10562(2) | EO04 | Selected source rechecked; applicability open |
+| EO-A55 | 10562(4) | EO04 | Selected source rechecked; applicability open |
+| EO-A56 | Coverdell award requirements | EO04 | Inherited; assurance open |
+| EO-A57 | OJP Civil Rights Office procedures | EO04 | Inherited; assurance open |
+| EO-A58 | Mississippi Medical Examiner Act | EO05 | Inherited; assurance open |
+| EO-A59 | MS 41-61-59 | EO05 | Inherited; assurance open |
+| EO-A60 | MS 41-61-61 | EO05 | Inherited; assurance open |
+| EO-A61 | MS 41-61-63 | EO05 | Inherited; assurance open |
+| EO-A62 | MS 41-61-65 | EO05 | Inherited; assurance open |
+| EO-A63 | Federinko | EO05 | Inherited; assurance open |
+| EO-A64 | MS 41-57-13 | EO05 | Inherited; assurance open |
+| EO-A65 | NC Ch 130A Art 16 | EO05 | Inherited; assurance open |
+| EO-A66 | NC 130A-383 | EO05 | Inherited; assurance open |
+| EO-A67 | NC 130A-385 | EO05 | Inherited; assurance open |
+| EO-A68 | NC SL 2025-70 | EO05 | Inherited; assurance open |
+| EO-A69 | NC 130A-385(d7) | EO05 | Inherited; assurance open |
+| EO-A70 | NC 130A-389 | EO05 | Inherited; assurance open |
+| EO-A71 | NC 130A-390 (verify citation) | EO05 | Inherited; assurance open |
+| EO-A72 | NC OCME reconsideration | EO05 | Inherited; assurance open |
+| EO-A73 | NC Ch 7B Art 14 | EO05 | Inherited; assurance open |
+| EO-A74 | NC 7B-1406.5 | EO05 | Inherited; assurance open |
+| EO-A75 | NC 7B-1407.10 | EO05 | Inherited; assurance open |
+| EO-A76 | Georgia Death Investigation Act | EO05 | Inherited; assurance open |
+| EO-A77 | GA 45-16-24 | EO05 | Inherited; assurance open |
+| EO-A78 | GA 45-16-25 | EO05 | Inherited; assurance open |
+| EO-A79 | GA 45-16-32 | EO05 | Inherited; assurance open |
+| EO-A80 | Georgia vital-records regulations | EO05 | Inherited; assurance open |
+| EO-A81 | 54 USC 102701 | EO05 | Inherited; assurance open |
+| EO-A82 | 18 USC 1151–1153 | EO05 | Inherited; assurance open |
+| EO-A83 | Public Law 280 | EO05 | Inherited; assurance open |
+| EO-A84 | Castro-Huerta | EO05 | Inherited; assurance open |
+| EO-A85 | Puerto Rico Act 135-2020 as amended | EO05 | Inherited; assurance open |
+| EO-A86 | Guam Postmortem Examination Act | EO05 | Inherited; assurance open |
+| EO-A87 | USVI Title 3 §115 | EO05 | Inherited; assurance open |
+| EO-A88 | American Samoa 13.0522 | EO05 | Inherited; assurance open |
+| EO-A89 | NIJ Death Investigation Guide 2024 | EO06 | Inherited; assurance open |
+| EO-A90 | ANSI/ASB 125 2021 | EO06 | Inherited; assurance open |
+| EO-A91 | NIST OSAC Registry | EO06 | Inherited; assurance open |
+| EO-A92 | NAME accreditation checklist 2024–2029 | EO06 | Inherited; assurance open |
+| EO-A93 | NAME historical autopsy standards | EO06 | Inherited; assurance open |
+| EO-A94 | NAME 2026 autopsy standards | EO06 | Inherited; assurance open |
+| EO-A95 | IACME accreditation | EO06 | Inherited; assurance open |
+| EO-A96 | ABPath certification | EO06 | Inherited; assurance open |
+| EO-A97 | ABMDI certification | EO06 | Inherited; assurance open |
+| EO-A98 | ISO/IEC 17025:2017 | EO06 | Inherited; assurance open |
+| EO-A99 | ISO/IEC 17020:2012 | EO06 | Inherited; assurance open |
+| EO-A100 | ISO/IEC 17020:2026 (verify transition) | EO06 | Inherited; assurance open |
+| EO-A101 | 34 USC 12591 | EO06 | Inherited; assurance open |
+| EO-A102 | FBI DNA QAS 2025 | EO06 | Inherited; assurance open |
+| EO-A103 | FRE 702 | EO06 | Inherited; assurance open |
+| EO-A104 | Daubert | EO06 | Inherited; assurance open |
+| EO-A105 | DOJ ULTR | EO06 | Inherited; assurance open |
+| EO-A106 | 18 USC 3771 | EO07 | Inherited; assurance open |
+| EO-A107 | 3771(e)(2)(B) | EO07 | Inherited; assurance open |
+| EO-A108 | In re Wild | EO07 | Inherited; assurance open |
+| EO-A109 | 34 USC 20141 | EO07 | Inherited; assurance open |
+| EO-A110 | AG Guidelines 2022 | EO07 | Inherited; assurance open |
+| EO-A111 | 28 CFR 45.10 | EO07 | Inherited; assurance open |
+| EO-A112 | MS Constitution §26A | EO07 | Inherited; assurance open |
+| EO-A113 | MS Title 99 Ch 43 | EO07 | Inherited; assurance open |
+| EO-A114 | NC Constitution Art I §37 | EO07 | Inherited; assurance open |
+| EO-A115 | NC Ch 15A Art 46 | EO07 | Inherited; assurance open |
+| EO-A116 | GA Constitution Art I §I ¶XXX | EO07 | Inherited; assurance open |
+| EO-A117 | GA Title 17 Ch 17 | EO07 | Inherited; assurance open |
+| EO-A118 | 18 USC 1512 | EO07 | Inherited; assurance open |
+| EO-A119 | 18 USC 1513 | EO07 | Inherited; assurance open |
+| EO-A120 | 18 USC 3521 | EO07 | Inherited; assurance open |
+| EO-A121 | 18 USC 3509 | EO07 | Inherited; assurance open |
+| EO-A122 | ADA Title II | EO07 | Inherited; assurance open |
+| EO-A123 | 28 CFR 35.130, 35.160 | EO07 | Inherited; assurance open |
+| EO-A124 | 2024 digital accessibility rule | EO07 | Inherited; assurance open |
+| EO-A125 | April 2026 interim rule | EO07 | Inherited; assurance open |
+| EO-A126 | 29 USC 794 | EO07 | Inherited; assurance open |
+| EO-A127 | EO 14224 | EO07 | Inherited; assurance open |
+| EO-A128 | DOJ July 2025 language guidance | EO07 | Inherited; assurance open |
+| EO-A129 | Victim compensation programmes | EO07 | Inherited; assurance open |
+| EO-A130 | 18 USC 3600A | EO08 | Inherited; assurance open |
+| EO-A131 | 18 USC 1519 | EO08 | Inherited; assurance open |
+| EO-A132 | Brady | EO08 | Inherited; assurance open |
+| EO-A133 | Trombetta | EO08 | Inherited; assurance open |
+| EO-A134 | Youngblood | EO08 | Inherited; assurance open |
+| EO-A135 | FRCP 37(e) | EO08 | Inherited; assurance open |
+| EO-A136 | 44 USC 3101 | EO08 | Inherited; assurance open |
+| EO-A137 | 44 USC 3106 | EO08 | Inherited; assurance open |
+| EO-A138 | 44 USC 3301 | EO08 | Inherited; assurance open |
+| EO-A139 | NARA approved schedules | EO08 | Inherited; assurance open |
+| EO-A140 | NARA AC 11.2026 | EO08 | Selected source rechecked; applicability open |
+| EO-A141 | OMB M-25-21 | EO08 | Inherited; assurance open |
+| EO-A142 | OMB M-25-22 | EO08 | Inherited; assurance open |
+| EO-A143 | 18 USC 2703(f) | EO08 | Inherited; assurance open |
+| EO-A144 | NISTIR 8387 | EO08 | Inherited; assurance open |
+| EO-A145 | FRE 901 | EO08 | Inherited; assurance open |
+| EO-A146 | FRE 902(13)–(14) | EO08 | Inherited; assurance open |
+| EO-A147 | 5 USC 552a | EO08 | Inherited; assurance open |
+| EO-A148 | MS county schedules | EO08 | Inherited; assurance open |
+| EO-A149 | NC local schedules | EO08 | Inherited; assurance open |
+| EO-A150 | GA records schedules | EO08 | Inherited; assurance open |
+| EO-A151 | 5 USC 552 | EO08 | Inherited; assurance open |
+| EO-A152 | 34 USC 41305 | EO08 | Inherited; assurance open |
+| EO-A153 | 34 USC 60105 | EO08 | Inherited; assurance open |
+| EO-A154 | BJA DCRA requirements | EO08 | Inherited; assurance open |
+| EO-A155 | NCHS mortality methodology | EO08 | Inherited; assurance open |
+| EO-A156 | 42 USC 241 | EO09 | Inherited; assurance open |
+| EO-A157 | 42 USC 242k | EO09 | Inherited; assurance open |
+| EO-A158 | 290bb-34 | EO09 | Inherited; assurance open |
+| EO-A159 | 290bb-34 reporting | EO09 | Inherited; assurance open |
+| EO-A160 | 290bb-36 | EO09 | Inherited; assurance open |
+| EO-A161 | 290bb-36a | EO09 | Inherited; assurance open |
+| EO-A162 | 290bb-36b | EO09 | Inherited; assurance open |
+| EO-A163 | 290bb-36c | EO09 | Inherited; assurance open |
+| EO-A164 | 290bb-36d | EO09 | Inherited; assurance open |
+| EO-A165 | 1396a(a)(43) | EO09 | Inherited; assurance open |
+| EO-A166 | 1396d(r) | EO09 | Inherited; assurance open |
+| EO-A167 | 1395dd | EO09 | Inherited; assurance open |
+| EO-A168 | 300gg-26 and associated statutes | EO09 | Inherited; assurance open |
+| EO-A169 | 2024 MHPAEA final rule | EO09 | Inherited; assurance open |
+| EO-A170 | May 2025 enforcement statement | EO09 | Inherited; assurance open |
+| EO-A171 | 2024 National Strategy | EO09 | Inherited; assurance open |
+| EO-A172 | Federal Action Plan | EO09 | Inherited; assurance open |
+| EO-A173 | CDC Prevention Resources | EO09 | Inherited; assurance open |
+| EO-A174 | NVDRS | EO09 | Inherited; assurance open |
+| EO-A175 | 42 USC 701–706 | EO09 | Inherited; assurance open |
+| EO-A176 | MS 41-20-53 | EO09 | Inherited; assurance open |
+| EO-A177 | 24 MS Admin Code 2-19.1 | EO09 | Inherited; assurance open |
+| EO-A178 | NC 130A-1.1 | EO09 | Inherited; assurance open |
+| EO-A179 | NC 130A-41 | EO09 | Inherited; assurance open |
+| EO-A180 | NC Prevention Action Plan 2026–2030 | EO09 | Inherited; assurance open |
+| EO-A181 | GA 37-1-27 | EO09 | Inherited; assurance open |
+| EO-A182 | GA 20-2-779.1 | EO09 | Inherited; assurance open |
+| EO-A183 | 5 USC 403 | EO10 | Inherited; assurance open |
+| EO-A184 | 404 | EO10 | Inherited; assurance open |
+| EO-A185 | 405 | EO10 | Inherited; assurance open |
+| EO-A186 | 406 | EO10 | Inherited; assurance open |
+| EO-A187 | 407 | EO10 | Inherited; assurance open |
+| EO-A188 | 413 | EO10 | Inherited; assurance open |
+| EO-A189 | DOJ OPR procedures | EO10 | Inherited; assurance open |
+| EO-A190 | 5 USC 424 | EO10 | Inherited; assurance open |
+| EO-A191 | CIGIE Integrity Committee | EO10 | Inherited; assurance open |
+| EO-A192 | 31 USC 712 | EO10 | Inherited; assurance open |
+| EO-A193 | 716 | EO10 | Inherited; assurance open |
+| EO-A194 | 717 | EO10 | Inherited; assurance open |
+| EO-A195 | 719 | EO10 | Inherited; assurance open |
+| EO-A196 | 720 | EO10 | Inherited; assurance open |
+| EO-A197 | 5 USC 701 | EO10 | Inherited; assurance open |
+| EO-A198 | 702 | EO10 | Inherited; assurance open |
+| EO-A199 | 704 | EO10 | Inherited; assurance open |
+| EO-A200 | 706 | EO10 | Inherited; assurance open |
+| EO-A201 | Norton v SUWA | EO10 | Inherited; assurance open |
+| EO-A202 | Heckler v Chaney | EO10 | Inherited; assurance open |
+| EO-A203 | 28 USC 1361 | EO10 | Inherited; assurance open |
+| EO-A204 | Trump v Mazars | EO10 | Inherited; assurance open |
+| EO-A205 | NC Ch 147 Art 5A | EO10 | Inherited; assurance open |
+| EO-A206 | Georgia OIG jurisdiction | EO10 | Inherited; assurance open |
+
+### MX02 — Institutional Responsibility Matrix
+
+| Institution | Function | Receipt |
+| --- | --- | --- |
+| Emergency/police | Initial response | Intake and dispatch; scene and investigation |
+| Medicolegal office | Expert determination | Jurisdiction and reports |
+| Laboratory | Analysis | Scope, validation and results |
+| Prosecutor | Legal review | Referral and disposition |
+| State authority | Coordination and review | Decision and retained responsibility |
+| FBI/DOJ | Federal assessment and enforcement | Receipt, opening, disposition |
+| Health/public health | Care and prevention | Service and evaluation records |
+| Awarding agency | Compliance | Award and monitoring |
+| Independent reviewer | Assurance | Findings and correction |
+| Legislature | Scrutiny | Requests, reports and enacted measures |
+
+These are baseline enquiry rows, not findings of case-specific compliance. Record material date, source, responsible body, applicability and uncertainty when used.
+
+### MX03 — Mandatory And Discretionary Responsibilities Matrix
+
+| Responsibility | Classification | Trigger or limitation |
+| --- | --- | --- |
+| Reportable death notice | Mandatory | State statute |
+| Autopsy | Variable | Applicable state provision |
+| 249 certification | Mandatory procedure | Qualifying prosecution |
+| 12601 | Discretionary | Reasonable cause of covered pattern |
+| Federal record creation | Institutional statutory | Federal agency |
+| Coverdell certification | Funding condition | Qualifying applicant |
+| NIJ guide | Professional guidance | Incorporation may alter force |
+| EPSDT | Programme requirement | Eligibility and necessity |
+| GAO response | Reporting duty | Recommendation; not adoption |
+| National action plan | Policy | Delivery separate |
+
+These are baseline enquiry rows, not findings of case-specific compliance. Record material date, source, responsible body, applicability and uncertainty when used.
+
+### MX04 — Investigative Stage And Standards Matrix
+
+| Stage | Baseline | Assurance |
+| --- | --- | --- |
+| Receipt | Intake policy | Accurate registration |
+| Initiation | Jurisdiction | Decision and reasons |
+| Planning | NIJ/local policy | Relevant enquiries |
+| Examination | Applicable standards | Competence and methods |
+| Evidence | Retention and custody | Provenance |
+| Referral | Authority | Scope and acceptance |
+| Review | Policy | Substantive check |
+| Closure | Applicable procedure | Reason and unresolved matters |
+| Reconsideration | Available mechanism | Disposition |
+
+These are baseline enquiry rows, not findings of case-specific compliance. Record material date, source, responsible body, applicability and uncertainty when used.
+
+### MX05 — Medicolegal Jurisdiction Matrix
+
+| Function | Mississippi | North Carolina | Georgia |
+| --- | --- | --- | --- |
+| System | Hybrid | State-supervised local | County/state |
+| Notification | 41-61-59/61 | 130A-383 | 45-16-24 |
+| Examination | 41-61-65 | 130A-389 | 45-16-25 |
+| Records | 41-61-63 | 130A-385 | 45-16-32 |
+| Reconsideration | State ME route | OCME route | Local review |
+| Amendment | 41-57-13 | Vital records | Vital records |
+| Coverdell | Award unverified | Award unverified | Award unverified |
+
+These are baseline enquiry rows, not findings of case-specific compliance. Record material date, source, responsible body, applicability and uncertainty when used.
+
+### MX06 — Family And Witness Protection Matrix
+
+| Need | Framework | Trigger |
+| --- | --- | --- |
+| Victim identification | 20141 | Eligibility |
+| Representation | CVRA/state law | Designation |
+| Participation | CVRA/state law | Stage |
+| Safety | 1512/1513 | Elements and nexus |
+| Disability | ADA/504 | Coverage and need |
+| Language | Agency-specific law | Current rules |
+| Records | Disclosure law | Exceptions |
+| Financial access | Compensation | Qualifying expenses |
+| Reconsideration | Medicolegal route | Review authority |
+
+These are baseline enquiry rows, not findings of case-specific compliance. Record material date, source, responsible body, applicability and uncertainty when used.
+
+### MX07 — Evidential Preservation Matrix
+
+| Material | Authority | Receipt |
+| --- | --- | --- |
+| Physical | State law | Inventory/custody |
+| Biological | State law/3600A where applicable | Retention |
+| Reports | Medicolegal law | Versions |
+| Digital | NIST and legal rules | Provenance |
+| Decisions | Records law | Reasons |
+| Laboratory | Quality standards | Validation |
+| AI | Records/governance | Use and review |
+| Statistics | Reporting law | Submissions and revisions |
+| Withheld | Disclosure law | Basis and appeal |
+
+These are baseline enquiry rows, not findings of case-specific compliance. Record material date, source, responsible body, applicability and uncertainty when used.
+
+### MX08 — Funding And Compliance Matrix
+
+| Stage | Function | Receipt |
+| --- | --- | --- |
+| Appropriation | Authority | Enactment |
+| Award | Administration | Conditions |
+| Recipient | Coverage | Identity |
+| Subaward | Pass-through | Agreement |
+| Certification | Assurance | Supporting mechanism |
+| Delivery | Performance | Expenditure and service |
+| Monitoring | Oversight | Reports |
+| Non-compliance | Remedy | Finding |
+| Correction | Implementation | Changed practice |
+| Closure | Assurance | Disposition |
+
+These are baseline enquiry rows, not findings of case-specific compliance. Record material date, source, responsible body, applicability and uncertainty when used.
+
+### MX09 — Remedies And Review Matrix
+
+| Route | Function | Barrier |
+| --- | --- | --- |
+| Supervisory | Internal correction | Independence |
+| Medicolegal | Opinion review | Jurisdiction |
+| Independent expert | Scientific review | Cost/evidence |
+| Professional regulator | Conduct | Scope |
+| Civil rights | Administrative enforcement | Coverage |
+| Victims rights | Procedural review | Eligibility/deadline |
+| IG/OPR | Federal assurance | Jurisdiction |
+| GAO | Programme audit | Not individual adjudication |
+| Court | Legal relief | Standing/reviewability |
+| Congress | Scrutiny | Legislative purpose |
+
+These are baseline enquiry rows, not findings of case-specific compliance. Record material date, source, responsible body, applicability and uncertainty when used.
+
+### MX10 — Cumulative Protection Matrix
+
+| Layer | Potential weakness | Correction opportunity |
+| --- | --- | --- |
+| Prevention | Unmet care | Health review |
+| Intake | Credibility discount | Supervision |
+| Scene | Incomplete record | Specialist examination |
+| Science | Uncertainty erased | Independent review |
+| Police | Premature theory | Prosecutor |
+| State | Fragmentation | State oversight |
+| Federal | Unexamined nexus | Federal review |
+| Communication | Inaccuracy | Correction |
+| Statistics | Omission | Validation |
+| Oversight | Unimplemented remedy | Monitoring |
+
+These are baseline enquiry rows, not findings of case-specific compliance. Record material date, source, responsible body, applicability and uncertainty when used.
 
 ## 🛠️ Legal And Institutional Research Tools
 
-- Legal Authority Assessment.
-- Institutional Responsibility Record.
-- Jurisdiction And Referral Assessment.
-- Mandatory Duty And Discretion Assessment.
-- Investigative Standards Checklist.
-- Medicolegal Responsibility Assessment.
-- Family And Witness Rights Assessment.
-- Evidential Integrity Assessment.
-- Existing Remedies Assessment.
-- Implementation, Capacity Or Reform Assessment.
+Reusable Markdown forms. Copy an individual tool into a working record; a completed enquiry is not a finding of compliance.
 
-Each tool should preserve uncertainty and record the material date. A current law cannot simply be projected backwards onto an earlier death, and an older policy cannot be treated as current because it remains online.
+**Common envelope:** assessment ID; subject; material date; jurisdiction; institution; EO-A reference; source; finding; limitation; verification status; outstanding action; reviewer; amendment history.
+
+### RT01 — Legal Authority Assessment
+
+| Enquiry | Evidence / finding | Status / outstanding action |
+|---|---|---|
+| Exact source and edition | — | Not examined |
+| Legal classification | — | Not examined |
+| Jurisdiction and protected population | — | Not examined |
+| Trigger and threshold | — | Not examined |
+| Required or permitted action | — | Not examined |
+| Remedy and accessibility | — | Not examined |
+
+**Disposition:** —  
+**Limitations and review required:** —
+
+### RT02 — Institutional Responsibility Record
+
+| Enquiry | Evidence / finding | Status / outstanding action |
+|---|---|---|
+| Original responsibility | — | Not examined |
+| Delegation | — | Not examined |
+| Retained responsibility | — | Not examined |
+| Responsible personnel | — | Not examined |
+| Performance evidence | — | Not examined |
+| Handover | — | Not examined |
+
+**Disposition:** —  
+**Limitations and review required:** —
+
+### RT03 — Jurisdiction And Referral Assessment
+
+| Enquiry | Evidence / finding | Status / outstanding action |
+|---|---|---|
+| Location and material date | — | Not examined |
+| Legal basis | — | Not examined |
+| Referral threshold | — | Not examined |
+| Dispatch | — | Not examined |
+| Receipt | — | Not examined |
+| Acceptance | — | Not examined |
+| Disposition | — | Not examined |
+
+**Disposition:** —  
+**Limitations and review required:** —
+
+### RT04 — Mandatory Duty And Discretion Assessment
+
+| Enquiry | Evidence / finding | Status / outstanding action |
+|---|---|---|
+| Operative wording | — | Not examined |
+| Activation | — | Not examined |
+| Decision-maker | — | Not examined |
+| Exercise | — | Not examined |
+| Reasons | — | Not examined |
+| Constraints | — | Not examined |
+| Review | — | Not examined |
+
+**Disposition:** —  
+**Limitations and review required:** —
+
+### RT05 — Investigative Standards Checklist
+
+| Enquiry | Evidence / finding | Status / outstanding action |
+|---|---|---|
+| Receipt | — | Not examined |
+| Initiation | — | Not examined |
+| Planning | — | Not examined |
+| Documentation | — | Not examined |
+| Specialist involvement | — | Not examined |
+| Scientific reliability | — | Not examined |
+| Supervisory review | — | Not examined |
+| Closure | — | Not examined |
+| Reopening | — | Not examined |
+
+**Disposition:** —  
+**Limitations and review required:** —
+
+### RT06 — Medicolegal Responsibility Assessment
+
+| Enquiry | Evidence / finding | Status / outstanding action |
+|---|---|---|
+| Jurisdiction | — | Not examined |
+| Qualifications | — | Not examined |
+| Examination authority | — | Not examined |
+| Historical standards | — | Not examined |
+| Ancillary testing | — | Not examined |
+| Interpretation | — | Not examined |
+| Uncertainty | — | Not examined |
+| Certification | — | Not examined |
+| Reconsideration | — | Not examined |
+
+**Disposition:** —  
+**Limitations and review required:** —
+
+### RT07 — Family And Witness Rights Assessment
+
+| Enquiry | Evidence / finding | Status / outstanding action |
+|---|---|---|
+| Eligibility | — | Not examined |
+| Representation | — | Not examined |
+| Information | — | Not examined |
+| Participation | — | Not examined |
+| Accessibility | — | Not examined |
+| Safety | — | Not examined |
+| Financial access | — | Not examined |
+| Review | — | Not examined |
+| Delivery | — | Not examined |
+
+**Disposition:** —  
+**Limitations and review required:** —
+
+### RT08 — Evidential Integrity Assessment
+
+| Enquiry | Evidence / finding | Status / outstanding action |
+|---|---|---|
+| Creation | — | Not examined |
+| Custodian | — | Not examined |
+| Collection | — | Not examined |
+| Preservation | — | Not examined |
+| Provenance | — | Not examined |
+| Accuracy | — | Not examined |
+| Automated processing | — | Not examined |
+| Disclosure | — | Not examined |
+| Correction | — | Not examined |
+
+**Disposition:** —  
+**Limitations and review required:** —
+
+### RT09 — Existing Remedies Assessment
+
+| Enquiry | Evidence / finding | Status / outstanding action |
+|---|---|---|
+| Protective outcome | — | Not examined |
+| Responsible institution | — | Not examined |
+| Existing remedy | — | Not examined |
+| Eligibility | — | Not examined |
+| Procedure and deadline | — | Not examined |
+| Accessibility | — | Not examined |
+| Scope of relief | — | Not examined |
+| Enforcement | — | Not examined |
+| Residual gap | — | Not examined |
+
+**Disposition:** —  
+**Limitations and review required:** —
+
+### RT10 — Implementation, Capacity Or Reform Assessment
+
+| Enquiry | Evidence / finding | Status / outstanding action |
+|---|---|---|
+| Protective need | — | Not examined |
+| Existing authority | — | Not examined |
+| Implementation | — | Not examined |
+| Accessibility | — | Not examined |
+| Capacity | — | Not examined |
+| Coordination | — | Not examined |
+| Assurance | — | Not examined |
+| Enforceability | — | Not examined |
+| Residual authority gap | — | Not examined |
+
+**Disposition:** —  
+**Limitations and review required:** —
+
+### Gap classification
+
+| ID | Provisional gap | Initial response |
+|---|---|---|
+| GAP-01 | Mandatory duty not performed | Compliance |
+| GAP-02 | Discretion inadequately exercised | Review reasons and comparators |
+| GAP-03 | Professional standard inadequately applied | Scientific assurance |
+| GAP-04 | Protection inaccessible | Access improvement |
+| GAP-05 | Insufficient resources | Capacity |
+| GAP-06 | Fragmented responsibility | Coordination |
+| GAP-07 | Inadequate independent assurance | Oversight |
+| GAP-08 | Inadequate enforceability | Remedial reform |
+| GAP-09 | Genuine absence of authority | Renewal |
+| GAP-10 | Insufficient evidence | Documentary recovery |
 
 ## 🩺 Respect For Specialist And Community Labour
 
@@ -694,46 +1541,62 @@ This is not a transfer of editorial sovereignty to whichever account speaks loud
 
 ## 🔎 Research Assurance And Outstanding Work
 
-- [ ] Recover all fourteen original Section 03 task instructions and outputs.
-- [ ] Establish task-to-publication traceability.
-- [ ] Verify every constitutional, statutory and regulatory text at the material date.
-- [ ] Verify subsequent judicial treatment and current federal enforcement policy.
-- [ ] Complete the state-by-state and territory medicolegal inventory.
-- [ ] Complete Tribal-jurisdiction research with appropriate expertise.
-- [ ] Reconcile current Title VI regulations across relevant funding agencies.
-- [ ] Examine § 241, § 242, § 245 and § 249 referral and enforcement practice.
-- [ ] Examine § 12601 screening, remedies and implementation monitoring.
-- [ ] Recover applicable investigative initiation, referral, closure and reopening policies.
-- [ ] Recover current medicolegal, pathology and laboratory standards by jurisdiction.
-- [ ] Examine certification amendment and independent-examination routes.
-- [ ] Verify physical, documentary and digital retention requirements.
-- [ ] Identify AI-assisted processes and the existing rules governing each use.
-- [ ] Examine CVRA and relevant state family-participation provisions without overstatement.
-- [ ] Verify witness, child, disability, language and retaliation protections.
-- [ ] Establish public-health and suicide-prevention authorities at federal and state levels.
-- [ ] Reconcile hate-crime, death, civil-rights and deaths-in-custody reporting duties.
-- [ ] Verify federal assistance, award conditions and compliance routes.
-- [ ] Recover GAO, inspector-general and professional-responsibility jurisdiction.
-- [ ] Populate all ten matrices and ten research tools.
-- [ ] Develop the ten case studies from primary material.
-- [ ] Include examples in which existing authority produced effective correction.
-- [ ] Develop comparative analysis of racialised credibility and escalation using appropriate data.
-- [ ] Test the cumulative-error model against case evidence without presuming failure.
-- [ ] Obtain constitutional, civil-rights, medicolegal, forensic, public-health and survivor-centred review.
-- [ ] Verify every source, relative link, heading and expandable block before publication.
-- [ ] Maintain a dated correction and update history.
+### Task traceability
+
+The following are recovered subject labels, not verbatim original instructions. All fourteen received bounded passes. The original programme denominator remains 131; synthesis components and authority identifiers are not new original tasks.
+
+| Original ID | Subject | Batch |
+|---|---|---|
+| S03-01 | Equal protection | EO01 |
+| S03-02 | Pattern or practice | EO03 |
+| S03-03 | Title VI | EO04 |
+| S03-04 | Funding and compliance | EO04 |
+| S03-05 | Criminal civil rights | EO02 |
+| S03-06 | Hate crime | EO02 |
+| S03-07 | Antilynching Act | EO02 |
+| S03-08 | Discriminatory under-enforcement | EO01 |
+| S03-09 | Omission and complicity | EO01 |
+| S03-10 | Constitutional protection limits | EO01 |
+| S03-11 | Federal investigative jurisdiction | EO02 |
+| S03-12 | Independent review | EO10 |
+| S03-13 | Family rights | EO07 |
+| S03-14 | Congressional oversight versus legislation | EO10 |
+
+### Assurance status
+
+- [x] Assemble ten comparative case studies, ten baseline matrices and ten reusable tools.
+- [x] Consolidate the 206 provisional authority identifiers into one index.
+- [x] Selectively recheck §249, Coverdell, DOJ manual, DHS/HHS/Education Title VI rules, NARA AI guidance, Lexington announcement and GAO HTML reports.
+- [ ] Recover verbatim original instructions and outputs.
+- [ ] Complete material-date and subsequent-treatment checks for all authorities; fully verify agency-specific regulations, injunctions and parity changes.
+- [ ] Authenticate recent PDF sources, including NAME, Rankin County, Seattle, Maryland and court documents.
+- [ ] Complete nationwide state, territorial and Tribal inventory with appropriate expertise.
+- [ ] Recover case-specific records, award suballocations, certifications, retention schedules, review dispositions and applicable victim eligibility.
+- [ ] Recover §290bb-34 report, Georgia suicide-review protocols, and test NVDRS feasibility.
+- [ ] Establish current OPR evaluation and GAO recommendation dispositions; verify legislative developments.
+- [ ] Test cumulative-error and comparative credibility hypotheses against appropriate records; do not infer causation.
+- [ ] Obtain independent legal, medicolegal, forensic, public-health and community-centred assurance.
+- [ ] Verify all repository paths against live repository; complete all link and source checks.
+
+### Correction and update history
+
+| Date | Change | Status |
+|---|---|---|
+| 2026-12-22 | Initial manuscript | Preserved base |
+| 2026-12-28 | EO01–EO11 synthesis; §249(a)(6), investigative certification distinction, selected Title VI rules, Coverdell and AI records updates; corrected Evidence Base path and Section 05 allocation | Bounded assembly; not publication clearance |
+| 2026-12-28 | Correct GAO 45% denominator; separate provisional authorities and external assurance | Rechecked HTML source; full case assurance open |
 
 The present conclusion is deliberately exact. Substantial authority already exists. That does not prove that it applied in every case, that institutions used it adequately or that existing law is sufficient. It means the research must not let institutions hide an implementation failure inside a demand for another statute, or hide a genuine legal gap behind a list of powers that affected people cannot reach.
 
 ---
 
 ## 🌌 Constellations
-⚪️ 📜 🧀 ⚖️ 🛡️ 🧺 — equal protection, existing authority, layered safeguards, accountable judgement, shared civic infrastructure and solidarity as maintenance work.
+⚖️ 🔬 🧮 🕯️ 🛰️ — existing authority, scientific assurance, cumulative protection, remembrance and institutional accountability.
 
 ---
 
 ## ✨ Stardust
-existing obligations, civil rights, equal protection, systemic racism, cumulative error, Swiss cheese model, Emmett Till Antilynching Act, death investigation, medicolegal standards, family participation, evidential integrity, Title VI, white-aboutism, solidarity, shared civic infrastructure
+existing obligations, civil rights, equal protection, systemic racism, cumulative error, medicolegal standards, evidential integrity, title vi, white-aboutism, shared civic infrastructure
 
 ---
 
@@ -743,7 +1606,7 @@ existing obligations, civil rights, equal protection, systemic racism, cumulativ
 
 > 📡 Cross-references:
 >
-> - [📊 Evidence Base](../📊_Evidence_Base/) — *case admission, sources and verification*
+> - [📊 Evidence Base](./📊_Evidence_Base/README.md) — *case admission, sources and verification*
 > - [⚪️ Why Is A White Lady Writing This?](../⚪️_why_is_a_white_lady_writing_this.md) — *authorship, solidarity and limits*
 > - [🏛️ Congressional Scrutiny](./🏛️_congressional_scrutiny.md) — *recognition, questions and continuing oversight*
 > - [⚖️ Federal Enforcement](./⚖️_federal_enforcement.md) — *exercise of federal authority*
@@ -766,4 +1629,4 @@ existing obligations, civil rights, equal protection, systemic racism, cumulativ
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-22_
+_Last updated: 2026-12-28_
