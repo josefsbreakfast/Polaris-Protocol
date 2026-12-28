@@ -1,4 +1,4 @@
-# 🕸️ Protections for marginalised practitioners
+# 🕸️ Protections For Marginalised Practitioners
 **First created:** 2026-12-28 | **Last updated:** 2026-12-28
 *Adaptive engineering, equitable participation, contextual sovereignty and independent productive capacity.*
 
@@ -57,35 +57,35 @@ Participant consultation, institutional feasibility, legal determinations and em
 
 **Part 1 — Historical foundations and productive autonomy**
 
-## 01 — We were always here, too
+## 01 — We Were Always Here, Too
 
 Marginalised practitioners are not newly discovered inhabitants of technical culture. A household textile, repaired machine or adapted tool can embody knowledge that never entered an institutional catalogue. Recognition should begin with the work rather than with the surprise that its maker exists. Historical claims about particular communities require archives and attributed scholarship; absence from an archive is not a census of competence.
 
-## 02 — Marginalisation is not a technical deficiency
+## 02 — Marginalisation Is Not A Technical Deficiency
 
 Separate competence, opportunity, recognition, resources and performance under specified conditions. A timed visual assessment may measure visual access as well as the intended skill. Replace irrelevant constraints while retaining genuine functional requirements. Some limitations really do matter to particular operations; equitable assessment identifies those limitations rather than pretending that every task is interchangeable.
 
-## 03 — The difference between vulnerability and incapacity
+## 03 — The Difference Between Vulnerability And Incapacity
 
 Exposure to exploitation, restricted alternatives and physical limitations do not establish inability to make decisions. Assistance can expand a person's options without transferring authority over their work. Ask what support is wanted, who may act, and when that authority ends. A protective arrangement that removes the right to refuse requires scrutiny in its own right.
 
-## 04 — Marginalisation is not a single variable
+## 04 — Marginalisation Is Not A Single Variable
 
 Disability, class, gender, race, ethnicity, language, migration, sexuality, age, geography, care and financial circumstances may interact. Neither a demographic label nor a legal protected characteristic predicts every individual's needs. Examine barriers at entry, production, distribution and exit separately. Legal categories vary by jurisdiction; analytical inclusion is not a finding of unlawful discrimination.
 
-## 05 — The historical distribution of recognition
+## 05 — The Historical Distribution Of Recognition
 
 Feminisation, domestication, deprofessionalisation and economic devaluation are distinct processes. Wartime production, repair, rationing and household logistics offer research routes into changing recognition of technical labour. The same skill may be valued differently when institutions need it. Establish chronology, occupation and region before claiming that wartime recognition subsequently declined; MPR01 remains open.
 
-## 06 — International textile labour and occupational status
+## 06 — International Textile Labour And Occupational Status
 
 Industrial employees, subcontractors, homeworkers, informal producers, independent artisans, cooperatives and recreational makers face different relationships of authority and risk. Household production is not necessarily employment. Compare payment, control of tools, working conditions and access to remedies within the relevant relationship. International representation cannot substitute a single online-designer model for this diversity.
 
-## 07 — Productive autonomy as a protective mechanism
+## 07 — Productive Autonomy As A Protective Mechanism
 
 Arts and Crafts, स्वदेशी (Swadeshi), खादी (Khadi) and स्वराज (Swaraj) provide historically distinct routes into productive autonomy. Their aims and exclusions require historical evidence, not romantic reconstruction. The contemporary digital charkha is an analytical extension: retain records, tools and routes to market so that an institution is not the sole gateway to productive life. Independence is an option, not a duty to abandon useful institutions.
 
-## 08 — Punk, DIY and the infrastructure of belonging
+## 08 — Punk, DIY And The Infrastructure Of Belonging
 
 Punk, Riot Grrrl, fabriculture, hacker and maker cultures offer research routes into informal education, independent publishing and shared tools. Their overlap does not establish uniform inclusion. Gatekeeping, inaccessible conventions, unpaid expectations and informal hierarchies can survive outside formal institutions. Evaluate moderation, authority and remedies rather than assuming a community is safe because it is small.
 
@@ -93,31 +93,31 @@ Punk, Riot Grrrl, fabriculture, hacker and maker cultures offer research routes 
 
 **Part 2 — Adaptive and embodied engineering**
 
-## 09 — Accessibility expertise is expertise
+## 09 — Accessibility Expertise Is Expertise
 
 Adapting a tool, process, environment or interface can require diagnosis, design and testing. Lived experience may identify a requirement; engineering may develop a solution; research may establish its wider applicability. One person can do all three, but none automatically establishes the others. Recognise the contribution actually made rather than treating every adaptation as an incidental personal preference.
 
-## 10 — The engineering of one's own participation
+## 10 — The Engineering Of One's Own Participation
 
 Alternative grips, stabilisation, one-handed techniques, tactile markers, contrast, sound, sequencing, rest intervals, lighting and alternative interfaces address different layers of participation. Tool geometry may alter leverage and tension; a cognitive checkpoint may change the sequence of operations. Assess interactions among physical, sensory, cognitive, temporal, environmental and computational layers. No single adaptation is prescribed for a diagnostic category.
 
-## 11 — One operation, multiple accessible implementations
+## 11 — One Operation, Multiple Accessible Implementations
 
 Represent a transition as $S_{t+1}=F(S_t,A_t,C_t)$: current state, action and relevant context determine the next state. Different actions may preserve the same structure, or produce different structures meeting the same function. Linguistic equivalence concerns meaning; procedural equivalence concerns actions; structural equivalence concerns connections; functional equivalence concerns intended use. Select the appropriate criterion before evaluating an alternative.
 
-## 12 — Mathematical accessibility
+## 12 — Mathematical Accessibility
 
 Ratios, symmetry, periodicity, modular arithmetic, geometry and topology are present in craft independently of notation. Hypothetically, sixteen knit stitches and four two-stitch decreases consume 24 stitches and produce 20; four yarn overs restore 24 output stitches. Count agreement does not verify placement or orientation. An accessible chart, spoken sequence or tactile representation must preserve these relationships, not merely shorten the instruction.
 
-## 13 — Embodied knowledge and alternative sensory information
+## 13 — Embodied Knowledge And Alternative Sensory Information
 
 Tactile, visual, acoustic and proprioceptive information can contribute to identifying a loop, tension or tool position. Alternative channels may convey equivalent information, but a recording cannot necessarily reproduce the physical feedback of an operation. Establish which signal is required and how it is validated. Sensory substitution is a research route, not a universal guarantee.
 
-## 14 — Physical validation of adaptive techniques
+## 14 — Physical Validation Of Adaptive Techniques
 
 Arithmetic consistency, executable operations, structural connections, geometry, material behaviour and functional suitability are separate validation layers. A diagram may be correct while a tool slips or the textile behaves differently under tension. Record friction, stability, orientation and relevant fatigue alongside the result. A successful adaptation for one person is not evidence of universal suitability.
 
-### MP13 — Adaptive technical validation
+### MP13 — Adaptive Technical Validation
 
 **Purpose and record:** Objective; action; material; conditions; arithmetic; structure; geometry; physical result.
 
@@ -125,19 +125,19 @@ Arithmetic consistency, executable operations, structural connections, geometry,
 
 **Boundary:** No population-wide inference from one test.
 
-## 15 — Occupational health and sustainable participation
+## 15 — Occupational Health And Sustainable Participation
 
 Consider repetitive strain, posture, fatigue, sensory load, environmental conditions and recovery. Agree stopping conditions before testing or commissioning: pause when the agreed safe working conditions no longer hold, record incomplete work and review scope. Accommodation is not a requirement to work through deteriorating function. Individual medical or ergonomic advice requires appropriate expertise; this node supplies no universal prescription.
 
-## 16 — Informal education and competence without conventional credentials
+## 16 — Informal Education And Competence Without Conventional Credentials
 
 Apprenticeship, observation, oral instruction, imitation, correction and intergenerational learning can develop competence. Portfolios, objects, diagnostic explanations, experiments, peer recognition and qualifications provide different evidence. Credentials may be relevant where safety or regulated practice requires them. Offer equivalent assessment routes where possible without reducing the technical standard or recruiting learners into commercial research.
 
-## 17 — Recognising competence without extracting it
+## 17 — Recognising Competence Without Extracting It
 
 A short assessment of existing knowledge differs from developing a new product correction, translating a pattern or supplying commercially useful test documentation. Define the assessment boundary before work starts. Offer existing portfolio evidence or a bounded demonstration; commission substantial useful new work separately. Do not disguise an engineering brief as an entrance examination.
 
-### MP01 — Accessible competence recognition
+### MP01 — Accessible Competence Recognition
 
 **Purpose and record:** Existing portfolio; task criterion; alternative format; assessor; time limit; useful new output.
 
@@ -149,31 +149,31 @@ A short assessment of existing knowledge differs from developing a new product c
 
 **Part 3 — Accessibility as technical and computational infrastructure**
 
-## 18 — Accessibility is not an interface setting
+## 18 — Accessibility Is Not An Interface Setting
 
 Information, interaction, physical execution, cognition, time, language, economics and infrastructure all affect participation. A keyboard-accessible website may still distribute inaccessible instructions or require unaffordable equipment. WCAG 2.2 is a candidate digital standard, not a complete craft accessibility test. Evaluate the journey from discovery through physical completion and retention of the result.
 
-## 19 — Accessible instructions and technical documentation
+## 19 — Accessible Instructions And Technical Documentation
 
 Written instructions, charts, diagrams, audio, tactile information and screen-reader-compatible notation may serve different needs. Preserve counts, dependencies, orientation and exceptions when converting formats. A shorter instruction that loses the location of a decrease is not an accessible equivalent. Validate alternative representations against the same technical requirements and record unsupported formats.
 
-## 20 — Interruption, fatigue and state recovery
+## 20 — Interruption, Fatigue And State Recovery
 
 Maintain confirmed operations, persistent state, reversible decisions and explicit uncertainty. In a hypothetical project the digital record says round 48 but the garment appears to be at round 51. Stop automatic progression, inspect the physical work using an accessible method, reconcile the record and retain the correction history. Digital continuity is not proof of physical continuity.
 
-## 21 — Context selection as accessibility expertise
+## 21 — Context Selection As Accessibility Expertise
 
 A practitioner may know when working position, tool geometry, tension, orientation and interruption tolerance become consequential. Selecting that context is a technical contribution distinct from possessing a list of facts. Record the relationship between the task and the chosen constraints. Present computational limitations do not prove that this knowledge is permanently impossible to formalise.
 
-## 22 — Effective contextual reliability
+## 22 — Effective Contextual Reliability
 
 Separate availability, retrieval, selection, interpretation, application and physical validation. Define $L_{eff}=\max\{L:P(T,L)\geq\tau\}$ over tested lengths for task T and threshold tau. A maximum passing length does not imply that all shorter lengths pass; repeat tests and report the actual passing range. An accommodation remembered in a record may still be omitted during execution. No model-specific performance figures are established here.
 
-## 23 — Protected information during context compression
+## 23 — Protected Information During Context Compression
 
 Preserve numerical constraints, units, dependencies, materials, accessibility and safety conditions, confirmed decisions, provenance, uncertainty and disclosure restrictions. For example, compress “work 24 stitches, pause before the decrease round if the state is uncertain” into a checkpoint plus count, not merely “continue knitting”. Compare source and compressed representation for lost dependencies before use.
 
-### MP15 — Protected-context assessment
+### MP15 — Protected-Context Assessment
 
 **Purpose and record:** Source; compressed version; counts; units; dependencies; uncertainty; permissions.
 
@@ -181,15 +181,15 @@ Preserve numerical constraints, units, dependencies, materials, accessibility an
 
 **Boundary:** Do not compress away safety or disclosure constraints.
 
-## 24 — Accessible computational craft
+## 24 — Accessible Computational Craft
 
 Calculators, validators and adaptation tools should support alternative inputs and outputs, transparent assumptions, local operation where feasible and replaceable components. Deterministic arithmetic can establish counts; probabilistic recommendations require review; material and functional claims may require physical testing. Report unsupported conditions rather than presenting an attractive rendering as evidence of constructibility.
 
-## 25 — Accessible computational benchmark integrity
+## 25 — Accessible Computational Benchmark Integrity
 
 Specify task, interaction mode, system version, original output, intervention, physical result and limitations. Separate unassisted completion, assisted completion and reconstruction after failure. If a practitioner supplies missing context or repairs the interface, attribute that contribution rather than counting it as original system success. Compare equivalent task requirements and record the cost of assistance.
 
-### MP14 — Accessible computational evaluation
+### MP14 — Accessible Computational Evaluation
 
 **Purpose and record:** Task; version; interaction; original output; interventions; time; result; limitations.
 
@@ -197,15 +197,15 @@ Specify task, interaction mode, system version, original output, intervention, p
 
 **Boundary:** No credit to original system for essential human correction.
 
-## 26 — Fashion sovereignty and functional adaptation
+## 26 — Fashion Sovereignty And Functional Adaptation
 
 Use $P=F(B,E,D,G,C,A)$ for body measurements, ease, design geometry, gauge, construction/material constraints and accessibility requirements. Hypothetically 92 cm plus 12 cm ease gives 104 cm; at 22 stitches per 10 cm the target is 228.8 stitches. An eight-stitch repeat permits 224 or 232, giving 101.82 or 105.45 cm. Choose using function, construction and physical validation, not rounding alone. Movement, dressing, sensory comfort, devices, temperature, modesty and identity can inform the design without making any body the normative default.
 
-## 27 — Accessibility without compulsory disclosure
+## 27 — Accessibility Without Compulsory Disclosure
 
 Written communication need not ordinarily require a diagnostic history; seated participation need not automatically require the cause of a mobility limitation. Ask for functional requirements and the minimum evidence genuinely necessary. Some statutory or institutional processes require additional evidence; assess their authority, necessity, recipient and retention rather than assuming every request is justified or avoidable.
 
-### MP02 — Functional requirements and minimum disclosure
+### MP02 — Functional Requirements And Minimum Disclosure
 
 **Purpose and record:** Functional need; requested format; necessary evidence; recipient; retention.
 
@@ -213,11 +213,11 @@ Written communication need not ordinarily require a diagnostic history; seated p
 
 **Boundary:** Do not collect diagnosis merely for convenience.
 
-## 28 — Accessible commissioning
+## 28 — Accessible Commissioning
 
 Agree written instructions, asynchronous communication, alternative deliverables, flexible milestones, staged work, accessible materials, advance funding and interruption arrangements. Identify who provides and funds each accommodation under the applicable legal and contractual relationship. Retain functional acceptance criteria. A different working method is not necessarily a different deliverable.
 
-### MP03 — Accessible commissioning specification
+### MP03 — Accessible Commissioning Specification
 
 **Purpose and record:** Scope; format; milestones; materials; funding; stop and restart arrangements.
 
@@ -229,23 +229,23 @@ Agree written instructions, asynchronous communication, alternative deliverables
 
 **Part 4 — Privacy, knowledge acquisition and contextual sovereignty**
 
-## 29 — The difference between accommodation and data acquisition
+## 29 — The Difference Between Accommodation And Data Acquisition
 
 Information supplied to arrange an accommodation has an immediate purpose. Research, product development and commercial utilisation are distinct purposes requiring their own assessment of authority and applicable legal basis. Receiving useful information does not establish permission to repurpose it. Provide an accommodation without unnecessarily making research participation a condition.
 
-## 30 — Sensitive context and the personal stash
+## 30 — Sensitive Context And The Personal Stash
 
 Classify measurements, functional requirements, medical information, preferences, identity information, adaptations and experimental findings separately. Technical knowledge and personal information may overlap without being identical. Minimise collection, restrict access, record provenance and retention, and permit selective disclosure. Private resources need not advertise their existence through public metadata.
 
-## 31 — The right not to become a case study
+## 31 — The Right Not To Become A Case Study
 
 Testimonials, promotional photographs, recordings, interviews and public accessibility demonstrations are distinct from ordinary participation. Private evidence required for a particular process is not permission to publish it. Establish optional publication choices, review of identifying details and limits of withdrawal. Receiving support does not create a general obligation to provide a public account of one's circumstances.
 
-## 32 — Accessibility feedback and secondary utilisation
+## 32 — Accessibility Feedback And Secondary Utilisation
 
 The lifecycle is problem identification → adaptation → implementation → functional evaluation → retained knowledge → optional further disclosure. Immediate correction differs from future product development, retrieval, benchmarking, research or model training. Record the purpose and authority for each transition. Ordinary local operation should not require unrelated external disclosure.
 
-### MP04 — Feedback and secondary-use record
+### MP04 — Feedback And Secondary-Use Record
 
 **Purpose and record:** Original problem; intervention; result; immediate purpose; proposed further use; authority.
 
@@ -253,23 +253,23 @@ The lifecycle is problem identification → adaptation → implementation → fu
 
 **Boundary:** Do not infer permission from submission.
 
-## 33 — The cost of acquiring adaptive knowledge
+## 33 — The Cost Of Acquiring Adaptive Knowledge
 
 Observation, elicitation, translation, formalisation, annotation, implementation, validation, documentation and maintenance are separate activities. Estimate their labour and material costs rather than assuming a visible adaptation is cheaply reproducible. Codification cost is not licence value or downstream benefit. A local correction requires separate testing before claiming generalisation.
 
-## 34 — Community-governed datasets and cultural authority
+## 34 — Community-Governed Datasets And Cultural Authority
 
 Distinguish author, contributor, rights holder, custodian, cultural authority and representative. Dataset governance covers selection, classification, annotation, validation, maintenance, access and withdrawal. Removing names does not necessarily prevent re-identification. CARE and Local Contexts are community-specific research leads; neither grants a universal mandate over adaptive knowledge. Record applicable authority and unresolved disagreements.
 
-## 35 — Consent under conditions of dependency
+## 35 — Consent Under Conditions Of Dependency
 
 Dependence on income, employment, accommodation or essential infrastructure may restrict practical choice. Ethical concerns about constrained choice are distinct from legal tests of consent and other lawful bases. Consider alternatives, staged disclosure and existing obligations. A signature does not settle every question of fairness; equally, financial insecurity alone does not prove a particular agreement unlawful.
 
-## 36 — Withdrawal, retention and irreversible disclosure
+## 36 — Withdrawal, Retention And Irreversible Disclosure
 
 Distinguish ending participation, ending future access, deleting records, revoking permissions and removing computational influence. Distributed copies, backups, existing licences and continuing obligations may limit reversibility. Specify what can actually be withdrawn and by whom. Do not promise model unlearning or complete erasure without evidence.
 
-### MP05 — Retention and withdrawal assessment
+### MP05 — Retention And Withdrawal Assessment
 
 **Purpose and record:** Resource; copies; recipients; licence; retention period; withdrawal request.
 
@@ -281,35 +281,35 @@ Distinguish ending participation, ending future access, deleting records, revoki
 
 **Part 5 — Political economy and unequal negotiating capacity**
 
-## 37 — Access to capital and productive infrastructure
+## 37 — Access To Capital And Productive Infrastructure
 
 Equipment, workspace, education, insurance, finance, distribution and payment systems can determine whether expertise becomes an independent livelihood. Separate competence from the resources required to commercialise it. Shared equipment, direct provision and portable records are possible alternatives to sole dependence on a commissioning institution. Assess affordability and control, not merely availability.
 
-## 38 — Investment, visibility and perceived competence
+## 38 — Investment, Visibility And Perceived Competence
 
 A proposed reinforcing mechanism is capital → development and distribution → visibility → perceived competence → further investment. This is a hypothesis, not a demonstrated demographic causal chain. Compare appropriate denominators, unsuccessful enterprises, alternative explanations and counterexamples. Visibility of funded businesses is not a census of technical expertise.
 
-## 39 — Market intelligence is not adaptive engineering
+## 39 — Market Intelligence Is Not Adaptive Engineering
 
 Identifying a potential market does not establish knowledge of how to serve it. Separate market research, lived experience, functional requirements, domain engineering and validation. A practitioner who diagnoses a product defect and tests a correction may be supplying more than consumer feedback. Establish the actual engagement and subsequent use before alleging extraction.
 
-## 40 — The cost of being able to participate
+## 40 — The Cost Of Being Able To Participate
 
 Account for equipment, transport, materials, assistance, connectivity, preparation, administration and scheduling constraints. Distinguish commissioned labour, business expenses, accommodation costs, living costs and opportunity costs. Currency, banking, language, time zones and regional infrastructure may change the effective cost. Avoid treating every elapsed hour as billable or economically irrelevant.
 
-## 41 — Financial insecurity and the economics of refusal
+## 41 — Financial Insecurity And The Economics Of Refusal
 
 For reserves R, essential expenditure E and dependable income I per period, simplified runway is $T=R/(E-I)$ when E>I. Hypothetically £600 reserves, £900 monthly expenditure and £600 income yield a £300 shortfall and two months of runway. Irregular costs, debt and income uncertainty limit the model. Advances and alternative income may improve practical refusal capacity; acceptance is not proof of fairness.
 
-## 42 — The accessibility cost externalisation problem
+## 42 — The Accessibility Cost Externalisation Problem
 
 Identical gross fees can conceal unequal costs of participation. Identify whether a cost follows from a genuine technical requirement or an avoidable institutional design choice, who controls it and who bears it. Legal allocation depends on the relationship and jurisdiction. Separately funded access may preserve effective compensation without changing the technical brief.
 
-## 43 — Effective compensation and the full participation workload
+## 43 — Effective Compensation And The Full Participation Workload
 
 Use $r_{eff}=(R-M-F-X-O)/H_{total}$ before tax, subtracting materials, fees, currency costs and overheads without double counting. Include preparation, production, documentation, communication, validation, correction and administration where applicable. Hypothetically £400 for 12 hours yields £33.33/hour; £60 additional unreimbursed expenses and four additional working hours yield £340/16 = £21.25/hour. Recovery time and opportunity cost require separate treatment. Consider paid additional work and separately funded access; these are not observed market rates.
 
-### MP06 — Effective compensation worksheet
+### MP06 — Effective Compensation Worksheet
 
 **Purpose and record:** Gross fee; materials; fees; FX; overhead; hours by activity; separate recovery constraints.
 
@@ -317,15 +317,15 @@ Use $r_{eff}=(R-M-F-X-O)/H_{total}$ before tax, subtracting materials, fees, cur
 
 **Boundary:** Not a market rate or legal wage determination.
 
-## 44 — Advance funding and payment reliability
+## 44 — Advance Funding And Payment Reliability
 
 An advance changes liquidity, not total remuneration. Hypothetically a £300 commission requires £80 materials; a £150 advance leaves £70 after purchase and £150 outstanding. Distinguish reimbursement, direct provision, milestone payments, retainers and fees. Delayed reimbursement may exclude a practitioner unable to finance the initial cost.
 
-## 45 — Creator compensation is not engineering compensation
+## 45 — Creator Compensation Is Not Engineering Compensation
 
 Educational content, sponsorship, advocacy, consultation, technical engineering, testing, research and maintenance are distinct activities. A creator fee does not automatically cover a specialist engineering commission. Define deliverables and compensation for each role, including documentation and validation. A practitioner can occupy several roles without surrendering the distinction between them.
 
-## 46 — Fluctuating capacity and contractual fairness
+## 46 — Fluctuating Capacity And Contractual Fairness
 
 Agree realistic milestones, scope, interruption, rescheduling, cancellation, stopping conditions and payment for completed work. Record changes and their effect on fees and deadlines. Distinguish a modified working arrangement from failure to deliver an agreed result. Accessibility does not erase contractual responsibilities; it can make those responsibilities realistically performable.
 
@@ -333,19 +333,19 @@ Agree realistic milestones, scope, interruption, rescheduling, cancellation, sto
 
 **Part 6 — Evaluation, corrective engineering and unpaid research**
 
-## 47 — The right to report that something does not work
+## 47 — The Right To Report That Something Does Not Work
 
 Competent negative findings, material limitations and inconclusive experiments are legitimate outputs of evaluation. Payment for properly conducted work should not depend on a preferred conclusion. Define acceptance by method, documentation and agreed scope. An unsuccessful experiment is not necessarily unsuccessful work.
 
-## 48 — The practitioner who repaired your accessibility benchmark
+## 48 — The Practitioner Who Repaired Your Accessibility Benchmark
 
 Record original output, assessment, diagnosis, correction, implementation, physical testing, validation and documentation. Distinguish evaluation from corrective engineering and negotiate additional scope where needed. Report unassisted, assisted and reconstructed outcomes separately. A repaired benchmark is evidence of the combined workflow, not automatically of the original system's competence.
 
-## 49 — Unpaid accessibility research and development
+## 49 — Unpaid Accessibility Research And Development
 
 Ordinary mutual aid is not necessarily a commercial engagement. Separate E1 contribution, E2 collection, E3 authorisation, E4 utilisation and E5 benefit. Evidence of one does not establish the others. Record what was supplied, whether an identified recipient obtained it, relevant authority, actual use and attributable benefit. Do not infer a specific company's acquisition or profit from the usefulness of a correction.
 
-### MP07 — Adaptive engineering contribution record
+### MP07 — Adaptive Engineering Contribution Record
 
 **Purpose and record:** E1–E5 evidence; version; contributor; recipient; authority; uncertainty.
 
@@ -357,19 +357,19 @@ Ordinary mutual aid is not necessarily a commercial engagement. Separate E1 cont
 
 **Part 7 — Discrimination, institutional exclusion and accountability**
 
-## 50 — Direct, indirect and structural exclusion
+## 50 — Direct, Indirect And Structural Exclusion
 
 Distinguish overt exclusion, apparently neutral requirements with unequal effects, inaccessible systems and cumulative barriers. Analytical descriptions are not legal determinations. Establish the relevant relationship, requirement, impact, justification and available alternatives before assessing a claim under applicable law.
 
-## 51 — Automated exclusion and proxy variables
+## 51 — Automated Exclusion And Proxy Variables
 
 Recruitment, ranking, recommendations and eligibility systems may use work history, response time, communication format or uninterrupted availability as proxies. Investigate actual outcomes, comparison groups and alternative explanations; disparity alone does not establish intent. Replacing automation with conventional administration may leave underlying exclusion intact, while technology-specific harms still require investigation.
 
-## 52 — Accessible assessment and meaningful human review
+## 52 — Accessible Assessment And Meaningful Human Review
 
 Provide alternative assessment, understandable decisions, correction of inaccurate information and review by somebody authorised to change the outcome. A human approver applying the same unexamined rule is not necessarily meaningful review. Record the disputed criterion, relevant evidence, reviewer authority and reasoned outcome.
 
-### MP08 — Assessment and decision review
+### MP08 — Assessment And Decision Review
 
 **Purpose and record:** Criterion; original decision; evidence; alternative format; reviewer authority.
 
@@ -377,15 +377,15 @@ Provide alternative assessment, understandable decisions, correction of inaccura
 
 **Boundary:** Not a guarantee of a favourable outcome.
 
-## 53 — Harassment, retaliation and commercial dependency
+## 53 — Harassment, Retaliation And Commercial Dependency
 
 Threats to commercial relationships, harassment and exclusion from networks may make reporting difficult where the recipient controls income or essential resources. Provide proportionate confidentiality, conflict checks, alternative channels and anti-retaliation arrangements. Do not promise immunity from retaliation or assume an allegation establishes a finding.
 
-## 54 — Complaints without compulsory public exposure
+## 54 — Complaints Without Compulsory Public Exposure
 
 Offer written and asynchronous reporting, evidence preservation, clear responsibilities, response deadlines, conflict-of-interest procedures, independent review and appeal routes. Explain confidentiality limits and procedural fairness to all parties. Distinguish internal review from external remedies. Public disclosure should not be an ordinary prerequisite for consideration.
 
-### MP09 — Complaint and anti-retaliation framework
+### MP09 — Complaint And Anti-Retaliation Framework
 
 **Purpose and record:** Report; requested remedy; evidence; conflicts; confidentiality limits; deadlines; appeal.
 
@@ -393,7 +393,7 @@ Offer written and asynchronous reporting, evidence preservation, clear responsib
 
 **Boundary:** Not a promise of confidentiality or immunity.
 
-## 55 — Remedies, restoration and continuity
+## 55 — Remedies, Restoration And Continuity
 
 Prevention, correction, accommodation, compensation, reinstatement, review and termination address different harms. Identify the remedy sought and the authority able to provide it. Preserve independently owned records, completed work and payment information where applicable. Ending a commission, leaving an association, withdrawing research participation and migrating platforms are different events.
 
@@ -401,15 +401,15 @@ Prevention, correction, accommodation, compensation, reinstatement, review and t
 
 **Part 8 — Accessible discovery and independent productive infrastructure**
 
-## 56 — Accessible discovery is infrastructure
+## 56 — Accessible Discovery Is Infrastructure
 
 Finding a suitable pattern, tool, technique or practitioner can itself be a barrier. Independent directories may coexist with specialist and commercial platforms. The Accessible Patterns Index is a candidate precedent requiring verification. Evaluate discovery by relevance, accuracy, accessibility and maintenance rather than the number of listed resources alone.
 
-## 57 — Accessibility metadata without diagnostic profiling
+## 57 — Accessibility Metadata Without Diagnostic Profiling
 
 Describe resource characteristics: stable identifier, version, written/charted/audio format, interaction and physical requirements, alternative implementations, interruption support, language and technical convention, validation status, provenance, limitations and permissions. Distinguish tested, untested, disputed and superseded claims. A resource is not universally suitable for a diagnostic group merely because one practitioner tested it.
 
-### MP16 — Accessible discovery metadata
+### MP16 — Accessible Discovery Metadata
 
 **Purpose and record:** Resource ID; version; formats; requirements; adaptations; language; provenance; permissions.
 
@@ -417,15 +417,15 @@ Describe resource characteristics: stable identifier, version, written/charted/a
 
 **Boundary:** No diagnostic profiling or presumed copying permission.
 
-## 58 — Independent publishing and consensual archiving
+## 58 — Independent Publishing And Consensual Archiving
 
 Domains, hosting, publishing, discovery, payment and preservation can be separated. Directories, feeds and webrings need not require migration of an entire productive life. Indexing is not permission to copy full text, redistribute, archive or use computationally. Restricted resources need not expose metadata. Crawler instructions are not guaranteed access control.
 
-## 59 — Local-first accessibility infrastructure
+## 59 — Local-First Accessibility Infrastructure
 
 Maintain an authoritative practitioner-controlled record, accessible tools, private context, physical validation, backup and recovery, and retained technical knowledge. External disclosure is a separate optional transition. Use portable formats, replaceable components, selective synchronisation and appropriate encryption. Consider shared devices, loss, key management and accessible recovery; local storage alone does not guarantee privacy.
 
-### MP17 — Local-first accessibility and privacy
+### MP17 — Local-First Accessibility And Privacy
 
 **Purpose and record:** Authoritative record; export; recovery; sync; keys; device access; threat model.
 
@@ -433,15 +433,15 @@ Maintain an authoritative practitioner-controlled record, accessible tools, priv
 
 **Boundary:** Local storage is not a privacy guarantee.
 
-## 60 — Open-source infrastructure and accessibility governance
+## 60 — Open-Source Infrastructure And Accessibility Governance
 
 Open source, open standards, open content, maintainability and community control are distinct. Assess documentation, contribution pathways, support, governance, funding and paid maintenance. A practitioner-controlled feedback loop should retain observations and corrections locally before any optional disclosure. An open licence is not evidence that an interface is accessible.
 
-## 61 — Community-directed accessibility experimentation
+## 61 — Community-Directed Accessibility Experimentation
 
 Practitioners should be able to define functional objectives, conditions, materials, equipment, observations, interventions, results, limitations, stopping conditions and disclosure choices. Repeat measurements of one object are not independent samples. Record negative findings and uncertainty; avoid unnecessary diagnostic data. No experiment or recruitment is authorised by this proposal.
 
-### MP18 — Practitioner-directed experiment
+### MP18 — Practitioner-Directed Experiment
 
 **Purpose and record:** Objective; materials; equipment; conditions; observations; interventions; samples; stop; disclosure.
 
@@ -453,19 +453,19 @@ Practitioners should be able to define functional objectives, conditions, materi
 
 **Part 9 — Collective protection without paternalism**
 
-## 62 — Representation is not guardianship
+## 62 — Representation Is Not Guardianship
 
 Advocacy, assistance, delegation and representation do not necessarily transfer decision-making authority. Define constituency, scope, duration, reporting, conflicts and revocation. Authority to negotiate is not automatically authority to conclude an agreement. Preserve direct participation and independent commercial relationships.
 
-## 63 — Participation without compulsory identity disclosure
+## 63 — Participation Without Compulsory Identity Disclosure
 
 Voluntary demographic reporting, confidential accommodation requests and compulsory eligibility evidence are distinct. Collecting no demographic information can limit investigation of unequal outcomes; intrusive collection can create other harms. Consider aggregate measures, voluntary reporting and qualitative evidence with appropriate safeguards. Do not require public identification through sensitive categories.
 
-## 64 — Mutual aid and shared protective infrastructure
+## 64 — Mutual Aid And Shared Protective Infrastructure
 
 Shared equipment, accessible documentation, translation, reusable templates, administrative support and independent advice may reduce repeated negotiation burdens. Distinguish reciprocal support from reliance on unpaid labour. Hypothetical annual costs: documentation/support £4,800; advice £3,600; coordination £4,800; equipment £3,000; translation £2,400; complaints/governance £3,000; contingency £2,400. Total £24,000; 250 contributors pay an average £8/month, or £4 with £12,000 other funding. These are arithmetic illustrations, not cost estimates. Examine subsidies, affordability, funder influence and existing alternatives.
 
-### MP19 — Shared protective infrastructure budget
+### MP19 — Shared Protective Infrastructure Budget
 
 **Purpose and record:** Costs; contributors; other funding; subsidies; contingency; conflicts.
 
@@ -473,11 +473,11 @@ Shared equipment, accessible documentation, translation, reusable templates, adm
 
 **Boundary:** Illustrative budget is not a feasibility estimate.
 
-## 65 — Independent participation, portability and exit
+## 65 — Independent Participation, Portability And Exit
 
 Membership must not become a compulsory gateway to ordinary teaching, mutual aid, public-domain resources, existing open licences, lawful research or independent commerce. Preserve portable records and ongoing productive activity where applicable. Termination may leave continuing obligations. A representative organisation does not acquire exclusive authority over adaptive techniques merely because marginalised practitioners use them.
 
-### MP10 — Independent participation and bounded representation
+### MP10 — Independent Participation And Bounded Representation
 
 **Purpose and record:** Constituency; mandate; scope; duration; reporting; revocation; direct route.
 
@@ -485,7 +485,7 @@ Membership must not become a compulsory gateway to ordinary teaching, mutual aid
 
 **Boundary:** Membership is not a licence.
 
-### MP20 — Anti-enclosure, portability and exit
+### MP20 — Anti-Enclosure, Portability And Exit
 
 **Purpose and record:** Resource ownership; export format; open licences; continuing obligations; independent routes.
 
@@ -497,15 +497,15 @@ Membership must not become a compulsory gateway to ordinary teaching, mutual aid
 
 **Part 10 — Legal conditions and practical implementation**
 
-## 66 — Rights frameworks and jurisdictional limits
+## 66 — Rights Frameworks And Jurisdictional Limits
 
 Research routes include UN CRPD, UK Equality Act 2010, data protection, employment, consumer protection, contract, intellectual property, accessibility standards and competition law. Distinguish statutory rights, negotiated terms, voluntary standards and ethical proposals. Applicability depends on jurisdiction, status and activity; current authoritative verification is outstanding. Existence of a right is not evidence of practical access to enforcement. Detailed legal analysis belongs in the regulation node.
 
-## 67 — A protective commissioning framework
+## 67 — A Protective Commissioning Framework
 
 Agree scope, functional requirements, costs, permissions, accountability, review and withdrawal before work begins. Identify responsible parties and distinguish negotiated arrangements from statutory duties. The six scenarios below are hypothetical and illustrate different allocations of responsibility, not universal legal outcomes.
 
-### MP11 — Protective commercial engagement
+### MP11 — Protective Commercial Engagement
 
 **Purpose and record:** Parties; scope; accessibility; fee; acceptance; permissions; review; termination.
 
@@ -513,7 +513,7 @@ Agree scope, functional requirements, costs, permissions, accountability, review
 
 **Boundary:** Not a universal contract.
 
-### Six hypothetical engagements
+### Six Hypothetical Engagements
 
 | Barrier | Requirement and responsible party | Information, costs and permissions | Review and remedy |
 |---|---|---|---|
@@ -528,11 +528,11 @@ Agree scope, functional requirements, costs, permissions, accountability, review
 
 **Part 11 — Evaluation, failure conditions and sovereignty**
 
-## 68 — Evaluating protection without creating another apparatus of control
+## 68 — Evaluating Protection Without Creating Another Apparatus Of Control
 
 Measure accessibility, completion, effective compensation, privacy, administrative burden, complaints, independent authority and exit. Compare general search, specialist platforms, directories and hybrids using both matched-corpus and whole-service comparisons; assess relevance, metadata accuracy, provenance, maintenance, usability and withdrawal. Report denominators and missing observations. Evaluate elections, membership, consultation and complaints themselves. Failure includes paternalism, compulsory disclosure, tokenism, appropriation, bureaucracy, unpaid administration, funder capture, inaccessible remedies, compulsory withholding and worse performance than existing alternatives. No pilot is authorised.
 
-### MP12 — Protection outcomes and failure assessment
+### MP12 — Protection Outcomes And Failure Assessment
 
 **Purpose and record:** Baseline; denominator; access; cost; complaints; exit; missing data; alternatives.
 
@@ -540,11 +540,11 @@ Measure accessibility, completion, effective compensation, privacy, administrati
 
 **Boundary:** Avoid intrusive monitoring and unsupported causal claims.
 
-## 69 — Our adaptations. Our labour. Our choice.
+## 69 — Our Adaptations. Our Labour. Our Choice.
 
 Accessibility expertise is expertise. The garment should be adapted to the person. The person should not have to become a dataset in order to obtain the garment. Protection must enlarge the choices available, including participation, refusal, experimentation, teaching, retaining knowledge, seeking compensation and independent production. We are not asking for a more comfortable compulsory gateway. Our adaptations. Our labour. Our context. Our choice.
 
-### Research integration and verification
+### Research Integration And Verification
 
 R07.9 integrates phases I–VII. H01–H12 remain propositions: competence, credentials, historical gendered recognition, mathematics, acquisition cost, intervention value, compensation, indexing, independent tools, stewardship, historical governance and contextual reliability. Provisional H01-A, H05-A, H07-A, H09-A and H10-A respectively concern alternative assessment, adaptive operational knowledge, externalised costs, reduced disclosure dependency and constrained refusal. They do not replace the existing register.
 
