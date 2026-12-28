@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-28 21:35:53 UTC_
+_Generated on 2026-12-28 21:42:22 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -2001,7 +2001,15 @@ _Generated on 2026-12-28 21:35:53 UTC_
             - [`structural_audit.csv`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/structural_audit.csv)
             - [`🛡️_safeguarding_and_resilience.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/🛡️_safeguarding_and_resilience.md)
             - [`🧿_whole_project_gap_check.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/🧿_whole_project_gap_check.md)
+          - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/README.md)
+          - [`manifest.csv`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/manifest.csv)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/notes.txt)
+          - [`📋_research_obligations.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/📋_research_obligations.md)
+          - [`🔖_evidence_register.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/🔖_evidence_register.md)
+          - [`🕰️_version_history.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/🕰️_version_history.md)
+          - [`🛠️_corrections.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/🛠️_corrections.md)
+          - [`🧪_methodology.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/🧪_methodology.md)
+          - [`🧿_integrity_report.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/🧿_integrity_report.md)
         - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/README.md)
         - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/notes.txt)
         - [`🇬🇧_british_privatisation_of_the_arts.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🇬🇧_british_privatisation_of_the_arts.md)
