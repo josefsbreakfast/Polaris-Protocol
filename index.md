@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-28 19:06:50 UTC_
+_Generated on 2026-12-28 19:09:29 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -5456,10 +5456,11 @@ _Generated on 2026-12-28 19:06:50 UTC_
       - [`🧿_participation_is_not_visibility.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/💾_Hacker_Maker_Crafter/🧿_participation_is_not_visibility.md)
     - [**🔐_Context_Sovereignty/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🔐_Context_Sovereignty/)
       - [`README.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🔐_Context_Sovereignty/README.md)
-      - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/🔐_Context_Sovereignty/notes.txt)
       - [`⏳_context_release_schedules.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🔐_Context_Sovereignty/⏳_context_release_schedules.md)
+      - [`⏳_the_value_of_waiting.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🔐_Context_Sovereignty/⏳_the_value_of_waiting.md)
       - [`⚖️_intellectual_property_and_the_commons.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🔐_Context_Sovereignty/⚖️_intellectual_property_and_the_commons.md)
       - [`🌀_who_owns_the_loop.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🔐_Context_Sovereignty/🌀_who_owns_the_loop.md)
+      - [`🌿_sovereignty_without_enclosure.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🔐_Context_Sovereignty/🌿_sovereignty_without_enclosure.md)
       - [`📜_licensing_and_machine_use_preferences.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🔐_Context_Sovereignty/📜_licensing_and_machine_use_preferences.md)
       - [`🔐_selective_disclosure.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🔐_Context_Sovereignty/🔐_selective_disclosure.md)
       - [`🗃️_community_governed_datasets.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🔐_Context_Sovereignty/🗃️_community_governed_datasets.md)
@@ -5468,7 +5469,10 @@ _Generated on 2026-12-28 19:06:50 UTC_
       - [`🧬_contextual_relationships_and_value.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🔐_Context_Sovereignty/🧬_contextual_relationships_and_value.md)
       - [`🧶_index_openly_disclose_deliberately.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🔐_Context_Sovereignty/🧶_index_openly_disclose_deliberately.md)
     - [**🕸️_Reindexing_The_Commons/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/)
+      - [`README.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/README.md)
       - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/notes.txt)
+      - [`🔍_reclaiming_the_indexing_layer.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/🔍_reclaiming_the_indexing_layer.md)
+      - [`🕸️_where_there_is_slop_reindex.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/🕸️_where_there_is_slop_reindex.md)
     - [**🛠️_Engineering_Our_Own_Tools/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🛠️_Engineering_Our_Own_Tools/)
       - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/🛠️_Engineering_Our_Own_Tools/notes.txt)
     - [**🤖_Teaching_Machines_Craft/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/)
