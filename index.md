@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-28 19:27:54 UTC_
+_Generated on 2026-12-28 19:30:51 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -5512,9 +5512,6 @@ _Generated on 2026-12-28 19:27:54 UTC_
       - [`🧮_the_cost_of_codification.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/🧮_the_cost_of_codification.md)
       - [`🧶_personalised_garment_engineering.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/🧶_personalised_garment_engineering.md)
     - [**🧠_Embodied_Information/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🧠_Embodied_Information/)
-      - [`README.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧠_Embodied_Information/README.md)
-      - [`✂️_the_unwritten_knowledge_of_tailoring.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧠_Embodied_Information/✂️_the_unwritten_knowledge_of_tailoring.md)
-      - [`✋_proprioception_and_craft.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧠_Embodied_Information/✋_proprioception_and_craft.md)
       - [`🌀_the_embodied_feedback_loop.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧠_Embodied_Information/🌀_the_embodied_feedback_loop.md)
       - [`🎻_resonance_and_instrument_making.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧠_Embodied_Information/🎻_resonance_and_instrument_making.md)
       - [`🏺_the_potters_hands.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧠_Embodied_Information/🏺_the_potters_hands.md)
@@ -5533,6 +5530,10 @@ _Generated on 2026-12-28 19:27:54 UTC_
       - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧷_Punk_DIY_And_Fabriculture/notes.txt)
     - [**🪡_Class_Gender_And_Craft/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🪡_Class_Gender_And_Craft/)
       - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/🪡_Class_Gender_And_Craft/notes.txt)
+    - [**🫀_Embodied_Information/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🫀_Embodied_Information/)
+      - [`README.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🫀_Embodied_Information/README.md)
+      - [`✂️_the_unwritten_knowledge_of_tailoring.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🫀_Embodied_Information/✂️_the_unwritten_knowledge_of_tailoring.md)
+      - [`✋_proprioception_and_craft.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🫀_Embodied_Information/✋_proprioception_and_craft.md)
     - [`README.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/README.md)
     - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/notes.txt)
     - [`🗺️_research_roadmap.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🗺️_research_roadmap.md)
