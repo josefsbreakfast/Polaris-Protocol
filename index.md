@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-28 16:26:24 UTC_
+_Generated on 2026-12-28 17:51:37 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1000,6 +1000,7 @@ _Generated on 2026-12-28 16:26:24 UTC_
         - [`🪭_austen_cybernetics_103.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🧬_Start_Here/🪭_austen_cybernetics_103.md)
       - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/README.md)
       - [`➰_psychonetic_loop.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/➰_psychonetic_loop.md)
+      - [`🇺🇸_what_if_the_orange_wants_to_get_impeached.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🇺🇸_what_if_the_orange_wants_to_get_impeached.md)
       - [`🌀_absorption_and_selective_sacrifice.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🌀_absorption_and_selective_sacrifice.md)
       - [`🌙_draining_the_high_priestess.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🌙_draining_the_high_priestess.md)
       - [`🍄_mouldbug_2_0.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🍄_mouldbug_2_0.md)
