@@ -1,0 +1,40 @@
+🔐_Context_Sovereignty/notes.txt
+
+README.md
+Introduce contextual sovereignty as retaining meaningful discretion over productive knowledge without enclosing the commons.
+
+🌀_who_owns_the_loop.md
+Investigate underlying techniques, original expression, design protection, cultural authority and specialist contributions.
+
+🧠_context_as_an_intellectual_resource.md
+Develop context as accumulated productive knowledge, observations, project state, decisions and experimental records.
+
+🧬_contextual_relationships_and_value.md
+Examine relationships between information, materials, dependencies and operations, including reconstruction costs.
+
+⚖️_intellectual_property_and_the_commons.md
+Examine copyright, licensing, public-domain material, statutory exceptions and legitimate shared access.
+
+🔐_selective_disclosure.md
+Develop purpose-specific disclosure arrangements distinguishing private resources, public metadata, educational publication and negotiated access.
+
+⏳_context_release_schedules.md
+Examine staged publication, embargoes, delayed disclosure and their practical and legal limitations.
+
+🧶_index_openly_disclose_deliberately.md
+Integrate independent discovery with practitioner-controlled disclosure while preserving open education.
+
+🗃️_community_governed_datasets.md
+Propose dataset governance covering contribution, documentation, purpose, access, compensation and cultural authority.
+
+📜_licensing_and_machine_use_preferences.md
+Examine licences, machine-readable preferences, rights reservations and distinctions between technical signals and enforceable rights.
+
+🛡️_personalised_maker_data.md
+Investigate privacy and purpose limitation for measurements, accessibility requirements, photographs and personalised computational assistance.
+
+🌿_sovereignty_without_enclosure.md
+Establish safeguards protecting public-domain knowledge, existing licences, independent research and voluntary education.
+
+⏳_the_value_of_waiting.md
+Examine retained knowledge, timing, productive alternatives and the potential negotiating value of declining premature disclosure.
