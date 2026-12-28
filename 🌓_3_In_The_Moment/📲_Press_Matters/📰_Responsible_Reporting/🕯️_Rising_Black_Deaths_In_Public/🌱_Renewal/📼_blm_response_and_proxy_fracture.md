@@ -72,7 +72,7 @@ I also choose it in particular because it’s usefully decentralised if that lin
 
 any version is fine.  
 
-one might point to the relatively untapped resource in us tech; ie: how come you have so little senior leadership from such a widely early adopting community on your own economy?  
+one might point to the relatively untapped resource in us tech; ie: how come you have so little senior leadership from such a widely early adopting community in your own economy?  
 
 seems like there may be some unacknowledged barriers to the American dream for all there 🤔.  
 
@@ -82,11 +82,11 @@ weird choice for fiscal conservativism, honestly.
 
 shouldn’t you have several black American versions of Bill Gates?  
 
-i’m seeing as you don’t, why is that?  
+and seeing as you don’t, why is that?  
 
 … hiring from a different group of people that you don’t regard as white? it’s not enough.  
 
-why isn’t the American dream being actualised for everybody? If it’s so good that that’s what you’re relying on is political, why can’t every American access the American dream?  
+why isn’t the American dream being actualised for everybody? If it’s so good that that’s what you’re relying on for political support, domestically and internationally, why can’t every American access the American dream?  
 
 and all of that ^^^^  
 
@@ -98,8 +98,8 @@ so choose.
 
 one requires sacrifice to retain the other.  
 
-“but I don’t want to take about modern day lynchings and why they happen…”  
+“but I don’t want to talk about modern day lynchings and why they happen…”  
 
-cool. pretty sure black people dont want to be lynched in the modern day. glad you agree. now please can we invite you to go get some unsuspecting white sheriffs to have to call you by your full time and take them step by step through their paperwork and it’s inconsistencies and hold their budget accountable.  
+cool. pretty sure black people dont want to be lynched in the modern day. glad you agree. now please can we invite you to go get some unsuspecting white sheriffs to have to call you by your full title and take them step by step through their paperwork and its inconsistencies and hold their budget accountable.  
 
 how the fuck do you expect us to be able to argue against defending the police, if they are not accountable to their budget?  
