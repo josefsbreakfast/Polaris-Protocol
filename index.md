@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-28 19:36:48 UTC_
+_Generated on 2026-12-28 19:39:30 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -5511,12 +5511,6 @@ _Generated on 2026-12-28 19:36:48 UTC_
       - [`🧬_context_dependent_operations.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/🧬_context_dependent_operations.md)
       - [`🧮_the_cost_of_codification.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/🧮_the_cost_of_codification.md)
       - [`🧶_personalised_garment_engineering.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/🧶_personalised_garment_engineering.md)
-    - [**🧠_Embodied_Information/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🧠_Embodied_Information/)
-      - [`🔥_the_smiths_ear_and_eye.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧠_Embodied_Information/🔥_the_smiths_ear_and_eye.md)
-      - [`🧠_tacit_and_embodied_knowledge.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧠_Embodied_Information/🧠_tacit_and_embodied_knowledge.md)
-      - [`🧬_multisensory_integration.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧠_Embodied_Information/🧬_multisensory_integration.md)
-      - [`🧿_contextual_scarcity.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧠_Embodied_Information/🧿_contextual_scarcity.md)
-      - [`🪵_reading_the_grain.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧠_Embodied_Information/🪵_reading_the_grain.md)
     - [**🧬_Loop_Engineering/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🧬_Loop_Engineering/)
       - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧬_Loop_Engineering/notes.txt)
     - [**🧮_The_Maths_We_Already_Know/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🧮_The_Maths_We_Already_Know/)
@@ -5534,6 +5528,11 @@ _Generated on 2026-12-28 19:36:48 UTC_
       - [`🏺_the_potters_hands.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🫀_Embodied_Information/🏺_the_potters_hands.md)
       - [`👁️_visual_judgement.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🫀_Embodied_Information/👁️_visual_judgement.md)
       - [`👂_acoustic_judgement.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🫀_Embodied_Information/👂_acoustic_judgement.md)
+      - [`🔥_the_smiths_ear_and_eye.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🫀_Embodied_Information/🔥_the_smiths_ear_and_eye.md)
+      - [`🧠_tacit_and_embodied_knowledge.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🫀_Embodied_Information/🧠_tacit_and_embodied_knowledge.md)
+      - [`🧬_multisensory_integration.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🫀_Embodied_Information/🧬_multisensory_integration.md)
+      - [`🧿_contextual_scarcity.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🫀_Embodied_Information/🧿_contextual_scarcity.md)
+      - [`🪵_reading_the_grain.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🫀_Embodied_Information/🪵_reading_the_grain.md)
     - [`README.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/README.md)
     - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/notes.txt)
     - [`🗺️_research_roadmap.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🗺️_research_roadmap.md)
