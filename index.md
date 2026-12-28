@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-28 19:33:45 UTC_
+_Generated on 2026-12-28 19:36:48 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -5512,8 +5512,6 @@ _Generated on 2026-12-28 19:33:45 UTC_
       - [`🧮_the_cost_of_codification.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/🧮_the_cost_of_codification.md)
       - [`🧶_personalised_garment_engineering.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/🧶_personalised_garment_engineering.md)
     - [**🧠_Embodied_Information/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🧠_Embodied_Information/)
-      - [`👁️_visual_judgement.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧠_Embodied_Information/👁️_visual_judgement.md)
-      - [`👂_acoustic_judgement.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧠_Embodied_Information/👂_acoustic_judgement.md)
       - [`🔥_the_smiths_ear_and_eye.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧠_Embodied_Information/🔥_the_smiths_ear_and_eye.md)
       - [`🧠_tacit_and_embodied_knowledge.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧠_Embodied_Information/🧠_tacit_and_embodied_knowledge.md)
       - [`🧬_multisensory_integration.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧠_Embodied_Information/🧬_multisensory_integration.md)
@@ -5534,6 +5532,8 @@ _Generated on 2026-12-28 19:33:45 UTC_
       - [`🌀_the_embodied_feedback_loop.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🫀_Embodied_Information/🌀_the_embodied_feedback_loop.md)
       - [`🎻_resonance_and_instrument_making.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🫀_Embodied_Information/🎻_resonance_and_instrument_making.md)
       - [`🏺_the_potters_hands.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🫀_Embodied_Information/🏺_the_potters_hands.md)
+      - [`👁️_visual_judgement.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🫀_Embodied_Information/👁️_visual_judgement.md)
+      - [`👂_acoustic_judgement.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🫀_Embodied_Information/👂_acoustic_judgement.md)
     - [`README.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/README.md)
     - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/notes.txt)
     - [`🗺️_research_roadmap.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🗺️_research_roadmap.md)
