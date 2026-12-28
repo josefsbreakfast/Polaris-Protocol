@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-28 21:55:15 UTC_
+_Generated on 2026-12-28 21:56:34 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1833,7 +1833,6 @@ _Generated on 2026-12-28 21:55:15 UTC_
       - [**🍖_British_Boner_Conundrum/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/)
         - [**⚖️_Democratic_Value/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/⚖️_Democratic_Value/)
           - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/⚖️_Democratic_Value/README.md)
-          - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/⚖️_Democratic_Value/notes.txt)
           - [`🌀_institutional_futures.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/⚖️_Democratic_Value/🌀_institutional_futures.md)
           - [`🏛️_democratic_value.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/⚖️_Democratic_Value/🏛️_democratic_value.md)
           - [`🔖_institutional_futures_evidence_register.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/⚖️_Democratic_Value/🔖_institutional_futures_evidence_register.md)
