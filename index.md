@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-28 21:22:15 UTC_
+_Generated on 2026-12-28 21:26:22 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1971,6 +1971,30 @@ _Generated on 2026-12-28 21:22:15 UTC_
           - [`📚_public_finance_evidence_register.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧮_Public_Finance/📚_public_finance_evidence_register.md)
           - [`🧮_national_media_licence.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧮_Public_Finance/🧮_national_media_licence.md)
         - [**🧿_Assurance/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/)
+          - [**evidence_assurance/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/evidence_assurance/)
+            - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/evidence_assurance/notes.txt)
+          - [**gap_assurance/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/)
+            - [**corrective_overlay/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/corrective_overlay/)
+              - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/corrective_overlay/notes.txt)
+            - [**residual_registers/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/residual_registers/)
+              - [`constitutional_consolidation__📋_outstanding_constitutional_research.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/residual_registers/constitutional_consolidation__📋_outstanding_constitutional_research.md)
+              - [`cultural_sovereignty__🛠️_outstanding_cultural_sovereignty_research.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/residual_registers/cultural_sovereignty__🛠️_outstanding_cultural_sovereignty_research.md)
+              - [`democratic_value__🛠️_outstanding_institutional_futures_research.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/residual_registers/democratic_value__🛠️_outstanding_institutional_futures_research.md)
+              - [`financial_architecture__📋_outstanding_financial_architecture_research.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/residual_registers/financial_architecture__📋_outstanding_financial_architecture_research.md)
+              - [`imperial_history__🛠️_outstanding_imperial_history_research.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/residual_registers/imperial_history__🛠️_outstanding_imperial_history_research.md)
+              - [`information_sovereignty__📋_outstanding_information_sovereignty_research.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/residual_registers/information_sovereignty__📋_outstanding_information_sovereignty_research.md)
+              - [`institutional_anatomy_independence__📋_outstanding_anatomy_and_independence_research.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/residual_registers/institutional_anatomy_independence__📋_outstanding_anatomy_and_independence_research.md)
+              - [`national_capital__🛠️_outstanding_national_capital_research.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/residual_registers/national_capital__🛠️_outstanding_national_capital_research.md)
+              - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/residual_registers/notes.txt)
+              - [`public_finance__📋_outstanding_public_finance_research.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/residual_registers/public_finance__📋_outstanding_public_finance_research.md)
+              - [`semantic_integrity_consolidation__📋_outstanding_semantic_integrity_research.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/residual_registers/semantic_integrity_consolidation__📋_outstanding_semantic_integrity_research.md)
+            - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/README.md)
+            - [`changelog.csv`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/changelog.csv)
+            - [`link_audit.csv`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/link_audit.csv)
+            - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/notes.txt)
+            - [`structural_audit.csv`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/structural_audit.csv)
+            - [`🛡️_safeguarding_and_resilience.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/🛡️_safeguarding_and_resilience.md)
+            - [`🧿_whole_project_gap_check.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/gap_assurance/🧿_whole_project_gap_check.md)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧿_Assurance/notes.txt)
         - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/README.md)
         - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/notes.txt)
