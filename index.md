@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-28 20:45:48 UTC_
+_Generated on 2026-12-28 20:54:34 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -3031,6 +3031,7 @@ _Generated on 2026-12-28 20:45:48 UTC_
       - [`🧵_bayeux_redux.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🧵_bayeux_redux.md)
       - [`🩸_netenyahus_lmp.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🩸_netenyahus_lmp.md)
       - [`🪓_kissingers_little_leninist.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🪓_kissingers_little_leninist.md)
+      - [`🪢_memeing_the_west_falklands.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🪢_memeing_the_west_falklands.md)
       - [`🫂_free_mo_chara.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🫂_free_mo_chara.md)
       - [`🫥_experiential_saturation.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🫥_experiential_saturation.md)
     - [**🫀🧿_The_Observed_Body/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🧿_The_Observed_Body/)
