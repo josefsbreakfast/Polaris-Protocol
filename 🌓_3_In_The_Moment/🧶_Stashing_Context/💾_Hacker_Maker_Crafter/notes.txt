@@ -1,4 +1,4 @@
-💾_Hacker_Maker_Crafter/notes.txt
+💾_Hacker_Maker_Crafter/
 
 README.md
 Introduce the overlapping histories and technical practices of hacker, maker and craft communities.
@@ -38,3 +38,4 @@ Recover women's documented contributions to technology journalism, technical com
 
 🧿_participation_is_not_visibility.md
 Distinguish technical participation from public visibility, institutional recognition, commercial dominance and historical documentation.
+
