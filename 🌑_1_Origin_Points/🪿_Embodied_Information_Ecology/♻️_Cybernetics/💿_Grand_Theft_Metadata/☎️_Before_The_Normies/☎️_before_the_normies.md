@@ -1,71 +1,76 @@
 # ☎️ Before The Normies
-**First created:** 2026-12-17 | **Last updated:** 2026-12-23
+**First created:** 2026-12-17 | **Last updated:** 2026-12-28
 *A cultural history of networked computing, its original populations, competing aspirations and the conventions through which people learned to live together online.*
 
 <!-- 
 
-## Historical Task Snapshot — 2026-12-22
+## Live Research Task Register — 2026-12-28 (originated 2026-12-22)
 
-The unchecked boxes below preserve the previous editorial state, not the current initial-research status. See the 2026-12-23 checkpoint before interpreting them.
+Status convention: [x] initial research pass undertaken; [ ] outstanding or only partially addressed. Neither status certifies source verification or complete manuscript integration. Historical checkpoint retained separately.
 
-## Outstanding Research Tasks
+## Initial Research Tasks And Remaining Obligations
 
 ### R01.2 — Telecommunications Labour
 
-- [ ] R01.2f — Women's admission to permanent engineering grades, including wartime engineering assistants and the recognition of existing technical expertise.
-- [ ] R01.2g — British telecommunications automation, workforce restructuring, redeployment, redundancy and occupational reclassification.
-- [ ] R01.2h — Full-text review of Feigenbaum and Gross's research into American telephone automation and its consequences for successive generations of workers.
-- [ ] R01.2i — Race, class, disability and their intersection with gender in telecommunications employment.
-- [ ] R01.2j — International comparisons of telecommunications labour beyond Britain and the United States.
-- [ ] R01.2k (formerly R01.2.10) — Roller-skating telephone operators, physical workplace organisation, workload, occupational health and safety.
-- [ ] R01.2l (formerly R01.2.11) — Inexpensive female labour as an economic incentive for technological substitution and occupational restructuring.
-- [ ] R01.2m (formerly R01.2.12) — Telecommunications offshoring, international labour arbitrage, employment protections and the redistribution of information-processing work.
-- [ ] R01.2n (formerly R01.2.13) — Quantification of women's wartime telecommunications employment, technical responsibilities and specialist training.
-- [ ] R01.2o (formerly R01.2.14) — Post-war demobilisation, occupational displacement and the transfer or loss of wartime expertise.
-- [ ] R01.2p (formerly R01.2.15) — Private telephone exchanges, commercial switchboards and telecommunications employment outside national operators.
-- [ ] R01.2q (formerly R01.2.16) — Occupational crossover between telecommunications, secretarial work, administration and early computing.
-- [ ] R01.2r (formerly R01.2.17) — Military telecommunications employment, rank, remuneration, pensions and subsequent professional recognition.
-- [ ] R01.2s (formerly R01.2.18) — Occupational genealogy of the analyst, including signals analysis, information processing, intelligence and computing.
+- [x] R01.2f — Women's admission to permanent engineering grades, including wartime engineering assistants and the recognition of existing technical expertise. — Initial pass undertaken; verification and detailed integration remain open.
+- [x] R01.2g — British telecommunications automation, workforce restructuring, redeployment, redundancy and occupational reclassification. — Initial pass undertaken; verification and detailed integration remain open.
+- [ ] R01.2h — Full-text review of Feigenbaum and Gross's research into American telephone automation and its consequences for successive generations of workers. — Initial thematic work undertaken; full-text review not confirmed.
+- [x] R01.2i — Race, class, disability and their intersection with gender in telecommunications employment. — Initial pass undertaken; verification and detailed integration remain open.
+- [x] R01.2j — International comparisons of telecommunications labour beyond Britain and the United States. — Initial pass undertaken; verification and detailed integration remain open.
+- [x] R01.2k (formerly R01.2.10) — Roller-skating telephone operators, physical workplace organisation, workload, occupational health and safety. — Initial pass undertaken; verification and detailed integration remain open.
+- [x] R01.2l (formerly R01.2.11) — Inexpensive female labour as an economic incentive for technological substitution and occupational restructuring. — Initial pass undertaken; verification and detailed integration remain open.
+- [x] R01.2m (formerly R01.2.12) — Telecommunications offshoring, international labour arbitrage, employment protections and the redistribution of information-processing work. — Initial pass undertaken; verification and detailed integration remain open.
+- [x] R01.2n (formerly R01.2.13) — Quantification of women's wartime telecommunications employment, technical responsibilities and specialist training. — Initial pass undertaken; verification and detailed integration remain open.
+- [x] R01.2o (formerly R01.2.14) — Post-war demobilisation, occupational displacement and the transfer or loss of wartime expertise. — Initial pass undertaken; verification and detailed integration remain open.
+- [x] R01.2p (formerly R01.2.15) — Private telephone exchanges, commercial switchboards and telecommunications employment outside national operators. — Initial pass undertaken; verification and detailed integration remain open.
+- [x] R01.2q (formerly R01.2.16) — Occupational crossover between telecommunications, secretarial work, administration and early computing. — Initial pass undertaken; verification and detailed integration remain open.
+- [x] R01.2r (formerly R01.2.17) — Military telecommunications employment, rank, remuneration, pensions and subsequent professional recognition. — Initial pass undertaken; verification and detailed integration remain open.
+- [x] R01.2s (formerly R01.2.18) — Occupational genealogy of the analyst, including signals analysis, information processing, intelligence and computing. — Initial pass undertaken; verification and detailed integration remain open.
 
 ### R01 — Remaining Telecommunications History
 
-- [ ] R01.3 — Manual and automated switching: technological development, chronology, changing specialist prerequisites and redistribution of technical authority.
-- [ ] R01.4 — Phone phreaking: historical communities, cultural and political differences, disability-related participation, economic incentives and legal responses.
-- [ ] R01.5 — Historical telecommunications affordability: subscription charges, equipment costs, call tariffs, contemporary wages, housing costs, household expenditure and dial-up participation. Incorporates former R01.1k.
-- [ ] R01.6 — Telecommunications privacy and interception law: British and American statutory development, confidentiality, metering, surveillance authority and legal remedies.
+- [x] R01.3 — Manual and automated switching: technological development, chronology, changing specialist prerequisites and redistribution of technical authority. — Initial pass undertaken; verification and detailed integration remain open.
+- [x] R01.4 — Phone phreaking: historical communities, cultural and political differences, disability-related participation, economic incentives and legal responses. — Initial pass undertaken; verification and detailed integration remain open.
+- [x] R01.5 — Historical telecommunications affordability: subscription charges, equipment costs, call tariffs, contemporary wages, housing costs, household expenditure and dial-up participation. Incorporates former R01.1k. — Initial pass undertaken; verification and detailed integration remain open.
+- [x] R01.6 — Telecommunications privacy and interception law: British and American statutory development, confidentiality, metering, surveillance authority and legal remedies. — Initial pass undertaken; verification and detailed integration remain open.
 
 ### R02–R04 — Institutional Computing And Formative Cultures
 
-- [ ] R02 — Institutional computing before personal computers: mainframes, time-sharing, occupational classifications, women's computing labour, access to training and professional recognition.
-- [ ] R03 — ARPANET, NPL, CYCLADES, JANET and NSFNET: comparative networking histories, public investment, interoperability and formative institutional populations.
-- [ ] R04 — Original hacker cultures: MIT and other formative environments, hacker ethics, competing political interpretations, meritocracy and informal technical authority.
+- [x] R02 — Institutional computing before personal computers: mainframes, time-sharing, occupational classifications, women's computing labour, access to training and professional recognition. — Initial pass undertaken; verification and detailed integration remain open.
+- [ ] R03 — ARPANET, NPL, CYCLADES, JANET and NSFNET: comparative networking histories, public investment, interoperability and formative institutional populations. — Initial batches addressed; R03.04 JANET remains outstanding.
+- [x] R04 — Original hacker cultures: MIT and other formative environments, hacker ethics, competing political interpretations, meritocracy and informal technical authority. — Initial pass undertaken; verification and detailed integration remain open.
 
 ### R05–R09 — Computing Becomes Social
 
-- [ ] R05 — Domestic computing: BBC Computer Literacy Project, BBC Micro, ZX Spectrum, Commodore, household affordability, educational access, gaming and gendered participation.
-- [ ] R06 — Bulletin board systems: dial-up economics, local communities, FidoNet, sysop authority, moderation, pseudonymity and cultural inheritance.
-- [ ] R07 — Usenet, mailing lists and IRC: historical development, community governance, cultural migration, gendered participation and documented interpersonal harm.
-- [ ] R08 — Spam: historical chronology, unsolicited communications, resource appropriation, attention economics, filtering and regulatory responses.
-- [ ] R09 — Netiquette: historical development, RFC 1855, informal conventions, deliberate non-compliance and the transition towards enforceable governance.
+- [x] R05 — Domestic computing: BBC Computer Literacy Project, BBC Micro, ZX Spectrum, Commodore, household affordability, educational access, gaming and gendered participation. — Initial pass undertaken; verification and detailed integration remain open.
+- [ ] R06 — Bulletin board systems: dial-up economics, local communities, FidoNet, sysop authority, moderation, pseudonymity and cultural inheritance. — Initial research outstanding.
+- [ ] R07 — Usenet, mailing lists and IRC: historical development, community governance, cultural migration, gendered participation and documented interpersonal harm. — Initial research outstanding.
+- [ ] R08 — Spam: historical chronology, unsolicited communications, resource appropriation, attention economics, filtering and regulatory responses. — Initial research outstanding.
+- [ ] R09 — Netiquette: historical development, RFC 1855, informal conventions, deliberate non-compliance and the transition towards enforceable governance. — Initial research outstanding.
 
 ### R10–R12 — Democratisation Of Networked Participation
 
-- [ ] R10 — Development of the World Wide Web: CERN, browsers, open dissemination, reduced specialist prerequisites and comparative histories of mass digital participation, including Minitel.
-- [ ] R11 — Competing visions of the internet: GNU, free software, open source, EFF, cypherpunks, digital commons, civil liberties and commercial authority.
-- [ ] R12 — Eternal September: historical chronology, commercial access, changing community populations, moderation capacity and democratisation of cultural authority.
+- [ ] R10 — Development of the World Wide Web: CERN, browsers, open dissemination, reduced specialist prerequisites and comparative histories of mass digital participation, including Minitel. — Initial research outstanding.
+- [ ] R11 — Competing visions of the internet: GNU, free software, open source, EFF, cypherpunks, digital commons, civil liberties and commercial authority. — Initial research outstanding.
+- [ ] R12 — Eternal September: historical chronology, commercial access, changing community populations, moderation capacity and democratisation of cultural authority. — Initial research outstanding.
 
 ### R13–R15 — Harm, Law And Historical Recognition
 
-- [ ] R13 — Embodied consequences of networked participation: historical telecommunications harassment, interpersonal intrusion, cultural normalisation, consent, defensive expenditure and technological retreat.
-- [ ] R14 — British and American legal responses: telecommunications interference, Watergate, Malone, computer misuse legislation, Fleet Street phone hacking and multidimensional regulatory lag.
-- [ ] R15 — Historical under-ascertainment: archival bias, administrative classifications, missing denominators, perpetrator motivations, investigative neutrality and comparative historical evidence.
+- [ ] R13 — Embodied consequences of networked participation: historical telecommunications harassment, interpersonal intrusion, cultural normalisation, consent, defensive expenditure and technological retreat. — Initial research outstanding.
+- [ ] R14 — British and American legal responses: telecommunications interference, Watergate, Malone, computer misuse legislation, Fleet Street phone hacking and multidimensional regulatory lag. — Initial research outstanding.
+- [ ] R15 — Historical under-ascertainment: archival bias, administrative classifications, missing denominators, perpetrator motivations, investigative neutrality and comparative historical evidence. — Initial research outstanding.
 
 ### R16–R17 — Commercialisation And Historical Inheritance
 
-- [ ] R16 — Commercialisation of the internet: commercial connectivity, advertising, attention economies, historical data brokerage, platform authority, labour substitution and changing objects of technological exploitation.
-- [ ] R17 — Technological generations: institutional and cultural inheritance, changing material prerequisites, reciprocal digital literacy, local industrial history and collective historical agency.
+- [ ] R16 — Commercialisation of the internet: commercial connectivity, advertising, attention economies, historical data brokerage, platform authority, labour substitution and changing objects of technological exploitation. — Initial research outstanding.
+- [ ] R17 — Technological generations: institutional and cultural inheritance, changing material prerequisites, reciprocal digital literacy, local industrial history and collective historical agency. — Initial research outstanding.
 
 ## Outstanding Source Verification
+- [ ] Independent source audit across R01–R05.
+- [ ] R03.04 JANET documentary research.
+- [ ] R05-GC consolidated gap check and reconciliation.
+- [ ] Full contextual register recovery and entry-level disposition.
+- [ ] V01–V10 and I01–I12 (retain original definitions in research notes).
 
 
 -->
@@ -132,6 +137,12 @@ flowchart TD
 ```
 
 The populations who own, design, maintain and use a technology need not be the same. Their experiences can shape its conventions without determining the behaviour of every subsequent participant. The expanded technological biography research will examine these relationships further.
+
+### 🔬 Reading The Historical Record
+
+A contemporary advertisement establishes what a seller represented, not what every purchaser did. An oral history establishes a participant's recollection, not a population denominator. A technical specification establishes a capability, not its deployment. These distinctions matter when the surviving archive disproportionately records institutions and people already recognised by them.
+
+The missing nerds include people whose education was interrupted, whose work was classified under another occupation, or whose access depended on somebody else's permission. Archival absence is not evidence that a particular event occurred; neither is it a reliable census of everyone who participated.
 
 ## ☎️ Before The Internet: The Telephone Network
 
@@ -378,6 +389,28 @@ flowchart TD
 
 Commercial promises of inexpensive staffing may reflect genuine simplification, lower-paid labour or insufficient recognition of the expertise still required. These explanations must be distinguished rather than assumed. Women did not necessarily arrive late to technological history; in some settings the categories through which technical expertise was recognised arrived after women were already doing the work.
 
+### 💰 The Economics Of Institutional Access
+
+A mainframe installation involved more than the machine: premises, electricity, maintenance, operators, programming and scheduling. Rental arrangements and internal charging could distribute those costs differently. IBM installations, university computing centres and commercial bureaux provide comparative research cases. Historical prices must distinguish rental periods, configurations and services before they can be compared.
+
+### 🧮 LEO And Existing Organisational Knowledge
+
+The Lyons computing programme is an instructive case of the relationship between administration and engineering. Computerising commercial processes required people who understood those processes, could describe them accurately and could test the resulting system. The computer did not independently discover how to run a tea shop.
+
+### ⏳ Time-Sharing And The Opportunity To Experiment
+
+Batch processing and interactive time-sharing offered different learning environments. Waiting for a submitted job to return is different from being able to investigate a mistake while it remains fresh in one's mind. CTSS, Dartmouth BASIC and Multics are research cases for examining this change. An account, an allocated session and an individual learner are different units of measurement. Shared computing also required rules governing resource consumption and the protection of other users' work.
+
+### 🎓 Who Could Learn To Program?
+
+Universities were not the only route into computing. Technical colleges, employers, military training, correspondence education and independent study could produce different kinds of expertise. British technical education and the Open University warrant examination alongside American university provision. Accessibility includes the physical environment, instructional materials, time and support, not merely admission eligibility.
+
+### ⚖️ Professional Recognition And International Comparison
+
+The British Computer Society, ACM and IFIP provide research pathways into the formation of professional identities and standards. Membership, qualification, employment and statutory authority are not equivalent. An ethical code is also distinct from an enforceable disciplinary mechanism. International comparisons should examine local occupational categories and educational institutions rather than assuming that British or American classifications travel unchanged.
+
+Research leads include Mar Hicks's *Programmed Inequality*, Janet Abbate's *Recoding Gender*, and institutional histories of LEO and NASA computing labour. These are bibliographic leads for full-text verification, not claims that the works were examined in this revision.
+
 ## 🕸️ ARPANET And The Institutional Internet
 
 The development of packet-switched networking enabled computing resources to communicate across geographical and institutional boundaries. Rather than treating this history as a single national invention, it is necessary to examine overlapping research programmes and the exchange of ideas between them.
@@ -395,6 +428,20 @@ Public investment is an important part of this account. Technologies subsequentl
 ### Interoperability And Public Investment
 
 The histories of ARPANET, NPL and CYCLADES should be read comparatively. Public investment and collaborative research can create capabilities subsequently used by private organisations. Open protocols do not imply unowned infrastructure, and technical interoperability does not settle questions of regulatory or remedial authority.
+
+### 📦 Packet Switching And International Collaboration
+
+Packet switching divides information into units that can be transmitted through a network and reassembled or interpreted at their destination. Circuit switching establishes a communication path for a session. Neither description alone determines who owns the infrastructure or who may use it. Research associated with Paul Baran, Donald Davies and Louis Pouzin should be compared without conflating proposals, experiments and operational deployments.
+
+ALOHA, satellite networking and packet radio offer additional research pathways into the problem of communication across different physical environments. The development of internetworking required shared conventions rather than identical underlying networks. Standards documentation is itself collective technical labour.
+
+### 📮 Electronic Correspondence And The Labour Of Networked Knowledge
+
+Local computer mail and mail transmitted between computers are distinct historical developments. Directories, addressing conventions, documentation and assistance helped people use these systems. Networked correspondence could sustain professional collaboration and recreational discussion; the infrastructure did not dictate a single social purpose.
+
+### 🎓 JANET And NSFNET
+
+JANET is important to the British history of academic access, but R03.04 remains an explicit documentary gap. NSFNET provides a comparative route into research connectivity and the transition towards commercial provision. Acceptable-use rules, local institutional permission and legal authorisation must be distinguished. The following are direct retrieval targets, not sources newly inspected for this edition: [RFC 801](https://www.rfc-editor.org/rfc/rfc801), [RFC 1192](https://www.rfc-editor.org/rfc/rfc1192), [RFC 1359](https://www.rfc-editor.org/rfc/rfc1359).
 
 ## 💡 The Original Hacker Cultures
 
@@ -423,6 +470,30 @@ The detailed cultural account continues in [👾 The Underground](./👾_the_und
 
 Access to equipment, mentorship, training and uninterrupted time affects the opportunity to demonstrate technical merit. Technical competence is also distinct from interpersonal competence. Neither social awkwardness nor neurodivergence establishes misconduct; neither technical brilliance nor peer status confers permission to disregard another person's boundaries.
 
+### 🛠️ Recreational Engineering And Shared Workshops
+
+The MIT Tech Model Railroad Club provides a historical route into the relationship between recreational engineering and computing. A model railway requires switching, control, maintenance and coordination. A shared workshop also requires people to maintain tools, explain conventions and allocate access. The railway is not merely an amusing prelude to the serious business of computing: it is an example of people learning through making something they wanted to exist.
+
+TX-0 and PDP-1 are research cases for interactive computing. Spacewar!, early computer music, programming tools and interactive graphics illustrate the breadth of activities that became possible when people could experiment with machines. The specific contributor histories, equipment specifications and access arrangements remain subject to source audit. Creativity does not require a commercial justification.
+
+### 🧶 Mentorship, LOGO And Community Infrastructure
+
+LOGO and the work associated with Seymour Papert, Cynthia Solomon and Wally Feurzeig provide a route into educational programming. The learner can create instructions, observe their consequences and revise them. Whether this produces transferable skills beyond the task is a separate empirical question.
+
+People's Computer Company, Homebrew Computer Club and Britain's Amateur Computer Club provide research pathways into informal knowledge exchange. Newsletters require editing, printing and distribution; clubs require organisers, facilities and equipment. The person maintaining the conditions for somebody else's discovery is part of the history of that discovery.
+
+Comparative research should include Dutch hobbyist associations, Canadian clubs, Japanese microcomputer retail and training environments, and the Chaos Computer Club. These are not interchangeable expressions of a single American cultural tradition. Their membership, finances, gendered participation and local institutional relationships remain verification obligations.
+
+### 💎 Competing Ethics And The Economics Of Software
+
+Steven Levy's *Hackers*, Ted Nelson's *Computer Lib/Dream Machines*, early disputes over commercial software and the GNU project provide different historical routes into debates over access and ownership. Sharing knowledge can support learning while still requiring somebody to pay for equipment, time and maintenance. Proprietary development and collective development are not exhaustive descriptions of the possible arrangements.
+
+Privacy is not the opposite of knowledge sharing. A person can favour open technical documentation while insisting that private personal information remains protected. The [Chaos Computer Club's published hacker ethics](https://www.ccc.de/en/hackerethics) is a retrieval target; its present wording must not be assumed to reproduce every historical formulation.
+
+### ⚖️ Cultural Identity And Legal Classification
+
+The meanings of hacker and cracker changed across communities and periods. Historical dictionaries, journalism and legislation must be read in their respective contexts. The original [Computer Misuse Act 1990](https://www.legislation.gov.uk/ukpga/1990/18/enacted) is a legal retrieval target, not a retrospective classification of all earlier experimentation. Capability, authorisation, intention and conduct must be examined separately. Cultural familiarity is not evidence of culpability.
+
 ## 🕹️ Computing Comes Home
 
 Domestic computing changed the relationship between people and computational resources. A person no longer necessarily needed access to a university laboratory or a particular employer to begin learning how a computer worked.
@@ -448,6 +519,68 @@ Household equipment ownership does not establish independent access for every ho
 Access to a device, the ability to use it, understanding its operation, modifying it, repairing it and creating something with it are different dimensions of participation. They are not a hierarchy of users. A person need not become an engineer to have a legitimate interest in maintaining their own equipment.
 
 The proposed practical sovereignty research will examine how opportunities for independent experimentation change with technical and commercial arrangements. Play and curiosity need not be justified by commercial productivity. The proposed economic precarity research will examine affordable recreation, informal expertise and cultural refuge without assuming that deprivation produces expertise or that every community offers refuge.
+
+### 📺 Public Computer Literacy And The BBC Micro
+
+The BBC Computer Literacy Project is a case of public education involving broadcasting, publications, hardware, software and practical instruction. Its significance lies in the relationship between these elements, not merely the sale of a machine. Broadcast awareness could reach people who did not possess equipment; practical competence required further opportunities. Audience size, course enrolment, computer ownership and learning outcomes must not be treated as equivalent.
+
+The BBC Micro and BBC BASIC provide a route into the relationship between educational provision and programmable domestic equipment. The precise broadcast chronology, audience composition, manufacturing arrangements and course evaluations remain documentary obligations.
+
+```mermaid
+flowchart TD
+ A[Public explanation] --> E[Opportunity to learn]
+ B[Equipment and documentation] --> E
+ C[Instruction and human support] --> E
+ D[Time and independent practice] --> E
+ E --> F[Possible progression]
+```
+
+This is a conceptual framework, not a measured educational outcome.
+
+### 💰 Sinclair, Commodore And The Cost Of Participation
+
+The ZX80, ZX81 and ZX Spectrum, alongside the VIC-20 and Commodore 64, provide comparative cases of domestic computing design and consumer markets. A lower purchase price could reduce one barrier without eliminating the costs of storage, software, displays, peripherals or repair. Kit assembly could exchange money for labour and technical prerequisites. Historical advertisements need to be compared by date, retailer and configuration; contemporary household income is required for meaningful affordability comparisons.
+
+A television shared by a family is infrastructure too. Ownership of a computer does not establish uninterrupted access to its display, keyboard or storage. Domestic space and the distribution of leisure matter alongside the price on the box.
+
+### 🎓 Computers In Schools And The People Teaching Computing
+
+British school computer provision and the Microelectronics Education Programme are research pathways into the relationship between equipment procurement, teacher education, curriculum and individual participation. A computer in a school is not the same as a computer available to each pupil. Scheduled access, assistance, accessibility and opportunities to practise independently must be investigated separately. Procurement figures cannot establish learning outcomes.
+
+### 🕹️ Magazines, Games And Making Things
+
+Type-in programs, manuals and educational books could allow readers to move between using a program and understanding its instructions. Debugging was part of that experience. Usborne computing publications and contemporary magazines provide research leads for examining the labour of authors, editors, illustrators and testers. Elite and adventure-game publishing provide cases for investigating the relationship between technical constraints and creative design.
+
+Playing a game, modifying it and writing a new game are distinct activities. None needs to be treated as a superior form of personhood. Research into structured LOGO instruction and debugging transfer must not be used as proof that every recreational game produces general educational benefits. Sometimes the point of the game is that it is fun.
+
+### 🌈 Gendered Marketing, Participation And Recognition
+
+The imagined purchaser, intended recipient, equipment controller and actual learner may be different people. A family advertisement can include women while assigning the keyboard to a boy. The distribution of represented agency is therefore a separate question from representation itself.
+
+Danielle Bernstein's reported 1984 article *The Invisible Woman*, Leslie Haddon's domestic computing research, Lorraine Culley's *Girls, Boys and Computers* (1988), the Croydon educational initiative and the 1984 BBC programme *Micros and Girls* are priority retrieval leads. The earlier research notes contain precise participation estimates and descriptions of these sources; these have not been independently checked for this edition. No national prevalence estimate is inferred from them.
+
+Educational access may change without equivalent changes in domestic access. Durndell and Thomson's 1997 repeated-cohort research and Margolis and Fisher's *Unlocking the Clubhouse* provide routes into investigating this distinction. Their populations and methods must be established before comparisons are made. Advertising alone cannot explain later occupational distributions.
+
+The historical research should also recover women already participating in recreational computing and technical retraining. Phyllis Arrandale's reported progression from business computing to programming and electronic construction, and the reported Thorn-Ericsson retraining initiative, remain specific documentary leads. A person's initial reason for acquiring a computer does not determine the limits of their interests.
+
+### 🧬 Intergenerational Transmission And Accessible Computing
+
+Technological inheritance can include equipment, practical instruction, specialist language, social relationships, expectations and shared recreation. These are proposed dimensions of technological biography, not a validated causal model. Parents, siblings, peers and colleagues can all participate in transmission. Age is not a reliable substitute for the sequence of opportunities a person actually encountered.
+
+Disability, geography, household income and interrupted education can alter that sequence. Accessibility should be investigated through actual equipment, adaptations, documentation and support rather than inferred from the availability of a product. Local industrial and educational heritage can provide sources of knowledge and collective pride without implying that every resident inherited the same opportunities.
+
+### 🗝️ Practical Sovereignty
+
+| Dimension | Question |
+|---|---|
+| Material | Can equipment be maintained and repaired? |
+| Computational | Can the user determine what their equipment does? |
+| Informational | Can the user control their own files? |
+| Educational | Can relevant knowledge be acquired independently? |
+| Temporal | Is there sufficient time to experiment? |
+| Economic | Can participation be sustained? |
+
+These are analytical dimensions, not assertions of established legal rights. The detailed contemporary educational argument belongs in [🧶 Bridging The Digital Generation Gap](./🧶_bridging_the_digital_generation_gap.md).
 
 ## ☎️ Bulletin Board Systems
 
@@ -801,6 +934,21 @@ Knowing how to use the internet is not the same as understanding the society tha
 
 The distinction between a new capability and an established behaviour expressed through a new medium is central to the wider Grand Theft Metadata inquiry.
 
+### 🌱 The Goodwill Dividend
+
+A historical account of technical populations should make room for the pleasure of collective achievement. The shared workshop, the local computer club, the family game and the person who explains a difficult concept are not merely inputs to industrial productivity. They are parts of a social world worth preserving.
+
+```mermaid
+flowchart TD
+ A[Distribution of opportunities] --> B[Formative populations]
+ B --> C[Expertise and cultures]
+ C --> D[Design and governance]
+ D --> E[Distribution of benefits and burdens]
+ E --> A
+```
+
+This proposed feedback model identifies questions for historical investigation, not an inevitable sequence. People should be able to inherit the achievements of earlier generations without inheriting unnecessary barriers to participation.
+
 ## 🗺️ Concluding Synthesis
 
 The history of computing is not simply the history of machines becoming smaller, faster and more widely available. It is also a history of people developing communities around those machines, negotiating access, inventing conventions, creating knowledge and arguing about who is entitled to do what.
@@ -827,8 +975,8 @@ This model proposes relationships to investigate, not an inevitable causal chain
 ---
 
 <!--
-CURRENT RESEARCH CHECKPOINT — 2026-12-23
-Supersedes status labels in the preserved 2026-12-22 comments, not their research content.
+ARCHIVED RESEARCH CHECKPOINT — 2026-12-23
+Historical record only; superseded by the live 2026-12-28 register. Statuses below describe 23 December, not the current position.
 R01.1–R01.6: initial research undertaken; source verification and integration outstanding.
 R01.2a–s: initial research undertaken; individual deferred verification tasks remain open.
 R02–R17: initial research outstanding; next R02.
@@ -854,22 +1002,22 @@ research_checkpoint:
 -->
 
 <!--
-INTERNAL RESEARCH REGISTER — 2026-12-22
+INTERNAL RESEARCH REGISTER — updated 2026-12-28; originated 2026-12-22
 Reader-facing editorial pass completed; source verification remains open.
 Second-pass draft; no package formally evidence-closed.
-Original deferred register follows:
+Original research scope follows, with live initial-pass status. Source audit targets and historical editorial records remain preserved.
 
-## 📙 Research Foundations — Deferred
+## 📙 Research Foundations — Live Scope And Verification Queue
 
-This register identifies research tasks for the next production phase. It is not a bibliography of consulted sources. Named organisations, documents, technologies and legislative landmarks above are candidate historical subjects, not claims of completed verification.
+This register identifies research scope and remaining verification tasks. R01–R05 have undergone initial thematic research; R06–R17 remain outstanding. It is not a bibliography of consulted sources. Named organisations, documents, technologies and legislative landmarks above are candidate historical subjects, not claims of completed verification.
 
 | Research pass | Material to locate and questions to resolve |
 |---|---|
-| Telecommunications | Telephone histories, operator labour, switching, phreaking accounts, access costs and historical legal arrangements |
-| Institutional computing | Mainframe and time-sharing histories, access arrangements, occupational roles and women's contributions |
-| International networking | ARPANET, NPL, CYCLADES, protocol development, JANET and NSFNET primary histories; chronology and attribution |
-| Hacker ethics | MIT archives, historical accounts of hacker culture, competing ethical formulations and limitations of meritocratic ideals |
-| Domestic computing | BBC Computer Literacy Project, BBC Micro, ZX Spectrum, Commodore, computer magazines, clubs and access inequalities |
+| Telecommunications — initial pass undertaken; verification open | Telephone histories, operator labour, switching, phreaking accounts, access costs and historical legal arrangements |
+| Institutional computing — initial pass undertaken; verification open | Mainframe and time-sharing histories, access arrangements, occupational roles and women's contributions |
+| International networking — initial pass undertaken; verification open; JANET outstanding | ARPANET, NPL, CYCLADES, protocol development, JANET and NSFNET primary histories; chronology and attribution |
+| Hacker ethics — initial pass undertaken; verification open | MIT archives, historical accounts of hacker culture, competing ethical formulations and limitations of meritocratic ideals |
+| Domestic computing — initial pass undertaken; verification open | BBC Computer Literacy Project, BBC Micro, ZX Spectrum, Commodore, computer magazines, clubs and access inequalities |
 | Bulletin boards | Surviving archives, sysop accounts, telephone charging structures, local communities and offline relationships |
 | Distributed discussion | Usenet, mailing list and IRC histories, moderation, identity, interpersonal conflict and community conventions |
 | Spam | Early unsolicited messages, commercial Usenet controversies, terminology, filtering and jurisdiction-specific regulation |
@@ -886,42 +1034,47 @@ This register identifies research tasks for the next production phase. It is not
 Candidate starting points include the Internet Society's historical accounts, Computer History Museum collections, CERN archives, NPL historical records, Jisc historical material, BBC archives, surviving community documentation, RFC 1855 and original legislative texts. These require consultation and critical comparison in the research phase.
 
 
-EXPANDED TASK REGISTER
-[~] R01.1a UK privatisation; b US regulation; c universal service; d Hull; e Sweden; f Japan/France/Germany/Finland; g rural access; h class/gender; i public access; j formative cultures. All require source audit.
+EXPANDED TASK REGISTER — LIVE STATUS (2026-12-28)
+[x] initial pass undertaken; [~] partial or specific obligation unconfirmed; [>] transferred; [ ] outstanding. Verification remains separate.
+[x] R01.1a UK privatisation; b US regulation; c universal service; d Hull; e Sweden; f Japan/France/Germany/Finland; g rural access; h class/gender; i public access; j formative cultures. All require source audit.
 [>] R01.1k affordability transferred to R01.5.
-[~] R01.2a workforce; b wages; c equal pay; d unions; e marriage bars and pensions. All require source audit.
-[ ] R01.2f permanent engineering grades
-[ ] R01.2g British automation outcomes
-[ ] R01.2h Feigenbaum/Gross full text and cohort outcomes
-[ ] R01.2i race/class/disability
-[ ] R01.2j international labour comparisons
-[ ] R01.2.10 roller skating prevalence/workload/safety
-[ ] R01.2.11 inexpensive female labour
-[ ] R01.2.12 offshoring and labour protections
-[ ] R01.2.13 wartime quantification
-[ ] R01.2.14 demobilisation and transfer
-[ ] R01.2.15 private switchboards
-[ ] R01.2.16 secretarial crossover
-[ ] R01.2.17 military rank/pay/pensions
-[ ] R01.2.18 analyst genealogy
-[ ] R01.3 switching chronology
-[ ] R01.4 phreaking history (non-operational)
-[ ] R01.5 tariffs, income, housing and essential expenditure
-[ ] R01.6 interception and telecommunications law
-[ ] R02–R17 individually specified in original table above.
-34 outstanding packages by existing numbering convention (including overlapping .10 and j labels, to reconcile); verification additional.
+[x] R01.2a workforce; b wages; c equal pay; d unions; e marriage bars and pensions. All require source audit.
+[x] R01.2f permanent engineering grades — verification open
+[x] R01.2g British automation outcomes — verification open
+[~] R01.2h Feigenbaum/Gross full text and cohort outcomes — verification open
+[x] R01.2i race/class/disability — verification open
+[x] R01.2j international labour comparisons — verification open
+[x] R01.2.10 roller skating prevalence/workload/safety — verification open
+[x] R01.2.11 inexpensive female labour — verification open
+[x] R01.2.12 offshoring and labour protections — verification open
+[x] R01.2.13 wartime quantification — verification open
+[x] R01.2.14 demobilisation and transfer — verification open
+[x] R01.2.15 private switchboards — verification open
+[x] R01.2.16 secretarial crossover — verification open
+[x] R01.2.17 military rank/pay/pensions — verification open
+[x] R01.2.18 analyst genealogy — verification open
+[x] R01.3 switching chronology — verification open
+[x] R01.4 phreaking history (non-operational) — verification open
+[x] R01.5 tariffs, income, housing and essential expenditure — verification open
+[x] R01.6 interception and telecommunications law — verification open
+[x] R02 initial pass undertaken; verification open.
+[~] R03 initial batches addressed; JANET outstanding.
+[x] R04 initial pass undertaken; verification open.
+[x] R05 initial batches undertaken; consolidated gap check outstanding.
+[ ] R06–R17 initial research outstanding; individually specified above.
+Historical 22 December count: 34 outstanding packages under the former numbering convention. Not a current count. R01.2.10–.18 are aliases of R01.2k–s, not additional obligations.
 
 SOURCE AUDIT TARGETS
 Hansard 26 May 1884, 23 Feb 1904, 30 Apr 1914, 24 Oct 1918, 22 Feb 1921, 5 July 1922, 25 March 1924, 12 March 1928, 15 Oct 1946, 9 March 1954, 25 Jan 1955, 25 Jan 1961. Verify titles, figures, exact passages and populations. Kieve Electric Telegraph p187; Morley Women Workers in Seven Professions; Postal Museum POST 1, POST 30/5692/Pt1, POST 33/5820, object 2010-0406; Women's Library GB 106 6APC; Geddes thesis; Manchester Research is the Door to Tomorrow; Hicks Programmed Inequality; Helen Glew; Venus Green; Feigenbaum/Gross DOI 10.1093/qje/qjae005. Verify 1875–76 marriage bar, 1901–03 association, 1966 first engineer definition, 1941 temporary grade and pay, 1947 termination, 1983 equal-value regulations. No unverified historical numerical series imported.
 
-CONTEXTUAL REGISTER DISPOSITION (provisional, not closure)
+CONTEXTUAL REGISTER DISPOSITION — historical partial mapping (entries 1–124; not closure)
 1–7 historical continuity; 8–11 legal and evidential neutrality; 12–21 embodied harm and protective costs; 22–48 legal recognition and measurement; 49–58 formative cultures; 59–65 occupational history and authority; 66–71 commercialisation and information rights; 72–74 education; 75–99 ownership/access; 100–114 labour and classification; 115–119 collective bargaining; 120–124 career interruption and archival visibility. Relevant concepts integrated selectively; detailed cases and other cluster destinations remain open. Preserve full cluster register separately; this allocation does not replace it.
 
-REVISION INTEGRITY
+REVISION INTEGRITY — historical 22 December record
 Original body retained except draft-status paragraph and deferred register relocation; additional subsections and diagrams inserted. Original four diagrams retained. Source verification, entity review, full repository link validation, and final contextual disposition outstanding. No other node modified.
 
 
-EDITORIAL AUDIT — E01
+EDITORIAL AUDIT — E01 (historical record)
 Production commentary removed from rendered narrative. Original wording and retrieval leads retained below for traceability. No new source verification undertaken.
 
 This is an iterative second-pass historical synthesis. The expanded telecommunications research remains provisional: earlier research notes contain references and numerical claims whose source verification cannot consistently be established. Specific unverified figures are withheld from the narrative and retained as research leads. The conceptual models are explanatory proposals, not validated empirical models. The internal research register near the end of the source file preserves outstanding work.
@@ -989,6 +1142,48 @@ Selected direct retrieval targets (not a claim of consultation in this revision)
 
 -->
 
+<!--
+## Current Authoritative Integration Checkpoint — 2026-12-28
+Baseline: supplied December 23 manuscript; original prose, diagrams and historical task snapshots retained. R01–R05 thematic integration expanded; R06–R17 preserved. This is not an evidence-closed edition.
+Contextual ranges: R01 1–734; R02 735–1470; R03 1471–1890; R04 1891–2250; R05 2251–2550. Next proposed entry 2551. R05-E contains competing versions of 2491–2550; reconcile without overwriting either. Full register not recovered. RX01 36; RX02 42; RX03 60; RX04 100; total 238 outstanding expanded obligations.
+R02: institutional economics, time-sharing, occupational classifications, women's labour, education, professional recognition, international comparison. R03: ARPANET, NPL, CYCLADES, international collaboration, protocols, mail, public investment, NSFNET; R03.04 JANET remains outstanding. R04: TMRC, interactive computing, play, music, tools, LOGO, clubs, ethics, software economics, gender and legal classification. R05: BBC literacy, domestic markets, affordability, schools, gaming, marketing, participation and inheritance. R05-GC outstanding.
+Verification: earlier citations and exact numerical claims not independently revalidated; named new examples and bibliography retained as research pathways. Full source audit, entry-level mapping, entity review, V01–V10, I01–I12 and repository link validation outstanding. No new historical source retrieval in this editorial pass.
+Editorial decision: retain original heading architecture and insert substantive subsections rather than renumbering the entire baseline; the proposed 108-section plan is thematic, not fully implemented. No original prose deleted. Resume sibling manuscript integration before R05-GC and R06–R07.
+
+Live completion ledger (28 December):
+- [x] R01 initial research; manuscript integration expanded.
+- [x] R02 initial research; manuscript integration partial.
+- [x] R03 initial batches undertaken; manuscript integration partial.
+- [ ] R03.04 JANET specific documentary gap.
+- [x] R04 initial batches undertaken; manuscript integration partial.
+- [x] R05 A–E initial batches undertaken; manuscript integration partial.
+- [ ] R05-GC consolidated gap check.
+- [ ] R06–R17 initial research (12 packages).
+- [ ] RX01–RX04 detailed completion audit (238 proposed obligations; overlap with core work not yet quantified).
+- [ ] Reconcile duplicate R05-E entries 2491–2550; preserve first numbering provisionally and retain second version as unnumbered candidate supplements.
+- [ ] Recover complete contextual register and independently audit uniqueness and source disposition.
+- [ ] GC-A–GC-H manuscript integrity passes; not certified by this comment-only update.
+- [ ] V01–V10; I01–I12; source, entity and repository link validation.
+- [x] Reconcile stale 22/23 December comment status labels with 28 December checkpoint.
+
+research_checkpoint:
+  date: 2026-12-28
+  initial_packages_addressed: [R01, R02, R03, R04, R05]
+  initial_packages_remaining: [R06, R07, R08, R09, R10, R11, R12, R13, R14, R15, R16, R17]
+  specific_gaps: [R03.04, R05-GC]
+  evidence_closed_packages: 0
+  contextual_high_water_mark: 2550
+  next_contextual_entry: 2551
+  contextual_audit_complete: false
+  expanded_proposed_tasks: {RX01: 36, RX02: 42, RX03: 60, RX04: 100}
+  verification: outstanding
+  integration: partial
+  historical_research: paused_for_sibling_integration
+  resume: R05-GC_then_R06_R07
+  comment_register_reconciled: true
+  repository_modified: false
+-->
+
 ## 🌌 Constellations
 ☎️ 🕸️ 🧠 ♻️ 🧶 — historical labour, infrastructural ownership, computing cultures, cultural feedback and reciprocal education.
 
@@ -1023,4 +1218,4 @@ internet history, telecommunications labour, computing culture, occupational seg
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-23_
+_Last updated: 2026-12-28_
