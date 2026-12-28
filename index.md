@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-28 21:02:42 UTC_
+_Generated on 2026-12-28 21:10:39 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1871,6 +1871,7 @@ _Generated on 2026-12-28 21:02:42 UTC_
           - [`20261219_001.PNG`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/👾_Glitches/20261219_001.PNG)
           - [`20261219_002.PNG`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/👾_Glitches/20261219_002.PNG)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/👾_Glitches/notes.txt)
+        - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/README.md)
         - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/notes.txt)
         - [`🇬🇧_british_privatisation_of_the_arts.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🇬🇧_british_privatisation_of_the_arts.md)
         - [`👀_even_thatcher_did_not_flog_the_opera.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/👀_even_thatcher_did_not_flog_the_opera.md)
