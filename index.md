@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-28 18:18:28 UTC_
+_Generated on 2026-12-28 18:20:05 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -5434,6 +5434,8 @@ _Generated on 2026-12-28 18:18:28 UTC_
       - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/🏛️_Historical_Lineages/notes.txt)
     - [**💾_Hacker_Maker_Crafter/**](🌓_3_In_The_Moment/🧶_Stashing_Context/💾_Hacker_Maker_Crafter/)
       - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/💾_Hacker_Maker_Crafter/notes.txt)
+    - [**🕸️_Reindexing_The_Commons/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/)
+      - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/🕸️_Reindexing_The_Commons/notes.txt)
     - [**🤖_Teaching_Machines_Craft/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/)
       - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/🤖_Teaching_Machines_Craft/notes.txt)
     - [**🧠_Embodied_Information/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🧠_Embodied_Information/)
