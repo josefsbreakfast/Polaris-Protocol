@@ -1010,263 +1010,263 @@ DCRA example separates state reporting-compliance planning from congressional co
 
 This subject index identifies relevant legal authorities, professional standards and institutional mechanisms. They have different legal force and do not all create individually enforceable rights.
 
-*Research note: selected statutory and regulatory sources were rechecked on 28 December 2026. The remaining entries are reference leads; current text, historical versions, subsequent judicial treatment and case-specific applicability require independent verification. The index is not an exhaustive legal citator.*
+*Research note: selected statutory and regulatory sources were rechecked on 28 December 2026. The notes below summarise the substantive research already undertaken and distinguish its scope from case-specific findings. Current text, historical versions, subsequent judicial treatment and case-specific applicability have not all been independently verified. The index is not an exhaustive legal citator.*
 
 #### Constitutional protection
 
 | Authority or mechanism | Research note |
 |---|---|
-| Fourteenth Amendment | — |
-| Fifth Amendment; Bolling | — |
-| Yick Wo | — |
-| Davis; Arlington Heights | — |
-| DeShaney | — |
-| Castle Rock | — |
-| Daniels | — |
-| Monell; Pembaur | — |
-| Canton; Connick | — |
-| Sterling v. City of Jackson (en banc, 2026) | *Decision and subsequent treatment require verification.* |
-| Linda R. S. | — |
-| Egbert | — |
+| Fourteenth Amendment | *Equal protection constrains discriminatory state administration; unequal outcomes alone do not establish discriminatory purpose.* |
+| Fifth Amendment; Bolling | *Federal equal-protection principle arises through Fifth Amendment due process; distinguish federal from state action.* |
+| Yick Wo | *Facially neutral rules can be administered discriminatorily; requires evidence of actual administration.* |
+| Davis; Arlington Heights | *Disparate effects may inform proof of intent; assess historical context and decision-making, not statistics alone.* |
+| DeShaney | *No general affirmative due-process duty to protect against private harm; footnote 3 preserves equal-protection claims.* |
+| Castle Rock | *No protected property entitlement to enforcement on the facts; not a blanket immunity for police.* |
+| Daniels | *Negligence alone does not establish a due-process violation; other duties may remain.* |
+| Monell; Pembaur | *Municipal liability requires attributable policy or custom; a qualifying final policymaker decision can suffice.* |
+| Canton; Connick | *Failure-to-train liability requires demanding fault and causation standards; not inferred from a single poor outcome.* |
+| Sterling v. City of Jackson (en banc, 2026) | *Circuit-specific state-created-danger question; decision and subsequent treatment require verification.* |
+| Linda R. S. | *Private persons generally lack a judicially cognisable interest in another person's prosecution; separate victim rights may apply.* |
+| Egbert | *Limits implied federal damages remedies; does not extinguish statutory oversight or enforcement.* |
 
 #### Federal criminal civil rights
 
 | Authority or mechanism | Research note |
 |---|---|
-| 18 U.S.C. § 241 | — |
-| 18 U.S.C. § 242 | — |
-| Screws; Lanier | — |
-| Price; Guest | — |
-| 18 U.S.C. § 245 | — |
-| 18 U.S.C. § 249(a)(1)–(3) | — |
-| 18 U.S.C. § 249(a)(5) | *Source rechecked; applicability not established.* |
-| 18 U.S.C. § 249(a)(6) | *Source rechecked; applicability not established.* |
-| 18 U.S.C. § 249(b) | *Source rechecked; applicability not established.* |
-| 28 U.S.C. § 533; 28 C.F.R. 0.85 | — |
-| 28 U.S.C. § 547 | — |
-| JM 8-3.130 | *Source rechecked; applicability not established.* |
-| JM 8-3.135 | *Source rechecked; applicability not established.* |
-| JM 8-3.141 | — |
-| JM 8-3.150 | *Source rechecked; applicability not established.* |
+| 18 U.S.C. § 241 | *Prohibits qualifying conspiracies against federal rights; agreement, intent and protected right must be established.* |
+| 18 U.S.C. § 242 | *Colour-of-law deprivation requires wilfulness; inadequate performance alone is insufficient.* |
+| Screws; Lanier | *Clarify wilfulness and fair warning of protected rights; apply to the specific alleged conduct.* |
+| Price; Guest | *Address federal-rights conspiracy and state involvement; distinguish private conduct from colour of law.* |
+| 18 U.S.C. § 245 | *Requires applicable protected activity and statutory elements; prosecution certification is separate.* |
+| 18 U.S.C. § 249(a)(1)–(3) | *Bias-motivated offences have distinct elements and jurisdictional conditions; no offence inferred from classification alone.* |
+| 18 U.S.C. § 249(a)(5) | *Lynching conspiracy provision requires statutory elements and death or serious bodily injury resulting; no national charge count verified.* |
+| 18 U.S.C. § 249(a)(6) | *Separate conspiracy provision includes specified additional qualifying outcomes; no national charge count verified.* |
+| 18 U.S.C. § 249(b) | *Prosecution certification is distinct from investigative authority; case-specific certification not established.* |
+| 28 U.S.C. § 533; 28 C.F.R. 0.85 | *Federal investigative authority and FBI functions; referral does not establish a formal investigation.* |
+| 28 U.S.C. § 547 | *US attorneys' statutory functions; does not compel prosecution of each complaint.* |
+| JM 8-3.130 | *Departmental national-interest criteria; current policy and case-specific application require confirmation.* |
+| JM 8-3.135 | *High-profile coordination and reporting guidance; receipt and actual consultation require records.* |
+| JM 8-3.141 | *Departmental coordination provision identified; exact operative wording and application require confirmation.* |
+| JM 8-3.150 | *Closure procedures include qualifying concurrence requirements; actual disposition records not obtained.* |
 
 #### Systemic enforcement
 
 | Authority or mechanism | Research note |
 |---|---|
-| 34 U.S.C. § 12601(a) | — |
-| 34 U.S.C. § 12601(b) | — |
-| DOJ Special Litigation procedures | — |
-| US v City of Los Angeles | — |
-| FRCP 60(b)(5) | — |
-| Rufo; Frew | — |
-| Entered consent decree | — |
-| Out-of-court settlement | — |
-| State enforcement settlement | — |
-| Independent monitoring | — |
-| Voluntary municipal reform | — |
+| 34 U.S.C. § 12601(a) | *Prohibits covered patterns or practices depriving federal rights; not a general medicolegal oversight statute.* |
+| 34 U.S.C. § 12601(b) | *Attorney General may seek equitable or declaratory relief upon reasonable cause; no private action under this provision.* |
+| DOJ Special Litigation procedures | *Departmental intake and systemic investigation mechanisms; individual referral does not prove initiation.* |
+| US v City of Los Angeles | *Intervention decision concerning institutional reform litigation; not a merits finding of systemic misconduct.* |
+| FRCP 60(b)(5) | *Allows relief from qualifying judgments or orders when prospective application becomes inequitable; requires court determination.* |
+| Rufo; Frew | *Institutional decree modification and enforcement principles; apply to the actual order and procedural posture.* |
+| Entered consent decree | *Judicially enforceable obligations depend on entered terms; verify amendments and termination.* |
+| Out-of-court settlement | *Contractual or administrative enforceability depends on signed terms; not equivalent to a consent decree.* |
+| State enforcement settlement | *Separate state authority may continue after federal withdrawal; verify operative agreement and monitor.* |
+| Independent monitoring | *Monitoring provides independent assurance only within its mandate; examine reports and implementation evidence.* |
+| Voluntary municipal reform | *Voluntary commitments can support improvement; enforceability and outcomes require separate examination.* |
 
 #### Federal financial assistance and nondiscrimination
 
 | Authority or mechanism | Research note |
 |---|---|
-| 42 U.S.C. § 2000d | — |
-| 42 U.S.C. § 2000d-1 | — |
-| 42 U.S.C. § 2000d-2 | — |
-| 42 U.S.C. § 2000d-3 | — |
-| 42 U.S.C. § 2000d-4a | — |
-| 42 U.S.C. § 2000d-7 | — |
-| Sandoval | — |
-| Executive Order 14281 | — |
-| 28 C.F.R. Part 42 | *Source rechecked; applicability not established.* |
-| 45 C.F.R. Part 80 | *Source rechecked; applicability not established.* |
-| 34 C.F.R. Part 100 | *Source rechecked; applicability not established.* |
-| 2026 departmental rule changes | *Source rechecked; applicability not established.* |
-| Louisiana v EPA orders | — |
-| 2 C.F.R. Part 200 | — |
-| 2 C.F.R. § 200.339 | — |
-| 34 U.S.C. § 10562(2) | *Source rechecked; applicability not established.* |
-| 34 U.S.C. § 10562(4) | *Source rechecked; applicability not established.* |
-| Coverdell award requirements | — |
-| OJP Civil Rights Office procedures | — |
+| 42 U.S.C. § 2000d | *Prohibits race, colour and national-origin discrimination in federally assisted programmes; recipient coverage must be established.* |
+| 42 U.S.C. § 2000d-1 | *Agency enforcement includes voluntary compliance and procedural safeguards for funding termination; not automatic sanctions.* |
+| 42 U.S.C. § 2000d-2 | *Judicial review of qualifying agency action; standing and reviewability remain relevant.* |
+| 42 U.S.C. § 2000d-3 | *Employment coverage is limited by statutory conditions; not a general employment-discrimination provision.* |
+| 42 U.S.C. § 2000d-4a | *Defines programme or activity across qualifying recipient operations; organisational boundaries matter.* |
+| 42 U.S.C. § 2000d-7 | *Addresses state sovereign immunity for specified discrimination statutes; does not establish liability on the facts.* |
+| Sandoval | *No implied private action to enforce disparate-impact regulations; did not decide their validity generally.* |
+| Executive Order 14281 | *Executive direction to reduce disparate-impact liability within legal limits; does not repeal Title VI.* |
+| 28 C.F.R. Part 42 | *DOJ regulatory changes identified; material-date text and recipient coverage require confirmation.* |
+| 45 C.F.R. Part 80 | *HHS July 2026 change identified; applicable healthcare assistance and subsequent litigation require confirmation.* |
+| 34 C.F.R. Part 100 | *Education July 2026 change identified; relevant award and material-date text require confirmation.* |
+| 2026 departmental rule changes | *Multiple agency-specific changes identified; not a complete agency or litigation inventory.* |
+| Louisiana v EPA orders | *EPA enforcement restrictions identified; operative orders, scope and subsequent treatment require verification.* |
+| 2 C.F.R. Part 200 | *Federal award management and monitoring framework; applicable award terms and dates control.* |
+| 2 C.F.R. § 200.339 | *Available non-compliance remedies vary with authority and circumstances; separate Title VI procedures may apply.* |
+| 34 U.S.C. § 10562(2) | *Forensic practices and accreditation certification; medical examiner and coroner exception limits accreditation claim.* |
+| 34 U.S.C. § 10562(4) | *Independent external-investigation certification for qualifying forensic misconduct; actual local award and mechanism unverified.* |
+| Coverdell award requirements | *Programme certifications and award conditions identified; local subawards and implementation not established.* |
+| OJP Civil Rights Office procedures | *Administrative complaint route for covered assistance recipients; eligibility, deadlines and current policy matter.* |
 
 #### Medicolegal and territorial jurisdiction
 
 | Authority or mechanism | Research note |
 |---|---|
-| Mississippi Medical Examiner Act | — |
-| MS 41-61-59 | — |
-| MS 41-61-61 | — |
-| MS 41-61-63 | — |
-| MS 41-61-65 | — |
-| Federinko | — |
-| MS 41-57-13 | — |
-| NC Ch 130A Art 16 | — |
-| NC 130A-383 | — |
-| NC 130A-385 | — |
-| NC SL 2025-70 | — |
-| NC 130A-385(d7) | — |
-| NC 130A-389 | — |
-| North Carolina G.S. § 130A-390 | *Exact provision and applicability require verification.* |
-| NC OCME reconsideration | — |
-| NC Ch 7B Art 14 | — |
-| NC 7B-1406.5 | — |
-| NC 7B-1407.10 | — |
-| Georgia Death Investigation Act | — |
-| GA 45-16-24 | — |
-| GA 45-16-25 | — |
-| GA 45-16-32 | — |
-| Georgia vital-records regulations | — |
-| 54 U.S.C. § 102701 | — |
-| 18 U.S.C. § 1151–1153 | — |
-| Public Law 280 | — |
-| Castro-Huerta | — |
-| Puerto Rico Act 135-2020 as amended | — |
-| Guam Postmortem Examination Act | — |
-| USVI Title 3 §115 | — |
-| American Samoa 13.0522 | — |
+| Mississippi Medical Examiner Act | *Hybrid county and state framework; current and historical statutory versions require final checks.* |
+| MS 41-61-59 | *Identifies deaths requiring reporting and investigation; actual trigger depends on circumstances.* |
+| MS 41-61-61 | *Notification and scene jurisdiction provisions; acceptance and transfer records needed.* |
+| MS 41-61-63 | *Investigative responsibilities and records; distinguish required acts from discretionary examination decisions.* |
+| MS 41-61-65 | *Autopsy authority and exceptions; absence of autopsy alone does not establish breach.* |
+| Federinko | *Mississippi judicial distinction between discretionary autopsy and specified investigative duties; subsequent treatment unverified.* |
+| MS 41-57-13 | *Medical certification amendment mechanism; actual amendment and authorised certifier require records.* |
+| NC Ch 130A Art 16 | *State-supervised medicolegal framework; local and regional functions remain distinct.* |
+| NC 130A-383 | *Qualifying death notification and scene responsibilities; actual jurisdiction requires records.* |
+| NC 130A-385 | *Investigative records and disclosure rules; applicable historical version matters.* |
+| NC SL 2025-70 | *2025 confidentiality amendments identified; transitional application to earlier deaths requires examination.* |
+| NC 130A-385(d7) | *Conditional judicial disclosure route; statutory prerequisites and withheld records must be established.* |
+| NC 130A-389 | *Autopsy authority includes different request routes and triggers; no universal entitlement to second examination.* |
+| North Carolina G.S. § 130A-390 | *Further investigation after burial identified; exact operative section and case applicability require verification.* |
+| NC OCME reconsideration | *Published route for challenging findings; request does not guarantee revision.* |
+| NC Ch 7B Art 14 | *Separate child fatality prevention system; not a substitute for criminal investigation.* |
+| NC 7B-1406.5 | *Mandatory review categories include specified unexpected and undetermined deaths; age and residency criteria matter.* |
+| NC 7B-1407.10 | *Review findings and systemic reporting requirements; actual review and recommendations unverified.* |
+| Georgia Death Investigation Act | *County and state forensic framework; local office responsibilities and current code require confirmation.* |
+| GA 45-16-24 | *Qualifying death notification; application depends on circumstances.* |
+| GA 45-16-25 | *Investigation and examination duties; statutory triggers and actual work require records.* |
+| GA 45-16-32 | *Permanent preservation of specified reports; does not imply indefinite retention of all exhibits.* |
+| Georgia vital-records regulations | *Medical amendments require appropriate authorisation; original and amended certificates needed.* |
+| 54 U.S.C. § 102701 | *NPS law-enforcement powers coexist with applicable other jurisdiction; land status alone is insufficient.* |
+| 18 U.S.C. § 1151–1153 | *Indian country criminal jurisdiction depends on territory, parties and offence; not a medicolegal allocation rule.* |
+| Public Law 280 | *State criminal jurisdiction varies by statutory allocation and exceptions; Tribal-specific expertise required.* |
+| Castro-Huerta | *Concurrent jurisdiction in specified circumstances; does not extinguish Tribal sovereignty.* |
+| Puerto Rico Act 135-2020 as amended | *Territorial forensic institute framework identified; amended text and local implementation need specialist review.* |
+| Guam Postmortem Examination Act | *Postmortem examination framework identified; full territorial review not completed.* |
+| USVI Title 3 §115 | *Territorial medical examiner authority identified; operative procedures require confirmation.* |
+| American Samoa 13.0522 | *Autopsy authorisation provision identified; wider investigation and certification framework remains incomplete.* |
 
 #### Professional and scientific standards
 
 | Authority or mechanism | Research note |
 |---|---|
-| NIJ Death Investigation Guide 2024 | — |
-| ANSI/ASB 125 2021 | — |
-| NIST OSAC Registry | — |
-| NAME accreditation checklist 2024–2029 | — |
-| NAME historical autopsy standards | — |
-| NAME 2026 autopsy standards | — |
-| IACME accreditation | — |
-| ABPath certification | — |
-| ABMDI certification | — |
-| ISO/IEC 17025:2017 | — |
-| ISO/IEC 17020:2012 | — |
-| ISO/IEC 17020:2026 | *Accreditation transition arrangements require verification.* |
-| 34 U.S.C. § 12591 | — |
-| FBI DNA QAS 2025 | — |
-| FRE 702 | — |
-| Daubert | — |
-| DOJ ULTR | — |
+| NIJ Death Investigation Guide 2024 | *National scene-investigation guidance; not automatically binding state law.* |
+| ANSI/ASB 125 2021 | *Consensus organisational standard; adoption and applicable edition must be established.* |
+| NIST OSAC Registry | *Registry identifies reviewed forensic standards; inclusion does not itself confer legal force.* |
+| NAME accreditation checklist 2024–2029 | *Separate full-service and autopsy-service checklists; actual certificate and scope require verification.* |
+| NAME historical autopsy standards | *Historical editions govern comparison with earlier work only where applicable; edition history incomplete.* |
+| NAME 2026 autopsy standards | *October 2026 edition located in indexed text; visual authentication and clause-level checks outstanding.* |
+| IACME accreditation | *Office accreditation framework; individual credentials and case compliance remain separate.* |
+| ABPath certification | *Physician specialty certification; material-date individual credential must be checked.* |
+| ABMDI certification | *Death-investigator certification; local requirements and individual status vary.* |
+| ISO/IEC 17025:2017 | *Laboratory competence standard; licensed text and actual accreditation scope not independently examined.* |
+| ISO/IEC 17020:2012 | *Historical inspection-body standard; relevant accreditation edition depends on dates and transition.* |
+| ISO/IEC 17020:2026 | *Revised inspection-body standard identified; transition arrangements and licensed text require verification.* |
+| 34 U.S.C. § 12591 | *Federal DNA quality-assurance framework; not a universal forensic discipline requirement.* |
+| FBI DNA QAS 2025 | *2025 DNA standards identified; participating laboratory scope and actual compliance require records.* |
+| FRE 702 | *Federal expert evidence admissibility; state evidential rules may differ.* |
+| Daubert | *Federal scientific reliability gatekeeping; qualification alone does not establish reliable application.* |
+| DOJ ULTR | *Departmental reporting language guidance; not automatically binding independent state examiners.* |
 
 #### Family and witness protection
 
 | Authority or mechanism | Research note |
 |---|---|
-| 18 U.S.C. § 3771 | — |
-| 18 U.S.C. § 3771(e)(2)(B) | — |
-| In re Wild | — |
-| 34 U.S.C. § 20141 | — |
-| AG Guidelines 2022 | — |
-| 28 C.F.R. § 45.10 | — |
-| MS Constitution §26A | — |
-| MS Title 99 Ch 43 | — |
-| NC Constitution Art I §37 | — |
-| NC Ch 15A Art 46 | — |
-| GA Constitution Art I §I ¶XXX | — |
-| GA Title 17 Ch 17 | — |
-| 18 U.S.C. § 1512 | — |
-| 18 U.S.C. § 1513 | — |
-| 18 U.S.C. § 3521 | — |
-| 18 U.S.C. § 3509 | — |
-| ADA Title II | — |
-| 28 C.F.R. § 35.130, 35.160 | — |
-| 2024 digital accessibility rule | — |
-| April 2026 interim rule | — |
-| 29 U.S.C. § 794 | — |
-| Executive Order 14224 | — |
-| DOJ July 2025 language guidance | — |
-| Victim compensation programmes | — |
+| 18 U.S.C. § 3771 | *Federal crime-victim rights; eligibility and procedural stage must be established.* |
+| 18 U.S.C. § 3771(e)(2)(B) | *Qualifying representatives may exercise deceased victim rights; relationship alone does not establish eligibility.* |
+| In re Wild | *Eleventh Circuit limits freestanding pre-charge judicial enforcement; separate victim services remain relevant.* |
+| 34 U.S.C. § 20141 | *Investigative-stage victim identification and services; no general private damages remedy under this provision.* |
+| AG Guidelines 2022 | *Departmental consultation and assistance guidance; current edition and operative provisions require confirmation.* |
+| 28 C.F.R. § 45.10 | *DOJ complaint route for qualifying rights violations; filing deadlines and jurisdiction matter.* |
+| MS Constitution §26A | *State constitutional victims' rights; statutory eligibility and activation must be established.* |
+| MS Title 99 Ch 43 | *Mississippi implementing framework; written requests and representation arrangements may matter.* |
+| NC Constitution Art I §37 | *State constitutional victims' rights; applicable offence and procedural stage determine coverage.* |
+| NC Ch 15A Art 46 | *North Carolina statutory notification and motion routes; arrest triggers and preliminary steps matter.* |
+| GA Constitution Art I §I ¶XXX | *Georgia constitutional victims' rights; applicable statutory implementation and eligibility matter.* |
+| GA Title 17 Ch 17 | *Georgia participation and notification procedures; specified rights require affirmative request.* |
+| 18 U.S.C. § 1512 | *Prohibits qualifying witness tampering; conduct, intent and federal nexus required.* |
+| 18 U.S.C. § 1513 | *Prohibits qualifying retaliation; protected conduct and statutory elements must be established.* |
+| 18 U.S.C. § 3521 | *Federal witness security authority; admission depends on specific assessment and authorisation.* |
+| 18 U.S.C. § 3509 | *Child victim and witness safeguards in qualifying federal proceedings; not universal child protection code.* |
+| ADA Title II | *State and local disability nondiscrimination; individual access needs and statutory conditions matter.* |
+| 28 C.F.R. § 35.130, 35.160 | *Reasonable modifications and effective communication; applicable exceptions and individual needs require assessment.* |
+| 2024 digital accessibility rule | *Technical web accessibility standard; distinguish deadlines from continuing general access duties.* |
+| April 2026 interim rule | *Revised deadlines identified; subsequent rulemaking and operative status require confirmation.* |
+| 29 U.S.C. § 794 | *Disability nondiscrimination for covered federally assisted and federal programmes; agency scope matters.* |
+| Executive Order 14224 | *Federal language policy changed; separate statutory and disability protections remain.* |
+| DOJ July 2025 language guidance | *Implementation guidance identified; agency-specific interpretation obligations require further examination.* |
+| Victim compensation programmes | *Compensation for qualifying expenses varies by programme; independent forensic costs not confirmed.* |
 
 #### Evidence, records and reporting
 
 | Authority or mechanism | Research note |
 |---|---|
-| 18 U.S.C. § 3600A | — |
-| 18 U.S.C. § 1519 | — |
-| Brady | — |
-| Trombetta | — |
-| Youngblood | — |
-| FRCP 37(e) | — |
-| 44 U.S.C. § 3101 | — |
-| 44 U.S.C. § 3106 | — |
-| 44 U.S.C. § 3301 | — |
-| NARA approved schedules | — |
-| NARA AC 11.2026 | *Source rechecked; applicability not established.* |
-| OMB M-25-21 | — |
-| OMB M-25-22 | — |
-| 18 U.S.C. § 2703(f) | — |
-| NISTIR 8387 | — |
-| FRE 901 | — |
-| FRE 902(13)–(14) | — |
-| 5 U.S.C. § 552a | — |
-| MS county schedules | — |
-| NC local schedules | — |
-| GA records schedules | — |
-| 5 U.S.C. § 552 | — |
-| 34 U.S.C. § 41305 | — |
-| 34 U.S.C. § 60105 | — |
-| BJA DCRA requirements | — |
-| NCHS mortality methodology | — |
+| 18 U.S.C. § 3600A | *Preserves qualifying federal biological evidence following specified convictions; not every death or specimen.* |
+| 18 U.S.C. § 1519 | *Obstruction offence requires knowing conduct and requisite intent concerning a federal matter; missing record alone insufficient.* |
+| Brady | *Material favourable evidence disclosure to criminal defendants; not general family records right.* |
+| Trombetta | *Due-process preservation of apparently exculpatory evidence without reasonably available substitute; criminal defendant context.* |
+| Youngblood | *Bad faith required for loss of merely potentially useful evidence under this due-process rule.* |
+| FRCP 37(e) | *Civil litigation electronic-information loss rule; depends on existing preservation obligation and reasonable steps.* |
+| 44 U.S.C. § 3101 | *Federal agency duty to create and preserve adequate decision documentation; not directly applicable to counties.* |
+| 44 U.S.C. § 3106 | *Federal records protection and recovery mechanism; unlawful disposition and statutory procedure must be established.* |
+| 44 U.S.C. § 3301 | *Defines federal records; electronic format alone does not establish or exclude status.* |
+| NARA approved schedules | *Authorised disposition depends on applicable record series and overriding preservation duties.* |
+| NARA AC 11.2026 | *AI inputs, outputs and audit trails addressed; record status depends on official use and applicable schedule.* |
+| OMB M-25-21 | *Federal AI governance and high-impact risk management; agency exceptions and current policy require checks.* |
+| OMB M-25-22 | *Federal AI procurement framework; actual contracts and applicability unverified.* |
+| 18 U.S.C. § 2703(f) | *Governmental preservation request for provider records; preservation does not authorise disclosure.* |
+| NISTIR 8387 | *Digital evidence preservation guidance; technical integrity is distinct from substantive truth.* |
+| FRE 901 | *Federal authentication requires evidence supporting claimed identity or origin; does not prove contents true.* |
+| FRE 902(13)–(14) | *Certification routes for qualifying electronic records and copies; other admissibility requirements remain.* |
+| 5 U.S.C. § 552a | *Federal record accuracy and amendment framework; system exemptions and eligibility matter.* |
+| MS county schedules | *County coroner record categories identified; specific schedule adoption and material-date retention unverified.* |
+| NC local schedules | *Format-neutral local records framework; custodian and record-series schedule still needed.* |
+| GA records schedules | *State schedules identified including video categories; local adoption and applicability unverified.* |
+| 5 U.S.C. § 552 | *Federal disclosure and exemptions; withholding or no records response does not prove underlying misconduct.* |
+| 34 U.S.C. § 41305 | *Attorney General hate-crime statistics duty; participating agency coverage and reporting completeness matter.* |
+| 34 U.S.C. § 60105 | *Qualifying custody and arrest deaths reporting; not a general public-death register.* |
+| BJA DCRA requirements | *Pending classification can be reported; actual submission and compliance remain separate questions.* |
+| NCHS mortality methodology | *Provisional and final mortality data differ; correction propagation and completeness require examination.* |
 
 #### Public health and prevention
 
 | Authority or mechanism | Research note |
 |---|---|
-| 42 U.S.C. § 241 | — |
-| 42 U.S.C. § 242k | — |
-| 42 U.S.C. § 290bb-34 | — |
-| 42 U.S.C. § 290bb-34 reporting | — |
-| 42 U.S.C. § 290bb-36 | — |
-| 42 U.S.C. § 290bb-36a | — |
-| 42 U.S.C. § 290bb-36b | — |
-| 42 U.S.C. § 290bb-36c | — |
-| 42 U.S.C. § 290bb-36d | — |
-| 42 U.S.C. § 1396a(a)(43) | — |
-| 42 U.S.C. § 1396d(r) | — |
-| 42 U.S.C. § 1395dd | — |
-| 42 U.S.C. § 300gg-26 and associated statutes | — |
-| 2024 MHPAEA final rule | — |
-| May 2025 enforcement statement | — |
-| 2024 National Strategy | — |
-| Federal Action Plan | — |
-| CDC Prevention Resources | — |
-| NVDRS | — |
-| 42 U.S.C. § 701–706 | — |
-| MS 41-20-53 | — |
-| 24 MS Admin Code 2-19.1 | — |
-| NC 130A-1.1 | — |
-| NC 130A-41 | — |
-| NC Prevention Action Plan 2026–2030 | — |
-| GA 37-1-27 | — |
-| GA 20-2-779.1 | — |
+| 42 U.S.C. § 241 | *Federal public-health research and coordination authority; not individual treatment entitlement.* |
+| 42 U.S.C. § 242k | *National health statistics responsibility; data quality and coverage constrain interpretation.* |
+| 42 U.S.C. § 290bb-34 | *Suicide prevention technical assistance framework; programme delivery requires evidence.* |
+| 42 U.S.C. § 290bb-34 reporting | *Congressional report requirement identified; report not located in material examined, not proof of non-production.* |
+| 42 U.S.C. § 290bb-36 | *State and Tribal youth prevention strategies; award and implementation evidence required.* |
+| 42 U.S.C. § 290bb-36a | *Community youth prevention authority; service delivery and eligibility must be established.* |
+| 42 U.S.C. § 290bb-36b | *Higher-education prevention grants; receipt by specific institution not presumed.* |
+| 42 U.S.C. § 290bb-36c | *National crisis service and aggregate data framework; contact answered does not establish care delivered.* |
+| 42 U.S.C. § 290bb-36d | *Treatment referral infrastructure; referral accuracy and actual access remain separate.* |
+| 42 U.S.C. § 1396a(a)(43) | *EPSDT state-plan responsibilities for eligible children; enrolment and service records needed.* |
+| 42 U.S.C. § 1396d(r) | *Defines EPSDT benefit scope; medically necessary coverable treatment distinguished from provider capacity.* |
+| 42 U.S.C. § 1395dd | *Emergency screening and stabilisation or appropriate transfer where triggered; not longitudinal care guarantee.* |
+| 42 U.S.C. § 300gg-26 and associated statutes | *Comparative mental-health benefit protections; plan type and applicable limitations matter.* |
+| 2024 MHPAEA final rule | *New parity requirements subject to enforcement developments; current litigation and policy require reconciliation.* |
+| May 2025 enforcement statement | *Enforcement relief concerns newly introduced requirements; subsequent disposition unverified.* |
+| 2024 National Strategy | *National prevention policy framework; publication does not establish implementation.* |
+| Federal Action Plan | *Specific implementation commitments; expenditure, delivery and evaluation records needed.* |
+| CDC Prevention Resources | *Evidence-informed prevention guidance; not generally an individual enforceable entitlement.* |
+| NVDRS | *Integrated violent-death surveillance includes undetermined intent; suitability for narrower public-death question untested.* |
+| 42 U.S.C. § 701–706 | *Maternal and child health grant accountability; state reports and delivery evidence needed.* |
+| MS 41-20-53 | *State crisis coordination policy; distinguish legislative intent from enforceable individual duty.* |
+| 24 MS Admin Code 2-19.1 | *Follow-up operational requirement identified; applicable provider and regulatory edition need verification.* |
+| NC 130A-1.1 | *Essential local public-health functions; broad institutional duty not a specific treatment guarantee.* |
+| NC 130A-41 | *Local health director responsibilities; actual allocation and performance require records.* |
+| NC Prevention Action Plan 2026–2030 | *State prevention plan identified; implementation not independently established.* |
+| GA 37-1-27 | *Statutory review protocol development duty identified; protocols not located in material examined.* |
+| GA 20-2-779.1 | *School prevention training framework; adoption and delivery not established.* |
 
 #### Independent oversight and judicial review
 
 | Authority or mechanism | Research note |
 |---|---|
-| 5 U.S.C. § 403 | — |
-| 5 U.S.C. § 404 | — |
-| 5 U.S.C. § 405 | — |
-| 5 U.S.C. § 406 | — |
-| 5 U.S.C. § 407 | — |
-| 5 U.S.C. § 413 | — |
-| DOJ OPR procedures | — |
-| 5 U.S.C. § 424 | — |
-| CIGIE Integrity Committee | — |
-| 31 U.S.C. § 712 | — |
-| 31 U.S.C. § 716 | — |
-| 31 U.S.C. § 717 | — |
-| 31 U.S.C. § 719 | — |
-| 31 U.S.C. § 720 | — |
-| 5 U.S.C. § 701 | — |
-| 5 U.S.C. § 702 | — |
-| 5 U.S.C. § 704 | — |
-| 5 U.S.C. § 706 | — |
-| Norton v SUWA | — |
-| Heckler v Chaney | — |
-| 28 U.S.C. § 1361 | — |
-| Trump v Mazars | — |
-| NC Ch 147 Art 5A | — |
-| Georgia OIG jurisdiction | — |
+| 5 U.S.C. § 403 | *Inspector-general appointment and institutional arrangements; independence also depends on other safeguards.* |
+| 5 U.S.C. § 404 | *Audit and investigation responsibilities including qualifying criminal referrals; not individual adjudication.* |
+| 5 U.S.C. § 405 | *Reporting on recommendations and corrective action; management response is not verified implementation.* |
+| 5 U.S.C. § 406 | *Records access and investigative powers subject to statutory scope and restrictions.* |
+| 5 U.S.C. § 407 | *Employee complaints and protections; not universal public complaints jurisdiction.* |
+| 5 U.S.C. § 413 | *DOJ-specific allocation of oversight functions; attorney misconduct jurisdiction differs.* |
+| DOJ OPR procedures | *Professional-responsibility procedures; December 2026 operational evaluation announced, findings not established.* |
+| 5 U.S.C. § 424 | *Cross-agency inspector-general coordination and integrity framework; not appellate review of all findings.* |
+| CIGIE Integrity Committee | *Qualifying allegations against oversight personnel; eligibility and referral scope matter.* |
+| 31 U.S.C. § 712 | *GAO public expenditure examination; not a general individual complaint remedy.* |
+| 31 U.S.C. § 716 | *GAO information access subject to statutory restrictions; actual record access matters.* |
+| 31 U.S.C. § 717 | *Programme evaluation authority; distinguishes programme findings from individual adjudication.* |
+| 31 U.S.C. § 719 | *GAO reporting requirements; actual report and recommendations must be identified.* |
+| 31 U.S.C. § 720 | *Written agency response before day 181; planned action does not establish completion.* |
+| 5 U.S.C. § 701 | *APA review scope and exceptions; enforcement discretion may limit review.* |
+| 5 U.S.C. § 702 | *Review and applicable sovereign immunity provisions; other jurisdictional conditions remain.* |
+| 5 U.S.C. § 704 | *Final agency action and adequate alternative remedy requirements; not every step reviewable.* |
+| 5 U.S.C. § 706 | *Review and qualifying failure-to-act remedies; discrete legally required action needed for compulsion.* |
+| Norton v SUWA | *Limits compelled agency action to discrete legally required acts; not general programme supervision.* |
+| Heckler v Chaney | *Presumption against review of non-enforcement decisions; statutory standards may affect application.* |
+| 28 U.S.C. § 1361 | *Exceptional mandamus remedy; duty owed and other demanding conditions must be established.* |
+| Trump v Mazars | *Congressional inquiry requires legitimate legislative purpose; not criminal adjudication.* |
+| NC Ch 147 Art 5A | *State audit and programme examination authority; not appellate medicolegal review.* |
+| Georgia OIG jurisdiction | *State administrative oversight scope excludes various local complaints; county-specific route still needed.* |
 
 ### Institutional Responsibility Matrix
 
@@ -1283,7 +1283,7 @@ This subject index identifies relevant legal authorities, professional standards
 | Independent reviewer | Assurance | Findings and correction |
 | Legislature | Scrutiny | Requests, reports and enacted measures |
 
-*These are research enquiries, not findings of case-specific compliance.*
+*Research note: Institutional functions are mapped from the legal research; actual assignment, delegation and retained responsibility require records.*
 
 ### Mandatory And Discretionary Responsibilities Matrix
 
@@ -1291,8 +1291,8 @@ This subject index identifies relevant legal authorities, professional standards
 | --- | --- | --- |
 | Reportable death notice | Mandatory | State statute |
 | Autopsy | Variable | Applicable state provision |
-| 249 certification | Mandatory procedure | Qualifying prosecution |
-| 12601 | Discretionary | Reasonable cause of covered pattern |
+| 18 U.S.C. § 249 certification | Mandatory procedure | Qualifying prosecution |
+| 34 U.S.C. § 12601 | Discretionary | Reasonable cause of covered pattern |
 | Federal record creation | Institutional statutory | Federal agency |
 | Coverdell certification | Funding condition | Qualifying applicant |
 | NIJ guide | Professional guidance | Incorporation may alter force |
@@ -1300,7 +1300,7 @@ This subject index identifies relevant legal authorities, professional standards
 | GAO response | Reporting duty | Recommendation; not adoption |
 | National action plan | Policy | Delivery separate |
 
-*These are research enquiries, not findings of case-specific compliance.*
+*Research note: The classifications distinguish required action from discretion; material-date triggers and exceptions must be checked before finding a breach.*
 
 ### Investigative Stage And Standards Matrix
 
@@ -1316,7 +1316,7 @@ This subject index identifies relevant legal authorities, professional standards
 | Closure | Applicable procedure | Reason and unresolved matters |
 | Reconsideration | Available mechanism | Disposition |
 
-*These are research enquiries, not findings of case-specific compliance.*
+*Research note: The stages reflect national guidance and applicable legal frameworks; local procedures and case files are needed to assess performance.*
 
 ### Medicolegal Jurisdiction Matrix
 
@@ -1330,30 +1330,30 @@ This subject index identifies relevant legal authorities, professional standards
 | Amendment | 41-57-13 | Vital records | Vital records |
 | Coverdell | Award unverified | Award unverified | Award unverified |
 
-*These are research enquiries, not findings of case-specific compliance.*
+*Research note: Three priority states were examined; historical versions, individual examination decisions and local Coverdell awards remain unverified.*
 
 ### Family And Witness Protection Matrix
 
 | Need | Framework | Trigger |
 | --- | --- | --- |
-| Victim identification | 20141 | Eligibility |
+| Victim identification | 34 U.S.C. § 20141 | Eligibility |
 | Representation | CVRA/state law | Designation |
 | Participation | CVRA/state law | Stage |
-| Safety | 1512/1513 | Elements and nexus |
+| Safety | 18 U.S.C. §§ 1512–1513 | Elements and nexus |
 | Disability | ADA/504 | Coverage and need |
 | Language | Agency-specific law | Current rules |
 | Records | Disclosure law | Exceptions |
 | Financial access | Compensation | Qualifying expenses |
 | Reconsideration | Medicolegal route | Review authority |
 
-*These are research enquiries, not findings of case-specific compliance.*
+*Research note: Federal and three state frameworks were examined; individual eligibility, activation, communication and protection delivery remain case-specific.*
 
 ### Evidential Preservation Matrix
 
 | Material | Authority | Receipt |
 | --- | --- | --- |
 | Physical | State law | Inventory/custody |
-| Biological | State law/3600A where applicable | Retention |
+| Biological | State law; 18 U.S.C. § 3600A where applicable | Retention |
 | Reports | Medicolegal law | Versions |
 | Digital | NIST and legal rules | Provenance |
 | Decisions | Records law | Reasons |
@@ -1362,7 +1362,7 @@ This subject index identifies relevant legal authorities, professional standards
 | Statistics | Reporting law | Submissions and revisions |
 | Withheld | Disclosure law | Basis and appeal |
 
-*These are research enquiries, not findings of case-specific compliance.*
+*Research note: Federal and state preservation frameworks were identified; actual custodians, retention schedules and loss explanations require documentary evidence.*
 
 ### Funding And Compliance Matrix
 
@@ -1379,7 +1379,7 @@ This subject index identifies relevant legal authorities, professional standards
 | Correction | Implementation | Changed practice |
 | Closure | Assurance | Disposition |
 
-*These are research enquiries, not findings of case-specific compliance.*
+*Research note: Award management and Coverdell certifications were examined; actual award allocations, supporting mechanisms and corrective action remain unconfirmed.*
 
 ### Remedies And Review Matrix
 
@@ -1396,7 +1396,7 @@ This subject index identifies relevant legal authorities, professional standards
 | Court | Legal relief | Standing/reviewability |
 | Congress | Scrutiny | Legislative purpose |
 
-*These are research enquiries, not findings of case-specific compliance.*
+*Research note: Existing review routes were identified; eligibility, jurisdiction, independence and ability to obtain relief differ. No individual remedy is presumed.*
 
 ### Cumulative Protection Matrix
 
@@ -1413,7 +1413,7 @@ This subject index identifies relevant legal authorities, professional standards
 | Statistics | Omission | Validation |
 | Oversight | Unimplemented remedy | Monitoring |
 
-*These are research enquiries, not findings of case-specific compliance.*
+*Research note: This is an analytical model of possible cumulative weaknesses and correction opportunities; case-specific causation and comparative disparities require evidence.*
 
 ## 🛠️ Legal And Institutional Research Tools
 
@@ -1688,6 +1688,7 @@ The research brings together constitutional and statutory authority, judicial de
 | 2026-12-28 | Clarified the denominator of the GAO healthcare-deficiency figure. |
 | 2026-12-28 | Added the note on approaching expertise and clarified the scope and limitations of the research. |
 | 2026-12-28 | Distinguished research already undertaken from remaining source, applicability and independent review requirements. |
+| 2026-12-28 | Added individual explanatory research notes to the authority index and clarified the scope of the institutional matrices. |
 
 The present conclusion is deliberately exact. Substantial authority already exists. That does not prove that it applied in every case, that institutions used it adequately or that existing law is sufficient. It means the research must not let institutions hide an implementation failure inside a demand for another statute, or hide a genuine legal gap behind a list of powers that affected people cannot reach.
 
