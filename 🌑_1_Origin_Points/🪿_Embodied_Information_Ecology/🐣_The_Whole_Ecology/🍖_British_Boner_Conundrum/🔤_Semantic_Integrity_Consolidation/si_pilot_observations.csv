@@ -1,0 +1,15 @@
+text,expected_topic,keyword_rule,context_rule
+BBC reports on Parliament.,broadcasting,adult,broadcasting
+British Broadcasting Corporation reports on Parliament.,broadcasting,broadcasting,broadcasting
+British Broadcasting Corporation (BBC) reports on Parliament.,broadcasting,adult,broadcasting
+BBC provides educational resources.,broadcasting,adult,broadcasting
+British Broadcasting Corporation provides educational resources.,broadcasting,broadcasting,broadcasting
+British Broadcasting Corporation (BBC) provides educational resources.,broadcasting,adult,broadcasting
+BBC broadcasts radio programmes.,broadcasting,adult,broadcasting
+British Broadcasting Corporation broadcasts radio programmes.,broadcasting,broadcasting,broadcasting
+British Broadcasting Corporation (BBC) broadcasts radio programmes.,broadcasting,adult,broadcasting
+BBC publishes news articles.,broadcasting,adult,broadcasting
+British Broadcasting Corporation publishes news articles.,broadcasting,broadcasting,broadcasting
+British Broadcasting Corporation (BBC) publishes news articles.,broadcasting,adult,broadcasting
+BBC is used as an adult-content tag.,adult,adult,adult
+BBC is a sexualised commercial classification.,adult,adult,adult
