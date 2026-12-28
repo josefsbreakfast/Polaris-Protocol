@@ -1,0 +1,31 @@
+🧷_Punk_DIY_And_Fabriculture/notes.txt
+
+README.md
+Introduce independent cultural production, feminist craft reclamation and material autonomy.
+
+🧷_punk_as_productive_autonomy.md
+Examine punk's DIY ethos, independent production and alternatives to commercial gatekeeping.
+
+📼_independent_distribution_networks.md
+Trace independent labels, cassette exchange, fanzines and alternative cultural distribution infrastructure.
+
+✂️_diy_as_material_literacy.md
+Examine repair, modification, improvisation and making as forms of practical technical education.
+
+♀️_riot_grrrl_and_craft.md
+Investigate feminist DIY practices, Riot Grrrl and resistance to gendered expectations surrounding cultural production.
+
+💋_bust_and_debbie_stoller.md
+Examine BUST and Debbie Stoller's contributions to feminist cultural production and craft reclamation.
+
+🧶_stitch_n_bitch.md
+Trace Stitch ’n Bitch as a publishing, educational and community phenomenon supporting informal knowledge transmission.
+
+🧬_fabriculture.md
+Investigate fabriculture as a framework connecting textile practice, feminist scholarship, cultural production and digital networks.
+
+👗_fashion_sovereignty.md
+Develop fashion sovereignty through garment construction, modification, repair, bodily autonomy and independent aesthetics.
+
+🕸️_from_fanzines_to_webrings.md
+Trace continuities between independent print distribution and early internet communities.
