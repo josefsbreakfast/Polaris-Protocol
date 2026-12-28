@@ -1,4 +1,4 @@
-🪡_Class_Gender_And_Craft/notes.txt
+🪡_Class_Gender_And_Craft/
 
 README.md
 Introduce the gendered and classed social classification of technical competence, labour and intellectual recognition.
