@@ -1,0 +1,2 @@
+🧵_from_loop_engineering_to_textile_engineering.md
+Connect everyday textile construction with specialist textile engineering, computational representation and industrial production.
