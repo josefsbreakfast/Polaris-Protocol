@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-29 02:30:58 UTC_
+_Generated on 2026-12-29 02:34:35 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -5575,7 +5575,6 @@ _Generated on 2026-12-29 02:30:58 UTC_
       - [`🧪_fair_wages_for_quality_workers.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/🧪_fair_wages_for_quality_workers.md)
     - [**🏛️_Historical_Lineages/**](🌓_3_In_The_Moment/🧶_Stashing_Context/🏛️_Historical_Lineages/)
       - [`README.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🏛️_Historical_Lineages/README.md)
-      - [`the_arts_and_crafts_movement.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/🏛️_Historical_Lineages/the_arts_and_crafts_movement.txt)
       - [`⚖️_स्वराज.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🏛️_Historical_Lineages/⚖️_स्वराज.md)
       - [`🌀_खादी_आंदोलन.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🏛️_Historical_Lineages/🌀_खादी_आंदोलन.md)
       - [`🌿_william_morris_and_machinery.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🏛️_Historical_Lineages/🌿_william_morris_and_machinery.md)
