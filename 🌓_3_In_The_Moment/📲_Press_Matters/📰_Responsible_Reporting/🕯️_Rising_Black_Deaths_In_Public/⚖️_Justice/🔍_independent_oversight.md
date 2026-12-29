@@ -1,5 +1,5 @@
 # 🔍 Independent Oversight
-**First created:** 2026-12-22 | **Last updated:** 2026-12-23  
+**First created:** 2026-12-22 | **Last updated:** 2026-12-29  
 *An examination of what independent scrutiny has established concerning institutional performance, investigative sufficiency, equitable protection and the implementation of corrective action.*
 
 ---
@@ -16,7 +16,7 @@ Publication is therefore not the end of the oversight pathway. A recommendation 
 
 This node preserves the full accountability chain while respecting the scope and methodology of the original examination. It does not treat oversight findings as criminal adjudication, institutional disagreement as disproof, recommendation closure as justice, or the absence of located public evidence as proof that scrutiny did or did not occur.
 
-> **Research position:** This is a substantive working node, not a completed national inventory of United States oversight. Original public records were checked through 23 December 2026. Named reports, recommendation statuses and institutional arrangements must be rechecked at publication because status pages can change. Case-specific application, inaccessible material and original task-to-publication reconciliation remain outstanding.
+> **Research position:** Editorially consolidated working edition, 29 December 2026. IO01–IO14 research execution and subsequent editorial consolidation have been undertaken; the original 131-task denominator is unchanged. This edition preserves inherited findings and source leads, not a fresh independent authentication of every cited document. Report counts and statuses are provisional where original recommendation histories are incomplete. Case-specific SET examination and original August allocation reconciliation remain outstanding.
 
 ## ✨ Key Features
 
@@ -289,9 +289,9 @@ State the cut-off date, reports located, recommendation statuses checked, implem
 
 Identify reports, recommendations, legislative matters and implementation questions requiring continuity. Status should be stated as of a dated verification point.
 
-## 📚 Verified Public Research Anchors
+## 📚 Public Research Anchors And Documentary Register
 
-The following records were verified against their original public institutional pages during this generation. Their continuing statuses still require rechecking before publication.
+The following records are inherited from the research sequence. Original-source locations are supplied for verification; no external source was freshly authenticated during this editorial revision. All inherited factual and status claims are V2 unless separately evidenced.
 
 ### 🧾 OJP Civil-Rights Complaint Process — DOJ OIG 23-112
 
@@ -338,6 +338,31 @@ DOJ published findings in March 2023, identifying a pattern or practice of const
 In May 2025, DOJ announced that it was beginning dismissal of the Louisville lawsuit. DOJ’s current Special Litigation Section inventory lists the Louisville matter as closed and links to an unopposed motion to dismiss.
 
 This sequence must be represented as a chronology, not flattened into either “a decree fixed it” or “the findings never existed”. The findings, proposed corrective architecture, later federal enforcement decision, legal status, local activity and any independently verified operational changes are distinct questions.
+
+### 📋 Integrated Documentary Register — IO01–IO13
+
+The following register records the working portfolio assembled during the research sequence. Links identify original-source locations for checking; inclusion is not a claim that each source was reopened during manuscript integration. Counts are parent recommendations, not subparts. Status dates are those reported in the research passes, with 29 December 2026 as the compilation cut-off.
+
+| Report | Parent count | Scope and working status | Original source |
+|---|---:|---|---|
+| GAO-22-104456 | 11 | Equitable protection; 9 implemented, 2 open | [GAO](https://www.gao.gov/products/gao-22-104456) |
+| GAO-23-105231 | 3 | Congressional correspondence; 3 implemented | [GAO](https://www.gao.gov/products/gao-23-105231) |
+| OIG 19-01 | 4 | Death reporting; closure histories incomplete | [OIG](https://oig.justice.gov/) |
+| GAO-22-106033 | 1 | DCRA; implemented; separate congressional matter open | [GAO](https://www.gao.gov/products/gao-22-106033) |
+| OIG 24-041 | 12 | BOP mortality review; individual closure histories incomplete | [Report](https://oig.justice.gov/sites/default/files/reports/24-041.pdf) |
+| GAO-27-108744 | 13 | Natural deaths and family communication; 13 open in IO13 record | [GAO](https://www.gao.gov/products/gao-27-108744) |
+| OIG 23-112 | 6 | Civil-rights complaints; status reconciliation outstanding | [Report](https://oig.justice.gov/sites/default/files/reports/23-112.pdf) |
+| OIG 21-093 | 4 | FBI investigative performance; subpart histories outstanding | [Report](https://oig.justice.gov/sites/default/files/reports/21-093.pdf) |
+| OIG 24-096 | 11 | Subsequent FBI audit; four open resolved in IO13 record | [Report](https://oig.justice.gov/sites/default/files/reports/24-096.pdf) |
+| OIG 25-088 | 3 | Oregon Coverdell grants; closure histories outstanding | [Report](https://oig.justice.gov/sites/default/files/reports/25-088.pdf) |
+| GAO-19-216 | 4 | DNA capacity; 4 implemented | [GAO](https://www.gao.gov/products/gao-19-216) |
+| OIG 20-040 | 6 | Digital forensic controls; closure histories outstanding | [Report](https://oig.justice.gov/sites/default/files/reports/a20040.pdf) |
+| OIG 27-016 | 1 | Whistleblower regulations; response outstanding in IO11 record | [OIG](https://oig.justice.gov/) |
+| I-2006-002 | 3 | Historical Coverdell certification | [Archive](https://oig.justice.gov/archives/reports/OJP/e0602/exec.htm) |
+| I-2008-001 | 3 | Subsequent Coverdell examination | [Archive](https://oig.justice.gov/archives/reports/OJP/e0801/results.htm) |
+| **Total** | **85** | **15 reports; working inventory** | |
+
+The five GAO reports account for 32 parent recommendations (17 recorded implemented and 15 open); ten OIG reports account for 53. At least 19 open recommendations were identified in IO13, including four from OIG 24-096. This is not a complete outstanding count. The earlier quarantine of 13 GAO recommendations was reported resolved in IO13; this edition inherits that finding rather than independently repeating the retrieval. Separate portfolios: one congressional matter, four judicial dossiers, 84 Maryland Commission recommendations, and unenumerated scientific recommendations. Do not add these together as a performance measure.
 
 ## 📊 Government Accountability Office Research Portfolio
 
@@ -398,6 +423,131 @@ Recover relevant examinations of records management, evidence preservation, acce
 ### 🔄 Recommendation Follow-Up
 
 For every DOJ OIG recommendation, record whether it is unresolved, resolved, closed or described through another term; recover the office’s definition, the institution’s corrective evidence, the date checked and any later independent operational examination.
+
+### 📊 Integrated GAO And OIG Findings
+
+| Examination | Bounded finding inherited from research passes | Limitation |
+|---|---|---|
+| GAO-22-104456 | FY2016–20 examination of data, grants and enforcement; $201.6m across six relevant grant programmes | Not expenditure exclusively on excessive-force reduction |
+| GAO-23-105231 | Correspondence records tested; recorded response intervals of 49–523 days in selected records | Not a national response-time distribution |
+| OIG 19-01 | Federal death reporting and statutory study implementation deficiencies | Historical position, not current completeness |
+| GAO-22-106033 | Nearly 1,000 potentially missing deaths; 70% of FY2021 submitted records incomplete | Comparison and reporting deficiencies, not an incidence estimate |
+| OIG 24-041 | 344 selected non-natural and unknown-cause deaths; emergency response and records deficiencies | Categories overlap; missing documentation does not prove action absent |
+| GAO-27-108744 | Healthcare deficiencies identified in approximately 45% of reviewed FY2024 natural deaths | Not a preventability rate; exact denominator requires original table check |
+| OIG 23-112 | Complaint intake, referral, supervision and performance controls | Not an estimate of civil-rights violation prevalence |
+| OIG 24-096 | 42 of 327 selected incidents flagged for further review | Not nationally representative |
+
+#### Recommendation-Level Working — GAO-27-108744
+
+The IO13 record enumerates the following objectives in order: clarify initial notification recipients; locate next of kin; record notification attempts; monitor notification records; clarify information for families; monitor disclosure; provide family guidance; assist medical-record access; address delayed mortality reviews; track recommendations; analyse recurring deficiencies; track autopsy requests and refusals; provide guidance after refusal. Assign R01–R13 respectively. All were recorded open with BOP concurrence. These are paraphrases, not exact statutory or recommendation wording.
+
+#### Worked Closure Example — GAO-22-104456 R06
+
+The recommendation concerned assessing feasibility of systematic information sharing. DOJ concluded that systematic sharing was not feasible under the circumstances examined; GAO accepted the assessment. Administrative closure establishes completion of the assessment, not implementation of systematic sharing or elimination of the underlying risk. Record the recommendation's actual intended output before evaluating effectiveness.
+
+#### Federal Investigative Recurrence — OIG 21-093 And 24-096
+
+Compare earlier transfer-confirmation requirements with the later audit's transfer-accountability findings. IO07 recorded one of 26 examined transfers as fully compliant, alongside positive findings concerning specialist interviewing. Preserve both. A recurring function is not necessarily a recurring causal mechanism. The four open resolved recommendations identified in IO13 concern urgent protective response, victim notification and services, lead monitoring and staffing. The remaining seven individual closure histories require recovery.
+
+#### Forensic Capacity And Grant Compliance
+
+The 2005 Coverdell examination identified deficiencies in administering independent-investigation certification. The 2008 examination contacted 231 designated entities, with at least 78 failing one or more requirements (33.8%); authority, expertise and process categories overlap. The FY2006 arrangements predate the FY2007 naming requirement. The later examination does not independently establish failure of that later requirement. Current statutory anchor: [34 USC §10562](https://www.law.cornell.edu/uscode/text/34/10562). Contemporary referral guidance remains outstanding.
+
+OIG 25-088 examined two Oregon awards totalling $606,662, with $404,995 drawn by 3 July 2025. IO08 recorded an 80% under-30-day toxicology target and 32% observed performance: a 48 percentage-point shortfall. Backlog reduction and approved expenditure do not establish accurate reporting or individual scientific validity. GAO-19-216 reported an approximately 85% increase in DNA backlogs between 2011 and 2017; rounded endpoints of 91,000 and 169,000 yield 85.7%. OIG 20-040 identified digital examination training, logging and software-maintenance control deficiencies alongside generally positive performance. These are distinct institutional functions.
+
+A simple capacity model is `next backlog = max(0, existing backlog + arrivals − completions)`. It is illustrative; case complexity, age and urgency must be assessed separately.
+
+### 🧾 Canonical Parent Recommendation Register
+
+The 85 rows below are working identifiers, not a transcription of original recommendation numbering or wording. Objectives and status are inherited paraphrases; blank objectives are explicitly unrecovered. The compilation date is 29 December 2026, not a fresh status-check date. Exact wording, subparts, response, evidence, deadlines and individual verification dates remain null until recovered. Official closure is not effectiveness.
+
+| Working ID | Objective (paraphrase) | Inherited status | Verification |
+|---|---|---|---|
+| GAO-22-104456 R01 | Annual excessive-force publication | Open | V2 |
+| GAO-22-104456 R02 | Alternative data collection | Closed — implemented | V2 |
+| GAO-22-104456 R03 | Publication delay assessment | Closed — implemented | V2 |
+| GAO-22-104456 R04 | Performance measures | Closed — implemented | V2 |
+| GAO-22-104456 R05 | Overlap assessment | Closed — implemented | V2 |
+| GAO-22-104456 R06 | Information-sharing feasibility | Closed — implemented | V2 |
+| GAO-22-104456 R07 | Systemic pattern analysis | Closed — implemented | V2 |
+| GAO-22-104456 R08 | Case selection | Closed — implemented | V2 |
+| GAO-22-104456 R09 | Initial review timeliness | Closed — implemented | V2 |
+| GAO-22-104456 R10 | Monitoring | Closed — implemented | V2 |
+| GAO-22-104456 R11 | Victim demographics | Open | V2 |
+| GAO-23-105231 R01 | Reliable correspondence records | Closed — implemented | V2 |
+| GAO-23-105231 R02 | Guidance | Closed — implemented | V2 |
+| GAO-23-105231 R03 | Timeliness monitoring | Closed — implemented | V2 |
+| OIG 19-01 R01 | Exact objective not recovered | Not reconciled | V2 |
+| OIG 19-01 R02 | Exact objective not recovered | Not reconciled | V2 |
+| OIG 19-01 R03 | Exact objective not recovered | Not reconciled | V2 |
+| OIG 19-01 R04 | Exact objective not recovered | Not reconciled | V2 |
+| GAO-22-106033 R01 | State compliance implementation plan | Closed — implemented | V2 |
+| OIG 24-041 R01 | Mental-health classification | Open — resolved (inherited) | V2 |
+| OIG 24-041 R02 | Emergency drills | Open — resolved (inherited) | V2 |
+| OIG 24-041 R03 | Cardiac response | Open — resolved (inherited) | V2 |
+| OIG 24-041 R04 | Rescue response | Open — resolved (inherited) | V2 |
+| OIG 24-041 R05 | Medical transport | Open — resolved (inherited) | V2 |
+| OIG 24-041 R06 | Exact objective not recovered | Not reconciled | V2 |
+| OIG 24-041 R07 | Overdose training | Open — resolved (inherited) | V2 |
+| OIG 24-041 R08 | Evidence recovery | Open — resolved (inherited) | V2 |
+| OIG 24-041 R09 | Records | Open — resolved (inherited) | V2 |
+| OIG 24-041 R10 | Expanded after-action review | Open — resolved (inherited) | V2 |
+| OIG 24-041 R11 | Central tracking | Open — resolved (inherited) | V2 |
+| OIG 24-041 R12 | Screening technology | Open — resolved (inherited) | V2 |
+| GAO-27-108744 R01 | Initial notification recipients | Open | V2 |
+| GAO-27-108744 R02 | Locating next of kin | Open | V2 |
+| GAO-27-108744 R03 | Notification attempts | Open | V2 |
+| GAO-27-108744 R04 | Monitoring notification records | Open | V2 |
+| GAO-27-108744 R05 | Information for families | Open | V2 |
+| GAO-27-108744 R06 | Monitoring disclosure | Open | V2 |
+| GAO-27-108744 R07 | Family guidance | Open | V2 |
+| GAO-27-108744 R08 | Medical-record access | Open | V2 |
+| GAO-27-108744 R09 | Mortality review delays | Open | V2 |
+| GAO-27-108744 R10 | Recommendation tracking | Open | V2 |
+| GAO-27-108744 R11 | Recurring deficiency analysis | Open | V2 |
+| GAO-27-108744 R12 | Autopsy request tracking | Open | V2 |
+| GAO-27-108744 R13 | Guidance after refusal | Open | V2 |
+| OIG 23-112 R01 | Accessible complaint information | Not reconciled | V2 |
+| OIG 23-112 R02 | Intake responsibilities | Not reconciled | V2 |
+| OIG 23-112 R03 | Coordination protocol | Not reconciled | V2 |
+| OIG 23-112 R04 | Risk-informed compliance reviews | Not reconciled | V2 |
+| OIG 23-112 R05 | Investigative procedures and training | Not reconciled | V2 |
+| OIG 23-112 R06 | Electronic submission and capacity | Not reconciled | V2 |
+| OIG 21-093 R01 | Coordination, transfer confirmation, interviewing and services | Not reconciled | V2 |
+| OIG 21-093 R02 | Supervision, assessment duration and records | Not reconciled | V2 |
+| OIG 21-093 R03 | Interview arrangements | Not reconciled | V2 |
+| OIG 21-093 R04 | Training | Not reconciled | V2 |
+| OIG 24-096 R01 | Reporting compliance | Not reconciled | V2 |
+| OIG 24-096 R02 | Central complaint procedures | Not reconciled | V2 |
+| OIG 24-096 R03 | Field office procedures | Not reconciled | V2 |
+| OIG 24-096 R04 | Urgent protective response | Open — resolved | V2 |
+| OIG 24-096 R05 | Victim notification and services | Open — resolved | V2 |
+| OIG 24-096 R06 | Transfer accountability | Not reconciled | V2 |
+| OIG 24-096 R07 | Initiation documentation | Not reconciled | V2 |
+| OIG 24-096 R08 | Independent supervisory approval | Not reconciled | V2 |
+| OIG 24-096 R09 | Lead monitoring | Open — resolved | V2 |
+| OIG 24-096 R10 | Staffing | Open — resolved | V2 |
+| OIG 24-096 R11 | Training | Not reconciled | V2 |
+| OIG 25-088 R01 | Clarify objectives | Not reconciled | V2 |
+| OIG 25-088 R02 | Auditable performance reporting | Not reconciled | V2 |
+| OIG 25-088 R03 | Financial reporting controls | Not reconciled | V2 |
+| GAO-19-216 R01 | Logic model | Closed — implemented | V2 |
+| GAO-19-216 R02 | Performance measures | Closed — implemented | V2 |
+| GAO-19-216 R03 | Financial certification delegation | Closed — implemented | V2 |
+| GAO-19-216 R04 | Lobbying controls | Closed — implemented | V2 |
+| OIG 20-040 R01 | Training attendance | Not reconciled | V2 |
+| OIG 20-040 R02 | Loose-media training compliance | Not reconciled | V2 |
+| OIG 20-040 R03 | Usage logs | Not reconciled | V2 |
+| OIG 20-040 R04 | Training certification | Not reconciled | V2 |
+| OIG 20-040 R05 | Software update documentation | Not reconciled | V2 |
+| OIG 20-040 R06 | Communication and partner satisfaction | Not reconciled | V2 |
+| OIG 27-016 R01 | Issue required whistleblower regulations | Not reconciled | V2 |
+| I-2006-002 R01 | Independent investigation guidance | Not reconciled | V2 |
+| I-2006-002 R02 | Identify investigative entity | Not reconciled | V2 |
+| I-2006-002 R03 | Consider confirmation of capability | Not reconciled | V2 |
+| I-2008-001 R01 | Certification capability requirements | Not reconciled | V2 |
+| I-2008-001 R02 | Referral guidance | Not reconciled | V2 |
+| I-2008-001 R03 | Application review controls | Not reconciled | V2 |
 
 ## 🔬 Oversight Methodology
 
@@ -657,6 +807,17 @@ Compare staffing, workload, specialist access, information systems, financial pr
 
 For every later finding, identify the earlier recommendation, reported action, assurance level, interval, institutional changes and methodological comparability. Ask whether the correction was incomplete, misdesigned, unsustained, displaced or overtaken by changed conditions.
 
+### 📋 Historical And Contemporary Constraint Working
+
+| Constraint | Inherited evidence | Required follow-up |
+|---|---|---|
+| Inspector-general removal safeguards | 5 USC §403; 2025 removal litigation | Original judicial disposition and current arrangements |
+| DOJ OIG resources | FY2027 request $107.545m versus $149m FY2026; proposed direct posts 403 versus 560 | Enacted resources, filled posts and operational effects |
+| NYC civilian oversight | FY2025 authorised 267 posts, actual 234; audit identified timeliness and disciplinary-review deficiencies | Current implementation and applicable Charter provisions |
+| GAO leadership continuity | Acting succession recorded in IO03 | Current appointment and practical independence |
+
+Budget requests are not enacted appropriations; authorised posts are not filled positions. A documented change in institutional arrangements does not alone establish impairment or interference. Original budget leads: [DOJ FY2027 OIG justification](https://www.justice.gov/jmd/media/1434306/dl); [NYC Comptroller audit](https://comptroller.nyc.gov/wp-content/uploads/documents/CCRB-NYPD-Final-Report-FK25PAR20005.pdf).
+
 ## ⚖️ Judicial Findings And Independent Monitoring
 
 Recover original opinions, findings reports, agreements, orders and monitoring reports. Identify:
@@ -673,6 +834,17 @@ Recover original opinions, findings reports, agreements, orders and monitoring r
 - evidence after monitoring ends.
 
 Withdrawal of monitoring may reflect demonstrated sustainment, a legal decision, a policy decision, changed enforcement priorities or another procedural event. It must not be assigned a meaning it does not carry.
+
+### ⚖️ Comparative Judicial Dossiers — IO09
+
+| Jurisdiction | Federal trajectory | Continuing or alternative mechanism | Verification requirement |
+|---|---|---|---|
+| Louisville | 2023 findings; December 2024 proposal; May 2025 withdrawal announcement | Community Commitment | Final dismissal, monitor authority and reports |
+| Minneapolis | 2023 findings; January 2025 proposal; May 2025 withdrawal announcement | Separate 2023 state settlement; ELEFA evaluation | December 2026 fifth report and original orders |
+| Seattle | 2012 decree; 2018 compliance milestone; 2023 partial termination; 2025 final termination | Continuing local accountability | Original final order, monitor denominators, sustainability |
+| New Orleans | 2013 decree; January 2025 sustainment plan; November 2025 termination | Continuing local accountability | Final monitor report and subsequent evaluation |
+
+These purposively selected trajectories are not representative of US policing. A proposed decree is not an entered order. Federal withdrawal does not establish correction or extinguish separate state obligations. Judicial termination does not establish permanent effectiveness. The Seattle relative serious-force reduction of 60% was inherited from a party motion citing monitor work; recover the underlying counts before using it as an independently verified outcome. New Orleans demonstrates the value of a sustainment period and continuing scrutiny before termination.
 
 ## 🩺 Independent Medicolegal And Scientific Examination
 
@@ -700,6 +872,16 @@ Independent public-health evidence should address Black suicide, racial trauma, 
 The node should trace when evidence of need became available, when institutions recognised it, what commitments followed, what provision was implemented and whether independent evaluation showed accessible and effective prevention.
 
 Population evidence belongs to prevention and institutional-responsiveness analysis. It should not be turned into individual criminal attribution.
+
+### 🔬 Integrated Scientific And Preventive Dossiers — IO10
+
+Maryland's 2025 independent medicolegal audit examined 87 selected restraint-related deaths from 2003–2019 using 12 pathologists and three reviewers per case. The inherited audit figures are 44 cases with disagreement and 41 selected for subsequent prosecutorial review (36 unanimous alternative homicide determinations and five majority determinations). Original homicide classifications numbered 12; unanimous independent homicide classifications numbered 48. These are overlapping selected-case measures, not national error rates. A medical homicide classification does not establish criminal culpability. The July 2026 family-notification framework provided an opportunity to submit additional information; subsequent dispositions and certification amendments remain outstanding.
+
+The [National Academies 2025 consensus study](https://www.ncbi.nlm.nih.gov/books/NBK620157/) identifies scientific infrastructure, standards, resources and peer-review needs. National determination accuracy is not established. The [BJS 2018 census](https://bjs.ojp.gov/library/publications/medical-examiner-and-coroner-offices-2018) records approximately 2,040 offices, 11,000 FTE staff, 890 autopsy pathologists and 17% office accreditation. Historical infrastructure is not contemporary workforce provision.
+
+The Garrett Lee Smith youth suicide prevention evaluations (Walrath et al., 2015; Godoy Garraza et al., 2019) provide observational comparative evidence of favourable mortality outcomes. IO10 recorded estimated reductions per 100,000 of 0.9 at one year, 1.1 at two years and 2.4 in rural counties at two years. The subgroup estimate is not additive. Significant effects three or more years after cessation were not established. Commissioning independence and full methods remain to be checked.
+
+The Black youth psychotherapy systematic review inherited from IO10 screened 755 records, included 13 studies and 1,972 participants, and identified eight manualised interventions, one specifically designed for Black youth. The reported pooled Hedges' g of 1.08 (95% CI 0.07–2.09) concerns suicidal thoughts and behaviours, not mortality. Low certainty and heterogeneity constrain interpretation. Full-text recovery and bibliographic verification remain necessary before external quotation.
 
 ## 📰 Public And Democratic Oversight
 
@@ -753,6 +935,14 @@ Examine independent research and documented findings concerning disbelief, repea
 
 Record the work families undertake to locate records, reconstruct timelines, commission specialists, navigate referrals, correct errors, pursue statuses and maintain institutional memory. That labour is evidence of cost and system design; it must not be counted as institutional capacity.
 
+### 🫂 Integrated Participation And Protection — IO11
+
+[18 USC §3771](https://www.law.cornell.edu/uscode/text/18/3771), [34 USC §20141](https://www.law.cornell.edu/uscode/text/34/20141) and [28 CFR §42.107](https://www.law.cornell.edu/cfr/text/28/42.107) provide distinct victim-rights, service and Title VI complaint frameworks. Eligibility and remedies vary. The latter includes protection against retaliation and a 180-day complaint period subject to authorised extension. Confidentiality has lawful exceptions. Professional guidance is not universally enforceable law.
+
+IO11 identified OIG 27-016, dated 16 December 2026, concerning outstanding implementing regulations required under PL 115-118 §110. The inherited record describes one recommendation with three components: investigative procedures, jurisdiction and overlapping authority. A 90-day requested response period yields 16 March 2027, not a regulation-completion deadline. The report and exact wording should be reopened before external citation. This is a regulatory gap, not proof of individual retaliation.
+
+The [NIJ victim compensation equity study](https://www.ojp.gov/library/publications/examining-equity-state-victim-compensation-programs-multilevel-analysis) reports applications in fewer than 5% of violent-crime cases, not fewer than 5% of a verified eligible population. Administrative, language and trust barriers warrant examination. The [OVC model standards](https://ovc.ojp.gov/sites/ovc/files/model-standards/6/pfv.html) provide a professional comparator. Record financial, temporal, occupational, health, informational, protective and opportunity costs of participation where documented. Do not transfer institutional evidential labour to bereaved families.
+
 ## 💾 Information And Evidential Integrity
 
 Independent examination should cover records, referrals, correction histories, retention, statistical completeness, classification, physical evidence, digital evidence, provenance, chain of custody, access controls, resilience and public information.
@@ -760,6 +950,14 @@ Independent examination should cover records, referrals, correction histories, r
 Automated or AI-assisted systems should be discussed only where deployment is documented. Relevant questions include validation, human oversight, error and bias assessment, auditability, contestability and preservation of system versions used in material decisions.
 
 Public access is part of accountability infrastructure. Reports should be searchable, durably referenced, dated and preserved with their corrections. Unavailability may be an evidential gap without establishing deliberate concealment.
+
+### 💾 Technical And Historical Continuity — IO08 And IO12
+
+[NISTIR 8387](https://doi.org/10.6028/NIST.IR.8387) provides digital preservation guidance. Record acquisition authority, provenance, custody, integrity checks, retention, validated examination, software versions, independent review and disclosure. A matching hash does not establish authenticity, completeness, truth or lawful acquisition. The [BJS 2020 laboratory census](https://bjs.ojp.gov/library/publications/publicly-funded-forensic-crime-laboratories-2020) provides aggregate infrastructure context; detailed tables require reauthentication before using inherited counts.
+
+The [DOJ Cold Case Initiative](https://www.justice.gov/crt/cold-case-initiative) and [Civil Rights Cold Case Records Portal](https://crcca.archives.gov/) provide distinct historical investigative and documentary mechanisms. The inherited 2024 congressional report records expansion from 95 to 138 matters through outreach (43 additional, 45.3%). This is documentary recognition, not increased historical incidence. The records review legislation covers qualifying historical events from 1940–1979; it does not confer jurisdiction over contemporary SET cases. Portal entries are not unique victims. Machine-readable exports and continuing withholding review provide design comparators.
+
+The [Maryland Lynching Truth and Reconciliation Commission](https://msa.maryland.gov/lynching-truth-reconciliation/) reported 38 documented cases and 84 recommendations in its final report of December 2025, with sunset on 30 June 2026. Archival continuity and implementation are separate functions. Keep its recommendations in a distinct portfolio; individual implementation remains unexamined.
 
 ## 🔍 Oversight Of The Oversight Infrastructure
 
@@ -887,6 +1085,245 @@ Develop twelve case-study families:
 11. Recurring Findings Following Earlier Corrective Commitments.
 12. Independently Verified And Sustained Institutional Improvement.
 
+### 📋 Populated Case-Study Index
+
+Each row supplies a bounded dossier entry; the thirteen-component template below remains the required expansion structure. Unknown components remain outstanding rather than being silently filled.
+
+| ID | Documentary basis | Method and finding | Correction and assurance gap |
+|---|---|---|---|
+| CS01 | OIG 23-112 | Complaint process audit | Six working recommendations; individual status histories |
+| CS02 | OIG 21-093 / 24-096 | Earlier investigation and later selected audit | Transfer recurrence; four open resolved; full closure histories |
+| CS03 | OIG 19-01 / GAO-22-106033 | Reporting comparison | Guidance implemented; current completeness unknown |
+| CS04 | OIG 24-041 / GAO-27-108744 | Distinct mortality populations | Review and family communication; preventability not established |
+| CS05 | GAO-19-216 / BJS / NASEM | Capacity and scientific infrastructure | Performance measures; current workforce unknown |
+| CS06 | Coverdell 2005, 2008, 2025 | Certification and grant audit | Authority and reporting; operational follow-up |
+| CS07 | Four judicial dossiers | Contrasting reform trajectories | Orders, monitor evidence and sustainability |
+| CS08 | Maryland OCME | Independent selected-case reconsideration | Scientific disagreement; subsequent legal dispositions |
+| CS09 | OIG 20-040 / NISTIR 8387 | Digital controls and preservation guidance | Closure and case-specific integrity |
+| CS10 | GLS / Black youth review | Observational and synthesis evidence | Independence, access and sustained outcomes |
+| CS11 | FBI / Coverdell / mortality | Comparable institutional functions | Causal continuity not established |
+| CS12 | Seattle / New Orleans / GLS | Monitored reform and longitudinal evaluation | Post-termination and post-funding effectiveness |
+
+### 📂 Applied Case-Study Dossiers
+
+These compact dossiers populate the existing thirteen-field structure where inherited evidence permits. They are V2 working records, not newly verified original findings.
+
+#### CS01 — Complaint processes
+
+| Field | Working record |
+|---|---|
+| Original question | What does independent examination establish about complaint processes? |
+| Documents | OIG 23-112 |
+| Authority and independence | See M01–M02; exact case-specific authority to verify |
+| Scope | FY2019–22 process audit; intake, referral and supervision |
+| Method | Original methods and exclusions require source-level reconciliation |
+| Findings | FY2019–22 process audit; intake, referral and supervision |
+| Quantitative working | Retain stated units and selected denominators; no extrapolation |
+| Recommendations | Six parent objectives; electronic submission and risk-informed reviews |
+| Response | See canonical register; exact response not fully reconciled |
+| Implementation/status | Inherited status only; see M06–M07 |
+| Verification/effectiveness | Claim-specific assurance; no universal sustained correction finding |
+| Equitable protection | Assess access, competence and corrective continuity; no SET case inference |
+| Outstanding questions | Individual status, accessibility and referral acceptance not established |
+
+#### CS02 — Investigative performance
+
+| Field | Working record |
+|---|---|
+| Original question | What does independent examination establish about investigative performance? |
+| Documents | OIG 21-093; 24-096 |
+| Authority and independence | See M01–M02; exact case-specific authority to verify |
+| Scope | 327 selected incidents; 42 flagged (12.84%); transfer accountability and positive interviewing findings |
+| Method | Original methods and exclusions require source-level reconciliation |
+| Findings | 327 selected incidents; 42 flagged (12.84%); transfer accountability and positive interviewing findings |
+| Quantitative working | Retain stated units and selected denominators; no extrapolation |
+| Recommendations | Four and eleven parent objectives; four later open resolved |
+| Response | See canonical register; exact response not fully reconciled |
+| Implementation/status | Inherited status only; see M06–M07 |
+| Verification/effectiveness | Claim-specific assurance; no universal sustained correction finding |
+| Equitable protection | Assess access, competence and corrective continuity; no SET case inference |
+| Outstanding questions | No national prevalence or causal continuity; closure histories outstanding |
+
+#### CS03 — Death reporting
+
+| Field | Working record |
+|---|---|
+| Original question | What does independent examination establish about death reporting? |
+| Documents | OIG 19-01; GAO-22-106033 |
+| Authority and independence | See M01–M02; exact case-specific authority to verify |
+| Scope | FY2021 comparison: nearly 1,000 potentially missing deaths; 70% incomplete submissions |
+| Method | Original methods and exclusions require source-level reconciliation |
+| Findings | FY2021 comparison: nearly 1,000 potentially missing deaths; 70% incomplete submissions |
+| Quantitative working | Retain stated units and selected denominators; no extrapolation |
+| Recommendations | Compliance guidance recorded implemented; congressional matter separate |
+| Response | See canonical register; exact response not fully reconciled |
+| Implementation/status | Inherited status only; see M06–M07 |
+| Verification/effectiveness | Claim-specific assurance; no universal sustained correction finding |
+| Equitable protection | Assess access, competence and corrective continuity; no SET case inference |
+| Outstanding questions | Current completeness and statutory study status require checking |
+
+#### CS04 — Institutional death reviews
+
+| Field | Working record |
+|---|---|
+| Original question | What does independent examination establish about institutional death reviews? |
+| Documents | OIG 24-041; GAO-27-108744 |
+| Authority and independence | See M01–M02; exact case-specific authority to verify |
+| Scope | 344 selected non-natural/unknown deaths in earlier review; later natural-death review distinct |
+| Method | Original methods and exclusions require source-level reconciliation |
+| Findings | 344 selected non-natural/unknown deaths in earlier review; later natural-death review distinct |
+| Quantitative working | Retain stated units and selected denominators; no extrapolation |
+| Recommendations | 12 and 13 parent objectives; later family communication and tracking |
+| Response | See canonical register; exact response not fully reconciled |
+| Implementation/status | Inherited status only; see M06–M07 |
+| Verification/effectiveness | Claim-specific assurance; no universal sustained correction finding |
+| Equitable protection | Assess access, competence and corrective continuity; no SET case inference |
+| Outstanding questions | No pooled mortality rate or preventability inference |
+
+#### CS05 — Scientific capacity
+
+| Field | Working record |
+|---|---|
+| Original question | What does independent examination establish about scientific capacity? |
+| Documents | GAO-19-216; BJS; NASEM |
+| Authority and independence | See M01–M02; exact case-specific authority to verify |
+| Scope | Rounded DNA backlog endpoints 91,000 and 169,000; workforce and accreditation measures distinct |
+| Method | Original methods and exclusions require source-level reconciliation |
+| Findings | Rounded DNA backlog endpoints 91,000 and 169,000; workforce and accreditation measures distinct |
+| Quantitative working | Retain stated units and selected denominators; no extrapolation |
+| Recommendations | Four GAO objectives; scientific recommendations not enumerated |
+| Response | See canonical register; exact response not fully reconciled |
+| Implementation/status | Inherited status only; see M06–M07 |
+| Verification/effectiveness | Claim-specific assurance; no universal sustained correction finding |
+| Equitable protection | Assess access, competence and corrective continuity; no SET case inference |
+| Outstanding questions | No individual scientific validity inferred from accreditation |
+
+#### CS06 — Grant compliance
+
+| Field | Working record |
+|---|---|
+| Original question | What does independent examination establish about grant compliance? |
+| Documents | Coverdell 2005, 2008, 2025 |
+| Authority and independence | See M01–M02; exact case-specific authority to verify |
+| Scope | 78 of 231 contacted entities deficient; Oregon 80% target versus 32% performance |
+| Method | Original methods and exclusions require source-level reconciliation |
+| Findings | 78 of 231 contacted entities deficient; Oregon 80% target versus 32% performance |
+| Quantitative working | Retain stated units and selected denominators; no extrapolation |
+| Recommendations | Historical certification and referral; contemporary reporting controls |
+| Response | See canonical register; exact response not fully reconciled |
+| Implementation/status | Inherited status only; see M06–M07 |
+| Verification/effectiveness | Claim-specific assurance; no universal sustained correction finding |
+| Equitable protection | Assess access, competence and corrective continuity; no SET case inference |
+| Outstanding questions | FY2006 predates FY2007 naming requirement; closure evidence outstanding |
+
+#### CS07 — Judicial monitoring
+
+| Field | Working record |
+|---|---|
+| Original question | What does independent examination establish about judicial monitoring? |
+| Documents | Louisville; Minneapolis; Seattle; New Orleans |
+| Authority and independence | See M01–M02; exact case-specific authority to verify |
+| Scope | Proposed, entered, withdrawn and terminated arrangements must be distinguished |
+| Method | Original methods and exclusions require source-level reconciliation |
+| Findings | Proposed, entered, withdrawn and terminated arrangements must be distinguished |
+| Quantitative working | Retain stated units and selected denominators; no extrapolation |
+| Recommendations | Local/state and federal obligations separate |
+| Response | See canonical register; exact response not fully reconciled |
+| Implementation/status | Inherited status only; see M06–M07 |
+| Verification/effectiveness | Claim-specific assurance; no universal sustained correction finding |
+| Equitable protection | Assess access, competence and corrective continuity; no SET case inference |
+| Outstanding questions | Original orders, monitor denominators and sustainment require checking |
+
+#### CS08 — Medicolegal reconsideration
+
+| Field | Working record |
+|---|---|
+| Original question | What does independent examination establish about medicolegal reconsideration? |
+| Documents | Maryland OCME audit |
+| Authority and independence | See M01–M02; exact case-specific authority to verify |
+| Scope | 87 selected cases; 44 disagreements; 41 further legal reviews in inherited record |
+| Method | Original methods and exclusions require source-level reconciliation |
+| Findings | 87 selected cases; 44 disagreements; 41 further legal reviews in inherited record |
+| Quantitative working | Retain stated units and selected denominators; no extrapolation |
+| Recommendations | Independent specialist examination and family participation |
+| Response | See canonical register; exact response not fully reconciled |
+| Implementation/status | Inherited status only; see M06–M07 |
+| Verification/effectiveness | Claim-specific assurance; no universal sustained correction finding |
+| Equitable protection | Assess access, competence and corrective continuity; no SET case inference |
+| Outstanding questions | No national misclassification rate; subsequent dispositions unknown |
+
+#### CS09 — Information integrity
+
+| Field | Working record |
+|---|---|
+| Original question | What does independent examination establish about information integrity? |
+| Documents | OIG 20-040; NISTIR 8387; historical records |
+| Authority and independence | See M01–M02; exact case-specific authority to verify |
+| Scope | Digital controls, logs, training and preservation; hash verifies integrity not truth |
+| Method | Original methods and exclusions require source-level reconciliation |
+| Findings | Digital controls, logs, training and preservation; hash verifies integrity not truth |
+| Quantitative working | Retain stated units and selected denominators; no extrapolation |
+| Recommendations | Six audit objectives; records disclosure separately governed |
+| Response | See canonical register; exact response not fully reconciled |
+| Implementation/status | Inherited status only; see M06–M07 |
+| Verification/effectiveness | Claim-specific assurance; no universal sustained correction finding |
+| Equitable protection | Assess access, competence and corrective continuity; no SET case inference |
+| Outstanding questions | No exploitation or case-specific integrity inference |
+
+#### CS10 — Public-health evaluation
+
+| Field | Working record |
+|---|---|
+| Original question | What does independent examination establish about public-health evaluation? |
+| Documents | GLS studies; Black youth review |
+| Authority and independence | See M01–M02; exact case-specific authority to verify |
+| Scope | Observational comparisons and intervention synthesis; mortality and ideation distinct |
+| Method | Original methods and exclusions require source-level reconciliation |
+| Findings | Observational comparisons and intervention synthesis; mortality and ideation distinct |
+| Quantitative working | Retain stated units and selected denominators; no extrapolation |
+| Recommendations | Continued programme delivery and evaluation |
+| Response | See canonical register; exact response not fully reconciled |
+| Implementation/status | Inherited status only; see M06–M07 |
+| Verification/effectiveness | Claim-specific assurance; no universal sustained correction finding |
+| Equitable protection | Assess access, competence and corrective continuity; no SET case inference |
+| Outstanding questions | Confounding, access and independence require examination |
+
+#### CS11 — Recurring findings
+
+| Field | Working record |
+|---|---|
+| Original question | What does independent examination establish about recurring findings? |
+| Documents | FBI; Coverdell; mortality |
+| Authority and independence | See M01–M02; exact case-specific authority to verify |
+| Scope | Comparable functions across periods, different samples |
+| Method | Original methods and exclusions require source-level reconciliation |
+| Findings | Comparable functions across periods, different samples |
+| Quantitative working | Retain stated units and selected denominators; no extrapolation |
+| Recommendations | Transfer, referral, tracking and verification |
+| Response | See canonical register; exact response not fully reconciled |
+| Implementation/status | Inherited status only; see M06–M07 |
+| Verification/effectiveness | Claim-specific assurance; no universal sustained correction finding |
+| Equitable protection | Assess access, competence and corrective continuity; no SET case inference |
+| Outstanding questions | Repeated observation not proof of failed implementation or identical cause |
+
+#### CS12 — Sustained improvement
+
+| Field | Working record |
+|---|---|
+| Original question | What does independent examination establish about sustained improvement? |
+| Documents | Seattle; New Orleans; GLS |
+| Authority and independence | See M01–M02; exact case-specific authority to verify |
+| Scope | Monitoring and longitudinal evaluation offer distinct evidence types |
+| Method | Original methods and exclusions require source-level reconciliation |
+| Findings | Monitoring and longitudinal evaluation offer distinct evidence types |
+| Quantitative working | Retain stated units and selected denominators; no extrapolation |
+| Recommendations | Sustainment plans and continued delivery |
+| Response | See canonical register; exact response not fully reconciled |
+| Implementation/status | Inherited status only; see M06–M07 |
+| Verification/effectiveness | Claim-specific assurance; no universal sustained correction finding |
+| Equitable protection | Assess access, competence and corrective continuity; no SET case inference |
+| Outstanding questions | Post-termination or post-funding effects not established |
+
 ### 🧰 Case-Study Working Structure
 
 <details>
@@ -1013,6 +1450,122 @@ Maintain twelve matrices:
 11. Oversight Accessibility And Participation Matrix.
 12. Outstanding Accountability Gaps Matrix.
 
+### 📊 Matrix Working Index
+
+| Matrix | Populated comparator | Residual field |
+|---|---|---|
+| M01 | GAO, OIG, courts, Title VI, Coverdell | State and Tribal jurisdiction |
+| M02 | Six independence dimensions; NYC and OIG constraints | Current capacity and access |
+| M03 | Fifteen-report register | Exact titles and version checks |
+| M04 | FBI 327 incidents; Maryland 87 selected cases | Original methods and denominators |
+| M05 | Bounded findings in integrated portfolios | Exact finding wording |
+| M06 | 85 parent recommendations; GAO status working | Complete individual status histories |
+| M07 | DCRA guidance; GAO feasibility assessment | Operational implementation |
+| M08 | Judicial sustainment and GLS evaluation | Longitudinal independent verification |
+| M09 | Transfer accountability and forensic certification | Comparable causal evidence |
+| M10 | SET examination fields and classifications | Original case records not accessed |
+| M11 | Victim rights, Maryland participation, compensation | Practical accessibility and remedies |
+| M12 | Regulatory gap and residual register | Subsequent correction |
+
+### 📊 Applied Matrix Records
+
+All rows are inherited working comparators (V2); the canonical register controls recommendation counts.
+
+#### M01 — Authority
+
+| Mechanism | Function | Limit |
+|---|---|---|
+| GAO | Audit and evaluation | Recommendations, not criminal adjudication |
+| DOJ OIG | Independent departmental examination | Jurisdiction and statutory exceptions |
+| Courts | Enforceable orders where entered | Case-specific jurisdiction |
+| Coverdell | Independent investigation certification | Grant-specific requirements |
+
+#### M02 — Independence
+
+| Comparator | Dimension | Constraint |
+|---|---|---|
+| DOJ OIG | Financial/operational | Proposed budget is not enacted staffing |
+| NYC CCRB | Practical | Investigative capacity and disciplinary authority distinct |
+| Maryland OCME | Scientific | Reviewer competence and contextual information |
+
+#### M03 — Report inventory
+
+| Portfolio | Records | Parent count |
+|---|---|---|
+| GAO | 5 | 32 |
+| OIG | 10 | 53 |
+| Maryland Commission | Separate portfolio | 84 |
+
+#### M04 — Methodology
+
+| Examination | Population | Limit |
+|---|---|---|
+| FBI 24-096 | 327 selected incidents | Not representative |
+| Maryland | 87 selected deaths | Not national prevalence |
+| BOP 24-041 | 344 selected deaths | Distinct from later natural deaths |
+
+#### M05 — Findings
+
+| Comparator | Finding | Boundary |
+|---|---|---|
+| FBI | 42 flagged | Further review, not adjudication |
+| Coverdell | 78/231 deficient entities | Overlapping categories |
+| GAO natural deaths | Healthcare deficiencies | Not preventability |
+
+#### M06 — Responses
+
+| Record | Status | Gap |
+|---|---|---|
+| GAO R06 | Closed implemented | Assessment, not sharing |
+| OIG 24-096 R04 | Open resolved | Operational evidence |
+| GAO-27-108744 | 13 open | Individual implementation |
+
+#### M07 — Implementation
+
+| Action | Evidence type | Missing |
+|---|---|---|
+| DCRA guidance | Administrative closure | Current completeness |
+| Information-sharing assessment | Feasibility determination | Alternative safeguards |
+| Coverdell naming | Procedural change | Later capability testing |
+
+#### M08 — Assurance
+
+| Comparator | Candidate evidence | Limit |
+|---|---|---|
+| FBI audit | Independent operational testing | Examined period only |
+| Judicial monitoring | Independent reports | Original orders and sustainability |
+| GLS | Longitudinal observational evaluation | Causal and independence limits |
+
+#### M09 — Recurrence
+
+| Earlier | Later | Interpretation |
+|---|---|---|
+| FBI 21-093 | FBI 24-096 | Transfer function recurrence |
+| Coverdell 2005 | Coverdell 2008 | Different implementation periods |
+| BOP 2024 | GAO 2026 | Distinct mortality populations |
+
+#### M10 — SET examination
+
+| Case identifier | Independent review | Status |
+|---|---|---|
+| Not populated | Not assessed | Original case records unavailable |
+
+#### M11 — Accessibility
+
+| Mechanism | Participation | Gap |
+|---|---|---|
+| CVRA | Applicable victim rights | Eligibility and remedies |
+| Maryland review | Family communication | Subsequent outcomes |
+| Victim compensation | Application access | Eligibility denominator |
+
+#### M12 — Accountability gaps
+
+| Gap | Authority | Follow-up |
+|---|---|---|
+| Whistleblower regulations | DOJ | Response and implementation |
+| Death reporting study | Congress/DOJ | Legislative and study status |
+| Historical records | Successor archival authority | Preservation and disclosure |
+
 ### 📋 Master Oversight Record
 
 | Field | Purpose |
@@ -1090,6 +1643,315 @@ The Oversight Independence Assessment should include a reusable constraint recor
 | Retaliation or chilling | Reported or established impact on staff, witnesses or complainants |
 | Institutional response | Explanation, correction, disagreement or other action |
 | Verification | Evidence source, date and assurance level |
+
+### 🧰 Machine-Readable Research Tool Working
+
+The following shared schema extends the twelve existing tools rather than creating additional numbered tools. Each tool may be instantiated independently; null means unknown, not negative.
+
+```yaml
+research_record:
+  id: null
+  source_records: []
+  T01_authority:
+    legal_basis: []
+    jurisdiction: null
+    remedies: []
+  T02_independence:
+    structural: null
+    financial: null
+    operational: null
+    scientific: null
+    reporting: null
+    practical: null
+    constraints: []
+  T03_report:
+    identifier: null
+    title: null
+    publication_date: null
+    examining_institution: null
+    examined_institution: null
+  T04_methodology:
+    scope: null
+    period: null
+    sample: null
+    denominator: null
+    methods: []
+    limitations: []
+    evidence_provenance: null
+    integrity_checks: []
+  T05_findings:
+    original_wording: null
+    bounded_interpretation: null
+    alternative_explanations: []
+  T06_recommendation:
+    parent_id: null
+    subparts: []
+    exact_wording: null
+    intended_outcome: null
+    institutional_response: null
+    official_status: null
+    status_date: null
+  T07_implementation:
+    reported_action: null
+    supporting_evidence: []
+    closure_evidence: []
+  T08_verification:
+    independent_examiner: null
+    assurance_level: null
+    assurance_date: null
+    operational_effectiveness: null
+    sustained_effectiveness: null
+  T09_recurrence:
+    earlier_finding: null
+    subsequent_finding: null
+    comparability: null
+    causal_continuity: null
+  T10_case_examination:
+    set_identifier: null
+    original_determination: null
+    independent_review: null
+    scientific_disagreement: null
+    certification_amended: null
+    legal_disposition: null
+  T11_accessibility:
+    eligibility: null
+    participation_routes: []
+    confidentiality: null
+    protective_measures: []
+    retaliation_reported: null
+    retaliation_established: null
+    participation_costs: []
+  T12_gaps:
+    categories: []
+    responsible_authority: null
+    follow_up: []
+    successor_authority: null
+  research_verification_status: null
+```
+
+Research verification is separate from institutional assurance: V0 original not recovered; V1 lead; V2 inherited; V3 original finding checked; V4 method and quantitative basis checked; V5 status and implementation reconciled. In this integrated edition, new pass-derived details are inherited (V2) unless independently checked against original sources; earlier pass-reported verification is retained as provenance, not silently upgraded.
+
+### 🧰 Individual Tool Records
+
+Use each record independently with source identifiers, dates and claim-specific verification. Null means unknown, not absent. Worked examples are inherited comparators, not fresh verification.
+
+#### T01 — Authority
+
+Input: original records relevant to the fields below. Output: a bounded, dated assessment. Interpretation: retain unknown fields and distinguish official status from independent assurance.
+
+```yaml
+T01_authority:
+  legal_basis: []
+  jurisdiction: null
+  remedies: []
+  source_records: []
+  assessment_date: null
+  research_verification_status: null
+```
+
+Worked example: Coverdell certification: verify authority under 34 USC §10562.
+
+#### T02 — Independence
+
+Input: original records relevant to the fields below. Output: a bounded, dated assessment. Interpretation: retain unknown fields and distinguish official status from independent assurance.
+
+```yaml
+T02_independence:
+  structural: null
+  financial: null
+  operational: null
+  scientific: null
+  reporting: null
+  practical: null
+  constraints: []
+  source_records: []
+  assessment_date: null
+  research_verification_status: null
+```
+
+Worked example: OIG proposed budget: distinguish request from enacted resources.
+
+#### T03 — Report
+
+Input: original records relevant to the fields below. Output: a bounded, dated assessment. Interpretation: retain unknown fields and distinguish official status from independent assurance.
+
+```yaml
+T03_report:
+  identifier: null
+  title: null
+  publication_date: null
+  examining_institution: null
+  examined_institution: null
+  source_records: []
+  assessment_date: null
+  research_verification_status: null
+```
+
+Worked example: GAO-22-106033: record original report and separate congressional matter.
+
+#### T04 — Methodology
+
+Input: original records relevant to the fields below. Output: a bounded, dated assessment. Interpretation: retain unknown fields and distinguish official status from independent assurance.
+
+```yaml
+T04_methodology:
+  scope: null
+  period: null
+  sample: null
+  denominator: null
+  methods: []
+  limitations: []
+  evidence_provenance: null
+  integrity_checks: []
+  source_records: []
+  assessment_date: null
+  research_verification_status: null
+```
+
+Worked example: FBI 327 selected incidents: preserve sample design.
+
+#### T05 — Findings
+
+Input: original records relevant to the fields below. Output: a bounded, dated assessment. Interpretation: retain unknown fields and distinguish official status from independent assurance.
+
+```yaml
+T05_findings:
+  original_wording: null
+  bounded_interpretation: null
+  alternative_explanations: []
+  source_records: []
+  assessment_date: null
+  research_verification_status: null
+```
+
+Worked example: 42 flagged incidents: do not generalise nationally.
+
+#### T06 — Recommendation
+
+Input: original records relevant to the fields below. Output: a bounded, dated assessment. Interpretation: retain unknown fields and distinguish official status from independent assurance.
+
+```yaml
+T06_recommendation:
+  parent_id: null
+  subparts: []
+  exact_wording: null
+  intended_outcome: null
+  institutional_response: null
+  official_status: null
+  status_date: null
+  source_records: []
+  assessment_date: null
+  research_verification_status: null
+```
+
+Worked example: GAO R06: closure of feasibility assessment only.
+
+#### T07 — Implementation
+
+Input: original records relevant to the fields below. Output: a bounded, dated assessment. Interpretation: retain unknown fields and distinguish official status from independent assurance.
+
+```yaml
+T07_implementation:
+  reported_action: null
+  supporting_evidence: []
+  closure_evidence: []
+  source_records: []
+  assessment_date: null
+  research_verification_status: null
+```
+
+Worked example: DCRA guidance: verify actual compliance after administrative closure.
+
+#### T08 — Verification
+
+Input: original records relevant to the fields below. Output: a bounded, dated assessment. Interpretation: retain unknown fields and distinguish official status from independent assurance.
+
+```yaml
+T08_verification:
+  independent_examiner: null
+  assurance_level: null
+  assurance_date: null
+  operational_effectiveness: null
+  sustained_effectiveness: null
+  source_records: []
+  assessment_date: null
+  research_verification_status: null
+```
+
+Worked example: Independent operational audit: limit assurance to examined practices.
+
+#### T09 — Recurrence
+
+Input: original records relevant to the fields below. Output: a bounded, dated assessment. Interpretation: retain unknown fields and distinguish official status from independent assurance.
+
+```yaml
+T09_recurrence:
+  earlier_finding: null
+  subsequent_finding: null
+  comparability: null
+  causal_continuity: null
+  source_records: []
+  assessment_date: null
+  research_verification_status: null
+```
+
+Worked example: Coverdell: FY2006 precedes FY2007 naming change.
+
+#### T10 — Case Examination
+
+Input: original records relevant to the fields below. Output: a bounded, dated assessment. Interpretation: retain unknown fields and distinguish official status from independent assurance.
+
+```yaml
+T10_case_examination:
+  set_identifier: null
+  original_determination: null
+  independent_review: null
+  scientific_disagreement: null
+  certification_amended: null
+  legal_disposition: null
+  source_records: []
+  assessment_date: null
+  research_verification_status: null
+```
+
+Worked example: No SET case record available; leave all case fields null.
+
+#### T11 — Accessibility
+
+Input: original records relevant to the fields below. Output: a bounded, dated assessment. Interpretation: retain unknown fields and distinguish official status from independent assurance.
+
+```yaml
+T11_accessibility:
+  eligibility: null
+  participation_routes: []
+  confidentiality: null
+  protective_measures: []
+  retaliation_reported: null
+  retaliation_established: null
+  participation_costs: []
+  source_records: []
+  assessment_date: null
+  research_verification_status: null
+```
+
+Worked example: Family notification: distinguish attempted from successful contact.
+
+#### T12 — Gaps
+
+Input: original records relevant to the fields below. Output: a bounded, dated assessment. Interpretation: retain unknown fields and distinguish official status from independent assurance.
+
+```yaml
+T12_gaps:
+  categories: []
+  responsible_authority: null
+  follow_up: []
+  successor_authority: null
+  source_records: []
+  assessment_date: null
+  research_verification_status: null
+```
+
+Worked example: Whistleblower regulations: record response milestone separately from implementation.
 
 ## 🔗 Relationship With The Other Publications
 
@@ -1302,7 +2164,54 @@ The present conclusion is deliberately bounded. Independent oversight can identi
 
 The measure of an oversight system is not how many reports it can produce. It is whether it can examine the right questions, protect the people bringing them forward, preserve what it finds, secure correction and return later to see whether the institution actually learned.
 
-## 🧭 Updated Completion Sequence
+### 📋 Residual Reconciliation Register — 29 December 2026
+
+The checklist above remains the full research standard. The following records what still limits this edition; execution of a pass is not equivalent to completing every checklist item.
+
+| ID | Outstanding requirement | Disposition |
+|---|---|---|
+| RES01 | Original August allocation and verbatim 11.3/11.4 | Claim-limiting |
+| RES02 | Complete OIG closure histories and exact wording | Claim-limiting |
+| RES03 | Contemporary grant referral guidance | Claim-limiting |
+| RES04 | Judicial orders and monitor datasets | Claim-limiting |
+| RES05 | Maryland subsequent dispositions and certification | Claim-limiting |
+| RES06 | National Academies recommendation enumeration | Supplementary |
+| RES07 | Full scientific and public-health methods | Claim-limiting |
+| RES08 | Current workforce and expenditure execution | Claim-limiting |
+| RES09 | State, Tribal and source-protection law | Supplementary |
+| RES10 | Independent community participation outcomes | Supplementary |
+| RES11 | OIG 27-016 response and regulations | Future monitoring |
+| RES12 | Subsequent operational and longitudinal effectiveness | Future monitoring |
+
+### 🧭 Execution And Correction History
+
+| Date | Change |
+|---|---|
+| 2026-12-22 | Original node created |
+| 2026-12-23 | Original research architecture and assurance checklist |
+| 2026-12-29 | IO01–IO13 research synthesis integrated; IO14 manuscript edition produced |
+
+```yaml
+integration:
+  id: IO14
+  date: '2026-12-29'
+  passes_executed: 14
+  original_task_denominator: 131
+  working_federal_recommendations: 85
+  report_count: 15
+  case_study_families: 12
+  matrices: 12
+  tools: 12
+  complete_source_reauthentication: false
+  complete_recommendation_reconciliation: false
+  complete_case_level_application: false
+  set_register_modified: false
+  status: integrated_working_edition
+```
+
+The original checklist is retained without bulk checking off unresolved requirements. Relative repository links are preserved but cannot be tested against the complete repository in this environment. External links are source leads or inherited references, not freshly verified during IO14.
+
+## 🧭 Continuing Verification Sequence
 
 ### 01 — Authority And Architecture
 
@@ -1328,7 +2237,7 @@ Apply independently established findings to the SET evidence architecture only w
 
 Complete matrices, case studies, tools, source and link checks, heading and diagram checks, specialist review flags, correction history and dated cut-off statement.
 
-## 🧭 Planning Decisions And Integrity Checkpoint
+## 🧭 Editorial Decisions And Integrity Checkpoint
 
 This node is structured around three connected questions:
 
@@ -1351,7 +2260,7 @@ The architecture retains:
 
 The recommendation and sample calculations are hypothetical and remain labelled as such. They are explanatory working, not federal statistics. Static tables and equations are used because interactive controls are unnecessary.
 
-The named reports are verified public research anchors, but only the bounded facts stated here should be treated as recovered. The expanded GAO and DOJ OIG portfolios, minimum report population, constraint record and recommendation template specify the working still required. Full methodology, recommendation histories, status evidence and case-specific relevance still require systematic source recovery. Official status is not silently converted into the programme’s assessment of effectiveness.
+The fourteen research passes and four editorial work packages have been undertaken in this edition. The canonical register, case dossiers, matrix records and individual tools are working resources, not complete original-source extraction. The named reports are public research anchors inherited from the research sequence; original-source verification remains claim-specific. The expanded GAO and DOJ OIG portfolios, minimum report population, constraint record and recommendation template specify the working still required. Full methodology, recommendation histories, status evidence and case-specific relevance still require systematic source recovery. Official status is not silently converted into the programme’s assessment of effectiveness.
 
 The node does not infer criminality from audit findings, deliberate misconduct from recurrence, concealment from inaccessibility or case-specific SET findings from comparative research.
 
@@ -1393,4 +2302,4 @@ independent oversight, institutional accountability, equitable protection, gover
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-23_
+_Last updated: 2026-12-29_
