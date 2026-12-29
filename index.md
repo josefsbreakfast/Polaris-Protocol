@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-29 13:44:14 UTC_
+_Generated on 2026-12-29 14:57:44 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -5695,6 +5695,7 @@ _Generated on 2026-12-29 13:44:14 UTC_
       - [`🧿_contextual_scarcity.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🫀_Embodied_Information/🧿_contextual_scarcity.md)
       - [`🪵_reading_the_grain.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🫀_Embodied_Information/🪵_reading_the_grain.md)
     - [`README.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/README.md)
+    - [`interesting_bits.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/interesting_bits.txt)
     - [`notes.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/notes.txt)
     - [`🗺️_research_roadmap.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🗺️_research_roadmap.md)
     - [`🧿_the_importance_of_stashing_context.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🧿_the_importance_of_stashing_context.md)
