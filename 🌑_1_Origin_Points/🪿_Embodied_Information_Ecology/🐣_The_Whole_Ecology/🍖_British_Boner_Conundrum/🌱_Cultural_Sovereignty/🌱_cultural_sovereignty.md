@@ -1,5 +1,5 @@
 # 🌱 Cultural Sovereignty
-**First created:** 2026-12-28 | **Last updated:** 2026-12-29
+**First created:** 2026-12-28 | **Last updated:** 2026-12-29  
 *Cultural capability, public participation and intergenerational stewardship.*
 
 ---
