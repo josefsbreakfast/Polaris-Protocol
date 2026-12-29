@@ -1,5 +1,5 @@
 # 👾 The Underground
-**First created:** 2026-12-17 | **Last updated:** 2026-12-28  
+**First created:** 2026-12-17 | **Last updated:** 2026-12-29  
 *The cultural organisation of underground computing, alternative identities and prestige, technical experimentation, transgressive humour and the migration of specialist internet cultures into mainstream society.*
 
 ## 🛰️ Introduction
@@ -68,6 +68,46 @@ The Chaos Computer Club, Cult of the Dead Cow, Phrack and 2600 are candidate his
 
 Security research, responsible disclosure, authorised competitions and hackerspaces illustrate how unconventional technical interests can acquire constructive institutional forms. The boundaries of authorised activity still matter. A community can contain serious ethical disagreement without that disagreement invalidating its entire body of technical knowledge.
 
+## 🏛️ Historical Communities And Institutions
+
+The institutional history of underground computing is not reducible to the history of intrusion. Publications, associations, conferences, shared workshops and software projects provide different arrangements for participation, recognition and responsibility. Their populations may overlap without constituting a single organisation.
+
+### The Chaos Computer Club
+
+The Chaos Computer Club traces its origins to a Berlin meeting in 1981. Its first congress and the first edition of its periodical Die Datenschleuder date to 1984; formal registration as an association followed in 1986. Its own history describes an interest in creative uses of electronic networks and freedom of communication. These are institutional self-descriptions, not independent measures of outcomes. [A-S01]
+
+The club's published ethics distinguish public information from private personal data. Its account acknowledges that the principles developed through disagreement, including controversies concerning intelligence organisations. This is evidence of ethical deliberation rather than proof of universal compliance. Freedom of information does not confer permission to obtain or distribute somebody else's private information. [A-S02]
+
+### Independent Publishing And Cultural Identity
+
+Cult of the Dead Cow originated in the Lubbock bulletin board milieu in 1984. Kevin Driscoll's historical account describes textfiles circulating in 1985 that included satire and discussion of Apple II games. Independent publishing encompassed cultural expression as well as technical discussion; later security associations should not erase this diversity. The founding chronology is supported here by secondary accounts; original cDc records and political histories remain outstanding. [A-S03–04]
+
+Phrack's inaugural editorial, dated 17 November 1985, describes a collaborative publication based at the Metal Shop bulletin board. It invited contributions, offered attribution and encouraged redistribution through other boards. Its 1989 anniversary index provides evidence of continued publication and retrospective cataloguing. The publication also included potentially harmful material: its educational significance cannot be treated as endorsement of all its contents. Brett Lunceford's study offers a further interpretive account of collective identity through technical publishing. [A-S05–07]
+
+### From Publications To Physical Gatherings
+
+2600's archive identifies its published material from 1984 onwards and documents the first Hackers On Planet Earth conference in New York on 13–14 August 1994. The surviving programme includes legal discussion, privacy, Linux and European technical cultures. Its European panel references the Dutch Galactic Hacker Party of 1989 and Hacking at the End of the Universe in 1993. A presentation concerning TAP magazine illustrates deliberate transmission of earlier publishing history. These programme records establish scheduled subjects, not the contents of every talk or the conduct of every attendee. [A-S08–10]
+
+Berlin's c-base dates to 1995. Historical accounts distinguish shared workshops organised around technological creativity from hacklabs associated with political movements. Neither category should be presumed internally uniform. Shared equipment and premises can support independent learning, but affordability, accessibility and governance require separate investigation. [A-S11–12]
+
+### Constructive Achievement And Formal Governance
+
+Authorised security competitions illustrate a possible arrangement for recognising technical ingenuity within agreed boundaries. The historical chronology and outcomes of such competitions require further evidence; this is a design proposition, not a demonstrated prevention effect.
+
+Debian's institutional history dates its foundation to 16 August 1993 and GNU project sponsorship to November 1994–November 1995. Its Social Contract followed in 1997. The project illustrates how independent contribution can coexist with formal governance and quality standards. It is not evidence that every free software community operates in the same manner. [A-S13–14]
+
+| Form | Illustrative Institution | Distinct Function |
+|---|---|---|
+| Association | CCC | Organised civil society participation |
+| Collective | Cult of the Dead Cow | Independent cultural production |
+| Electronic Publication | Phrack | Editorial exchange and attribution |
+| Periodical | 2600 | Publishing continuity |
+| Conference | HOPE | Periodic physical exchange |
+| Shared Workshop | Hackerspaces | Material infrastructure for experimentation |
+| Software Project | Debian | Collaborative production and governance |
+
+Reading a publication, attending a meeting, contributing to a project and holding institutional authority are distinct relationships. None establishes responsibility for another participant's conduct. The histories of university and industrial relationships, international differences and authorised competition remain open.
+
 ## ☎️ Before The Underground Went Online
 
 Specialist cultures did not begin with websites. Telephone enthusiasts, amateur electronics groups, model railway clubs, technical societies and workplace communities could already exchange knowledge through correspondence, meetings and publications. Their histories overlap without constituting a single genealogy.
@@ -85,6 +125,46 @@ Interactive computing environments associated with the TX-0 and PDP-1 offer furt
 The finished artefact is only one part of the cultural history. Someone maintained the equipment, explained the unfamiliar instruction, organised access or wrote the documentation. A community's most celebrated contributor is not necessarily its only indispensable one.
 
 Recreation need not be retrospectively justified by the commercial success of its participants. Sometimes the point of making the little train go round the track is that one would quite like the little train to go round the track.
+
+## 🪐 The Wider Ecology Of Nerd Culture
+
+Computing is one participant in a much wider ecology of specialist recreation. The following comparisons concern documented institutions and practices, not a claim of common membership or a universal genealogy.
+
+### Amateur Radio And Recreational Engineering
+
+The Radio Society of Great Britain dates its foundation to 1913 and incorporation to 1926. Its institutional account describes affiliated clubs, volunteer representation and engagement with communications regulators (B-S01). Recreational technical autonomy can coexist with regulatory obligations; membership does not itself confer permission to transmit.
+
+British model engineering supplies an earlier example of specialist publishing and collective education. The Federation of Model Engineering Societies identifies the Edinburgh society's foundation in 1894 and Percival Marshall's magazine in 1898. The Society of Model and Experimental Engineers traces its own formation to a meeting on 4 October 1898 and its change of name to 1910 (B-S02–03). These are institutional retrospectives, not a comprehensive census of earlier clubs.
+
+Specialist suppliers, construction articles, exhibitions and competitions supported participation. The present Society describes facilities encompassing traditional machining, electronics and newer digital fabrication (B-S04). An existing recreational identity can incorporate computational tools without ceasing to be a model engineering culture. Detailed histories of independent electronics clubs, costs and access remain open.
+
+### Amateur Science And Independent Expertise
+
+The American Association of Variable Star Observers was founded in 1911 to coordinate observations largely made by amateurs for Harvard College Observatory; it became independent in 1953 (B-S05). This example distinguishes occupational status from competence and the evidential quality of a contribution. It does not establish that amateur observations are uniformly reliable or that all scientific disciplines offer equivalent access. Participation can have scientific value without compulsory professionalisation.
+
+### Fandom, Independent Publishing And Imaginary Worlds
+
+The Library of Congress identifies historical science-fiction fanzine directories and independent publications predating electronic networks (B-S06). Its account of women in science fiction describes the feminist fanzine Janus, founded in 1975 by Janice Bogstad and Jeanne Gomoll (B-S07). Independent publishing can support cultural expression where mainstream opportunities are limited. These examples do not establish the demographic composition of fandom as a whole.
+
+The Strong National Museum of Play traces relationships between the 1971 miniature gaming rules Chainmail, the 1974 introduction of Dungeons & Dragons, and later computer fantasy games. Its account identifies the adaptation of tabletop conventions into early computer adventures and domestic roleplaying games (B-S08–09). These are documented cultural connections, not an exclusive genealogy of computer gaming. Miniatures, maps, rules, narrative and probability can be complementary elements of collective play. Detailed independent gaming organisations and miniature painting histories remain outstanding.
+
+Cosplay supplies another comparative environment: sewing, materials, design and interpretation can contribute to shared fan activity (B-S10). A costume maker, electronics enthusiast and photographer may contribute different expertise to one project. This is an illustrative possibility rather than a measured distribution of skills.
+
+### Textile Technologies And Computational Craft
+
+The Science Museum Group records a Jacquard hand loom made in Bolton around 1910 and used for textile education in Manchester (Y1973.43), alongside a surviving set of 59 connected punched cards dated 1890–1910 (2002-432). The Smithsonian documents Babbage's interest in adapting punched-card control to computing machinery (B-S11–13). These objects establish a material historical connection between textile production and computational design; they do not make the loom a general-purpose computer.
+
+Pattern charts, repetition, conditional shaping, counting, calibration and error correction provide useful comparative vocabulary for contemporary craft and programming. These are analytical analogies, not evidence of automatic skill transfer. The historical connection should encourage recognition of procedural expertise outside occupational computing, without collapsing distinct crafts into a single discipline.
+
+### Shared Practices Without Assumed Shared Membership
+
+Jenkins and colleagues' 2009 participatory culture framework considers informal mentorship, creative contribution and inequalities in opportunities to participate (B-S14–15). Its application here is comparative, not a validated model of every recreational community. Shared tools, publications, demonstrations and collective projects can support learning, while costs, gatekeeping and inaccessible environments can restrict it.
+
+Independent music, collecting, zines, gaming and craft offer further comparative routes. Their histories require distinct evidence rather than inference from common terminology. A participant need not share the political affiliations, technical interests or conduct of another person simply because both enjoy specialist recreation.
+
+### Enjoyment As An Independent Cultural Objective
+
+Recreation can yield friendship, learning, creative work or expertise, but none is a compulsory return on participation. A miniature railway and an unnecessarily magnificent Minecraft railway can express comparable pleasures in systems design without constituting identical cultural artefacts. A hobby has not failed merely because it produces no marketable output. The proposed Nerd Dividend must preserve the independent value of enjoyment and the right not to professionalise it.
 
 ## 🧶 Communities As Informal Educational Infrastructure
 
@@ -148,6 +228,42 @@ These systems can enable people excluded from conventional institutions to devel
 
 The significance for Grand Theft Metadata is that recognition itself can be valuable. People can devote enormous amounts of time to an activity for reasons that do not appear on a financial balance sheet. This applies to constructive work as well as harmful conduct.
 
+## 🎁 Gifts, Reciprocity And The Economics Of Goodwill
+
+### Recognition Beyond Code
+
+Alternative prestige is not a single ranking system. Programming, artistic production, documentation, translation, teaching, testing, maintenance and administration contribute differently to a shared cultural environment. The All Contributors specification explicitly provides for recognition beyond code contributions (E-S01–02). Its existence documents an institutional design, not proof of equitable outcomes. Recognition should be voluntary and compatible with pseudonymous participation; public attribution must not become compulsory identification.
+
+Cultural capital is a candidate theoretical lens for understanding recognition within particular social environments. Bourdieu's primary text remains to be inspected. Expertise, opportunity to demonstrate it, recognition and formal authority are distinct. A person who maintains a useful library is not thereby qualified to administer every aspect of other people's lives. The most visible contribution is not necessarily the most valuable one.
+
+### Learning Through Participation
+
+Lave and Wenger's Situated Learning (1991) treats learning as participation in social practice and examines relationships between newcomers, experienced participants and shared activities (E-S03). This offers a theoretical foundation for informal technical education. Access to a manual is not identical to access to a supportive community. Opportunities for observation, questions, safe experimentation and feedback can support learning. This is not a compulsory progression into professional employment or community leadership. Mentorship requires appropriate boundaries and the ability to decline or leave.
+
+### Commons-Based Peer Production
+
+Benkler's Coase's Penguin (2002) examines distributed information production as an organisational alternative to conventional firms and markets (E-S04–05). Its analysis depends in part on the distribution of material resources and the organisation of contributions. Free access to an output does not eliminate the costs of producing it. Hardware, connectivity, hosting, maintenance, time and concentration remain scarce. The model does not imply that every project can sustain itself through voluntary labour.
+
+Lakhani and Wolf's September 2003 working paper reports a web-based survey of 684 developers in 287 free/open-source software projects. Creative enjoyment was a prominent reported motivation; personal need, intellectual stimulation and skill development also mattered. Approximately 40% of respondents were paid to participate (E-S06). This is a historical sample, not a population estimate for contemporary technical cultures. The full instrument, sampling and statistical analysis remain outstanding. Enjoyment and remuneration need not be mutually exclusive.
+
+### Gifts Without Ownership Of The Giver
+
+A gift of equipment, a useful patch, a translation, a tutorial or an afternoon of technical assistance can reduce another person's barriers to participation. These examples are analytical categories; specific equipment-sharing and donation arrangements still require documentary research. Mauss's work on gifts and reciprocity remains a candidate theoretical source, not a verified textual foundation in this pass.
+
+Reciprocity can be diffuse, delayed or directed towards another participant. A person who receives help need not repay the same person with an equivalent service. A gift is distinct from a loan, a contract, a wage and a licence; the applicable terms and rights should be clear. Generosity does not create an entitlement to another person's time, affection, identity, labour or continued presence. A recipient may decline a gift. A contributor may stop contributing. Neither action should automatically incur social punishment.
+
+### Merit, Recognition And Appropriation
+
+Unequal access to equipment, leisure, education and supportive relationships can affect opportunities to demonstrate expertise. Recognition arrangements should therefore acknowledge different forms of work rather than simply count visible outputs. Pseudonymous portfolios and contribution histories may help demonstrate legitimate work without unnecessary identity disclosure, subject to consent, provenance and appropriate verification. Their actual portability across institutions remains an empirical question.
+
+Prestige is not administrative authority. Technical achievement does not excuse harmful conduct. Commercial reuse of voluntary work must be assessed against the relevant licence, attribution requirements and agreements; commercial benefit alone does not establish infringement or exploitation. Equally, lawful reuse does not necessarily establish an equitable distribution of benefits. These questions will be developed in Pass N.
+
+### The Goodwill Dividend
+
+The Goodwill Dividend is a proposed normative framework, not an established economic measure or validated causal model. Where people have adequate material resources, discretionary time, autonomy and opportunities for participation, some may choose to share knowledge, make gifts, maintain common resources or help newcomers. Such contributions may lower barriers for others and support further voluntary participation. The benefits may include enjoyment, friendship, cultural continuity and learning, independently of commercial output.
+
+The framework is conditional: unequal resources, exhaustion, coercive reciprocity, appropriation and exclusion can interrupt or reverse these relationships. Sustainable participation requires the ability to refuse requests, retain personal boundaries, receive appropriate compensation where agreed, and withdraw without retaliation. No participant owes a community a dividend merely because they have expertise. The point is to make generosity possible, not to make it compulsory.
+
 ## 💰 Economic Precarity And Cultural Refuge
 
 A person's occupational status and their technical interests need not correspond. Someone working in a low-paid job may possess considerable specialist knowledge acquired through earlier education, employment, independent study or recreation. Unemployment, disability, caring responsibilities and interrupted careers can affect the opportunity to exercise that knowledge without erasing it.
@@ -195,6 +311,44 @@ Magazines, type-in programs, clubs and independent projects provide historical e
 
 A person may retain friendships, interests and a sense of continuity through a change of employment or health. The value of that continuity is not exhausted by its possible contribution to employability. Cultural refuge is a possible function of a community, not a guarantee of safety, a clinical intervention or a claim that economic hardship causes particular conduct. The prevalence and distribution of these benefits remain empirical questions for RX01 and RX02.
 
+## 🫂 Friendship As Cultural Infrastructure
+
+Occupational status, competence, cultural identity and opportunities to exercise expertise are distinct. Unemployment, retirement, illness, disability and caring responsibilities may alter access to resources and relationships without extinguishing knowledge. The inherited occupational history supplies a starting point, not direct evidence of outcomes for every specialist population.
+
+### Serious Leisure And Continuity Of Identity
+
+Stebbins (1982, 2009) distinguishes sustained specialist recreation from casual and project-based leisure. His framework recognises potential benefits including identity, achievement and social connection. These are possible outcomes rather than obligations or guarantees. A participant need not continually improve, volunteer or professionalise a hobby to justify belonging.
+
+### The Economics Of Usable Time
+
+ONS experimental time-use statistics published on 9 November 2023 reported average daily entertainment, socialising and other free time of 3 hours 39 minutes in September–October 2023, compared with 4 hours 17 minutes in the pandemic-restriction period of 2020. In 2023 average unpaid work, including household work, care and volunteering, was 3 hours 37 minutes for women and 2 hours 43 minutes for men. These group averages do not establish individual circumstances or the causal effects of caring. Fragmented time may be less usable for activities requiring preparation, concentration and recovery; this is an analytical proposition rather than a measured result of the bulletin.
+
+Ofcom's April 2024 account reported approximately eight million UK households struggling to afford a communications service and identified uncertainty about income and contract commitments as barriers to discounted broadband uptake. This historical estimate is not a count of households excluded from gaming. It illustrates the distinction between initial equipment costs and continuing access costs.
+
+| Resource | Participation Requirement |
+|---|---|
+| Equipment | Acquisition, repair and adaptation |
+| Connectivity | Recurring affordable access |
+| Time | Predictable or interruptible opportunities |
+| Physical Access | Transport and accessible premises |
+| Autonomy | Freedom to participate or decline |
+
+### Digital Third Places
+
+Steinkuehler and Williams (2006) examine multiplayer games as informal social environments beyond home and employment. Their account identifies opportunities for wider social connections alongside financial barriers and limitations on deeper practical support. A 2023 systematic review of 24 articles representing 15,451 players reported generally favourable relational outcomes, but also circumstances in which online social resources increased at the expense of offline ones. Neither source establishes universal causal benefits. Full study-quality assessment remains outstanding.
+
+Friendship is an independent cultural outcome. Shared activities can provide familiarity, companionship, collective memory and voluntary assistance. Asynchronous communication and geographically distributed participation may accommodate changing circumstances; specific life-course and disability outcomes require further evidence. A game can be the reason people meet without remaining the only reason they stay friends.
+
+### Refuge Without Enclosure
+
+A recreational community may offer continuity but cannot be presumed safe, clinically therapeutic or a substitute for healthcare, material security and offline support. Dependence on a single community can create vulnerabilities where access, reputation or relationships are controlled by others. Participants should be able to pause, leave and retain legitimate relationships without coercion. Friendship does not establish a duty to disclose private information, provide unpaid support or remain available. These protective conditions are normative proposals.
+
+## 🛋️ The Right To Recreational Inefficiency
+
+Recreation does not require a commercial justification. A person may spend substantial time making an unnecessarily elaborate model railway, playing a game or developing a creative project without selling it, streaming it, teaching it or turning it into employment. The right to recreational inefficiency is a proposed cultural principle, not an assertion of a freestanding statutory right.
+
+The Nerd Dividend concerns opportunities for regenerative cultural participation, not compulsory productivity. The Goodwill Dividend concerns voluntary generosity, not a claim upon future labour. A person may retain expertise without exercising it and may enjoy a hobby without making any contribution to a collective project. Rest, casual enjoyment and withdrawal remain legitimate outcomes.
+
 ## 💎 Merit And The Conditions For Demonstrating It
 
 Informal recognition can correct some failures of formal credentialling, but it cannot independently supply the equipment, time or instruction needed to acquire expertise. A competition may judge submitted work fairly while the opportunities to produce that work remain unequally distributed.
@@ -221,6 +375,46 @@ The proposed historical inquiry concerns how participants acquired recognition, 
 
 Copyright infringement, unauthorised computer access and other forms of offending require separate legal assessment. Software preservation, lawful sharing, open-source development and unauthorised distribution must not be collapsed into one category simply because all involve copying digital material.
 
+## 🧰 Creative Adaptation, Ownership And Distribution
+
+### Historical Differentiation Of Release Cultures
+
+Reunanen (2014) compares retrospective accounts, participant recollections and contemporary publications to examine the gradual differentiation of cracking and demo cultures. The resulting history is neither a clean institutional separation nor a universal participant trajectory. Attribution, collective recognition and audiovisual experimentation could acquire independent cultural significance. This does not establish permission for unauthorised distribution, or justify attributing historical conduct to every subsequent participant. Detailed release-group governance and terminology remain research obligations.
+
+### Shareware And Independent Software Economies
+
+Jim Knopf's retrospective account identifies PC-File and Andrew Fluegelman's PC-Talk as early shareware developments in 1982. Knopf describes a project initially associated with a church congregation that became a hobby and subsequently a commercial activity. The IT History Society provides corroborating biographical context. This illustrates a possible relationship between practical assistance, independent development and commercial production, not a necessary trajectory for every hobbyist.
+
+| Distribution Arrangement | Distinguishing Property |
+|---|---|
+| Shareware | Evaluation or redistribution under specified terms |
+| Freeware | No purchase price; licence restrictions may remain |
+| Free Software | Freedoms to use, study, modify and redistribute under applicable terms |
+| Open Source | Licensing satisfying relevant open-source criteria |
+| Public Domain | Absence of applicable copyright protection |
+| Donation Support | Voluntary financial contribution, independent of licence |
+| Abandonware | Informal description of discontinued or unsupported software |
+
+Price, ownership, permission and accessibility are separate properties. Free software can be sold; freeware can be proprietary. Distribution arrangements may reduce acquisition costs without eliminating equipment, storage, telecommunications or maintenance costs. Historical price comparisons remain open under R05 and R16.
+
+### Modding And Independent Cultural Production
+
+The history of DOOM illustrates the cultural significance of software architecture and permission. Its 1993 release separated substantial game data from the engine, and independent editing tools subsequently supported new creative work. The original release was not open source. John Carmack's source release note is dated 23 December 1997; the surviving official repository identifies GPL-2.0 licensing. The current licence must not be projected backwards onto the original release or assumed to cover all commercial game assets.
+
+Fan expansions, translations, accessibility modifications, community patches, documentation and source ports are distinct forms of cultural contribution. Their legality depends on the relevant rights and permissions. The DOOM case supports historical inquiry into independent tools and maintenance; dedicated translation and accessibility case histories remain open. Commercial benefit from voluntary contributions does not establish an obligation to continue providing unpaid labour. Occupational inheritance and compensation require separate evidence.
+
+### Commercial Abandonment And Cultural Preservation
+
+The Video Game History Foundation and Software Preservation Network's 2023 US reissue-market study reported commercial availability of approximately 13% of classic games in its principal sample of 1,500 titles, with a reported margin of error of 2.5 percentage points at 95% confidence. This is a historical market-availability estimate, not a measurement of surviving copies, global availability, public-domain status or present-day availability. Full sampling and classification methods remain to be inspected.
+
+Commercial discontinuation is not copyright abandonment. A game may survive in private collections or archives while remaining unavailable through authorised commercial distribution. Preservation, research access, public redistribution and commercial reissue are different activities. The absence of a current commercial supplier does not itself establish permission to copy. Conversely, the existence of copyright does not demonstrate that a functioning preservation or access arrangement exists.
+
+### Legal Differentiation And Practical Sovereignty
+
+The UK Copyright, Designs and Patents Act 1988 provides conditional exceptions for lawful users of computer programs: necessary backup (s50A), limited interoperability-related decompilation (s50B), observation and testing during authorised use (s50BA), and certain necessary copying or adaptation subject to contractual conditions (s50C). Sections 50A–50C were inserted with effect from 1993; s50BA was added in 2003. These provisions must not be read as blanket permission to redistribute software, bypass access restrictions or access another person's computer. Copyright and computer misuse are distinct legal questions. The detailed preservation exceptions, technological protection measures, contractual disputes and comparative US/EU law remain verification targets.
+
+Practical sovereignty requires attention to the ability to retain and maintain legitimately acquired resources, not an assumption of unlimited ownership over all associated intellectual property. The cultural objective is to support independent creation and lawful preservation while respecting the rights of contributors and affected people.
+
 ## 🎶 The demoscene and creative computing
 
 The demoscene offers a particularly useful counterweight to the assumption that underground computing is primarily a history of crime. Audiovisual demonstrations, tracker music, pixel art, ASCII and ANSI art and programming under technical constraints can become forms of collaborative cultural production.
@@ -228,6 +422,62 @@ The demoscene offers a particularly useful counterweight to the assumption that 
 A technical limitation can itself become the creative challenge. Producing something beautiful or surprising within a restricted environment may be a source of considerable prestige. To an outsider the result may be a few minutes of unusual graphics and music; to another programmer it may represent an extraordinary piece of craftsmanship.
 
 Historical overlaps between the demoscene and warez communities require careful documentation. Overlapping populations and aesthetics do not make creative computing equivalent to copyright infringement. Nor does the value of creative work retrospectively authorise unrelated conduct.
+
+## 🎨 The Demoscene As Independent Cultural Production
+
+### Historical Emergence And Differentiation
+
+The demoscene illustrates the emergence of independent artistic production from overlapping domestic computing and software distribution cultures. Reunanen's historical research and Hartmann's 2010 conference contribution identify audiovisual introductions associated with software cracking as an important antecedent. Standalone creative productions subsequently developed their own conventions and institutions. This was a gradual differentiation, not a universal transition undertaken by every participant. [C-S01–C-S03]
+
+The Commodore 64 and Amiga were particularly important platforms; Atari and other machines supported parallel traditions. The introduction of the Amiga 500 in 1987 and Commodore's bankruptcy in 1994 are useful historical markers, not dates at which every participant changed platform. [C-S01] The material properties of a machine shaped the possibilities of artistic expression and the criteria by which achievement was recognised.
+
+The cultural genealogy of a practice does not establish the conduct of an individual. Copyright disputes require separate, jurisdiction-specific assessment. Artistic merit does not retrospectively authorise infringement, and independent artistic production does not require infringement.
+
+### Creative Constraints And Recreational Overengineering
+
+A demo is an executable audiovisual artwork, commonly producing its presentation through computation at runtime. A 64K intro is a particularly restrictive competition form, with a maximum program size of 65,536 bytes under the convention described by the 64K Scene Gallery. Specific event rules and dependencies must be checked separately. [C-S04]
+
+The gallery catalogues works including Conspiracy's Chaos Theory (2006), Fairlight's Panic Room (2008), Approximate's Gaia Machina (2012) and Mercury's Fermi Paradox (2016). These records establish catalogue attribution; the programs have not been executed or their sizes independently measured in this research pass.
+
+Computational efficiency and economic efficiency are not identical. Participants may devote substantial leisure time to reducing the resources required by an artwork. The difficulty can be the attraction rather than an obstacle to commercial production. Recreational overengineering is a proposed interpretive concept, not an empirically measured participant motivation.
+
+### Independent Music And Visual Art
+
+Tracker music provides a documented connection between domestic computing, independent musical composition and technical experimentation. Selected academic material identifies Chris Hüelsbeck's Soundmonitor (1986) and Karsten Obarski's Soundtracker (1987) as important developments. Subsequent tracker implementations supported different platforms and musical capabilities. [C-S05–C-S06]
+
+Chiptune, sample-based composition and tracker music are overlapping rather than interchangeable categories. Musicdisks, pixel art, ASCII art, ANSI art and artpacks illustrate additional forms of creative production and distribution. A participant-authored ArtScene introduction describes collective art publications and competitions, but its original publication date and provenance require further authentication. [C-S07]
+
+These practices advance the independent electronic music obligation from Pass B without claiming to exhaust the much wider history of independent music. Copyright in software, samples and compositions must be considered separately from the cultural value of the resulting works.
+
+### Complementary Expertise And Collective Authorship
+
+Demozoo catalogues Future Crew's Second Reality as the winner of the Assembly 1993 PC demo competition. Its credits distinguish programming (Psi, Trug and Wildfire), graphics and design (Abyss, Gore, Marvel, Pixel and Trug), and music (Purple Motion and Skaven). [C-S08] The catalogue is community-maintained; original competition results and release documentation remain verification targets.
+
+The attribution demonstrates a concrete example of differentiated creative contributions recorded under cultural identities. It does not establish that all groups distributed recognition fairly or that all contributors were credited. Pseudonymous recognition need not entail public identification of a contributor's legal identity.
+
+### International Exchange And Physical Gatherings
+
+The Finnish Centre of Excellence in Game Culture Studies dates the Assembly festival to 1992. Demoparties provided opportunities for presentation, competition and physical interaction. [C-S09] A Norwegian heritage contribution describes a collection of 291 letters from 82 groups in 14 countries, dating from 1990–1991. [C-S10] These are reported collection characteristics, not population estimates. The letters themselves have not been inspected.
+
+Such correspondence provides a route towards investigating the relationships that sustained cultural production, rather than treating surviving artworks as evidence of the entire social environment. International exchange does not establish linguistic equality, universal access or common political membership.
+
+### Living Heritage And Cultural Preservation
+
+On 9 April 2020 the Finnish Heritage Agency announced the inclusion of the demoscene in Finland's National Inventory of Living Heritage. [C-S11] Aalto University's account describes the application and connections between Finnish demo groups and game companies. [C-S12] Poland's community campaign reported a national listing decision in December 2021; the Polish national inventory publication provides further documentary support. Swiss community representatives announced national recognition in August 2023, and French Ministry of Culture inventory documentation identifies comparable international traditions. [C-S03, C-S13–C-S15]
+
+National inventory inclusion under the UNESCO Convention is distinct from inscription on UNESCO's international lists. No international inscription is asserted here. Dates of announcement, decision and effective inclusion must not be silently conflated.
+
+The Finnish Postal Museum and Tampere Historical Museums collaborated on a 2024 preservation project involving digitisation and participant documentation. The resulting documentary Hands Deep – A Journey Into The Demoscene received heritage audiovisual recognition in 2025, according to its subsequent project presentation. [C-S16–C-S17]
+
+Preservation of an executable, its source where legitimately available, dependencies, audiovisual output, credits, documentation and social context are different obligations. A video can preserve appearance without preserving the computational behaviour of the work. Archiving personal correspondence requires separate consideration of consent and contextual privacy.
+
+### Occupational Inheritance Without Compulsory Professionalisation
+
+Finnish institutional accounts identify connections between demoscene participation and the games industry. [C-S09, C-S12] These support further investigation of occupational inheritance, not a quantified employment effect or a universal career trajectory. The independent value of creative recreation remains intact even where a participant never enters a creative industry.
+
+Net.art and interactive digital literature are adjacent creative traditions requiring their own documentary treatment; they should not be subsumed into the demoscene merely because they use computers. Detailed histories of pixel art, ASCII and ANSI art, linguistic participation, and comparative Atari production remain outstanding.
+
+The point of a beautifully unnecessary computational artwork need not be its eventual commercial application. Sometimes the achievement is making something magnificent within an apparently unreasonable constraint.
 
 ## 🕹️ Domestic Computing And Independent Cultural Production
 
@@ -631,96 +881,96 @@ Understanding these cultures does not require romanticising them. It requires in
 
 Economic accessibility, informal education and cultural continuity are therefore part of the protective and constructive history of computing, not merely background to its criminal history. Preserving opportunities for legitimate recreation and privacy can coexist with meaningful accountability for harmful conduct. The objective is not to extract every available unit of expertise from a population, but to enable people to participate, create, decline and enjoy their lives on their own terms.
 
-<!--
-ACTIVE RESEARCH AND PRODUCTION REGISTER — 2026-12-28
-Supersedes the initial draft's deferred status description, not its research obligations.
 
-- [x] Initial R01 thematic research undertaken; verification open.
-- [x] Initial R02 thematic research undertaken; verification open.
-- [x] R03 initial batches undertaken; R03.04 JANET remains open.
-- [x] Initial R04 thematic research undertaken; verification open.
-- [x] Initial R05 thematic research undertaken; R05-GC remains open.
-- [x] Selective R01–R05 conceptual integration into this node.
-- [ ] Recover full contextual register and audit node-level allocation.
-- [ ] Reconcile competing R05-E entries 2491–2550; preserve original identifiers.
-- [ ] R06–R17 initial research; retain original cluster obligations.
-- [ ] RX01: 36 proposed tasks; economic precarity, informal expertise and cultural refuge.
-- [ ] RX02: 42 proposed tasks; technological biography.
-- [ ] RX03: 60 proposed tasks; technical education and workforce formation.
-- [ ] RX04: 100 proposed tasks; practical sovereignty, repair, play and autonomy.
-- [ ] Verify candidate sources and precise historical claims; no package evidence-closed.
-- [ ] Reconcile V01–V10 and I01–I12 against original cluster notes.
-- [x] Initial node thematic gap check (28 December 2026).
-- [x] Corrective integration of all nine proposed sections; thematic coverage only.
-- [x] Preserve preceding manuscript body, diagram source and relative link destinations during corrective revision.
-- [ ] Post-correction substantive gap check against full contextual register.
-- [ ] Entity and legal review.
-- [ ] Mermaid rendering validation.
-- [ ] Repository-wide link validation.
 
-NODE INTEGRATION MAP
-R01: phreaking, publishing, economic access, occupational inheritance.
-R02: expertise, recognition, institutional opportunity, maintenance labour.
-R03: networked knowledge circulation; detailed JANET history deferred.
-R04: TMRC, interactive computing, play, LOGO, clubs, ethics, software economics, international comparisons.
-R05: domestic computing, magazines, games, household access, gendered participation.
-RX01–04: conceptual foundations only; no expanded package marked complete.
+## 🔬 Research Foundations — Pass A
 
-SOURCE LEADS — NOT VERIFIED IN THIS REVISION
-TMRC records and Peter Samson dictionary; TX-0/PDP-1 archives; Spacewar! and early music documentation; LOGO memoranda; People's Computer Company; Homebrew newsletters; British ACC and international club records; Levy; Nelson; GNU announcement; CCC ethics; early software payment disputes; BBC Computer Literacy Project; Usborne books; contemporary magazines; Croydon educational records; household participation studies. Recover original documents before importing dates, quotations, numerical claims or causal findings. Earlier chat citations are not independently established here.
+- A-S01: [CCC institutional history (German)](https://www.ccc.de/club) — Institutional account; selected text.
+- A-S02: [CCC hacker ethics](https://www.ccc.de/en/hackerethik?_sm_au_=iVVPrZt6Z5B6R5PH) — Published ethical framework and retrospective explanation.
+- A-S03: [Kevin Driscoll, The Modem World](https://dokumen.pub/the-modem-world-a-prehistory-of-social-media-9780300265125.html) — Secondary-host excerpt only; publisher edition outstanding.
+- A-S04: [History of Information, underground ezine](https://historyofinformation.com/detail.php?entryid=2082) — Secondary chronology.
+- A-S05: [Phrack inaugural editorial](https://phrack.org/issues/1/1) — Contemporary editorial; selected introductory text.
+- A-S06: [Phrack anniversary index](https://phrack.org/issues/25/25th-anniversary-index) — Contemporary index; selected text.
+- A-S07: [Brett Lunceford, Reading Phrack](https://www.researchgate.net/publication/236229077_Building_Hacker_Collective_Identity_One_Text_Phile_at_a_Time_Reading_Phrack) — Indexed article excerpt; full review outstanding.
+- A-S08: [2600 archive announcement](https://www.2600.com/content/full-archive-all-hope-conferences-now-available) — Publisher archive description.
+- A-S09: [First HOPE programme](https://store.2600.com/collections/hackers-on-planet-earth) — Publisher catalogue; recordings not inspected.
+- A-S10: [HOPE European panel](https://store.2600.com/collections/hope-flash-drives/products/hackers-on-planet-earth-1994-european-hackers-download) — Programme description, not recording.
+- A-S11: [Drew Fustini, Hacking around the world](https://magazine.raspberrypi.com/articles/hacking-around-the-world) — Participant retrospective excerpt.
+- A-S12: [The Three Pillars of Functional Autonomy of Hackers](https://link.springer.com/article/10.1007/s11569-021-00389-5) — Selected academic case-study passage.
+- A-S13: [A Brief History of Debian](https://www.debian.org/doc/manuals/project-history/project-history.en.pdf#page=7) — Institutional history indexed passage.
+- A-S14: [Introducing Debian GNU/Linux (2003)](https://alioth-archive.debian.org/releases/debianintro/debianintro/debianintro.pdf#page=1) — Project presentation indexed passage.
 
-research_checkpoint:
-  date: 2026-12-28
-  initial_packages_addressed: [R01, R02, R03, R04, R05]
-  contextual_high_water_mark: 2550
-  next_contextual_entry: 2551
-  contextual_register_reconciled: false
-  evidence_closed: false
-  expanded_proposed_tasks: {RX01: 36, RX02: 42, RX03: 60, RX04: 100}
-  historical_research: paused
-  resume: R05-GC
-  node_integration: corrective_thematic_pass_completed
-  corrective_sections_added: 9
-  post_correction_full_register_audit: outstanding
-  repository_modified: false
+## 🔬 Research Foundations — Pass B
 
-PRESERVED ORIGINAL RESEARCH REGISTER — 2026-12-17
-## 🔬 Research foundations
+- B-S01: [RSGB institutional account](https://rsgb.org/main/about-us/rsgb-introduction/) — Retrieved indexed text; selected institutional or curatorial account; underlying records not exhaustively inspected.
+- B-S02: [Federation of Model Engineering Societies, introduction](https://fmes.org.uk/model-engineering-intro/) — Retrieved indexed text; selected institutional or curatorial account; underlying records not exhaustively inspected.
+- B-S03: [SMEE historical account](https://www.sm-ee.co.uk/ctt-about-us/ctt-history/) — Retrieved indexed text; selected institutional or curatorial account; underlying records not exhaustively inspected.
+- B-S04: [SMEE facilities](https://smee.org.uk/about/) — Retrieved indexed text; selected institutional or curatorial account; underlying records not exhaustively inspected.
+- B-S05: [AAVSO institutional history](https://aavso.org/about/vision-mission-strategy/) — Retrieved indexed text; selected institutional or curatorial account; underlying records not exhaustively inspected.
+- B-S06: [Library of Congress zine directories](https://guides.loc.gov/zines/directories) — Retrieved indexed text; selected institutional or curatorial account; underlying records not exhaustively inspected.
+- B-S07: [Library of Congress, women pioneers of science fiction](https://blogs.loc.gov/catbird/2018/10/imaginations-of-her-own-women-pioneers-of-science-fiction/) — Retrieved indexed text; selected institutional or curatorial account; underlying records not exhaustively inspected.
+- B-S08: [Strong Museum, Fantastic Fun](https://www.museumofplay.org/blog/fantastic-fun-sid-sackson-gary-gygax-and-the-world-of-wargaming/) — Retrieved indexed text; selected institutional or curatorial account; underlying records not exhaustively inspected.
+- B-S09: [Strong Museum, A Genealogy of Fantasy Play](https://www.museumofplay.org/blog/a-genealogy-of-fantasy-play-with-a-special-nod-to-iceland/) — Retrieved indexed text; selected institutional or curatorial account; underlying records not exhaustively inspected.
+- B-S10: [Strong Museum, Costuming for Everyone](https://www.museumofplay.org/blog/costuming-for-everyone-cosplay/) — Retrieved indexed text; selected institutional or curatorial account; underlying records not exhaustively inspected.
+- B-S11: [Science Museum Group, Jacquard hand loom](https://collection.sciencemuseumgroup.org.uk/objects/co8405056/jacquard-hand-loom-loom) — Retrieved indexed text; selected institutional or curatorial account; underlying records not exhaustively inspected.
+- B-S12: [Science Museum Group, Jacquard punched cards](https://collection.sciencemuseumgroup.org.uk/objects/co503962/jacquard-punched-cards-1890-1910-punched-cards) — Retrieved indexed text; selected institutional or curatorial account; underlying records not exhaustively inspected.
+- B-S13: [Smithsonian, Punch Cards](https://www.si.edu/spotlight/punch-cards/punch-cards-before-tabulating-machines) — Retrieved indexed text; selected institutional or curatorial account; underlying records not exhaustively inspected.
+- B-S14: [Jenkins et al., Confronting the Challenges of Participatory Culture (2009)](https://mitpress.mit.edu/9780262513623/confronting-the-challenges-of-participatory-culture/) — Retrieved indexed text; publisher description, full book outstanding.
+- B-S15: [MIT Center for Civic Media, Jenkins lecture summary](https://civic.mit.edu/index.html%3Fp%3D1838.html) — Retrieved indexed text; selected institutional or curatorial account; underlying records not exhaustively inspected.
 
-Deferred research register — candidates for later investigation, not sources consulted for this draft:
+## 🔬 Research Foundations — Pass C
 
-- Historical hacker communities, publications and conferences; individual histories of CCC, cDc, Phrack and 2600.
-- Warez and release-group cultures; demoscene history, creative computing and copyright distinctions.
-- Historical relationships between forums, Japanese discussion environments and imageboards.
-- Anonymity, pseudonymity, reputation, identity linkage and contextual integrity.
-- Hacker ethics, responsible disclosure and jurisdiction-specific authorisation.
-- Memetic communication, cultural transmission, irony and transgressive humour.
-- Political diversity, hacktivism, civil disobedience and political appropriation.
-- Cultural migration, mainstream platform adoption and commercial audience incentives.
-- Gender, disability, economic access and technical workforce participation.
-- Media representations of hackers; researcher exposure and retaliation risks.
-- Protected participation, confidentiality and institutional knowledge exchange.
-- Commercial AI and contemporary technical subcultures; demonstrated use versus capability.
+- C-S01: [Reunanen, Times of Change in the Demoscene](https://www.utupub.fi/bitstream/handle/10024/130915/AnnalesB428Reunanen.pdf?isAllowed=y&sequence=2#page=70) — Indexed selected passage; full thesis outstanding.
+- C-S02: [Hartmann, Computer Demos and the Demoscene, ISEA 2010](https://isea-archives.siggraph.org/wp-content/uploads/2019/03/ISEA2010_Proceedings.pdf#page=64) — Indexed conference excerpt.
+- C-S03: [Polish national intangible heritage inventory](https://ksiegarnia.nid.pl/wp-content/uploads/2024/01/krajowa-lista-ndk-krajowy-rejestr-dobrych-praktyk_2023.pdf#page=119) — Indexed Polish-language entry.
+- C-S04: [64K Scene Gallery](https://64k-scene.github.io/) — Indexed gallery and definition; executables not tested.
+- C-S05: [Aalto repository, selected tracker history](https://aaltodoc.aalto.fi/bitstreams/a5b614a0-7258-4ba4-9a59-034197ae49f0/download#page=80) — Indexed passage; full bibliographic identification outstanding.
+- C-S06: [Reid, Chiptune: The Ludomusical Shaping of Identity](https://eprints.kingston.ac.uk/id/eprint/53682/1/Reid-G.pdf#page=19) — Indexed thesis passage.
+- C-S07: [RaD Man, Shivan Bastard and Wildcat, ArtScene introduction](https://www.dvara.net/Hk/artsceneintro.asp) — Indexed reproduction; original date and provenance outstanding.
+- C-S08: [Demozoo, Second Reality](https://demozoo.org/productions/108/) — Indexed community catalogue; original results and credits outstanding.
+- C-S09: [Centre of Excellence in Game Culture Studies, 2021 impact account](https://coe-gamecult.org/2021/02/09/impact-story-recognizing-the-demoscene-as-digital-cultural-heritage/) — Indexed institutional account.
+- C-S10: [Norwegian intangible heritage knowledge bank, demoscene](https://www.immateriellkulturarv.no/en/bidrag/the-demoscene-a-digital-community-across-borders-before-the-internet/) — Indexed contributor account; underlying letters not inspected.
+- C-S11: [Finnish Heritage Agency, 9 April 2020 announcement](https://www.museovirasto.fi/en/articles/demoskene-sahansoitto-ja-romanien-hevostaidot-elavan-perinnon-kansalliseen-luetteloon-12-uutta-kohdetta) — Indexed official announcement.
+- C-S12: [Aalto University, 7 May 2020 account](https://www.aalto.fi/en/news/the-demoscene-accepted-to-the-national-inventory-of-living-heritage) — Indexed institutional account.
+- C-S13: [Polish demoscene campaign, 15 December 2021](https://kskpd.pl/en/projects/polish-entry-to-unesco/) — Indexed campaign account; decision letter not inspected.
+- C-S14: [Echtzeit, Swiss inventory announcement](https://www.echtzeitkultur.org/2023/inventory-of-living-traditions/) — Indexed community announcement.
+- C-S15: [French Ministry of Culture inventory dossier](https://www.culture.gouv.fr/Media/Thematiques/Patrimoine-culturel-immateriel/Files/Fiches-inventaire-du-PCI/la-demoscene-en-france-un-mouvement-de-creation-numerique-populaire-spontane#page=6) — Indexed selected French-language passage.
+- C-S16: [Finnish Postal Museum preservation project](https://www.postimuseo.fi/en/demoscene-project/) — Indexed project description.
+- C-S17: [Best in Heritage, Hands Deep project presentation](https://presentations.thebestinheritage.com/2026/hands-deep-a-journey-into-the-demoscene) — Indexed retrospective project account.
 
-Candidate academic routes include Gabriella Coleman on hacker cultures, Whitney Phillips and Ryan Milner on internet humour and vernacular, Helen Nissenbaum on contextual integrity, and research on the demoscene, informal learning and platform economies. Specific works, editions, claims and citations remain to be established. No bibliography is represented as verified.
+## 🔬 Research Foundations — Pass D
 
-CORRECTIVE INTEGRATION MAP — 2026-12-28
-- R01/R02/RX01: occupational displacement, retained expertise, classification and cultural refuge.
-- R01/R05/RX01: durable equipment, marginal recreation costs, shared resources and time poverty.
-- R03: institutional networks, correspondence and prerequisites; JANET and R06–R07 deferred.
-- R02/R04: maintenance, documentation, mentorship and recognition.
-- R04/R05/RX04: recreation, independent learning and non-commercial participation.
-- R02/R04/RX01: portable prestige and voluntary disclosure.
-- R04/R05/RX02: local and multilingual cultures; named comparative leads remain unverified.
-- RX03/RX04/R16: practical sovereignty and cultural continuity; empirical comparisons open.
-No new contextual IDs assigned. Prior research leads brought forward from the historical node and research checkpoint; no independent source retrieval in this pass.
+- D-S01: [Reunanen (2014), How Those Crackers Became Us Demosceners](https://widerscreen.fi/assets/reunanen-wider-1-2-2014.pdf#page=1) — Abstract and introduction indexed; full article outstanding.
+- D-S02: [Jim Knopf, The Origin of Shareware](https://asp-software.org/history/the-origin-of-shareware/) — Participant retrospective, indexed excerpt.
+- D-S03: [IT History Society, Jim Knopf](https://ithistory.org/honoree/jim-knopf-aka-button) — Indexed biographical corroboration.
+- D-S04: [A Companion to Digital Literary Studies, chapter 19](https://companions.digitalhumanities.org/DLS/?chapter=content%2F9781405148641_chapter_19.html) — Selected passage on DOOM modding; full chapter outstanding.
+- D-S05: [id Software, DOOM repository](https://github.com/id-Software/DOOM?ref=oramind.com) — Indexed release note and current licence; original licensing chronology not fully authenticated.
+- D-S06: [Lowood, High-Performance Play](https://web.stanford.edu/~lowood/Texts/highperformanceplay_finaldraft.pdf#page=25) — Indexed historical footnote; full paper outstanding.
+- D-S07: [Video Game History Foundation, 2023 availability findings](https://gamehistory.org/87percent/) — Indexed study summary.
+- D-S08: [Video Game History Foundation, methodology explainer](https://gamehistory.org/study-explainer/) — Indexed selected findings; underlying dataset not inspected.
+- D-S09: [Software Preservation Network, 2023 report account](https://www.softwarepreservationnetwork.org/the-87-missing-report-and-digital-preservation-advocacy/) — Indexed partner account.
+- D-S10: [Survey of the Video Game Reissue Market, version 1.1 catalogue](https://library.gamehistory.org/repositories/2/archival_objects/18438) — Indexed catalogue; full report outstanding.
+- D-S11: [Copyright, Designs and Patents Act 1988, Part I Chapter III](https://www.legislation.gov.uk/ukpga/1988/48/part/I/chapter/III) — Indexed ss50B–50C.
+- D-S12: [CDPA historical consolidation, 1 October 2023](https://www.legislation.gov.uk/ukpga/1988/48/2023-10-01?data1=v1&view=extent) — Indexed ss50A–50B and amendment notes.
+- D-S13: [CDPA historical consolidation, 15 December 2024](https://www.legislation.gov.uk/ukpga/1988/48/part/I/2024-12-15) — Indexed ss50BA–50C and amendment notes.
 
-END ORIGINAL REGISTER
+## 🔬 Research Foundations — Pass E
 
-CHANGELOG — 2026-12-28
-Original substantive prose and diagrams retained; initial-draft status sentence replaced; deferred research register moved into this comment and reconciled with current cluster status. New cultural history and analytical subsections inserted. Existing links retained. No new external verification undertaken. Full entry-level audit and repository-wide validation outstanding.
-Corrective revision: nine gap-led additions and concluding synthesis extension; active checklist separated into completed thematic work and outstanding verification.
--->
+- E-S01: [All Contributors, Idea](https://allcontributors.org/en/reference/) — Indexed project description; adoption outcomes not evaluated.
+- E-S02: [All Contributors, Specification](https://allcontributors.org/en/reference/specification/) — Indexed specification requirements.
+- E-S03: [Lave and Wenger (1991), Situated Learning](https://doi.org/10.1017/CBO9780511815355) — Publisher summary and chapter overview inspected through indexed extracts; full book outstanding.
+- E-S04: [Benkler (2002), Coase's Penguin, Harvard repository](https://dash.harvard.edu/entities/publication/73120378-c0ba-6bd4-e053-0100007fdf3b) — Bibliographic record and abstract.
+- E-S05: [Benkler, August 2002 draft](https://www.benkler.org/CoasesPenguin.PDF) — Indexed passages from pp. 1–2, 9, 14 and 52; not a sequential review of the published article.
+- E-S06: [Lakhani and Wolf (2003), Why Hackers Do What They Do](https://doi.org/10.2139/ssrn.443040) — Working paper abstract; full methods and results outstanding.
+
+## 🔬 Research Foundations — Pass F
+
+- F-S01: [Stebbins (1982), Serious Leisure: A Conceptual Statement](https://doi.org/10.2307/1388726) — publisher abstract; full original article outstanding.
+- F-S02: [Stebbins (2009), Serious Leisure and Work](https://doi.org/10.1111/j.1751-9020.2009.00233.x) — selected full-text passages on leisure categories and benefits; not a sequential review.
+- F-S03: [ONS (2023), Time use in the UK: 23 September to 1 October 2023](https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/bulletins/timeuseintheuk/23septemberto1october2023) — main findings inspected; experimental statistics, underlying tables and methodology outstanding.
+- F-S04: [Ofcom (2024), Why don't more low income consumers buy high quality, lower cost broadband?](https://www.ofcom.org.uk/media-use-and-attitudes/online-habits/why-dont-more-low-income-consumers-buy-high-quality-lower-cost-broadband) — indexed regulator account; historical estimate, not gaming-specific.
+- F-S05: [Steinkuehler and Williams (2006), Where Everybody Knows Your (Screen) Name](https://doi.org/10.1111/j.1083-6101.2006.00300.x) — selected full-text sections on third places, costs and social ties; not sequential review.
+- F-S06: [Social Networking or Social Isolation? (2023)](https://doi.org/10.1177/15554120231201760) — systematic review abstract; full methods, quality assessment and individual studies outstanding.
 
 ## 🌌 Constellations
 👾 🕸️ 🧠 🧶 ⚖️ — specialist cultures, networked participation, alternative prestige, reciprocal literacy and differentiated accountability.
@@ -755,4 +1005,4 @@ hacker culture, underground computing, demoscene, warez, pseudonymity, memetic c
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-28_
+_Last updated: 2026-12-29_
