@@ -103,3 +103,11 @@ one requires sacrifice to retain the other.
 cool. pretty sure black people dont want to be lynched in the modern day. glad you agree. now please can we invite you to go get some unsuspecting white sheriffs to have to call you by your full title and take them step by step through their paperwork and its inconsistencies and hold their budget accountable.  
 
 how the fuck do you expect us to be able to argue against defending the police, if they are not accountable to their budget?  
+
+- - -  
+
+Rep Ilhan Omar lives in those men’s minds for free and it is deeply weird.  
+
+But seeing as they’re desperate to use George Floyd’s death to discuss bombing of Cubans, I guess we will be adding that to the list somehow in this cluster.  
+
+Can the administration maybe get less AI-pilled?  
