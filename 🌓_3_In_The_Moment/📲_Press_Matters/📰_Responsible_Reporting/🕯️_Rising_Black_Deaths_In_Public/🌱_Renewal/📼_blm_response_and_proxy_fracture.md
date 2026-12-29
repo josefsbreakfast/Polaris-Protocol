@@ -111,3 +111,8 @@ Rep Ilhan Omar lives in those men’s minds for free and it is deeply weird.
 But seeing as they’re desperate to use George Floyd’s death to discuss bombing of Cubans, I guess we will be adding that to the list somehow in this cluster.  
 
 Can the administration maybe get less AI-pilled?  
+
+Pretty sure you’re overdue on the 24 Dec DOJ deadline, btw.  
+
+Appreciate you are filling your calendars with sadism on flood the zone levels, recently.  
+
