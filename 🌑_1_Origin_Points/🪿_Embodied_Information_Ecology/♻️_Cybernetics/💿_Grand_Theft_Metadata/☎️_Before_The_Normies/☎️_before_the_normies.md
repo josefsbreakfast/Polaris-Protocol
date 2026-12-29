@@ -1,5 +1,5 @@
 # ☎️ Before The Normies
-**First created:** 2026-12-17 | **Last updated:** 2026-12-29
+**First created:** 2026-12-17 | **Last updated:** 2026-12-29  
 *A cultural history of networked computing, its original populations, competing aspirations and the conventions through which people learned to live together online.*
 
 --- 
