@@ -1,5 +1,5 @@
 # 📰 Women In Technology Journalism
-**First created:** 2026-12-28 | **Last updated:** 2026-12-29
+**First created:** 2026-12-28 | **Last updated:** 2026-12-29  
 *Recovering the women who documented, explained, investigated and helped shape our technical cultures.*
 
 <!--
