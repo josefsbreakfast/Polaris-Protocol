@@ -12,7 +12,7 @@ The historical foundations are developed in [☎️ Before the Normies](./☎️
 
 The historical and cultural analysis distinguishes documented practices, candidate historical cases and proposed explanatory relationships. The diagrams are conceptual rather than validated models.
 
-## 👾 What do we mean by the underground?
+## 👾 What Do We Mean By The Underground?
 
 The word underground can describe restricted visibility, cultural distance from the mainstream, resistance to authority or unlawful activity. These are different properties. A private programming group and a criminal enterprise may both be inaccessible to outsiders; that does not make them equivalent social institutions.
 
@@ -29,7 +29,7 @@ The word underground can describe restricted visibility, cultural distance from 
 
 These properties can coexist without implying one another. Privacy does not establish criminal purpose; public visibility does not establish legitimacy. The relevant questions concern actual conduct, relationships, authorisation and consequences.
 
-## 🕸️ There is no single underground
+## 🕸️ There Is No Single Underground
 
 Technical communities, digital artists, gaming groups, privacy advocates, political activists and transgressive communities can share members, language and historical references. They can also disagree profoundly. Cultural overlap is not evidence of a common command structure.
 
@@ -45,7 +45,7 @@ graph TD
 
 People move between environments for ordinary reasons: friendship, work, curiosity, entertainment and changing interests. The presence of a shared cultural reference may establish familiarity with a convention, but cannot by itself establish coordination, criminal association or ideological agreement.
 
-## 🗝️ The underground is not the dark web
+## 🗝️ The Underground Is Not The Dark Web
 
 | Term | Property described |
 |---|---|
@@ -60,7 +60,7 @@ An ordinary private email account is not a criminal environment because its cont
 
 The [📖 Nerd to Normie Bilingual Dictionary](../📖_nerd_to_normie_bilingual_dictionary.md) provides the technical vocabulary. The important distinction here is between architecture, culture and conduct.
 
-## 🛠️ The hacker underground
+## 🛠️ The Hacker Underground
 
 Informal technical communities have provided opportunities to learn outside conventional educational and professional institutions. Publications, meetings, conferences, collaborative projects and independent research allow knowledge to circulate between people who may never have shared an employer or classroom.
 
@@ -203,7 +203,7 @@ The R04 research leads concerning TMRC, LOGO, People's Computer Company, Homebre
 
 The telecommunications research concerning occupational classification provides a parallel question: whose labour is counted, and whose labour makes the counted achievement possible? Recognition of maintenance work should not depend on whether it produces a spectacular artefact. Nor should voluntary contribution become an expectation of unlimited unpaid availability.
 
-## 🧠 The hacker as a cultural identity
+## 🧠 The Hacker As A Cultural Identity
 
 Hacking can describe an approach to problem-solving, a technical activity, a professional practice or a cultural identity. In ordinary reporting it is frequently used as shorthand for unauthorised access. These meanings are not interchangeable.
 
@@ -211,7 +211,7 @@ A person who enjoys understanding how a system works may identify with hacker cu
 
 White-hat, black-hat and grey-hat terminology offers a familiar cultural shorthand, but is not a legal classification. Actual authorisation, scope, conduct and consequences matter more than the colour of the metaphorical hat.
 
-## 💎 Alternative systems of prestige
+## 💎 Alternative Systems Of Prestige
 
 Communities develop their own means of recognising competence. Technical knowledge, ingenuity, contributions to shared projects, mentorship, longevity and demonstrated achievement may carry more weight within a specialist environment than formal qualifications.
 
@@ -367,7 +367,7 @@ Recognition also has several objects. Writing an ingenious program, maintaining 
 
 The person who knows how to do something is not necessarily the person who ought to make every decision about it. Technical expertise, community prestige, administrative authority and ethical judgement remain distinct.
 
-## 🧰 Warez and the scene
+## 🧰 Warez And The Scene
 
 Warez culture provides a historical subject through which to examine unauthorised software distribution, group affiliation and alternative prestige. Release groups, scene-specific language, informal standards and competition over speed and quality illustrate how activities can develop social meaning beyond their immediate material purpose.
 
@@ -415,7 +415,7 @@ The UK Copyright, Designs and Patents Act 1988 provides conditional exceptions f
 
 Practical sovereignty requires attention to the ability to retain and maintain legitimately acquired resources, not an assumption of unlimited ownership over all associated intellectual property. The cultural objective is to support independent creation and lawful preservation while respecting the rights of contributors and affected people.
 
-## 🎶 The demoscene and creative computing
+## 🎶 The Demoscene And Creative Computing
 
 The demoscene offers a particularly useful counterweight to the assumption that underground computing is primarily a history of crime. Audiovisual demonstrations, tracker music, pixel art, ASCII and ANSI art and programming under technical constraints can become forms of collaborative cultural production.
 
@@ -505,7 +505,7 @@ Recreation, friendship, education, professional development, commercial producti
 
 The point of preserving opportunities for play is not simply to improve the supply of workers. Sometimes people would quite like to have fun. This is compatible with clear boundaries around other people's information, equipment and participation.
 
-## ⚖️ The boundary between experimentation and permission
+## ⚖️ The Boundary Between Experimentation And Permission
 
 | Dimension | Question |
 |---|---|
@@ -521,13 +521,13 @@ A technical possibility is not an invitation. Equally, unconventional experiment
 
 This is developed in [🕹️ Nobody Starts at Five Stars](./🕹️_nobody_starts_at_five_stars.md). A person is not a sandbox.
 
-## 👻 Anonymity and pseudonymity
+## 👻 Anonymity And Pseudonymity
 
 Digital communities have developed multiple arrangements for identity. A legal name, persistent pseudonym, temporary alias, anonymous post and collective identity serve different functions. Public anonymity may coexist with private accountability; a persistent pseudonym may carry decades of recognisable work.
 
 Pseudonymity is not necessarily impersonation. Confidentiality concerns the conditions under which information is disclosed, while anonymity concerns identifiability within a particular context. None of these arrangements guarantees that identification is technically impossible.
 
-## ☔️ Privacy as a legitimate cultural value
+## ☔️ Privacy As A Legitimate Cultural Value
 
 People may separate their legal identities from their digital participation for personal safety, professional confidentiality, political expression, creative freedom, protection from discrimination or the ordinary desire to keep work and private life separate.
 
@@ -535,7 +535,7 @@ Privacy need not be justified by demonstrating exceptional danger. It is possibl
 
 The deliberate concealment of offending requires separate assessment. A privacy-preserving practice is not evidence of such concealment merely because it makes observation less convenient.
 
-## 🫆 Reputation without a legal name
+## 🫆 Reputation Without A Legal Name
 
 ```mermaid
 graph TD
@@ -558,7 +558,7 @@ The occupational recognition research in R02 and the club and hobbyist research 
 
 Where a participant wants professional recognition, proportionate ways of demonstrating authorship and contribution may be valuable. Such arrangements should not require public identity linkage as a default, or disregard the rights of collaborators. Credentialling, verification of contribution and disclosure of personal information are separate decisions. The person who chooses not to monetise a hobby has not failed to realise its value.
 
-## 🧿 The cost of being identified
+## 🧿 The Cost Of Being Identified
 
 Involuntary identification can connect previously separate personal, professional and political contexts. Doxxing and unwanted identity linkage may expose family members, employment relationships, geographical information or intimate circumstances. The consequences depend upon what is disclosed, to whom and under what conditions.
 
@@ -566,7 +566,61 @@ The demand for public identification is therefore not always a neutral administr
 
 This connects to the knowledge-access paradox in [🗺️ Grand Theft Metadata](../🗺️_grand_theft_metadata.md) and the representational autonomy questions in [🧬 Grand Theft Identity](../🎯_The_NPCs_Are_Real/🧬_grand_theft_identity.md).
 
-## 🕸️ From forums to imageboards
+## 🪪 Contextual Integrity And Representational Autonomy
+
+### Privacy Beyond Secrecy
+
+Helen Nissenbaum's 2004 article, *Privacy as Contextual Integrity*, offers a framework for evaluating information flows against the legitimate norms of their social setting. Later formulations distinguish the subject, sender, recipient, information type and conditions of transmission. This is a normative theory, not a finding that all established norms are just. Public availability does not alone settle the appropriateness of subsequent use. [J-S01–02]
+
+The IETF's informational RFC 6973 (July 2013), *Privacy Considerations for Internet Protocols*, distinguishes identifiability, anonymity, pseudonymity and confidentiality. Anonymity depends upon the observer and available information. A persistent pseudonym may support recognition across contributions without public disclosure of a legal name; a temporary alias or collective identity may serve different purposes. The document is technical guidance, not a legal guarantee or proof of anonymity in a particular system. [J-S03]
+
+### Distinct Contexts And Legitimate Participation
+
+Professional, recreational, political and personal relationships may overlap by choice without requiring their universal merger. Ordinary preferences for privacy deserve consideration independently of any demonstrated history of harm. A participant may publish technical work without inviting professional scrutiny of unrelated hobbies, or participate in a hobby without making their personal relationships available to other members. These are illustrative normative examples, not measured population outcomes.
+
+| Arrangement | Distinct Function |
+|---|---|
+| Persistent pseudonym | Continuity of attribution and reputation |
+| Temporary alias | Limited-purpose participation |
+| Collective identity | Shared cultural expression; individual attribution may remain uncertain |
+| Confidential verification | Establishing a relevant fact for an authorised recipient |
+| Public identification | Wider disclosure, which requires separate justification where applicable |
+
+### Linkage, Reputation And Exit
+
+Identity linkage may expose information beyond its original audience. Potential consequences include unwanted contact, harassment, discriminatory treatment and loss of control over professional or personal presentation. These are risk pathways, not evidence of particular incidents or prevalence. Impersonation is distinct from pseudonymous participation: an alternative name does not inherently misrepresent another person's authorship or authority. Attribution disputes require evidence rather than inference from shared language or cultural familiarity.
+
+A persistent reputation can become difficult to transfer when a platform closes or an account is lost. Portability should allow a participant to demonstrate relevant contributions voluntarily without requiring public linkage of every historical identity. Evidence of contribution does not establish legal identity, professional qualification or ethical reliability. A platform export is not necessarily proof of authorship. The practical feasibility of portable reputation and independent verification remains an empirical and technical research obligation.
+
+### Legal And Technical Distinctions
+
+ICO guidance distinguishes pseudonymised personal data from effectively anonymous information. Where additional information permits attribution, pseudonymisation does not itself remove data protection obligations. Identifiability depends on circumstances and the information available to relevant parties. The ICO's guidance is under review following the Data (Use and Access) Act; current statutory text and commencement provisions require separate verification. [J-S04–05]
+
+A cultural pseudonym is not necessarily pseudonymisation within the statutory definition. Nor does a preference for privacy establish a right to withhold information in every regulated or judicial context. The appropriate legal basis, necessity, proportionality and applicable safeguards must be assessed independently. This section does not establish a freestanding right to anonymous participation or offer jurisdiction-specific legal advice.
+
+### Accountability Without Compulsory Exposure
+
+A proposed graduated approach distinguishes ordinary participation, role-specific verification, confidential complaint handling and legally authorised disclosure. Where verification is genuinely necessary, the relevant fact should be established with no more disclosure than is justified. Moderators should not treat public exposure as a substitute for evidence, fair process or proportionate safeguarding. Privacy must not prevent appropriate investigation of credible allegations, and confidentiality must not be promised where lawful disclosure may be required.
+
+| Question | Proposed Protective Response |
+|---|---|
+| Is a contribution authentic? | Assess provenance and evidence of authorship |
+| Is a qualification required? | Verify the relevant qualification through an appropriate channel |
+| Is misconduct alleged? | Preserve relevant evidence and provide fair, proportionate review |
+| Is there a safeguarding concern? | Use appropriate safeguarding and lawful reporting channels |
+| Is wider identification necessary? | Assess necessity, authority, risks and alternatives |
+
+These are proposed governance arrangements, not evaluated interventions. They do not confer investigative powers on informal communities.
+
+### Research Ethics And The Knowledge-Access Paradox
+
+Historical research should distinguish the preservation of a contribution from the identification of its author. Public archival access does not automatically justify republication, cross-context linkage or exposure of unrelated personal details. Researchers should consider consent, confidentiality, public interest, data minimisation and risks to affected people. Relevant institutional ethics standards and jurisdiction-specific law remain to be inspected.
+
+Representational autonomy is proposed here as the ability to participate in cultural life and maintain or revise one's presentation without unnecessary compulsory linkage. It complements associational and practical sovereignty. It does not extinguish the rights of others, legitimate accountability or lawful obligations.
+
+**Access to somebody's knowledge is not an entitlement to access the person who possesses it.**
+
+## 🕸️ From Forums To Imageboards
 
 The development of imageboard culture should be situated within a broader history of discussion environments rather than treated as an isolated invention.
 
@@ -583,7 +637,7 @@ The development of imageboard culture should be situated within a broader histor
 
 This is a research map, not a verified linear genealogy. Different environments have different histories, architectures and moderation arrangements. Their participants cannot be treated as a single population.
 
-## 🫥 Anon and collective identity
+## 🫥 Anon And Collective Identity
 
 Anonymous participation can reduce the emphasis on individual authorship while preserving a recognisable community culture. Shared jokes, references and conventions may persist even where individual posts are ephemeral.
 
@@ -591,7 +645,7 @@ Anonymous posting should be distinguished from Anonymous as a historically evolv
 
 Collective identity can facilitate cooperation, but it can also complicate the attribution of individual conduct. Responsibility must be assessed through evidence rather than inferred from a shared cultural label.
 
-## 📣 The underground has its own languages
+## 📣 The Underground Has Its Own Languages
 
 Specialist language can compress information, signal familiarity, preserve historical references and establish community boundaries. It can also make an otherwise straightforward conversation almost entirely incomprehensible to somebody who has had the misfortune of arriving several years late.
 
@@ -606,7 +660,7 @@ Specialist language can compress information, signal familiarity, preserve histo
 
 The dictionary provides fuller definitions. Meanings vary across periods and communities. Recognition of a term does not establish endorsement of every use of that term.
 
-## 🧬 Memes as cultural inheritance
+## 🧬 Memes As Cultural Inheritance
 
 ```mermaid
 graph LR
@@ -621,7 +675,7 @@ Memetic communication allows cultural material to circulate without preserving i
 
 This makes cultural history useful but insufficient for attribution. The origin of a meme is not proof of the intentions of everybody who subsequently uses it. Interpretation requires attention to contemporary context, audience and conduct.
 
-## 🪩 Irony, ambiguity and context
+## 🪩 Irony, Ambiguity And Context
 
 Absurdism, satire, parody, shock humour and post-ironic communication can perform several social functions at once. Humour may establish belonging, criticise authority, protect a vulnerable speaker or deliberately obscure a position. Concepts such as Poe's law and irony poisoning are useful candidates for contextual analysis, not diagnostic tests.
 
@@ -629,7 +683,7 @@ Ambiguity of meaning is distinct from ambiguity of consequence. It may be diffic
 
 The question is not whether an outsider finds a joke funny. It is what the participants are doing, who is affected and whether the relevant boundaries are respected.
 
-## 🕹️ The emergence of the lulz
+## 🕹️ The Emergence Of The Lulz
 
 Lulz describes a cultural register of amusement that may involve absurdity, provocation, disruption or another person's reaction. It does not describe one uniform behaviour.
 
@@ -648,7 +702,7 @@ Consent, repetition, power, audience composition, persistence and embodied conse
 
 The feedback mechanism is developed in [🧠 The Cybernetics of Lulzfarming](../🧠_the_cybernetics_of_lulzfarming.md).
 
-## 🔥 When transgression becomes the culture
+## 🔥 When Transgression Becomes The Culture
 
 Where transgression attracts recognition, participants may encounter incentives to produce increasingly novel performances. Edginess can become a status convention; what once appeared exceptional may become ordinary within a particular group.
 
@@ -656,19 +710,107 @@ This is a conditional process, not a universal progression. Communities may resi
 
 The relevant cultural question is what behaviour the environment recognises and rewards. Individual trajectories, social learning and normalisation of deviance are developed in Nobody Starts at Five Stars.
 
-## 🏛️ The underground is not politically homogeneous
+## 🧬 Memetic Inheritance And Contextual Migration
+
+### Communications Architecture And Cultural Continuity
+
+The historical map above is not a linear genealogy. BBSs, distributed Usenet discussion, mailing lists, IRC, membership-based forums and imageboards provide different arrangements for persistence, identity, moderation and participation. Original founding records for Something Awful, 2channel, Futaba and 4chan remain outstanding. The earlier R06–R09 research provides thematic context rather than independently authenticated closure.
+
+Bernstein et al., in the 2011 ICWSM proceedings, studied anonymity and ephemerality on 4chan's /b/ board. The abstract reports a dataset exceeding five million posts, more than 90% of posts classified as fully anonymous, and typical thread visibility measured in seconds on the first page and minutes on the site. The researchers identify alternative status and interaction signals. These findings concern a historical board and sample, not every imageboard or its present population. The full methods and sampling dates remain to be inspected. The publisher's migrated record carries a 2021 date, but identifies the 2011 conference issue. [K-S01–02]
+
+Cultural continuity can therefore be investigated separately from persistent individual attribution. An anonymous post is not necessarily an act by the collective identity Anonymous. A tripcode is a continuity signal, not proof of legal identity. Moderation, membership and attribution require separate evidence.
+
+### Content, Form And Stance
+
+Limor Shifman's 2013 article distinguishes content, form and stance in the analysis of memes. Her approach treats related variants as a subject of study rather than assuming that circulation preserves an original message unchanged. [K-S03]
+
+| Dimension | Original Example | Hypothetical Adaptation |
+|---|---|---|
+| Content | Complaint about software | Complaint about knitting instructions |
+| Form | Image and caption | Reused image and caption structure |
+| Stance | Frustration | Affectionate self-mockery |
+
+The example is invented to illustrate the distinction. Shared form does not establish shared ideology, intention, membership or coordination. Attribution requires evidence specific to the act and actor. The origin of a meme, the provenance of a particular copy, the intention of its user and the consequences of its circulation are separate research questions.
+
+Leetspeak, newcomer labels, copypasta, greentext and tripcodes remain useful dictionary cross-references. Their working meanings are not authenticated first-use dates. Specialist vocabulary may facilitate recognition or exclusion; its familiarity is not proof of misconduct.
+
+### Irony, Ambivalence And The Lulz
+
+Phillips and Milner's *The Ambivalent Internet* (2017) offers a framework for considering the coexistence of playful, antagonistic and ambiguous online expression. The publisher's description and contents establish the scope of the work; the chapters have not been inspected. [K-S04]
+
+Irony, post-irony and Poe's law are interpretive concepts, not reliable tests of intention. Trolling, consensual banter, griefing and harassment should be distinguished through conduct, consent, repetition, power, context and effects. The proposed lulzfarming model concerns the pursuit of reactions as rewards; it is not a diagnosis or a validated universal escalation pathway. Enjoyment of absurdity does not establish willingness to harm others.
+
+### Migration Into Mainstream Communication
+
+In an interview published by Nesta, Whitney Phillips discusses the movement of antagonistic online material into mainstream news and the role of journalistic amplification. This is an expert account, not a quantified causal estimate. [K-S05]
+
+Cultural migration can occur through ordinary imitation, commercial adaptation, journalism, political appropriation or deliberate coordinated activity. These mechanisms may overlap, but should not be inferred from shared language alone. A journalist reporting a meme, a brand adapting it, a player making a joke and an organised campaign distributing it may all use similar forms for different purposes.
+
+For responsible reporting, distinguish the existence of an artefact, its verified provenance, its circulation, its interpretation, evidence of coordination and documented consequences. Avoid reproducing harmful material unnecessarily. Do not convert uncertainty about intention into uncertainty about independently documented harm, or presume harm solely from cultural familiarity.
+
+This selectively advances the dictionary and [🧠 The Cybernetics of Lulzfarming](../🧠_the_cybernetics_of_lulzfarming.md) without changing either sibling. The internet can have an elaborate cultural vocabulary without every person who understands it belonging to a secret committee.
+
+## 🏛️ The Underground Is Not Politically Homogeneous
 
 Technical cultures contain competing approaches to ownership, authority, information freedom, privacy and commercial activity. Libertarian, anarchist, commons-oriented, democratic, commercial, nationalist and extremist orientations may appear in different environments alongside people with little political interest at all.
 
 These are not platform classifications. Resistance to a particular institution does not establish extremism, and support for established institutions does not establish ethical conduct. Political interpretation requires evidence of actual positions and activities.
 
-## ⚡️ Hacktivism and digital civil disobedience
+## ⚡️ Hacktivism And Digital Civil Disobedience
 
 Technical knowledge can support political expression, digital rights advocacy, public-interest research and protest. Political objectives may also be pursued through unauthorised or harmful conduct. The relationship between digital civil disobedience and criminal law requires jurisdiction-specific examination.
 
 Political motivation does not settle whether an activity is lawful, proportionate or ethically defensible. Nor does a claim of public interest automatically extinguish the privacy and autonomy of other people.
 
 The research pass should distinguish documented movements, their stated aims, their actual conduct and the responses of relevant institutions rather than treating hacktivism as a single political programme.
+
+## 🏛️ Political Pluralism And The Limits Of Attribution
+
+### Competing Ethical Traditions
+
+The Chaos Computer Club's published hacker ethics distinguish the availability of public information from the protection of private information. Its institutional account attributes the earlier formulation to Steven Levy (1984) and identifies its own additions as emerging from disputes during the 1980s. The principles remain open to revision. This is an organisational statement, not a universal constitution for technical cultures. [L-S01]
+
+Gabriella Coleman's ethnographic account connects free software practice with civil liberties and the pleasure of technical production. Her 2011 essay draws on fieldwork undertaken in 2001–2003, principally in San Francisco, the Netherlands and Debian. Coding Freedom (publisher release December 2012; copyright 2013) develops the relationship between productive autonomy, legal institutions and creative practice. Her account also recognises political detachment as a feature of some participants' relationship with their craft. These observations concern particular populations, not a representative survey of all hackers. [L-S02–03]
+
+| Political Tradition | Questions For Historical Investigation |
+|---|---|
+| Civil Libertarian | Privacy, expression and limits on institutional power. |
+| Anarchist | Hierarchy, decentralisation and voluntary association. |
+| Socialist And Commons-Oriented | Labour, collective resources and ownership. |
+| Market Libertarian | Property, individual autonomy and markets. |
+| Conservative And Other Traditions | Institutional continuity, authority and competing conceptions of liberty. |
+| Politically Disengaged | Technical or recreational activity without an explicit political programme. |
+
+This is an analytical classification, not a measured distribution of political opinions. These categories overlap, change across jurisdictions and do not exhaust political possibilities. A Linux distribution is not a political party membership card.
+
+### Digital Rights And Political Conduct
+
+Coleman's 2009 article Code Is Speech examines how free software developers use legal concepts and instruments to defend productive autonomy. The Electronic Frontier Foundation, founded in 1990, illustrates organised civil-liberties advocacy concerning digital technology. These examples establish political activity through institutional and legal channels, not a necessary relationship between technical expertise and unlawful interference. [L-S04–05]
+
+Coleman's account of Anonymous documents political mobilisation among some participants using that collective identity. Machado's 2015 study examines two Brazilian campaigns from 2012, offering a geographically bounded comparison. Neither establishes the political commitments of every participant in anonymous discussion environments. The full ethnography and comparative campaign evidence remain to be inspected. [L-S06–07]
+
+Distinguish advocacy, authorised research, software development, protest, civil disobedience and unauthorised interference. Civil disobedience may involve intentional violation of law; a political objective does not itself confer authorisation. Under section 1 of the UK Computer Misuse Act 1990, the relevant elements include intended access, absence of authorisation and knowledge of that absence. This is a limited statutory comparison, not a complete analysis of protest law, defences or criminal liability. [L-S08]
+
+### Political Appropriation And Evidential Discipline
+
+The memetic distinctions developed in Pass K apply equally to political and extremist appropriation. A recognisable cultural form may circulate through independent imitation, explicit advocacy, commercial adaptation or organised distribution. Similarity alone cannot determine which process occurred. A documented instance of extremist use does not establish that all users of a format endorse extremism. Equally, describing material as a joke does not establish that its use is harmless.
+
+| Claim | Evidence Required Beyond Cultural Familiarity |
+|---|---|
+| Individual Political Commitment | Contextual evidence of expressed positions or relevant actions. |
+| Organisational Membership | Reliable evidence of an actual relationship with the organisation. |
+| Coordinated Distribution | Corroborated evidence of common planning or direction, distinguishing independent imitation. |
+| Attribution Of Technical Conduct | Reliable provenance, corroboration and evidence linking the actor to the conduct. |
+| Harmful Conduct | Evidence of the conduct, affected parties and relevant circumstances. |
+| State Involvement | Independently supported attribution, not merely timing or shared vocabulary. |
+
+These are proposed evidential safeguards, not a substitute for applicable legal standards. Alternative explanations, uncertainty and counterevidence must remain visible. An absence of evidence is not evidence of covert coordination.
+
+### Against The Omnipotent Hacker Stereotype
+
+Technical competence is domain-specific. Expertise in one system does not establish access to another, control over its operators or knowledge of every participant's identity. Technical possibility is distinct from demonstrated capability, authorisation and actual conduct. Institutional assessments should avoid both romanticising technical expertise and treating it as inherently suspicious.
+
+The protective objective is reciprocal literacy: institutions should understand cultural conventions sufficiently to avoid misclassification, while communities should understand the rights of people affected by their activities. Cultural explanation is not exoneration. Neither is cultural familiarity incrimination.
 
 ## 💸 The Economics Of Sharing Knowledge
 
@@ -678,7 +820,7 @@ The dispute over payment for early microcomputer software illustrates a genuine 
 
 Free software, public-domain software, commercial software, lawful collaborative development and unauthorised copying are different arrangements. Open technical knowledge does not imply an entitlement to another person's private information. Political disagreement about ownership does not settle the rights of people affected by particular conduct.
 
-## 🗝️ Authority, ownership and the right to make rules
+## 🗝️ Authority, Ownership And The Right To Make Rules
 
 | Source of authority | Potential basis |
 |---|---|
@@ -692,7 +834,7 @@ Free software, public-domain software, commercial software, lawful collaborative
 
 These forms of authority may conflict. Technical control does not establish unlimited social legitimacy. Community approval does not displace applicable law. Ownership of infrastructure does not establish ownership of the people using it.
 
-## 🗳️ Political appropriation of internet culture
+## 🗳️ Political Appropriation Of Internet Culture
 
 Political communication can adopt memetic formats, specialist vernacular, humour and collective mobilisation developed in other environments. These conventions can support ordinary democratic expression or be used to facilitate manipulation and harassment.
 
@@ -700,7 +842,7 @@ Distinguish organic cultural adoption from deliberately organised political expl
 
 The wider institutional questions belong in [🛰️ The State Has Entered the Chat](../🛰️_The_State_Has_Entered_The_Chat/README.md).
 
-## 🌊 Cultural migration
+## 🌊 Cultural Migration
 
 ```mermaid
 graph TD
@@ -716,7 +858,7 @@ Language, aesthetics and practices move through friendship networks, platform ch
 
 Cultural migration is not synonymous with criminal displacement. The movement of a joke, a group of users and an organised harmful activity are three different phenomena requiring different evidence.
 
-## 📲 The mainstreaming of underground conventions
+## 📲 The Mainstreaming Of Underground Conventions
 
 | Earlier cultural convention | Contemporary application to investigate |
 |---|---|
@@ -732,7 +874,7 @@ A practice need not remain in the environment in which it developed. People do n
 
 The mainstreaming of a convention may change its audience, incentives and consequences. What was once an obscure reference may become commercially useful or politically significant without retaining its original meaning.
 
-## 💸 From anonymous crowds to monetised audiences
+## 💸 From Anonymous Crowds To Monetised Audiences
 
 Informal recognition and measurable engagement are related but distinct forms of value. Commercial platforms can translate attention into advertising revenue, creator income or other economic benefits. The participant seeking amusement may not be the same actor receiving the financial benefit.
 
@@ -740,7 +882,7 @@ This introduces a distributional question: who performs the activity, who suppli
 
 Detailed treatment of audience reinforcement and economic value belongs in [🔥 The Lulzfarming Industrial Complex](../🔥_The_Lulzfarming_Industrial_Complex/README.md) and [💸 Monetising the Lulz](../💸_Monetising_The_Lulz/README.md).
 
-## 🤖 The underground in the commercial AI era
+## 🤖 The Underground In The Commercial AI Era
 
 Emerging AI systems provide new environments for technical experimentation, collaborative development and creative work. They also create possibilities for automated participation, synthetic representation and abuse. The extent of particular applications requires empirical investigation.
 
@@ -748,7 +890,71 @@ Changing barriers to technical activity may alter the relationship between exper
 
 AI is not the origin of experimental criminality, memetic communication or collective internet behaviour. Distinguish documented use from technical possibility and avoid attributing a particular incident to automation merely because automation could produce a similar result.
 
-## 🌈 The diversity of underground technical cultures
+## 🧰 Commercial Dependency And Independent Computational Culture
+
+Commercial computing and independent technical culture are not inherently opposed. Commercial production can provide equipment, employment, creative income and services that would otherwise be inaccessible. The question is whether participation remains possible on meaningful alternative terms.
+
+### Cultural Participation And Commercial Value
+
+The US Federal Trade Commission's September 2024 announcement of its staff report on nine social media and streaming companies identifies extensive personal-data collection, retention and advertising-related incentives, alongside shortcomings in controls over automated processing. The underlying information orders date from December 2020. This is evidence concerning specified companies and investigated practices, not a universal finding about all platforms. [N-S01]
+
+Recreational conversation can become advertising inventory; informal recognition can become personal branding; voluntary technical production can become commercially valuable infrastructure. These are possible transformations, not inevitable outcomes. Payment for creative work can increase autonomy. The problem is not that somebody earns money from their hobby, but that participation may become conditional upon monetisation or that other parties may capture value without appropriate permission, recognition or compensation.
+
+The Goodwill Dividend must therefore remain distinct from compulsory availability. An independently maintained library may benefit commercial organisations without establishing that its maintainer owes them unlimited support. The historical research in Passes E and H supplies context, but specific compensation arrangements require separate evidence.
+
+### Commercial Dependency And The Right To Leave
+
+The FTC's May 2021 announcement of Nixing the Fix identifies restrictions involving spare parts, diagnostic tools and physical construction. Its findings provide a documentary foundation for examining repair barriers, not a universal legal entitlement to repair every device. [N-S02] The UK CMA published its mobile ecosystems market study final report on 10 June 2022; its landing page establishes the report's existence and scope, but the detailed findings and subsequent remedies require inspection. [N-S03]
+
+| Dependency | Assessment Question |
+|---|---|
+| Account | Can locally created work remain accessible after account loss? |
+| Subscription | Which functions disappear when payment stops? |
+| Format | Can records be interpreted independently? |
+| Repair | Can equipment remain functional after support ends? |
+| Community | Can participants preserve shared resources and relationships elsewhere? |
+| Computation | Can necessary processing occur independently of a particular provider? |
+
+These are proposed assessment dimensions, not established legal rights. Security, licensing, contractual obligations and the rights of other participants remain relevant. Commercial support can be valuable; meaningful exit does not require that all services be free.
+
+### Independent AI And The Meaning Of Openness
+
+The Open Source Initiative's Open Source AI Definition 1.0 distinguishes access to parameters from the wider information and code needed for modification. Its requirements include sufficiently detailed information about training data, relevant training and execution code, and model parameters under appropriate terms. [N-S04] This is an institutional definition, not a universal statutory classification.
+
+| Arrangement | Distinct Property |
+|---|---|
+| Hosted service | Remote access to functionality |
+| Downloadable weights | Access to trained parameters |
+| Local inference | Execution on locally controlled equipment |
+| Open-source AI | Compliance with the applicable openness definition |
+| Independent training | Resources and permission to undertake training |
+| Collaborative development | Opportunities for collective contribution |
+
+These properties overlap but do not imply one another. A locally executable model may have restrictive licensing. An openly licensed system may require resources beyond the means of an ordinary household. Permission is not practical capability.
+
+### Public Computational Infrastructure
+
+BigScience's July 2022 BLOOM announcement reports participation by over 1,000 researchers from more than 70 countries, and a model with approximately 176 billion parameters covering 46 natural languages and 13 programming languages. [N-S05] Its model card identifies the Jean Zay public supercomputer, a principal configuration of 384 A100 GPUs, and a RAIL licence. [N-S06] These are project-reported particulars, not an independent audit of participation, performance or expenditure. Compliance with the later OSI definition is not established.
+
+This example demonstrates a collaborative development arrangement supported by public infrastructure. It does not establish that large-scale training is affordable to individual enthusiasts. Public computational facilities, smaller models, shared educational resources and independent development tools warrant investigation as complementary routes to participation. Access rules, security, operating costs, accessibility and linguistic representation must be evaluated rather than assumed.
+
+The Stanford 2025 AI Index reports that historical API prices at a fixed GPT-3.5 MMLU performance threshold declined from $20 per million tokens in November 2022 to $0.07 in October 2024, approximately a 286-fold reduction. [N-S07] This is a benchmark-specific comparison, not current pricing, equivalent performance on every task, or the cost of local ownership. Its training-cost discussion also identifies limited disclosure of actual costs. [N-S08] Affordable consumption and affordable independent development are different outcomes.
+
+### Creative Assistance, Attribution And Representation
+
+The US Copyright Office's January 2025 announcement of its copyrightability report distinguishes sufficient human expressive contribution from wholly machine-generated material and recognises that AI assistance does not necessarily preclude copyright protection. [N-S09] This is US-specific guidance; training-data law, compensation, licensing and other jurisdictions remain separate questions.
+
+Authorship, permission to reuse, consent to representation and distribution of economic value must be examined independently. A technical capability to generate synthetic material is not evidence that a particular representation was generated or that a particular person was targeted. Attribution requires evidence concerning the specific artefact, its provenance and relevant conduct. Cultural familiarity, output similarity and automated activity alone do not establish coordination or identity.
+
+### Continuity Without Compulsory Consumption
+
+The historical comparison with domestic computing is useful but limited. Earlier computers also depended on manufacturers, proprietary software and unequal household resources. Contemporary systems can provide valuable accessibility and collaborative capabilities. The objective is not technological nostalgia but meaningful choice: local execution where appropriate, portable work, independent repair, accessible documentation, lawful modification, and proportionate alternatives to compulsory subscriptions.
+
+Recreational AI experimentation need not become a business, a public performance or an obligation to provide training material. Nor does the use of AI establish the absence of human expertise. Evaluation should distinguish assisted performance, independent understanding, demonstrated capability and authorisation.
+
+The nerd should be able to own a computer without becoming a permanent customer of everything the computer does. And if the only purpose of the computer this afternoon is to generate an entirely unnecessary spreadsheet for a fictional goblin railway, that is a legitimate recreational ambition.
+
+## 🌈 The Diversity Of Underground Technical Cultures
 
 Technical communities are not demographically uniform. Women, trans and non-binary people, disabled participants, multilingual communities and people following unconventional educational pathways all belong within the historical inquiry. Their participation should not be treated as an exception to a presumed male norm.
 
@@ -772,13 +978,71 @@ The British Amateur Computer Club, Dutch HCC, French AFACO, Canadian TRACE and J
 
 Language, local manufacturing, import costs, repair facilities and educational provision can shape the culture surrounding an apparently similar machine. The BBC educational ecosystem is not a universal model of domestic computing. Local achievements can matter to collective identity without international recognition. Translation and accessible documentation are cultural contributions in their own right, rather than evidence that a community is merely derivative of an English-speaking one.
 
+## 🌈 Participation, Accessibility And Unequal Starting Inventories
+
+### Women And The Historical Labour Of Computing
+
+The Smithsonian American Women's History Museum's Human Computer Project documents women's work in scientific calculation, telecommunications research and early electronic computing. Its account identifies occupational classification and sparse individual employment records as difficulties for historical reconstruction. Women working as human computers at AT&T and Bell Laboratories contributed to research infrastructure, including the development and adaptation of calculating equipment. [M-S01]
+
+The IEEE Computer Society recognises Kathleen McNulty Mauchly Antonelli, Jean Jennings Bartik, Frances Elizabeth Holberton, Marlyn Wescoff Meltzer, Frances Bilas Spence and Ruth Lichterman Teitelbaum as original ENIAC programmers. The University of Pennsylvania's retrospective account identifies the exclusion of their contributions from prominent contemporary publicity. [M-S02–03] The Computer History Museum's catalogue description of Bartik's 2008 oral history provides a further lead for investigating the acquisition of expertise without established programming curricula. [M-S04] The complete interview has not been inspected.
+
+These examples establish particular historical contributions, not the demographic composition of all computing occupations. Occupational labels, remuneration, public attribution and actual technical responsibility require separate investigation. This advances R01 and R02 without closing their outstanding workforce and wage obligations.
+
+### Queer Technical Cultures
+
+The Computer History Museum's women-in-computing exhibition guide records Lynn Conway's work in computer systems and integrated circuit design. [M-S05] This is an individual contribution record, not a demographic study or a history of queer communities. Dedicated histories of queer, trans and non-binary technical participation remain necessary. Neither public identification nor disclosure of private relationships should be a prerequisite for recognition of technical work.
+
+### Accessibility As Cultural Infrastructure
+
+The W3C Web Accessibility Initiative distinguishes disability accessibility from wider usability and inclusion, while identifying their overlaps. Its guidance addresses assistive technology compatibility, understandable interaction and diverse functional needs. [M-S06–08]
+
+| Barrier | Proposed Accommodation |
+|---|---|
+| Motor impairment | Alternative input and keyboard operation |
+| Visual impairment | Screen-reader compatibility and scalable text |
+| Hearing impairment | Captions and written communication |
+| Fluctuating capacity | Resumable work and flexible participation |
+| Cognitive overload | Predictable interfaces and manageable information density |
+| Restricted mobility | Remote access and accessible premises |
+| Fatigue | Flexible deadlines and reduced compulsory attendance |
+
+These are proposed applications, not evaluated outcomes. Technical accessibility does not independently establish affordability, social inclusion or physical access. Disability and neurodivergence must not be treated as proxies for dangerousness or incompetence.
+
+Temporal accessibility concerns the ability to participate without compulsory continuous availability. Asynchronous discussion, durable documentation and resumable projects may enable participation across illness, employment, caring responsibilities and changing capacity. The effectiveness of these arrangements in particular communities remains to be evaluated. This selectively advances F06 and G13.
+
+### Race, Segregation And Institutional Recognition
+
+NASA's historical account identifies Dorothy Vaughan's promotion to lead the segregated West Area Computing unit in 1949 and her later FORTRAN work. The US National Archives describes the memorandum of 5 May 1958 dissolving that unit and reassigning ten women to integrated branches. [M-S09–10] The archival description has been inspected; the original memorandum image has not. These records establish a specific institutional history, not a general estimate of racial exclusion across computing cultures.
+
+Technical achievement and institutional recognition must be distinguished. Formal access to an occupation does not establish equality of pay, promotion, authority or working conditions. The abolition of a segregated unit does not independently establish the elimination of discrimination.
+
+### Unequal Starting Inventories
+
+Equipment, discretionary time, domestic space, income, education, mentorship, geographical access and institutional recognition shape opportunities to develop and demonstrate expertise. The relationship is conditional, not deterministic. A participant with limited resources may develop considerable expertise; a participant with abundant resources may choose not to pursue computing.
+
+Historical household access should distinguish household ownership from individual permission, time and control. Marketing material may document intended audiences but does not independently establish actual participation. Credentials may establish particular achievements without exhausting the scope of informal expertise. Interrupted education must not be equated with lack of capacity.
+
+### Multilingual Technical Cultures
+
+UNESCO adopted its Recommendation concerning the Promotion and Use of Multilingualism and Universal Access to Cyberspace on 15 October 2003. It encourages the development of multilingual digital content and systems and the reduction of linguistic barriers, including for Indigenous languages. [M-S11–12] This is a normative international instrument, not proof of implementation or a directly enforceable universal entitlement.
+
+Language access includes documentation, interfaces, input methods, character encoding, community moderation and opportunities to create original cultural material. Translation alone does not guarantee local cultural autonomy. British, Dutch, French, Canadian, Japanese and other technical histories require locally grounded sources and attention to regional and linguistic variation. The existing Anglophone-heavy evidence base cannot support a universal genealogy.
+
+### Measuring Participation Without Erasing People
+
+Employment statistics, household ownership, account registrations, active contributions, event attendance and self-identification measure different populations. They must not be combined without compatible denominators, periods and definitions. Archival absence does not establish historical absence or deliberate suppression. Invisible labour requires specific documentary recovery rather than assumed attribution.
+
+Technological biography should record opportunities, interruptions, access arrangements and voluntary participation, rather than infer identity or capability from demographic categories. Cultural inclusion means making participation possible, not requiring everybody to become a programmer or disclose their personal circumstances.
+
+The objective is not to manufacture a uniform nerd population. It is to ensure that the girl with the soldering iron, the retired engineer, the disabled gamer and the person translating a manual into their own language can participate on appropriate terms.
+
 ## 🧬 Technological Biography And Cultural Membership
 
 Age, job title and platform familiarity are poor substitutes for an account of how somebody learned. A person may have acquired electronics knowledge at work, programming knowledge from magazines, artistic knowledge through games and community conventions through friendships. Another may have encountered the same technologies through formal education.
 
 Material, practical, linguistic, social, normative and recreational inheritance are useful proposed dimensions for comparing these biographies. They are not personality categories or predictors of misconduct. People can retain some conventions, reject others and learn new ones.
 
-## 🎓 Expertise without institutional prestige
+## 🎓 Expertise Without Institutional Prestige
 
 | Barrier | Potential consequence |
 |---|---|
@@ -793,13 +1057,13 @@ Material, practical, linguistic, social, normative and recreational inheritance 
 
 Informal expertise should be subject to appropriate scrutiny. The argument is that scrutiny should assess the substance of the knowledge rather than exclusively the respectability of its presentation. A certificate is not an ethical clearance, and an unconventional haircut is not an evidential finding.
 
-## 🎬 The hacker as a public stereotype
+## 🎬 The Hacker As A Public Stereotype
 
 Popular representations range from the criminal intruder and eccentric programmer to the heroic whistleblower, security professional and fictional omnipotent hacker. These figures can obscure the diversity of actual technical work.
 
 The stereotype of omnipotence is particularly unhelpful: technical capabilities have limits, dependencies and conditions. The stereotype of inherent criminality is equally unhelpful when institutions need independent expertise. Neither demonisation nor romanticisation provides a reliable basis for governance.
 
-## 🧿 When expertise cannot speak freely
+## 🧿 When Expertise Cannot Speak Freely
 
 Knowledgeable contributors may face employment confidentiality, responsible disclosure obligations, contractual restrictions, official secrecy, personal security concerns or fear of retaliation. The existence and scope of such constraints must be established in each case; they should not be inferred from silence alone.
 
@@ -807,7 +1071,7 @@ Public participation may itself create exposure. An institution seeking technica
 
 The structurally constrained witness and knowledge-access paradox are developed in the parent map. Protected participation is not an exemption from evidence standards or lawful obligations.
 
-## 🧶 Cultural interoperability
+## 🧶 Cultural Interoperability
 
 Technical communities understand systems and specialist conventions; legal professionals understand applicable rights and evidential requirements; safeguarding practitioners understand protective responsibilities; journalists, civil society and political institutions contribute other forms of public knowledge. These competencies overlap but are not interchangeable.
 
@@ -815,7 +1079,7 @@ Effective cooperation requires shared terminology, reciprocal education, appropr
 
 Unnecessary cultural exclusion may reduce the range of knowledge available to institutions. This is a cross-party governance concern, subject to empirical research concerning workforce participation and national capacity. The rights of participants do not depend upon their usefulness to the state or economy.
 
-## ⚖️ Cultural explanation is not exoneration
+## ⚖️ Cultural Explanation Is Not Exoneration
 
 | Do not conflate | With |
 |---|---|
@@ -834,7 +1098,7 @@ Unnecessary cultural exclusion may reduce the range of knowledge available to in
 
 The existence of legitimate technical cultures must not be used to dismiss harmful conduct within them. Equally, harmful conduct by particular participants must not be used to classify every member of a wider culture as a criminal.
 
-## 🎯 The people outside the subculture
+## 🎯 The People Outside The Subculture
 
 Internal community conventions do not automatically apply to people who have not agreed to participate. A person may become the subject of a joke, a representation, a technical experiment or a collective narrative without ever having entered the relevant environment.
 
@@ -842,7 +1106,7 @@ The community may understand its activity as humorous, intellectually interestin
 
 This is the distinction developed in [🎯 The NPCs Are Real](../🎯_The_NPCs_Are_Real/README.md). The person is not a resource belonging to the community, and their future does not belong to its audience.
 
-## 🧶 What outsiders need to understand
+## 🧶 What Outsiders Need To Understand
 
 Underground communities are heterogeneous. Specialist language requires context. Privacy and pseudonymity have legitimate functions. Reputation can exist independently of a legal name. Technical communities contain ethical disagreements, and non-financial rewards can sustain substantial activity. Cultural practices migrate into mainstream environments, where they may acquire different meanings and consequences.
 
@@ -857,6 +1121,179 @@ Reciprocal education should allow newcomers to acquire cultural literacy without
 The proposed goodwill dividend concerns the possible benefits of preserving environments for curiosity, friendship, humour and collective achievement. It is a normative and research proposition, not a quantified economic return. Enjoyment is an objective in its own right.
 
 The institutional implications include recognising informal expertise, providing accessible routes into education and protecting legitimate privacy. The protective implications include maintaining clear boundaries, meaningful remedies and the ability to decline participation. A person should not have to join a subculture in order to have their rights respected by it.
+
+## 🏠 Somewhere For The Nerds To Go
+
+Physical cultural infrastructure connects technical knowledge with the material resources needed to exercise it. Shared workshops, libraries, museums, independent retailers, amateur radio clubs, conventions and university societies can perform complementary functions. These are analytical categories, not evidence that every institution is equally accessible.
+
+### Shared Workshops And Repair
+
+The Fab Foundation, established in 2009 from MIT's Centre for Bits and Atoms Fab Lab programme, describes a mission of widening access to digital fabrication equipment and knowledge (G-S01). Repair Café began in Amsterdam on 18 October 2009; its foundation was established on 2 March 2010 (G-S02–04). Its stated objectives include circulating repair knowledge and fostering social cohesion. Shared tools and voluntary assistance provide a documented institutional example relevant to the proposed Goodwill Dividend. The objectives are not independently measured outcomes. Repair should remain voluntary, safe and appropriately bounded; specialist professional work may still be necessary.
+
+### Public Access And Working Collections
+
+A 2026 government evaluation of rural libraries reported public computers at 96% of responding libraries, printing or scanning equipment at 92%, public laptops or tablets at 40%, and dedicated computer laboratories at 16% (G-S05). This small targeted survey is not nationally representative. Continuing demand for public computers illustrates the distinction between connectivity and equipment access. A building with excellent Wi-Fi is not necessarily sufficient for somebody without a computer.
+
+The National Museum of Computing describes its collection of functional historic machines and educational programme (G-S06). Operational preservation can retain aspects of technological practice that static display alone cannot communicate. Its institutional account is not an independent evaluation of educational outcomes.
+
+### Geography And The Cost Of Participation
+
+The 2026 Future of Rural England Report records gigabit-capable broadband availability of 66% in rural residential areas against 93% in urban areas (G-S07). Availability is not adoption, affordability or evidence of recreational participation. Transport, premises, opening hours, equipment, physical accessibility and the ability to attend independently require separate assessment. Independent computer and gaming shop histories, regional industrial inheritance and comparative premises costs remain outstanding.
+
+## 🧸 The Material Culture Of Computing
+
+### Computers As Desirable Objects
+
+The Smithsonian's Cooper Hewitt collection records a 1998 iMac G3 with translucent blue and clear plastic housing, matching keyboard and mouse (2000-63-1-a/c; G-S08). Its 1999 iBook record documents a rounded translucent enclosure, carrying handle and circular power adaptor (2000-63-2-a/b; G-S09). Apple's January and February 2000 announcements foregrounded physical design and portability (G-S10–11). These sources establish design choices, not universal consumer preferences or affordability. The museum records identify manufacturing locations including China for the iMac and Taiwan and Thailand for the iBook; they do not establish complete supply chains.
+
+Aesthetic sovereignty and practical sovereignty are related but distinct. A computer can be beautiful and restrictive, or ugly and wonderfully adaptable. Personalisation, mechanical keyboards, custom cases, retro hardware, electronics kits and domestic workstations are candidate material practices requiring their own historical evidence. Whimsy and attachment are legitimate cultural interests without a requirement to prove productivity benefits.
+
+### Adaptation And Complementary Expertise
+
+Microsoft's May 2018 announcement of the Xbox Adaptive Controller documents collaboration with disabled gamers and specialist organisations, and support for external switches and configurable inputs (G-S12). Its design account describes changes made following participant feedback (G-S13). This is evidence of participatory design and adaptable interfaces, not proof of universal accessibility or affordability. The cost of additional components and the circumstances of individual users matter. Community-built controllers and console modifications require further independent case studies.
+
+### Objects And Service Dependency
+
+Practical sovereignty can be assessed through local functionality, repairability, interoperability, portability, adaptation, recurring costs and continuity after commercial support ends. These properties vary independently: a networked device may support independent work, and an offline device may be difficult to repair. The distinction is not between morally good old computers and morally bad new computers, but between specific arrangements that enable or constrain legitimate use. Collecting, aftermarket manufacturing and the history of recreational personalisation remain research obligations.
+
+The objective is to enable people to enjoy making, maintaining and adapting things, not to impose a new obligation to repair everything themselves. Sometimes the appropriate outcome is a computer with a particularly delightful keyboard.
+
+## 🔄 The Lifecycle Of A Technical Community
+
+Community formation, shared conventions, maintenance, succession and retirement are distinct activities. A community may remain stable, renew itself, divide or conclude; this is not a compulsory developmental sequence.
+
+### Governance And Collective Resources
+
+Ostrom's 2009 Nobel lecture identifies recurring characteristics of durable commons: intelligible boundaries, costs aligned with benefits, participation in rule-making, accountable oversight, proportionate sanctions and accessible dispute resolution (H-S01). These are comparative foundations, not proof that digital information behaves like a finite natural resource. Attention, hosting, equipment and administrative labour remain scarce even where information is cheaply reproducible.
+
+Technical achievement does not confer administrative or safeguarding competence. Governance should distinguish contribution, authority, responsibility and review. Clear role descriptions, accessible complaints and proportionate decisions are proposed protective arrangements; their effectiveness in specific communities requires evaluation.
+
+### Succession, Dormancy And Retirement
+
+The Apache Attic, established in November 2008, provides an institutional home for retired projects without undertaking new releases or fixes (H-S02–04). Apache's committee guidance distinguishes quiet mature software from insufficient oversight, requiring at least three active committee members capable of responding. Appointment of successors or reconstitution of governance can preserve viability. Retirement communicates the absence of active maintenance rather than erasing the work.
+
+A proposed lifecycle assessment distinguishes formation, consolidation, maintenance, renewal, fragmentation, dormancy and retirement. The founder need not remain indefinitely. Documented handovers, consent to succession, appropriately transferred permissions and clear support status can reduce dependence on particular individuals. Platform migration and generational turnover require further historical case studies.
+
+## 🛠️ When The People Maintaining The Internet Get Tired
+
+### Maintenance Is Work
+
+Documentation, reviewing contributions, compatibility testing, security response, administration and moderation sustain infrastructure. The people performing these tasks need not be the original creators. Counting new features alone overlooks the work that makes existing systems reliable.
+
+Tidelift's 2024 survey analysed 437 maintainers recruited in July and August. In its withdrawal question (n=350), 22% reported having stopped maintaining a project, 38% had considered stopping and 40% reported neither. Reported concerns included inadequate compensation (50%), insufficient recognition (48%) and personal stress (43%). These are self-reported responses from a recruited sample, not population estimates or clinical diagnoses (H-S05–06). The report distinguishes 60% identifying as unpaid hobbyists from 47% reporting no maintenance income in a separate multiple-response question (n=421). These measures must not be conflated. The retrieved report copy is third-party hosted; publisher-original verification remains outstanding.
+
+### Investment And Distribution
+
+Boysel and Nagle's 2024 Open Source Software Funding Report, produced with the Linux Foundation, GitHub and Harvard researchers, reports 501 organisational responses. Its extrapolated annual investment estimate is $7.7 billion, of which 86% is employee or contractor labour and 14% direct financial contributions (H-S07–08). This is not an audited global total or an estimate of payments to independent maintainers. Respondents had difficulty quantifying their contributions. Organisational investment and individual financial insecurity can coexist.
+
+### Moderation And Relational Labour
+
+Moderation can involve interpreting rules, responding to complaints, resolving disputes and encountering distressing material. Workload, exposure, available support and authority should be assessed separately. No moderator-specific empirical study was recovered in this pass; prevalence and causal claims about moderator burnout remain outstanding. Clinical burnout measures must not be inferred from withdrawal intentions or reported stress.
+
+### Continuity Without Compulsory Availability
+
+Proposed safeguards include explicit support expectations, voluntary rotas, realistic workload limits, paid support where commercial users require dependable service, documented handover and accessible dispute review. A project may need fewer obligations rather than more volunteers. Funding should not automatically purchase personal access or unrelated labour. Commercial users should assess their own dependencies rather than presume that a volunteer will indefinitely provide emergency support.
+
+The right to withdraw is a proposed cultural principle, subject to applicable agreed obligations and lawful responsibilities. Preservation of a project is distinct from compulsory preservation of its original workforce. People should be able to stop maintaining something without losing their cultural identity or being required to justify their personal circumstances.
+
+The internet is not entitled to somebody's entire weekend because they once wrote a particularly useful library.
+
+## 🗃️ The Living Cultural Archive
+
+### Digital Heritage And Functional Preservation
+
+UNESCO's 2003 Charter on the Preservation of Digital Heritage identifies obsolete equipment and software, inadequate resources and uncertain maintenance responsibilities as threats to cultural continuity [I-S01]. Digital preservation is therefore an institutional as well as a recreational concern. The charter does not itself grant permission to reproduce particular copyrighted works.
+
+Software Heritage, unveiled by Inria in 2016, collects publicly accessible source code and development histories. Its persistent identifiers distinguish particular artefacts and revisions rather than merely identifying project homepages [I-S02–04]. This supports reproducible historical citation. The archive's collection policy does not establish permission to reuse everything collected.
+
+The Library of Congress recommends consideration of original or emulated platforms when preserving console games [I-S05]. Retaining a file, retaining its execution environment and retaining its cultural meaning are different achievements. A video recording of a demo may preserve its audiovisual output without preserving its executable behaviour. No executable testing was undertaken in this pass.
+
+| Preservation Layer | Material To Consider |
+|---|---|
+| Digital Artefact | Source, binaries, assets and versions |
+| Execution Environment | Hardware, operating systems, dependencies and peripherals |
+| Interactive Experience | Behaviour, controls, audiovisual output and timing |
+| Practical Knowledge | Manuals, maintenance, troubleshooting and tacit skills |
+| Cultural Context | Language, conventions, attribution and collective memory |
+
+### Platform Closure And Collective Memory
+
+ArchiveTeam documents the staged closure of Yahoo Groups: uploads stopped on 28 October 2019, hosted content became unavailable on 14 December 2019, and remaining mailing-list and web functions ended on 16 December 2020. Its preservation effort was incomplete; export limitations included missing attachments and metadata [I-S06]. These are the volunteer project's own historical records, not an independent audit of all groups or the original provider's notices.
+
+A community may possess considerable accumulated knowledge without controlling its hosting infrastructure. Platform migration can preserve relationships while losing their documentary history, or preserve documents while dispersing the people who understand them. Independent magazines, BBS collections, Usenet, forums and specialist dictionaries require distinct provenance and coverage assessments. Earlier research provides candidate collections, not proof of comprehensive survival.
+
+### Knowledge That Cannot Simply Be Downloaded
+
+A manual may describe an operation without conveying the judgement acquired through repeated practice. Retirement, illness, death and withdrawal can interrupt knowledge transmission. This is a proposed analytical relationship; occupation-specific longitudinal evidence and oral-history case studies remain outstanding. Mentorship, recorded demonstrations and accessible documentation may support transmission where participants freely agree. No person owes an archive their continued availability.
+
+Selection also shapes the surviving record. Highly visible releases may survive more readily than everyday support, domestic experimentation or informal teaching. Archival absence is not proof that an activity or population did not exist. Neither is it evidence that a specific missing record was deliberately suppressed.
+
+### Preservation Without Personal Enclosure
+
+ArchiveTeam's historical Yahoo Groups FAQ describes seeking moderator permission for restricted groups and distinguishes public and private material [I-S07]. This documents the project's stated approach, not proof of consent from every affected member. A moderator's permission does not necessarily resolve individual privacy, copyright or confidentiality interests.
+
+Preservation, access, republication and identity linkage require separate decisions. Public availability at one historical moment does not automatically establish ethical permission for unlimited redistribution, searchable aggregation or linking a pseudonym to a legal identity. Equally, privacy protection need not require destruction of every culturally significant record. Restricted access, redaction, contextual description and proportionate retention are possible arrangements, subject to applicable law and institutional duties.
+
+| Archival Assessment | Question |
+|---|---|
+| Provenance | Where did the material originate, and what version survives? |
+| Integrity | What has changed since capture? |
+| Coverage | What is absent, and what remains unknown? |
+| Permission | What rights and restrictions govern preservation and reuse? |
+| Privacy | Could access expose participants beyond their original context? |
+| Portability | Can legitimate records survive a provider's withdrawal? |
+| Functionality | Can the preserved material still be interpreted or used? |
+
+The living cultural archive should support cultural continuity without compelling personal continuity. Preserve the work where lawful and appropriate; do not presume ownership of the worker. Preserve the history of a community without requiring its former members to remain members forever.
+
+## 🛡️ Protected Expertise, Safeguarding And Cultural Sovereignty
+
+The preceding research distinguishes technical culture from criminal association, capability from permission, and knowledge from entitlement to the person who possesses it. Cultural continuity requires both opportunities for independent experimentation and credible arrangements for addressing harm. Neither autonomy nor accountability should extinguish the other.
+
+### Authorised Experimentation And Protected Knowledge Exchange
+
+The NCSC Vulnerability Disclosure Toolkit identifies the value of explicit scope, secure reporting, acknowledgement and remediation arrangements (O-S01–03). Its example policy limits unnecessary access and disruptive activity. A disclosure policy is not immunity from applicable law. Independent test environments, accessible documentation and clear permission boundaries can enable learning without imposing risks on uninvolved people. Institutions should assess relevant findings on their merits rather than treating unconventional educational histories as disqualifying.
+
+CPS guidance on the Computer Misuse Act distinguishes the mental elements of unauthorised access, the limits of employee permissions and the circumstances relevant to dual-use articles (O-S04). Possession alone does not establish the section 3A offence. The guidance is specific to prosecution in England and Wales; it does not create a general research defence. Contracts, permission and applicable jurisdiction require separate assessment. The underlying judgments and comparative law remain to be inspected.
+
+The Employment Rights Act 1996 section 47B and October 2026 government worker guidance provide a conditional framework for protection against detriment for qualifying disclosures (O-S05–06). Independent volunteers and researchers cannot assume eligibility. Article 12 of the 1998 UN Declaration on Human Rights Defenders addresses protection from retaliation for legitimate human-rights activity (O-S07), but is not itself a universal domestic cause of action. Protected knowledge exchange is therefore a proposed institutional arrangement, not an assertion that every contributor already enjoys statutory protection.
+
+A proportionate arrangement would distinguish the technical finding, the evidence supporting it, the necessary recipient, the contributor's identity where relevant, and the conditions of subsequent circulation. Private verification should be limited to the actual role or risk. Confidentiality must not become a means of suppressing legitimate complaints. Neither a credential nor a pseudonym establishes the truth of a finding.
+
+### Safeguarding Without Cultural Criminalisation
+
+Mentorship, equipment, employment opportunities, friendship and community recognition can be valuable resources. They can also create dependencies. A proposed safeguarding assessment should consider whether access to these resources is made conditional upon unrelated personal compliance, whether refusal is respected, whether complaints can be raised independently and whether retaliation is addressed. These are risk categories, not empirical prevalence findings.
+
+Children should have age-appropriate opportunities to learn, experiment and make mistakes in safe environments. Technical curiosity is not a diagnosis or a prediction of offending. A mentor's expertise does not establish suitability to supervise children. Appropriate boundaries, accessible reporting, independent review and external referral where warranted should coexist with constructive education. Detailed current child safeguarding duties and comparative community practice require further research; this section does not supply a complete safeguarding protocol.
+
+Community loyalty cannot override the rights of people affected by harmful conduct. Individual responsibility must be distinguished from collective attribution. People outside a technical community are entitled to have their interests considered without first acquiring its cultural vocabulary. Reciprocal literacy means institutions understand technical practice and technical communities understand the rights and boundaries of others.
+
+### Survivor Autonomy, Remedies And Rehabilitation
+
+The Victims' Code for England and Wales describes restorative justice as voluntary, subject to safety and suitability, and permits withdrawal (O-S08). It is a concrete institutional example of the distinction between rehabilitation and entitlement to contact. It is not a guarantee that every survivor will receive every desired remedy.
+
+A person who has experienced harm should not be required to provide friendship, forgiveness, education, emotional labour or renewed contact as a condition of another person's rehabilitation. A refusal of contact is not a refusal of accountability. Restoration may include safety, access to healthcare and education, correction of inaccurate records, compensation where available, and the recovery of ordinary social and recreational opportunities. These are proposed remedy categories; availability and entitlement depend on the facts and applicable law.
+
+Investigation, adjudication, enforcement, rehabilitation and restoration serve different purposes. A finding of responsibility does not automatically repair the harm. Conversely, assistance to an affected person need not always await a final criminal judgment. Protective measures should be proportionate, reviewable and sensitive to evidential uncertainty. Neither collective punishment nor compulsory reconciliation is a substitute for competent institutional action.
+
+### Six Dimensions Of Cultural Sovereignty
+
+| Dimension | Proposed Protective Objective | Limitation |
+|---|---|---|
+| Practical | Meaningful access to equipment, time, skills and resources | Does not confer access to others' systems |
+| Associational | Choice of communities and collaborators | Does not override safeguarding or lawful restrictions |
+| Representational | Control over identity presentation and contextual linkage | Subject to justified lawful disclosure |
+| Relational | Control over personal boundaries and voluntary contact | Does not prevent legitimate investigation |
+| Exit | Ability to leave without disproportionate loss of work or identity continuity | Does not require deletion of lawfully retained evidence |
+| Cultural | Ability to sustain, transmit and develop cultural practices | Does not exempt harmful conduct from accountability |
+
+These are proposed analytical and normative dimensions, not six independently established statutory rights. Portability of work and reputation should be distinguished from compulsory disclosure of personal relationships or transfer of third-party information. Exit should be meaningful without erasing legitimate evidence or other people's rights. Identity continuity can include voluntary preservation of a pseudonym, contribution history or creative practice without requiring continued membership of a particular platform.
+
+### Continuity Across The Cluster
+
+This synthesis selectively advances R13–R15 through the distinction between harm, legal response and ascertainment; Nobody Starts At Five Stars through constructive learning and non-deterministic development; and Bridging The Digital Generation Gap through reciprocal literacy. It inherits the practical sovereignty, Goodwill Dividend, contextual integrity and cultural archive frameworks developed in earlier passes. It does not certify closure of those programmes or their individual obligations.
+
+The purpose is to preserve the conditions under which people can be nerds without being compelled to become somebody else's resource. We are not trying to save computing from the nerds. We are trying to make computing safe enough for people to enjoy being nerds again.
 
 ## 🧰 Cultural Infrastructure And Practical Sovereignty
 
@@ -873,7 +1310,7 @@ The R05 comparison of domestic equipment, documentation, storage and educational
 
 When a platform closes or changes its terms, a community may lose more than an interface: it may lose access to documentation, relationships or a collective archive. Preservation and migration should respect privacy, consent, copyright and legitimate restrictions; continuity does not justify retaining somebody else's personal information against their wishes. The comparative evidence concerning commercial enclosure, interoperability and repair remains within R16 and RX04. The educational policy implications belong in [🧶 Bridging the Digital Generation Gap](./🧶_bridging_the_digital_generation_gap.md).
 
-## 🗺️ Concluding synthesis
+## 🗺️ Concluding Synthesis
 
 The underground is part of society, not a separate civilisation. Its cultures have contributed to technical innovation, creative production, privacy practices and collaborative systems. Particular environments have also facilitated exploitation, harassment and criminal innovation. Both histories matter.
 
@@ -882,6 +1319,10 @@ Understanding these cultures does not require romanticising them. It requires in
 Economic accessibility, informal education and cultural continuity are therefore part of the protective and constructive history of computing, not merely background to its criminal history. Preserving opportunities for legitimate recreation and privacy can coexist with meaningful accountability for harmful conduct. The objective is not to extract every available unit of expertise from a population, but to enable people to participate, create, decline and enjoy their lives on their own terms.
 
 
+
+## 🔬 Evidence Status And Reading Guide
+
+The following source records preserve the research trail from Passes A–O. They are not a certified bibliography: the exact URLs, quotations, numerical claims, legal versions and claim-to-source relationships require independent authentication. Earlier inspection descriptions are retained as historical research notes, not newly verified findings. Proposed analytical frameworks are not established causal models or statutory entitlements. The separate research register retains unresolved obligations; absence of evidence is not evidence of absence.
 
 ## 🔬 Research Foundations — Pass A
 
@@ -971,6 +1412,110 @@ Economic accessibility, informal education and cultural continuity are therefore
 - F-S04: [Ofcom (2024), Why don't more low income consumers buy high quality, lower cost broadband?](https://www.ofcom.org.uk/media-use-and-attitudes/online-habits/why-dont-more-low-income-consumers-buy-high-quality-lower-cost-broadband) — indexed regulator account; historical estimate, not gaming-specific.
 - F-S05: [Steinkuehler and Williams (2006), Where Everybody Knows Your (Screen) Name](https://doi.org/10.1111/j.1083-6101.2006.00300.x) — selected full-text sections on third places, costs and social ties; not sequential review.
 - F-S06: [Social Networking or Social Isolation? (2023)](https://doi.org/10.1177/15554120231201760) — systematic review abstract; full methods, quality assessment and individual studies outstanding.
+
+## 🔬 Research Foundations — Pass G
+
+- G-S01: [Fab Foundation, About](https://fabfoundation.org/about/) — institutional mission and foundation date.
+- G-S02: [Repair Café, About](https://www.repaircafe.org/en/about/) — model and first meeting.
+- G-S03: [Repair Café, Foundation](https://www.repaircafe.org/en/foundation/) — foundation date and objectives.
+- G-S04: [Repair Café, 2010 annual report](https://www.repaircafe.org/wp-content/uploads/2018/03/Jaarverslag_2010.pdf) — indexed Dutch foreword, not full report.
+- G-S05: [BDUK, Hubs evaluation: connectivity outcomes in libraries](https://www.gov.uk/government/publications/bduk-hubs-evaluation-connectivity-outcomes-in-libraries/bduk-hubs-evaluation-connectivity-outcomes-in-libraries) — selected survey findings; denominators and full methods outstanding.
+- G-S06: [National Museum of Computing, Our Story](https://www.tnmoc.org/our-story) — institutional collection and mission.
+- G-S07: [Future of Rural England Report](https://www.gov.uk/government/publications/future-of-rural-england-report/future-of-rural-england-report) — selected connectivity figures.
+- G-S08: [Smithsonian, iMac G3](https://www.si.edu/object/imac-g3-personal-computer%3Achndm_2000-63-1-a_c) — collection metadata, research in progress.
+- G-S09: [Smithsonian, iBook](https://www.si.edu/object/ibook%3Achndm_2000-63-2-a_b) — collection metadata, research in progress.
+- G-S10: [Apple, January 2000 iBook announcement](https://www.apple.com/newsroom/2000/01/25PC-Data-Ranks-iBook-Number-One-Portable-in-U-S/) — manufacturer account, design and launch date.
+- G-S11: [Apple, February 2000 iBook announcement](https://www.apple.com/newsroom/2000/02/16Apple-Enhances-iBook-Line/) — manufacturer account, design.
+- G-S12: [Microsoft, May 2018 Adaptive Controller announcement](https://blogs.windows.com/windowsexperience/2018/05/16/announcing-the-xbox-adaptive-controller-for-accessible-gaming/) — manufacturer account, consultation and external inputs.
+- G-S13: [Microsoft, Plugged In](https://news.microsoft.com/stories/xbox-adaptive-controller/) — selected design feedback account.
+
+All records inspected through retrieved extracts; full sequential review outstanding.
+
+## 🔬 Research Foundations — Pass H
+
+- H-S01: [Ostrom, Nobel Prize lecture (2009), design principles](https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf#page=15) — selected passage; adaptation to digital commons analytical.
+- H-S02: [Apache Attic](https://attic.apache.org//) — retirement remit.
+- H-S03: [Apache PMC Guide](https://www.apache.org/dev/pmc) — viability and succession.
+- H-S04: [Apache board history: Attic](https://www.apache.org/foundation/board/minutes/Attic.html) — establishment resolution and selected reports.
+- H-S05: [Tidelift 2024 maintainer report, third-party copy](https://www.scribd.com/document/902694665/2024-tidelift-state-of-the-open-source-maintainer-report) — indexed extracts; original publisher copy outstanding.
+- H-S06: [Tidelift, maintainer appreciation and withdrawal](https://dev.to/tidelift/almost-half-of-maintainers-feel-underappreciated-and-like-the-work-is-thankless-j0i) — publisher-authored summary.
+- H-S07: [Boysel and Nagle, 2024 Open Source Software Funding Report](https://www.linuxfoundation.org/research/open-source-funding-2024) — report landing page; full methods outstanding.
+- H-S08: [Linux Foundation, Understanding the State of Open Source Funding in 2024](https://www.linuxfoundation.org/blog/understanding-the-state-of-open-source-funding-in-2024?trk=article-ssr-frontend-pulse_little-text-block) — sample and investment breakdown.
+
+## 🔬 Research Foundations — Pass I
+
+- I-S01: [UNESCO, Charter on the Preservation of Digital Heritage (2003)](https://www.unesco.org/en/legal-affairs/charter-preservation-digital-heritage?hub=66535) — Articles 3–4, obsolescence and institutional response; selected extract.
+- I-S02: [Software Heritage FAQ](https://www.softwareheritage.org/software-heritage-faq/) — launch, scope, collection and licensing limitations; selected extract.
+- I-S03: [Software Heritage, How to archive and reference your code](https://www.softwareheritage.org/how-to-archive-reference-code/) — artefact citation guidance.
+- I-S04: [Software Heritage features](https://www.softwareheritage.org/software-heritage-features/?lang=fr) — ISO/IEC 18670 identification; provider account, standard text not inspected.
+- I-S05: [Library of Congress, Recommended Formats Statement: Software and Video Games](https://www.loc.gov/preservation/resources/rfs/software-videogames.html) — platform and emulation requirements; selected extract.
+- I-S06: [ArchiveTeam, Yahoo Groups](https://wiki.archiveteam.org/index.php/Yahoo%21_Groups) — closure chronology, partial recovery and export limitations; volunteer account, original notices not inspected.
+- I-S07: [ArchiveTeam, Yahoo Groups archiving FAQ](https://wiki.archiveteam.org/index.php/Yahoo%21_Groups/Archiving_Project_FAQ_for_group_members) — historical permission approach; individual consent not verified.
+
+## 🔬 Research Foundations — Pass J
+
+- J-S01: [Helen Nissenbaum, Privacy as Contextual Integrity (2004), 79 Washington Law Review 119](https://digitalcommons.law.uw.edu/wlr/vol79/iss1/10/) — journal abstract; theoretical foundation, full argument not inspected.
+- J-S02: [Stewardship of Privacy, author-hosted PDF, section C](https://nissenbaum.tech.cornell.edu/papers/Stewardship_of_privacy.pdf#page=14) — indexed passage on five parameters; complete bibliographic details and full text pending.
+- J-S03: [Cooper et al., RFC 6973, Privacy Considerations for Internet Protocols (July 2013)](https://datatracker.ietf.org/doc/html/rfc6973) — selected sections 3.3 and 6.1; informational technical document.
+- J-S04: [ICO, What is personal data?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/personal-information-what-is-it/what-is-personal-data/what-is-personal-data/?q=inaccurate) — indexed guidance on pseudonymisation and personal data.
+- J-S05: [ICO, Pseudonymisation](https://cy.ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/anonymisation/pseudonymisation/) — indexed guidance, explicitly under review following legislative changes; statutory audit outstanding.
+
+## 🔬 Research Foundations — Pass K
+
+- K-S01: [Bernstein et al., 4chan and /b/: An Analysis of Anonymity and Ephemerality in a Large Online Community](https://ojs.aaai.org/index.php/ICWSM/article/view/14134), ICWSM 5(1), 50–57 (2011), DOI 10.1609/icwsm.v5i1.14134 — retrieved abstract and issue metadata; migrated publication date differs from conference year.
+- K-S02: [MIT Media Lab publication record](https://www.media.mit.edu/publications/4chan-and-b-an-analysis-of-anonymity-and-ephemerality-in-a-large-online-community-2/) — corroborating abstract and 2011 date; not independent empirical replication.
+- K-S03: [Limor Shifman, Memes in a Digital World: Reconciling with a Conceptual Troublemaker](https://doi.org/10.1111/jcc4.12013), Journal of Computer-Mediated Communication 18(3), 362–377 (2013) — retrieved publisher abstract and selected article passages.
+- K-S04: [Whitney Phillips and Ryan M. Milner, The Ambivalent Internet](https://www.wiley.com/en-gb/the-ambivalent-internet-mischief-oddity-and-antagonism-online-p-9781509501274), Polity (2017) — publisher description; full text outstanding.
+- K-S05: [Nesta, Digital Culture Expert Whitney Phillips Q&A](https://findingctrl.nesta.org.uk/text/whitney-phillips/) — retrieved interview extract; publication date and complete context pending.
+
+## 🔬 Research Foundations — Pass L
+
+- L-S01: [CCC, Hacker Ethics](https://www.ccc.de/en/hackerethics) — Institutional statement and retrospective account; original 1980s records not inspected.
+- L-S02: [Coleman, Hackers, Liberalism, and Pleasure (2011)](https://www.ias.edu/ideas/coleman-hackers) — Retrieved essay; bounded ethnographic scope.
+- L-S03: [Coleman, Coding Freedom (2012 release; 2013 copyright)](https://press.princeton.edu/books/paperback/9780691144610/coding-freedom) — Publisher metadata and description; selected author-hosted passage at https://gabriellacoleman.org/Coleman-Coding-Freedom.pdf#page=29; complete book not inspected.
+- L-S04: [Coleman, Code Is Speech (2009), Cultural Anthropology 24(3), 420–454](https://doi.org/10.1111/j.1548-1360.2009.01036.x) — Retrieved abstract; full argument outstanding.
+- L-S05: [Hudson, Electronic Frontier Foundation, First Amendment Encyclopedia](https://firstamendment.mtsu.edu/article/electronic-frontier-foundation/) — Secondary account, updated 2024; original founding records outstanding.
+- L-S06: [Coleman, Hacker, Hoaxer, Whistleblower, Spy](https://www.versobooks.com/en-gb/products/21-hacker-hoaxer-whistleblower-spy) — Publisher description of 2015 paperback; full ethnography outstanding.
+- L-S07: [Machado, Between control and hacker activism (2015), 22 Suppl, 1531–1549](https://pubmed.ncbi.nlm.nih.gov/26785867/) — Abstract and metadata; DOI 10.1590/S0104-59702015000500002; full case evidence outstanding.
+- L-S08: [Computer Misuse Act 1990, s1](https://www.legislation.gov.uk/ukpga/1990/18/body?view=plain) — Retrieved statutory elements; case law and wider provisions outstanding.
+
+## 🔬 Research Foundations — Pass M
+
+- M-S01: [Smithsonian, Human Computer Project](https://womenshistory.si.edu/human-computer-project) — Institutional historical extract; individual employment records outstanding.
+- M-S02: [IEEE Computer Society, About Women of ENIAC](https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac) — Biographical extracts; original records outstanding.
+- M-S03: [Penn Today, On ENIAC’s anniversary (2019)](https://penntoday.upenn.edu/news/eniacs-anniversary-nod-its-female-computers) — Retrospective account; contemporary publicity not independently inspected.
+- M-S04: [Computer History Museum, Oral History of Jean Bartik, catalogue 102658346](https://www.youtube.com/watch?v=jU7ZwcrsBbw) — Catalogue description only; interview not viewed.
+- M-S05: [Computer History Museum, Women in Computing Tour](https://s3data.computerhistory.org/chm-wic-tour.pdf#page=1) — Indexed exhibition guide extract; complete PDF not inspected.
+- M-S06: [W3C WAI, Accessibility, Usability, and Inclusion](https://www.w3.org/WAI/fundamentals/accessibility-usability-inclusion/) — Guidance extract; not an outcome evaluation.
+- M-S07: [W3C WAI, Introduction to Web Accessibility](https://www.w3.org/WAI/fundamentals/accessibility-intro/) — Guidance extract.
+- M-S08: [W3C WAI, Diverse Abilities and Barriers](https://www.w3.org/WAI/people-use-web/abilities-barriers/) — Guidance extract.
+- M-S09: [NASA, Dorothy J. Vaughan](https://www.nasa.gov/centers-and-facilities/langley/dorothy-j-vaughan/) — Institutional biography extract.
+- M-S10: [US National Archives, Dissolution of West Area Computers Unit](https://www.archives.gov/philadelphia/highlights/west-area-computers-unit?trk=article-ssr-frontend-pulse_little-text-block) — Archival description; original memorandum image not inspected.
+- M-S11: [UNESCO, Recommendation concerning Multilingualism and Universal Access to Cyberspace (2003)](https://www.unesco.org/en/legal-affairs/recommendation-concerning-promotion-and-use-multilingualism-and-universal-access-cyberspace?hub=68184) — Official instrument extract, including adoption and paragraph 1.
+- M-S12: [UNESCO, 2003 Recommendation monitoring](https://www.unesco.org/en/multilingualism-linguistic-diversity/multilingualism-cyberspace) — Institutional monitoring description; national reports not inspected.
+
+## 🔬 Research Foundations — Pass N
+
+- N-S01: [FTC, social media and video streaming staff report announcement, September 2024](https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-staff-report-finds-large-social-media-video-streaming-companies-have-engaged-vast-surveillance) — official summary inspected; full report and company-level findings not inspected.
+- N-S02: [FTC, repair restrictions report announcement, May 2021](https://www.ftc.gov/news-events/news/press-releases/2021/05/ftc-report-congress-examines-anti-competitive-repair-restrictions-recommends-ways-expand-consumers) — official summary inspected; full report and current law outstanding.
+- N-S03: [CMA, mobile ecosystems market study final report](https://www.gov.uk/government/publications/mobile-ecosystems-market-study-final-report) — official landing page inspected; 356-page report not inspected.
+- N-S04: [OSI, Open Source AI Definition 1.0](https://opensource.org/ai/open-source-ai-definition) — definition text inspected; model-specific compliance not assessed.
+- N-S05: [BigScience, BLOOM release announcement, 12 July 2022](https://huggingface.co/blog/bloom) — project-reported collaboration and model scale.
+- N-S06: [BigScience, BLOOM model card](https://huggingface.co/bigscience/bloom) — technical configuration and licence label inspected; licence terms and training logs not audited.
+- N-S07: [Stanford HAI, 2025 AI Index, Research and Development](https://hai.stanford.edu/ai-index/2025-ai-index-report/research-and-development) — benchmark-specific historical pricing summary.
+- N-S08: [Stanford HAI, 2025 AI Index, training cost discussion](https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf#page=66) — indexed report extract; full methodology not inspected.
+- N-S09: [US Copyright Office, NewsNet 1060, 29 January 2025](https://www.copyright.gov/newsnet/2025/1060.html) — official summary of Part 2; full report and subsequent case law not inspected.
+
+## 🔬 Research Foundations — Pass O
+
+- O-S01: [NCSC Vulnerability Disclosure Toolkit](https://www.ncsc.gov.uk/information/vulnerability-disclosure-toolkit?trk=article-ssr-frontend-pulse_little-text-block) — indexed policy guidance.
+- O-S02: [NCSC toolkit v2, example policy](https://www.ncsc.gov.uk/files/NCSC-Vulnerability-disclosure-Toolkit-v2.pdf#page=12) — indexed page extract; full PDF not inspected.
+- O-S03: [NCSC Vulnerability Disclosure Toolkit, legalities](https://www.ncsc.gov.uk/files/NCSC_Vulnerability_Toolkit.pdf#page=10) — indexed page extract; edition relationship not audited.
+- O-S04: [CPS Computer Misuse Act guidance](https://www.cps.gov.uk/prosecution-guidance/computer-misuse-act) — retrieved offence, employment and public-interest passages; underlying statute and judgments not independently audited.
+- O-S05: [Employment Rights Act 1996, version dated 1 October 2026](https://www.legislation.gov.uk/ukpga/1996/18/2026-10-01?timeline=true&wrap=true) — retrieved section 47B extract; full qualifying-disclosure provisions not audited.
+- O-S06: [Government whistleblowing guidance for workers, 1 October 2026](https://www.gov.uk/guidance/whistleblowing-guidance-for-workers) — retrieved eligibility and disclosure passages.
+- O-S07: [UN Declaration on Human Rights Defenders, A/RES/53/144, Article 12](https://www.ohchr.org/Documents/Issues/Defenders/Declaration/declaration.pdf#page=6) — retrieved page extract; domestic implementation not assessed.
+- O-S08: [Victims' Code, England and Wales, restorative justice](https://www.gov.uk/government/publications/the-code-of-practice-for-victims-of-crime/code-of-practice-for-victims-of-crime-in-england-and-wales-victims-code?form=MG0AV3) — retrieved voluntary participation and withdrawal provisions; full code not audited.
 
 ## 🌌 Constellations
 👾 🕸️ 🧠 🧶 ⚖️ — specialist cultures, networked participation, alternative prestige, reciprocal literacy and differentiated accountability.
