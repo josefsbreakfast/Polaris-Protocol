@@ -17,7 +17,7 @@
 - [x] Retain existing substantive material during expansion.
 - [ ] Avoid replacing developed arguments with summary paragraphs.
 - [ ] Maintain British English and title-case headings.
-- [ ] Maintain the Italian port investigation as the humanitarian anchor.
+- [x] Maintain the Italian port investigation as the humanitarian anchor.
 - [x] Preserve the nine-part architecture and primary routing.
 
 ## 🔮 Batch 01 — Contemporary Corporate Spirituality
@@ -29,8 +29,8 @@
 - [ ] G01.3 — Construct a practitioner–client relationship matrix distinguishing private consultations from corporate commissions.
 - [ ] G01.4 — Examine the reported OpenAI creative-team astrology session and its organisational context.
 - [ ] G01.5 — Develop historical comparisons involving John Dee, Louise McWhirter, Joan Quigley and Jane Parish's research.
-- [ ] G01.6 — Expand spirituality as a constraint upon power versus an instrument of power.
-- [ ] G01.7 — Develop a framework for evaluating the intended outcomes of spiritual consultancy.
+- [x] G01.6 — Expand spirituality as a constraint upon power versus an instrument of power.
+- [x] G01.7 — Develop a framework for evaluating the intended outcomes of spiritual consultancy.
 - [ ] Complete R01 — Contemporary Corporate Spirituality.
 - [ ] Complete R02 — Historical Spiritual Consultancy.
 - [ ] Integrate verified findings into Sections 1–3.
@@ -61,12 +61,12 @@
 - [ ] G03.1 — Establish the dated Italian reporting chronology from October to December 2026.
 - [ ] G03.2 — Identify original journalists, publications, parliamentary questions and complainants.
 - [ ] G03.3 — Verify ferrous scrap trade statistics, historical baselines and destination changes.
-- [ ] G03.4 — Examine Turkish trade restrictions as a possible explanatory variable.
-- [ ] G03.5 — Examine Euro-Med reporting and distinguish material recovery in Gaza from individual consignment provenance.
+- [x] G03.4 — Examine Turkish trade restrictions as a possible explanatory variable.
+- [x] G03.5 — Examine Euro-Med reporting and distinguish material recovery in Gaza from individual consignment provenance.
 - [ ] G03.6 — Examine Brindisi and Porto Marghera investigations and discrepancies between reported inspection findings.
 - [ ] G03.7 — Examine customs disclosure restrictions and reported administrative proceedings.
 - [ ] G03.8 — Construct an evidence matrix separating established facts, allegations, disputed findings and unknowns.
-- [ ] G03.9 — Develop appropriate forensic examination objectives, specialist disciplines and preservation requirements.
+- [x] G03.9 — Develop appropriate forensic examination objectives, specialist disciplines and preservation requirements.
 - [ ] G03.10 — Examine potential offences involving the treatment, removal, transportation and commercial processing of human remains.
 - [ ] G03.11 — Examine relevant ICRC customary rules and ICJ orders.
 - [ ] G03.12 — Develop independent humanitarian access and independent site-selection requirements.
@@ -77,8 +77,8 @@
 - [ ] Complete R07 — Forensic And International Legal Obligations.
 - [ ] Complete R09 — Memory And Bereavement.
 - [ ] Integrate verified findings into Sections 9–12.
-- [ ] Recheck that suspected human remains are not presented as confirmed findings.
-- [ ] Recheck that material recovery in Gaza is not conflated with verified Italian consignment provenance.
+- [x] Recheck that suspected human remains are not presented as confirmed findings.
+- [x] Recheck that material recovery in Gaza is not conflated with verified Italian consignment provenance.
 
 ## 🕯️ Batch 04A — Religious Ethics, Language And Ursula
 
@@ -88,18 +88,18 @@
 - [ ] G04.2 — Examine distinctions concerning kohanim, ritual impurity and the treatment of non-Jewish dead.
 - [ ] G04.3 — Examine Jewish military religious jurisprudence and the historical treatment of enemy dead.
 - [ ] G04.4 — Develop selective religious reasoning, including the Shabbat humanitarian-access comparison.
-- [ ] G04.5 — Expand Christian burial traditions, Joseph of Arimathea, the women at the tomb and relics.
+- [x] G04.5 — Expand Christian burial traditions, Joseph of Arimathea, the women at the tomb and relics.
 - [ ] G04.6 — Examine human and animal remains within different magical traditions without homogenising them.
-- [ ] G04.7 — Distinguish acknowledging material significance from treating material respectfully.
-- [ ] G04.8 — Develop language, naming, manifestation, baptism and embodied linguistic practice.
-- [ ] G04.9 — Examine the material infrastructure and environmental consequences of computational language production.
-- [ ] Expand 16.9 — Poor Unfortunate Souls: The Voice As Consideration.
-- [ ] G10.1 — Develop voice as consideration and the material exchanged for access.
-- [ ] G10.2 — Develop voice as identity, expression, recognition and relational capacity.
-- [ ] G10.4 — Examine voice as an instrument of influence through Ursula's deployment of Vanessa.
-- [ ] G10.6 — Develop information asymmetry and unequal understanding of contractual consequences.
-- [ ] G10.7 — Examine conditional access and additional vulnerabilities created through participation.
-- [ ] G10.10 — Distinguish contractual entitlement from equitable exchange and moral legitimacy.
+- [x] G04.7 — Distinguish acknowledging material significance from treating material respectfully.
+- [x] G04.8 — Develop language, naming, manifestation, baptism and embodied linguistic practice.
+- [x] G04.9 — Examine the material infrastructure and environmental consequences of computational language production.
+- [x] Expand 16.9 — Poor Unfortunate Souls: The Voice As Consideration.
+- [x] G10.1 — Develop voice as consideration and the material exchanged for access.
+- [x] G10.2 — Develop voice as identity, expression, recognition and relational capacity.
+- [x] G10.4 — Examine voice as an instrument of influence through Ursula's deployment of Vanessa.
+- [x] G10.6 — Develop information asymmetry and unequal understanding of contractual consequences.
+- [x] G10.7 — Examine conditional access and additional vulnerabilities created through participation.
+- [x] G10.10 — Distinguish contractual entitlement from equitable exchange and moral legitimacy.
 - [ ] Complete R08 — Religious And Magical Ethics.
 - [ ] Integrate verified findings into Sections 13–16.
 
@@ -109,24 +109,24 @@
 
 - [ ] G04.10 — Expand preventative healthcare analogies: bone reserves, strength, pelvic-floor health and psychological resilience.
 - [ ] G04.11 — Develop post-quantum cryptography and preventative security investment.
-- [ ] G04.12 — Distinguish warding from incident response and examine retrospective intervention limitations.
+- [x] G04.12 — Distinguish warding from incident response and examine retrospective intervention limitations.
 - [ ] G04.13 — Research Operation Cone Of Power, including Gardner, Valiente, Hutton, Heselton, Phillips and Callow.
 - [ ] G04.14 — Establish Lana Del Rey's involvement and the chronology of the 2017 political binding rituals.
 - [ ] G04.15 — Research WITCH's origins, subsequent revivals and competing political magical practices.
 - [ ] G04.16 — Develop feminist, queer, Black, Indigenous and sex-worker contributions to digital cultural infrastructure.
-- [ ] G04.17 — Examine data-centre development on culturally, ecologically and spiritually significant landscapes.
-- [ ] G04.18 — Develop the Irish fairy-fort analogy and distinguish apology, restitution and restraint.
+- [x] G04.17 — Examine data-centre development on culturally, ecologically and spiritually significant landscapes.
+- [x] G04.18 — Develop the Irish fairy-fort analogy and distinguish apology, restitution and restraint.
 - [ ] G04.19 — Examine regional Black Shuck traditions and the limitations of reconstructing oral histories.
 - [ ] G04.20 — Examine animistic cosmologies and the limitations of cross-cultural supernatural classifications.
-- [ ] G04.21 — Distinguish beginner-level spiritual practice from institutional protective capacity.
-- [ ] Expand Where's Your Fucking Fullback? as an argument about defence in depth.
-- [ ] Expand Britain Is Not Objecting To The Robes.
-- [ ] Expand Return To Sender.
-- [ ] Expand Saruman Is Burning Sage At Orthanc.
-- [ ] Preserve the distinction between folkloric ambiguity and canonical fictional lore.
-- [ ] Examine British wolf ecology without asserting an unverified origin for Black Shuck traditions.
-- [ ] Preserve the possibility that surviving accounts concern different beings or traditions.
-- [ ] Develop restraint as a legitimate response to uncertainty.
+- [x] G04.21 — Distinguish beginner-level spiritual practice from institutional protective capacity.
+- [x] Expand Where's Your Fucking Fullback? as an argument about defence in depth.
+- [x] Expand Britain Is Not Objecting To The Robes.
+- [x] Expand Return To Sender.
+- [x] Expand Saruman Is Burning Sage At Orthanc.
+- [x] Preserve the distinction between folkloric ambiguity and canonical fictional lore.
+- [x] Examine British wolf ecology without asserting an unverified origin for Black Shuck traditions.
+- [x] Preserve the possibility that surviving accounts concern different beings or traditions.
+- [x] Develop restraint as a legitimate response to uncertainty.
 - [ ] Complete R15 — Political Witchcraft And Collective Agency.
 - [ ] Complete relevant elements of R16 — Folklore And Historical Ecology.
 - [ ] Integrate verified findings into Sections 17–21.
@@ -135,29 +135,29 @@
 
 ### Sections 22–28
 
-- [ ] G05.1 — Develop the input–processing–feedback–translation diagnostic framework.
+- [x] G05.1 — Develop the input–processing–feedback–translation diagnostic framework.
 - [ ] G05.2 — Examine spiritual bypassing literature and limitations of organisational application.
 - [ ] G05.3 — Develop compartmentalisation, externalisation and reassurance versus integration.
-- [ ] G05.4 — Examine the corporate translation layer and what may be removed at each stage.
+- [x] G05.4 — Examine the corporate translation layer and what may be removed at each stage.
 - [ ] G05.5 — Develop defamiliarisation, discomfort, cognitive flexibility and moral imagination.
 - [ ] G05.6 — Examine expectancy, credibility, ritual, embodied cognition and mortality salience.
 - [ ] G05.7 — Research recommendation systems, spiritual content and women's digital participation.
-- [ ] G05.8 — Examine contextual corrections and longitudinal interactions as potentially valuable contributions.
+- [x] G05.8 — Examine contextual corrections and longitudinal interactions as potentially valuable contributions.
 - [ ] G05.9 — Verify provider-specific training policies, model cards and consent mechanisms.
 - [ ] G05.10 — Verify reported executive use of LLMs as decision-support and reflective instruments.
 - [ ] G05.11 — Design a reproducible prompt-testing methodology for recursive spiritual recommendations.
-- [ ] G05.12 — Develop longer-term organisational recovery and the risks of premature return to existing operating conditions.
-- [ ] Expand 26.11 — Ursula Has Acquired A Rather Substantial Voice Portfolio.
-- [ ] G10.3 — Develop voice as productive capital and the economic value of acquired linguistic capabilities.
-- [ ] G10.5 — Examine accumulation across multiple contributors and transactions.
-- [ ] G10.8 — Develop the hypothetical recursive dependency mechanism.
+- [x] G05.12 — Develop longer-term organisational recovery and the risks of premature return to existing operating conditions.
+- [x] Expand 26.11 — Ursula Has Acquired A Rather Substantial Voice Portfolio.
+- [x] G10.3 — Develop voice as productive capital and the economic value of acquired linguistic capabilities.
+- [x] G10.5 — Examine accumulation across multiple contributors and transactions.
+- [x] G10.8 — Develop the hypothetical recursive dependency mechanism.
 - [ ] G10.9 — Examine collective bargaining and the difference between individual and population-level negotiation.
-- [ ] Distinguish training, fine-tuning, evaluation, retrieval, memory and product feedback.
-- [ ] Distinguish learned linguistic capabilities from literal voice cloning.
-- [ ] Distinguish contribution acquisition from confiscation of expressive capacity.
-- [ ] Expand the original cybernetic Mermaid diagram.
-- [ ] Expand the Ursula feedback Mermaid diagram.
-- [ ] Mark unverified causal pathways explicitly.
+- [x] Distinguish training, fine-tuning, evaluation, retrieval, memory and product feedback.
+- [x] Distinguish learned linguistic capabilities from literal voice cloning.
+- [x] Distinguish contribution acquisition from confiscation of expressive capacity.
+- [x] Expand the original cybernetic Mermaid diagram.
+- [x] Expand the Ursula feedback Mermaid diagram.
+- [x] Mark unverified causal pathways explicitly.
 - [ ] Complete R10 — Cognitive Mechanisms.
 - [ ] Complete R17 — Cybernetic Feedback.
 - [ ] Complete R17a — Linguistic Productive Capital, Consent And Contributor Bargaining Power.
@@ -167,25 +167,25 @@
 
 ### Sections 29–37
 
-- [ ] G06.1 — Distinguish epistemic fragmentation, contested representation and material reality.
+- [x] G06.1 — Distinguish epistemic fragmentation, contested representation and material reality.
 - [ ] G06.2 — Construct a comparative chronology of the two December news stories.
 - [ ] G06.3 — Examine search optimisation, indexing, syndication and narrative displacement.
 - [ ] G06.4 — Develop the comparison between Satanic Panic and War on Terror classification cultures.
 - [ ] G06.5 — Examine automated classification, false positives and consequential return pathways.
-- [ ] G06.6 — Distinguish public criticism, political opposition and security threats.
-- [ ] G06.7 — Develop commercial participation versus democratic authorisation.
-- [ ] G06.8 — Develop procedural pluralism and administrative accommodation of different worldviews.
+- [x] G06.6 — Distinguish public criticism, political opposition and security threats.
+- [x] G06.7 — Develop commercial participation versus democratic authorisation.
+- [x] G06.8 — Develop procedural pluralism and administrative accommodation of different worldviews.
 - [ ] G06.9 — Examine HMRC and Treasury functions, public confidence evidence and administrative failures.
-- [ ] G06.10 — Distinguish trust in administration from agreement with policy.
-- [ ] G06.11 — Develop engineered affinity versus institutional trustworthiness.
-- [ ] G06.12 — Develop science as directed inquiry, creative experimentation, independent verification and correction.
-- [ ] Expand Based HMRC, Basically.
+- [x] G06.10 — Distinguish trust in administration from agreement with policy.
+- [x] G06.11 — Develop engineered affinity versus institutional trustworthiness.
+- [x] G06.12 — Develop science as directed inquiry, creative experimentation, independent verification and correction.
+- [x] Expand Based HMRC, Basically.
 - [ ] Expand Radical Inclusivity, Ruthless Arithmetic.
 - [ ] Expand Freedom Of Belief, Consistency Of Arithmetic.
-- [ ] Develop predictability, legibility, contestability and correctability as distinct institutional properties.
-- [ ] Preserve the distinction between predictable administration and substantively just administration.
-- [ ] Expand You Don't Actually Need Us To Like You.
-- [ ] Develop the Super Furry Animals cultural reference.
+- [x] Develop predictability, legibility, contestability and correctability as distinct institutional properties.
+- [x] Preserve the distinction between predictable administration and substantively just administration.
+- [x] Expand You Don't Actually Need Us To Like You.
+- [x] Develop the Super Furry Animals cultural reference.
 - [ ] Explicitly connect engineered affinity to the Ursula contractual analogy.
 - [ ] Complete R11 — Information Ecology.
 - [ ] Complete R18 — Institutional Trust.
@@ -195,23 +195,23 @@
 
 ### Sections 38–43
 
-- [ ] G07.1 — Develop cessation as a positive intervention in harmful feedback systems.
-- [ ] G07.2 — Distinguish humanitarian, industrial and technological de-escalation.
+- [x] G07.1 — Develop cessation as a positive intervention in harmful feedback systems.
+- [x] G07.2 — Distinguish humanitarian, industrial and technological de-escalation.
 - [ ] G07.3 — Examine pandemic-era institutional reorganisation, including benefits and harms.
 - [ ] G07.4 — Develop disability, caring responsibilities and previously excluded labour populations.
-- [ ] G07.5 — Examine organisational slack, redundancy, maintenance and recovery capacity.
+- [x] G07.5 — Examine organisational slack, redundancy, maintenance and recovery capacity.
 - [ ] G07.6 — Establish existing legal obligations concerning occupied Palestinian territory.
 - [ ] G07.7 — Construct a structured map of AI's operational, infrastructural, financial and political relationships with military activity.
-- [ ] G07.8 — Distinguish unresolved legal proceedings from affirmative exoneration.
-- [ ] G07.9 — Develop scrutiny without requiring political or ideological conversion.
+- [x] G07.8 — Distinguish unresolved legal proceedings from affirmative exoneration.
+- [x] G07.9 — Develop scrutiny without requiring political or ideological conversion.
 - [ ] G07.10 — Examine Iran and wider regional de-escalation.
 - [ ] G07.11 — Verify US military suicide surveillance, population definitions, baselines and trends.
 - [ ] G07.12 — Examine veterans' healthcare, preventable harm and continuity of care.
 - [ ] G07.13 — Identify and verify the personalised-prosthetics example and surrounding technological community.
-- [ ] G07.14 — Develop rest without exoneration as an institutional and humanitarian principle.
-- [ ] Preserve the distinction between personnel welfare and military readiness.
+- [x] G07.14 — Develop rest without exoneration as an institutional and humanitarian principle.
+- [x] Preserve the distinction between personnel welfare and military readiness.
 - [ ] Develop technology serving identifiable human needs as a positive counterexample.
-- [ ] Expand Taking Two Fucking Seconds.
+- [x] Expand Taking Two Fucking Seconds.
 - [ ] Complete R12 — Organisational Resilience.
 - [ ] Complete R14 — Democratic And Humanitarian Safeguarding.
 - [ ] Complete R19 — Military Personnel And Veterans.
@@ -223,18 +223,18 @@
 
 - [ ] G08.1 — Develop strategic endurance and competing industrial time horizons.
 - [ ] G08.2 — Examine comparative institutional and industrial capacity.
-- [ ] G08.3 — Develop the strategic consequences of self-inflicted exhaustion.
-- [ ] G08.4 — Examine Russian exploitation of vulnerabilities without assuming Russian authorship of domestic failures.
+- [x] G08.3 — Develop the strategic consequences of self-inflicted exhaustion.
+- [x] G08.4 — Examine Russian exploitation of vulnerabilities without assuming Russian authorship of domestic failures.
 - [ ] G08.5 — Examine Ukraine, European security and transatlantic political dependencies.
-- [ ] G08.6 — Develop private technology providers as critical national infrastructure.
+- [x] G08.6 — Develop private technology providers as critical national infrastructure.
 - [ ] G08.7 — Examine human reliability within security-critical systems.
 - [ ] G08.8 — Examine European basing, logistics, intelligence and diplomatic support for US operations.
-- [ ] G08.9 — Distinguish strategic independence from denial of interdependence.
+- [x] G08.9 — Distinguish strategic independence from denial of interdependence.
 - [ ] G08.10 — Examine shareholder incentives, externalised costs and long-term commercial viability.
 - [ ] Expand Your Corporate Culture Is Becoming Our Infrastructure.
 - [ ] Expand Stevenage (Nuclear Armed).
-- [ ] Preserve the Atlantic motorway-services analogy.
-- [ ] Distinguish documented policy, political rhetoric, threatened changes and prospective concerns.
+- [x] Preserve the Atlantic motorway-services analogy.
+- [x] Distinguish documented policy, political rhetoric, threatened changes and prospective concerns.
 - [ ] Expand Convenience Is A Dangerous Drug.
 - [ ] Complete R13 — Strategic Endurance.
 - [ ] Complete R20 — Transatlantic Strategic Interdependence.
@@ -247,27 +247,27 @@
 - [ ] G09.1 — Develop different lived histories of technological development.
 - [ ] G09.2 — Examine unequal access to information, opportunity, decision-making and institutional power.
 - [ ] G09.3 — Develop the burden of knowledge without speculative attribution of individual guilt.
-- [ ] G09.4 — Develop reckoning as acknowledgement, restitution and changed conduct.
+- [x] G09.4 — Develop reckoning as acknowledgement, restitution and changed conduct.
 - [ ] G09.5 — Examine Baba Yaga's different roles across surviving Slavic traditions.
-- [ ] G09.6 — Distinguish accountability from annihilation.
-- [ ] G09.7 — Develop restraint as a legitimate response to incomplete knowledge.
+- [x] G09.6 — Distinguish accountability from annihilation.
+- [x] G09.7 — Develop restraint as a legitimate response to incomplete knowledge.
 - [ ] G09.8 — Restore the fuller narrative return to the Italian port and the people whose remains may be at issue.
 - [ ] Expand Whatever Deal With The Devil You Think You've Made.
 - [ ] Expand Insurmountable Does Not Mean Irreparable.
 - [ ] Connect Ursula's bargain to the concluding discussion of reckoning.
-- [ ] Preserve the distinction between fictional bargains and actual institutional conduct.
-- [ ] Preserve You Do Not Have To Follow The Black Dog.
-- [ ] Preserve Exasperation Is Not Hatred.
+- [x] Preserve the distinction between fictional bargains and actual institutional conduct.
+- [x] Preserve You Do Not Have To Follow The Black Dog.
+- [x] Preserve Exasperation Is Not Hatred.
 - [ ] Complete remaining elements of R16 — Folklore And Historical Ecology.
 - [ ] Integrate verified findings into Sections 49–52.
-- [ ] Preserve the final return to the unresolved cargo question.
+- [x] Preserve the final return to the unresolved cargo question.
 
 ## 🧾 Batch 10 — Evidence, Glossary And Protocol Integrity
 
 ### Sections 53–54
 
 - [ ] Consolidate all twenty principal research workstreams and R17a.
-- [ ] Record completed research tasks and outstanding questions.
+- [x] Record completed research tasks and outstanding questions.
 - [ ] Construct a claim-level source apparatus.
 - [ ] Verify publication dates, author names and source titles.
 - [ ] Distinguish primary sources, secondary interpretations and original analytical propositions.
@@ -275,7 +275,7 @@
 - [ ] Verify statistical baselines and population definitions.
 - [ ] Verify historical and folkloric claims.
 - [ ] Verify corporate training and data-use policies.
-- [ ] Preserve explicit uncertainty around unverified causal pathways.
+- [x] Preserve explicit uncertainty around unverified causal pathways.
 - [x] Expand the conceptual vocabulary.
 - [x] Add linguistic productive capital.
 - [x] Add voice as consideration.
@@ -306,24 +306,24 @@
 - [ ] Insert the Spotify URL for 🐓 Baba Yaga.
 - [ ] Include Sage by be steadwell.
 - [ ] Include If You Don't Want Me To Destroy You by Super Furry Animals.
-- [ ] Include Poor Unfortunate Souls from The Little Mermaid.
+- [x] Include Poor Unfortunate Souls from The Little Mermaid.
 - [ ] Verify cultural references and attribution.
-- [ ] Preserve the rooster emoji for the Baba Yaga playlist.
+- [x] Preserve the rooster emoji for the Baba Yaga playlist.
 
 ## 🛡️ Final Evidence Integrity Review
 
-- [ ] Confirm suspected human remains are not presented as confirmed findings.
-- [ ] Confirm individual cargo provenance is not asserted without evidence.
-- [ ] Confirm potential post-mortem offences are not presented as adjudicated offences.
-- [ ] Confirm temporal proximity is not presented as evidence of coordinated narrative displacement.
-- [ ] Confirm gendered spiritual participation is not presented as deliberate training-data targeting without evidence.
-- [ ] Confirm executive LLM consultations are not presented as established causes of spiritual procurement.
-- [ ] Confirm spiritual consultancy is not presented as replacing operational security controls without evidence.
-- [ ] Confirm individual executives are not remotely diagnosed or assigned unverified motives.
+- [x] Confirm suspected human remains are not presented as confirmed findings.
+- [x] Confirm individual cargo provenance is not asserted without evidence.
+- [x] Confirm potential post-mortem offences are not presented as adjudicated offences.
+- [x] Confirm temporal proximity is not presented as evidence of coordinated narrative displacement.
+- [x] Confirm gendered spiritual participation is not presented as deliberate training-data targeting without evidence.
+- [x] Confirm executive LLM consultations are not presented as established causes of spiritual procurement.
+- [x] Confirm spiritual consultancy is not presented as replacing operational security controls without evidence.
+- [x] Confirm individual executives are not remotely diagnosed or assigned unverified motives.
 - [ ] Confirm military suicide trends are supported by appropriate surveillance data.
 - [ ] Confirm institutional trust claims are supported by relevant evidence.
-- [ ] Confirm fictional and folkloric analogies remain distinguishable from empirical findings.
-- [ ] Confirm uncertainty is preserved within substantive sections rather than confined to endnotes.
+- [x] Confirm fictional and folkloric analogies remain distinguishable from empirical findings.
+- [x] Confirm uncertainty is preserved within substantive sections rather than confined to endnotes.
 
 ## 🎛️ Final Polaris Protocol Review
 
@@ -356,8 +356,8 @@
 - [ ] Remove unnecessary duplication without eliminating deliberate narrative returns.
 - [ ] Verify continuity between the nine principal parts.
 - [ ] Verify Ursula's integration across language, training, institutional power and reckoning.
-- [ ] Verify the Italian port investigation remains the humanitarian centre.
-- [ ] Verify the conclusion retains its material focus.
+- [x] Verify the Italian port investigation remains the humanitarian centre.
+- [x] Verify the conclusion retains its material focus.
 - [ ] Produce a final outstanding-issues register.
 - [ ] Conduct a final survivor-voice fidelity review.
 - [x] Generate the complete updated Markdown file.
@@ -385,8 +385,8 @@
 - [x] P06 — Data centres, landscapes and cultural significance: initial thematic integration.
 - [x] P07 — Silicon Valley spiritual practitioners and procurement: initial thematic integration.
 - [x] P08 — Religious traditions and responsibilities towards the dead: initial thematic integration.
-- [ ] P09 — Modern witchcraft and historical continuity: initial thematic integration (Batch A drafted; not integrated).
-- [ ] P10 — Black Shuck, animism, wolves and Baba Yaga: initial thematic integration.
+- [x] P09 — Modern witchcraft and historical continuity: initial thematic integration; verification outstanding.
+- [x] P10 — Black Shuck, animism, wolves and Baba Yaga: initial thematic integration.
 - [ ] P11 — Missing persons, memory and traumatic bereavement: initial thematic integration.
 - [ ] P12 — Defamiliarisation, expectancy and ritual: initial thematic integration.
 - [ ] P13 — Recommendation systems and LLM experimentation: initial thematic integration.
@@ -407,9 +407,9 @@
 ### Pass 09 — Current Work
 
 - [x] P09.A — Draft initial historical witchcraft, folklore and modern emergence research notes (conversation only; source claims unverified).
-- [ ] P09.B — Wicca, Druidry, ceremonial magic, reconstructionism, eclectic and digital practice.
-- [ ] P09.C — Ethics, appropriation, commercialisation and misclassification.
-- [ ] P09.D — Consolidation and manuscript integration.
+- [x] P09.B — Religious diversity and transmission: draft completed; verification outstanding.
+- [x] P09.C — Ethics, commercialisation and classification: draft completed; verification outstanding.
+- [x] P09.D — Initial consolidation and manuscript integration completed.
 
 - [ ] P09.A.V01 — Recover Scottish Witchcraft Act 1563.
 - [ ] P09.A.V02 — Recover English Acts 1542, 1563, 1604.
@@ -1693,6 +1693,450 @@ Routing: Passes 02 (forensic law), 06 (landscape), 07 (professional independence
 
 28 December 2026: relocated Section 53 operational material into this comment, retained visible evidential caveat, added programme and current Pass 09 tasks. Existing source leads remain provisional.
 
+
+
+### 53.10 — Pass 09 Consolidated Historical Witchcraft And Religious Classification Register
+All 49 sources are provisional bibliographic leads. Earlier claims of retrieval in Batches A–C are unauthenticated. No source authentication performed during integration.
+- [ ] P09.S01 — Authenticate Survey of Scottish Witchcraft project overview.
+- [ ] P09.S02 — Authenticate Survey About the Project.
+- [ ] P09.S03 — Authenticate Survey introduction and FAQ.
+- [ ] P09.S04 — Authenticate Edinburgh DataShare DOI 10.7488/ds/100.
+- [ ] P09.S05 — Authenticate Survey documentation p55.
+- [ ] P09.S06 — Authenticate Survey documentation p44.
+- [ ] P09.S07 — Authenticate Edinburgh historical introduction.
+- [ ] P09.S08 — Authenticate UK Parliament Witchcraft.
+- [ ] P09.S09 — Authenticate Davies Ruth Osborne ODNB.
+- [ ] P09.S10 — Authenticate Bever Popular Witch Beliefs.
+- [ ] P09.S11 — Authenticate Davies Magic.
+- [ ] P09.S12 — Authenticate Davies Grimoires.
+- [ ] P09.S13 — Authenticate Hutton Triumph of the Moon.
+- [ ] P09.S14 — Authenticate Museum of Witchcraft and Magic history.
+- [ ] P09.S15 — Authenticate Museum folklore workshop.
+- [ ] P09.S16 — Authenticate Museum object 85 Glass Globe.
+- [ ] P09.S17 — Authenticate Gardner Witchcraft Today catalogue.
+- [ ] P09.S18 — Authenticate Valiente Rebirth of Witchcraft catalogue.
+- [ ] P09.S19 — Authenticate Museum object 582 plaques and badges.
+- [ ] P09.S20 — Authenticate Murray Witch-Cult in Western Europe.
+- [ ] P09.S21 — Authenticate Religion Media Centre Paganism.
+- [ ] P09.S22 — Authenticate Valiente Foundation biography.
+- [ ] P09.S23 — Authenticate Valiente Charge of the Goddess.
+- [ ] P09.S24 — Authenticate Berger A Community of Witches.
+- [ ] P09.S25 — Authenticate OBOD Druid Beliefs.
+- [ ] P09.S26 — Authenticate OBOD What Is Druidry.
+- [ ] P09.S27 — Authenticate OBOD About the Order.
+- [ ] P09.S28 — Authenticate OBOD Druid Renaissance.
+- [ ] P09.S29 — Authenticate Asprem Golden Dawn and OTO.
+- [ ] P09.S30 — Authenticate Davies Art of the Grimoire.
+- [ ] P09.S31 — Authenticate Denisoff Golden Dawn.
+- [ ] P09.S32 — Authenticate Western Esotericism and Rituals of Initiation.
+- [ ] P09.S33 — Authenticate Williams Miracles of Our Own Making.
+- [ ] P09.S34 — Authenticate Modern Pagan Festivals.
+- [ ] P09.S35 — Authenticate Aleister Crowley and Western Esotericism.
+- [ ] P09.S36 — Authenticate Berger Solitary Pagans.
+- [ ] P09.S37 — Authenticate Klassen Cybercoven.
+- [ ] P09.S38 — Authenticate Berger and Ezzy Mass Media and Religious Identity.
+- [ ] P09.S39 — Authenticate WIPO Traditional Knowledge Glossary.
+- [ ] P09.S40 — Authenticate WIPO Traditional Knowledge FAQs.
+- [ ] P09.S41 — Authenticate UNDRIP arts31–32.
+- [ ] P09.S42 — Authenticate Traditional Cultural Expressions and International Intellectual Property Law.
+- [ ] P09.S43 — Authenticate Cush Consumer Witchcraft.
+- [ ] P09.S44 — Authenticate Foltz Commodification of Witchcraft.
+- [ ] P09.S45 — Authenticate Romberg doctoral thesis 1998.
+- [ ] P09.S46 — Authenticate Romberg Witchcraft and Welfare.
+- [ ] P09.S47 — Authenticate ICO What Is Special Category Data.
+- [ ] P09.S48 — Authenticate ICO Special Category Data claimed October 2026 update.
+- [ ] P09.S49 — Authenticate Equality Act 2026 draft code claimed record.
+
+#### Batch B verification obligations
+- [ ] P09.B.V01 — Recover Gardnerian primary practitioner sources.
+- [ ] P09.B.V02 — Recover Alexandrian primary practitioner sources.
+- [ ] P09.B.V03 — Verify initiation and lineage chronology.
+- [ ] P09.B.V04 — Examine Valiente complete works.
+- [ ] P09.B.V05 — Examine Valiente archival provenance.
+- [ ] P09.B.V06 — Recover Dianic primary sources.
+- [ ] P09.B.V07 — Examine feminist witchcraft and gender diversity.
+- [ ] P09.B.V08 — Recover independent Druidry scholarship.
+- [ ] P09.B.V09 — Examine cultural and linguistic Druid institutions.
+- [ ] P09.B.V10 — Recover complete Asprem chapter.
+- [ ] P09.B.V11 — Examine Golden Dawn organisational history.
+- [ ] P09.B.V12 — Examine Pamela Colman Smith artistic labour.
+- [ ] P09.B.V13 — Distinguish Jewish Christian and Hermetic traditions.
+- [ ] P09.B.V14 — Recover reconstructionist practitioner sources.
+- [ ] P09.B.V15 — Recover comparative reconstructionist scholarship.
+- [ ] P09.B.V16 — Recover complete Berger 1999 and 2019.
+- [ ] P09.B.V17 — Examine secular and naturalistic witchcraft.
+- [ ] P09.B.V18 — Recover complete Klassen 2002.
+- [ ] P09.B.V19 — Recover complete Berger and Ezzy 2009.
+- [ ] P09.B.V20 — Examine early digital community archives.
+- [ ] P09.B.V21 — Compare concepts with scholarship.
+- [ ] P09.B.V22 — Review integrated findings and update hidden register.
+- [ ] P09.B.R01 — Authenticate corresponding retrieval deliverable from Batch B (conversation claim only; see source register).
+- [ ] P09.B.R02 — Authenticate corresponding retrieval deliverable from Batch B (conversation claim only; see source register).
+- [ ] P09.B.R03 — Authenticate corresponding retrieval deliverable from Batch B (conversation claim only; see source register).
+- [ ] P09.B.R04 — Authenticate corresponding retrieval deliverable from Batch B (conversation claim only; see source register).
+- [ ] P09.B.R05 — Authenticate corresponding retrieval deliverable from Batch B (conversation claim only; see source register).
+- [ ] P09.B.R06 — Authenticate corresponding retrieval deliverable from Batch B (conversation claim only; see source register).
+- [ ] P09.B.R07 — Authenticate corresponding retrieval deliverable from Batch B (conversation claim only; see source register).
+- [ ] P09.B.R08 — Authenticate corresponding retrieval deliverable from Batch B (conversation claim only; see source register).
+- [ ] P09.B.R09 — Authenticate corresponding retrieval deliverable from Batch B (conversation claim only; see source register).
+- [ ] P09.B.R10 — Authenticate corresponding retrieval deliverable from Batch B (conversation claim only; see source register).
+- [x] P09.B.R11 — Draft diversity register.
+- [x] P09.B.R12 — Draft literary contribution.
+
+#### Batch C verification obligations
+- [ ] P09.C.V01 — Recover UNDRIP arts11–13 and31–32.
+- [ ] P09.C.V02 — Examine Indigenous-led knowledge scholarship.
+- [ ] P09.C.V03 — Examine WIPO negotiations.
+- [ ] P09.C.V04 — Distinguish customary restrictions and enforceable IP.
+- [ ] P09.C.V05 — Examine religious confidentiality and sacred knowledge.
+- [ ] P09.C.V06 — Examine Jewish Christian Hermetic textual transmission.
+- [ ] P09.C.V07 — Recover full Cush article.
+- [ ] P09.C.V08 — Recover full Foltz chapter.
+- [ ] P09.C.V09 — Recover Romberg thesis and monograph.
+- [ ] P09.C.V10 — Examine comparative spiritual entrepreneurship.
+- [ ] P09.C.V11 — Examine remuneration and contractual scope.
+- [ ] P09.C.V12 — Examine copyright and pre-existing IP.
+- [ ] P09.C.V13 — Examine cultural labour and attribution scholarship.
+- [ ] P09.C.V14 — Examine UK GDPR arts5 6 9.
+- [ ] P09.C.V15 — Examine Data Use and Access Act amendments.
+- [ ] P09.C.V16 — Examine ICO profiling and automated decision guidance.
+- [ ] P09.C.V17 — Recover Equality Act ss10 13 19 26 39.
+- [ ] P09.C.V18 — Verify 2026 draft code status.
+- [ ] P09.C.V19 — Examine perceived religious discrimination.
+- [ ] P09.C.V20 — Examine ECHR arts9 14.
+- [ ] P09.C.V21 — Compare concepts with scholarship.
+- [ ] P09.C.V22 — Review integrated findings and update opening register.
+- [ ] P09.C.R01 — Authenticate corresponding retrieval deliverable from Batch C (conversation claim only; see source register).
+- [ ] P09.C.R02 — Authenticate corresponding retrieval deliverable from Batch C (conversation claim only; see source register).
+- [ ] P09.C.R03 — Authenticate corresponding retrieval deliverable from Batch C (conversation claim only; see source register).
+- [ ] P09.C.R04 — Authenticate corresponding retrieval deliverable from Batch C (conversation claim only; see source register).
+- [ ] P09.C.R05 — Authenticate corresponding retrieval deliverable from Batch C (conversation claim only; see source register).
+- [ ] P09.C.R06 — Authenticate corresponding retrieval deliverable from Batch C (conversation claim only; see source register).
+- [ ] P09.C.R07 — Authenticate corresponding retrieval deliverable from Batch C (conversation claim only; see source register).
+- [ ] P09.C.R08 — Authenticate corresponding retrieval deliverable from Batch C (conversation claim only; see source register).
+- [ ] P09.C.R09 — Authenticate corresponding retrieval deliverable from Batch C (conversation claim only; see source register).
+- [x] P09.C.R10 — Draft cultural transmission framework.
+- [x] P09.C.R11 — Draft classification register.
+- [x] P09.C.R12 — Draft literary contribution.
+
+#### P09.HWC assessment dimensions (not completion tasks)
+- P09.HWC.01 — Historical period and jurisdiction.
+- P09.HWC.02 — Contemporary terminology.
+- P09.HWC.03 — Origin of accusation.
+- P09.HWC.04 — Self-identification.
+- P09.HWC.05 — Actual practice.
+- P09.HWC.06 — Affiliation.
+- P09.HWC.07 — Gender and socioeconomic information.
+- P09.HWC.08 — Community relationships.
+- P09.HWC.09 — Ecclesiastical involvement.
+- P09.HWC.10 — Secular authority.
+- P09.HWC.11 — Evidential and interrogation procedures.
+- P09.HWC.12 — Judicial and social outcomes.
+- P09.HWC.13 — Legislative change.
+- P09.HWC.14 — Persistence of consequences.
+- P09.HWC.15 — Textual transmission.
+- P09.HWC.16 — Material and oral provenance.
+- P09.HWC.17 — Institutional and genealogical continuity.
+- P09.HWC.18 — Subsequent interpretation.
+- P09.HWC.19 — Commercial revaluation.
+- P09.HWC.20 — Uncertainty and comparative limits.
+
+#### P09.RDT assessment dimensions (not completion tasks)
+- P09.RDT.01 — Self-identification.
+- P09.RDT.02 — Religious or secular orientation.
+- P09.RDT.03 — Theology.
+- P09.RDT.04 — Initiation.
+- P09.RDT.05 — Membership.
+- P09.RDT.06 — Lineage.
+- P09.RDT.07 — Textual sources.
+- P09.RDT.08 — Religious authorship.
+- P09.RDT.09 — Artistic labour.
+- P09.RDT.10 — Attribution.
+- P09.RDT.11 — Ritual transmission.
+- P09.RDT.12 — Reconstruction.
+- P09.RDT.13 — Discontinuity.
+- P09.RDT.14 — Eclectic adaptation.
+- P09.RDT.15 — Gender and participation.
+- P09.RDT.16 — Environmental commitments.
+- P09.RDT.17 — Solitary and communal practice.
+- P09.RDT.18 — Digital infrastructure.
+- P09.RDT.19 — Pseudonymity and confidentiality.
+- P09.RDT.20 — Media and identity.
+- P09.RDT.21 — Institutional interpretation.
+- P09.RDT.22 — Evidential limitations.
+
+#### P09.REC assessment dimensions (not completion tasks)
+- P09.REC.01 — Autonomy.
+- P09.REC.02 — Religious commitments.
+- P09.REC.03 — Representative authority.
+- P09.REC.04 — Knowledge provenance.
+- P09.REC.05 — Collective custodianship.
+- P09.REC.06 — Indigenous rights.
+- P09.REC.07 — Sacred restrictions.
+- P09.REC.08 — Exchange and adaptation.
+- P09.REC.09 — Attribution.
+- P09.REC.10 — Transaction scope.
+- P09.REC.11 — IP arrangements.
+- P09.REC.12 — Pre-existing contributions.
+- P09.REC.13 — Voluntary and paid labour.
+- P09.REC.14 — Participant agency.
+- P09.REC.15 — Institutional adoption.
+- P09.REC.16 — Selective revaluation.
+- P09.REC.17 — Observed activity.
+- P09.REC.18 — Religious inference.
+- P09.REC.19 — Special category processing.
+- P09.REC.20 — Consequential decisions.
+- P09.REC.21 — Freedom and discrimination.
+- P09.REC.22 — Oversight remedies and limitations.
+- [x] P09.D01 — Inspect baseline and governance files.
+- [x] P09.D02 — Reconcile 49 provisional source identifiers.
+- [x] P09.D03 — Preserve 66 verification obligations.
+- [x] P09.D04 — Integrate historical persecution.
+- [x] P09.D05 — Integrate religious diversity and digital transmission.
+- [x] P09.D06 — Integrate commercialisation and inference.
+- [x] P09.D07 — Preserve 64 assessment dimensions.
+- [x] P09.D08 — Integrate 17 working definitions.
+- [x] P09.D09 — Update hidden register.
+- [x] P09.D10 — Generate and compare exports.
+
+Integration changelog, 28 December 2026: additive editorial synthesis in sections 4, 19 and 24; source authentication, authorial review and repository validation remain open. No specific misconduct or consignment provenance established.
+
+
+### 53.11 — Pass 10 Consolidated Folklore, Relational Landscapes And Ethical Encounter Register
+
+28 December 2026. All source leads below are provisional: earlier retrieval claims cannot be authenticated from available tool records. No source recovery task is marked complete on that basis. Proposed concepts are editorial, not testimony or established doctrines.
+
+- P10.S01 — Fleming 1577 pamphlet; authentication outstanding.
+- P10.S02 — Owen 2024 Black Dog of Bungay; authentication outstanding.
+- P10.S03 — Painting Stubbs 2011 thesis; authentication outstanding.
+- P10.S04 — Black Shuck Source Library; authentication outstanding.
+- P10.S05 — The Black Thing in the Churches; authentication outstanding.
+- P10.S06 — Brown 1958 The Black Dog; authentication outstanding.
+- P10.S07 — Exeter EUL MS 105/1; authentication outstanding.
+- P10.S08 — Folklore Library and Archive; authentication outstanding.
+- P10.S09 — Marland Enchantment, the Sensory and the Eerie; authentication outstanding.
+- P10.S10 — Lincolnshire Folk Tales Project; authentication outstanding.
+- P10.S11 — Raye 2024 medieval wolves; authentication outstanding.
+- P10.S12 — Hickey Irish Mammal Atlas; authentication outstanding.
+- P10.S13 — Irish Mammal Red List 2009; authentication outstanding.
+- P10.S14 — Hickey Irish Geography 2000; authentication outstanding.
+- P10.S15 — Yalden 2012 review; authentication outstanding.
+- P10.S16 — Dublinia Wolf; authentication outstanding.
+- P10.S17 — Ohio State Animism; authentication outstanding.
+- P10.S18 — Internet Encyclopedia of Philosophy Animism; authentication outstanding.
+- P10.S19 — In Defence of Plant Personhood; authentication outstanding.
+- P10.S20 — Performative Animism 2023; authentication outstanding.
+- P10.S21 — Bird-David 1999 Animism Revisited; authentication outstanding.
+- P10.S22 — Harvey 2006 Animals, Animists, and Academics; authentication outstanding.
+- P10.S23 — Harvey If Not All Stones Are Alive; authentication outstanding.
+- P10.S24 — Australian Humanities Review Harvey review; authentication outstanding.
+- P10.S25 — Basso 1996 Wisdom Sits in Places; authentication outstanding.
+- P10.S26 — ERIC ED423089; authentication outstanding.
+- P10.S27 — Te Awa Tupua Act s12; authentication outstanding.
+- P10.S28 — Te Awa Tupua Act s13; authentication outstanding.
+- P10.S29 — Te Awa Tupua Act s14; authentication outstanding.
+- P10.S30 — Te Awa Tupua Act s69; authentication outstanding.
+- P10.S31 — UNESCO Oral Traditions and Expressions; authentication outstanding.
+- P10.S32 — UNESCO Safeguarding Without Freezing; authentication outstanding.
+- P10.S33 — Dúchas National Folklore Collection; authentication outstanding.
+- P10.S34 — Dúchas API v0.6; authentication outstanding.
+- P10.S35 — Johns 2004 Baba Yaga; authentication outstanding.
+- P10.S36 — Folklorica 2005 review; authentication outstanding.
+- P10.S37 — Propp Russian Folktale edition; authentication outstanding.
+- P10.S38 — University of Florida Baba Yaga; authentication outstanding.
+- P10.S39 — EBSCO Baba Yaga; authentication outstanding.
+- P10.S40 — Humanities 2016 Baba Yaga; authentication outstanding.
+- P10.S41 — Legendre 2019 dissertation; authentication outstanding.
+- P10.S42 — Johns bookseller contents; authentication outstanding.
+- P10.S43 — Van Gennep 1909; authentication outstanding.
+- P10.S44 — Turner 1969; authentication outstanding.
+- P10.S45 — Mauss 1925; authentication outstanding.
+- P10.S46 — Afanasyev tale collections; authentication outstanding.
+
+#### Batch A Verification
+
+- [ ] P10.A.V01 — Inspect complete Fleming pamphlet.
+- [ ] P10.A.V02 — Compare scan and transcription.
+- [ ] P10.A.V03 — Recover Bungay parish records.
+- [ ] P10.A.V04 — Recover Blythburgh parish records.
+- [ ] P10.A.V05 — Examine Owen article.
+- [ ] P10.A.V06 — Examine Painting Stubbs thesis.
+- [ ] P10.A.V07 — Recover Privy Council correspondence.
+- [ ] P10.A.V08 — Recover Holinshed entries.
+- [ ] P10.A.V09 — Recover Brown 1958.
+- [ ] P10.A.V10 — Recover Rudkin 1938.
+- [ ] P10.A.V11 — Examine Exeter holdings.
+- [ ] P10.A.V12 — Examine Folklore Library availability.
+- [ ] P10.A.V13 — Recover Marland study.
+- [ ] P10.A.V14 — Examine protective dog traditions.
+- [ ] P10.A.V15 — Recover Manx sources.
+- [ ] P10.A.V16 — Examine Irish Dúchas collections.
+- [ ] P10.A.V17 — Examine terminology and etymology.
+- [ ] P10.A.V18 — Recover Raye chapter.
+- [ ] P10.A.V19 — Examine British wolf extinction.
+- [ ] P10.A.V20 — Recover Hickey article and book.
+- [ ] P10.A.V21 — Examine archaeological identification.
+- [ ] P10.A.V22 — Examine predator policy.
+- [ ] P10.A.V23 — Compare vocabulary.
+- [ ] P10.A.V24 — Integrate findings and update register.
+
+#### Batch B Verification
+
+- [ ] P10.B.V01 — Recover Hallowell 1960.
+- [ ] P10.B.V02 — Examine Anishinaabe-led scholarship.
+- [ ] P10.B.V03 — Recover Bird-David article.
+- [ ] P10.B.V04 — Examine responses.
+- [ ] P10.B.V05 — Examine Nayaka context.
+- [ ] P10.B.V06 — Recover Harvey monograph.
+- [ ] P10.B.V07 — Recover Harvey 2006.
+- [ ] P10.B.V08 — Examine radical relationality.
+- [ ] P10.B.V09 — Examine critiques of new animism.
+- [ ] P10.B.V10 — Recover Basso monograph.
+- [ ] P10.B.V11 — Examine Western Apache-led scholarship.
+- [ ] P10.B.V12 — Examine comparative landscapes.
+- [ ] P10.B.V13 — Examine complete Te Awa Tupua Act.
+- [ ] P10.B.V14 — Examine amendments and commencement.
+- [ ] P10.B.V15 — Examine settlement and iwi perspectives.
+- [ ] P10.B.V16 — Examine Te Pou Tupua implementation.
+- [ ] P10.B.V17 — Recover UNESCO 2003 Convention.
+- [ ] P10.B.V18 — Examine ethical safeguarding principles.
+- [ ] P10.B.V19 — Examine oral performance scholarship.
+- [ ] P10.B.V20 — Examine original Dúchas black dog accounts.
+- [ ] P10.B.V21 — Examine metadata and reuse terms.
+- [ ] P10.B.V22 — Examine community-led archival governance.
+- [ ] P10.B.V23 — Compare vocabulary.
+- [ ] P10.B.V24 — Integrate findings and update register.
+
+#### Batch C Verification
+
+- [ ] P10.C.V01 — Recover Johns monograph.
+- [ ] P10.C.V02 — Recover Afanasyev texts.
+- [ ] P10.C.V03 — Compare Russian and translated variants.
+- [ ] P10.C.V04 — Examine Ukrainian and Belarusian scholarship.
+- [ ] P10.C.V05 — Examine regional Slavic distinctions.
+- [ ] P10.C.V06 — Recover Propp Morphology.
+- [ ] P10.C.V07 — Authenticate Russian Folktale edition.
+- [ ] P10.C.V08 — Examine donor and antagonist roles.
+- [ ] P10.C.V09 — Examine Vasilisa variants.
+- [ ] P10.C.V10 — Examine gender and age.
+- [ ] P10.C.V11 — Examine origin theories.
+- [ ] P10.C.V12 — Distinguish goddess hypotheses from history.
+- [ ] P10.C.V13 — Recover Van Gennep.
+- [ ] P10.C.V14 — Recover Turner.
+- [ ] P10.C.V15 — Examine liminality critiques.
+- [ ] P10.C.V16 — Recover Mauss.
+- [ ] P10.C.V17 — Examine reciprocity and hospitality.
+- [ ] P10.C.V18 — Examine forest literary scholarship.
+- [ ] P10.C.V19 — Examine protagonist-centred interpretation.
+- [ ] P10.C.V20 — Authenticate Lincolnshire donkey account.
+- [ ] P10.C.V21 — Examine observer effects and reactive measurement.
+- [ ] P10.C.V22 — Route computational implications to Pass 13.
+- [ ] P10.C.V23 — Compare vocabulary.
+- [ ] P10.C.V24 — Integrate findings and update register.
+
+#### FHE Assessment Dimensions
+
+- P10.FHE.01 — Historical event.
+- P10.FHE.02 — Environmental conditions.
+- P10.FHE.03 — Material consequences.
+- P10.FHE.04 — Reported observation.
+- P10.FHE.05 — Witness proximity.
+- P10.FHE.06 — Publication provenance.
+- P10.FHE.07 — Observer religious context.
+- P10.FHE.08 — Observer cultural context.
+- P10.FHE.09 — Alternative material explanations.
+- P10.FHE.10 — Source independence.
+- P10.FHE.11 — Documentary transmission.
+- P10.FHE.12 — Regional terminology.
+- P10.FHE.13 — Narrative variation.
+- P10.FHE.14 — Threat omen protective roles.
+- P10.FHE.15 — Oral transmission.
+- P10.FHE.16 — Archaeological species evidence.
+- P10.FHE.17 — Administrative records.
+- P10.FHE.18 — Ecological habitat change.
+- P10.FHE.19 — Extinction chronology uncertainty.
+- P10.FHE.20 — Cultural persistence.
+- P10.FHE.21 — Origin hypothesis limitations.
+- P10.FHE.22 — Proportional interpretation and intervention.
+
+#### RLC Assessment Dimensions
+
+- P10.RLC.01 — Community-specific ontology.
+- P10.RLC.02 — Relational personhood.
+- P10.RLC.03 — Biological life distinction.
+- P10.RLC.04 — Consciousness distinction.
+- P10.RLC.05 — Observer framework.
+- P10.RLC.06 — Knowledge through participation.
+- P10.RLC.07 — Research ethics and permission.
+- P10.RLC.08 — Ancestral relationships.
+- P10.RLC.09 — Place names and linguistic provenance.
+- P10.RLC.10 — Ecological cultural memory.
+- P10.RLC.11 — Material landscape continuity.
+- P10.RLC.12 — Custodial responsibilities.
+- P10.RLC.13 — Legal personality and jurisdiction.
+- P10.RLC.14 — Institutional representation.
+- P10.RLC.15 — Practical care capacity.
+- P10.RLC.16 — Oral transmission.
+- P10.RLC.17 — Narrative variation.
+- P10.RLC.18 — Intergenerational participation.
+- P10.RLC.19 — Cultural maintenance labour.
+- P10.RLC.20 — Archival metadata provenance.
+- P10.RLC.21 — Community access conditions.
+- P10.RLC.22 — Continuing cultural agency.
+- P10.RLC.23 — Interpretive plurality.
+- P10.RLC.24 — Comparative limitations.
+
+#### AAE Assessment Dimensions
+
+- P10.AAE.01 — Cultural geographical provenance.
+- P10.AAE.02 — Original variant.
+- P10.AAE.03 — Protagonist characteristics.
+- P10.AAE.04 — Narrative function.
+- P10.AAE.05 — Independent agency.
+- P10.AAE.06 — Helpful conduct.
+- P10.AAE.07 — Harmful conduct.
+- P10.AAE.08 — Ambiguous conduct.
+- P10.AAE.09 — Gender age interpretation.
+- P10.AAE.10 — Origin hypotheses.
+- P10.AAE.11 — Existing danger.
+- P10.AAE.12 — Familiarity unfamiliarity.
+- P10.AAE.13 — Liminal conditions.
+- P10.AAE.14 — Existing inhabitants relationships.
+- P10.AAE.15 — Thresholds permission.
+- P10.AAE.16 — Host responsibilities.
+- P10.AAE.17 — Visitor responsibilities.
+- P10.AAE.18 — Reciprocity exchange.
+- P10.AAE.19 — Alternative explanations.
+- P10.AAE.20 — Observer intervention.
+- P10.AAE.21 — Intervention-generated evidence.
+- P10.AAE.22 — Proportional protection.
+- P10.AAE.23 — Review correction.
+- P10.AAE.24 — Comparative limitations.
+
+#### Completion Register
+
+- [x] P10.A — Initial conceptual draft.
+- [x] P10.B — Initial conceptual draft.
+- [x] P10.C — Initial conceptual draft.
+- [x] P10.D — Initial manuscript integration.
+- [ ] P10.Source — Authenticate all source recovery claims and bibliographic details.
+- [ ] P10.Review — Authorial, entity, link and rendering review.
+
+
+## Pass 11R — Final Reconciliation (29 December 2026)
+
+Three-pass reconciliation closed. The original task identifiers and unchecked obligations are retained. Deferred does not mean completed. No new source authentication was performed. Legal and documentary proceedings take precedence; supporting thematic research is conditional on material relevance. The companion CSV records a disposition for each original checkbox, keyed to its original manuscript line.
+
+- Completed (existing cross): 150.
+- Final editorial / verification gate: 49.
+- Residual / scope decision: 379.
+- Deferred thematic expansion: 218.
+- P0/P1 Legal and humanitarian queue: 121.
+- Completed (Pass 3): 2.
+- Conditional source verification: 60.
+
+Priority routing: Italian reporting and customs decisions; Italian criminal and administrative law; EU customs and waste law; ICJ and ICC proceedings and cooperation; forensic preservation and humanitarian identification; relevant corporate obligations. Authenticate retained factual claims before publication. Pass 11 interrupted material remains outside this integrated baseline.
+
 -->  
 
 # 🐕 Sage For The Black Shuck
@@ -1747,6 +2191,14 @@ The historical Satanic Panic warrants examination through original investigative
 #### 4.3 — Somewhere To Go
 
 Digital communities can provide friendship, specialist education, mutual assistance and opportunities for participation unavailable locally. Rheingold's WELL account, Anita Borg's oral history and historical research into queer and disability communities offer routes into examining these functions. Public archival visibility is not a reliable measure of total participation. The Systers confidentiality rule reported in Winter and Huff warrants particular verification: collective knowledge exchange and boundaries on redistribution can coexist. Access is not universally equitable; disability, cost, geography and language can also constrain digital participation.
+
+#### 4.3a — The Witch Was Already On The Internet
+
+Digital religious communities are not necessarily products of contemporary recommendation systems. Research leads include Berger’s *A Community of Witches* (1999), Klassen’s *Cybercoven* (2002), Berger and Ezzy’s work on mediated religious identity (2009), and Berger’s *Solitary Pagans* (2019). Full texts and methods require verification. Email groups, personal websites, archives and forums may sustain relationships and religious learning. Solitary ritual does not imply social isolation. Pseudonymity and context-specific disclosure deserve separate consideration: using a magical name in one setting does not establish permission to link it to another. Reading fantasy, playing games or studying folklore does not independently establish religious affiliation. This is a research bridge to early network culture, not evidence of any specific data collection.
+
+#### 4.4 The Grandmother Still Needs To Be Able To Tell The Story
+
+UNESCO oral tradition and safeguarding guidance and the Irish Schools' Collection provide research routes into narrative variation, intergenerational labour and preservation without freezing. The Dúchas collection and API documentation require direct examination before numerical or technical claims are relied upon. Narrators, children, teachers, archivists and transcribers occupy different positions in transmission. Metadata normalisation should distinguish narrative variants from duplicate records and preserve original names, language and provenance. Access, preservation and permission for reuse are distinct. A record of a community is not a substitute for its capacity to continue producing culture. The landscape was never empty. And neither was the internet.
 
 ### 5. 🕹️ Cult Of The Dead Cow And Creative Technical Culture
 
@@ -2019,6 +2471,10 @@ Environmental assessment, planning consent, permits and heritage permissions ser
 
 A commitment to preserve a place requires practical arrangements for access, maintenance, monitoring and responsibility after ownership changes. The existence of paperwork is not proof of implementation. Prevention, mitigation, restoration and remediation are not interchangeable, particularly where loss is irreversible. The English EIA regulations, Planning Act 2008 and EU reporting regulation are legal research leads; reported 2026 policy changes require current primary verification.
 
+#### 18.4 The Landscape Was Never Empty
+
+Hallowell, Bird-David and Harvey offer distinct research routes into relational personhood and knowledge through participation. Their work must be read in its particular Anishinaabe, Nayaka and contemporary religious-studies contexts. Biological life, sentience, religious significance, legal personality and moral consideration are not interchangeable. Relational language does not establish machine consciousness. Basso's Western Apache place scholarship and the Whanganui settlement provide further provisional comparators; the Te Awa Tupua Act requires direct examination of sections 12–14 and 69, amendments and implementation. Legal recognition is not itself material care. A map of a landscape is not the landscape, and knowing its coordinates does not establish knowledge of its relationships.
+
 ### 19. 🌳 Saruman Is Burning Sage At Orthanc
 
 The destruction of the landscape around Isengard offers a fictional illustration of the difference between protecting a command centre and repairing its domain. Tolkien, Princess Mononoke and other fantasy traditions invite attention to relationships that industrial abstraction can obscure. The office is not the domain. A ritual performed inside headquarters cannot itself restore the woodland outside it.
@@ -2041,11 +2497,33 @@ Personal meaning is distinct from predictive validity. Astrology is not establis
 
 > Editorial synthesis for authorial review, including the existing Orthanc literary analogy; not additional survivor testimony or an allegation about a named practitioner.
 
+#### 19.5 — Apparently The Witch Is Employable Now
+
+Historical accusation, actual practice, self-identification and judicial outcome are distinct. The Survey of Scottish Witchcraft, the history of witchcraft legislation and the case of Ruth Osborne are provisional research routes for examining the persistence of stigma after legal change. Historical persecution cannot be reduced to a single campaign against midwives. Missing occupational and socioeconomic information limits generalisation. Vernacular healing, cunning folk, grimoires and museum objects require attention to provenance, attributed use and curatorial interpretation. Hutton’s history of modern Pagan witchcraft, Murray’s disputed witch-cult hypothesis, Gardner’s publishing and museum activities, and Valiente’s authorship are further research routes. Textual survival is not uninterrupted institutional continuity; historical discontinuity does not invalidate contemporary religion. Commercial participation also predates Silicon Valley. The question is whether the practice has become acceptable, or acceptable because somebody powerful finds it useful. Those are not necessarily the same thing.
+
+#### 19.6 — What Sort Of Witch Has Saruman Commissioned?
+
+Wicca, witchcraft, Paganism, Druidry and animism are not synonyms. Gardnerian and Alexandrian initiation, feminist and Dianic traditions, cultural and spiritual Druidry, ceremonial magic, reconstructionism, eclectic and secular practice require distinct treatment. Privacy is not evidence of malign intent and does not confer immunity from legitimate investigation. Valiente’s ritual authorship and Pamela Colman Smith’s artistic contribution are research routes into cultural labour and recognition. Jewish Kabbalah, Christian Cabala and Hermetic Qabalah have related histories but distinct religious contexts. Access to texts does not establish membership or authority to represent a community. Some witches may be more interested in the trees than in doing magic for Saruman. Which is why the terms of reference matter.
+
+#### 19.7 — The Witch Is Not A Corporate Asset
+
+Commissioning a service does not automatically transfer pre-existing intellectual property, collective knowledge or independent ethical judgement. WIPO traditional knowledge materials and UNDRIP Article 31 provide research routes; Indigenous collective rights must not be treated as generic rights of every spiritual community. Public availability, permission, attribution, customary restrictions and enforceable legal rights are distinct. Cultural exchange is not inherently appropriation. Cush’s consumer witchcraft research, Foltz’s commodification chapter and Romberg’s Puerto Rican brujería scholarship are provisional comparators for participant agency, commercial activity and administrative assistance. They do not establish a direct genealogy to Silicon Valley. Young practitioners may exercise critical judgement even in commercial settings. A practitioner may earn a living without surrendering their wider culture. The invoice ought to establish what Saruman has actually purchased; an afternoon at Orthanc does not necessarily constitute acquisition of everybody who taught the witch how to be a witch.
+
+> Editorial synthesis for authorial review, not additional survivor testimony or a finding of misconduct.
+
 ### 20. 🐾 The Black Shuck Is Not Franchise Lore
 
 East Anglian black dog traditions are locally situated and varied. The definite article in the Black Shuck need not establish that every account concerns one unique being. Different stories may preserve different traditions; we cannot assume either a single personality or a settled supernatural taxonomy. Britain formerly had wolves. That ecological context matters, although a direct origin of Shuck traditions in wolf encounters has not been established.
 
 That's a fucking enormous wolf. It must be Satan. The joke distinguishes observation from interpretation. An account may tell us more about the observer than the observed. The early chapters of Prisoner of Azkaban offer a familiar illustration of uncertainty around the Grim, but folklore need not supply the closure of a novel. You do not have to follow the black dog. Sometimes the responsible response to incomplete knowledge is restraint.
+
+#### 20.1 Perhaps The Dog Was On Your Side
+
+Fleming's 1577 Bungay pamphlet, parish records, Owen's religious-history study and Painting Stubbs's thesis are leads for separating storm, reported observation, material damage and theological interpretation. Brown, Rudkin and the Exeter archive provide routes into regional variation, including protective black dogs. The reported Lincolnshire donkey anecdote remains unauthenticated. It is not necessary to establish a single origin for these traditions. Repetition of a pamphlet is not independent corroboration. Historical wolf ecology requires archaeological and documentary evidence distinct from literary representations; Raye and Hickey are provisional leads. No direct wolf origin or precise extinction date is established here.
+
+#### 20.2 The Department Of Donkey Affairs
+
+Have we established that it isn't a donkey? The fictional department is satire, but its remit is serious: preserve plausible ordinary explanations, examine provenance, distinguish observation from interpretation, respond proportionately and correct mistakes. An unfamiliar animal is not necessarily dangerous; nor does unfamiliarity establish safety. Protective action may be justified without certainty about an encounter's origin.
 
 ### 21. 🧹 Why Are You Learning Protection Magic In Production?
 
@@ -2070,6 +2548,14 @@ An intervention passes through practitioner, executive, procurement, communicati
 #### 24.1 — The Human Is Not A Checkbox
 
 Formal authorisation is not the same as meaningful judgement. A person needs sufficient information, competence, time and practical freedom to question a machine-generated assessment. Uncertainty can be lost when an assessment is recorded and subsequently reused. This is a general governance risk, not evidence that any particular individual or institution has been subjected to such a process.
+
+#### 24.2 — The Classification Is Not The Person
+
+Cultural observation, religious inference, confidence and consequential use must be distinguished. Under UK GDPR, personal data revealing religious or philosophical beliefs are special category data. ICO guidance on intentional sensitive inference is a research route: inaccurate inference may still engage protections, depending on the processing. Article 6 and Article 9 requirements, statutory amendments and current guidance need claim-level verification. Equality Act 2010 section 10 includes religion or belief and its absence; perceived affiliation and discrimination require separate legal analysis. The reported 2026 draft code and October 2026 ICO update remain unverified leads. Protection does not depend on commercial utility. None of these frameworks establishes that a particular institution has processed an individual’s information unlawfully. Evidence of actual processing and decisions is required.
+
+#### 24.3 Did The Intervention Produce The Evidence?
+
+Observation, provisional interpretation, intervention, response and subsequent interpretation should be recorded separately. An intervention may alter the conduct subsequently observed; that possibility does not establish that a feedback loop occurred in any particular case. Preserve alternative explanations, independent evidence and proportional protective measures. Route reactive measurement, computational uncertainty, contextual provenance and contestability into Passes 12, 13 and 15. Do not confuse an observer's classification with the person classified.
 
 ### 25. 🧠 Does Your Brain Actually Buy Into This?
 
@@ -2287,6 +2773,14 @@ Whatever deal with the devil you think you've made is a metaphor, not an allegat
 
 The woman with the house on chicken legs is not a single fixed personality across all Slavic traditions. Stories preserve different roles and encounters. Reckoning need not mean annihilation. Courtesy and restraint remain useful even where knowledge is incomplete. Perhaps don't piss her off either. The accompanying playlist is 🐓 Baba Yaga; the chicken legs belong to the house.
 
+#### 51.1 Baba Yaga Does Not Owe You An Explanation
+
+Johns, Propp and Afanasyev are research leads for donor, antagonist and ambiguous narrative roles. Russian, Ukrainian and Belarusian traditions require contextual distinction; competing goddess-origin theories are not established history. In the familiar Vasilisa narrative, mistreatment precedes the forest encounter; original variants require verification. Familiarity does not establish safety, and assistance does not erase harm. The woman in the forest may have had plans before somebody arrived with a quest. Her narrative function does not exhaust her agency.
+
+#### 51.2 The Forest Is Not A Resource Pack
+
+Van Gennep, Turner and Mauss provide provisional routes into liminality, thresholds and reciprocity. The visitor's need does not establish entitlement to access a dwelling, cultural knowledge or a relationship. Hospitality is not unrestricted availability. The forest may already be somebody's home. This is a contemporary ethical reading, not a reconstruction of Slavic historical law or custom. Perhaps the enormous black dog was hers. Perhaps the donkey belongs to somebody as well.
+
 ### 52. 🧹 A Final Word To The Baby Witches
 
 There is nothing wrong with learning. Spiritual practice does not replace material responsibility. You do not have to follow the black dog, and you do not have to make another deal with the devil. Exasperation is not hatred. We can investigate what has happened without continuing to produce more things that will eventually require investigation.
@@ -2389,6 +2883,45 @@ The detailed research work programme, source leads, verification obligations, as
 | Commemorative non-substitution | Memorialisation does not independently discharge investigative or custodial obligations. |
 | Humanitarian reversibility | Avoiding unnecessary foreclosure of future identification, return or correction. |
 
+| Accusatory classification | Consequential categorisation through an allegation not necessarily established. |
+| Reputational persistence | Continuation of adverse consequences after the original foundation changes or weakens. |
+| Historical continuity non-equivalence | Textual, material, practical, genealogical and institutional continuity are distinct propositions. |
+| Interpretive inheritance | Transmission of meanings and historical interpretations, including disputed ones. |
+| Selective cultural revaluation | Changing cultural value according to setting, utility or practitioner status. |
+| Initiatory non-equivalence | Access to information does not establish initiation or membership. |
+| Religious authorship | Production, adaptation and transmission of religious material. |
+| Reconstructionist transparency | Recognition of evidence and discontinuities in reconstruction. |
+| Ritual-belief non-equivalence | Ritual participation does not establish metaphysical belief. |
+| Distributed religious infrastructure | Communications and relationships sustaining dispersed practice. |
+| Contextual religious identity | Religious expression whose meaning and disclosure depend on context. |
+| Cultural commissioning non-equivalence | A service commission does not establish ownership of wider cultural foundations. |
+| Sacred knowledge custodianship | Responsibilities in maintaining and transmitting significant knowledge. |
+| Attributional continuity | Preservation of contribution information through transmission. |
+| Commercial recognition non-equivalence | Economic desirability does not establish acceptance or rights recognition. |
+| Inferential religious attribution | Assignment of belief through interpretation of other information. |
+| Consequential cultural misclassification | Insufficiently supported classification used in consequential decisions. |
+
+| Observer-context provenance | Historical, cultural and environmental context of an interpretation. |
+| Narrative-role non-equivalence | Recurring motifs can occupy incompatible roles across accounts. |
+| Ecological-cultural non-equivalence | Physical species presence and cultural representation are distinct. |
+| Derivative corroboration | Apparent corroboration through repetition of a shared source. |
+| Ecological memory | Cultural or documentary preservation of former ecological relationships. |
+| Interpretive restraint | Avoiding conclusions or interventions exceeding evidence. |
+| Relational legibility | Preserving relationships needed to understand an entity or environment. |
+| Ancestral information ecology | Linguistic, material, ecological and cultural means sustaining ancestral knowledge. |
+| Custodial recognition | Institutional recognition of existing responsibilities. |
+| Processual preservation | Safeguarding conditions of continuing cultural transmission. |
+| Interpretive plurality | Preserving contextual interpretations without unnecessary standardisation. |
+| Intergenerational information infrastructure | People, practices and institutions transmitting knowledge across generations. |
+| Archival non-substitution | Records of a community do not substitute for its continuing agency. |
+| Narrative autonomy | Narrative function does not exhaust identity or interests. |
+| Protagonist-centred legibility | Interpreting an environment through its significance to a protagonist. |
+| Threshold sovereignty | Proposed ethical respect for legitimate boundaries of access. |
+| Hospitality non-equivalence | Assistance does not establish unrestricted availability. |
+| Familiarity–safety non-equivalence | Familiarity and actual safety are distinct. |
+| Intervention-generated evidence | Information potentially produced or altered by an intervention. |
+| Alternative-explanation retention | Preserving plausible alternatives until evidence supports exclusion. |
+
 ---
 
 ## 🌌 Constellations
@@ -2397,7 +2930,7 @@ The detailed research work programme, source leads, verification obligations, as
 ---
 
 ## ✨ Stardust
-corporate spirituality, technological governance, institutional trust, british folklore, human remains, humanitarian safeguarding, cybernetic feedback, strategic interdependence, preventative debt, black shuck, ursula, poor unfortunate souls, linguistic productive capital, expressive agency, contractual asymmetry, forensic continuity, relational preservation, humanitarian stewardship, consignment provenance, practical irreversibility, asynchronous institutional time, pragmatic provenance, contextual inversion, contextual sufficiency, asymmetric cultural legibility, hacker culture, moral panic, cultural reciprocity, relational infrastructure, relational substitutability, maintenance capital, maintenance debt, productive reciprocity, digital community governance, contextual integrity, material provenance of computation, geographical externalisation, landscape legibility, preservation non-equivalence, intergenerational custodianship, procedural efficacy, custodial continuity, distributed material accountability, spiritual instrumentalisation, spiritual independence, commissioning traceability, spiritual displacement of responsibility, ethical commissioning independence, pastoral non-appropriation, external ethical anchoring, symbolic substitution, evidential parity, non-delegable ethical accountability, commissioned moral assurance, posthumous responsibility, residual communal custodianship, cross-confessional responsibility, material and identificatory continuity, custodial restoration, transferred custodial burden, funerary agency, ritual non-equivalence, ancestral landscape continuity, identificatory continuity, residual institutional custodianship, administrative non-abandonment, commemorative non-substitution, humanitarian reversibility
+corporate spirituality, technological governance, institutional trust, british folklore, human remains, humanitarian safeguarding, cybernetic feedback, strategic interdependence, preventative debt, black shuck, ursula, poor unfortunate souls, linguistic productive capital, expressive agency, contractual asymmetry, forensic continuity, relational preservation, humanitarian stewardship, consignment provenance, practical irreversibility, asynchronous institutional time, pragmatic provenance, contextual inversion, contextual sufficiency, asymmetric cultural legibility, hacker culture, moral panic, cultural reciprocity, relational infrastructure, relational substitutability, maintenance capital, maintenance debt, productive reciprocity, digital community governance, contextual integrity, material provenance of computation, geographical externalisation, landscape legibility, preservation non-equivalence, intergenerational custodianship, procedural efficacy, custodial continuity, distributed material accountability, spiritual instrumentalisation, spiritual independence, commissioning traceability, spiritual displacement of responsibility, ethical commissioning independence, pastoral non-appropriation, external ethical anchoring, symbolic substitution, evidential parity, non-delegable ethical accountability, commissioned moral assurance, posthumous responsibility, residual communal custodianship, cross-confessional responsibility, material and identificatory continuity, custodial restoration, transferred custodial burden, funerary agency, ritual non-equivalence, ancestral landscape continuity, identificatory continuity, residual institutional custodianship, administrative non-abandonment, commemorative non-substitution, humanitarian reversibility, accusatory classification, reputational persistence, historical continuity non-equivalence, interpretive inheritance, selective cultural revaluation, initiatory non-equivalence, religious authorship, reconstructionist transparency, ritual-belief non-equivalence, distributed religious infrastructure, contextual religious identity, cultural commissioning non-equivalence, sacred knowledge custodianship, attributional continuity, commercial recognition non-equivalence, inferential religious attribution, consequential cultural misclassification, observer-context provenance, narrative-role non-equivalence, ecological-cultural non-equivalence, derivative corroboration, ecological memory, interpretive restraint, relational legibility, ancestral information ecology, custodial recognition, processual preservation, interpretive plurality, intergenerational information infrastructure, archival non-substitution, narrative autonomy, protagonist-centred legibility, threshold sovereignty, hospitality non-equivalence, familiarity–safety non-equivalence, intervention-generated evidence, alternative-explanation retention
 
 ---
 
