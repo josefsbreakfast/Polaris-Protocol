@@ -3,6 +3,781 @@
 *A cultural history of networked computing, its original populations, competing aspirations and the conventions through which people learned to live together online.*
 
 <!--
+## Final Integrity Checkpoint — Corrective Pass IX — 2026-12-29
+
+This is the current operational status record. Earlier comments remain historical provenance; their resume instructions and completion labels are not live instructions. This checkpoint completes the local structural review, not independent evidence closure or repository publication. No external sources reopened during this pass.
+
+### Local Integrity Results
+
+- Pass VIII baseline: 320716 bytes; Markdown and TXT identical on inspection.
+- 19 principal narrative sections; 29 level-two headings overall; no exact duplicate visible headings or substantive paragraphs over 100 characters detected. This is an exact-match test, not a comprehensive semantic deduplication certification.
+- CommonMark parser with HTML enabled recognises 11 existing HTML comment blocks and 15 fenced Mermaid blocks. All preserved. Mermaid rendering and graph semantics remain unverified; no Mermaid renderer installed.
+- Creation date 2026-12-17; revision date 2026-12-29; closing sections and sovereignty statement retained. Heading check found no lowercase instances of the tested common articles, conjunctions and prepositions in visible headings; not a comprehensive style certification.
+- 12 distinct relative link targets, 19 occurrences. Paths inventoried below; target existence and reciprocal navigation cannot be certified from the isolated manuscript directory.
+- 87 distinct URL strings in visible material (lexical inventory, not 87 verified sources). Prior inspection statuses remain attached to their respective records. No promotion from indexed, selected or inaccessible material to full-text verified evidence.
+- Selected semantic checks: the January 1994 Usenet evidence is distinguished from the February 1994 AOL gateway date attributed to Driscoll; JANET chronology is consistent across the two additions; historical payment-channel protection is not equated with payment settlement. Retain overlapping passages where they serve distinct analytical functions pending author review.
+
+### Navigation Inventory
+
+- [ ] ../../../../../README.md
+- [ ] ../../../../README.md
+- [ ] ../../../README.md
+- [ ] ../../README.md
+- [ ] ../README.md
+- [ ] ../📖_nerd_to_normie_bilingual_dictionary.md
+- [ ] ../🗺️_grand_theft_metadata.md
+- [ ] ../🧠_the_cybernetics_of_lulzfarming.md
+- [ ] ./README.md
+- [ ] ./👾_the_underground.md
+- [ ] ./🕹️_nobody_starts_at_five_stars.md
+- [ ] ./🧶_bridging_the_digital_generation_gap.md
+
+### Consolidated Outstanding Evidence Packets
+
+| Packet | Residual Scope | Principal Aliases |
+|---|---|---|
+| Occupational history | Original workforce denominators, wages, unions, marriage bars, pensions, automation full-text and archival comparisons | R01.2, R02, V02–V06, RX01 |
+| Access economics | Original tariffs, household earnings, equipment prices, regional and international comparisons | R01.5, R05.05, R06.02, V03, RX04 |
+| Institutional networking | Original JANET funding and access records, comparative network governance | R03, V01 |
+| Domestic computing | Household participation, advertising, educational outcomes, original software and demographic evidence | R05, EDU, RX02–RX04 |
+| Formative communities | BBS, Usenet, IRC archives, moderation outcomes, local and multilingual participation, exchange practices | R04, R06, R07, R09, R11, R12 |
+| Spam | Original correspondence, filtering chronology, defensive labour and regulatory outcomes | R08, R09 |
+| Embodied harm | Full reports and survey instruments, protective expenditure, gendered exposure, withdrawal and safeguarding | R13, R07.08, NS05 |
+| Legal history | Full Malone, Watergate, Leveson and Mirror Group materials, historical statutes and remedies | R01.6, R14, V04, V07 |
+| Historical ascertainment | Comparable denominators, reporting instruments, archival selection and classification | R15, V02, V10 |
+| Commercial economy | Community marketplaces, merchant gateways, settlement, advertising contracts, data brokerage and repair reports | R07.10, R16, RX01, RX04 |
+| Historical inheritance | Local industrial histories, full Helsper and Eynon article, educational outcomes and longitudinal reinvestment evidence | R17, RX02, RX03, EDU |
+
+### Residual Register And Publication Obligations
+
+- R01.2q entries 420–422 and R05-E entries 2491–2550: original versions remain unrecovered; no renumbering or invented reconciliation.
+- Full contextual register through 2550, individual RX01–RX04 definitions and original GC-A–GC-H definitions remain open. Next contextual ID 2551; none allocated here.
+- BTNGC.04 and .38 retain their specific satisfied dispositions. Other obligations remain partial or unresolved unless separately demonstrated; local integrity checks advance structural work without certifying repository navigation, complete semantic review or source closure.
+- V01–V10 and I01–I12 remain live to the extent of their unresolved criteria. R01–R17 initial coverage 17/17; independently evidence-closed programmes 0/17.
+- Author review, complete claim-level citation audit, Mermaid rendering, repository link resolution, reciprocal links and authoritative repository save remain outstanding. No repository modification performed.
+- Do not initiate another general R01–R17 pass solely because old comments retain historical instructions. Use the evidence packets above for targeted work and preserve original task aliases.
+
+-->
+
+<!--
+## Documentary Verification — Corrective Pass VIII — 2026-12-29
+
+Supersedes Pass VII coverage statuses only for the specific findings below. All prior obligations and provenance retained. No new contextual IDs allocated. High-water mark 2550; next 2551. No programme independently evidence-closed.
+
+| ID | Disposition | Residual Work |
+|---|---|---|
+| R03.04 | Foundational chronology corroborated | Original funding, governance and access records |
+| R07.10 | Partial historical addition | Original BBS and Usenet exchange records |
+| R14.02 | Documentary case outline integrated | Original committee report and judicial decision |
+| R14.05 | Documentary case outline integrated | Full inquiry volumes, judgments and criminal records |
+| R16.02 | Selected historical milestones integrated | Original marketplace records and comparative coverage |
+| R16.03 | Partial technical milestone integrated | Payment-specific institutional chronology |
+| R16.04 | Banner launch corroborated | Original contracts, ad-serving and revenue history |
+
+Selected web-indexed passages examined, not full sequential source reviews. The original contemporary NetMarket newspaper report could not be accessed; no priority claim adopted. Other shared evidence packets from Pass VII remain open. V01–V10 and I01–I12 are not closed by these additions. R01.2q, R05-E, RX individual definitions and full contextual register remain outstanding. Pass IX should perform preservation, navigation, semantic and source-status checks without representing unresolved research as closed.
+
+## Register Reconciliation — Corrective Pass VII — 2026-12-29
+This is the current operational checkpoint, superseding status labels and resume instructions in all older comments, not their provenance, substantive obligations or original identifiers. Reader-facing prose is unchanged in this pass. Earlier source addenda remain historical records of inspection, not new independent source verification. Baseline: 259211 bytes (Corrective Pass VI).
+
+### Recovery Provenance And Scope
+Recovered indexed text of notes.txt, 126078 bytes, dated 2026-12-23 (library record file_0000000029889243a8b5f4a7bd7f6229, version 1). Repository location reported in earlier continuity notes; raw-byte retrieval was not authorised by the available file service. Indexed text read directly; no claim of recovering raw bytes. The note is a consolidated checkpoint; its own checkpoint integrity note distinguishes regularised R01.1/R01.2 deferred identifiers from earlier original outputs. Its individually numbered R02–R17 tasks were added for tracking within that consolidation. Preserve this provenance. The numbered task definitions below are transcribed from lines 1789–2173, V01–V10 from lines 2174–2272, and I01–I12 from lines 2274–2425. Historical contextual descriptions 1–58 recovered at lines 21–80. R01 deferred research recovered at lines 1492–1788. Contextual high-water marks and preservation rules recovered at lines 1280–1322. No claim that this is a complete original register through entry 2550.
+
+### Current Master Research Status
+Initial thematic or targeted documentary research undertaken across R01–R17; all 17 programmes represented in the rendered manuscript; no programme independently evidence-closed. R01–R05 initial thematic work and subsequent documentary checks retained. R06–R17 initial targeted documentary work undertaken in Passes II–VI. All programmes require final claim-level review, and some original sub-obligations are still substantive gaps. Do not restart completed broad thematic passes.
+
+Status convention for the following coverage audit: D = at least one relevant documentary source or selected finding is recorded in the preceding manuscript; T = thematic/conceptual coverage, including named examples or lead-level material, with documentary depth not certified; G = substantial missing historical treatment or only a passing mention/lead. None of D, T or G certifies independent evidence closure. This is a provisional task-to-manuscript mapping, not source re-inspection. D does not imply complete source access. All original descriptions retain their obligations; avoid double-counting shared evidence or treating tasks as mutually exclusive.
+
+### Recovered Core Sub-Obligations — R02–R17
+165 numbered descriptions transcribed from the consolidated December 23 record. Coverage disposition totals: D=54, T=105, G=6. These categories classify manuscript coverage, not research completion or unique empirical observations.
+
+#### R02
+
+- R02.01 — Mainframe computing. Coverage: T; evidence closure open.
+- R02.02 — Institutional computing environments. Coverage: T; evidence closure open.
+- R02.03 — Time-sharing systems. Coverage: T; evidence closure open.
+- R02.04 — Human computers and machine operators. Coverage: T; evidence closure open.
+- R02.05 — Occupational classifications. Coverage: T; evidence closure open.
+- R02.06 — Women's computing labour. Coverage: T; evidence closure open.
+- R02.07 — Access to technical education. Coverage: T; evidence closure open.
+- R02.08 — Programming and professional recognition. Coverage: T; evidence closure open.
+- R02.09 — Occupational crossover from telecommunications and administration. Coverage: T; evidence closure open.
+- R02.10 — Institutional access to computing resources. Coverage: T; evidence closure open.
+- R02.11 — Formation of specialist computing populations. Coverage: T; evidence closure open.
+
+#### R03
+
+- R03.01 — ARPANET. Coverage: T; evidence closure open.
+- R03.02 — National Physical Laboratory network. Coverage: T; evidence closure open.
+- R03.03 — CYCLADES. Coverage: T; evidence closure open.
+- R03.04 — JANET. Coverage: D; evidence closure open.
+- R03.05 — NSFNET. Coverage: D; evidence closure open.
+- R03.06 — Comparative networking histories. Coverage: T; evidence closure open.
+- R03.07 — Public research and infrastructure investment. Coverage: T; evidence closure open.
+- R03.08 — Packet-switching development. Coverage: T; evidence closure open.
+- R03.09 — Interoperability and technical standards. Coverage: T; evidence closure open.
+- R03.10 — Institutional networking populations. Coverage: T; evidence closure open.
+- R03.11 — International circulation of expertise. Coverage: T; evidence closure open.
+
+#### R04
+
+- R04.01 — MIT and other formative environments. Coverage: T; evidence closure open.
+- R04.02 — Institutional access to computing. Coverage: T; evidence closure open.
+- R04.03 — Original hacker ethics. Coverage: T; evidence closure open.
+- R04.04 — Competing political interpretations. Coverage: T; evidence closure open.
+- R04.05 — Technical exploration and experimentation. Coverage: T; evidence closure open.
+- R04.06 — Meritocracy and informal authority. Coverage: T; evidence closure open.
+- R04.07 — Gendered participation and exclusion. Coverage: T; evidence closure open.
+- R04.08 — Cultural inheritance from earlier telecommunications communities. Coverage: T; evidence closure open.
+- R04.09 — Distinguish historical hacker cultures from subsequent criminal classifications. Coverage: T; evidence closure open.
+
+#### R05
+
+- R05.01 — BBC Computer Literacy Project. Coverage: D; evidence closure open.
+- R05.02 — BBC Micro. Coverage: T; evidence closure open.
+- R05.03 — ZX Spectrum. Coverage: T; evidence closure open.
+- R05.04 — Commodore. Coverage: T; evidence closure open.
+- R05.05 — Household computer affordability. Coverage: T; evidence closure open.
+- R05.06 — Educational access. Coverage: T; evidence closure open.
+- R05.07 — Domestic technological participation. Coverage: T; evidence closure open.
+- R05.08 — Gaming and informal technical education. Coverage: T; evidence closure open.
+- R05.09 — Gendered marketing. Coverage: T; evidence closure open.
+- R05.10 — Gendered participation. Coverage: T; evidence closure open.
+- R05.11 — Intergenerational distribution of technical knowledge. Coverage: T; evidence closure open.
+
+#### R06
+
+- R06.01 — Historical development of BBS infrastructure. Coverage: D; evidence closure open.
+- R06.02 — Dial-up economics. Coverage: T; evidence closure open.
+- R06.03 — Local and regional communities. Coverage: D; evidence closure open.
+- R06.04 — FidoNet. Coverage: D; evidence closure open.
+- R06.05 — Sysop responsibilities and authority. Coverage: D; evidence closure open.
+- R06.06 — Community moderation. Coverage: D; evidence closure open.
+- R06.07 — Pseudonymity. Coverage: T; evidence closure open.
+- R06.08 — Technical and cultural prerequisites. Coverage: T; evidence closure open.
+- R06.09 — Informal exchange and trading practices. Coverage: D; evidence closure open.
+- R06.10 — Cultural inheritance within later internet communities. Coverage: T; evidence closure open.
+
+#### R07
+
+- R07.01 — Historical development of Usenet. Coverage: D; evidence closure open.
+- R07.02 — Mailing-list communities. Coverage: D; evidence closure open.
+- R07.03 — Internet Relay Chat. Coverage: D; evidence closure open.
+- R07.04 — Community governance. Coverage: D; evidence closure open.
+- R07.05 — Informal moderation. Coverage: T; evidence closure open.
+- R07.06 — Cultural migration between platforms. Coverage: T; evidence closure open.
+- R07.07 — Gendered participation. Coverage: D; evidence closure open.
+- R07.08 — Documented interpersonal harm. Coverage: D; evidence closure open.
+- R07.09 — Community norms and their enforcement. Coverage: T; evidence closure open.
+- R07.10 — Early marketplace and exchange practices. Coverage: G; evidence closure open.
+
+#### R08
+
+- R08.01 — Historical chronology. Coverage: D; evidence closure open.
+- R08.02 — Unsolicited communications. Coverage: D; evidence closure open.
+- R08.03 — Appropriation of shared network resources. Coverage: D; evidence closure open.
+- R08.04 — Attention economics. Coverage: T; evidence closure open.
+- R08.05 — Commercial incentives. Coverage: T; evidence closure open.
+- R08.06 — Filtering technologies. Coverage: T; evidence closure open.
+- R08.07 — Community responses. Coverage: D; evidence closure open.
+- R08.08 — Regulatory responses. Coverage: D; evidence closure open.
+- R08.09 — Redistribution of defensive labour. Coverage: T; evidence closure open.
+
+#### R09
+
+- R09.01 — Historical development of informal norms. Coverage: D; evidence closure open.
+- R09.02 — RFC 1855. Coverage: D; evidence closure open.
+- R09.03 — Community conventions. Coverage: D; evidence closure open.
+- R09.04 — Technical versus interpersonal literacy. Coverage: T; evidence closure open.
+- R09.05 — Deliberate non-compliance. Coverage: T; evidence closure open.
+- R09.06 — Informal enforcement mechanisms. Coverage: T; evidence closure open.
+- R09.07 — Limitations of voluntary compliance. Coverage: T; evidence closure open.
+- R09.08 — Transition towards enforceable governance. Coverage: T; evidence closure open.
+
+#### R10
+
+- R10.01 — CERN. Coverage: D; evidence closure open.
+- R10.02 — Development of the World Wide Web. Coverage: D; evidence closure open.
+- R10.03 — Browser development. Coverage: D; evidence closure open.
+- R10.04 — Open dissemination of Web technology. Coverage: D; evidence closure open.
+- R10.05 — Reduction of specialist prerequisites. Coverage: T; evidence closure open.
+- R10.06 — Expansion of public participation. Coverage: T; evidence closure open.
+- R10.07 — Comparative histories of mass digital participation. Coverage: D; evidence closure open.
+- R10.08 — French Minitel. Coverage: D; evidence closure open.
+- R10.09 — Changing relationships between users and infrastructure. Coverage: T; evidence closure open.
+
+#### R11
+
+- R11.01 — GNU. Coverage: T; evidence closure open.
+- R11.02 — Free software. Coverage: D; evidence closure open.
+- R11.03 — Open-source development. Coverage: D; evidence closure open.
+- R11.04 — Electronic Frontier Foundation. Coverage: D; evidence closure open.
+- R11.05 — Cypherpunk communities. Coverage: D; evidence closure open.
+- R11.06 — Digital commons. Coverage: T; evidence closure open.
+- R11.07 — Civil liberties. Coverage: D; evidence closure open.
+- R11.08 — Commercial authority. Coverage: T; evidence closure open.
+- R11.09 — Competing ownership models. Coverage: T; evidence closure open.
+- R11.10 — Competing understandings of freedom. Coverage: T; evidence closure open.
+- R11.11 — Distinguish technical decentralisation from decentralisation of power. Coverage: T; evidence closure open.
+
+#### R12
+
+- R12.01 — Historical chronology. Coverage: D; evidence closure open.
+- R12.02 — Expansion of commercial access. Coverage: D; evidence closure open.
+- R12.03 — Changing community populations. Coverage: T; evidence closure open.
+- R12.04 — AOL and chronological discrepancies. Coverage: D; evidence closure open.
+- R12.05 — Changing moderation requirements. Coverage: T; evidence closure open.
+- R12.06 — Institutional capacity. Coverage: T; evidence closure open.
+- R12.07 — Cultural conflict. Coverage: D; evidence closure open.
+- R12.08 — Democratisation of cultural authority. Coverage: T; evidence closure open.
+- R12.09 — Distinguish expansion of participation from deterioration of community governance. Coverage: T; evidence closure open.
+- R12.10 — Historical and retrospective interpretations of Eternal September. Coverage: D; evidence closure open.
+
+#### R13
+
+- R13.01 — Historical telecommunications harassment. Coverage: T; evidence closure open.
+- R13.02 — Interpersonal intrusion. Coverage: D; evidence closure open.
+- R13.03 — Cultural normalisation of harm. Coverage: D; evidence closure open.
+- R13.04 — Consent and communications access. Coverage: T; evidence closure open.
+- R13.05 — Gendered exposure to harassment. Coverage: D; evidence closure open.
+- R13.06 — Defensive expenditure. Coverage: T; evidence closure open.
+- R13.07 — Defensive labour. Coverage: T; evidence closure open.
+- R13.08 — Technological retreat. Coverage: T; evidence closure open.
+- R13.09 — Withdrawal from communications environments. Coverage: T; evidence closure open.
+- R13.10 — Embodied consequences of ostensibly virtual interactions. Coverage: D; evidence closure open.
+- R13.11 — Distribution of participation costs. Coverage: T; evidence closure open.
+
+#### R14
+
+- R14.01 — Telecommunications interference. Coverage: D; evidence closure open.
+- R14.02 — Watergate. Coverage: G; evidence closure open.
+- R14.03 — Malone and communications privacy. Coverage: D; evidence closure open.
+- R14.04 — Computer misuse legislation. Coverage: D; evidence closure open.
+- R14.05 — Fleet Street phone hacking. Coverage: G; evidence closure open.
+- R14.06 — Development of investigative capabilities. Coverage: T; evidence closure open.
+- R14.07 — Criminal and civil remedies. Coverage: D; evidence closure open.
+- R14.08 — Institutional accountability. Coverage: T; evidence closure open.
+- R14.09 — Regulatory adaptation. Coverage: T; evidence closure open.
+- R14.10 — Multidimensional regulatory lag. Coverage: T; evidence closure open.
+- R14.11 — Distinguish technological novelty from novelty of underlying harm. Coverage: T; evidence closure open.
+
+#### R15
+
+- R15.01 — Archival bias. Coverage: T; evidence closure open.
+- R15.02 — Administrative classifications. Coverage: D; evidence closure open.
+- R15.03 — Missing denominators. Coverage: D; evidence closure open.
+- R15.04 — Under-reporting. Coverage: D; evidence closure open.
+- R15.05 — Occupational and demographic exclusion. Coverage: T; evidence closure open.
+- R15.06 — Historical recording practices. Coverage: D; evidence closure open.
+- R15.07 — Perpetrator motivations. Coverage: T; evidence closure open.
+- R15.08 — Investigative neutrality. Coverage: T; evidence closure open.
+- R15.09 — Comparative historical evidence. Coverage: T; evidence closure open.
+- R15.10 — Distinguish absence of evidence from evidence of absence. Coverage: T; evidence closure open.
+- R15.11 — Evidential limitations of retrospective cultural histories. Coverage: T; evidence closure open.
+
+#### R16
+
+- R16.01 — Commercial connectivity. Coverage: D; evidence closure open.
+- R16.02 — Early online marketplaces. Coverage: G; evidence closure open.
+- R16.03 — Development of online payment infrastructure. Coverage: G; evidence closure open.
+- R16.04 — Advertising. Coverage: G; evidence closure open.
+- R16.05 — Attention economies. Coverage: T; evidence closure open.
+- R16.06 — Historical data brokerage. Coverage: D; evidence closure open.
+- R16.07 — Commercial platform authority. Coverage: T; evidence closure open.
+- R16.08 — Labour substitution. Coverage: T; evidence closure open.
+- R16.09 — Commercialisation of user participation. Coverage: T; evidence closure open.
+- R16.10 — Changing objects of technological exploitation. Coverage: T; evidence closure open.
+- R16.11 — Redistribution of economic value. Coverage: T; evidence closure open.
+- R16.12 — Distinguish commercialisation of access from commercialisation of users. Coverage: T; evidence closure open.
+
+#### R17
+
+- R17.01 — Institutional inheritance. Coverage: T; evidence closure open.
+- R17.02 — Cultural inheritance. Coverage: T; evidence closure open.
+- R17.03 — Occupational inheritance. Coverage: T; evidence closure open.
+- R17.04 — Changing material prerequisites. Coverage: T; evidence closure open.
+- R17.05 — Changing specialist prerequisites. Coverage: T; evidence closure open.
+- R17.06 — Reciprocal digital literacy. Coverage: D; evidence closure open.
+- R17.07 — Local industrial history. Coverage: T; evidence closure open.
+- R17.08 — Intergenerational knowledge transfer. Coverage: T; evidence closure open.
+- R17.09 — Recognition of distributed expertise. Coverage: T; evidence closure open.
+- R17.10 — Collective historical agency. Coverage: T; evidence closure open.
+- R17.11 — Synthesis of the formative populations preceding mass internet participation. Coverage: T; evidence closure open.
+
+### R05-GC — Domestic Computing Disposition
+All eleven recovered R05 definitions have identifiable thematic coverage. R05.01 now includes the BBC archive and retrospective course/holdings descriptions; registration is not competence. R05.02–04 require dated original machine-market and adoption evidence. R05.05 reuses R01.5 tariffs and disposable-resource comparison rather than duplicating them. R05.06–07 require actual education and household access studies. R05.08 requires educational/gaming histories and evidence specific to transfer claims; recreation has independent value. R05.09–10 require the original marketing records and population studies already named. R05.11 shares dependencies with RX02 and R17, including the Helsper/Eynon full-text review. Thematic gap check undertaken; not evidence closure. BTNGC.01 partial because the R05-E reconciliation is still open. Preserve the original first version numbering provisionally if recovered; preserve the competing version separately as candidate material until item-level comparison. Neither version was recovered in this pass. Never manufacture replacement entries or consume 2551 to repair missing numbers.
+
+### R01 Deferred Verification — Recovered Scope And Crosswalk
+Original consolidated deferred verification descriptions are accessible in notes.txt lines 1492–1788. The following range-level index retains all identifiers and routes overlapping tasks to a common evidence packet. It is not a replacement for the detailed definitions in that note. R01.1.V01–V16 and R01.2a–s deferred identifiers were regularised in the December 23 consolidation; original pre-consolidation mapping remains open. R01.3–R01.6 deferred sequences retain established identifiers. Original aliases R01.2.10–.18 = R01.2k–s respectively; R01.1k transferred to R01.5, not an extra obligation.
+
+| Recovered Deferred Range | Evidence Packet And Current Disposition |
+|---|---|
+| R01.1.V01–V16 | Ownership, restructuring, public/municipal/cooperative provision, international chronology, geography, household access and integration. V01 and V09; partial narrative, primary chronology and statistics open. |
+| R01.2a.V01–V05 | Workforce totals, definitions, employment categories and gender estimates. V02; open quantitative audit. |
+| R01.2b.V01–V06 | Wages, allowances, hours, grades and total compensation. V03; original schedules open. |
+| R01.2c.V01–V06 | Civil Service equal pay, exclusions, equal value, European law and implementation. V04; historical provisions and outcomes open. |
+| R01.2d.V01–V06 | Trade unions, association dates, bargaining, representation, Whitley and membership. V05; archival checks open. |
+| R01.2e.V01–V07 | Marriage bars, gratuities, pensions, individual cases, abolition and reinstatement. V06; archival checks open. |
+| R01.2f.V01–V08 | Female Assistant grades, wartime pay, duties, Dollis Hill, POST30/5692, POST33/5820, termination, scholarships and permanent engineering admission. V02–V06; open. |
+| R01.2g.V01–V06 | Redeployment, redundancies, natural wastage, retraining, automation estimates and privatisation-era classifications. V02; open. |
+| R01.2h.V01–V06 | Feigenbaum/Gross full text, city/exchange samples, estimates, income, demographic/linkage limitations and individual versus aggregate outcomes. Selected article passages integrated; complete full-text and visual-table audit open. |
+| R01.2i.V01–V08 | Racial exclusion, personal histories, BT archives, adapted switchboards, St Dunstan's, accessible publications, US discrimination proceedings and occupational crossover. Open. |
+| R01.2j.V01–V12 | Japan, Canada, Germany, France, Sweden, Australia, India, Mexico, Uruguay, Argentina and definitions/comparability. Open. |
+| R01.2k.V01–V05 | Roller-skating footage, location/date, exchange design, health/safety and workload. Open. |
+| R01.2l.V01–V04 | Labour-cost comparisons, employer policies, technical/economic substitution and automation. Open. |
+| R01.2m.V01–V05 | Offshoring, wages, employment protection, enabling infrastructure and value distribution. Open. |
+| R01.2n.V01–V04 | Wartime recruitment, training, responsibilities and staffing denominators. Open. |
+| R01.2o.V01–V04 | Demobilisation, temporary appointments, personnel transfer and knowledge retention. Open. |
+| R01.2p.V01–V04 | Private exchanges, commercial occupational classes, administrative crossover and accessibility. Open. |
+| R01.2q.REC01–REC03 | Recover original response, reconcile regenerated versions and verify entries 420–422. Unresolved; reconstructed status retained. |
+| R01.2q.V01–V06 | Clerical information processing, punched cards, early departments, administrative transfer and contextual expertise. Shares R02.04–09; open. |
+| R01.2r.V01–V10 | Military remuneration, substitution schedules, proportions, rank, allowances, pensions, equal pay, enforcement, Hello Girls and entitlement chronology. Open. |
+| R01.2s.V01–V29 | Occupational genealogy: traffic/signals analysis, cryptanalysis, intelligence and statistics, human computing, operations research, Lyons, individual histories, occupational counts, accreditation, intersectional crossover and automated analysis/accountability. Shares R02 and R15; open. |
+| R01.3.V01–V15 | Switching chronology, Strowger, Epsom, TXE, Bell ESS, Hoover, Empress/Moorgate, System X, digitalisation, training, occupational outcomes, international comparison, citations and integration. Open. |
+| R01.4.V01–V11 | Bruggeman, Lapsley, Joybubbles, YIPL/TAP, international communities, prosecutions, BBS links, cDc, vocabulary, BBS costs and integration. Shares R04/R06; open. |
+| R01.5.V01–V12 | Installation, tariffs, billing units, ownership, earnings, disposable income, international local calls, public access, BBS expenditure, Prestel/Micronet, subsidised access and integration. Shares R05.05/R06.02/R10.07; open. |
+| R01.6.V01–V12 | Confidentiality, Birkett, 1980 White Paper, Malone, US Communications Act/Wiretap Act/ECPA, remedies, provider obligations, international arrangements, terminology, accessibility and integration. Shares R14; selected Malone/1985 Act material integrated; open. |
+
+### Contextual Register — Provenance And Unresolved Conflicts
+Historical ranges remain R01 1–734; R02 735–1470; R03 1471–1890; R04 1891–2250; R05 2251–2550. Recovered December 23 sub-checkpoints: R01.2q 422; R01.2r 453; R01.2s 503; R01.3 initial switching 512; crossbar/electronic switching 541; stored-program control 576; final digital switching 620; R01.4 651; R01.5 689; R01.6 734. These are historical high-water marks, not verified counts of distinct entries. The recovered note does not contain the entire contextual sequence. R01.2q REC01–03 and R05-E (2491–2550) remain unresolved. Full contextual descriptions 1–58 are recoverable from notes.txt lines 21–80; the earlier node's 1–124 thematic mapping is retained, not replaced. The 15 previously flagged gaps below are re-dispositioned against Pass VI; historical context is not a claim of present misconduct. All dispositions are provisional cross-node routing, not proof that sibling files have been modified.
+
+| Contextual ID | Current Coverage And Route |
+|---|---|
+| 2 | Changing object of exploitation covered conceptually in R16; specific contemporary mechanism/case/attribution histories remain wider Grand Theft Metadata obligations. |
+| 6 | Film and artificial-femininity cultural corpus is missing from the visible historical narrative; retain as R04/R13 cultural-history dependency and route detailed criticism to The Underground. |
+| 9 | Malone partly documented; Watergate/Fleet Street and comparative lay understanding still need historical evidence; R14. |
+| 10 | Post-9/11 privacy and security discourse not developed as a historical case; R14/R11 and wider oversight work. |
+| 12 | Stalking and embodied harms partly documented in R13; streamer safeguarding and comparative protection remain a wider-cluster dependency. |
+| 16 | Banking protective-engineering illustration not developed here; route technical/legal evidence to the appropriate wider protective-economics node; retain R01.6/R14 comparison. |
+| 25 | Named individuals and differing judicial/procedural outcomes require exact legal authorities and entity review; R14.05. Do not infer personal culpability. |
+| 26 | Press freedom versus commercial and privacy interests requires documentary history; R14.05/R11.07. |
+| 27 | Range of affected people in press intrusion remains a case-specific evidence gap; R14.05/R13. |
+| 28 | Watergate and Fleet Street comparison remains incomplete; R14.02/.05. |
+| 33 | Comparative ascertainment protocol now present; actual cross-national case matrix still missing; R15.09. |
+| 35 | ONS survey discontinuity now documented; complete cross-category measurement audit remains open; R15.03/.06/.09. |
+| 37 | Historical fraud safeguarding and contemporary strategy require source-specific research; R01.6/R14 and wider oversight node. |
+| 44 | Protective expenditure and redistribution discussed; quantified incremental-cost evaluation remains open; R08/R13/R16. |
+| 47 | Multidimensional regulatory lag present; post-9/11 settlement, protective investment and oversight remain documentary gaps; R14 and wider oversight. |
+
+### Supplementary Register Reconciliation
+RX counts remain proposed obligations, not audited unique items. RX/EDU/NS05 group-level coverage does not certify sibling completion. Do not create substitute numbered descriptions where original wording is unavailable.
+
+| Register | Shared Core Evidence | Residual Obligation |
+|---|---|---|
+| RX01 (36) — economic precarity, informal expertise, digital refuge | R01.2/.5, R02, R04, R05, R06, R16; incumbent displacement, BBS local exchange example, independent cultural economies | Recover 36 descriptions; historical tariffs, wages, precarious livelihoods, cultural refuge and longitudinal outcomes; route detailed community work to The Underground. |
+| RX02 (42) — technological biography | R02–R07, R10/R12/R17; chronological age critique, BBC archive, independent participation | Recover 42 descriptions; Helsper/Eynon full text, representative biographies, interruption/continuity evidence; route educational application to Bridging The Digital Generation Gap. |
+| RX03 (60) — technical education and workforce formation | R01.2/.3, R02, R05, R10, R16–17; occupational exclusion, BBC project, WAI, repair/interoperability constraints | Recover 60 descriptions; training, qualifications, procurement, educational enclosure and labour-market evidence; distinguish access from competence. |
+| RX04 (100) — practical sovereignty, repair, play and autonomy | R04–R06, R11, R16–17; ownership, material culture, repair, software freedoms and Nerd Dividend | Recover 100 descriptions; original consumer electronics and recreational economy case histories; full FTC/CMA reports; preserve independent value of play. |
+| EDU (40) — educational research | R04/R05/R10/R17; LOGO, public education, archive and offline edutainment | Original individual definitions not recovered; grouped dispositions below; detailed contemporary policy belongs in Bridging The Digital Generation Gap. |
+| NS05 (13) — constructive developmental environments | R02/R04/R05/R06/R07/R13/R17; safe experimentation, mentoring, costs and protection | Historical dependency coverage only; behavioural evaluation and detailed NS05 integration belong in Nobody Starts At Five Stars. No sibling modified. |
+
+EDU grouped scope retained from prior continuity material (not exact original task definitions): .01–15 historical edutainment (conceptual material integrated, dated source history and educational effects open); .16–18 Encarta/MindMaze (thematic coverage, publisher records open); .19–21 family/shared/second-hand/offline computing (conceptual coverage, oral and household evidence open); .22–25 Liz The Developer, AI education and privacy games (original examples not recovered, route to education node); .26–30 parliamentary scrutiny and evaluation (source recovery open); .31–37 dependency, privacy and safeguarding (historical dependencies partially present, contemporary evaluation open); .38–40 public-interest procurement and preservation (BBC archive documentary example integrated, procurement/preservation evidence incomplete). Do not sum these with RX or R tasks as unique unresolved research.
+
+### Recovered Verification Call — V01–V10
+Original numbered descriptions follow from the recovered notes.txt consolidation, lines 2174–2272. All remain open at full scope; no historical source was freshly verified in this reconciliation pass. Previous partial evidence is retained in the documentary addenda. These are cross-cutting standards; reuse the same evidence to satisfy relevant R, RX and V requirements rather than commissioning duplicate research.
+
+#### V01 — Ownership, Governance And Access
+
+- [ ] V01.01 — Verify institutional chronologies.
+- [ ] V01.02 — Verify ownership arrangements.
+- [ ] V01.03 — Verify governance arrangements.
+- [ ] V01.04 — Verify infrastructure access arrangements.
+- [ ] V01.05 — Verify geographical coverage.
+- [ ] V01.06 — Verify public and private institutional responsibilities.
+
+#### V02 — Workforce Statistics
+
+- [ ] V02.01 — Verify workforce figures.
+- [ ] V02.02 — Verify statistical denominators.
+- [ ] V02.03 — Verify occupational definitions.
+- [ ] V02.04 — Reconcile combined and disaggregated employment figures.
+- [ ] V02.05 — Distinguish employment stocks from recruitment and departure flows.
+- [ ] V02.06 — Preserve demographic limitations.
+
+#### V03 — Remuneration And Working Conditions
+
+- [ ] V03.01 — Verify wage schedules.
+- [ ] V03.02 — Verify allowances.
+- [ ] V03.03 — Verify working hours.
+- [ ] V03.04 — Verify historical currency conversions.
+- [ ] V03.05 — Verify remuneration comparisons.
+- [ ] V03.06 — Distinguish nominal prices from affordability.
+
+#### V04 — Equal Pay And Legal Protection
+
+- [ ] V04.01 — Verify equal pay provisions.
+- [ ] V04.02 — Verify occupational exclusions.
+- [ ] V04.03 — Verify relevant judgments.
+- [ ] V04.04 — Verify commencement and implementation dates.
+- [ ] V04.05 — Examine enforcement arrangements.
+- [ ] V04.06 — Distinguish statutory protection from observed outcomes.
+
+#### V05 — Collective Bargaining
+
+- [ ] V05.01 — Verify trade-union chronology.
+- [ ] V05.02 — Verify collective bargaining arrangements.
+- [ ] V05.03 — Verify occupational representation.
+- [ ] V05.04 — Verify membership figures.
+- [ ] V05.05 — Examine exclusions and limitations.
+
+#### V06 — Employment Rights
+
+- [ ] V06.01 — Verify marriage bars.
+- [ ] V06.02 — Verify gratuity arrangements.
+- [ ] V06.03 — Verify pension arrangements.
+- [ ] V06.04 — Verify recognised service requirements.
+- [ ] V06.05 — Verify individual employment cases.
+- [ ] V06.06 — Examine administrative remedies.
+
+#### V07 — Primary Sources And Full-Text Review
+
+- [ ] V07.01 — Recover outstanding primary sources.
+- [ ] V07.02 — Complete outstanding full-text reviews.
+- [ ] V07.03 — Record inaccessible material.
+- [ ] V07.04 — Record incomplete archival copies.
+- [ ] V07.05 — Identify alternative legitimate access routes.
+- [ ] V07.06 — Preserve bibliographic leads pending recovery.
+
+#### V08 — Conflicting Evidence
+
+- [ ] V08.01 — Reconcile conflicting historical dates.
+- [ ] V08.02 — Reconcile occupational definitions.
+- [ ] V08.03 — Reconcile quantitative estimates.
+- [ ] V08.04 — Reconcile historical tariff discrepancies.
+- [ ] V08.05 — Reconcile institutional terminology.
+- [ ] V08.06 — Preserve unresolved conflicts explicitly.
+
+#### V09 — Citation Integrity
+
+- [ ] V09.01 — Verify direct quotations.
+- [ ] V09.02 — Verify citations.
+- [ ] V09.03 — Verify bibliographic information.
+- [ ] V09.04 — Verify archival references.
+- [ ] V09.05 — Verify source URLs.
+- [ ] V09.06 — Verify page and paragraph references.
+- [ ] V09.07 — Identify unsupported claims of source retrieval.
+- [ ] V09.08 — Distinguish source leads from verified evidence.
+- [ ] V09.09 — Remove or qualify unsupported factual claims.
+
+#### V10 — Evidential Classification
+
+- [ ] V10.01 — Identify documented empirical findings.
+- [ ] V10.02 — Identify original analytical distinctions.
+- [ ] V10.03 — Identify conceptual models.
+- [ ] V10.04 — Identify research hypotheses.
+- [ ] V10.05 — Identify unresolved research questions.
+- [ ] V10.06 — Identify illustrative calculations.
+- [ ] V10.07 — Identify historical analogies.
+- [ ] V10.08 — Distinguish causal evidence from chronological coincidence.
+- [ ] V10.09 — Distinguish observed outcomes from proposed mechanisms.
+- [ ] V10.10 — Complete final evidential classification review.
+
+### Recovered Editorial Integration Call — I01–I12
+The recovered integration checklist uses unnumbered bullets within its original I identifiers. Preserve that structure: do not invent I01.01-style historical identifiers. Status is applied at the group level below; the recovered wording is retained. I02's historical instruction to continue from 735 is preserved as provenance; the current high-water mark is 2550, next 2551. No entries have been renumbered. I12 includes author review and saving to repository, which remain outside the generated local file and must not be marked complete.
+
+#### I01 — Research Recovery
+
+Current group disposition: partial: consolidated note recovered; original outputs remain missing.
+
+- Recover all original research outputs.
+- Recover all original task instructions.
+- Recover missing and truncated research material.
+- Reconcile regenerated research outputs.
+- Preserve original research-package associations.
+
+#### I02 — Contextual Register
+
+Current group disposition: partial: ranges and entries 1–58 recovered; full contextual sequence absent.
+
+- Preserve contextual entries 001–734.
+- Continue numbering from 735.
+- Preserve original provenance.
+- Distinguish recovered and reconstructed entries.
+- Associate contextual entries with supporting research.
+
+#### I03 — Outstanding Subsidiary Research
+
+Current group disposition: partial: original consolidated deferred checklist located, common evidence crosswalk established.
+
+- Recover all outstanding subsidiary archival tasks.
+- Consolidate duplicated verification requirements.
+- Preserve task aliases and original identifiers.
+- Identify tasks requiring further specialist examination.
+- Record explicit dispositions for deferred questions.
+
+#### I04 — R01 Integration
+
+Current group disposition: partial: substantial R01 prose and selected evidence integrated; archive/quantitative audit open.
+
+- Integrate telecommunications ownership histories.
+- Integrate international institutional comparisons.
+- Integrate rural and public access histories.
+- Integrate workforce histories.
+- Integrate remuneration and employment protections.
+- Integrate marriage bars, gratuities and pensions.
+- Integrate trade-union histories.
+- Integrate wartime technical employment.
+- Integrate occupational inheritance.
+- Integrate switching architecture.
+- Integrate phone phreaking.
+- Integrate affordability.
+- Integrate privacy and interception law.
+- Preserve source-specific limitations.
+
+#### I05 — R02–R17 Integration
+
+Current group disposition: initial thematic integration across all sixteen programmes undertaken; final source-led integration open.
+
+- Integrate institutional computing.
+- Integrate formative computer networks.
+- Integrate original hacker cultures.
+- Integrate domestic computing.
+- Integrate bulletin board systems.
+- Integrate Usenet, mailing lists and IRC.
+- Integrate spam.
+- Integrate netiquette.
+- Integrate the World Wide Web.
+- Integrate competing visions of the internet.
+- Integrate Eternal September.
+- Integrate embodied consequences.
+- Integrate legal responses.
+- Integrate historical under-ascertainment.
+- Integrate commercialisation.
+- Integrate technological generations.
+
+#### I06 — Semantic Integrity
+
+Current group disposition: partial: preservation confirmed relative to supplied baseline; semantic and duplication review pending.
+
+- Remove unnecessary duplication.
+- Preserve substantive historical context.
+- Preserve distinctions between related concepts.
+- Preserve conflicting evidence.
+- Preserve individual historical cases.
+- Preserve methodological limitations.
+- Preserve survivor-authored framing.
+- Avoid replacing specific arguments with generic summaries.
+- Avoid conflating technological capability with criminal conduct.
+- Avoid conflating technical expertise with institutional authority.
+
+#### I07 — Visual And Structural Integration
+
+Current group disposition: partial: existing diagrams and tables retained; historical data tables and rendering open.
+
+- Integrate telecommunications ownership timelines.
+- Integrate comparative national development tables.
+- Integrate occupational progression diagrams.
+- Integrate occupational inheritance diagrams.
+- Integrate switching architecture diagrams.
+- Integrate affordability comparisons.
+- Integrate communications privacy chronology.
+- Integrate formative computer-network chronology.
+- Integrate community migration diagrams.
+- Integrate Eternal September analytical models.
+- Integrate evidence and reporting pathways.
+- Distinguish illustrative diagrams from empirical data visualisations.
+- Verify Mermaid syntax.
+- Verify accessibility of visual explanations.
+
+#### I08 — Grand Theft Metadata Terminology
+
+Current group disposition: partial: existing terminology and dictionary links retained; cross-node verification pending.
+
+- Reconcile terminology with the wider cluster.
+- Cross-reference the Nerd To Normie Bilingual Dictionary.
+- Preserve distinctions between hacker, phreak and criminal actor.
+- Preserve distinctions between infrastructure and community.
+- Preserve distinctions between technical and cultural authority.
+- Preserve distinctions between metadata and communications content.
+- Preserve distinctions between observation and intervention.
+- Preserve distinctions between capability, permission and legitimacy.
+- Reconcile terminology concerning occupational inheritance.
+- Reconcile terminology concerning technological generations.
+
+#### I09 — Hidden Research Register
+
+Current group disposition: partial: current hidden register refreshed; full original notes and all unresolved questions still require reconciliation.
+
+- Retain outstanding research questions in the publication node's hidden register.
+- Preserve links to this running research note.
+- Preserve verification requirements.
+- Preserve source limitations.
+- Preserve editorial dispositions.
+- Remove production language from the public-facing narrative.
+- Retain substantive evidential uncertainty within the public-facing narrative.
+
+#### I10 — Citations And Cross-References
+
+Current group disposition: partial: citations and relative links preserved; independent verification pending.
+
+- Verify external citations.
+- Verify internal relative links.
+- Verify cross-references within Grand Theft Metadata.
+- Verify return-to hierarchy.
+- Verify source attribution.
+- Verify archival identifiers.
+- Verify quotation fidelity.
+
+#### I11 — Polaris Integrity Review
+
+Current group disposition: partial: SOP reviewed and structural components retained; full legal, entity, style, palette and semantic audit pending.
+
+- Complete house-style review.
+- Complete visual palette review.
+- Complete survivor-voice fidelity review.
+- Complete semantic integrity review.
+- Complete protocol integrity review.
+- Preserve authorship boundaries.
+- Preserve distinctions between source material and generated analysis.
+- Verify document metadata.
+- Verify mandatory closing sections.
+- Verify final update date.
+
+#### I12 — Publication Node Generation
+
+Current group disposition: partial: revised local manuscript generated; survivor-author review and repository save not performed.
+
+- Recover the latest authoritative version of before_the_normies.md.
+- Compare against previous versions.
+- Preserve existing substantive material.
+- Integrate verified research.
+- Preserve outstanding research requirements.
+- Generate updated publication node.
+- Perform structural comparison.
+- Perform semantic comparison.
+- Record editorial decisions.
+- Obtain survivor-author review.
+- Save authoritative updated version to repository.
+
+### Documentary Inventory And Shared Evidence Packets
+The rendered source register and five documentary addenda contain 68 source-table rows, with 71 external Markdown link occurrences across 70 distinct literal URLs. Counts describe records, not independent sources or verified claims. Retain duplicate source records where different inspection dates or limitations are meaningful. Do not confuse an indexed abstract, catalogue, summary or failed opening with full-text review. The following are work packets for Pass VIII, not new R/V identifiers.
+
+| Evidence Packet | Existing Dependencies | Next Action |
+|---|---|---|
+| Occupational history and wages | R01.1–.3, R02, RX01/03, V01–06 | Recover original Hansard debates, Postal Museum/union records, wage schedules, occupational denominators and full Feigenbaum/Gross article plus supplement; establish actual comparison groups and estimates. |
+| Telecommunications and access economics | R01.3–.5, R05.05, R06.02, R10.07/.08, V01/03/08 | Original tariffs, billing units, installation costs, wages and discretionary resources; one comparison series reused across chapters. |
+| Institutional networking | R03.04 and R03.01–.11, R16.01, V01/07/08 | JANET predecessor/founding records, funding, participants and historical policy; comparable research network chronology; public/commercial transition evidence. |
+| Domestic computing and pedagogy | R05, RX02–04, EDU, R17 | Original market advertisements and household/school evidence; named gendered-participation studies; edutainment publisher/learning evidence; full Helsper/Eynon article; BBC records beyond retrospective holdings. |
+| Formative communities and governance | R04, R06, R07, R09, R11, R12 | Original community archives, FidoNet governance implementation, Herring full article, GNU original texts, source provenance, AOL original announcement; population and moderation evidence. |
+| Spam and attention economics | R08, R09, R16 | Original early correspondence, RFC 2635 full text, original legal provisions and regulatory outcomes, filtering and cost evidence. |
+| Embodied harm and safeguarding | R13, R07.08, R15, contextual 12/27/44 | Full DOJ 1999 report and original youth survey instruments; historic nuisance calls, reporting, protective expenditure and restorative outcomes; no extrapolated prevalence. |
+| Historical legal and oversight records | R01.6, R14, contextual 8–10/22–28/35–48, V04/06/09 | Complete Malone judgment, original statutes and amendments, Watergate and Leveson/Fleet Street case records, historical legal classification, comparative oversight and entity review. |
+| Ascertainment | R15, R13, R14, V02/08/10 | Validate ONS methods and denominators; compare reporting frameworks, evidence independence and measurement discontinuities. |
+| Commercial and material economy | R16, RX01/03/04, R06.09/R07.10 | Early marketplaces, payment infrastructure and advertising; FCRA original historical framework; full FTC data-broker and repair reports and CMA final report; switching, ownership and labour outcomes. |
+| Historical inheritance | R17, RX02–04, EDU | Actual local industrial histories, interrupted/overlapping biographies, intergenerational studies and preservation evaluation. Nerd Dividend remains proposed. |
+
+The recovered R07.10, R16.02 and R16.03 obligations are concrete omissions in the rendered manuscript: no marketplace history or online payment infrastructure account is present. R16.04 advertising is discussed conceptually but lacks a developed chronology. R14.02 and .05 are named but lack full case treatment. These are high-value targeted gaps, not justification for repeating entire core programmes. See the numbered coverage audit above. The indexed source and citation records from Passes I–VI remain intact.
+
+### BTNGC Corrective Register — Authoritative Status Crosswalk
+[~] partial; [ ] outstanding; [x] narrowly satisfied. No [x] denotes evidence closure of a core programme.
+- [~] BTNGC.01 — Recover R05.01–R05.11 and complete R05-GC Exact R05 descriptions recovered; thematic gap check satisfied; R05-E open.
+- [ ] BTNGC.02 — Reconcile competing entries 2491–2550 Both competing versions still unavailable.
+- [~] BTNGC.03 — Recover R01–R05 contextual and source registers Consolidated notes.txt, R01 deferred register and contextual 1–58 recovered; original full outputs absent.
+- [x] BTNGC.04 — Recover V01–V10 and I01–I12 definitions Definitions of V01–V10 and I01–I12 recovered from consolidated notes.txt and transcribed; execution remains open.
+- [~] BTNGC.05 — Complete R03.04 JANET Historical JANET material integrated; original predecessor, funding and policy records remain.
+- [~] BTNGC.06 — R01 documentary and quantitative integration Existing thematic and selected documentary integration retained; full original task-level verification/disposition remains open.
+- [~] BTNGC.07 — R02 institutional and occupational history Existing thematic and selected documentary integration retained; full original task-level verification/disposition remains open.
+- [~] BTNGC.08 — R03 international networks and protocol chronology Existing thematic and selected documentary integration retained; full original task-level verification/disposition remains open.
+- [~] BTNGC.09 — R04 formative communities and cultural authority Existing thematic and selected documentary integration retained; full original task-level verification/disposition remains open.
+- [~] BTNGC.10 — R05 domestic computing, edutainment and material culture Existing thematic and selected documentary integration retained; full original task-level verification/disposition remains open.
+- [~] BTNGC.11 — R06 bulletin board systems Existing thematic and selected documentary integration retained; full original task-level verification/disposition remains open.
+- [~] BTNGC.12 — R07 Usenet, mailing lists and IRC Existing thematic and selected documentary integration retained; full original task-level verification/disposition remains open.
+- [~] BTNGC.13 — R08 spam and transferred costs Existing thematic and selected documentary integration retained; full original task-level verification/disposition remains open.
+- [~] BTNGC.14 — R09 netiquette and historical governance Existing thematic and selected documentary integration retained; full original task-level verification/disposition remains open.
+- [~] BTNGC.15 — R10 Web development and mass participation Existing thematic and selected documentary integration retained; full original task-level verification/disposition remains open.
+- [~] BTNGC.16 — R11 competing visions and economics of openness Existing thematic and selected documentary integration retained; full original task-level verification/disposition remains open.
+- [~] BTNGC.17 — R12 Eternal September Existing thematic and selected documentary integration retained; full original task-level verification/disposition remains open.
+- [~] BTNGC.18 — R13 embodied harm and safeguarding Existing thematic and selected documentary integration retained; full original task-level verification/disposition remains open.
+- [~] BTNGC.19 — R14 legal and institutional history Existing thematic and selected documentary integration retained; full original task-level verification/disposition remains open.
+- [~] BTNGC.20 — R15 historical under-ascertainment Existing thematic and selected documentary integration retained; full original task-level verification/disposition remains open.
+- [~] BTNGC.21 — R16 commercialisation and enclosure Existing thematic and selected documentary integration retained; full original task-level verification/disposition remains open.
+- [~] BTNGC.22 — R17 technological biography and inheritance Existing thematic and selected documentary integration retained; full original task-level verification/disposition remains open.
+- [~] BTNGC.23 — RX01 historical foundations Existing thematic and selected documentary integration retained; full original task-level verification/disposition remains open.
+- [~] BTNGC.24 — RX02 technological biography Existing thematic and selected documentary integration retained; full original task-level verification/disposition remains open.
+- [~] BTNGC.25 — RX03 educational and occupational access Existing thematic and selected documentary integration retained; full original task-level verification/disposition remains open.
+- [~] BTNGC.26 — RX04 practical sovereignty and material culture Existing thematic and selected documentary integration retained; full original task-level verification/disposition remains open.
+- [~] BTNGC.27 — EDU historical research integration Existing thematic and selected documentary integration retained; full original task-level verification/disposition remains open.
+- [~] BTNGC.28 — NS05 historical dependencies and sibling routing Existing thematic and selected documentary integration retained; full original task-level verification/disposition remains open.
+- [~] BTNGC.29 — Primary and secondary source verification Selected prior source inspections retained; comprehensive verification not performed this pass.
+- [~] BTNGC.30 — Historical chronology and quantitative evidence Prior chronology corrections integrated; quantitative comparison and remaining dates open.
+- [~] BTNGC.31 — Legal accuracy and entity review Prior historical legal sources partly inspected; full legal and entity review not certified.
+- [~] BTNGC.32 — Verified bibliography and claim-level citations Source table inventory reconciled; claim-level bibliography verification outstanding.
+- [~] BTNGC.33 — Original manuscript preservation Pass VI preserved byte-for-byte apart from this hidden insertion; pre-supplied originals still unavailable.
+- [~] BTNGC.34 — Heading, Markdown and House Style validation Title block and existing structure preserved; final style/palette/Markdown audit pending.
+- [~] BTNGC.35 — Mermaid validation 15 existing Mermaid blocks preserved unchanged; rendering not tested.
+- [ ] BTNGC.36 — Repository navigation validation Actual repository navigation unavailable for validation.
+- [~] BTNGC.37 — Final register reconciliation Authoritative programme-level and recovered task-level register produced; entry-level conflicts/RX definitions outstanding.
+- [x] BTNGC.38 — Byte-identical Markdown and TXT production Current Markdown and TXT output byte equality verified.
+
+### Pass VII Checkpoint
+research_checkpoint:
+  date: 2026-12-29
+  revision: corrective_pass_vii
+  baseline_bytes: 259211
+  initial_programmes_addressed: 17
+  principal_initial_programmes_remaining: 0
+  evidence_closed_programmes: 0
+  recovered_R02_R17_numbered_definitions: 165
+  recovered_V_numbered_definitions: 66
+  recovered_I_group_definitions: 12
+  recovered_I_checklist_bullets: 114
+  recovered_R05_definitions: 11
+  R05_thematic_coverage: all_11
+  R05_GC: partial_reconciliation
+  R05_E_conflicting_range: 2491-2550
+  R01_2q_reconstructed_range: 420-422
+  contextual_high_water_mark: 2550
+  next_contextual_entry: 2551
+  new_contextual_entries: 0
+  full_contextual_register_recovered: false
+  raw_notes_recovery: unavailable_indexed_text_inspected
+  supplementary_individual_definitions_recovered: false
+  GC_A_GC_H_original_definitions: outstanding
+  source_records_inventoried: 68
+  independent_new_source_verification: false
+  original_pass_VI_prose_and_comments_preserved: true
+  existing_mermaid_blocks_preserved: 15
+  mirror_integrity: byte_identical
+  repository_modified: false
+  next_pass: VIII_documentary_closure
+
+Operational decision: no reader-facing expansion or automatic new contextual numbering in this pass. Preserve all existing research, including inaccessible and unresolved records. Prioritise the concrete outstanding evidence packets rather than another broad research call. Pass IX remains responsible for final preservation, semantic and structural review, entity and legal fidelity, Mermaid rendering and repository navigation. User review and actual repository save remain distinct from local file generation.
+-->
+
+<!--
+## Documentary Corrective Pass VI — 2026-12-29
+Authoritative same-day checkpoint; earlier comments are historical snapshots. Baseline: 244225 bytes.
+- [~] R16 / BTNGC.21 — NSF and Internet Society institutional histories, FTC 2014 data brokerage and 2021 repair announcements, CMA 2021 interim material and 2022 publication/abstract inspected. Historical commercial connectivity and information markets, repair and switching constraints integrated. Full regulatory reports, comparative tariff series, early advertising chronology, independent industry accounts and longitudinal labour outcomes remain open.
+- [~] R17 / BTNGC.22 — Helsper and Eynon (2010) indexed abstract and bibliographic record inspected; Oxford repository opening failed. BBC Computer Literacy Project archive and retrospective history opened. Technological biography, reciprocal literacy, executable cultural preservation and public education integrated. Full academic article review, representative comparative biographies, local industrial cases and evaluation remain open.
+- [~] RX01–RX04 / EDU — selected historical dependencies advanced; individual register recovery and disposition outstanding.
+- [~] BTNGC.29–32 — targeted source attribution advanced; independent comprehensive verification outstanding.
+- [x] BTNGC.38 — current MD/TXT equality verified.
+All 17 core programmes have now received an initial thematic or targeted documentary pass. None is evidence-closed. R01.2h, R03.04, R05-GC and conflicting R05-E entries 2491–2550 remain open, alongside full RX/EDU/NS05/V/I/GC recovery, verification and repository validation. Contextual high-water mark 2550; next 2551; no new contextual identifiers assigned. Next: register recovery, reconciliation and evidence closure, not another automatic expansion of scope. Repository not modified.
+-->
+
+<!--
+## Documentary Corrective Pass V — 2026-12-29
+Latest same-day checkpoint; earlier registers preserved verbatim. Baseline: 219473 bytes.
+- [~] R13 / BTNGC.18 — DOJ 1999 cyberstalking announcement and OJP report catalogue, Hansard 18 March 1997, Youth Internet Safety Survey official summaries and recovered Herring article text integrated. Full report review, representative adult prevalence, earlier telecommunications complaints, longitudinal health/employment effects, protection expenditure and restorative outcomes remain open.
+- [~] R14 / BTNGC.19 — Malone selected judgment excerpts, original 1985 interception and 1990 computer misuse legislation, 1990/2005 Hansard, original US CFAA and amended harassment statute inspected at differing levels. Watergate and Fleet Street detailed case histories, data protection, US state and federal stalking chronology, subsequent amendments and case-law review remain open. No present-law certification. HUDOC and BAILII full-text rendering failed; indexed passages and alternate reproduction consulted. CFAA first-page screenshot succeeded; second-page and Herring screenshot failed; extracted text available.
+- [~] R15 / BTNGC.20 — ONS March 2016 bulletin Table 4 and methods inspected; Youth Internet Safety Survey reporting limitations and proposed ascertainment protocol integrated. Historical denominators, archival linkage, reporting and classification studies, source independence and sensitivity analysis remain open.
+- [~] R07 / BTNGC.12 — Herring 1999 article recovered from author-hosted PDF; selected opening text inspected, not complete sequential review.
+- [~] BTNGC.29–32 — targeted evidence and legal attribution advanced; full verification outstanding.
+- [x] BTNGC.38 — current output mirrors byte-identical, checked at generation.
+R01–R05 initial thematic work retained; R06–R15 targeted documentary passes undertaken; R16–R17 principal documentary passes outstanding. No evidence-closed programme. R01.2h, R03.04, R05-GC, R05-E entries 2491–2550, RX/EDU/NS05/V/I/GC and repository validation remain open. Contextual high-water mark 2550; next 2551; no identifiers allocated. Resume R16–R17. Repository not modified.
+-->
+
+<!--
+## Documentary Corrective Pass IV — 2026-12-29
+Latest same-day checkpoint; supersedes earlier status descriptions without deleting them. Baseline: 203298 bytes.
+- [~] R10 / BTNGC.15 — CERN project chronology, browser portability, public-domain and permissive licensing distinction, comparative videotex and WAI launch integrated. Original proposal inspection, representative household access, tariffs, multilingual participation, publishing and discovery histories remain open.
+- [~] R11 / BTNGC.16 — Debian Social Contract v1.0, OSI institutional history, EFF founding account and Hughes manifesto inspected; GNU announcement indexed via mirror only; direct GNU pages inaccessible. Economic evidence, licensing history and independent legal authorities remain outstanding.
+- [~] R12 / BTNGC.17 — Driscoll (2023) historical correction and archived Fischer post dated 26 January 1994 inspected. AOL gateway date attributed to Driscoll; original AOL announcement inaccessible. Population data, earliest terminology, provider chronology and moderation outcomes remain outstanding.
+- [~] BTNGC.29–32 — selected evidence, chronology and attribution advanced; not full verification or legal certification.
+- [x] BTNGC.38 — current output mirror equality validated.
+R01–R05 initial thematic passes retained; R06–R12 targeted documentary research undertaken; R13–R17 principal documentary passes outstanding (selected R13 evidence already integrated). No evidence-closed programme. R01.2h, R03.04, R05-GC, R05-E 2491–2550 reconciliation, RX/EDU/NS05/V/I/GC obligations remain open. Contextual high-water mark 2550; next entry 2551; no identifiers allocated. Resume R13–R15. Repository not modified.
+-->
+
+<!--
 ## Documentary Corrective Pass III — 2026-12-29
 Latest same-day checkpoint; earlier registers retained as historical records. Baseline: 183738 bytes. This pass adds targeted documentary research and integration, not independent closure of entire programmes.
 - [~] R06 / BTNGC.11 — FidoNet historical economics, Policy 4 sections 1–2 and British LETS Forum operator history integrated. Initial research broadened; representative tariffs, population denominators, accessibility, comparative international practice and complaint outcomes outstanding.
@@ -640,6 +1415,16 @@ A comparative history should distinguish the experiment, its operational deploym
 | Governance | Access policies, local administration and dispute procedures |
 | International reach | Connections by period, language and geography |
 
+### JANET And British Institutional Networking
+
+British academic networking developed through coordination of existing research and university networks. A 1975 working party recommended continuing investment; the Joint Network Team was established in 1979, and a unified network received funding approval in 1983. JANET formally began on 1 April 1984. Its initial X.25 architecture and subsequent coexistence with IP are documented in the contemporary RIPE 16 meeting record. This was an institutional access environment, not universal household connectivity.
+
+The historical significance lies in shared infrastructure, procurement, standards and specialist labour. Network interoperability did not itself equalise access to computing time or technical education.
+
+Sources: [NHSnet — Learning From Academia](https://pmc.ncbi.nlm.nih.gov/articles/PMC1114843/); [Atlas Centre archival publicity](https://www.chilton-computing.org.uk/ccd/pdfs/publicity.pdf#page=29); [RIPE 16 minutes, section 10](https://www.ripe.net/meetings/ripe-meetings/ripe-16/). Selected passages inspected; original funding records and access statistics remain outstanding.
+
+---
+
 ## 💡 The Original Hacker Cultures
 
 Hacking has not always carried the meaning most familiar from contemporary crime reporting. Within particular technical cultures, it has described inventive problem-solving, playful exploration, technical craftsmanship and the satisfaction of finding an unexpected way to make something work.
@@ -1153,6 +1938,46 @@ CERN's historical account situates the Web within the need for information excha
 
 Compare the Web with Minitel, Prestel, teletext and commercial online services through terminal requirements, charging, publishing permissions, discovery tools and the scope of user communication. A directory, a personal homepage, a curated reference service and a search engine present different arrangements of informational authority. Independent publishing and easy browsing are not the same capability. The historical research should recover actual interfaces and access arrangements, including language support and accessibility, rather than assuming that a simpler interface necessarily produced universal access or autonomous participation.
 
+### The Web As An Institutional Project And A Public Resource
+
+CERN's retrospective [history of the Web](https://home.cern/science/computing/the-birth-of-the-web/short-history-web/) traces the project from the 1989 proposal and the November 1990 joint proposal to the first operational browser and server at the end of 1990. Nicola Pellow's line-mode browser widened the range of equipment on which the system could be used. The August 1991 newsgroup announcement helped distribute knowledge of the project beyond CERN. Mosaic's 1993 releases made graphical browsing available across further computing environments.
+
+| Date | Development |
+|---|---|
+| March 1989 | Initial hypertext proposal |
+| November 1990 | Formal project proposal |
+| End of 1990 | Working browser and server |
+| August 1991 | Public announcement through newsgroups |
+| Early 1993 | First Mosaic release |
+| 30 April 1993 | CERN public-domain release of core software |
+
+The chronology is not an adoption curve. A working browser, a downloadable program, a connected household and an independent participant are four different historical achievements. Portability matters because the availability of knowledge on one expensive machine is not necessarily availability to the population who would benefit from it.
+
+### Public Domain, Copyright And Shared Infrastructure
+
+CERN's [licensing history](https://home.cern/science/computing/the-birth-of-the-web/licensing-web) records a release of the core client, server and shared library into the public domain on 30 April 1993. Its November 1994 announcement concerned a different arrangement: CERN retained copyright while permitting broad royalty-free use and adaptation subject to licence conditions. The latter was permissive rather than a requirement that all derivative works remain open.
+
+The distinction matters. Copyright is a legal interest, and a licence specifies permissions. Neither is synonymous with a prohibition on commercial participation. A publicly accessible standard does not imply that every implementation is publicly owned or every service free. The history of the Web includes choices about the terms on which other people could build, not just the technical possibility of building.
+
+### Alternative Routes Into Public Digital Life
+
+The [Computer History Museum's comparative videotex history](https://www.computerhistory.org/revolution/the-web/20/379) traces British broadcast and telephone-based information systems to research in 1971. It describes Prestel's comparatively limited adoption and the French Minitel programme's provision of terminals from 1981. Minitel service charges could appear on telephone bills despite the provision of a terminal without an initial purchase price.
+
+| Environment | Access Arrangement | Question For Historical Comparison |
+|---|---|---|
+| Teletext | Broadcast pages selected on a television | What could be consulted without an individual network session? |
+| Prestel | Telephone-linked interactive information service | How did equipment and session costs affect use? |
+| Minitel | Dedicated terminals and metered services | Did reduced entry costs translate into sustained independent participation? |
+| Web | Browser-mediated access to linked resources | How did publishing and discovery depend on equipment, connectivity and skills? |
+
+These are different ways of distributing information and allocating costs. An interface can be accessible to somebody who does not know the underlying protocol. Conversely, an inexpensive terminal can coexist with expensive ongoing participation. A historical comparison should examine both initial and recurring costs, not just the price of the object.
+
+### Accessibility As A Collective Technical Responsibility
+
+On 7 April 1997 the [W3C announced its Web Accessibility Initiative](https://www.w3.org/press-releases/1997/wai-launch/). Its plans included work on standards, assistive presentation, guidelines, research and education, supported by institutional and commercial partners. The announcement establishes recognition and a programme of work; it does not establish that the Web became universally accessible in 1997.
+
+This history links accessibility to the labour of standards development, instruction and implementation. Broadening the population of a network entails more than simplifying the initial interface. The remaining question is whether disabled participants can actually use the resulting services independently and whether their experiences inform subsequent design.
+
 ## 🏛️ Whose Internet Was It Supposed To Be?
 
 The internet has never possessed a single agreed political philosophy. Its development brought together public research, institutional collaboration, commercial enterprise, technical communities, democratic aspirations and competing understandings of individual freedom.
@@ -1184,6 +2009,36 @@ The accessibility of information does not confer sovereignty over the person it 
 The GNU Project's own historical account dates its launch to 1984 and identifies its objective as developing a free Unix-like operating system. [GNU Project documentation](https://gcc.gnu.org/onlinedocs/gcc/GNU-Project.html). This is a statement of the project's history and purpose, not evidence that all open-source participants share its political commitments. A historical comparison should distinguish licensing, practical ability to modify software, access to instruction, funding of maintenance and the governance of contributions.
 
 Collective production depends upon somebody's time and resources. A freely accessible tool may be sustained by paid employment, public investment, donations or voluntary effort. Commercial use of collectively produced software need not itself be exploitation; the distribution of benefits, obligations and maintenance work requires investigation. Privacy and openness also concern different objects: technical documentation can be shared without treating another person's private information as a commons. Knowledge access does not confer access to the knowledge holder.
+
+### GNU, Open Source And Collective Stewardship
+
+The GNU project announcement of 27 September 1983 proposed developing a freely shareable Unix-compatible system. An indexed reproduction of the [original announcement](https://www.gnu.org/gnu/initial-announcement.html) was located; direct access to GNU's page failed in this pass. The announcement establishes an aspiration, not the date on which every proposed component became available.
+
+The [Debian Social Contract, version 1.0](https://www.debian.org/social_contract.1.0), ratified on 5 July 1997, provides a primary example of a community articulating commitments to its users, upstream contributors and software freedom. Its guidelines permitted redistribution including commercial sale, required source availability and allowed modification. These commitments concerned software and the community maintaining it, not unrestricted access to individuals' personal information.
+
+The [Open Source Initiative's institutional history](https://opensource.org/about/history-of-the-open-source-initiative) dates the adoption of the open-source label to 3 February 1998, in the context of Netscape's announcement concerning its browser source. The organisation formed later that month and adapted Debian's guidelines into its licensing definition. Its account describes a pragmatic effort to advocate collaborative development alongside the existing philosophical arguments for free software.
+
+| Question | Distinction |
+|---|---|
+| May I obtain the source? | Visibility is not itself permission to modify or redistribute |
+| May I sell a copy? | Software freedom need not exclude commercial activity |
+| Must derivatives remain open? | Reciprocal and permissive licences allocate obligations differently |
+| Who maintains the project? | Licensing does not pay for maintenance automatically |
+| Who decides what enters a release? | Permission to fork is not authority over another project's decisions |
+
+A commons needs institutions, human labour and arrangements for resolving disagreements. Its economic history should examine employers, donors, volunteers, support businesses and the people whose unpaid work makes other people's paid work possible. No general estimate of the distribution of returns is established by these documents alone.
+
+### Digital Civil Liberties And Embodied Economic Consequences
+
+The [Electronic Frontier Foundation's own history](https://www.eff.org/about/history) dates its formation to July 1990. Its account associates that formation with the seizure of equipment from Steve Jackson Games, the consequences for the publisher's business and concerns about the treatment of correspondence stored on its bulletin board. This is an advocacy organisation's retrospective account; the relevant judgments and independent records remain R14 verification targets.
+
+The example connects digital civil liberties with the material ability to publish, employ people and participate in a community. A seizure affecting shared infrastructure can have consequences for people other than its owner. The legal authority for intervention, its scope and the protection of other users' information are separate questions. The history of technical expertise must include the expertise needed to scrutinise institutional use of technical powers.
+
+### Privacy As A Formative Technical Aspiration
+
+Eric Hughes's [A Cypherpunk's Manifesto](https://cypherpunks.to/), dated 9 March 1993, argues for selective disclosure and limiting information collection to what a transaction needs. It advocates technical means of protecting private communication and collective development of privacy-preserving tools. This is evidence of Hughes's stated position, not a representative survey of participants or an evaluation of the systems proposed.
+
+The historical tension is not simply between freedom and security. Privacy can itself be part of security. Open technical knowledge can help people protect private information; its availability does not grant permission to obtain somebody else's information. A person should not need to be a cryptographer to have a meaningful private life. The practical distribution of protection is therefore a distinct historical question from the availability of protective software.
 
 ## 🧶 Eternal September
 
@@ -1220,6 +2075,35 @@ To investigate Eternal September historically, recover contemporary discussions,
 ### 🏛️ Scaling Protection Rather Than Gatekeeping
 
 Rapid growth can alter the ratio of people familiar with a convention to people encountering it for the first time. It may also alter the workload of moderators and maintainers. These are testable questions, not evidence that newcomers were less ethical. The relevant institutional comparison is how useful norms were explained, how disputes were resolved and whether protective capacity accompanied expansion. The preservation of cultural knowledge does not require an entrance examination in obsolete hardware.
+
+### Correcting The Chronology Of Eternal September
+
+The conventional September 1993 reference point should not be conflated with the opening of America Online's Usenet gateway. Kevin Driscoll's [Do We Misremember Eternal September? (2023)](https://www.flowjournal.org/2023/04/eternal-september/) dates that opening to 28 February 1994. The original AOL announcement linked by Driscoll could not be opened in this pass, so the date is attributed to his reconstruction rather than described as independently authenticated here.
+
+An [archived Usenet discussion](https://groups.google.com/g/alt.folklore.computers/c/wF4CpYbWuuA/m/jS6ZOyJd10sJ) has, however, been inspected directly. On 26 January 1994, Dave Fischer responded to a discussion about recurring threads by writing that September 1993 would be remembered as a September that did not end. The surrounding conversation also recalls earlier gateways. This establishes a documented expression of the idea before the AOL gateway date reported by Driscoll, not the first use of the exact phrase Eternal September.
+
+| Event | Evidence Status |
+|---|---|
+| Earlier FidoNet and CompuServe gateway controversies | Retrospective historical account and contemporary recollection |
+| September 1993 | Cultural reference point in a surviving January 1994 message |
+| 26 January 1994 | Archived Fischer post inspected |
+| 28 February 1994 | Gateway opening as reconstructed by Driscoll |
+
+### When The Software Disadvantages The Normies
+
+Driscoll also discusses research into AOL's interface and charging arrangements: limitations in quoting, delayed display of messages and metered reading could influence behaviour that other participants regarded as poor etiquette. The underlying computational study by Avery Dame-Griff (2019), [Herding the Performing Elephants](https://doi.org/10.1080/24701475.2019.1652456), remains a full-text retrieval target.
+
+The design question is not whether every unwanted contribution arose from a poor interface. It is whether the environment made useful conventions achievable. A novice can lack knowledge, an established participant can deliberately disregard a convention, and a perfectly willing participant can be disadvantaged by software. Observed conduct alone does not settle which explanation applies.
+
+| Possible Explanation | Appropriate Question |
+|---|---|
+| Unfamiliarity | Was the convention communicated? |
+| Interface constraint | Was compliance practically possible? |
+| Economic constraint | Did compliance impose additional time or connection costs? |
+| Disagreement | Was there a legitimate dispute about the rule? |
+| Deliberate misconduct | What evidence establishes conduct and responsibility? |
+
+The historical task is to distinguish these explanations without excusing harm or treating new users as a defective population. A cultural convention that depends upon an expensive or obscure client may be difficult to transmit to people using a different system. Designing for cooperation is part of governance. The capacity to welcome people and the capacity to protect them must develop together.
 
 ## 🕸️ The Internet Was Never Somewhere Else
 
@@ -1267,6 +2151,46 @@ The historical entry of children into domestic and networked computing requires 
 
 The same communications environment may offer meaningful friendship and unwanted contact. A protective arrangement that requires a person to abandon the former to escape the latter transfers a cost to that person. Historical cases need careful attribution and consent-sensitive treatment; neither a reported experience nor a prominent incident can independently establish population prevalence. Restoration should be assessed separately from cessation, punishment or closure of an institutional file.
 
+### Documented Embodied Consequences Before Social Media
+
+The US Department of Justice announcement of 16 September 1999 accompanying its report *Cyberstalking: A New Challenge for Law Enforcement and Industry* records a California prosecution involving online impersonation, non-consensual disclosure of identifying information and threatening encounters at a woman's home. The defendant entered guilty pleas in April 1999. The [announcement](https://www.justice.gov/archive/opa/pr/1999/September/421ag.htm) and [OJP catalogue entry for the report](https://www.ojp.gov/ncjrs/virtual-library/abstracts/cyberstalking-new-challenge-law-enforcement-and-industry-report) establish institutional recognition, not a national incidence estimate. The report's full text and underlying case record remain retrieval obligations.
+
+The historical significance is not that every instance of unwanted online contact produces physical danger. It is that the communications medium can enable conduct with consequences outside that medium. Protection designed exclusively around an account, message or connection may therefore address only part of the problem. Removing a harmful message, preventing further contact, establishing responsibility and restoring somebody's ability to live independently are distinct tasks.
+
+### Gendered Participation And The Cost Of Remaining Present
+
+Susan C. Herring's 1999 article, [*The Rhetorical Dynamics of Gender Harassment On-Line*](https://homes.luddy.indiana.edu/herring/harassment.pdf), *The Information Society*, 15(3), 151–167, compares two extended interactions in a recreational IRC channel and an academic discussion list. The author-hosted article has now been recovered; selected introductory passages, including pp. 151–152, substantiate the previously integrated abstract-level account. Herring describes women being pressured to conform or withdraw, with different mechanisms of exclusion available in the two environments. The study also considers how resistance was portrayed as interference with freedom of expression.
+
+The cases invite a distinction between permission to participate and the practical ability to participate on equitable terms. A formally open community can contain informal barriers. Conversely, moderation can protect participation or restrict it unfairly, depending on the particular arrangements and conduct. These two qualitative cases establish neither a population frequency nor an intrinsic property of men, women or technically specialist communities. The complete article, methods and wider literature require further review.
+
+### Early British Safeguarding Infrastructure
+
+A [written parliamentary answer of 18 March 1997](https://api.parliament.uk/historic-hansard/written-answers/1997/mar/18/internet) describes the industry-led Internet Watch initiative launched on 23 September 1996, including a hotline, cooperation with police and service providers, and child protection participation. It distinguishes responses to illegal material from advisory approaches to lawful but potentially unsuitable material. This is contemporary evidence of a protective arrangement, not independent evaluation of its outcomes.
+
+The historical comparison should not locate safeguarding responsibility exclusively in the household. Children may learn how to operate a computer before they acquire the social knowledge necessary to recognise coercion or obtain assistance. Parents and teachers may themselves be learning. Providers possess different forms of technical authority, while public authorities possess different protective obligations. The availability of an interface does not distribute knowledge or responsibility equally.
+
+### Early Quantitative Evidence Of Childhood Experiences
+
+Finkelhor, Mitchell and Wolak's [*Online Victimization: A Report on the Nation's Youth* (2000)](https://www.ojp.gov/ncjrs/virtual-library/abstracts/online-victimization-report-nations-youth) and [*Highlights of the Youth Internet Safety Survey* (March 2001, NCJ 187416)](https://ojjdp.ojp.gov/library/publications/highlights-youth-internet-safety-survey) provide an early survey-based account. The telephone-interview sample comprised 1,501 American children aged 10–17 who had used the internet at least monthly during the previous six months.
+
+| Reported Experience In Previous Year | Percentage Of Surveyed Young Users |
+|---|---:|
+| Unwanted sexual material exposure | 25% |
+| Unwanted sexual solicitation | Approximately 19% |
+| Online harassment | 6% |
+| Distressing sexual solicitation | 5% |
+| Distressing harassment | 2% |
+
+Source: official 2001 summary. Categories overlap and the sample is not a census of all children. Reported experiences do not independently establish the identity, intention or legal culpability of another participant. The summary also records limited reporting to authorities; the 2000 catalogue description identifies uncertainty over where to report. Original sampling instruments, response rates, weighting and subsequent survey waves remain to be examined before longitudinal comparisons.
+
+These findings give safeguarding lag an empirical research foothold, without establishing a universal interval between exposure and protection. They also illustrate why childhood participation should be reconstructed separately from adult technological biographies. The child should not have to surrender the educational or recreational benefits of computing in order to qualify for protection.
+
+### Restoration Beyond The Immediate Incident
+
+A historical review of protective expenditure should distinguish directly incurred expenses, attributed losses, changes in participation and continuing needs. The California case establishes a route from digital conduct to physical danger, the Herring research illustrates exclusion from valued participation, and the youth survey provides evidence of reported distress. None supplies a comprehensive monetary estimate of defensive costs. In particular, it would be inappropriate to extrapolate the costs of one case to every participant who reports unwanted contact.
+
+Where records permit, restoration should be compared with a person's prior opportunities, rather than assessed solely by the termination of a report or the removal of an offending communication. The objective is not to assign an invented price to a person's life but to identify costs which protective arrangements might otherwise leave with the affected person.
+
 ## ⚖️ When Etiquette Was Not Enough
 
 As computing and telecommunications became more important to ordinary life, questions of unauthorised access, fraud, confidentiality, copyright and interpersonal harm increasingly required institutional responses beyond informal community governance.
@@ -1309,6 +2233,55 @@ The legal history must distinguish the law applicable at the time of conduct fro
 ### 🏛️ Multidimensional Regulatory Lag
 
 Recognition of harm, legal provision, technical implementation, investigative capacity, access to enforcement and effective restoration are separate dimensions. An institution may possess authority but lack appropriate resources; a person may possess a formal right without a practical route to exercise it. These possibilities require evidence in each case. A historical study should ask whether protective measures existed, whether they were available to the relevant population and what consequences followed. No particular motive follows merely from the observation of a failure.
+
+### Malone, Metering And The Legal Basis Of Disclosure
+
+In *Malone v. The United Kingdom*, application 8691/79, judgment of 2 August 1984, the European Court of Human Rights considered the legal framework for police-related interception and telephone metering. The [judgment](https://hudoc.echr.coe.int/?i=001-57533), particularly paragraphs 62–89, distinguishes ordinary service-related acquisition of metering information from its disclosure to police. The Court found Article 8 violations arising from inadequate legal regulation of the interferences at issue. Selected indexed passages and an [alternate text reproduction](https://www.lagen.se/internationellt/echr/domar/001-57533) were inspected; direct rendering of the complete judgment failed. The case should not be read as declaring all telephone metering unlawful or proving every further allegation advanced by the applicant.
+
+The [Interception of Communications Act 1985](https://www.legislation.gov.uk/ukpga/1985/56/enacted/data.xht?view=snippet&wrap=true), including sections 1–2, subsequently established statutory interception offences subject to exceptions and a warrant framework. This is a historical legislative milestone, not the present statutory regime. The distinction between data collection, subsequent disclosure, the applicable legal basis and oversight is central to the history of communications metadata. A billing record can be technically accurate and legitimately created without every possible secondary use being legitimate.
+
+### Specific Computer Offences And Their Historical Scope
+
+The original [Computer Misuse Act 1990](https://www.legislation.gov.uk/ukpga/1990/18/enacted) distinguished unauthorised access, access with further criminal intent and unauthorised modification in sections 1–3. Section 18(3) expressly limits retrospective application. The [Lords debate of 15 May 1990](https://hansard.parliament.uk/lords/1990-05-15/debates/20879c49-6b5e-4420-835a-5163e08fdb20/LordsChamber) documents concerns about system integrity, employees exceeding authority and the adequacy of existing offences. A [Commons debate of 5 April 2005](https://hansard.parliament.uk/Commons/2005-04-05/debates/1278d326-4188-458d-9314-52070c4acaaf/CommonsChamber) retrospectively discusses Gold and Schifreen and the Law Commission's 1989 report; the underlying judgment and report remain separate retrieval targets.
+
+The American [Computer Fraud and Abuse Act of 1986, Public Law 99–474, 100 Stat. 1213–1216](https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg1213.pdf), amended existing 18 USC §1030 rather than creating every federal computer offence from nothing. Its original provisions addressed defined computer-access offences, fraud and interference with information or authorised use. The 1986 version of §1030(a)(5) expressly included impairment or potential impairment of medical examination, diagnosis, treatment or care among specified consequences. This provision demonstrates historical legislative recognition that harm associated with computer systems may concern the body. Its application depended on the statutory elements and jurisdictional conditions then in force. The first page was visually checked against the published statute; the second page was inspected through extracted text after screenshot failure. Later amendments and judicial interpretation must be researched separately.
+
+### Harassment, Stalking And Civil Restoration
+
+The [Protection from Harassment Act 1997](https://www.legislation.gov.uk/ukpga/1997/40) provides a distinct historical framework. In England and Wales, sections 1–3 establish a prohibition of qualifying courses of harassment, criminal consequences and civil remedies, subject to the relevant statutory conditions and exceptions. Section 3 expressly includes anxiety and financial loss among possible heads of damages. The amended text identifies the insertion of section 2A by the Protection of Freedoms Act 2012, effective 25 November 2012. Its illustrative acts include electronic communications monitoring and unwanted contact in appropriate circumstances; those examples are not freestanding offences divorced from the remaining elements of stalking.
+
+This chronology illustrates why digitally mediated harm cannot be reduced to computer misuse. Conduct may implicate personal safety without unauthorised access to a computer. Equally, an unauthorised access offence need not be motivated by interpersonal harassment. Historical research must consider the conduct, applicable law, evidence of authorisation and relevant mental elements rather than infer a legal outcome from a cultural label. The 1999 American cyberstalking announcement also records concern about variation between state laws. Its account describes the position then, not current federal or state law.
+
+| Historical Authority | Protected Interest Or Legal Question | Remaining Verification |
+|---|---|---|
+| Malone (1984) | Privacy and legal quality of interception and metering disclosure arrangements | Complete judgment and subsequent case law |
+| Interception of Communications Act 1985 | Statutory interception framework | Complete legislative and oversight history |
+| US CFAA 1986 | Specified computer access and interference offences | Amendments, jurisdiction and judicial interpretation |
+| UK Computer Misuse Act 1990 | Unauthorised access and modification | Preceding case law and later reforms |
+| Protection from Harassment Act 1997 | Personal protection and civil remedy | Original and amended provisions, case law and outcomes |
+| Stalking provisions effective 2012 | Specific stalking offences in England and Wales | Subsequent legislation and implementation |
+
+### Political Surveillance And Commercial Intrusion
+
+Watergate and Fleet Street phone hacking remain distinct case studies rather than interchangeable examples. The [Leveson Inquiry report publication record, 29 November 2012](https://www.gov.uk/government/publications/leveson-inquiry-report-into-the-culture-practices-and-ethics-of-the-press) has been located; its substantive findings, criminal judgments and remedial outcomes have not been reviewed in this pass. Watergate primary records and the chronology of American oversight reform remain outstanding. Neither scandal can establish a distribution of motives across ordinary communications offences.
+
+The legal record should distinguish the existence of a remedy from its practical accessibility. Enforcement against an offender and compensation for an affected person are different outcomes. Neither can by itself establish that the conditions of ordinary participation have been restored.
+
+### Watergate And Political Information Acquisition
+
+The US Senate established its Watergate committee in February 1973 and received its report in June 1974. The Supreme Court's separate July 1974 decision in United States v. Nixon required presidential recordings to be surrendered to the special prosecutor. Nixon resigned in August. The subsequent Church Committee investigated wider intelligence activities in 1975–1976. These events illustrate distinct routes of legislative, judicial and investigative accountability; they do not establish that subsequent reforms eliminated surveillance abuse.
+
+Sources: [US Senate Watergate Committee history](https://www.senate.gov/about/powers-procedures/investigations/watergate.htm); [Church Committee history](https://www.senate.gov/about/powers-procedures/investigations/church-committee.htm). Institutional retrospective accounts inspected; original reports and judgment require separate review.
+
+### Fleet Street And Commercial Information Acquisition
+
+The Leveson Inquiry was established in 2011 and published its report on 29 November 2012. The December 2023 Mirror Group judgment supplies a distinct civil evidential record. In the Duke of Sussex's case, the judge attributed 15 of 33 examined articles to phone hacking or other unlawful information gathering, rather than accepting every allegation. The judgment also addressed concealment, institutional knowledge, limitation and consequences of publication. Findings must be attributed to their particular proceedings and parties, not generalised to every newspaper or journalist.
+
+The comparison with Watergate is analytical: political and commercial incentives differ, but neither technical capability nor institutional prestige establishes legitimacy. Evidence of a general practice does not establish the provenance of each particular item. Criminal conviction, civil findings and inquiry recommendations are distinct forms of accountability.
+
+Sources: [Leveson report publication record](https://www.gov.uk/government/publications/leveson-inquiry-report-into-the-culture-practices-and-ethics-of-the-press); [Various v MGN judgment](https://www.judiciary.uk/wp-content/uploads/2023/12/Duke-of-Sussex-v-MGN-Judgment.pdf); [judicial press summary, pp. 4–5](https://www.judiciary.uk/wp-content/uploads/2023/12/Duke-of-Sussex-v-MGN-Judgment-Press-Summary.pdf). Selected passages only; full judgments, inquiry volumes and criminal proceedings remain open.
+
+---
 
 ## 🔬 The Crimes That History May Not Have Counted
 
@@ -1373,6 +2346,50 @@ These classifications are claim-specific. A source can directly document a repor
 
 Recover the population at risk, relevant terminology, recording arrangements and access to reporting for each environment. Compare records produced for different purposes, such as complaints, administrative statistics, court proceedings and community archives, while respecting restrictions on sensitive information. A change in classification may create a discontinuity in a series even when the underlying behaviour has not changed. Where denominators are unavailable, descriptive findings may remain valuable, but numerical prevalence claims should not be manufactured. Preserve uncertainty about technical faults, ordinary system behaviour, unauthorised conduct and other explanations until the available evidence supports a distinction.
 
+### A Documented Change In The Measurement Of Computer Misuse
+
+The Office for National Statistics introduced new fraud and computer misuse questions into the Crime Survey for England and Wales in October 2015. Its [bulletin for the year ending March 2016](https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/bulletins/crimeinenglandandwales/yearendingmar2016), Table 4, provides the following initial experimental estimates:
+
+| Offence Group | Estimated Incidents |
+|---|---:|
+| Fraud | 3,761,000 |
+| Computer misuse | 2,006,000 |
+| Computer virus (subset of computer misuse) | 1,357,000 |
+| Unauthorised access to personal information (subset of computer misuse) | 649,000 |
+
+Source: ONS, Table 4. Unweighted base: 9,163 adults aged 16 and over. Interviews conducted in the second half of the survey year with half the sample were grossed up to estimate annual experience. These are incidents, not individual victims; the categories and survey coverage are those used by the ONS at the time. They are not retrospective estimates of early computing offences. The experimental survey estimates must not be directly compared with trial figures produced using a different instrument, nor treated as a simple reporting-rate denominator for police or industry counts covering different populations.
+
+The ONS explicitly recognises limits involving household coverage, awareness of victimisation and willingness to participate. A survey can capture experiences not reported to police without becoming an exhaustive measure of every kind of harm. A change in measurement coverage may reveal previously uncounted conduct without demonstrating an equivalent increase in underlying incidence. The [2016 ONS bulletin for the year ending December](https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/bulletins/crimeinenglandandwales/yearendingdec2016) also describes the recording of an online element in police crime records. Medium of conduct and legal offence classification are analytically different dimensions.
+
+### An Ascertainment Protocol For Historical Research
+
+| Stage | Required Check |
+|---|---|
+| Population | Identify relevant users, households, organisations or cohorts and their access conditions |
+| Event definition | Describe the conduct without assuming an offence classification |
+| Source provenance | Distinguish original record, reproduction, retrospective testimony and later analysis |
+| Recognition | Examine whether the relevant conduct was identifiable by participants and institutions |
+| Reporting | Identify available reporting routes and evidence of use or non-use |
+| Recording | Determine applicable classifications, units of observation and recording rules |
+| Preservation | Establish known retention, destruction, access and survival conditions |
+| Linkage | Avoid duplicate counting and unsupported identity matches |
+| Interpretation | Separate documented conduct, reported experience, inference and unresolved explanations |
+| Comparison | Check population, period, instrument, jurisdiction and denominators before calculating differences |
+
+This proposed method is informed by the youth survey's reporting limitations, the ONS measurement change and the occupational linkage problems already identified in R01. It is not a validated instrument. Different archives can be complementary without being statistically independent. A complaint and a later prosecution may record the same underlying incident. A newspaper account may derive from the same police announcement as a subsequent historical article. Multiplying such records does not multiply the incidents or the independent corroboration.
+
+### What Can And Cannot Be Quantified
+
+A defensible historical estimate requires a defined target population, period, event definition and sampling or ascertainment procedure. Where those conditions are absent, the appropriate output may be a documented minimum for a defined archive, a qualitative account or an explicitly unresolved question. A documented minimum must itself be deduplicated and bounded by the archive's scope. Sensitivity analysis may examine how results change under different stated assumptions; unsupported assumptions cannot substitute for evidence. Formal population estimation methods should not be applied simply because several incomplete lists exist.
+
+Historical absence of an offence-specific category should prompt examination of contemporary alternative classifications, not automatic retrospective reclassification. The fact that a legal category did not exist at a particular date does not prove that every relevant incident was lawful or that every subsequently suspected incident occurred. The same evidential discipline applies when assessing intent, attribution and the institutional handling of a complaint.
+
+### Ethical Historical Recovery
+
+Historical records may contain personal information about people who did not anticipate its subsequent availability. Research access does not automatically establish permission to reproduce it. Unnecessary identifiers, intimate material and precise personal locations should not be republished merely to demonstrate that a record exists. Publicly documented findings can often be analysed without repeating identifying details of affected people. Where testimony is used, preserve its attribution, distinguish the speaker's experience from the researcher's interpretation and avoid presenting a lack of corroboration as evidence of dishonesty.
+
+The aim is to improve historical recognition and methodological accountability, not to fill archival silence with a preferred explanation.
+
 ## 💸 Commercialisation And The Changing Internet
 
 The expansion of commercial internet services altered the relationship between infrastructure, users and revenue. The transition away from the NSFNET backbone in the mid-1990s is one important American historical landmark, but commercialisation was neither a single event nor a uniform international process.
@@ -1425,6 +2442,63 @@ These arrangements overlap rather than forming a universal succession. The histo
 ### 🌱 Independent Technical Economies And The Nerd Dividend
 
 Local repair businesses, independent software publishers, clubs, community servers and makerspaces are candidate examples of environments in which technical skills and recreation can support one another. The Nerd Dividend is a proposed regenerative economic framework: accessible opportunities may support curiosity and learning; fair compensation and sufficient leisure may permit people to reinvest in the environments they value. Neither link is guaranteed. Research should examine actual costs, labour, funding and cultural continuity, including cases where reinvestment is not economically possible. The right to enjoy a hobby does not depend upon its contribution to industrial productivity.
+
+### Public Investment And The Commercial Network
+
+The [National Science Foundation's institutional history](https://www.nsf.gov/impacts/internet) dates the launch of NSFNET to 1986 and the retirement of its dedicated backbone to 1995. The [Internet Society's collaborative historical account](https://www.internetsociety.org/internet/history-internet/brief-history-internet/) records discussions about commercial provision from 1988 and identifies $200 million of NSFNET programme funding over 1986–1995. This is a programme funding figure, not a valuation of the internet or an estimate of all public expenditure on networking.
+
+The transition was not a transfer of a single object called the internet into private ownership. Independently administered networks could exchange traffic through shared technical arrangements. Commercial service provision and continued public research could coexist. A historical account should distinguish investment in research, investment in operational infrastructure, provision of retail connectivity and capture of economic returns. The American transition is not a universal international chronology.
+
+### Information Markets And The Distance Between A Person And Their Record
+
+On 27 May 2014 the [US Federal Trade Commission published its findings concerning nine data brokers](https://www.ftc.gov/news-events/news/press-releases/2014/05/ftc-recommends-congress-require-data-broker-industry-be-more-transparent-give-consumers-greater). Its announcement describes largely undisclosed collection and circulation of consumer information, including marketing and fraud prevention uses. The Commission recommended disclosure of sources, access and correction arrangements, and greater transparency concerning inferred information. These were recommendations, not a statement that Congress had enacted them. The investigation provides a bounded institutional example rather than a census of every information intermediary.
+
+The person providing information during a transaction may not be the customer of the organisation subsequently processing it. That distinction complicates ordinary consumer choice: declining to buy a service from a broker is not necessarily equivalent to preventing the broker from receiving information. A record of an observation, a derived classification and an independently established fact about a person are not the same thing. The historical question is how consequential classifications can be scrutinised and corrected, not whether any particular unexplained experience can be attributed to a broker.
+
+| Economic Arrangement | What Requires Historical Examination? |
+|---|---|
+| Direct Purchase | What does the buyer own and retain? |
+| Subscription | Which capabilities depend upon continued payment? |
+| Advertising | How is attention measured and remunerated? |
+| Information Intermediation | Who collects, transforms and supplies records? |
+| Public Provision | Which costs are collectively supported? |
+| Community Stewardship | Who supplies maintenance, equipment and time? |
+
+These are overlapping economic arrangements, not successive stages of inevitable development. The genealogy of direct marketing, credit reporting, advertising and commercial databases remains a separate documentary obligation.
+
+### Repair, Interoperability And The Cost Of Leaving
+
+The [FTC's 2021 announcement of Nixing the Fix](https://www.ftc.gov/news-events/news/press-releases/2021/05/ftc-report-congress-examines-anti-competitive-repair-restrictions-recommends-ways-expand-consumers) identifies impediments to repair involving physical construction, replacement components and access to diagnostic software. The [CMA's 2021 mobile ecosystems interim report](https://www.gov.uk/government/publications/mobile-ecosystems-market-study-interim-report/interim-report) examines constraints on moving between mobile operating systems. Its [2022 final report publication record](https://www.gov.uk/government/publications/mobile-ecosystems-market-study-final-report) and [research catalogue entry concerning switching](https://www.gov.uk/find-digital-market-research/mobile-ecosystems-market-study-appendix-g-pre-installation-default-settings-and-choice-architecture-for-mobile-browsers-2022-cma) identify financial, temporal and learning costs as relevant research dimensions. The complete final report and appendices remain to be reviewed.
+
+A device that can be repaired is not necessarily a device that can be independently programmed. A device that can be independently programmed need not provide accessible instruction. A service that permits a person to download files need not preserve the ability to use those files in another environment. Material, computational, educational and informational sovereignty require distinct examination.
+
+The possibility of exit is also an economic resource. Switching may require replacing compatible equipment, learning unfamiliar procedures or recovering work produced over many years. These are potential costs rather than an assertion that every provider imposes them or that every user wishes to leave. The relevant comparison is between actual arrangements, including their security, reliability and accessibility benefits, not an assumption that the past was universally free of restriction.
+
+### Independent Technical Economies And Cultural Continuity
+
+The earlier LETS Forum BBS example, public computer literacy programmes and community-developed software demonstrate different ways in which computing can sustain activities beyond the sale of advertising. They do not establish that every such arrangement is financially sustainable. Maintaining equipment, preserving software, teaching and administering a community require resources, even when no fee is collected from participants.
+
+The Nerd Dividend consequently requires attention to the distribution of time, income and maintenance responsibilities. Fair compensation in an occupation can support voluntary recreation, but the entitlement to leisure does not arise from professional status. A retired engineer, a child with an inherited computer and a person who simply likes building unnecessarily elaborate things all have legitimate reasons to participate. A regenerative economy should not convert the hobby itself into another compulsory shift.
+
+### Electronic Marketplaces Before The Web
+
+The Computer History Museum traces remote electronic commerce through nineteenth-century telegraph communications and Western Union consumer money transfers in 1871, later computer-mediated business transactions, French Minitel consumer services in the 1980s and CompuServe retail participation by 1-800-Flowers in 1992, before its Web presence in 1995. These examples distinguish commercial exchange from the later monetisation of participation itself. Commerce through a community is not identical to commercial exploitation of that community. Original BBS and Usenet marketplace records remain necessary for R07.10.
+
+Source: [Computer History Museum — Electronic Commerce](https://www.computerhistory.org/revolution/story/392), museum retrospective.
+
+### Payment Infrastructure And Protected Communications
+
+RFC 2246, published January 1999, specifies TLS 1.0 and documents its relationship to SSL 3.0. It is a historical communications-security milestone, not the invention of electronic payment. Product discovery, order placement, protected transmission, payment authorisation, settlement, fulfilment and remedies are distinct functions. Encryption does not establish recipient legitimacy or appropriate downstream use of information. Historical TLS 1.0 is obsolete and must not be used as current security guidance.
+
+Sources: [RFC 2246](https://www.rfc-editor.org/info/rfc2246/); [RFC 8996](https://www.rfc-editor.org/info/rfc8996/). Selected specification passages inspected. Merchant gateways, electronic cash, card-network standards and consumer remedies remain outstanding.
+
+### Advertising And The Object Of Commercial Exchange
+
+HotWired launched banner advertising on 27 October 1994. Retrospective participant accounts describe multiple simultaneous advertisers; accounts differ on their number. A singular first advertisement attribution is therefore not necessary to establish the historical milestone. Subscription, retail, display advertising and behavioural targeting have different objects of exchange and can coexist. Selling exposure to an audience does not inherently require persistent individual profiling. Commercial viability and the extent of observation are separate design questions.
+
+Sources: [Wired retrospective, 2010](https://www.wired.com/2010/10/1027hotwired-banner-ads/); [Digiday participant oral history, 2017](https://digiday.com/media/history-of-the-banner-ad/). Original campaign contracts, early ad-serving records and longitudinal revenue data remain outstanding.
+
+---
 
 ## 🧶 From The Original Populations To The Present
 
@@ -1491,6 +2565,38 @@ A comparison of formative populations should record first exposure, independent 
 ### 🏮 Local Industry And Collective Historical Agency
 
 Regional exchanges, factories, technical colleges, local software businesses, libraries and community workshops are candidate sources for a history that does not begin and end with prestigious institutions. Recovering local achievement can provide opportunities for education and collective pride without treating residents as identical inheritors of that achievement. Reciprocal digital literacy should recognise the knowledge of earlier and later participants while respecting their right to decline requests for unpaid instruction or personal access.
+
+### Digital Natives And The Evidence Against Age Alone
+
+Helsper, E. J. and Eynon, R. (2010), [Digital Natives: Where Is The Evidence?](https://doi.org/10.1080/01411920902989227), *British Educational Research Journal*, 36(3), 503–520, report analysis of a representative British survey in which generational membership was one predictor of advanced internet engagement alongside education, gender, experience and range of activities. Their abstract supports the possibility that adults can acquire capabilities associated with the digital native concept. The original full article and survey methods remain subject to review; the Oxford repository page could not be opened in this pass.
+
+This is evidence against treating chronological age as a sufficient proxy for competence, not validation of the proposed technological biography framework. A person's ability to maintain equipment, interpret a privacy notice, participate in a game, assess an unfamiliar claim or understand institutional authority need not develop at the same rate. Reciprocal literacy should begin by identifying existing knowledge, not by classifying an entire generation as a remedial class.
+
+| Biography Dimension | Historical Evidence To Seek |
+|---|---|
+| First Access | Equipment, location, dates and conditions of permission |
+| Independent Participation | Time, resources and practical control |
+| Learning | Formal instruction, manuals, mentorship and recreation |
+| Community | Sustained participation and conventions encountered |
+| Protection | Safeguarding knowledge and available support |
+| Interruption | Documented barriers and their consequences |
+| Inheritance | Skills, equipment, cultural material and opportunities passed onwards |
+
+This framework is intended for consensual historical research. It is not a risk score, a demographic profile or a basis for attributing criminal conduct. Participants should be able to decline disclosure of personal histories.
+
+### Preserving The Opportunity To Learn
+
+The [BBC Computer Literacy Project archive](https://clp.bbcrewind.co.uk/) describes holdings of 146 original programmes, 121 associated programmes, 2,509 indexed clips and 166 runnable BBC Micro programs. These are archival holdings, not estimates of the original audience. The [project's retrospective history](https://clp.bbcrewind.co.uk/history) reports more than 150,000 registrations for the 30 Hour Basic course developed with the National Extension College. Registration does not establish course completion or learning outcomes.
+
+The combination of surviving broadcasts and runnable software enables a different kind of historical enquiry from the preservation of hardware alone. A subsequent learner can examine how instructions were explained, encounter the software discussed and experiment with the material. Emulation is not identical to the original household environment, but it can reduce some barriers to accessing historical computational objects.
+
+The local history of computing should therefore include archives, equipment, manuals, software, instructors and the people who organised access. Recovering a technical past is not exclusively a matter of celebrating inventors. It is also a matter of preserving the conditions under which other people can discover what was possible. There is considerable difference between being permitted to admire a machine and being permitted to learn with it.
+
+### Reciprocal Literacy Without Compulsory Availability
+
+An older participant may understand switching systems or early programming languages; a younger participant may understand current gaming conventions, accessibility tools or networked creative practices. Neither example defines an entire age group. A useful educational encounter can involve exchange in either direction, and neither participant owes unrestricted personal access, unpaid labour or disclosure of their private experience.
+
+The detailed educational and empirical evaluation belongs in the sibling educational node. Historical inheritance is a resource to be shared under appropriate conditions, not a claim upon the people who possess it.
 
 ## 🗺️ Concluding Synthesis
 
@@ -1804,6 +2910,77 @@ The following documentary checks supplement the preceding addenda. Source access
 | [CAN-SPAM Act 2003](https://www.govinfo.gov/content/pkg/PLAW-108publ187/html/PLAW-108publ187.htm) | Opened original statute, section 2 findings | Operative provisions and enforcement outcomes not comprehensively reviewed |
 
 The source checks support the particular historical propositions attributed to them. They do not certify the retained historical narrative as a whole.
+
+---
+
+## 📙 Documentary Addendum — Corrective Pass IV
+
+| Source | Inspection | Limitation |
+|---|---|---|
+| [CERN Web history](https://home.cern/science/computing/the-birth-of-the-web/short-history-web/) | Opened institutional retrospective | Original proposal and adoption series not independently inspected |
+| [CERN licensing history](https://home.cern/science/computing/the-birth-of-the-web/licensing-web) | Opened 1993 and 1994 release discussion | Original licences and legal interpretation not exhaustively reviewed |
+| [CHM comparative videotex history](https://www.computerhistory.org/revolution/the-web/20/379) | Opened museum exhibit text | Original tariff and population records outstanding |
+| [W3C WAI launch, 7 April 1997](https://www.w3.org/press-releases/1997/wai-launch/) | Opened contemporary announcement | Implementation and outcomes not established |
+| [GNU initial announcement](https://www.gnu.org/gnu/initial-announcement.html) | Indexed HTML mirror reproduction | Direct GNU access failed; original archival provenance outstanding |
+| [GNU free software definition](https://www.gnu.org/philosophy/free-sw.html) | Direct opening failed | Retained for retrieval, not certified as consulted |
+| [Debian Social Contract v1.0](https://www.debian.org/social_contract.1.0) | Opened dated historical version | Implementation and subsequent amendments not comprehensively audited |
+| [OSI history](https://opensource.org/about/history-of-the-open-source-initiative) | Opened institutional retrospective | Independent contemporary records remain open |
+| [EFF history](https://www.eff.org/about/history) | Opened founding account | Advocacy account; judicial authorities not reviewed |
+| [Hughes manifesto](https://cypherpunks.to/) | Opened reproduced text dated 9 March 1993 | Original mailing-list provenance and representativeness outstanding |
+| [Driscoll (2023)](https://www.flowjournal.org/2023/04/eternal-september/) | Opened historical article | Original AOL announcement inaccessible; underlying interface study outstanding |
+| [Usenet archive, January 1994](https://groups.google.com/g/alt.folklore.computers/c/wF4CpYbWuuA/m/jS6ZOyJd10sJ) | Opened and located Fischer's dated post | Archive reproduction; no claim of earliest terminology |
+
+These checks substantiate selected propositions, not entire programmes. The original manuscript and research registers remain intact. Historical uncertainty concerning the exact chronology of commercial access, representative participation and the causes of individual behaviour remains explicit.
+
+---
+
+## 📙 Documentary Addendum — Corrective Pass V
+
+| Source | Inspection | Limitation |
+|---|---|---|
+| [US DOJ cyberstalking announcement (1999)](https://www.justice.gov/archive/opa/pr/1999/September/421ag.htm) | Opened contemporary announcement | Underlying court record and full report outstanding |
+| [OJP cyberstalking report catalogue](https://www.ojp.gov/ncjrs/virtual-library/abstracts/cyberstalking-new-challenge-law-enforcement-and-industry-report) | Catalogue and abstract | Not full report |
+| [Herring (1999), author-hosted article](https://homes.luddy.indiana.edu/herring/harassment.pdf) | PDF text recovered, selected opening passages inspected | Screenshot failed; sequential review outstanding |
+| [Hansard, Internet, 18 March 1997](https://api.parliament.uk/historic-hansard/written-answers/1997/mar/18/internet) | Indexed contemporary written answer | Programme outcome not independently established |
+| [Finkelhor, Mitchell and Wolak (2000)](https://www.ojp.gov/ncjrs/virtual-library/abstracts/online-victimization-report-nations-youth) | Official catalogue summary | Full report and instruments outstanding |
+| [Youth Internet Safety Survey highlights (2001)](https://ojjdp.ojp.gov/library/publications/highlights-youth-internet-safety-survey) | Official HTML abstract with figures | Sampling, weighting and later waves outstanding |
+| [Malone (1984)](https://hudoc.echr.coe.int/?i=001-57533) | Indexed judgment passages and alternate reproduction | Direct full-text rendering failed; full review outstanding |
+| [Interception of Communications Act 1985](https://www.legislation.gov.uk/ukpga/1985/56/enacted/data.xht?view=snippet&wrap=true) | Indexed enacted provisions | Full statutory and subsequent history outstanding |
+| [Computer Misuse Act 1990](https://www.legislation.gov.uk/ukpga/1990/18/enacted) | Indexed original statute and section 18 | Amendments and case law outstanding |
+| [Lords debate, 15 May 1990](https://hansard.parliament.uk/lords/1990-05-15/debates/20879c49-6b5e-4420-835a-5163e08fdb20/LordsChamber) | Indexed relevant debate passages | Full debate and Law Commission records outstanding |
+| [Commons debate, 5 April 2005](https://hansard.parliament.uk/Commons/2005-04-05/debates/1278d326-4188-458d-9314-52070c4acaaf/CommonsChamber) | Indexed retrospective account | Original Gold and Schifreen judgment outstanding |
+| [US CFAA, Public Law 99–474](https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg1213.pdf) | Extracted statutory text and first-page screenshot | Second-page screenshot failed; amendments outstanding |
+| [Protection from Harassment Act 1997](https://www.legislation.gov.uk/ukpga/1997/40) | Opened amended text, sections 1–3 and amendment annotations | Full original/version comparison and case law outstanding |
+| [Leveson report publication record](https://www.gov.uk/government/publications/leveson-inquiry-report-into-the-culture-practices-and-ethics-of-the-press) | Located official publication record | Report substance not examined |
+| [ONS year ending March 2016](https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/bulletins/crimeinenglandandwales/yearendingmar2016) | Opened Table 4 and explanatory methods | Microdata, subsequent series and comparability audit outstanding |
+| [ONS year ending December 2016](https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/bulletins/crimeinenglandandwales/yearendingdec2016) | Indexed online-element recording description | Detailed recording instructions outstanding |
+
+These checks advance R13–R15 without certifying their complete research scope. Historical reporting and measurement evidence must not be used to assign a cause to unresolved individual experiences. No new contextual identifiers were allocated.
+
+---
+
+## 📙 Documentary Addendum — Corrective Pass VI
+
+| Source | Inspection | Limitation |
+|---|---|---|
+| [NSF institutional internet history](https://www.nsf.gov/impacts/internet) | Opened relevant HTML sections | Retrospective institutional account; original procurement records outstanding |
+| [Internet Society historical account](https://www.internetsociety.org/internet/history-internet/brief-history-internet/) | Opened commercialisation and funding passages | Programme expenditure not independently audited |
+| [FTC data broker announcement, 2014](https://www.ftc.gov/news-events/news/press-releases/2014/05/ftc-recommends-congress-require-data-broker-industry-be-more-transparent-give-consumers-greater) | Opened findings and recommendations | Full report and earlier industry chronology outstanding |
+| [FTC repair report announcement, 2021](https://www.ftc.gov/news-events/news/press-releases/2021/05/ftc-report-congress-examines-anti-competitive-repair-restrictions-recommends-ways-expand-consumers) | Opened summary | Full report and evidence submissions outstanding |
+| [CMA mobile ecosystems interim report, 2021](https://www.gov.uk/government/publications/mobile-ecosystems-market-study-interim-report/interim-report) | Indexed relevant passages | Full sequential review outstanding |
+| [CMA final report, 2022](https://www.gov.uk/government/publications/mobile-ecosystems-market-study-final-report) | Indexed publication record | Report not fully inspected |
+| [CMA switching research catalogue, 2022](https://www.gov.uk/find-digital-market-research/mobile-ecosystems-market-study-appendix-g-pre-installation-default-settings-and-choice-architecture-for-mobile-browsers-2022-cma) | Opened abstract | Underlying appendix not reviewed |
+| [Helsper and Eynon, 2010](https://doi.org/10.1080/01411920902989227) | Indexed abstract and bibliographic records | Full article and methods outstanding; Oxford repository opening failed |
+| [BBC Computer Literacy Project archive](https://clp.bbcrewind.co.uk/) | Opened archive inventory | Holdings not original audience measures |
+| [BBC project retrospective history](https://clp.bbcrewind.co.uk/history) | Opened course and archive descriptions | Original registration records and outcome evaluation outstanding |
+
+The initial core research architecture is now addressed across R01–R17. That milestone is distinct from evidence closure. The remaining work is recovery of the original registers, reconciliation of overlapping and conflicting entries, targeted completion of unresolved research, claim-level verification and final preservation and navigation checks. No new contextual identifiers have been consumed by this revision.
+
+---
+
+## 📙 Documentary Addendum — Corrective Pass VIII
+
+Seven task identifiers received targeted additions. Source links and inspection limitations accompany each new historical subsection. The documentary scope was restricted to JANET, electronic commerce, payment communications, advertising, Watergate and Fleet Street. The other shared evidence packets were not independently re-audited. No claim of comprehensive documentary closure is made.
 
 ---
 
