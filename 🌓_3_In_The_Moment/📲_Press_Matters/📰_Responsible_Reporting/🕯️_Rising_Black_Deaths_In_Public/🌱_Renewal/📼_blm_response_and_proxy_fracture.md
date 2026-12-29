@@ -118,3 +118,18 @@ Appreciate you are filling your calendars with sadism on flood the zone levels, 
 
 I genuinely don’t know if Donald is just trying to get impeached rn.  
 
+Is the Epstein tranche full of “ways to fracture the fifth column” in the “American Revolution but for some reason not liberate anyone and have absolutely no chai”?  
+
+Because that’s not a valid national security exemption, and you keep doing weird things when tokens rack up from sources which Bibi could have stretched to come under his data collection, or Donald could stretch to be under his data collection, and idk yall just be moving real sus.  
+
+Please don’t bomb people because tokens racked up. Please investigate untimely deaths.  
+
+I feel like we’re asking for bare bones that a monarchy typically *does* provide, not even “can we have democracy for five minutes”.  
+
+I’m not unaware of how it could be argued we’ve never had true representative democracy, but I think we can generally agree the last decade has been a bit tough.  
+
+Whatever we create next, let it stand for the hope and freedom and justice that we wish to build for the future children we will never meet.  
+
+- - -  
+
+
