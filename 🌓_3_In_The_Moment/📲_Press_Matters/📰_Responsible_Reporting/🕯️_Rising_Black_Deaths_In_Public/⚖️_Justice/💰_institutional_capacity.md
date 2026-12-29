@@ -1,5 +1,5 @@
 # 💰 Institutional Capacity
-**First created:** 2026-12-22 | **Last updated:** 2026-12-23  
+**First created:** 2026-12-22 | **Last updated:** 2026-12-29  
 *An examination of whether institutions possess the financial, human, scientific, informational, cognitive and operational means required to discharge their existing responsibilities.*
 
 ---
@@ -16,7 +16,7 @@ When institutional capacity is absent, the work does not disappear. It is transf
 
 This node therefore follows resources through to provision, accessibility, quality and independently evaluated protective outcomes. It does not presume that every adverse outcome proves insufficient capacity, or that additional money necessarily improves performance. It asks what the institution needed to do, what practical means it possessed, how those means were distributed and what protection resulted.
 
-> **Research position:** This is a substantive working node, not an audited financial statement or validated national workforce model. Public sources have been checked through 22 December 2026. FY2027 proposals, pending appropriations, award execution, current staffing and historical census figures require source-specific verification before quantitative publication. Illustrative calculations below are explicitly hypothetical. Cross-cutting task-to-publication reconciliation remains outstanding.
+> **Research position:** This is a bounded documentary synthesis, not an audited financial statement or validated national workforce model. Historical census evidence and published research are distinguished from inherited financial and contemporary policy leads requiring source-level authentication. Illustrative calculations are hypothetical. No individual SET case classification or evidence-register record is changed. The outstanding research register identifies the limits of the present evidence.
 
 ## ✨ Key Features
 
@@ -120,6 +120,25 @@ This is the ability to recognise cognitive bias, racialised assumptions, unequal
 
 These eight dimensions must remain separate. Money cannot compensate analytically for inaccessibility; high output cannot compensate for unreliable science; a polished system cannot compensate for staff who are not permitted to challenge its assumptions.
 
+### Empirical Evidence And Operational Safeguards
+
+[Dror et al. (2021)](https://doi.org/10.1111/1556-4029.14697) examined contextual influence on forensic pathology decisions. The experiment varied both race and caregiver identity; their separate effects cannot be identified. [Linear Sequential Unmasking–Expanded](https://doi.org/10.1016/j.fsisyn.2021.100161) proposes managing the order and relevance of contextual information. Relevant circumstances must not be withheld indiscriminately. Record initial observations, introduce necessary context, document changes and permit independent examination.
+
+[Bezrukova et al. (2016)](https://doi.org/10.1037/bul0000067) found heterogeneous diversity-training effects, with learning outcomes stronger than behavioural outcomes. [Chang et al. (2019)](https://pubmed.ncbi.nlm.nih.gov/30936313/) provides a workplace field experiment with limited behavioural change. [Worden et al.](https://doi.org/10.1037/lhb0000568) provides a counterexample in policing: the evaluated implicit-bias training did not demonstrate statistically significant effects on measured enforcement disparities. The [multicity procedural-justice trial](https://doi.org/10.1073/pnas.2118780119) provides more constructive evidence concerning observed professional behaviour, not disputed-death investigation outcomes.
+
+[O'Donovan and McAuliffe](https://doi.org/10.1186/s12913-020-4931-2) examine psychological safety and speaking up; educational interventions alone are insufficient assurance. [Girlhood Interrupted](https://genderjusticeandopportunity.georgetown.edu/report/girlhood-interrupted-the-erasure-of-black-girls-childhood/) identifies racialised perceptions of childhood vulnerability, not a measured national rate of investigative error.
+
+| Risk | Operational safeguard | Assurance |
+|---|---|---|
+| Anchoring and confirmation | Recorded competing explanations | Independent review of reasoning |
+| Contextual influence | Sequenced relevant information | Discipline-specific validation |
+| Hierarchical pressure | Alternative escalation and retaliation protection | Evidence concerns are acted upon |
+| Unequal access | Barrier examination | Comparable access and outcomes |
+| Premature closure | Independent reconsideration | Documented disposition of contradictions |
+
+Contemporary policy leads requiring authentication: Executive Orders 14151 and 14173; [EEOC MD-716](https://www.eeoc.gov/md-716-model-agency-eeo-program) and its relationship to MD-715; [Community Relations Service](https://www.justice.gov/crs) restructuring and proposed rescission. Examine functions removed, retained or transferred, including disability safeguards. Do not infer that all equality monitoring has ceased, or that organisational transfer proves equivalent mediation capacity.
+
+
 ## 🧠 Preventive Cognitive And Equity Capacity
 
 ### 🧩 DEI As Preventive Infrastructure
@@ -168,6 +187,21 @@ Institutions may reject the term **DEI** while retaining substantive functions u
 
 The operational test is not branding. It is whether the institution can recognise discrimination, test its assumptions, communicate across communities, identify unequal effects and correct biased procedures. If the terminology and function disappear together, the institution has lost capacity.
 
+### Empirical Evidence And Professional Safeguards
+
+Dror et al. (2021), [Cognitive Bias In Forensic Pathology Decisions](https://doi.org/10.1111/1556-4029.14697), examined 133 board-certified pathologists using randomly assigned vignettes. Medical findings were constant; race and caregiver characteristics varied together. The results were:
+
+| Condition | Participants | Homicide | Accident | Undetermined |
+|---|---:|---:|---:|---:|
+| Black child; mother's boyfriend | 65 | 23 | 4 | 38 |
+| White child; grandmother | 68 | 9 | 19 | 40 |
+
+The experiment demonstrates sensitivity to contextual information, not a race-only effect or a national misclassification rate. The response rate was 18.6%. Relevant circumstances remain essential to determining manner of death. Information sequencing, recorded reasoning and independent reconsideration should therefore be designed around relevance rather than indiscriminate blinding. [LSU-E](https://doi.org/10.1016/j.fsisyn.2021.100161) is a methodological lead requiring discipline-specific validation.
+
+The inherited training literature identifies mixed behavioural effects from generic awareness interventions, including the NYPD evaluation, and more promising task-specific procedural-justice interventions. These are not direct demonstrations of improved death investigation. The [Georgetown adultification study](https://genderjusticeandopportunity.georgetown.edu/report/girlhood-interrupted-the-erasure-of-black-girls-childhood/) is a lead concerning perceived vulnerability, not a measure of investigative error. Protected challenge requires alternative escalation routes, documented decisions and management response; training alone cannot supply these functions.
+
+The inherited federal policy research identifies EO 14151, EO 14173, a reported replacement of MD-715 by MD-716 and CRS restructuring. Exact contemporary requirements, litigation status and replacement provision remain to be authenticated. Examine each removed or transferred function separately: comparative monitoring, complaint access, professional competence, disability accommodation and mediation. Do not infer that statutory duties have disappeared or that all prior programmes were effective.
+
 ## 📉 The Economic Cost Of Treating People As Disposable
 
 Human rights do not require a business case. Black people do not need to demonstrate profitability to qualify for life, protection or justice.
@@ -190,6 +224,10 @@ Premature death represents the complete loss of a person's future labour, knowle
 Institutional under-protection also creates direct costs: emergency care, repeated investigation, litigation, compensation, evidence reconstruction, staff turnover, recruitment damage, duplicated administration, remedial programmes and preventable public-health demand.
 
 Racial exploitation has historically produced private profit for particular actors. The precise economic conclusion is therefore not that racism has always been “anticapitalist”. It is that exclusion can be anti-productive, anti-competitive, destructive of broad-based capital formation and dependent upon externalising social costs.
+
+### Economic Evidence And Its Boundaries
+
+The inherited [LaVeist et al. 2023 study](https://doi.org/10.1001/jama.2023.5965) estimates a 2018 US racial and ethnic health-inequity burden of $421–451 billion, depending on dataset. This figure awaits source reconciliation in this edition. It combines medical expenditure, productivity and mortality valuation; it is neither a cash expenditure total nor an estimate attributable to death investigation. Education-related estimates overlap and must not be added. Private gains from historical exploitation can coexist with substantial costs imposed on others. Human worth is not measured by earnings or productivity.
 
 ## 💸 Private Savings And Public Costs
 
@@ -357,6 +395,18 @@ Compare real purchasing power with:
 
 Nominal funding change should never stand alone as the measure of changing institutional capacity.
 
+### Inherited Civil Rights Division Financial Series — Verification Pending
+
+| Fiscal year | Reported budget ($m) | Reported positions | Status |
+|---|---:|---:|---|
+| 2024 | 181.611 | 734 | Historical comparison |
+| 2025 | 166.132 | 626 | Historical comparison |
+| 2026 | 107.794 | 353 | Reported enacted baseline |
+| 2027 | 164.467 | 639 | Request, not enacted provision |
+
+These are inherited financial figures requiring reconciliation against the [DOJ budget justification](https://www.justice.gov/media/1403736/dl), subsequent budget documents and enacted appropriations. On those provisional inputs, FY2024–26 nominal funding falls 40.6%; the FY2027 request is 52.6% above FY2026. Neither comparison establishes actual expenditure or available staff. At hypothetical cumulative inflation of 5%, $107.794m equals $102.66m in baseline dollars. Recover the actual price index and fiscal-year convention before reporting real changes. The August baseline remains unrecovered.
+
+
 ## 🧾 Existing Funding Mechanisms
 
 ### ⚖️ Edward Byrne Memorial Justice Assistance Grants
@@ -393,6 +443,41 @@ Relevant sources include CDC, NIH, NIMH and SAMHSA programmes, including Black y
 
 Bureau of Justice Statistics, mortality surveillance, death reporting and civil-rights reporting require statisticians, systems, validation and continuity. Data infrastructure is operational capacity, not administrative overhead to be assumed away.
 
+### Award And Delivery Evidence
+
+The [FY2024 BJA award register](https://www.ojp.gov/sites/ojp/files/media/document/2024bjaawardsfinal.pdf) is the documentary lead for the following inherited awards; identifiers and amounts require final matching to original rows.
+
+| Jurisdiction | Award identifier | Reported amount | Function |
+|---|---|---:|---|
+| Mississippi | 15PBJA-24-GG-01895-SLFO | $95,054 | Medicolegal strengthening |
+| Mississippi | 15PBJA-24-GG-02686-DNAX | $699,366 | DNA capacity |
+| Mississippi | 15PBJA-24-GG-03260-COVE | $294,696 | Coverdell |
+| North Carolina | 15PBJA-24-GG-03262-COVE | $656,527 | Coverdell |
+| North Carolina | 15PBJA-24-GG-04257-JAGX | $5,219,930 | JAG |
+| Winston-Salem | 15PBJA-24-GG-02410-DNAX | $300,000 | DNA cold cases |
+
+Georgia award reconciliation remains outstanding. [FY2026 JAG allocations](https://bja.ojp.gov/funding/fy26-jag-state-local-allocations.pdf) and [VOCA assistance allocations](https://ovc.ojp.gov/funding/2026-crime-victims-fund-compensation-and-assistance-allocations/assistance) are leads for the next execution comparison. An allocation is not an award or expenditure; an award is not a staffed service. Trace each recipient through obligations, drawdowns, purchased provision, access and outcomes.
+
+
+### Longitudinal Grant Provision — Inherited Documentary Series
+
+The following award transcription is provisional pending row-level verification against [BJA Coverdell funding records](https://bja.ojp.gov/program/coverdell/funding). It records awards, not expenditure.
+
+| FY | Awards | Reported dollars |
+|---|---:|---:|
+| 2016 | 74 | 11,959,348 |
+| 2017 | 62 | 10,606,081 |
+| 2018 | 77 | 27,195,042 |
+| 2019 | 80 | 27,370,932 |
+| 2020 | 75 | 26,469,758 |
+| 2021 | 77 | 29,696,561 |
+| 2022 | 66 | 29,392,409 |
+| 2023 | 68 | 31,270,782 |
+| 2024 | 65 | 29,469,578 |
+| 2025 | 69 | 28,591,905 |
+
+The FY2024 Georgia leads are 15PBJA-24-GG-03220-COVE ($668,265) and 15PBJA-24-GG-04225-JAGX ($5,321,113), pending original award matching. The Oregon [OIG audit 25-088](https://oig.justice.gov/sites/default/files/reports/25-088.pdf) is an inherited lead for examining outsourcing, overtime and turnaround targets; reported drawdowns and performance measures require original-page verification. A grant can purchase temporary throughput without resolving permanent specialist shortages.
+
 ## 👥 Workforce And Specialist Labour
 
 ### 🔢 Authorised, Funded, Filled And Available
@@ -422,6 +507,19 @@ Examine qualification pipelines, pay, geographic barriers, turnover, vacancy dur
 ### 🧠 Institutional Knowledge
 
 Staff turnover can remove tacit knowledge, relationships, historic case understanding and specialist judgement. Documentation, handover, version control and succession are capacity measures.
+
+### Weighted Demand And Restoration
+
+A hypothetical workload of 500 tasks at four hours, 400 at twelve, 200 at thirty and 50 at eighty requires 16,800 hours. Ten FTE at 1,800 annual hours and 65% direct availability supply 11,700 hours: 69.6% of demand, leaving 5,100 hours. At unchanged assumptions, 14.36 FTE are required. This is not an observed staffing estimate.
+
+[DOJ OIG Report 24-096](https://oig.justice.gov/sites/default/files/reports/24-096.pdf) supplies a documentary comparator for specialist investigative workload and lead handling. Recover actual filled positions, available hours, supervision, complexity and referral obligations. Recruitment, clearance, induction, retention, temporary cover and accumulated pending work belong in restoration costs.
+
+
+### Establishment And Available Hours
+
+The inherited CRT series distinguishes reported authorised positions (734, 626, 353 and 639 for FY2024–27 respectively) from FTE measures (765, 594, 353 and 566 respectively). These figures remain provisional; the last two FTE figures are estimates and FY2027 is a request. Reconcile against [DOJ budget documents](https://www.justice.gov/jmd/congressional-budget-submissions). Neither measure establishes available specialist hours.
+
+Illustrative weighted demand: 500 cases at four hours, 400 at twelve, 200 at thirty and 50 at eighty require 16,800 hours. Ten FTE at 1,800 hours with 65% available for direct work provide 11,700 hours, or 69.6% of demand. The gap is 5,100 hours. These are hypothetical assumptions, not a staffing recommendation. Supervision, training, leave and administrative work are legitimate resource requirements.
 
 ## 🔎 Investigative Capacity
 
@@ -453,6 +551,17 @@ Examine:
 
 Examination volume is not examination sufficiency. Accreditation is not proof of performance, although it provides structured quality assurance.
 
+### Historical Census And Specialist Pipeline
+
+The [BJS 2018 census](https://bjs.ojp.gov/library/publications/medical-examiner-and-coroner-offices-2018) is the historical baseline, not a contemporary workforce census. Earlier research recovered reported estimates of approximately 2,040 offices, 10,930 FTE and 890 autopsy pathologists; reconcile the exact survey populations before quantitative reuse. Office accreditation, individual certification and service accessibility are separate measures. The [NRMP specialty match reports](https://www.nrmp.org/) provide training-pipeline evidence, not completed fellowships or retained workforce.
+
+The Morehouse–DeKalb fellowship is an inherited constructive comparator requiring confirmation of accreditation, commencement and subsequent completion. A training place is not a retained specialist. For a hypothetical 1,200 annual autopsies, a planning assumption of 250 per specialist implies 4.8 autopsy FTE before other duties; this is not a universal staffing standard.
+
+
+### Referral Workload — Historical National Evidence
+
+BJS report NCJ 302051 (November 2021), [Medical Examiner And Coroner Offices, 2018](https://bjs.ojp.gov/library/publications/medical-examiner-and-coroner-offices-2018), reports approximately 1.3 million referrals and 605,000 accepted investigations. The report's table 3 gives 1,317,730 referrals and 604,700 acceptances (45.9%). Acceptance is a jurisdictional and operational measure, not a finding that declined referrals were inappropriate. The historical census establishes the scale of the system but cannot establish contemporary staffing or geographic equivalence.
+
 ## 🔬 Forensic Scientific Capacity
 
 Capacity includes public and regional laboratories, contracted provision, equipment, maintenance, qualified scientists, technicians, quality staff, validated methods, proficiency testing, calibration, documentation, peer review and corrective action.
@@ -460,6 +569,15 @@ Capacity includes public and regional laboratories, contracted provision, equipm
 Measure submissions, cases, items, examinations and reports separately. One case may generate many submissions. Turnaround depends upon complexity, discipline, prioritisation and external dependencies.
 
 Scientific independence requires more than organisational distance. Examine management influence, disclosure of uncertainty, access to contrary expertise and protection for professional judgement.
+
+### Laboratory Demand And Independent Quality
+
+[BJS publicly funded forensic laboratories, 2020](https://bjs.ojp.gov/library/publications/publicly-funded-forensic-crime-laboratories-2020) provides a dated baseline. Inherited estimates of 3.3 million incoming requests and 710,900 pending beyond the applicable backlog threshold require table-level reconciliation. Discipline-specific workload, outsourced examinations, proficiency testing, accreditation scope and turnaround must be distinguished. [GAO-19-216](https://www.gao.gov/products/gao-19-216) supplies a DNA backlog programme comparator; implementation of recommendations does not establish elimination of backlog.
+
+
+### National Laboratory Workload
+
+BJS report NCJ 306473 (December 2023), [Publicly Funded Forensic Crime Laboratories, 2020](https://bjs.ojp.gov/library/publications/publicly-funded-forensic-crime-laboratories-2020), covers 326 laboratory organisations comprising 423 individual facilities. Approximately 3.3 million service requests arrived in 2020; about 710,900 requests were outstanding at year-end beyond the 30-day threshold. The unit is a request, not a person or criminal case. The figures are historical, and neither backlog size nor accreditation alone establishes scientific quality. Compare discipline-specific complexity, outsourced work, proficiency testing, corrective action and independent review.
 
 ## 🗺️ Geographic And Territorial Accessibility
 
@@ -472,6 +590,33 @@ People should have a comparable opportunity to obtain reliable investigation and
 This does not require identical institutions. It requires access to an appropriate standard of work. Examine distance, transport, specialist availability, local qualifications, regional agreements, costs, referral delay and access to independent expertise.
 
 Equal per-capita allocations may be inequitable where geography creates different costs.
+
+### Comparative Territorial Assessment
+
+| Jurisdiction | Research lead | Required operational evidence |
+|---|---|---|
+| Mississippi | Oxford regional facility; state forensic awards | Catchment, staffed hours, transport, turnaround |
+| North Carolina | State OCME and regional arrangements | County referral pathways and specialist availability |
+| Georgia | County/state arrangements; Morehouse–DeKalb | Coverage, referral, fellowship retention |
+| Alaska | Remote transport and central specialist provision | Weather contingency and travel costs |
+| Tribal communities | Tribal, state and federal responsibilities | Agreements, consent, funding and actual access |
+| Puerto Rico, Guam, US Virgin Islands | Territorial forensic arrangements | Current staffing, equipment, referral and continuity |
+
+These are inherited comparison leads, not verified equivalent service descriptions. Territorial diagnostic equivalence means comparable appropriate scientific and protective standards, not identical organisational structures. Assess transport time, cost to families, referral acceptance, independent review and continuity. Population alone is an inadequate denominator where geography imposes minimum infrastructure costs.
+
+
+### Territorial Comparators — Operational Questions
+
+| Comparator | Inherited research lead (not independently authenticated here) | Capacity implication |
+|---|---|---|
+| Mississippi | Oxford regional facility, reported 2026 opening | Capital investment must be followed by staffing and catchment evidence |
+| North Carolina | Reported 2025 OCME referrals 16,843; accepted 14,215 | Referral acceptance, regional workload and pending certification differ |
+| Georgia | Morehouse–DeKalb specialist fellowship | Training pipeline is not retained specialist capacity |
+| Alaska | Statutory transport arrangements, Alaska Stat. §12.65.025 | Transport and return costs matter independently of autopsy availability |
+| Tribal jurisdictions | Variable agreements and separate case tracking | Jurisdiction, sovereignty and actual referral access require local evidence |
+| Puerto Rico, Guam, USVI | Recruitment and infrastructure continuity leads | Physical facilities and qualified staff must both be available |
+
+Territorial equivalence should be assessed through actual travel time, cost, referral acceptance, specimen transport, reporting time, independent review and contingency coverage. A national average can conceal a territory with no viable alternative provider. The [National Academies medicolegal review](https://www.ncbi.nlm.nih.gov/books/NBK620157/) is a further source lead.
 
 ## 🩺 Public-Health Research And Prevention Capacity
 
@@ -496,6 +641,17 @@ SAMHSA maintains a Black Youth Suicide Prevention Initiative and recorded 2026 s
 
 Population need does not create a federal criminal case. It can establish the scale of prevention, service and nondiscrimination responsibilities requiring capacity.
 
+### Research Into Protective Provision
+
+The [NIMH Black youth suicide research notice](https://grants.nih.gov/grants/guide/notice-files/NOT-MH-21-035.html), [SAMHSA prevention initiative](https://www.samhsa.gov/mental-health/suicidal-behavior/prevention-initiatives/black-youth-suicide), CDC NVDRS and WISQARS, and HRSA workforce data are distinct evidence sources. Research awards do not establish implementation, and implementation does not establish accessible or effective care. Record age, race/ethnicity definitions, geography, period, denominator and missingness. Suicide surveillance does not establish the incidence or classification of disputed public deaths.
+
+The Garrett Lee Smith programme provides evaluated prevention evidence, but its historical results are not Black-youth-specific estimates. Culturally responsive interventions and paediatric mental-health access programmes are constructive research leads; assess reach, referral completion, professional availability and evaluated outcomes separately.
+
+
+### Prevention Research And Implementation
+
+Earlier public-health research identifies NIH project leads R01MH129786 (Answering Alarm), R34MH129782 (CA-LINC) and R34MH134915 (STAY). Verify project scope, fiscal-year awards and current status through [NIH RePORTER](https://reporter.nih.gov/). Do not infer termination or continuation from policy announcements. The GLS observational evaluations and Adapted Coping With Stress research provide intervention leads, not a national estimate of Black youth outcomes. HRSA workforce projections describe scenario-dependent supply and demand, not present vacancies. NVDRS coverage and reporting delays must be established before attempting SET-specific extraction. Public-health recognition does not determine manner of death in individual cases.
+
 ## 🫂 Family, Witness And Complainant Support Capacity
 
 Capacity includes accessible reporting staff, family liaison, written communication, interpreters, disability accommodations, confidential systems, independent advocacy, protective assessment, retaliation response, bereavement support and continuity during prolonged processes.
@@ -503,6 +659,17 @@ Capacity includes accessible reporting staff, family liaison, written communicat
 Support is not investigative resolution. A compassionate liaison cannot substitute for competent investigation; competent investigation does not eliminate the need for intelligible communication.
 
 Access to independent specialists depends upon jurisdiction, records, preservation, geography and money. The node should not imply a universal entitlement where none exists, but it should record practical inequality in who can obtain review.
+
+### Professional Assistance And Access
+
+[OVC Model Standards](https://ovc.ojp.gov/sites/ovc/files/model-standards/6/pfv.html) establish a professional framework for victim assistance. [NIJ compensation equity research](https://www.ojp.gov/library/publications/examining-equity-state-victim-compensation-programs-multilevel-analysis) and the [New York compensation evaluation](https://nij.ojp.gov/library/publications/evaluation-crime-victim-compensation-new-york-part-national-study-victim) provide leads concerning administrative barriers and constructive reform. Measure eligible population, applications, decisions, processing time and practical access, not merely award totals.
+
+[Living with Impunity](https://www.law.berkeley.edu/experiential/clinics/human-rights-clinic/projects-and-cases/featured-reports-and-projects/living-with-impunity-unsolved-oakland-murders/) documents experiences of bereaved families in Oakland. Its qualitative evidence supports examining transferred labour without claiming a representative national cost. Family participation is not a substitute for institutional coordination, recordkeeping or investigation.
+
+
+### Family Access And Institutional Communication
+
+[OVC Model Standards](https://ovc.ojp.gov/sites/ovc/files/model-standards/6/pfv.html), the inherited [victim compensation equity study](https://www.ojp.gov/library/publications/examining-equity-state-victim-compensation-programs-multilevel-analysis) and [Living With Impunity](https://www.law.berkeley.edu/experiential/clinics/human-rights-clinic/projects-and-cases/featured-reports-and-projects/living-with-impunity-unsolved-oakland-murders/) provide distinct leads for service standards, administrative barriers and family experience. Assess notification, named contact, accessible written communication, compensation eligibility, independent assistance and continuity. Application rates must not be treated as uptake among eligible people without an eligible denominator. Participation is not substitution for institutional investigative responsibility.
 
 ## 🧺 The Distribution Of Institutional Labour
 
@@ -530,6 +697,17 @@ Examine complaint and case systems, identifiers, referral tracking, supervisory 
 Documented automated or AI-assisted systems require validation, human oversight, technical support, auditability and contestability. Do not infer deployment merely because a technology exists.
 
 Public information infrastructure affects access. A service cannot be meaningfully used if responsibilities, forms, status or source documents cannot be found or retained through website change.
+
+### Preservation, Completeness And Continuity
+
+[NISTIR 8387](https://doi.org/10.6028/NIST.IR.8387) addresses digital evidence preservation. Technical integrity, provenance, authenticity, completeness, interpretation and admissibility are separate questions. [OIG 20-040](https://oig.justice.gov/sites/default/files/reports/a20040.pdf) provides a historical regional digital-forensics comparator. [GAO-22-106033](https://www.gao.gov/products/gao-22-106033) documents death-in-custody reporting deficiencies; missing events and incomplete fields require different remedies. [GAO-23-105231](https://www.gao.gov/products/gao-23-105231) provides a constructive congressional correspondence tracking comparator; current recommendation status requires checking.
+
+Continuity requires both accessible information and qualified human ownership. During restructuring, reconcile transferred records, outstanding tasks, receipt, named responsibility, access permissions and contingency provision.
+
+
+### Information Continuity And Corrective Assurance
+
+[NISTIR 8387](https://doi.org/10.6028/NIST.IR.8387) is the inherited digital evidence preservation reference. Preserve provenance, retention, access records, migration integrity and qualified responsibility. A hash can support integrity checking but does not prove completeness or truth. The inherited [GAO DCRA review](https://www.gao.gov/products/gao-22-106033) distinguishes missing reportable events from incomplete records; the [congressional correspondence review](https://www.gao.gov/products/gao-23-105231) provides a corrective-tracking comparator. Verify current recommendation status before claiming sustained implementation.
 
 ## 🏢 Operational Organisation And Fragmentation
 
@@ -583,6 +761,15 @@ Forecasting should consider historical workload, changes in responsibilities, de
 
 Forecasts should identify assumptions, low, central and high scenarios and the consequences of error. Recorded demand alone will understate future need where reporting systems are inaccessible or institutional confidence is low.
 
+### Stock And Flow Reconciliation
+
+Pending work at close = opening pending work + arrivals − substantive completions + transfers in − transfers out + net reclassification. In a hypothetical example, 300 opening cases + 200 arrivals − 150 completions − 100 transfers leaves 250 locally, but 350 across the combined system if transferred cases remain unresolved. A local backlog reduction is not necessarily a system-wide improvement.
+
+
+### Backlog Stock And Transferred Work
+
+Opening stock + arrivals − substantive completions + transfers in − transfers out + net reclassification = closing stock. In a hypothetical office with 300 opening cases, 200 arrivals, 150 completions and 100 transfers out, local stock falls to 250. If transferred cases remain unresolved, combined stock is 350. A local backlog reduction is therefore not necessarily system-wide completion. Record aging, complexity and destination alongside counts.
+
 ## ⚖️ Equitable Distribution Of Resources
 
 Resource allocation should be examined relative to population, geography, victimisation, public-health need, registered workload, estimated unmet need, case complexity, specialist requirements, minimum viable infrastructure and accessibility.
@@ -628,6 +815,13 @@ Priority sources include GAO, inspectors general, BJS, NIJ, professional workfor
 Independent examination should distinguish financial input, operational provision, quality, accessibility and outcome. A programme can spend its award correctly and still fail to meet need; it can also improve an important intermediate capacity before population outcomes are measurable.
 
 Constructive evidence should include increased specialist access, reduced avoidable delay, improved science, stronger information continuity, successful workforce development and improvement sustained after temporary funding ends.
+
+### Corrective Assurance
+
+The Maryland independent medicolegal audit is a selected-case comparator for scientific reconsideration. Inherited research identifies 87 selected cases, 44 disagreements and 41 cases for further prosecutorial review; these counts require original-report reconciliation before reuse. Medicolegal homicide classification is not criminal culpability. Scientific, investigative and prosecutorial reconsideration must remain distinct.
+
+[OIG Coverdell historical oversight](https://oig.justice.gov/archives/reports/OJP/e0801/results.htm) and [OIG Oregon grant audit 25-088](https://oig.justice.gov/sites/default/files/reports/25-088.pdf) provide compliance comparators. Distinguish finding, acceptance, corrective design, deployment, independent verification, operational effectiveness and sustained operation. A recommendation described as resolved is not necessarily closed.
+
 
 ## 🧩 Diagnosing Capacity Deficiencies
 
@@ -720,9 +914,36 @@ Compare resources devoted to bias recognition, accessible intake, supervision, c
 
 Avoided costs require a credible counterfactual. The node must not assume that every failure would have been prevented by training.
 
+### Economic Evidence And Bounded Models
+
+[Godoy Garraza et al. (2018)](https://doi.org/10.1111/sltb.12321) and the [subsequent review](https://doi.org/10.1146/annurev-clinpsy-080921-082634) provide historical GLS economic evidence. Inherited estimates of $49.4m implementation and $221.9m avoided healthcare expenditure imply $4.49 per dollar invested; these are modelled estimates requiring original methodology and price-year verification, not audited savings or guaranteed returns.
+
+[Chicago OIG litigation-risk examination](https://igchicago.org/publications/use-of-litigation-data-in-risk-management-strategies-for-the-chicago-police-department/) provides evidence of deferred liabilities and information deficiencies. Compensation is not itself the institutional failure. [LaVeist et al. (2023)](https://doi.org/10.1001/jama.2023.5965) estimates the economic burden of health inequities, not the proportion attributable to death investigation. Mortality valuation, productivity and medical expenditure must remain distinct. [GAO-20-195G](https://www.gao.gov/products/gao-20-195g) supports life-cycle costing and uncertainty analysis.
+
+Let S be actual expenditure avoided, T transition costs, R replacement provision and D attributable downstream costs. Incremental cost = −S + T + R + D. Use mutually exclusive categories, a common price year, perspective and time horizon.
+
+| Hypothetical saving | Additional costs | Net saving |
+|---:|---:|---:|
+| $15m | $5m | $10m |
+| $15m | $15m | $0m |
+| $15m | $20m | −$5m |
+
+This is not a forecast of Community Relations Service outcomes. Its inherited proposed $15m rescission requires enactment and outlay verification. A positive saving does not establish legal or protective adequacy.
+
+A hypothetical family undertaking 90 hours of transferred work at $25/hour replacement value and $1,050 direct expenses incurs $3,300 resource equivalent. Avoid double-counting lost earnings and replacement time. No representative US family-cost estimate has been established. Do not require bereaved families to maintain timesheets of distress.
+
+
+### Economic Comparators And Bounded Costing
+
+The inherited GLS economic evaluation reports $49.4m implementation costs and $221.9m estimated avoided healthcare costs (approximately $4.49 per dollar); these historical modelled estimates require verification of the original study and price year. They are not audited cash savings or Black-youth-specific results. The inherited BOP overtime series reports $135m in FY2016 and $436.9m in FY2024; reconcile the original CRS series and inflation before publication. Chicago litigation-risk oversight provides a lead for examining deferred liabilities, not evidence that compensation itself is wasteful.
+
+The reported CRS $15m rescission proposal remains unverified as to enactment and outlays. In a hypothetical scenario with $15m genuinely avoided expenditure, $2m transition, $4m replacement and $12m downstream costs, consolidated expenditure rises $3m. This is not a forecast. The [GAO Cost Estimating And Assessment Guide](https://www.gao.gov/products/gao-20-195g) provides a methodological lead for lifecycle costs and sensitivity analysis.
+
+For transferred family labour, 90 hours valued at a hypothetical $25/hour plus $1,050 direct expenses gives $3,300 in resource-equivalent cost. Do not add lost earnings where they duplicate the time valuation. No representative national estimate has been established. Financial transfers and actual resource consumption must be separated. A positive fiscal saving cannot establish legal or protective adequacy.
+
 ## 🎯 Priority Comparative Research
 
-Recover these anchors before commissioning additional work:
+The following documentary anchors define the comparative evidence base and remaining acquisition priorities:
 
 | Comparative Research | Principal Relevance |
 |---|---|
@@ -743,7 +964,7 @@ These are research leads, not pre-verified conclusions. Earlier figures concerni
 
 ## 📚 Documentary And Institutional Case Studies
 
-Develop thirteen case-study families:
+The thirteen documentary case-study families are:
 
 1. Federal Appropriations And Operational Provision.
 2. Civil-Rights Enforcement Workforce And Workload.
@@ -761,119 +982,196 @@ Develop thirteen case-study families:
 
 Selection should include effective investment and sustained improvement. An adverse outcome does not by itself prove inadequate capacity.
 
-### 🧰 Case-Study Working Structure
+### 🧰 Reusable Case-Study Assessment Template
+
+| Assessment Field | Documentary Requirements |
+|---|---|
+| 01 — Original Research Question | Original allocation and reason for inclusion; Relationship with the wider programme; Original research denominator and traceability |
+| 02 — Original Financial And Institutional Sources | Budget documents and appropriations legislation; Grant, contract, award and expenditure records; Workforce, workload and institutional records; Independent reports, precise source references and reporting periods |
+| 03 — Identifiable Protective Need | Population-level evidence and investigative demand; Existing unmet or inaccessible need; Specialist requirements and evidential limitations |
+| 04 — Existing Institutional Responsibilities | Responsible institutions and applicable authority; Professional standards and operational responsibilities; Jurisdictional interfaces and limitations |
+| 05 — Financial Provision | Budget request, appropriation, allocation, obligation and award; Expenditure, restrictions and reporting period; Nominal and real-term working; Original financial documents and source locations |
+| 06 — Workforce And Specialist Provision | Authorised, funded, filled and available positions; Full-time-equivalent and direct-casework capacity; Qualifications, vacancies, recruitment, retention and wellbeing |
+| 07 — Operational Workload And Capacity | Incoming, registered, weighted and pending workload; Complexity, specialist dependencies and timeliness; Capacity utilisation, administrative support and operational constraints |
+| 08 — Accessibility And Resource Distribution | Geographic, financial, disability and communication access; Population, need and workload denominators; Resource-distribution comparisons |
+| 09 — Scientific, Operational And Preventive Quality | Applicable quality standards, accreditation and supervision; Scientific reliability and independent examination; Equity competence, cognitive safeguards and protected challenge; Documented quality deficiencies and corrective controls |
+| 10 — Quantitative And Economic Working | Original financial quantities and inflation adjustment; Workforce, workload and unit-cost calculations; Assumptions, comparative methods and sensitivity analysis; Reproducible working and non-monetised consequences |
+| 11 — Independent Findings And Corrective Action | Audits, inspections, accreditation and specialist review; Findings, recommendations and institutional response; Corrective action, deadlines and independent verification |
+| 12 — Protective Consequences And Sustainability | Operational and protective consequences; Costs transferred onto other institutions or affected people; Avoided and opportunity costs; Sustained improvement and causal limitations |
+| 13 — Outstanding Research And Specialist Review | Alternative explanations; Outstanding financial, workforce, operational and accessibility evidence; Required economic, scientific, legal, operational and community review; Continuing institutional questions and update requirements |
+
+### Documentary Case-Study Register
+
+The dossiers below distinguish historical evidence, inherited documentary leads (provisional until source-level authentication), and illustrative calculations. The linked sources are retrieval leads; their inclusion does not establish independent authentication.
 
 <details>
-<summary>01 — Original Research Question</summary>
+<summary>CS01 — Federal Appropriations And Operational Provision</summary>
 
-- Original allocation and reason for inclusion.
-- Relationship with the wider programme.
-- Original research denominator and traceability.
+**Documentary record:** CRT FY2024–26 reported appropriations $181.611m, $166.132m and $107.794m; FY2027 request $164.467m.
+
+**Capacity assessment:** The nominal FY2024–26 reduction is 40.6%; the request is not enacted authority. DOJ must reconcile actual provision against continuing responsibilities.
+
+**Corrective and oversight requirement:** Obtain outlays, price indices and section-level outputs.
+
+**Source and verification:** [Documentary source](https://www.justice.gov/jmd). See thematic narrative for scope and qualifications.
+
 </details>
 
 <details>
-<summary>02 — Original Financial And Institutional Sources</summary>
+<summary>CS02 — Civil-Rights Enforcement Workforce And Workload</summary>
 
-- Budget documents and appropriations legislation.
-- Grant, contract, award and expenditure records.
-- Workforce, workload and institutional records.
-- Independent reports, precise source references and reporting periods.
+**Documentary record:** Inherited CRT authorised positions: 734 (FY2024), 626 (FY2025), 353 (FY2026); FBI OIG 24-096 separately examines child-abuse investigation workload.
+
+**Capacity assessment:** Establishment is not available casework time. FBI findings concern a different investigative population and cannot be used as CRT workload.
+
+**Corrective and oversight requirement:** Obtain filled posts, vacancies, weighted hours and supervisory cover.
+
+**Source and verification:** [Documentary source](https://oig.justice.gov/sites/default/files/reports/24-096.pdf). See thematic narrative for scope and qualifications.
+
 </details>
 
 <details>
-<summary>03 — Identifiable Protective Need</summary>
+<summary>CS03 — Medicolegal Workforce And Specialist Accessibility</summary>
 
-- Population-level evidence and investigative demand.
-- Existing unmet or inaccessible need.
-- Specialist requirements and evidential limitations.
+**Documentary record:** BJS 2018 census reports approximately 2,040 offices; the inherited Morehouse–DeKalb fellowship lead concerns specialist training.
+
+**Capacity assessment:** Historical office counts do not measure contemporary access. Training places do not establish retained specialist capacity.
+
+**Corrective and oversight requirement:** Recover current catchments, filled specialist posts, completion and retention.
+
+**Source and verification:** [Documentary source](https://bjs.ojp.gov/library/publications/medical-examiner-and-coroner-offices-2018). See thematic narrative for scope and qualifications.
+
 </details>
 
 <details>
-<summary>04 — Existing Institutional Responsibilities</summary>
+<summary>CS04 — Forensic Laboratory Capacity And Quality Assurance</summary>
 
-- Responsible institutions and applicable authority.
-- Professional standards and operational responsibilities.
-- Jurisdictional interfaces and limitations.
+**Documentary record:** BJS 2020 reports 423 publicly funded laboratories and approximately 710,900 backlogged requests.
+
+**Capacity assessment:** A request is not a case; discipline, age and outsourced work matter. Accreditation scope and independent proficiency evidence are separate from throughput.
+
+**Corrective and oversight requirement:** Obtain current discipline-level demand, turnaround and corrective records.
+
+**Source and verification:** [Documentary source](https://bjs.ojp.gov/library/publications/publicly-funded-forensic-crime-laboratories-2020). See thematic narrative for scope and qualifications.
+
 </details>
 
 <details>
-<summary>05 — Financial Provision</summary>
+<summary>CS05 — Geographic Inequality In Death Investigation</summary>
 
-- Budget request, appropriation, allocation, obligation and award.
-- Expenditure, restrictions and reporting period.
-- Nominal and real-term working.
-- Original financial documents and source locations.
+**Documentary record:** Inherited NC 2025 referrals 16,843, accepted 14,215; Mississippi Oxford facility and Alaska transport arrangements are comparative leads.
+
+**Capacity assessment:** Acceptance is 84.4% of reported referrals, not population coverage. Regional infrastructure must be accessible and staffed; Tribal sovereignty requires separate arrangements.
+
+**Corrective and oversight requirement:** Obtain county catchments, transport costs, referral agreements and contingency provision.
+
+**Source and verification:** [Documentary source](https://www.cdc.gov/medical-examiner-coroner/). See thematic narrative for scope and qualifications.
+
 </details>
 
 <details>
-<summary>06 — Workforce And Specialist Provision</summary>
+<summary>CS06 — Federal Forensic Improvement Funding</summary>
 
-- Authorised, funded, filled and available positions.
-- Full-time-equivalent and direct-casework capacity.
-- Qualifications, vacancies, recruitment, retention and wellbeing.
+**Documentary record:** Inherited FY2024 Coverdell awards: MS $294,696; NC $656,527; GA $668,265. Oregon OIG 25-088 is a delivery comparator.
+
+**Capacity assessment:** Awards total $1,619,488 across these three states, not total forensic budgets or actual expenditure.
+
+**Corrective and oversight requirement:** Trace recipient ledgers, purchased services and independently assessed outcomes.
+
+**Source and verification:** [Documentary source](https://www.ojp.gov/sites/ojp/files/media/document/2024bjaawardsfinal.pdf). See thematic narrative for scope and qualifications.
+
 </details>
 
 <details>
-<summary>07 — Operational Workload And Capacity</summary>
+<summary>CS07 — Public-Health Recognition And Prevention Provision</summary>
 
-- Incoming, registered, weighted and pending workload.
-- Complexity, specialist dependencies and timeliness.
-- Capacity utilisation, administrative support and operational constraints.
+**Documentary record:** GLS historical evaluations and SAMHSA Black youth suicide prevention initiative provide distinct evidence of intervention and policy recognition.
+
+**Capacity assessment:** Population surveillance, research funding and actual prevention are different stages. GLS results cannot be attributed specifically to Black youth.
+
+**Corrective and oversight requirement:** Recover local implementation, eligibility, sustained outcomes and demographic-specific evidence.
+
+**Source and verification:** [Documentary source](https://doi.org/10.1111/sltb.12321). See thematic narrative for scope and qualifications.
+
 </details>
 
 <details>
-<summary>08 — Accessibility And Resource Distribution</summary>
+<summary>CS08 — Family And Witness Support Infrastructure</summary>
 
-- Geographic, financial, disability and communication access.
-- Population, need and workload denominators.
-- Resource-distribution comparisons.
+**Documentary record:** NIJ compensation research and Oakland qualitative family research identify administrative barriers and transferred work.
+
+**Capacity assessment:** A hypothetical 90 hours at $25 plus $1,050 expenses equals $3,300 resource equivalent; not an observed family average.
+
+**Corrective and oversight requirement:** Use existing administrative records and voluntary evidence; do not require families to reconstruct distress.
+
+**Source and verification:** [Documentary source](https://www.ojp.gov/library/publications/examining-equity-state-victim-compensation-programs-multilevel-analysis). See thematic narrative for scope and qualifications.
+
 </details>
 
 <details>
-<summary>09 — Scientific, Operational And Preventive Quality</summary>
+<summary>CS09 — Information Systems And Evidential Preservation</summary>
 
-- Applicable quality standards, accreditation and supervision.
-- Scientific reliability and independent examination.
-- Equity competence, cognitive safeguards and protected challenge.
-- Documented quality deficiencies and corrective controls.
+**Documentary record:** NISTIR 8387 addresses digital evidence preservation; GAO DCRA review identifies missing reporting.
+
+**Capacity assessment:** Integrity of retained bytes does not establish completeness or truth. Missing events differ from missing fields.
+
+**Corrective and oversight requirement:** Test registration, lawful retention, recovery, handover and independent access.
+
+**Source and verification:** [Documentary source](https://doi.org/10.6028/NIST.IR.8387). See thematic narrative for scope and qualifications.
+
 </details>
 
 <details>
-<summary>10 — Quantitative And Economic Working</summary>
+<summary>CS10 — Federal Grant Compliance And Corrective Action</summary>
 
-- Original financial quantities and inflation adjustment.
-- Workforce, workload and unit-cost calculations.
-- Assumptions, comparative methods and sensitivity analysis.
-- Reproducible working and non-monetised consequences.
+**Documentary record:** Inherited Oregon OIG 25-088: $606,662 awarded, $404,995 drawn by July 2025; reported turnaround target 80%, observed 32%.
+
+**Capacity assessment:** Drawdown approximately 66.8%; neither expenditure nor a closed recommendation establishes effective correction.
+
+**Corrective and oversight requirement:** Verify original audit denominators, corrective status and subsequent turnaround.
+
+**Source and verification:** [Documentary source](https://oig.justice.gov/sites/default/files/reports/25-088.pdf). See thematic narrative for scope and qualifications.
+
 </details>
 
 <details>
-<summary>11 — Independent Findings And Corrective Action</summary>
+<summary>CS11 — Institutional Restructuring And Service Continuity</summary>
 
-- Audits, inspections, accreditation and specialist review.
-- Findings, recommendations and institutional response.
-- Corrective action, deadlines and independent verification.
+**Documentary record:** Inherited CRS proposed $15m rescission from $20m appropriation and organisational transfer.
+
+**Capacity assessment:** Arithmetic remainder $5m is not verified enacted funding. Mediation and prosecution are distinct functions; transfer does not establish continuity.
+
+**Corrective and oversight requirement:** Verify enactment, staff, confidentiality, geographic coverage and replacement provision.
+
+**Source and verification:** [Documentary source](https://www.justice.gov/crs). See thematic narrative for scope and qualifications.
+
 </details>
 
 <details>
-<summary>12 — Protective Consequences And Sustainability</summary>
+<summary>CS12 — Independently Verified Capacity Improvement</summary>
 
-- Operational and protective consequences.
-- Costs transferred onto other institutions or affected people.
-- Avoided and opportunity costs.
-- Sustained improvement and causal limitations.
+**Documentary record:** GAO-23-105231 congressional correspondence recommendations and multicity procedural justice trial are constructive comparators.
+
+**Capacity assessment:** Administrative implementation and experimentally observed professional behaviour are different outcome types; neither proves improved disputed-death investigation.
+
+**Corrective and oversight requirement:** Verify recommendation closure basis, sustained operation and relevant outcome measures.
+
+**Source and verification:** [Documentary source](https://www.gao.gov/products/gao-23-105231). See thematic narrative for scope and qualifications.
+
 </details>
 
 <details>
-<summary>13 — Outstanding Research And Specialist Review</summary>
+<summary>CS13 — Preventive Capacity, Removal And Downstream Cost</summary>
 
-- Alternative explanations.
-- Outstanding financial, workforce, operational and accessibility evidence.
-- Required economic, scientific, legal, operational and community review.
-- Continuing institutional questions and update requirements.
+**Documentary record:** Inherited GLS model $49.4m cost and $221.9m avoided healthcare expenditure; Chicago litigation oversight and BOP overtime are separate comparators.
+
+**Capacity assessment:** GLS ratio 4.49 is modelled, not audited savings. Compensation is not itself failure. Do not aggregate unrelated populations.
+
+**Corrective and oversight requirement:** Verify price year, counterfactual, actual savings and transferred costs.
+
+**Source and verification:** [Documentary source](https://doi.org/10.1111/sltb.12321). See thematic narrative for scope and qualifications.
+
 </details>
-
-Expandable blocks must contain actual research rather than repeated generic instructions. Inapplicable fields should be marked as such.
 
 ## 📊 Cross-Cutting Capacity Matrices
 
@@ -923,6 +1221,171 @@ Maintain fourteen matrices:
 
 Financial, workforce and operational records should be linkable without assuming that their periods, jurisdictions or units of analysis are interchangeable.
 
+### Comparative Matrix Index
+
+| ID | Matrix | Evidence base | Residual assurance |
+|---|---|---|---|
+| M01 | Federal financial provision | CRT series | Request versus enactment and outlay |
+| M02 | Appropriations, awards and expenditure | BJA award identifiers | Drawdowns and purchased provision |
+| M03 | Institutional workforce | BJS and CRT | Filled and available FTE |
+| M04 | Investigative workload and backlog | OIG 24-096; stock-flow example | Weighted demand and transfers |
+| M05 | Medicolegal capacity | BJS 2018; NRMP | Current coverage and retention |
+| M06 | Forensic scientific capacity | BJS 2020; GAO-19-216 | Discipline-specific quality |
+| M07 | Geographic specialist accessibility | MS, NC, GA, remote and territorial leads | Transport and referral |
+| M08 | Public-health research and prevention | NIMH, SAMHSA, GLS | Implementation and outcomes |
+| M09 | Family and witness support | OVC, NIJ, Oakland | Eligible denominator and access |
+| M10 | Information and technology | NIST, DCRA, GAO correspondence | Completeness and continuity |
+| M11 | Funding compliance and corrective action | Coverdell OIG | Verified correction |
+| M12 | Resource distribution and protective need | Territorial and compensation comparators | Harmonised need denominators |
+| M13 | Independent findings and implementation | Maryland audit; GAO | Sustained operation |
+| M14 | Prevention and avoided failure | GLS, Chicago, family model | Attributable cost and counterfactual |
+
+This index is not a complete jurisdiction-level dataset. Distinguish zero, not reported, not recovered, not comparable and not applicable.
+
+
+### Comparative Evidence Matrices
+
+All inherited numerical observations below remain provisional unless authenticated in the thematic narrative. Unknown means evidence not recovered, not zero. Illustrative rows are not institutional observations.
+
+#### M01 — Federal Financial Provision
+
+| Fiscal period | Financial stage | Amount | Assurance |
+| --- | --- | --- | --- |
+| FY2024 | Reported appropriation | $181.611m | Provisional |
+| FY2026 | Reported appropriation | $107.794m | Provisional |
+| FY2027 | Request | $164.467m | Not enactment |
+
+**Interpretation:** Obtain outlays, price indices and section-level outputs.
+
+#### M02 — Appropriations, Awards And Expenditure
+
+| Recipient | Award | Amount | Execution |
+| --- | --- | --- | --- |
+| MS | 15PBJA-24-GG-03260-COVE | $294,696 | Not recovered |
+| NC | 15PBJA-24-GG-03262-COVE | $656,527 | Not recovered |
+| GA | 15PBJA-24-GG-03220-COVE | $668,265 | Not recovered |
+
+**Interpretation:** Obtain filled posts, vacancies, weighted hours and supervisory cover.
+
+#### M03 — Institutional Workforce
+
+| Period | Institution | Positions | Available hours |
+| --- | --- | --- | --- |
+| FY2024 | CRT | 734 | Unknown |
+| FY2025 | CRT | 626 | Unknown |
+| FY2026 | CRT | 353 | Unknown |
+
+**Interpretation:** Recover current catchments, filled specialist posts, completion and retention.
+
+#### M04 — Investigative Workload And Backlog
+
+| Scenario | Opening | Arrivals | Completions | Transfers out | Closing |
+| --- | --- | --- | --- | --- | --- |
+| Illustrative local | 300 | 200 | 150 | 100 | 250 |
+| Illustrative consolidated | 300 | 200 | 150 | 0 | 350 |
+
+**Interpretation:** Compare only like periods, units and responsibilities; retain the stated limitations and seek the missing operational evidence.
+
+#### M05 — Medicolegal Capacity
+
+| Comparator | Measure | Value | Limitation |
+| --- | --- | --- | --- |
+| BJS 2018 | Offices | Approx. 2,040 | Historical |
+| NC 2025 | Accepted referrals | 14,215 | Provisional |
+| Morehouse–DeKalb | Training pipeline | Fellowship lead | Retention unknown |
+
+**Interpretation:** Compare only like periods, units and responsibilities; retain the stated limitations and seek the missing operational evidence.
+
+#### M06 — Forensic Scientific Capacity
+
+| Comparator | Measure | Value | Limitation |
+| --- | --- | --- | --- |
+| BJS 2020 | Laboratories | 423 | Historical |
+| BJS 2020 | Backlogged requests | 710,900 | Requests not cases |
+| Oregon audit | Turnaround | 32% against 80% target | Provisional |
+
+**Interpretation:** Compare only like periods, units and responsibilities; retain the stated limitations and seek the missing operational evidence.
+
+#### M07 — Geographic Specialist Accessibility
+
+| Jurisdiction | Provision lead | Access evidence missing |
+| --- | --- | --- |
+| Mississippi | Oxford facility | Staff and catchment |
+| Alaska | Transport arrangements | Actual cost and weather contingency |
+| Tribal jurisdictions | Variable agreements | Local authority and access |
+
+**Interpretation:** Compare only like periods, units and responsibilities; retain the stated limitations and seek the missing operational evidence.
+
+#### M08 — Public-Health Research And Prevention
+
+| Programme | Function | Outcome evidence |
+| --- | --- | --- |
+| GLS | Prevention implementation | Historical evaluation |
+| SAMHSA Black youth initiative | Targeted policy | Dedicated expenditure unknown |
+| NIH | Research funding | Award does not establish delivery |
+
+**Interpretation:** Compare only like periods, units and responsibilities; retain the stated limitations and seek the missing operational evidence.
+
+#### M09 — Family And Witness Support Capacity
+
+| Comparator | Function | Limitation |
+| --- | --- | --- |
+| NIJ compensation | Administrative access | Eligible denominator unknown |
+| Oakland family research | Qualitative burden | Not representative cost |
+| OVC standards | Service expectations | Local implementation unknown |
+
+**Interpretation:** Compare only like periods, units and responsibilities; retain the stated limitations and seek the missing operational evidence.
+
+#### M10 — Information And Technological Infrastructure
+
+| Source | Function | Verification need |
+| --- | --- | --- |
+| NISTIR 8387 | Preservation | Recovery test |
+| DCRA | Event registration | Missing events and fields |
+| GAO correspondence | Tracking | Sustained response quality |
+
+**Interpretation:** Compare only like periods, units and responsibilities; retain the stated limitations and seek the missing operational evidence.
+
+#### M11 — Funding Compliance And Corrective Action
+
+| Comparator | Condition or finding | Verification need |
+| --- | --- | --- |
+| Coverdell | Independent investigation arrangements | Actual referral operation |
+| Oregon OIG | Turnaround shortfall | Corrective outcomes |
+| Grant recipient | Financial reporting | Ledger reconciliation |
+
+**Interpretation:** Compare only like periods, units and responsibilities; retain the stated limitations and seek the missing operational evidence.
+
+#### M12 — Resource Distribution And Protective Need
+
+| Comparator | Numerator | Denominator needed |
+| --- | --- | --- |
+| MS Coverdell | $294,696 award | Relevant workload and total resources |
+| NC referrals | 14,215 accepted | 16,843 referred; population need separate |
+| Compensation | Applications | Eligible population |
+
+**Interpretation:** Compare only like periods, units and responsibilities; retain the stated limitations and seek the missing operational evidence.
+
+#### M13 — Independent Capacity Findings And Implementation
+
+| Comparator | Finding or action | Residual assurance |
+| --- | --- | --- |
+| Maryland audit | Independent reconsideration | Scientific and legal outcomes separate |
+| GAO correspondence | Corrective recommendations | Sustained operation |
+| Oregon OIG | Turnaround shortfall | Subsequent independent verification |
+
+**Interpretation:** Compare only like periods, units and responsibilities; retain the stated limitations and seek the missing operational evidence.
+
+#### M14 — Preventive Capacity And Avoided Failure
+
+| Comparator | Cost evidence | Limitation |
+| --- | --- | --- |
+| GLS | $49.4m cost; $221.9m modelled savings | Historical provisional |
+| CRS | $15m proposed rescission | Not realised savings |
+| Family model | $3,300 resource equivalent | Hypothetical |
+
+**Interpretation:** Compare only like periods, units and responsibilities; retain the stated limitations and seek the missing operational evidence.
+
 ## 🧮 Evaluating Institutional Capacity
 
 Use nine dimensions:
@@ -940,6 +1403,29 @@ Use nine dimensions:
 Do not combine them into a single compensatory score. An institution may be well funded but inaccessible, well staffed but scientifically weak, or technically modern but incapable of learning.
 
 The ninth dimension asks whether staff can recognise bias, challenge an early classification, examine comparative data, communicate across communities and learn before failure becomes crisis.
+
+### Descriptive Assessment Convention
+
+Use demonstrated sufficiency, partial sufficiency, demonstrated deficiency, unverified provision, insufficient evidence or not applicable for each dimension independently. These are proposed analytical conventions, not validated national ratings. For example, a documented grant establishes financial commitment but leaves workforce, science, access and outcomes unverified. A historical independent finding establishes a deficiency only within its examined scope and period. No compensatory composite score.
+
+
+### Worked Nine-Dimensional Assessments
+
+These are bounded evidence assessments, not institutional ratings. U = insufficient evidence; P = partial evidence of provision (not demonstrated sufficiency); D = documented deficiency within the examined scope, subject to source authentication.
+
+| Dimension | Mississippi regional provision | Oregon Coverdell audit | GLS historical programme |
+|---|---|---|---|
+| Financial | P — award lead | P — drawdown lead | P — modelled implementation cost |
+| Workforce | U | U | U |
+| Scientific | U | U | U |
+| Operational | U | D — reported turnaround gap | P — evaluated implementation |
+| Accessibility | U | U | U — subgroup reach |
+| Informational | U | D — reported reconciliation issue | U |
+| Protective | U | U | P — historical prevention evaluation |
+| Sustainability | U | U | U — current continuity |
+| Preventive cognitive and equity | U | U | U — demographic-specific effects |
+
+All contemporary leads require original-source verification. No composite score is calculated.
 
 ## 🛠️ Institutional Capacity Research Tools
 
@@ -959,6 +1445,214 @@ The ninth dimension asks whether staff can recognise bias, challenge an early cl
 - Preventive Capacity And Cost-Displacement Assessment.
 
 Interactive controls are unnecessary. Models should use transparent tables, equations and worked examples.
+
+### Research Tool Input Index
+
+For every assessment record institution, jurisdiction, period, source, denominator, responsibility, uncertainty and corrective owner.
+
+| ID | Tool | Required inputs | Method |
+|---|---|---|---|
+| T01 | Financial provision | Request, enacted authority, price year, outlay | Compare same financial stage and real purchasing power |
+| T02 | Appropriations and expenditure | Award ID, recipient, obligation, drawdown, service | Trace each transfer without double counting |
+| T03 | Workforce | Authorised, funded, filled, available, qualifications | Calculate available direct hours |
+| T04 | Weighted workload | Task counts, complexity, hours | Sum count × hours; compare available hours |
+| T05 | Backlog and timeliness | Opening stock, arrivals, completions, transfers | Reconcile closing stock and age distribution |
+| T06 | Medicolegal | Catchment, pathologists, investigators, ancillary tests | Compare appropriate workload and service standard |
+| T07 | Forensic scientific | Discipline, accreditation scope, proficiency, turnaround | Examine independent quality and corrective action |
+| T08 | Geographic accessibility | Referral, distance, transport, cost, contingency | Assess practical access and equivalent standard |
+| T09 | Public health | Population, funding, implementation, outcome | Separate surveillance from evaluated prevention |
+| T10 | Family and witness | Eligibility, notification, applications, service access | Measure barriers and transferred labour |
+| T11 | Information | Registration, provenance, retention, backup, ownership | Test completeness and recovery |
+| T12 | Funding compliance | Condition, finding, corrective owner, verification | Distinguish accepted from implemented and sustained |
+| T13 | Incremental resource costing | Baseline, alternative, capital, recurring, price year | Compare equivalent provision and sensitivity |
+| T14 | Preventive cost displacement | Actual saving, transition, replacement, downstream cost | Calculate −S + T + R + D; assess protection separately |
+
+
+### Reusable Assessment Instruments
+
+Record institution, period, jurisdiction, source, denominator, responsibility and uncertainty for every application. Worked examples are hypothetical unless explicitly identified as inherited documentary leads.
+
+<details>
+<summary>T01 — Financial Provision</summary>
+
+**Purpose:** Compare same-stage funding.
+
+**Inputs:** Enacted authority, price index, outlays.
+
+**Method and worked example:** Hypothetical $110m / 1.15 = $95.65m in baseline prices; against $100m, −4.35%.
+
+**Interpretation and corrective question:** Do not compare a request with an outlay. Ask for enacted and executed amounts.
+
+</details>
+
+<details>
+<summary>T02 — Appropriations And Expenditure</summary>
+
+**Purpose:** Trace awards into delivery.
+
+**Inputs:** Award ID, recipient, drawdown, invoices.
+
+**Method and worked example:** Inherited Oregon $404,995 / $606,662 = 66.8% drawn.
+
+**Interpretation and corrective question:** Drawdown is not service delivery; reconcile invoices and outputs.
+
+</details>
+
+<details>
+<summary>T03 — Workforce Capacity</summary>
+
+**Purpose:** Measure available specialist time.
+
+**Inputs:** Filled FTE, hours, direct-work share.
+
+**Method and worked example:** Hypothetical 10 × 1,800 × 0.65 = 11,700 direct hours.
+
+**Interpretation and corrective question:** Verify leave, supervision and qualifications; authorised posts are not filled posts.
+
+</details>
+
+<details>
+<summary>T04 — Weighted Workload</summary>
+
+**Purpose:** Compare complexity-adjusted demand.
+
+**Inputs:** Task counts, hours per task, available hours.
+
+**Method and worked example:** Hypothetical 500×4 + 400×12 + 200×30 + 50×80 = 16,800 hours; 11,700/16,800 = 69.6%.
+
+**Interpretation and corrective question:** Validate task weights; gap 5,100 hours is not a measured national shortage.
+
+</details>
+
+<details>
+<summary>T05 — Backlog And Timeliness</summary>
+
+**Purpose:** Reconcile pending work.
+
+**Inputs:** Opening, arrivals, completions, transfers, age.
+
+**Method and worked example:** Hypothetical 300+200−150−100 = 250 locally; 350 if transferred work remains pending elsewhere.
+
+**Interpretation and corrective question:** Audit transfer receipt and age; closure is not necessarily completion.
+
+</details>
+
+<details>
+<summary>T06 — Medicolegal Capacity</summary>
+
+**Purpose:** Test specialist provision.
+
+**Inputs:** Catchment, referrals, autopsies, qualified staff.
+
+**Method and worked example:** Hypothetical 1,200 autopsies / 250 per specialist = 4.8 specialist equivalents.
+
+**Interpretation and corrective question:** Validate applicable workload standard and ancillary duties; do not infer actual staffing.
+
+</details>
+
+<details>
+<summary>T07 — Forensic Scientific Capacity</summary>
+
+**Purpose:** Assess quality and throughput.
+
+**Inputs:** Discipline, accreditation scope, proficiency, turnaround.
+
+**Method and worked example:** Inherited Oregon 32% within target period versus 80% target: 48 percentage-point gap.
+
+**Interpretation and corrective question:** Verify denominator and independent corrective evidence.
+
+</details>
+
+<details>
+<summary>T08 — Geographic Accessibility</summary>
+
+**Purpose:** Assess equivalent practical access.
+
+**Inputs:** Referral routes, travel, costs, transport, contingency.
+
+**Method and worked example:** Hypothetical two counties each have a referral service; one requires overnight travel and the other does not. Availability alone cannot establish equivalence.
+
+**Interpretation and corrective question:** Document travel burden, turnaround and alternative arrangements.
+
+</details>
+
+<details>
+<summary>T09 — Public-Health Provision</summary>
+
+**Purpose:** Distinguish research from outcomes.
+
+**Inputs:** Population, intervention, coverage, comparator.
+
+**Method and worked example:** GLS historical economic evaluation is not a Black-youth-specific effectiveness estimate.
+
+**Interpretation and corrective question:** Obtain local reach, comparison group and sustained outcomes.
+
+</details>
+
+<details>
+<summary>T10 — Family And Witness Support</summary>
+
+**Purpose:** Assess accessible support and transferred work.
+
+**Inputs:** Eligibility, notification, applications, time and expenses.
+
+**Method and worked example:** Hypothetical 90×$25+$1,050 = $3,300.
+
+**Interpretation and corrective question:** Avoid double counting lost earnings; obtain existing records without burdening families.
+
+</details>
+
+<details>
+<summary>T11 — Information Infrastructure</summary>
+
+**Purpose:** Test registration and recovery.
+
+**Inputs:** Event register, required fields, retention, backup.
+
+**Method and worked example:** Hypothetical 100 eligible events, 90 registered, 70 complete: 90% registration, 77.8% completeness among registered.
+
+**Interpretation and corrective question:** Reconcile missing events separately from missing fields; test restoration.
+
+</details>
+
+<details>
+<summary>T12 — Funding Compliance</summary>
+
+**Purpose:** Track corrective assurance.
+
+**Inputs:** Condition, finding, owner, deadline, independent verification.
+
+**Method and worked example:** An accepted recommendation with no implementation evidence remains accepted, not verified.
+
+**Interpretation and corrective question:** Request implementation and sustained operation evidence.
+
+</details>
+
+<details>
+<summary>T13 — Incremental Resource Costing</summary>
+
+**Purpose:** Compare equivalent service alternatives.
+
+**Inputs:** Hours, rates, overhead, price year, quality.
+
+**Method and worked example:** Hypothetical 1,500 hours × $80/$120/$160 = $120k/$180k/$240k.
+
+**Interpretation and corrective question:** Include benefits, recruitment and supervision; verify equivalent service quality.
+
+</details>
+
+<details>
+<summary>T14 — Preventive Capacity And Cost Displacement</summary>
+
+**Purpose:** Assess consolidated resource effects.
+
+**Inputs:** Actual saving S, transition T, replacement R, downstream D.
+
+**Method and worked example:** Hypothetical −15+2+4+12 = +$3m incremental cost.
+
+**Interpretation and corrective question:** Verify causal attribution and financial stages; assess protective adequacy independently.
+
+</details>
 
 ## 🔗 Relationship With The Other Publications
 
@@ -1057,80 +1751,187 @@ Community participation is not a substitute for professional responsibility. The
 - Professional workforce and accreditation sources.
 - Community and family research documenting transferred labour.
 
+### Documentary Source Register
+
+The following index collects external references already used in the substantive text. It is a retrieval register, not a certification of current availability or accuracy. Where the narrative identifies a figure as provisional, that qualification continues to apply. Generic agency portals are discovery leads, not substitutes for original reports.
+
+**🧩 Understanding Institutional Capacity**
+
+- [Dror et al. (2021)](https://doi.org/10.1111/1556-4029.14697)
+- [Linear Sequential Unmasking–Expanded](https://doi.org/10.1016/j.fsisyn.2021.100161)
+- [Bezrukova et al. (2016)](https://doi.org/10.1037/bul0000067)
+- [Chang et al. (2019)](https://pubmed.ncbi.nlm.nih.gov/30936313/)
+- [Worden et al.](https://doi.org/10.1037/lhb0000568)
+- [multicity procedural-justice trial](https://doi.org/10.1073/pnas.2118780119)
+- [O'Donovan and McAuliffe](https://doi.org/10.1186/s12913-020-4931-2)
+- [Girlhood Interrupted](https://genderjusticeandopportunity.georgetown.edu/report/girlhood-interrupted-the-erasure-of-black-girls-childhood/)
+- [EEOC MD-716](https://www.eeoc.gov/md-716-model-agency-eeo-program)
+- [Community Relations Service](https://www.justice.gov/crs)
+
+**📉 The Economic Cost Of Treating People As Disposable**
+
+- [LaVeist et al. 2023 study](https://doi.org/10.1001/jama.2023.5965)
+
+**🗓️ Longitudinal Institutional Funding**
+
+- [DOJ budget justification](https://www.justice.gov/media/1403736/dl)
+
+**🧾 Existing Funding Mechanisms**
+
+- [FY2024 BJA award register](https://www.ojp.gov/sites/ojp/files/media/document/2024bjaawardsfinal.pdf)
+- [FY2026 JAG allocations](https://bja.ojp.gov/funding/fy26-jag-state-local-allocations.pdf)
+- [VOCA assistance allocations](https://ovc.ojp.gov/funding/2026-crime-victims-fund-compensation-and-assistance-allocations/assistance)
+- [OIG audit 25-088](https://oig.justice.gov/sites/default/files/reports/25-088.pdf)
+
+**👥 Workforce And Specialist Labour**
+
+- [DOJ OIG Report 24-096](https://oig.justice.gov/sites/default/files/reports/24-096.pdf)
+- [DOJ budget documents](https://www.justice.gov/jmd/congressional-budget-submissions)
+
+**🩺 Medicolegal Institutional Capacity**
+
+- [NRMP specialty match reports](https://www.nrmp.org/)
+
+**🔬 Forensic Scientific Capacity**
+
+- [BJS publicly funded forensic laboratories, 2020](https://bjs.ojp.gov/library/publications/publicly-funded-forensic-crime-laboratories-2020)
+- [GAO-19-216](https://www.gao.gov/products/gao-19-216)
+
+**🗺️ Geographic And Territorial Accessibility**
+
+- [National Academies medicolegal review](https://www.ncbi.nlm.nih.gov/books/NBK620157/)
+
+**🩺 Public-Health Research And Prevention Capacity**
+
+- [NIH RePORTER](https://reporter.nih.gov/)
+
+**🫂 Family, Witness And Complainant Support Capacity**
+
+- [OVC Model Standards](https://ovc.ojp.gov/sites/ovc/files/model-standards/6/pfv.html)
+- [NIJ compensation equity research](https://www.ojp.gov/library/publications/examining-equity-state-victim-compensation-programs-multilevel-analysis)
+- [New York compensation evaluation](https://nij.ojp.gov/library/publications/evaluation-crime-victim-compensation-new-york-part-national-study-victim)
+- [Living with Impunity](https://www.law.berkeley.edu/experiential/clinics/human-rights-clinic/projects-and-cases/featured-reports-and-projects/living-with-impunity-unsolved-oakland-murders/)
+
+**💾 Information And Technological Infrastructure**
+
+- [NISTIR 8387](https://doi.org/10.6028/NIST.IR.8387)
+- [OIG 20-040](https://oig.justice.gov/sites/default/files/reports/a20040.pdf)
+- [GAO-22-106033](https://www.gao.gov/products/gao-22-106033)
+- [GAO-23-105231](https://www.gao.gov/products/gao-23-105231)
+
+**🔍 Independent Examination Of Institutional Capacity**
+
+- [OIG Coverdell historical oversight](https://oig.justice.gov/archives/reports/OJP/e0801/results.htm)
+
+**💷 Costing Institutional Improvement**
+
+- [Godoy Garraza et al. (2018)](https://doi.org/10.1111/sltb.12321)
+- [subsequent review](https://doi.org/10.1146/annurev-clinpsy-080921-082634)
+- [Chicago OIG litigation-risk examination](https://igchicago.org/publications/use-of-litigation-data-in-risk-management-strategies-for-the-chicago-police-department/)
+- [GAO-20-195G](https://www.gao.gov/products/gao-20-195g)
+
+**📚 Documentary And Institutional Case Studies**
+
+- [Documentary source](https://www.justice.gov/jmd)
+- [Documentary source](https://www.cdc.gov/medical-examiner-coroner/)
+
 ## 🔎 Research Assurance And Outstanding Work
 
-- [ ] Recover original capacity-related tasks and outputs.
-- [ ] Establish task-to-publication traceability.
-- [ ] Reconcile the August and December baselines.
-- [ ] Establish federal, state, local, Tribal, regional and contracted funding relationships.
-- [ ] Recover the historical financial and institutional baseline.
-- [ ] Verify FY2026 enacted appropriations, programme authority and awards.
-- [ ] Verify FY2027 request and legislative status without treating proposals as enacted.
-- [ ] Distinguish every stage of budget execution.
-- [ ] Verify fiscal periods, nominal values and inflation methods.
-- [ ] Reconcile grants across federal, state and local transfers without double-counting.
-- [ ] Recover Byrne JAG funding, conditions, allocations and operational uses.
-- [ ] Recover Coverdell formula and competitive funding, awards and compliance evidence.
-- [ ] Recover DNA, backlog-reduction and specialist-examination funding.
-- [ ] Recover civil-rights, hate-crime and historical-investigation resources.
-- [ ] Recover Community Oriented Policing Services capacity-related funding.
-- [ ] Recover victim-assistance funding and practical provision.
-- [ ] Recover civil-rights, forensic, victim-assistance and public-health funding records.
-- [ ] Recover statistical, death-reporting and civil-rights information-infrastructure funding.
-- [ ] Distinguish authorised, funded, filled and available workforce.
-- [ ] Develop weighted workload and specialist-time methods.
-- [ ] Examine recruitment, retention, training, supervision and wellbeing.
-- [ ] Examine institutional knowledge, succession and workforce continuity.
-- [ ] Recover current medicolegal census releases and date every historical estimate.
-- [ ] Examine forensic-pathology and death-investigator provision.
-- [ ] Examine facilities, ancillary testing, accreditation and backlogs.
-- [ ] Recover forensic laboratory workforce, workload and quality data.
-- [ ] Examine geographic and territorial diagnostic equivalence.
-- [ ] Examine urban, rural, remote and Tribal specialist accessibility.
-- [ ] Recover Black suicide research and prevention funding history.
-- [ ] Distinguish research, award, implementation and evaluated outcome.
-- [ ] Examine surveillance, mental-health workforce and research-to-implementation capacity.
-- [ ] Examine family liaison, advocacy, protection and independent-specialist access.
-- [ ] Document institutional labour and costs transferred onto families.
-- [ ] Examine case-management, evidence, statistics and public-information infrastructure.
-- [ ] Examine automated systems only where deployment is documented.
-- [ ] Examine technological resilience, backup, recovery and continuity.
-- [ ] Distinguish registered demand, unmet need, pending work and avoidable backlog.
-- [ ] Examine capacity utilisation and operational bottlenecks.
-- [ ] Develop bounded demand-forecasting scenarios.
-- [ ] Examine over-enforcement and under-protection as separate resource questions.
-- [ ] Examine historical resource inequalities without assuming causation.
-- [ ] Examine federal funding compliance and proportionate corrective action.
-- [ ] Examine protection of essential services during funding remedies.
-- [ ] Recover independent findings and implementation status.
-- [ ] Recover independent specialist-workforce and public-health evaluations.
-- [ ] Identify DEI, equity, critical-thinking and bias-awareness functions.
-- [ ] Distinguish programme branding from substantive function.
-- [ ] Examine whether preventive work was embedded operationally.
-- [ ] Examine removal, reduction or renaming of preventive capacity.
-- [ ] Identify cognitive safeguards and protected challenge.
-- [ ] Examine direct, downstream, transferred and opportunity costs.
-- [ ] Distinguish baseline, incremental, recurring and non-recurring costs.
-- [ ] Develop low, central and high costing scenarios with sensitivity analysis.
-- [ ] Distinguish private benefit from social cost.
-- [ ] Distinguish genuine efficiency from cost displacement.
-- [ ] Develop bounded avoided-cost methods and preserve causal limits.
-- [ ] Apply the conservative-policy consistency test without assuming motive.
-- [ ] Populate all fourteen matrices.
-- [ ] Develop all fourteen tools.
-- [ ] Complete the nine-dimensional assessment.
-- [ ] Develop the thirteen case-study families from primary sources.
-- [ ] Include independently verified constructive examples.
-- [ ] Obtain financial, economic, operational, forensic, epidemiological, cognitive and community review.
-- [ ] Verify every source, legal and financial classification, link, heading, diagram and expandable block.
-- [ ] Complete publication-relationship and breadcrumb assurance.
-- [ ] Maintain a dated correction and update history.
+The documentary synthesis is bounded by the following outstanding requirements:
+
+- **Publication-critical:** authenticate inherited financial figures, contemporary policy and legal status, award identifiers, quantitative denominators and original source links before relying on them as verified evidence.
+- **Documentary acquisition:** original August baseline and verbatim task allocation; FY2026–27 execution; Georgia awards; recipient-level delivery; contemporary specialist staffing and territorial referral arrangements; full economic methodologies.
+- **Continuing empirical research:** representative transferred-family labour, Black-youth-specific contemporary outcomes, actual preventive-capacity replacement, workforce restoration costs and sustained regional improvements.
+- **Specialist review:** financial, economic, legal, forensic, epidemiological and community review remains outstanding. No SET-specific causal conclusion or individual classification is made here.
+
+### Detailed Continuing Assurance Register
+
+The original checklist is retained below as a visible assurance register. These items include both developed analytical methods and unresolved empirical verification; inclusion does not mean that no work has been undertaken.
+
+**Research Provenance And Financial Execution**
+
+- Recover original capacity-related tasks and outputs.
+- Establish task-to-publication traceability.
+- Reconcile the August and December baselines.
+- Establish federal, state, local, Tribal, regional and contracted funding relationships.
+- Recover the historical financial and institutional baseline.
+- Verify FY2026 enacted appropriations, programme authority and awards.
+- Verify FY2027 request and legislative status without treating proposals as enacted.
+- Distinguish every stage of budget execution.
+- Verify fiscal periods, nominal values and inflation methods.
+- Reconcile grants across federal, state and local transfers without double-counting.
+- Recover Byrne JAG funding, conditions, allocations and operational uses.
+- Recover Coverdell formula and competitive funding, awards and compliance evidence.
+- Recover DNA, backlog-reduction and specialist-examination funding.
+- Recover civil-rights, hate-crime and historical-investigation resources.
+- Recover Community Oriented Policing Services capacity-related funding.
+- Recover victim-assistance funding and practical provision.
+- Recover civil-rights, forensic, victim-assistance and public-health funding records.
+- Recover statistical, death-reporting and civil-rights information-infrastructure funding.
+
+**Workforce, Scientific And Protective Provision**
+
+- Distinguish authorised, funded, filled and available workforce.
+- Develop weighted workload and specialist-time methods.
+- Examine recruitment, retention, training, supervision and wellbeing.
+- Examine institutional knowledge, succession and workforce continuity.
+- Recover current medicolegal census releases and date every historical estimate.
+- Examine forensic-pathology and death-investigator provision.
+- Examine facilities, ancillary testing, accreditation and backlogs.
+- Recover forensic laboratory workforce, workload and quality data.
+- Examine geographic and territorial diagnostic equivalence.
+- Examine urban, rural, remote and Tribal specialist accessibility.
+- Recover Black suicide research and prevention funding history.
+- Distinguish research, award, implementation and evaluated outcome.
+- Examine surveillance, mental-health workforce and research-to-implementation capacity.
+- Examine family liaison, advocacy, protection and independent-specialist access.
+- Document institutional labour and costs transferred onto families.
+- Examine case-management, evidence, statistics and public-information infrastructure.
+- Examine automated systems only where deployment is documented.
+- Examine technological resilience, backup, recovery and continuity.
+
+**Operational Performance, Equity And Independent Correction**
+
+- Distinguish registered demand, unmet need, pending work and avoidable backlog.
+- Examine capacity utilisation and operational bottlenecks.
+- Develop bounded demand-forecasting scenarios.
+- Examine over-enforcement and under-protection as separate resource questions.
+- Examine historical resource inequalities without assuming causation.
+- Examine federal funding compliance and proportionate corrective action.
+- Examine protection of essential services during funding remedies.
+- Recover independent findings and implementation status.
+- Recover independent specialist-workforce and public-health evaluations.
+- Identify DEI, equity, critical-thinking and bias-awareness functions.
+- Distinguish programme branding from substantive function.
+- Examine whether preventive work was embedded operationally.
+- Examine removal, reduction or renaming of preventive capacity.
+- Identify cognitive safeguards and protected challenge.
+- Examine direct, downstream, transferred and opportunity costs.
+
+**Economic Evaluation And Publication Assurance**
+
+- Distinguish baseline, incremental, recurring and non-recurring costs.
+- Develop low, central and high costing scenarios with sensitivity analysis.
+- Distinguish private benefit from social cost.
+- Distinguish genuine efficiency from cost displacement.
+- Develop bounded avoided-cost methods and preserve causal limits.
+- Apply the conservative-policy consistency test without assuming motive.
+- Populate all fourteen matrices.
+- Develop all fourteen tools.
+- Complete the nine-dimensional assessment.
+- Develop the thirteen case-study families from primary sources.
+- Include independently verified constructive examples.
+- Obtain financial, economic, operational, forensic, epidemiological, cognitive and community review.
+- Verify every source, legal and financial classification, link, heading, diagram and expandable block.
+- Complete publication-relationship and breadcrumb assurance.
+- Maintain a dated correction and update history.
+
 
 The present conclusion is deliberately bounded. Institutions require money, but money alone cannot investigate, think, communicate, challenge, preserve evidence or protect people. Capacity exists only where resources become qualified, accessible, reliable and accountable provision.
 
 The cheapest system is not necessarily the one with the smallest preventive budget. It may simply be the one that has not yet accounted for the harm it exported.
 
-## 🧭 Planning Decisions And Integrity Checkpoint
+## 🧭 Research Position And Limitations
 
 This node is deliberately broader than a public-expenditure inventory. It distinguishes financial provision, practical capacity, operational performance, equitable accessibility, preventive competence and protective consequences.
 
@@ -1140,7 +1941,7 @@ The architecture retains:
 - fourteen cross-cutting matrices;
 - fourteen research tools;
 - thirteen case-study families;
-- a thirteen-part expandable case-study structure; and
+- a reusable thirteen-field case-study template; and
 - a nine-dimensional capacity assessment.
 
 The funding and workload examples are hypothetical and remain labelled as such. They are explanatory models, not validated estimates or proposed appropriations. Static tables, equations and worked examples are used because interactive controls are not required for the Markdown publication.
@@ -1152,12 +1953,12 @@ The named funding programmes and institutional sources are research anchors. The
 ---
 
 ## 🌌 Constellations
-💰 🧠 🔬 🧺 ⚖️ 🌱 — public resources, preventive competence, scientific provision, transferred labour, equitable stewardship and sustained improvement.
+💰 🧠 🔬 ⚖️ 🌱 — public resources, preventive competence, scientific provision, equitable stewardship and sustained improvement.
 
 ---
 
 ## ✨ Stardust
-institutional capacity, public finance, preventive infrastructure, DEI, cognitive bias, equitable protection, specialist labour, forensic infrastructure, medicolegal workforce, public health, cost displacement, human capital, resource distribution, funding compliance, operational resilience
+institutional capacity, public finance, preventive infrastructure, cognitive bias, equitable protection, specialist labour, forensic infrastructure, public health, cost displacement, operational resilience
 
 ---
 
@@ -1189,4 +1990,4 @@ institutional capacity, public finance, preventive infrastructure, DEI, cognitiv
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-23_
+_Last updated: 2026-12-29_
