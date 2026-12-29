@@ -3,11 +3,54 @@
 # 🐕 Sage For The Black Shuck — Expansion To-Do List
 
 **File:** 🐕_sage_for_the_black_shuck.md
-**Status:** First analytical skeleton — expansion required
+**Status:** Integrated reader-facing edition; documentary verification remains open
+**Revision:** 2026-12-29 — post-L12
 **Gap check:** 2026-12-23
 **Primary destination:** ♻️🧿_Observation_Becomes_Intervention
 
-## 🛡️ Production Safeguards
+## Current Active Register
+
+
+The following active register consolidates rather than deletes earlier tasks. Potential holders include suppliers, exporters, customs, ports, processors, laboratories, prosecutors and tracing institutions. Their actual possession of records or involvement is not established.
+
+#### P0 — Physical Preservation
+
+- [ ] Establish current disposition of consignments
+- [ ] Establish availability of physical material or retained samples
+- [ ] Establish whether lawful preservation measures exist
+- [ ] Obtain original inspection instructions and reports
+- [ ] Determine whether examinations addressed the humanitarian concern
+
+#### P1 — Original Documentary Evidence
+
+- [ ] Authenticate original Italian reporting and chronology
+- [ ] Retrieve official parliamentary questions and responses
+- [ ] Obtain customs disclosure decisions
+- [ ] Identify TAR cases and dispositions
+- [ ] Authenticate prosecutorial complaint or official confirmation
+- [ ] Obtain consignment-level provenance and commercial records
+- [ ] Verify trade data and alternative explanations
+
+#### P1 — Legal Authentication
+
+- [ ] Verify Italian criminal and procedural provisions
+- [ ] Verify Italian access and ICC cooperation legislation
+- [ ] Verify EU customs, waste and end-of-waste provisions
+- [ ] Authenticate ICJ orders, opinions and subsequent docket
+- [ ] Authenticate ICC jurisdiction, cooperation and Elements of Crimes
+- [ ] Verify humanitarian law and treaty participation
+- [ ] Authenticate Minnesota Protocol and ICRC technical guidance
+- [ ] Verify corporate responsibility and EU due diligence frameworks
+
+#### P2 — Conditional Assessment
+
+- [ ] Establish actual competent institutional involvement
+- [ ] Determine whether identification and family liaison are required
+- [ ] Assess documented corporate conduct without presuming liability
+- [ ] Establish appropriate recovery, return, restitution or remedies
+
+
+## Historical Production Safeguards
 
 - [x] Preserve the existing manuscript as the baseline.
 - [ ] Restore the agreed subsection architecture.
@@ -2137,15 +2180,57 @@ Three-pass reconciliation closed. The original task identifiers and unchecked ob
 
 Priority routing: Italian reporting and customs decisions; Italian criminal and administrative law; EU customs and waste law; ICJ and ICC proceedings and cooperation; forensic preservation and humanitarian identification; relevant corporate obligations. Authenticate retained factual claims before publication. Pass 11 interrupted material remains outside this integrated baseline.
 
+### 53.12 — Pass 11: Missing Persons And Memory (Partial Reconstruction)
+
+The interrupted Pass 11 material is not fully recovered. Retain existing sections 11–15 and the following provisional leads: Pauline Boss (ambiguous loss); continuing bonds scholarship; Cyprus Committee on Missing Persons; Spain Law 20/2022; Halbwachs, Connerton and Simko on collective memory. No missing intervening passages or source identifiers have been reconstructed as verbatim text. Family assistance, factual resolution and psychological adaptation remain distinct.
+
+### 53.13 — L01–L10: Consolidated Legal Source Leads
+
+All external retrieval claims from these conversational batches are unauthenticated in this production pass. The following are reference leads, not certified source recoveries. Official starting points: https://www.normattiva.it/ ; https://eur-lex.europa.eu/ ; https://www.icj-cij.org/ ; https://www.icc-cpi.int/palestine ; https://ihl-databases.icrc.org/ ; https://www.ohchr.org/ ; https://www.oecd.org/ .
+
+| Batch | Retained leads and limitations |
+|---|---|
+| L01 | Original Italian reporting, parliamentary questions, trade statistics, Brindisi and Porto Marghera records; dates and figures not authenticated. |
+| L02 | D.Lgs 33/2013 arts 5, 5-bis; D.Lgs 104/2010 art 116; original customs refusals and TAR decisions missing. |
+| L03 | Penal Code arts 410–413, 6, 42–43; CPP arts 253, 321, 354, 360; D.Lgs 231/2001; verify elements and applicability. |
+| L04 | EU 333/2011, 952/2013, 2024/1157 and transition from 1013/2006; verify operative dates and classification. |
+| L05 | ICJ case 192, 2024 provisional measures; Bosnia v Serbia 2007; reported 2026 procedural dates not authenticated. |
+| L06 | ICJ case 186, July 2024 advisory opinion; Hague 46–47, GC IV 33, 53; ES-10/24; reported October 2025 opinion requires authentication. |
+| L07 | ICC-01/18; Rome Statute arts 8, 12, 17, 25, 54, 86, 93, 96, 99; Elements of Crimes; Italy Law 237/2012; no case-specific cooperation established. |
+| L08 | Minnesota Protocol 2016; ICRC forensic guidance; actual inspection instructions, methods and findings unavailable. |
+| L09 | AP I 32–34; customary IHL 112–117; Enforced Disappearance Convention 24; treaty applicability and humanitarian involvement unverified. |
+| L10 | UNGP 13, 17–23; OECD 2023 Guidelines; CSDDD 2024/1760 and reported 2025–26 amendments; verify consolidated text and dates. |
+
+### 53.14 — L11: Consolidated Outstanding Obligations
+
+The original 24 tasks have been moved intact to the Current Active Register above.
+
+### 53.15 — L12: Integration Changelog And Verification Status
+
+29 December 2026. Eight existing subsections expanded without deleting original prose. Historical checklist crosses retained, not recertified. No external source authentication undertaken. Full interrupted Pass 11 text and complete conversational L01–L10 drafts are not embedded; the source leads and selected synthesis are retained here. Repository links and named-entity review remain open because the full repository and authorial approval are unavailable.
+
+- [x] Recover and verify baseline file.
+- [x] Integrate targeted legal synthesis.
+- [x] Preserve original prose and historical checklist.
+- [x] Add consolidated hidden register.
+- [ ] Recover complete interrupted Pass 11 material.
+- [ ] Authenticate external legal and case-specific sources.
+- [ ] Verify repository links and complete authorial review.
+
+
+### 53.16 — Reader-Facing Revision Changelog
+
+29 December 2026. Integrated nine new narrative subsections, expanded comparative memory and remedial discussion, added visible §53.A–H and eleven vocabulary entries. Moved the active register intact to the opening status area. Historical crosses retained without recertification. Visible research imperatives selectively converted to analysis; original L12 remains separately available. No external source retrieval or repository-wide link verification performed. Full interrupted Pass 11 remains outstanding. Existing title emoji and authorial headings retained.
+
 -->  
 
 # 🐕 Sage For The Black Shuck
-**First created:** 2026-12-23 | **Last updated:** 2026-12-28  
+**First created:** 2026-12-23 | **Last updated:** 2026-12-29  
 *Corporate spirituality, material responsibility, institutional reliability and the possibility of reckoning without further destruction.*
 
 > 🎶 Accompanying playlist: 🐓 Baba Yaga (link pending). Additional listening: Super Furry Animals, *If You Don't Want Me to Destroy You*; be steadwell, *Sage*.
 
-**Editorial status:** First analytical draft. Contemporary reporting and proposed causal pathways require the source-level checks in Section 53. This is not a completed forensic or legal investigation.
+**Editorial status:** Integrated research edition; external verification remains open. Contemporary reporting and proposed causal pathways require the source-level checks in Section 53. This is not a completed forensic or legal investigation.
 
 ---
 
@@ -2156,7 +2241,7 @@ Priority routing: Italian reporting and customs decisions; Italian criminal and 
 - Distinct scientific, administrative, legal and humanitarian questions, and the preservation of opportunities to answer them.
 - Corporate spirituality, cultural history, cybernetic feedback and institutional recovery as interconnected analytical threads.
 
-**Research checkpoint (27 December 2026):** Passes 01–02 have undergone thematic research and gap checking. The expansions below integrate analytical frameworks and provisional legal reference leads, not newly authenticated consignment findings. Claim-level verification remains open. The original editorial status and checklist are retained as historical baseline records.
+**Research checkpoint (29 December 2026):** Passes 01–11 and L01–L12 inform this edition. The interrupted Pass 11 archive remains incomplete. Thematic synthesis does not authenticate source leads or establish consignment findings.
 
 ## Part 1 — What Are The Boys Doing Now?
 
@@ -2196,7 +2281,7 @@ Digital communities can provide friendship, specialist education, mutual assista
 
 Digital religious communities are not necessarily products of contemporary recommendation systems. Research leads include Berger’s *A Community of Witches* (1999), Klassen’s *Cybercoven* (2002), Berger and Ezzy’s work on mediated religious identity (2009), and Berger’s *Solitary Pagans* (2019). Full texts and methods require verification. Email groups, personal websites, archives and forums may sustain relationships and religious learning. Solitary ritual does not imply social isolation. Pseudonymity and context-specific disclosure deserve separate consideration: using a magical name in one setting does not establish permission to link it to another. Reading fantasy, playing games or studying folklore does not independently establish religious affiliation. This is a research bridge to early network culture, not evidence of any specific data collection.
 
-#### 4.4 The Grandmother Still Needs To Be Able To Tell The Story
+#### 4.4 — The Grandmother Still Needs To Be Able To Tell The Story
 
 UNESCO oral tradition and safeguarding guidance and the Irish Schools' Collection provide research routes into narrative variation, intergenerational labour and preservation without freezing. The Dúchas collection and API documentation require direct examination before numerical or technical claims are relied upon. Narrators, children, teachers, archivists and transcribers occupy different positions in transmission. Metadata normalisation should distinguish narrative variants from duplicate records and preserve original names, language and provenance. Access, preservation and permission for reuse are distinct. A record of a community is not a substitute for its capacity to continue producing culture. The landscape was never empty. And neither was the internet.
 
@@ -2287,11 +2372,21 @@ The administrative question may be whether a consignment meets a defined regulat
 
 The legal research leads include Regulation (EU) 333/2011 on end-of-waste criteria for certain metal scrap; Regulation (EU) 2024/1157 on shipments of waste and its transitional relationship with Regulation (EC) 1013/2006; and the Union Customs Code, Regulation (EU) 952/2013. The applicable regime depends on the material's classification, the transaction and relevant dates. Italian environmental legislation, customs origin rules, RENTRI and DIWASS records may provide different documentary routes. Exact duties, exemptions, retention periods and commencement provisions require verification against the operative texts.
 
+The reported disclosure dispute requires its own chronology. Italian Legislative Decree 33/2013, Articles 5 and 5-bis, and Article 116 of the administrative procedure code are candidate routes for examining access, refusal and judicial review. The original requests, reasons for refusal, any partial disclosure and the actual judicial disposition are necessary to assess that dispute. A withdrawn refusal is not necessarily a judgment on its legality. A certificate of conformity is not a death certificate.
+
 #### 9.3 — The Location Of The Question
 
 A port is a passage, not necessarily an endpoint. If material has moved before an inspection, the next question is where it went and what records or samples remain. That is not an assertion that any material was deliberately removed to obstruct examination.
 
-The research notes contain inconsistent accounts of inspection and sampling, vessel identities and disclosure proceedings. They cannot be reconciled by selecting the more alarming account. Obtain the original inspection records, sampling reports, manifests and administrative decisions; distinguish a court order from a voluntary withdrawal of a refusal, and distinguish environmental testing from examination for human material. No original consignment-level forensic result has been authenticated in this integration.
+The research notes contain inconsistent accounts of inspection and sampling, vessel identities and disclosure proceedings. They cannot be reconciled by selecting the more alarming account. The original inspection records, sampling reports, manifests and administrative decisions are needed to distinguish a court order from a voluntary withdrawal of a refusal, and distinguish environmental testing from examination for human material. No original consignment-level forensic result has been authenticated in this integration.
+
+#### 9.4 — The Documentary History Of The Question
+
+The working chronology begins with reported autumn 2026 concerns about scrap imports, followed by reported parliamentary scrutiny, a dispute over access to customs records and December reports of a complaint and examinations. These are leads, not a verified sequence of official decisions. Brindisi and Porto Marghera must be treated as distinct locations and consignments until the records establish a connection. A complaint is not a charge; an administrative appeal is not a criminal finding; a reported examination is not the examination report.
+
+The distinction matters because a family cannot reconstruct a material history from a national trade total. Italian access legislation offers a framework for requesting public records and challenging refusals, subject to applicable exceptions. Commercial confidentiality, investigative confidentiality and public access are separate questions. A justified restriction on public disclosure need not prevent lawful access by competent investigators. Conversely, public disclosure of aggregate figures need not resolve the history of a particular shipment.
+
+The original requests, decisions, court records and inspection reports remain outstanding. The source leads are retained in §53 and the hidden register.
 
 ### 10. 🔬 Can We Please Just Test It?
 
@@ -2313,6 +2408,8 @@ Where lawful and proportionate, document the original condition, selection proce
 
 The Minnesota Protocol, INTERPOL disaster victim identification guidance, ICRC forensic guidance and method-specific accreditation provide research starting points. Waste sampling standards and forensic recovery standards should be compared without treating either as a universal protocol for this particular case.
 
+Articles 354 and 360 of the Italian Code of Criminal Procedure are specific leads for urgent preservation and non-repeatable technical examinations; Articles 253 and 321 concern distinct seizure mechanisms. Attribution of a power to a particular authority depends on the operative provisions and procedural safeguards. You cannot ask the furnace afterwards.
+
 #### 10.3 — The Duty To Preserve The Question
 
 The proposed pathway is conditional: establish an evidential basis; obtain lawful access; commission appropriate independent specialists; document examination and limitations; preserve material and records proportionately; and, if human remains are confirmed, establish the appropriate identification and humanitarian referral pathway. An inconclusive finding should be reported as such. Confirmation of human material would not by itself establish Gaza provenance, unlawful conduct or an individual's identity.
@@ -2320,6 +2417,18 @@ The proposed pathway is conditional: establish an evidential basis; obtain lawfu
 Italian Penal Code provisions concerning the dead (including Articles 410–413), environmental offences under Legislative Decree 152/2006, criminal procedural provisions on seizure and expert examination, and entity liability under Legislative Decree 231/2001 are relevant legal research leads. Their elements, amendments, jurisdictional requirements and applicability at the relevant dates must be checked. Potential offences are not adjudicated offences. Preservation and examination require lawful authority; this proposal is not a claim of automatic entitlement to enter premises, seize cargo or suspend industrial operations.
 
 The scientific uncertainty may be temporary. The consequences of an irreversible administrative decision may not be.
+
+#### 10.4 — Somebody Still Has Jurisdiction Over What Happens Next
+
+The place where somebody died and the place where their remains are subsequently handled may be different. Italian law concerning treatment of the dead and territorial jurisdiction is therefore relevant to the hypothetical discovery of human material in Italy independently of any determination about the original death. Penal Code Articles 410–413 concern different forms of interference with the dead; the precise elements, mental requirements and applicable version must be verified. Accidental handling, knowing interference and intentional destruction cannot simply be treated as equivalent.
+
+The procedural distinction is equally important. An evidential seizure, a preventive seizure and an urgent preservation measure serve different purposes. Non-repeatable technical examinations may engage procedural protections because the original condition cannot be recreated. The relevant Italian provisions are identified in §53.C; their existence does not authorise private intervention or establish that a prosecutor has exercised them here.
+
+#### 10.5 — Who Is Qualified To Answer The Question?
+
+A customs examination may establish documentary compliance; an environmental laboratory may assess contamination; a forensic anthropologist may assess whether skeletal fragments are human; a forensic pathologist may address questions concerning death; genetic and dental specialists may contribute to identification. The required combination depends on the material and its condition. Competence and independence are separate safeguards.
+
+A minimum number of individuals inferred from remains is a lower bound, not necessarily the total number represented. Failure to obtain a usable genetic profile is not equivalent to establishing non-human origin. Commercial traceability is useful but does not automatically constitute forensic chain of custody. A competent report should explain its remit, selection methods, findings and limitations so that an independent reviewer can understand what the answer actually means.
 
 ### 11. ⚖️ The Dead Do Not Lose Their Significance
 
@@ -2333,11 +2442,15 @@ The ICJ advisory opinion of 19 July 2024 concerning the Occupied Palestinian Ter
 
 Industrial processing, documentary retention and international proceedings operate on different timescales. This is asynchronous institutional time. A future determination may be more reliable than a present allegation, but it may arrive after material has been irreversibly transformed. Proportionate preservation can serve the possibility of a future answer without prejudging that answer.
 
+The ICJ orders of 26 January, 28 March and 24 May 2024 should be read separately, against their actual operative language and subsequent docket. Binding provisional measures addressed to a party are not a final merits determination or an automatic domestic seizure power. The legal basis for any Italian intervention must be established independently.
+
 #### 11.2 — The Information May Exist Somewhere Else
 
 Relevant information may be distributed across customs, port operators, transporters, receiving facilities, environmental authorities, prosecutors, forensic laboratories and missing-person institutions. No single institution necessarily possesses the complete history. Distributed observability is not proof of concealment or of shared legal responsibility.
 
 Italian judicial cooperation legislation, including Law 237/2012 concerning cooperation with the International Criminal Court, and European mechanisms including Eurojust and the European Investigation Order warrant examination. The latter is an intra-European mechanism, not a general route to compel action in Israel or Palestine. The ICC's jurisdiction, cooperation requests and individual criminal responsibility are distinct from domestic corporate liability. No case-specific request or institutional involvement has been established here.
+
+Part 9 of the Rome Statute, particularly Articles 86, 93, 96 and 99, provides a route for examining cooperation in obtaining records, locating objects and preserving evidence. Article 54 requires investigation of incriminating and exonerating circumstances alike. Italian Law 237/2012 is the domestic implementation lead; its consolidated text and competent authorities require confirmation. The location of evidence is distinct from jurisdiction over an alleged offence. The international border is not necessarily the end of the investigation.
 
 #### 11.3 — The Dead Are Not Merely Evidence
 
@@ -2365,11 +2478,31 @@ Administrative closure, temporary burial, transfer of custody, memorialisation a
 
 *Editorial synthesis: if we cannot establish somebody's name today, perhaps we ought to preserve the possibility that somebody else might establish it tomorrow.*
 
+The family is not the archive of last resort. A family may preserve photographs, correspondence and recollections across generations. That labour matters, but it should not become the substitute for institutional continuity. Lawful, secure records, a route for reconsideration and appropriate family communication support that continuity. The Enforced Disappearance Convention, Article 24, is an additional legal lead where the specific elements of enforced disappearance are satisfied; not every missing person falls within that category. Somebody should still be able to find the records when the grandmother is no longer here to explain them.
+
+#### 11.6 — Somebody Still Needs To Tell Their Family
+
+Article 32 of Additional Protocol I expresses the family-facing purpose of its provisions concerning the missing and dead: knowledge of the fate of relatives. Articles 33–34 address searches, information and remains; the ICRC customary-law study offers a related framework, with qualifications concerning conflict classification. The applicable obligations must be assessed independently of the desirability of humanitarian cooperation.
+
+Fate, whereabouts, circumstances, identity, responsibility and return are different questions. Family liaison should therefore continue through uncertainty rather than consist solely of a notification after a verdict. Appropriate private communication, clear explanation of evidential limitations, practical assistance and consultation concerning religious or cultural needs may all matter. Genetic information supplied for identification should be protected against unrelated use, subject to applicable legal requirements and appropriate safeguards.
+
+The family does not have to wait for a verdict before its humanitarian needs become recognisable.
+
+#### 11.7 — The Family Is Not The Archive Of Last Resort
+
+Ambiguous loss describes a situation in which absence and uncertainty complicate ordinary processes of adaptation. It does not require a family to remain visibly distressed in order to demonstrate that somebody is still missing. Nor does a person's ability to continue living establish that the underlying factual question has been resolved.
+
+The practical burden may include repeated requests for records, travel, financial uncertainty and the transmission of information to younger relatives. Stable case identifiers, secure archives, documented limitations and a route to reopen an inquiry can reduce dependence on individual family members. Assistance with civil status, livelihood and other practical needs should not unnecessarily require a declaration of death. Article 24 of the Enforced Disappearance Convention is relevant where that specific legal category applies; ordinary missing-person cases must not automatically be classified as enforced disappearance.
+
+Somebody should still be able to find the records when the grandmother is no longer here to explain them.
+
 ### 12. 🌳 The Island Of Missing Trees
 
 Elif Shafak's novel offers a literary route into the missing of Cyprus and the persistence of unresolved bereavement. Pauline Boss's concept of ambiguous loss helps explain why absence without resolution can remain psychologically consequential. Spain's transition after Franco illustrates a distinction between institutional arrangements for forgetting and the continuing memory of families. Ritual can sustain memory across generations. Individual memory mechanisms cannot simply be projected onto societies, but the difference between surviving an experience and integrating it remains useful. A new headline does not resolve an old absence.
 
 ---
+
+The Committee on Missing Persons in Cyprus and Spain's democratic-memory framework offer comparative research routes for understanding recovery across generations. Their institutional histories and legal contexts are distinct, and their detailed records remain to be checked. The comparison is about the persistence of a humanitarian question, not an equivalence between conflicts. Humanitarian identification and criminal attribution may proceed through different institutions without either becoming redundant. Families should retain the choice of how to remember; commemoration need not substitute for recovery.
 
 ## Part 4 — The Office Is Not The Domain
 
@@ -2471,7 +2604,7 @@ Environmental assessment, planning consent, permits and heritage permissions ser
 
 A commitment to preserve a place requires practical arrangements for access, maintenance, monitoring and responsibility after ownership changes. The existence of paperwork is not proof of implementation. Prevention, mitigation, restoration and remediation are not interchangeable, particularly where loss is irreversible. The English EIA regulations, Planning Act 2008 and EU reporting regulation are legal research leads; reported 2026 policy changes require current primary verification.
 
-#### 18.4 The Landscape Was Never Empty
+#### 18.4 — The Landscape Was Never Empty
 
 Hallowell, Bird-David and Harvey offer distinct research routes into relational personhood and knowledge through participation. Their work must be read in its particular Anishinaabe, Nayaka and contemporary religious-studies contexts. Biological life, sentience, religious significance, legal personality and moral consideration are not interchangeable. Relational language does not establish machine consciousness. Basso's Western Apache place scholarship and the Whanganui settlement provide further provisional comparators; the Te Awa Tupua Act requires direct examination of sections 12–14 and 69, amendments and implementation. Legal recognition is not itself material care. A map of a landscape is not the landscape, and knowing its coordinates does not establish knowledge of its relationships.
 
@@ -2517,11 +2650,11 @@ East Anglian black dog traditions are locally situated and varied. The definite 
 
 That's a fucking enormous wolf. It must be Satan. The joke distinguishes observation from interpretation. An account may tell us more about the observer than the observed. The early chapters of Prisoner of Azkaban offer a familiar illustration of uncertainty around the Grim, but folklore need not supply the closure of a novel. You do not have to follow the black dog. Sometimes the responsible response to incomplete knowledge is restraint.
 
-#### 20.1 Perhaps The Dog Was On Your Side
+#### 20.1 — Perhaps The Dog Was On Your Side
 
 Fleming's 1577 Bungay pamphlet, parish records, Owen's religious-history study and Painting Stubbs's thesis are leads for separating storm, reported observation, material damage and theological interpretation. Brown, Rudkin and the Exeter archive provide routes into regional variation, including protective black dogs. The reported Lincolnshire donkey anecdote remains unauthenticated. It is not necessary to establish a single origin for these traditions. Repetition of a pamphlet is not independent corroboration. Historical wolf ecology requires archaeological and documentary evidence distinct from literary representations; Raye and Hickey are provisional leads. No direct wolf origin or precise extinction date is established here.
 
-#### 20.2 The Department Of Donkey Affairs
+#### 20.2 — The Department Of Donkey Affairs
 
 Have we established that it isn't a donkey? The fictional department is satire, but its remit is serious: preserve plausible ordinary explanations, examine provenance, distinguish observation from interpretation, respond proportionately and correct mistakes. An unfamiliar animal is not necessarily dangerous; nor does unfamiliarity establish safety. Protective action may be justified without certainty about an encounter's origin.
 
@@ -2553,7 +2686,7 @@ Formal authorisation is not the same as meaningful judgement. A person needs suf
 
 Cultural observation, religious inference, confidence and consequential use must be distinguished. Under UK GDPR, personal data revealing religious or philosophical beliefs are special category data. ICO guidance on intentional sensitive inference is a research route: inaccurate inference may still engage protections, depending on the processing. Article 6 and Article 9 requirements, statutory amendments and current guidance need claim-level verification. Equality Act 2010 section 10 includes religion or belief and its absence; perceived affiliation and discrimination require separate legal analysis. The reported 2026 draft code and October 2026 ICO update remain unverified leads. Protection does not depend on commercial utility. None of these frameworks establishes that a particular institution has processed an individual’s information unlawfully. Evidence of actual processing and decisions is required.
 
-#### 24.3 Did The Intervention Produce The Evidence?
+#### 24.3 — Did The Intervention Produce The Evidence?
 
 Observation, provisional interpretation, intervention, response and subsequent interpretation should be recorded separately. An intervention may alter the conduct subsequently observed; that possibility does not establish that a feedback loop occurred in any particular case. Preserve alternative explanations, independent evidence and proportional protective measures. Route reactive measurement, computational uncertainty, contextual provenance and contestability into Passes 12, 13 and 15. Do not confuse an observer's classification with the person classified.
 
@@ -2691,6 +2824,8 @@ Stopping is not doing nothing. Interrupting an activity can prevent compounding 
 
 Prevention, cessation, mitigation, preservation, remediation and non-repetition address different needs. Restricting a service may prevent further harm without remedying earlier harm. The consequences of withdrawal, including effects on essential civilian services, also require assessment.
 
+Cessation, preservation, investigation, correction, restitution, rehabilitation and prevention of recurrence are distinct remedial functions. A supplier relationship may end while relevant records and material remain in its former participants' custody. Ending the relationship should not unnecessarily extinguish the possibility of lawful investigation. The same distinction applies to consequential technological interventions: stopping a system is not necessarily correcting the records or consequences it produced.
+
 ### 39. 🦠 We Have Already Demonstrated That We Can Reorganise
 
 Pandemic-era changes demonstrated that many institutions could reorganise work rapidly while maintaining essential functions. Remote work expanded access for some disabled people and carers, while other populations experienced isolation, exclusion and increased burdens. A deliberate industrial breather should learn from both outcomes rather than romanticise the pandemic.
@@ -2711,13 +2846,41 @@ Computing infrastructure, managed services, models, specialised applications and
 
 The law of occupation, humanitarian law, human rights law, state responsibility and domestic export controls pose distinct questions. The ICJ's 2024 advisory opinion must be distinguished from contentious genocide proceedings. EU Regulation 2021/821, the US Export Administration Regulations, UK export controls and the Arms Trade Treaty provide possible regulatory routes; applicability depends on jurisdiction, classification, transaction and end use. General cloud access is not automatically a controlled arms transfer. UN expert reports, corporate responses and judicial findings must be separately attributed.
 
+The Hague Regulations, Articles 46–47, and Fourth Geneva Convention, Articles 33 and 53, are specific property-protection leads. The July 2024 ICJ advisory opinion and UN General Assembly resolution ES-10/24 require separate assessment of their legal effects. Destruction does not necessarily extinguish ownership; waste classification does not establish lawful acquisition. Rome Statute Article 8 and the Elements of Crimes concerning pillage, appropriation and outrages upon personal dignity warrant examination, including the conditions under which deceased persons are protected. No offence is established by these references.
+
 #### 41.3 — The Italian Port Remains The Question
 
 None of this establishes the provenance of the reported scrap consignments or the presence of human remains. The immediate humanitarian proposal remains proportionate independent examination, lawful preservation of relevant material and records, and competent cooperation with affected families and Palestinian-led recovery institutions where appropriate. It does not require a prior determination of corporate liability or agreement on every political question.
 
+The outstanding questions are provenance, ownership, movement, composition, preservation and humanitarian resolution. The original records, rather than aggregate trade statistics, are necessary to resolve those questions. Ordinary industrial sourcing and trade diversion remain alternative explanations; mixed sources are also possible. We do not know whether the material originated in Gaza or whether human remains were present. The existence of legal mechanisms does not establish that they have been used. Somebody may still possess the material. Somebody may still possess the records. Somebody may still be waiting to find out what happened to their family.
+
 #### 41.4 — Material Provenance Is Not An Established Supply Chain
 
 Construction and equipment procurement involve developers, contractors, suppliers, manufacturers and operators. Their responsibilities depend upon applicable law, actual relationships, knowledge and capacity to act. The OECD responsible business conduct guidelines provide a research framework rather than a universally binding statute. No evidence authenticated in Pass 06 connects any identified data centre to the disputed Italian scrap consignments. The methodological connection concerns material provenance and lawful, proportionate preservation of evidence, not an established commercial relationship. The humanitarian question of identification and dignified treatment remains independent of any technology-sector attribution.
+
+The UN Guiding Principles distinguish causing, contributing to and direct linkage to adverse impacts through business relationships. The OECD Guidelines and National Contact Point mechanism provide further responsible-business-conduct routes, not criminal adjudication. Actual knowledge, leverage, response and remediation are the relevant assessment dimensions. The EU Corporate Sustainability Due Diligence Directive 2024/1760 and its reported subsequent amendments require verification of scope and commencement; do not apply future obligations retrospectively. Leaving a commercial relationship is not the same as putting something right. Preserve relevant records and cooperate lawfully with competent authorities where appropriate.
+
+#### 41.5 — The Property Did Not Become Ownerless
+
+The Hague Regulations protect private property and prohibit pillage; the Fourth Geneva Convention contains protections against pillage and certain destruction of property. Their application depends on the circumstances and applicable law. The ICJ's July 2024 advisory opinion addresses obligations concerning the Occupied Palestinian Territory, including differentiation and non-assistance. It is distinct from the contentious genocide proceedings, and an advisory opinion is not itself a domestic confiscation order.
+
+Lawful demolition, lawful recovery and lawful transfer of ownership are separate questions. A classification as waste or scrap does not by itself resolve them. Where unlawful acquisition is established, restitution and other remedies may require attention independently of the commercial quality of the material.
+
+#### 41.6 — The Supplier's Certificate Is Not The Whole Relationship
+
+The UN Guiding Principles distinguish causing harm, contributing to harm and direct linkage through a business relationship. These categories guide prevention, mitigation and remediation; they do not establish criminal complicity. The OECD Guidelines similarly frame due diligence as a continuing process of identifying impacts, acting, tracking results, communicating and providing or cooperating in remediation where appropriate.
+
+A purchaser may initially have acted in good faith. Credible new information can nevertheless justify reassessing procurement conditions and seeking appropriate verification. The relevant evidence concerns what information was available, when it became available, who received it, what assessment followed and what influence the company could exercise. The EU due diligence directive and its amendments require verification of scope and commencement before any statutory obligation is attributed to a particular company in 2026.
+
+#### 41.7 — Leaving Is Not The Same As Putting Something Right
+
+Suspension or termination may prevent further harm, but it does not establish what happened during the relationship. Records, material, contractual information and evidence of previous decisions may remain relevant. Responsible disengagement and lawful cooperation with competent authorities can therefore serve a different purpose from the decision to cease purchasing. The appropriate response depends on actual involvement, evidence, risk and applicable law.
+
+#### 41.8 — Existing Mechanisms Are There To Be Used
+
+Customs authorities, environmental regulators, prosecutors, courts, forensic specialists and humanitarian tracing institutions possess different functions. International judicial cooperation may assist where evidence crosses borders, subject to jurisdiction and lawful requests. The ICRC's humanitarian role is not a general power to seize commercial cargo; an OECD National Contact Point is not a criminal court. The existence of these mechanisms is not evidence that any particular institution has acted in this case.
+
+The immediate priorities remain the disposition of the material, the availability of samples and records, the actual scope of examination and the possibility of independent review. If human material is established, appropriate identification and family liaison become separate humanitarian questions. If the concern is excluded by competent evidence, that finding should be recorded with its scope. The purpose is to preserve the possibility of an answer, not to predetermine it.
 
 ### 42. 🦿 What Political Project Is Worth This?
 
@@ -2773,11 +2936,11 @@ Whatever deal with the devil you think you've made is a metaphor, not an allegat
 
 The woman with the house on chicken legs is not a single fixed personality across all Slavic traditions. Stories preserve different roles and encounters. Reckoning need not mean annihilation. Courtesy and restraint remain useful even where knowledge is incomplete. Perhaps don't piss her off either. The accompanying playlist is 🐓 Baba Yaga; the chicken legs belong to the house.
 
-#### 51.1 Baba Yaga Does Not Owe You An Explanation
+#### 51.1 — Baba Yaga Does Not Owe You An Explanation
 
 Johns, Propp and Afanasyev are research leads for donor, antagonist and ambiguous narrative roles. Russian, Ukrainian and Belarusian traditions require contextual distinction; competing goddess-origin theories are not established history. In the familiar Vasilisa narrative, mistreatment precedes the forest encounter; original variants require verification. Familiarity does not establish safety, and assistance does not erase harm. The woman in the forest may have had plans before somebody arrived with a quest. Her narrative function does not exhaust her agency.
 
-#### 51.2 The Forest Is Not A Resource Pack
+#### 51.2 — The Forest Is Not A Resource Pack
 
 Van Gennep, Turner and Mauss provide provisional routes into liminality, thresholds and reciprocity. The visitor's need does not establish entitlement to access a dwelling, cultural knowledge or a relationship. Hospitality is not unrestricted availability. The forest may already be somebody's home. This is a contemporary ethical reading, not a reconstruction of Slavic historical law or custom. Perhaps the enormous black dog was hers. Perhaps the donkey belongs to somebody as well.
 
@@ -2792,6 +2955,38 @@ Lads. Put the sage down for a minute. Can we please establish what's in the fuck
 ## 🔖 53. Evidence And Research Notes
 
 The detailed research work programme, source leads, verification obligations, assessment instruments and integration history are retained in the opening HTML comment of this Markdown source. Thematic integration is not evidential closure. Earlier external retrieval assertions remain unauthenticated; provisional leads must not be relied upon as verified findings. No finding concerning human remains in the disputed Italian consignments is established by this manuscript.
+
+### 53.A — Evidential Status And Reading Conventions
+
+The narrative combines authorial testimony, literary interpretation, reported allegations, legal background and proposed institutional responses. These categories are not interchangeable. The links below are documentary starting points, not a claim that their contents were retrieved or verified in this production pass. No prior assistant citation or completion cross independently authenticates a source. The detailed verification tasks remain in the opening comment.
+
+### 53.B — Italian Documentary Sources
+
+The original reporting, parliamentary questions, customs decisions, administrative court records, prosecutorial confirmation and examination reports remain documentary dependencies. Candidate public repositories: [Camera dei deputati](https://www.camera.it/), [Senato](https://www.senato.it/), [Agenzia delle Dogane e dei Monopoli](https://www.adm.gov.it/), [Giustizia amministrativa](https://www.giustizia-amministrativa.it/). No case number, trade figure or procedural outcome is certified here.
+
+### 53.C — Domestic And European Legal Framework
+
+Italian Penal Code Articles 410–413 and 6; Code of Criminal Procedure Articles 253, 321, 354 and 360; Legislative Decrees 33/2013, 104/2010 and 231/2001; Law 237/2012: consult [Normattiva](https://www.normattiva.it/) for operative versions. EU leads: [Regulation 333/2011](https://eur-lex.europa.eu/eli/reg/2011/333/oj), [Union Customs Code](https://eur-lex.europa.eu/eli/reg/2013/952/oj), [Waste Shipment Regulation 2024/1157](https://eur-lex.europa.eu/eli/reg/2024/1157/oj). Classification, transitional rules and applicability remain to be checked.
+
+### 53.D — International Judicial Framework
+
+[ICJ case 192](https://www.icj-cij.org/case/192) (South Africa v Israel); [ICJ case 186](https://www.icj-cij.org/case/186) (Occupied Palestinian Territory advisory opinion); [ICC Palestine situation](https://www.icc-cpi.int/palestine); Rome Statute Articles 8, 17, 25, 54 and Part 9. Current dockets, operative orders, jurisdiction and cooperation provisions require direct inspection. No case-specific cooperation request concerning the consignments is established.
+
+### 53.E — Humanitarian And Forensic Standards
+
+[ICRC treaty database](https://ihl-databases.icrc.org/en/ihl-treaties), Additional Protocol I Articles 32–34; [ICRC customary IHL database](https://ihl-databases.icrc.org/en/customary-ihl), Rules 112–117; Enforced Disappearance Convention Article 24 and Minnesota Protocol (2016), via [OHCHR](https://www.ohchr.org/); ICRC forensic identification guidance. These are source leads; applicable treaty participation and technical provisions require verification.
+
+### 53.F — Corporate Responsibility
+
+UN Guiding Principles on Business and Human Rights, Principles 13 and 17–23; [OECD Guidelines for Multinational Enterprises on Responsible Business Conduct (2023)](https://doi.org/10.1787/81f92357-en); [Directive 2024/1760](https://eur-lex.europa.eu/eli/dir/2024/1760/oj) and subsequent amendments. The original directive link is not a substitute for the current consolidated text. Responsible business conduct standards, statutory obligations and criminal liability are distinct.
+
+### 53.G — Historical, Cultural And Psychological Research
+
+Bibliographic leads include Pauline Boss, *Ambiguous Loss* (1999); Klass, Silverman and Nickman, *Continuing Bonds* (1996); Elif Shafak, *The Island of Missing Trees* (2021); [Committee on Missing Persons in Cyprus](https://www.cmp-cyprus.org/); Spain's Ley 20/2022, de Memoria Democrática, via [BOE](https://www.boe.es/). The literary work is not documentary evidence of a particular recovery. Detailed comparative findings and the interrupted Pass 11 archive remain outstanding. Earlier cultural and religious source leads are retained in the hidden registers.
+
+### 53.H — Outstanding Evidential Questions
+
+The unresolved questions concern provenance, ownership, movement, composition, preservation and humanitarian resolution. Priority is the actual disposition of material and the scope of any examination. No human remains, Gaza provenance, unlawful acquisition or company-specific liability has been established by this manuscript. The 24 active obligations are retained in the opening comment.
 
 ## 📙 54. Conceptual Vocabulary
 
@@ -2921,6 +3116,17 @@ The detailed research work programme, source leads, verification obligations, as
 | Familiarity–safety non-equivalence | Familiarity and actual safety are distinct. |
 | Intervention-generated evidence | Information potentially produced or altered by an intervention. |
 | Alternative-explanation retention | Preserving plausible alternatives until evidence supports exclusion. |
+| Informational bereavement burden | Additional burden imposed by unresolved information about a missing or deceased person. |
+| Investigative continuity | Preserving the capacity to pursue unresolved questions across institutional change. |
+| Resolution non-equivalence | Factual, administrative, judicial and psychological resolution are distinct. |
+| Search-resource depletion | Erosion of family resources through prolonged search responsibilities. |
+| Non-contingent humanitarian assistance | Support not unnecessarily conditional upon identification or prosecution. |
+| Commemorative autonomy | Families and communities determining their own practices of remembrance. |
+| Relational continuity under uncertainty | Endurance of relationships despite unresolved fate or whereabouts. |
+| Evidential location | Location of evidence distinguished from jurisdiction over original conduct. |
+| Administrative–forensic non-equivalence | Regulatory sufficiency distinguished from forensic findings. |
+| Humanitarian–judicial complementarity | Coordination of humanitarian and criminal investigative purposes without conflation. |
+| Remedial continuity | Continuing responsibilities after harmful activity or commercial relationships cease. |
 
 ---
 
@@ -2930,13 +3136,13 @@ The detailed research work programme, source leads, verification obligations, as
 ---
 
 ## ✨ Stardust
-corporate spirituality, technological governance, institutional trust, british folklore, human remains, humanitarian safeguarding, cybernetic feedback, strategic interdependence, preventative debt, black shuck, ursula, poor unfortunate souls, linguistic productive capital, expressive agency, contractual asymmetry, forensic continuity, relational preservation, humanitarian stewardship, consignment provenance, practical irreversibility, asynchronous institutional time, pragmatic provenance, contextual inversion, contextual sufficiency, asymmetric cultural legibility, hacker culture, moral panic, cultural reciprocity, relational infrastructure, relational substitutability, maintenance capital, maintenance debt, productive reciprocity, digital community governance, contextual integrity, material provenance of computation, geographical externalisation, landscape legibility, preservation non-equivalence, intergenerational custodianship, procedural efficacy, custodial continuity, distributed material accountability, spiritual instrumentalisation, spiritual independence, commissioning traceability, spiritual displacement of responsibility, ethical commissioning independence, pastoral non-appropriation, external ethical anchoring, symbolic substitution, evidential parity, non-delegable ethical accountability, commissioned moral assurance, posthumous responsibility, residual communal custodianship, cross-confessional responsibility, material and identificatory continuity, custodial restoration, transferred custodial burden, funerary agency, ritual non-equivalence, ancestral landscape continuity, identificatory continuity, residual institutional custodianship, administrative non-abandonment, commemorative non-substitution, humanitarian reversibility, accusatory classification, reputational persistence, historical continuity non-equivalence, interpretive inheritance, selective cultural revaluation, initiatory non-equivalence, religious authorship, reconstructionist transparency, ritual-belief non-equivalence, distributed religious infrastructure, contextual religious identity, cultural commissioning non-equivalence, sacred knowledge custodianship, attributional continuity, commercial recognition non-equivalence, inferential religious attribution, consequential cultural misclassification, observer-context provenance, narrative-role non-equivalence, ecological-cultural non-equivalence, derivative corroboration, ecological memory, interpretive restraint, relational legibility, ancestral information ecology, custodial recognition, processual preservation, interpretive plurality, intergenerational information infrastructure, archival non-substitution, narrative autonomy, protagonist-centred legibility, threshold sovereignty, hospitality non-equivalence, familiarity–safety non-equivalence, intervention-generated evidence, alternative-explanation retention
+corporate spirituality, technological governance, institutional trust, british folklore, human remains, humanitarian safeguarding, cybernetic feedback, strategic interdependence, preventative debt, black shuck, ursula, poor unfortunate souls, linguistic productive capital, expressive agency, contractual asymmetry, forensic continuity, relational preservation, humanitarian stewardship, consignment provenance, practical irreversibility, asynchronous institutional time, pragmatic provenance, contextual inversion, contextual sufficiency, asymmetric cultural legibility, hacker culture, moral panic, cultural reciprocity, relational infrastructure, relational substitutability, maintenance capital, maintenance debt, productive reciprocity, digital community governance, contextual integrity, material provenance of computation, geographical externalisation, landscape legibility, preservation non-equivalence, intergenerational custodianship, procedural efficacy, custodial continuity, distributed material accountability, spiritual instrumentalisation, spiritual independence, commissioning traceability, spiritual displacement of responsibility, ethical commissioning independence, pastoral non-appropriation, external ethical anchoring, symbolic substitution, evidential parity, non-delegable ethical accountability, commissioned moral assurance, posthumous responsibility, residual communal custodianship, cross-confessional responsibility, material and identificatory continuity, custodial restoration, transferred custodial burden, funerary agency, ritual non-equivalence, ancestral landscape continuity, identificatory continuity, residual institutional custodianship, administrative non-abandonment, commemorative non-substitution, humanitarian reversibility, accusatory classification, reputational persistence, historical continuity non-equivalence, interpretive inheritance, selective cultural revaluation, initiatory non-equivalence, religious authorship, reconstructionist transparency, ritual-belief non-equivalence, distributed religious infrastructure, contextual religious identity, cultural commissioning non-equivalence, sacred knowledge custodianship, attributional continuity, commercial recognition non-equivalence, inferential religious attribution, consequential cultural misclassification, observer-context provenance, narrative-role non-equivalence, ecological-cultural non-equivalence, derivative corroboration, ecological memory, interpretive restraint, relational legibility, ancestral information ecology, custodial recognition, processual preservation, interpretive plurality, intergenerational information infrastructure, archival non-substitution, narrative autonomy, protagonist-centred legibility, threshold sovereignty, hospitality non-equivalence, familiarity–safety non-equivalence, intervention-generated evidence, alternative-explanation retention, humanitarian identification, missing persons, ambiguous loss, family notification, forensic anthropology, judicial cooperation, responsible sourcing, evidence preservation, material ownership, corporate due diligence, intergenerational investigative continuity
 
 ---
 
 ## 🏮 Footer
 
-*Sage For The Black Shuck* is a living node of the **Polaris Protocol**. It examines the relationship between institutional observation, interpretation, intervention and material consequences. Its primary routing is Observation Becomes Intervention; this remains subject to review after the evidential expansion.
+*Sage For The Black Shuck* is a living node of the **Polaris Protocol**. It examines the relationship between institutional observation, interpretation, intervention and material consequences. Its primary routing is Observation Becomes Intervention.
 
 > 📡 Cross-references:
 >
@@ -2952,4 +3158,4 @@ corporate spirituality, technological governance, institutional trust, british f
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-28_
+_Last updated: 2026-12-29_
