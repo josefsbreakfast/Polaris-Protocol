@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-29 19:12:33 UTC_
+_Generated on 2026-12-29 20:44:05 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -772,6 +772,7 @@ _Generated on 2026-12-29 19:12:33 UTC_
         - [`🫥_when_you_dont_want_to_be_seen_touching_it.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💫_Containment_Logic/🫥_when_you_dont_want_to_be_seen_touching_it.md)
       - [**💿_Grand_Theft_Metadata/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/)
         - [**☎️_Before_The_Normies/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/☎️_Before_The_Normies/)
+          - [`%F0%9F%91%BE_the_underground.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/☎️_Before_The_Normies/%F0%9F%91%BE_the_underground.txt)
           - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/☎️_Before_The_Normies/README.md)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/☎️_Before_The_Normies/notes.txt)
           - [`☎️_before_the_normies.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/☎️_Before_The_Normies/☎️_before_the_normies.md)
