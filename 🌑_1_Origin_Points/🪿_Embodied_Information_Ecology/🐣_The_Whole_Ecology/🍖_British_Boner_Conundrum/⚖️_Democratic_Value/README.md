@@ -1,16 +1,16 @@
 # ⚖️ Democratic Value
-**First created:** 2026-12-28 | **Last updated:** 2026-12-28  
+**First created:** 2026-12-28 | **Last updated:** 2026-12-29  
 *An interdisciplinary examination of the British Broadcasting Corporation (BBC), public service broadcasting, democratic resilience, institutional accountability and the long-term preservation of public capabilities.*
 
 <!--
 RESEARCH AND ASSURANCE REGISTER
-Provenance: BBC-XIII, staging bundle dated 28 December 2026; regenerated as a permanent cluster index from the author-supplied README and recovered staging manuscripts.
+Provenance: BBC-XIII staging bundle dated 28 December 2026; permanent index reconciled on 29 December against the author-supplied README, six expanded child exports and original 19 December Research Anchorage Notes. All seven supplied exports matched their corresponding pre-revision local files byte-for-byte. Historical registers retained in the child manuscripts.
 Phase: manuscript-level quality assurance and research integration.
 Scope: README only; no child manuscript modified.
 Inherited baseline: 61/181 original obligations with recorded initial coverage, including partial coverage; 120 original task definitions unrecovered; zero final evidential closures claimed. This is a wider BBC cluster baseline, not a Democratic Value task count.
 Markers: [x] completed within stated scope; [ ] outstanding; PARTIAL incomplete; INHERITED not independently authenticated; BLOCKED unavailable evidence or access.
 - [x] DV-R01 Reconcile expected manuscript inventory against supplied live README (six links).
-- [ ] DV-R02 BLOCKED Verify physical presence and live versions of all six child files.
+- [ ] DV-R02 PARTIAL Verify physical presence and live versions of all six child files. All six expanded exports supplied and matched locally; direct live repository verification outstanding.
 - [x] DV-R03 Replace staging title with permanent cluster title.
 - [x] DV-R04 Restore metadata and scope statement.
 - [x] DV-R05 Define democratic value and analytical boundaries.
@@ -26,15 +26,15 @@ Markers: [x] completed within stated scope; [ ] outstanding; PARTIAL incomplete;
 - [ ] DV-R15 BLOCKED Verify cross-programme relative links against live repository; do not invent sibling paths.
 - [x] DV-R16 Embed hidden assurance task register.
 - [x] DV-R17 Conduct post-revision local structural integrity review; not external source authentication or live link validation.
-- [ ] DV-R18 BLOCKED Confirm revised README integration into live repository.
-Additional dependencies: DV-QA01–20 remain cluster-level candidate assurance obligations; no research closure inferred from README revision. Preserve original research identifiers, IF-P01–10, IF-A–D, IF-E01 and shared case identifiers. Known-answer retrieval tests remain outstanding. Reconcile against machine-readable handover and live child manuscripts when supplied.
+- [ ] DV-R18 PARTIAL Confirm revised README integration into live repository. Previous revision supplied and matched locally; installation of this revision not verified.
+Additional dependencies: DV-QA01–20 remain cluster-level candidate assurance obligations; no research closure inferred from README revision. Preserve original research identifiers, IF-P01–10, IF-A–D, IF-E01 and shared case identifiers. Known-answer retrieval tests remain outstanding. Six expanded child exports reconciled; machine-readable handover remains unavailable. DV-QA01–20 are legacy candidate dependencies, not newly activated tasks. The 194/223 snapshot precedes this revision and does not establish empirical completion. No child registers changed. Supplied exports resolve the manuscript-access component of IP-M02 and support version reconciliation for DV-M27, IP-M34, IF-M38, SIS-M37, IFER-M37 and OIFR-M32; direct live installation and link checks remain qualified.
 -->
 
 ---
 
-## 🧭 Orientation
+## 🛰️ Orientation
 
-Democratic Value is the interdisciplinary synthesis of the British Boner Conundrum research cluster. Originating in the BBC-XIII research assembly pass of 28 December 2026, it brings together ten research programmes concerned with the British Broadcasting Corporation as a public-service institution, an information infrastructure and a repository of accumulated national capabilities.
+Democratic Value is the interdisciplinary synthesis of the BBC-specific institutional research programme within the wider British Boner Conundrum investigation. Originating in the BBC-XIII research assembly pass of 28 December 2026, it brings together ten research programmes concerned with the British Broadcasting Corporation as a public-service institution, an information infrastructure and a repository of accumulated national capabilities.
 
 The question is not simply whether the BBC should continue to exist. It is what the institution must be capable of doing, under what conditions, for whom, and subject to what forms of public accountability.
 
@@ -44,11 +44,29 @@ This cluster examines the conditions under which public service broadcasting can
 
 ---
 
+## 🫀 Original Research Anchorage
+
+The 19 December 2026 Research Anchorage Notes establish a wider investigation of computational information integrity, British cultural sovereignty, public ownership, household financial exhaustion and reconstruction of public financial capacity. Its 29 numbered sections and 17 production phases (0–16) are the parent-level scope baseline. The ten BBC research programmes are a component of that investigation, not a substitute for it.
+
+The original concern is the collision between the broadcaster's initials and a racialised pornography taxonomy in shared computational environments. Its significance extends beyond an ambiguous acronym: racialised commercial classification, anti-discrimination, safeguarding, shared infrastructure and constructive transatlantic technical dialogue remain integral to the research. The existence of a collision does not establish interference or hostile intent.
+
+The parent investigation also examines the British Library, British Museum, remaining cultural estate, historical arts funding, commercialisation, ownership, leisure and alternative public revenues. These require parent-level reconciliation; this subcluster does not certify their completion.
+
+> You should not have to become a more economically useful person to justify your enjoyment of civilisation.
+
+Public service broadcasting is part of the cultural environment in which people can learn, explore and participate outside employment. A population possessing a culture is not equivalent to a population purchasing cultural products. Democratic value cannot be exhausted by commercial engagement or productivity measures.
+
+> There is a considerable difference between asking how Britain can afford its culture and asking how Britain can extract more money from its culture.
+
+These original authorial formulations govern the relationship between institutional appraisal and the wider fiscal and cultural investigation.
+
+---
+
 ## ⚖️ Democratic Value And Public Purpose
 
 Democratic value is treated as a multidimensional analytical framework, rather than a synonym for popularity, institutional prestige or financial performance.
 
-| Dimension | Evaluation question |
+| Dimension | Evaluation Question |
 |---|---|
 | Information | Can citizens access reliable, relevant public-interest information? |
 | Independence | Can professional editorial judgement operate without improper political, commercial or other influence? |
@@ -98,7 +116,7 @@ The constitutional research on audience engagement, complaints, minority alienat
 
 ---
 
-## 🛰️ Democratic Resilience And Information Sovereignty
+## 💎 National Capability And Intergenerational Stewardship
 
 Public service broadcasting may provide elements of national information infrastructure that are not captured by conventional measures of media consumption. Candidate capabilities include specialist journalism, domestic production, technical expertise, emergency communication, international broadcasting, archives and cultural continuity.
 
@@ -108,7 +126,7 @@ These are research questions rather than established estimates of loss. Domestic
 
 ---
 
-## 🧿 Cross-Programme Research Architecture
+## 🧿 Underlying Research Programmes
 
 Democratic Value is an integrative layer, not an eleventh independent programme or a replacement for the original research obligations.
 
@@ -129,11 +147,11 @@ These are overlapping analytical dimensions. Financial, economic, social, cultur
 
 ---
 
-## 🛡️ Institutional Protection
+## 🧬 Institutional Protection
 
 The inherited institutional protection framework proposes safeguards for both the continued existence of the institution and its functional ability to deliver public purposes. The identifiers below are retained for continuity.
 
-| ID | Proposed safeguard |
+| ID | Proposed Safeguard |
 |---|---|
 | IF-P01 | Constitutional and functional continuity |
 | IF-P02 | Transparent funding adequacy appraisal |
@@ -169,26 +187,11 @@ See [🌀 Institutional Futures](./🌀_institutional_futures.md) for comparativ
 
 ---
 
-## 📂 Cluster Contents
-
-| Manuscript | Function |
-|---|---|
-| [🏛️ Democratic Value And Institutional Futures](./🏛️_democratic_value.md) | Foundational democratic-value analysis and ten-programme synthesis. |
-| [🧬 Institutional Protection](./🧬_institutional_protection.md) | Proposed safeguards, governance mechanisms and accountability. |
-| [🌀 Institutional Futures](./🌀_institutional_futures.md) | Comparative scenarios, shared cases and whole-system appraisal. |
-| [🧿 Semantic Integrity Synthesis](./🧿_semantic_integrity_synthesis.md) | Institutional identity, classification, empirical design and evidential boundaries. |
-| [🔖 Institutional Futures Evidence Register](./🔖_institutional_futures_evidence_register.md) | Source provenance, inherited evidence, identifiers, aliases and authentication. |
-| [🛠️ Outstanding Institutional Futures Research](./🛠️_outstanding_institutional_futures_research.md) | Residual obligations, research dependencies and assurance continuity. |
-
-All six filenames are preserved from the author-supplied staging index. Descriptions reflect recovered staging manuscripts; current child contents remain subject to individual live-file review.
-
----
-
-## 🧿 Evidential Boundaries
+## 🧿 Semantic Integrity And Evidential Boundaries
 
 Distinguish directly authenticated findings, inherited evidence awaiting verification, analytical frameworks, empirical hypotheses, policy proposals and hypothetical scenarios. A source lead is not an authenticated claim; an alias is not independent corroboration.
 
-The acronym collision that motivated the original research does not establish BBC-specific operational impairment, financial consequences, deliberate exploitation or causal attribution. The inherited constructed classifier pilot demonstrates its own rules, not the behaviour of external systems. Comparative cases SI-COMP01–05 remain comparative leads; SI-PSSIS01 is a proposed standard, not an operative requirement. Controlled external experiments and raw results are still required.
+The acronym collision and digital coexistence have provisional support. Controlled external BBC-specific computational interference, institutional operational impairment, material financial or democratic consequences, causal attribution and deliberate exploitation remain unestablished. Accidental interference and adversarial opportunity are distinct hypotheses. The racialised nature of the commercial taxonomy is substantive; criticism of it is not criticism of consensual adult sexuality. Defensive testing and constructive transatlantic cooperation remain appropriate research routes. The inherited constructed classifier pilot demonstrates its own rules, not the behaviour of external systems. Comparative cases SI-COMP01–05 remain comparative leads; SI-PSSIS01 is a proposed standard, not an operative requirement. Controlled external experiments and raw results are still required.
 
 The inherited evidence register IF-E01 identifies the 16 December 2026 Charter Review White Paper (CP 1736), with proposed changes concerning continuity, funding, review arrangements, regional participation and research and development. These claims are inherited source leads in this README revision, not newly authenticated findings. Proposed constitutional protections must be distinguished from operative law and the actual terms of the Charter and Agreement. Survey perceptions must not be treated as proof of interference.
 
@@ -196,11 +199,26 @@ Internal repository discoverability and external institutional indexing are sepa
 
 ---
 
-## 🔬 Outstanding Research And Assurance
+## 🔖 Cluster Contents
+
+| Manuscript | Function |
+|---|---|
+| [🏛️ Democratic Value And Institutional Futures](./🏛️_democratic_value.md) | Foundational public-purpose, participation, accountability and national-capability analysis. |
+| [🧬 Institutional Protection](./🧬_institutional_protection.md) | Ten proposed safeguards, preventative protection, legal feasibility, accountability and restoration. |
+| [🌀 Institutional Futures](./🌀_institutional_futures.md) | Four comparative scenarios, shared cases, national capital, distributional effects and replacement costs. |
+| [🧿 Semantic Integrity Synthesis](./🧿_semantic_integrity_synthesis.md) | Original semantic hypothesis, racialised taxonomy, shared infrastructure, controlled testing and evidential thresholds. |
+| [🔖 Institutional Futures Evidence Register](./🔖_institutional_futures_evidence_register.md) | Source provenance, claim-level authentication, inherited identifiers and alias reconciliation. |
+| [🛠️ Outstanding Institutional Futures Research](./🛠️_outstanding_institutional_futures_research.md) | Consolidated execution packages, residual obligations, closure criteria and stop rules. |
+
+All six filenames are retained. Each expanded child manuscript is dated 29 December 2026 and has been supplied by the author; all six exports match the locally generated versions byte-for-byte. This verifies the supplied versions, not direct access to the external repository.
+
+---
+
+## 📊 Research And Manuscript Assurance Checkpoint
 
 The 28 December 2026 handover records the following wider-cluster baseline:
 
-| Measure | Inherited position |
+| Measure | Inherited Position |
 |---|---:|
 | Original research obligations | 181 |
 | Obligations with recorded initial coverage (including partial coverage) | 61 (33.7%) |
@@ -209,11 +227,53 @@ The 28 December 2026 handover records the following wider-cluster baseline:
 
 All ten programmes received thematic research; original task definitions for eight programmes remain unrecovered. These figures concern the wider BBC research cluster, not a Democratic Value-specific completion rate. Do not invent missing task definitions or interpret thematic coverage as final closure.
 
-Remaining dependencies include recovery of original task registers, controlled search-engine and LLM retrieval experiments, preservation of raw results, primary-source authentication, legal and numerical reconciliation, contracts and rights inventories, language-specific provision and outcomes, comparative valuation and replacement-capacity assessment, and independent human review where appropriate.
+The parent anchorage, original BBC obligations and supplementary manuscript checks are distinct accounting levels. No overall parent completion percentage is established.
 
-Manuscript-level assurance proceeds from actual repository files: inspect hidden registers, recover earlier research, compare evidence and related nodes, identify gaps, verify claims, test semantic discoverability, check structural integrity and record confirmed integration. A generated revision is not proof that it has been saved into the live repository.
+### Supplied Manuscript Assurance Snapshot — 29 December 2026
 
-The detailed residual register is maintained in [🛠️ Outstanding Institutional Futures Research](./🛠️_outstanding_institutional_futures_research.md). Source authentication is routed through [🔖 Institutional Futures Evidence Register](./🔖_institutional_futures_evidence_register.md). This README revision restores cluster navigation and framing only; it does not close empirical research obligations or certify the six child manuscripts.
+| Manuscript | Marked Complete | Open | Total |
+|---|---:|---:|---:|
+| README (28 December Version) | 15 | 3 | 18 |
+| Democratic Value | 25 | 2 | 27 |
+| Institutional Protection | 28 | 6 | 34 |
+| Institutional Futures | 35 | 3 | 38 |
+| Semantic Integrity Synthesis | 32 | 5 | 37 |
+| Institutional Futures Evidence Register | 31 | 6 | 37 |
+| Outstanding Institutional Futures Research | 28 | 4 | 32 |
+| Total | 194 | 29 | 223 |
+
+The six children account for 179/205 marked checks; the five-child historical snapshot in Outstanding Research remains 151/173. The full supplied snapshot is 194/223 (87.0%). These counts were checked directly against the embedded registers. They record overlapping manuscript assurance dispositions, not independent empirical investigations or final original-task closures. Do not add them to the 181 original obligations.
+
+The supplied exports resolve the access component of IP-M02 and provide version evidence for the six child integration checks (DV-M27, IP-M34, IF-M38, SIS-M37, IFER-M37 and OIFR-M32). Their historical unchecked entries are retained in the children; direct live installation and external link resolution remain unverified. The previous README is likewise supplied, but installation of this revision remains pending. The existing 18 README identifiers are retained, with 15 marked complete and three open or partial (DV-R02, DV-R15, DV-R18). No new task identifiers are allocated.
+
+---
+
+## 🛠️ Outstanding Research And Completion Conditions
+
+The authoritative coordination route is [🛠️ Outstanding Institutional Futures Research](./🛠️_outstanding_institutional_futures_research.md), supported by the [🔖 Institutional Futures Evidence Register](./🔖_institutional_futures_evidence_register.md). The eight shared execution packages consolidate overlapping requirements rather than create new original obligations:
+
+| Package | Function |
+|---|---|
+| Source Recovery | Exact original registers and missing materials |
+| Constitutional Authentication | Operative instruments, authority and jurisdiction |
+| Empirical Authentication | Material technical, historical, survey and financial claims |
+| Controlled Semantic Testing | Reproducible external experiments and replication |
+| Quantitative Appraisal | Comparable capability, distributional and replacement inputs |
+| Safeguard Feasibility | Authority, proportionality, costs and alternatives |
+| Evidence Reconciliation | Legacy identifiers, editions and original-task mapping |
+| Live Repository Integration | Accepted versions, installation and link verification |
+
+BBC-XIV concerns evidence authentication; BBC-XV concerns original-task reconciliation and bounded residual research; BBC-XVI concerns authorised repository consolidation. The nine shared case dossiers remain open. Original definitions, primary sources, controlled experiments, contracts, rights inventories, language-specific outcomes and quantitative appraisal remain material dependencies. DV-QA01–20 remain legacy candidate assurance obligations to reconcile, not a separate newly commissioned programme.
+
+The completion condition for this README is accurate scope, navigation, manuscript accounting and routing. The six child drafts have been delivered; empirical completion is a separate question. Further work must identify an unresolved original question, required evidence, bounded deliverable and stopping condition. A defensible null finding is an outcome. Do not reopen substantive drafting merely to restate an existing access limitation.
+
+---
+
+## 🌱 Returning To The Parent Investigation
+
+The Democratic Value subcluster supports the original investigation into how Britain protects its information environment, preserves publicly accumulated cultural inheritance and finances public provision without making cultural participation conditional on commercial utility. The parent index is the route back to the wider cultural estate, historical settlement, enclosure of leisure and fiscal reconstruction. The original 19 December anchorage should govern the next parent-level scope reconciliation; no new architecture is required by this index revision.
+
+The purpose of preserving institutional capability is to preserve what people can actually do with it. The purpose of accountability is to ensure that the public asset remains answerable to the public.
 
 ---
 
@@ -229,12 +289,12 @@ democratic value, public service broadcasting, british broadcasting corporation,
 
 ## 🏮 Footer
 
-*⚖️ Democratic Value* is a living node of the **Polaris Protocol**. It connects research into the British Broadcasting Corporation with questions of democratic participation, accountability, institutional resilience and the stewardship of public capabilities. It preserves the distinction between protecting public value and insulating institutional arrangements from scrutiny.
+*⚖️ Democratic Value* is a living node of the **Polaris Protocol**. It connects the BBC-specific research programme within the wider British Boner Conundrum investigation with questions of democratic participation, accountability, institutional resilience and the stewardship of public capabilities. It preserves the distinction between protecting public value and insulating institutional arrangements from scrutiny.
 
 > 📡 Cross-references:
 >
 > - [🏛️ Democratic Value And Institutional Futures](./🏛️_democratic_value.md) — *Foundational synthesis and public-purpose analysis.*
-> - [🧬 Institutional Protection](./🧬_institutional_protection.md) — *Proposed safeguards and accountability mechanisms.*
+> - [🧬 Institutional Protection](./🧬_institutional_protection.md) — *Proposed Safeguards and accountability mechanisms.*
 > - [🌀 Institutional Futures](./🌀_institutional_futures.md) — *Comparative institutional appraisal.*
 > - [🧿 Semantic Integrity Synthesis](./🧿_semantic_integrity_synthesis.md) — *Empirical boundaries and institutional identity.*
 > - [🔖 Institutional Futures Evidence Register](./🔖_institutional_futures_evidence_register.md) — *Evidence provenance and authentication.*
@@ -250,4 +310,4 @@ democratic value, public service broadcasting, british broadcasting corporation,
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-28_
+_Last updated: 2026-12-29_
