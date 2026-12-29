@@ -1,1 +1,69 @@
+it is possible this may have to be initial structure rather than preferred 7 part arc, due to context being vanished regularly.  
 
+🏛️_Imperial_History/
+├── README.md
+├── 🏛️_imperial_history.md
+├── 🕰️_historical_timeline.md
+│
+├── ⚓️_ships_trade_and_correspondence.md
+├── 🏛️_communications_and_imperial_administration.md
+├── 🔌_1902_the_all_red_line.md
+├── ⚔️_1914_communications_and_warfare.md
+│
+├── 📻_1922_the_birth_of_the_bbc.md
+├── ✊_1926_the_general_strike.md
+├── 🌍_1932_the_empire_service.md
+├── 📡_1938_arabic_broadcasting.md
+├── 🕯️_1939_wartime_broadcasting.md
+├── 📡_1939_the_birth_of_bbc_monitoring.md
+│
+├── 📚_1943_caribbean_voices.md
+├── 🚢_1948_windrush_and_cultural_circulation.md
+├── ⚖️_1956_the_suez_crisis.md
+├── 🌱_decolonisation_and_broadcasting.md
+├── 🌍_1965_the_world_service.md
+├── 🎓_1971_the_open_university.md
+├── 💾_1997_the_bbc_goes_online.md
+│
+├── 🎶_black_music_and_literary_circulation.md
+├── 🕸️_inherited_cultural_topologies.md
+├── 🦚_the_politics_of_apolitical_content.md
+├── 💾_from_broadcasting_to_the_internet.md
+├── 🧬_accumulated_semantic_capital.md
+│
+├── 📻_universality_without_uniformity.md
+├── 🧿_why_audiences_leave.md
+├── ✊_class_and_institutional_legitimacy.md
+├── 🌱_creative_capital_regeneration.md
+│
+├── ⚖️_the_dual_use_of_mass_communication.md
+├── 📡_the_soft_power_paradox.md
+├── 🌀_the_control_capability_paradox.md
+├── 🛡️_information_security_as_custodianship.md
+├── 🛡️_security_without_securitisation.md
+├── ☢️_the_nuclear_analogy.md
+├── ☢️_the_strategic_funding_asymmetry.md
+├── 🏛️_whose_problem_is_the_bbc.md
+│
+├── 🌳_institutional_ecology.md
+└── 🧭_what_do_we_want_from_the_bbc.md
+
+more ideal would be around:  
+
+
+The Accumulation Of Power
+Ships, trade, empire and communications infrastructure
+The Institutionalisation Of Power
+The BBC, class, propaganda and editorial independence
+The Transformation Of Power
+Decolonisation, education and cultural circulation
+The Inheritance Of Power
+Diaspora, digital networks and semantic capital
+The Legitimacy Of Power
+Representation, participation, affordability and class
+The Governance Of Power
+Security, sovereignty, independence and funding
+The Cultivation Of Power
+What do we want the garden to look like?
+
++ specific timelines and stand out areas.  
