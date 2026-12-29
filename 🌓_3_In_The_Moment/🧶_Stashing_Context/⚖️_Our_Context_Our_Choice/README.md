@@ -1,5 +1,5 @@
 # ⚖️ Our Context, Our Choice
-**First created:** 2026-12-28 | **Last updated:** 2026-12-28
+**First created:** 2026-12-28 | **Last updated:** 2026-12-29  
 *Intellectual sovereignty, specialist labour, collective negotiating capacity and the conditions of future collaboration within craft communities.*
 
 <!--
@@ -350,4 +350,4 @@ craft, intellectual sovereignty, collective negotiation, domain engineering, spe
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-28_
+_Last updated: 2026-12-29_
