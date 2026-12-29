@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-29 20:47:21 UTC_
+_Generated on 2026-12-29 20:55:05 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1849,7 +1849,17 @@ _Generated on 2026-12-29 20:47:21 UTC_
           - [`🧬_regional_creative_economies.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🌱_Cultural_Sovereignty/🧬_regional_creative_economies.md)
           - [`🧿_cultural_sovereignty_evidence_register.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🌱_Cultural_Sovereignty/🧿_cultural_sovereignty_evidence_register.md)
         - [**🏛️_Imperial_History/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🏛️_Imperial_History/)
+          - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🏛️_Imperial_History/README.md)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🏛️_Imperial_History/notes.txt)
+          - [`⚓️_the_accumulation_of_power.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🏛️_Imperial_History/⚓️_the_accumulation_of_power.md)
+          - [`✊_the_legitimacy_of_power.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🏛️_Imperial_History/✊_the_legitimacy_of_power.md)
+          - [`🌱_the_transformation_of_power.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🏛️_Imperial_History/🌱_the_transformation_of_power.md)
+          - [`🌳_the_cultivation_of_power.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🏛️_Imperial_History/🌳_the_cultivation_of_power.md)
+          - [`🏛️_imperial_history.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🏛️_Imperial_History/🏛️_imperial_history.md)
+          - [`📻_the_institutionalisation_of_power.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🏛️_Imperial_History/📻_the_institutionalisation_of_power.md)
+          - [`🕰️_historical_timeline.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🏛️_Imperial_History/🕰️_historical_timeline.md)
+          - [`🕸️_the_inheritance_of_power.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🏛️_Imperial_History/🕸️_the_inheritance_of_power.md)
+          - [`🛡️_the_governance_of_power.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🏛️_Imperial_History/🛡️_the_governance_of_power.md)
         - [**👾_Glitches/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/👾_Glitches/)
           - [`20261127_001.PNG`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/👾_Glitches/20261127_001.PNG)
           - [`20261127_002.PNG`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/👾_Glitches/20261127_002.PNG)
