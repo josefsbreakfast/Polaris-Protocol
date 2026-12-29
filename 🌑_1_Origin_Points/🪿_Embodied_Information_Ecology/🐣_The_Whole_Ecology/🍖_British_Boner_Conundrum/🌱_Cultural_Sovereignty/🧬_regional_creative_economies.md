@@ -1,5 +1,5 @@
 # 🧬 Regional Creative Economies
-**First created:** 2026-12-28 | **Last updated:** 2026-12-29
+**First created:** 2026-12-28 | **Last updated:** 2026-12-29  
 *Regional cultural capability, economic retention, creative ownership and institutional continuity.*
 
 ---
