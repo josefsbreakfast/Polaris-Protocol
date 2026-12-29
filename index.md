@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-29 10:24:05 UTC_
+_Generated on 2026-12-29 10:44:07 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -5587,7 +5587,6 @@ _Generated on 2026-12-29 10:24:05 UTC_
       - [`🧶_स्वदेशी.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🏛️_Historical_Lineages/🧶_स्वदेशी.md)
     - [**💾_Hacker_Maker_Crafter/**](🌓_3_In_The_Moment/🧶_Stashing_Context/💾_Hacker_Maker_Crafter/)
       - [`README.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/💾_Hacker_Maker_Crafter/README.md)
-      - [`we_were_always_here.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/💾_Hacker_Maker_Crafter/we_were_always_here.txt)
       - [`🐧_open_source_and_hardware_autonomy.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/💾_Hacker_Maker_Crafter/🐧_open_source_and_hardware_autonomy.md)
       - [`💻_from_usenet_to_cyberdecks.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/💾_Hacker_Maker_Crafter/💻_from_usenet_to_cyberdecks.md)
       - [`💾_we_were_always_here.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/💾_Hacker_Maker_Crafter/💾_we_were_always_here.md)
