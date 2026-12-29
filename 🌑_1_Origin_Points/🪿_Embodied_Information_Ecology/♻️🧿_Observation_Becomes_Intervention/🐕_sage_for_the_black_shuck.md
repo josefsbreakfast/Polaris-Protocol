@@ -4,8 +4,6 @@
 
 > 🎶 Accompanying playlist: 🐓 Baba Yaga (link pending). Additional listening: Super Furry Animals, *If You Don't Want Me to Destroy You*; be steadwell, *Sage*.
 
-**Editorial status:** Integrated research edition; external verification remains open. Contemporary reporting and proposed causal pathways require the source-level checks in Section 53. This is not a completed forensic or legal investigation.
-
 ---
 
 ## ✨ Key Features
