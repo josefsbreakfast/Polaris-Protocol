@@ -1,6 +1,72 @@
 # ☎️ Before The Normies
-**First created:** 2026-12-17 | **Last updated:** 2026-12-28
+**First created:** 2026-12-17 | **Last updated:** 2026-12-29
 *A cultural history of networked computing, its original populations, competing aspirations and the conventions through which people learned to live together online.*
+
+<!--
+## Current Corrective Integration Register — 2026-12-29
+Supersedes live status instructions dated 28 December; those registers remain preserved as historical snapshots. Baseline: supplied 28 December manuscript. Additive conceptual integration across all 17 programmes; selected source checks only. No new contextual identifiers allocated. R06–R17 initial thematic research remains outstanding; editorial additions do not certify research completion. R01.2h full text, R03.04 historical JANET, R05-GC and duplicate R05-E remain outstanding. No evidence-closed programme. Original R01 aliases retained. RX01–04 (238 proposed obligations), EDU (40), NS05 (13), V01–V10, I01–I12 and GC-A–GC-H remain subject to reconciliation; overlaps not counted as unique obligations.
+
+### BTNGC Corrective Register
+[~] partial editorial work; [ ] outstanding; [x] specific criterion satisfied. Preservation certification limited to supplied baseline, not earlier originals.
+- [ ] BTNGC.01 — Recover R05.01–R05.11 and complete R05-GC
+- [ ] BTNGC.02 — Reconcile competing entries 2491–2550
+- [ ] BTNGC.03 — Recover R01–R05 contextual and source registers
+- [ ] BTNGC.04 — Recover V01–V10 and I01–I12 definitions
+- [~] BTNGC.05 — Complete R03.04 JANET
+- [~] BTNGC.06 — R01 documentary and quantitative integration
+- [~] BTNGC.07 — R02 institutional and occupational history
+- [~] BTNGC.08 — R03 international networks and protocol chronology
+- [~] BTNGC.09 — R04 formative communities and cultural authority
+- [~] BTNGC.10 — R05 domestic computing, edutainment and material culture
+- [~] BTNGC.11 — R06 bulletin board systems
+- [~] BTNGC.12 — R07 Usenet, mailing lists and IRC
+- [~] BTNGC.13 — R08 spam and transferred costs
+- [~] BTNGC.14 — R09 netiquette and historical governance
+- [~] BTNGC.15 — R10 Web development and mass participation
+- [~] BTNGC.16 — R11 competing visions and economics of openness
+- [~] BTNGC.17 — R12 Eternal September
+- [~] BTNGC.18 — R13 embodied harm and safeguarding
+- [~] BTNGC.19 — R14 legal and institutional history
+- [~] BTNGC.20 — R15 historical under-ascertainment
+- [~] BTNGC.21 — R16 commercialisation and enclosure
+- [~] BTNGC.22 — R17 technological biography and inheritance
+- [~] BTNGC.23 — RX01 historical foundations
+- [~] BTNGC.24 — RX02 technological biography
+- [~] BTNGC.25 — RX03 educational and occupational access
+- [~] BTNGC.26 — RX04 practical sovereignty and material culture
+- [~] BTNGC.27 — EDU historical research integration
+- [~] BTNGC.28 — NS05 historical dependencies and sibling routing
+- [~] BTNGC.29 — Primary and secondary source verification
+- [~] BTNGC.30 — Historical chronology and quantitative evidence
+- [ ] BTNGC.31 — Legal accuracy and entity review
+- [~] BTNGC.32 — Verified bibliography and claim-level citations
+- [~] BTNGC.33 — Original manuscript preservation
+- [~] BTNGC.34 — Heading, Markdown and House Style validation
+- [~] BTNGC.35 — Mermaid validation
+- [ ] BTNGC.36 — Repository navigation validation
+- [~] BTNGC.37 — Final register reconciliation
+- [x] BTNGC.38 — Byte-identical Markdown and TXT production
+
+### Current Checkpoint
+research_checkpoint:
+  date: 2026-12-29
+  baseline_revision: 2026-12-28
+  contextual_high_water_mark: 2550
+  next_contextual_entry: 2551
+  new_contextual_entries: 0
+  initial_packages_addressed: [R01, R02, R03, R04, R05]
+  initial_packages_remaining: [R06, R07, R08, R09, R10, R11, R12, R13, R14, R15, R16, R17]
+  evidence_closed_packages: 0
+  integration: additive_partial
+  resume: R05-GC_then_R03.04_then_R06_R07
+  conflicting_range: 2491-2550
+  full_register_recovery: outstanding
+  original_baseline_comparison: outstanding
+  mermaid_rendering: outstanding
+  repository_validation: outstanding
+  repository_modified: false
+  mirror_integrity: byte_identical
+-->
 
 <!-- 
 
@@ -143,6 +209,25 @@ The populations who own, design, maintain and use a technology need not be the s
 A contemporary advertisement establishes what a seller represented, not what every purchaser did. An oral history establishes a participant's recollection, not a population denominator. A technical specification establishes a capability, not its deployment. These distinctions matter when the surviving archive disproportionately records institutions and people already recognised by them.
 
 The missing nerds include people whose education was interrupted, whose work was classified under another occupation, or whose access depended on somebody else's permission. Archival absence is not evidence that a particular event occurred; neither is it a reliable census of everyone who participated.
+
+### 🛰️ Scope And Evidential Status
+
+This is a living historical synthesis, not an evidence-closed history. The initial thematic research on telecommunications, institutional computing, early networks, hacker cultures and domestic computing has been integrated selectively. Later programmes retain their original research obligations. Selected documentary checks in this edition are identified by inline references; the presence of an unreferenced historical assertion in retained prose does not certify that it has been independently verified. The distinction between a source lead and a consulted source matters as much here as it does in the wider archive.
+
+### 🧬 Becoming Online
+
+First access to a computer, first access to a network and becoming Online are different events. The capital O denotes a working cultural distinction: sustained participation in a social environment, rather than merely completing a transaction through a connected device. A person may have considerable computing expertise without belonging to an online community, or belong to several such communities without understanding their underlying protocols. Neither is a deficiency in personhood.
+
+| Biographical Dimension | What To Reconstruct |
+|---|---|
+| First exposure | Equipment, location, age and circumstances |
+| Independent participation | Permission, privacy, resources and time |
+| Formative environments | Software, hobbies, institutions and relationships |
+| Knowledge transmission | Teachers, peers, documentation and ethical instruction |
+| Interruption | Loss of equipment, employment, health or access |
+| Continuity | Skills, relationships and artefacts retained |
+
+The same person may encounter several technological generations in a different order from their commercial introduction. A historical account should therefore distinguish the availability of a technology from its adoption by a particular population and from the circumstances under which somebody could independently participate. The behavioural implications are developed in the neighbouring node; the educational implications belong in the reciprocal literacy node.
 
 ## ☎️ Before The Internet: The Telephone Network
 
@@ -358,6 +443,26 @@ Technical permission, organisational permission and statutory authority are dist
 
 These are connections to investigate, not a claim that computing simply replaced telephony. The institutional computing research begins with the people, procedures and material arrangements that already existed.
 
+### 📯 Telegraphy, Wireless And Distributed Information Labour
+
+A fuller genealogy begins before voice telephony. Telegraphy raises questions about encoding, transmission, routing, accuracy, confidentiality and the labour needed to turn a message into a communicable object. International cables add geography, capital expenditure and cross-border governance to that account. The research should distinguish domestic public services, commercial arrangements and communications used in imperial administration, rather than assuming a single institutional purpose. Amateur radio supplies a parallel route into the history of recreational technical communities: equipment, shared conventions and permission to transmit are different components of participation. These are comparative research routes, not a claim of an uninterrupted lineage from telegraph operator to internet user.
+
+### 💰 Automation, Incumbent Workers And Future Entrants
+
+Feigenbaum and Gross's 2024 article reports that American telephone switching automation displaced operator jobs without reducing aggregate employment among later cohorts of young women in the study; alternative clerical and service employment absorbed some of the change. Their linked census analysis indicates less favourable subsequent occupational outcomes for incumbent operators. This is a useful distinction between the fate of a job category, the aggregate employment of future entrants and the trajectories of the people already doing the work. It does not establish equivalent outcomes in Britain or in contemporary AI-mediated occupations. [Publication record and abstract](https://scholars.duke.edu/publication/1629699); [article DOI](https://doi.org/10.1093/qje/qjae005). The full-text and methods review under R01.2h remains open.
+
+| Comparison | Required Denominator Or Record |
+|---|---|
+| Wages and qualifications | Same grade, age, location, period and employment status |
+| Wartime recruitment | Temporary and permanent staff separately; training and duties |
+| Post-war demobilisation | Cohort destinations, recognised service and pension terms |
+| Automation | Incumbent workers, prospective entrants and occupational changes |
+| Affordability | Rental, installation and call charges relative to disposable resources |
+
+### 🔐 Independent Communication And Practical Protection
+
+Access to a household telephone can be conditional upon the account holder's consent, shared space and the ability to converse privately. Public facilities may permit communication independently of those arrangements. Directories, shared lines, billing and operator assistance each raise different questions about discoverability and confidentiality. The historical inquiry should recover actual arrangements for unlisted numbers, accessible equipment, complaints and unwanted calls, and ask whether the available remedy required the recipient to incur further costs or withdraw from ordinary communications. The distribution of protective work is part of the economic history, not an appendix to it.
+
 ## 🧠 The Computer Before The Personal Computer
 
 Early computing was often encountered through institutions rather than through individually owned devices. Universities, research laboratories, government departments, defence establishments and commercial organisations provided access to equipment that was expensive, physically substantial and dependent upon specialist support.
@@ -411,6 +516,22 @@ The British Computer Society, ACM and IFIP provide research pathways into the fo
 
 Research leads include Mar Hicks's *Programmed Inequality*, Janet Abbate's *Recoding Gender*, and institutional histories of LEO and NASA computing labour. These are bibliographic leads for full-text verification, not claims that the works were examined in this revision.
 
+### 🧮 From Administrative Knowledge To Computational Authority
+
+Human calculation, tabulation and punched-card work provide a necessary bridge between the telephone workforce and electronic computing. A historical installation should be reconstructed through its entire labour chain: people defining the problem, preparing records, translating procedures, programming, operating, checking results, maintaining equipment and authorising decisions. These functions can be distributed across different grades. A machine's output may become institutionally authoritative even when the workers who understand its limitations have little authority to correct it.
+
+| Record To Recover | What It Can Establish |
+|---|---|
+| Job descriptions and grading records | Recognised responsibilities and formal authority |
+| Training manuals and staff testimony | Knowledge transmission and practical work |
+| Equipment contracts and accounts | Rental, maintenance and allocation of costs |
+| Session records and access policies | Conditions of shared computational participation |
+| Error reports and correction procedures | Practical accountability and access to remedies |
+
+### 🎓 Institutional Access And Safe Experimentation
+
+The difference between batch submission and interactive access is also a difference in the circumstances of learning. A learner with limited sessions or a costly allocation may face a higher cost of making mistakes than a colleague able to experiment repeatedly. The historical question is whether institutions created bounded experimental environments in which errors could be corrected without compromising other people's work. The existence of a laboratory does not establish that every student or worker was admitted to it. Technical colleges, adult education, employer training and adapted interfaces belong in the comparison alongside universities. Historical evidence should separate admission, actual access, achievement and subsequent recognition.
+
 ## 🕸️ ARPANET And The Institutional Internet
 
 The development of packet-switched networking enabled computing resources to communicate across geographical and institutional boundaries. Rather than treating this history as a single national invention, it is necessary to examine overlapping research programmes and the exchange of ideas between them.
@@ -442,6 +563,22 @@ Local computer mail and mail transmitted between computers are distinct historic
 ### 🎓 JANET And NSFNET
 
 JANET is important to the British history of academic access, but R03.04 remains an explicit documentary gap. NSFNET provides a comparative route into research connectivity and the transition towards commercial provision. Acceptable-use rules, local institutional permission and legal authorisation must be distinguished. The following are direct retrieval targets, not sources newly inspected for this edition: [RFC 801](https://www.rfc-editor.org/rfc/rfc801), [RFC 1192](https://www.rfc-editor.org/rfc/rfc1192), [RFC 1359](https://www.rfc-editor.org/rfc/rfc1359).
+
+### 🎓 JANET, Institutional Access And Network Governance
+
+Jisc's published connection policy identifies Janet as a network serving UK education, research and other public-sector purposes and distinguishes the arrangements under which connected organisations provide connectivity to other populations. This contemporary document illustrates why the connection of an institution and an individual's entitlement to use its network are separate matters. It is not evidence of the original network's access rules. [Jisc, Janet Network Connection Policy](https://www.jisc.ac.uk/janet/policies/connection). The historical work under R03.04 must still recover predecessors, initial participating institutions, funding, technical transitions and period-specific policies.
+
+### 🧶 Networks, Standards And The Labour Of Interoperability
+
+A comparative history should distinguish the experiment, its operational deployment, the agreement of a shared standard and the subsequent adoption of that standard by others. BITNET, research networks using different protocol families and commercial packet services offer comparisons with the ARPANET lineage. The Computer History Museum's account of the 1980s describes the emergence of BITNET and the Domain Name System, alongside the later interconnection of commercial mail services. [Internet History: 1980s](https://www.computerhistory.org/internethistory/1980s/). These developments illustrate that communication across institutions requires both technical conventions and organisations willing to sustain them. They do not establish a complete deployment chronology.
+
+| Comparison Axis | Evidence Required |
+|---|---|
+| Funding | Research grants, public appropriations, institutional charges |
+| Population | Connected institutions, eligible users, actual participants |
+| Interoperability | Protocol documents and contemporary deployment records |
+| Governance | Access policies, local administration and dispute procedures |
+| International reach | Connections by period, language and geography |
 
 ## 💡 The Original Hacker Cultures
 
@@ -493,6 +630,14 @@ Privacy is not the opposite of knowledge sharing. A person can favour open techn
 ### ⚖️ Cultural Identity And Legal Classification
 
 The meanings of hacker and cracker changed across communities and periods. Historical dictionaries, journalism and legislation must be read in their respective contexts. The original [Computer Misuse Act 1990](https://www.legislation.gov.uk/ukpga/1990/18/enacted) is a legal retrieval target, not a retrospective classification of all earlier experimentation. Capability, authorisation, intention and conduct must be examined separately. Cultural familiarity is not evidence of culpability.
+
+### 🛠️ The Workshop As Cultural Infrastructure
+
+The model railway, computing club and shared laboratory invite a history of the conditions that permit recreational engineering. Equipment must be acquired, repaired and made available; novices must be able to ask questions; somebody must explain how to leave the shared project in a usable state. Informal recognition can attach to teaching, repair and craftsmanship as well as novelty. A comparison of membership records, workshop rules, newsletters and participant testimony could establish how these forms of contribution were valued, and who could access them.
+
+### ⚖️ The Right To Be A Recreational Nerd
+
+A person may have a legitimate interest in understanding a machine without wanting a career in technology. Recreational exploration and collaborative production need not culminate in commercial success. The historical inquiry should include people whose expertise survived interruptions in education or employment, while resisting the assumption that economic adversity necessarily produces technical ingenuity. The availability of affordable, authorised experimentation is an institutional design question; it is not an excuse for interference with another person's systems or information.
 
 ## 🕹️ Computing Comes Home
 
@@ -582,6 +727,32 @@ Disability, geography, household income and interrupted education can alter that
 
 These are analytical dimensions, not assertions of established legal rights. The detailed contemporary educational argument belongs in [🧶 Bridging The Digital Generation Gap](./🧶_bridging_the_digital_generation_gap.md).
 
+### 🧰 The Family Computer And The Second-Hand Economy
+
+A household computer is simultaneously a material object, a possible educational resource and a site of negotiation over space and time. It can be shared, inherited, repaired, lent or passed on. The historical comparison should recover the price of a usable configuration, not merely the advertised machine, and distinguish a newly purchased system from one assembled through second-hand equipment and existing household resources. Local retailers, repairers, public libraries and clubs may be important to this economy. Evidence of particular arrangements must come from advertisements, household studies, records of provision or appropriately attributed recollections.
+
+### 🎮 Edutainment, Multimedia And The Zoombinis Generation
+
+Learning to program is not identical to learning through a computer. Educational software offers another route into technological biography: solving a problem, exploring a reference collection, experimenting with a simulated mechanism or playing with language and numbers. Zoombinis, The Incredible Machine, Carmen Sandiego, The Oregon Trail, Encarta and MindMaze are candidate cases for the EDU register. Their editions, platforms, historical dates, educational claims and distribution require documentary recovery. The point of comparing them is to understand what was available to a learner who did not need to be a computing specialist to enjoy the machine.
+
+A bounded offline reference environment can permit exploration without requiring a continuous connection to a commercial service. That is a property of a particular design and distribution arrangement, not a universal claim about offline software or its educational effectiveness. Learning outcomes, intrinsic enjoyment and privacy need separate evaluation. Where are my Zoombinis, bro?
+
+| Formative Experience | Historical Question |
+|---|---|
+| Type-in programming | How did readers acquire and test instructions? |
+| Educational games | What could learners discover through play? |
+| Multimedia reference | Who curated the material and how was it distributed? |
+| Shared family computing | Who could use the equipment independently? |
+| Networked learning | What new opportunities and safeguarding requirements arose? |
+
+The Zoombinis Generation is a working cultural term, not a validated demographic category. A child could acquire familiarity with computers through play without acquiring the same infrastructural knowledge as an earlier hobbyist. This creates a question about reciprocal education rather than a hierarchy of intelligence.
+
+### 💎 Material Culture, Repair And Whimsy
+
+The computer can also be a creative and desirable object. Colour, casing, sound, interface design, peripherals and the ability to adapt a machine can form part of its appeal. The RX04 material-culture research should examine Japanese consumer electronics, portable music devices, translucent computing designs and the iMac G3 and clamshell iBook as candidate comparisons, alongside affordable alternatives and repair cultures. The comparative question is whether the purchaser obtained a durable object they could continue using, or depended upon an ongoing service relationship for the activity they valued. Neither age nor visual attractiveness establishes repairability or autonomy.
+
+The economic value of a device is not exhausted by its productivity. Sometimes a family wants a machine because it is interesting, useful, beautiful or ridiculous. The history of technological desire belongs alongside the history of industrial procurement.
+
 ## ☎️ Bulletin Board Systems
 
 Bulletin board systems offered digitally mediated social environments before widespread access to the public Web. Users could connect to a host system, read or leave messages, exchange files and participate in communities organised around particular interests. System operators, commonly called sysops, exercised varying degrees of technical and social authority.
@@ -600,6 +771,23 @@ The idea that the internet has only recently begun to affect physical life there
 
 Dial-up participation depended on telephone charging as well as computer ownership. Local boards and distributed message exchange offered alternatives to expensive long-distance connections. Unauthorised charge avoidance was not a prerequisite for participation in BBS culture.
 
+### 🧰 The Material Economy Of A Board
+
+A bulletin board can be examined as a small infrastructure with an operator, equipment, storage, connectivity and a community. The host bears costs even when a participant pays no membership fee. Access may depend upon scarce connection time and the operator's willingness to maintain the system. Local calling arrangements may influence the geographical reach of a community; linked systems can distribute selected messages beyond it. These arrangements should be investigated through surviving advertisements, board rules, operator accounts and contemporaneous tariffs, rather than generalised from a single remembered board.
+
+### 🕸️ Linked Communities, Recreation And Authority
+
+FidoNet supplies a specific route into the history of inter-board communication; the Computer History Museum includes it in its account of 1980s network development ([historical overview](https://www.computerhistory.org/internethistory/1980s/)). A locally administered board and a network of cooperating boards need not distribute social and technical authority in the same way. Door games, text art, amateur publishing and local meetings are candidate material for reconstructing the ordinary pleasures of participation. Research should also examine how operators handled complaints, exclusions, unwanted contact and privacy, without inferring that a surviving rule was consistently enforced.
+
+| Actor | Historical Question |
+|---|---|
+| Host operator | Who maintained equipment and decided access? |
+| Participating system | What material was exchanged and under whose rules? |
+| Member | What identity, reputation and protective options existed? |
+| Telephone provider | How did charging influence practical participation? |
+
+A community does not need an audience-growth strategy to be worth maintaining. The question of who absorbs the cost of sustaining recreational infrastructure belongs to the cultural history of these environments. R06 requires a documentary chronology, independent community cases and evidence of participation; these additions establish the analytical comparison, not completion of that programme.
+
 ## 🕸️ Usenet, Mailing Lists And IRC
 
 Distributed discussion systems and real-time communication expanded the possibilities for communities organised around shared interests rather than geographical proximity.
@@ -617,6 +805,20 @@ Distributed communication also raised questions about authority. A community cou
 ### Reputation And Privacy
 
 Pseudonymity can support legitimate privacy and participation. It is not synonymous with impersonation or evasion of accountability. Individual cases of gendered harassment cannot establish prevalence across all distributed discussion communities.
+
+### 🧶 Three Different Governance Arrangements
+
+| Environment | Unit Of Participation | Authority To Investigate |
+|---|---|---|
+| Usenet | Newsgroup discussion distributed through participating systems | Site administration, group moderation and distribution decisions |
+| Mailing list | Correspondence distributed to subscribers | List owner, moderator and institutional host |
+| IRC | Real-time channel participation | Channel operators, server administration and network policies |
+
+These descriptions are simplified functional comparisons; implementation varies by service and period. The historical research should recover the Great Renaming, alternative hierarchies, list administration, IRC development, FAQs and individual filtering as separate documentary topics. Technical administration is not necessarily the same as social influence: a participant with no formal permissions may have considerable informal authority, while an administrator may have limited knowledge of interpersonal disputes.
+
+### 🌱 Ordinary Community Life And Cultural Migration
+
+The history should recover friendship, mutual assistance, shared humour, professional learning and creative collaboration alongside hostility and exclusion. Moderation records may disproportionately preserve disputes, while private correspondence may be unavailable or inappropriate to disclose. Gendered experiences, international participation and multilingual conventions require evidence drawn from more than prominent public incidents. An archive of messages is not an unrestricted licence to republish the private lives of their authors.
 
 ## 📮 Spam: An Early Contest Over Attention
 
@@ -647,6 +849,30 @@ The later commercial competition for attention is not simply identical to spam. 
 
 Cheap distribution for a sender can impose expensive aggregate costs on recipients: time, attention, storage and filtering. The economics of protective friction should ask whether safeguards increase the cost of abuse or merely transfer defensive expenditure to the people affected.
 
+### 💰 Defensive Expenditure And The Distribution Of Costs
+
+Unsolicited communications are a useful comparison with earlier unsolicited post and telephone marketing, but the cost structure of each medium must be established separately. A recipient's cost may be individually small while the aggregate cost is considerable. An operator's filtering expense may be passed on through charges or absorbed as part of service provision. Regulation may relocate responsibility without eliminating unwanted communication. The historical record should distinguish unsolicited promotion, fraud, harassment and ordinary authorised advertising rather than treating them as one legal category.
+
+| Cost Bearer | Evidence To Recover |
+|---|---|
+| Sender | Distribution costs and documented commercial incentives |
+| Infrastructure provider | Storage, processing, moderation and service expenditure |
+| Recipient | Connection charges, time and disruption |
+| Public authority | Regulatory responsibilities and enforcement expenditure |
+
+```mermaid
+flowchart TD
+ A[Unwanted communication] --> B[Sender costs]
+ A --> C[Provider costs]
+ A --> D[Recipient costs]
+ B --> E[Distribution of responsibility]
+ C --> E
+ D --> E
+ E -. possible intervention .-> F[Changed incentives and protection]
+```
+
+*Conceptual allocation model; no cost magnitude or causal effect is asserted.* The chronology of early messages, terminology, commercial controversies and jurisdiction-specific regulation remains an R08 research obligation.
+
 ## ⚖️ Netiquette: Learning To Live Together Online
 
 Networked communities developed informal conventions because technical connectivity did not independently produce social cooperation. Being able to send a message did not establish when it was appropriate to send one, how to address another participant or what constituted an acceptable use of shared resources.
@@ -667,6 +893,14 @@ We have been relying upon variations of netiquette since the 1980s. The need to 
 Informal conventions are valuable. They enable communities to cooperate without referring every disagreement to a public authority. They are not, however, a complete governance architecture for serious harm.
 
 There is something rather optimistic about continuing to rely upon the digital equivalent of asking everyone to be nice, several decades after discovering that not everybody intends to be nice. The appropriate response is not to abandon etiquette. It is to understand where etiquette ends and other forms of responsibility begin.
+
+### 📙 A Documentary Anchor: RFC 1855
+
+Sally Hambridge's October 1995 [RFC 1855, Netiquette Guidelines](https://www.rfc-editor.org/rfc/rfc1855.html) separates individual correspondence, group communication and information services. It addresses confidentiality limitations, respect for pseudonyms and the responsibilities of administrators to explain system rules. These are examples of guidance concerned with both cooperation and protection, not proof that users universally followed it. Its publication is a documentary anchor, not the origin date of etiquette or a statute applicable to every community.
+
+### ⚖️ From Guidance To Accountable Intervention
+
+A newcomer unfamiliar with quoting conventions, a participant disagreeing with a local norm and a person deliberately violating another's boundaries present different governance questions. A proportionate response requires attention to conduct, context, actual consequences and the authority of the intervening body. Local moderation may resolve a dispute without addressing harm beyond the service. Individual blocking may reduce exposure while leaving responsibility and wider safety unresolved. Historical research should recover actual procedures for notice, correction, appeal and escalation, and distinguish a published policy from its implementation.
 
 ## 🕸️ The Internet Before The World Wide Web
 
@@ -706,6 +940,14 @@ It did not replace every earlier service or convention. Earlier cultures persist
 
 France’s Minitel provides an important comparative history of public digital participation before the mass Web. It offered directory services, messaging and commercial applications through dedicated terminals. Provision of a basic terminal did not make every service free. Reduced interface complexity does not eliminate the underlying material infrastructure or human labour.
 
+### 🌐 CERN, Publishing And Public Dissemination
+
+CERN's historical account situates the Web within the need for information exchange among scientists. Its licensing history records the release of basic Web software into the public domain on 30 April 1993, followed by a later openly licensed release. [CERN, The Birth Of The Web](https://home.cern/science/computing/the-birth-of-the-web/); [Licensing The Web](https://home.cern/science/computing/the-birth-of-the-web/licensing-web). These decisions concern the distribution of software, not the ownership of every document or network through which it operates. They demonstrate that dissemination conditions deserve their own place in technological history.
+
+### 🧶 Alternative Routes Into Public Digital Participation
+
+Compare the Web with Minitel, Prestel, teletext and commercial online services through terminal requirements, charging, publishing permissions, discovery tools and the scope of user communication. A directory, a personal homepage, a curated reference service and a search engine present different arrangements of informational authority. Independent publishing and easy browsing are not the same capability. The historical research should recover actual interfaces and access arrangements, including language support and accessibility, rather than assuming that a simpler interface necessarily produced universal access or autonomous participation.
+
 ## 🏛️ Whose Internet Was It Supposed To Be?
 
 The internet has never possessed a single agreed political philosophy. Its development brought together public research, institutional collaboration, commercial enterprise, technical communities, democratic aspirations and competing understandings of individual freedom.
@@ -731,6 +973,12 @@ The normative position of this node is that wider access, individual autonomy an
 ### Open Knowledge And Personal Autonomy
 
 The accessibility of information does not confer sovereignty over the person it describes. Open technical standards, free software and digital commons should not be confused with unrestricted entitlement to personal information. Collective investment and shared knowledge also raise questions about who subsequently captures economic returns.
+
+### 💎 Software Freedom And The Economics Of Stewardship
+
+The GNU Project's own historical account dates its launch to 1984 and identifies its objective as developing a free Unix-like operating system. [GNU Project documentation](https://gcc.gnu.org/onlinedocs/gcc/GNU-Project.html). This is a statement of the project's history and purpose, not evidence that all open-source participants share its political commitments. A historical comparison should distinguish licensing, practical ability to modify software, access to instruction, funding of maintenance and the governance of contributions.
+
+Collective production depends upon somebody's time and resources. A freely accessible tool may be sustained by paid employment, public investment, donations or voluntary effort. Commercial use of collectively produced software need not itself be exploitation; the distribution of benefits, obligations and maintenance work requires investigation. Privacy and openness also concern different objects: technical documentation can be shared without treating another person's private information as a commons. Knowledge access does not confer access to the knowledge holder.
 
 ## 🧶 Eternal September
 
@@ -759,6 +1007,14 @@ The challenge is how to transmit useful cultural knowledge without requiring eve
 ### Scaling Governance
 
 Expanding participation can strain informal mentorship and moderation, but the failure to scale governance is not an inherent defect of the newcomers. Earlier communities were not necessarily safe or equitable.
+
+### 🧬 Population Change And Cultural Transmission
+
+To investigate Eternal September historically, recover contemporary discussions, the chronology of provider-specific Usenet access, academic calendars and whatever participation records survive. A memorable expression may describe a genuine experience of cultural change without providing a reliable measure of its scale or cause. Established participants' recollections should be read alongside those of newcomers and people previously excluded from participation. The availability of a service, the number of accounts and the number of sustained community participants are different measures.
+
+### 🏛️ Scaling Protection Rather Than Gatekeeping
+
+Rapid growth can alter the ratio of people familiar with a convention to people encountering it for the first time. It may also alter the workload of moderators and maintainers. These are testable questions, not evidence that newcomers were less ethical. The relevant institutional comparison is how useful norms were explained, how disputes were resolved and whether protective capacity accompanied expansion. The preservation of cultural knowledge does not require an entrance examination in obsolete hardware.
 
 ## 🕸️ The Internet Was Never Somewhere Else
 
@@ -789,6 +1045,23 @@ Historical nuisance calls and unwanted contact provide a bridge to contemporary 
 
 Cultural texts can illuminate narratives of technological entitlement, but exposure, enjoyment, endorsement and conduct are distinct. Knowing everything about somebody is not the same as being known and loved by them. The decline of geographical barriers does not eliminate interpersonal obligations.
 
+### 🧶 Childhood Participation And Safeguarding Lag
+
+The historical entry of children into domestic and networked computing requires a separate chronology from adult participation. Equipment ownership, educational software use, independent communication and exposure to other participants are distinct conditions. The research should recover what parents, teachers, providers and public authorities knew at particular times, what protections were available and whether children could obtain help without losing access to valued educational or recreational environments. Safeguarding lag is a proposed comparative model, not a finding that particular institutions deliberately failed to act.
+
+### 💰 Protective Costs, Retreat And Restoration
+
+| Consequence | Evidence To Seek |
+|---|---|
+| Direct expenditure | Documented costs of obtaining protection or remedy |
+| Opportunity loss | Interrupted education, employment or recreation |
+| Administrative labour | Time spent reporting, correcting records or obtaining assistance |
+| Health and safety | Attributed evidence of physical or psychological consequences |
+| Technological retreat | Changes in participation following adverse experiences |
+| Restoration | Continuing needs after the immediate conduct ceases |
+
+The same communications environment may offer meaningful friendship and unwanted contact. A protective arrangement that requires a person to abandon the former to escape the latter transfers a cost to that person. Historical cases need careful attribution and consent-sensitive treatment; neither a reported experience nor a prominent incident can independently establish population prevalence. Restoration should be assessed separately from cessation, punishment or closure of an institutional file.
+
 ## ⚖️ When Etiquette Was Not Enough
 
 As computing and telecommunications became more important to ordinary life, questions of unauthorised access, fraud, confidentiality, copyright and interpersonal harm increasingly required institutional responses beyond informal community governance.
@@ -815,6 +1088,22 @@ Institutional recognition is itself a historical process. Organisations must acq
 Watergate, British interception litigation including *Malone*, and the Fleet Street phone-hacking scandal illustrate distinct questions of political surveillance, legal authority and commercial intrusion. The motivations documented in prominent scandals do not establish the distribution of motivations across all communications offences.
 
 Capability, lawful authority, allocation of resources and effective protection are separate questions. Regulatory lag may concern concepts, evidence, legislation, technical implementation, jurisdiction, culture or remedies. It should not be assumed to establish deliberate neglect. The ability to acquire information and the ability to protect it are related but separate histories of institutional investment.
+
+### ⚖️ A Comparative Legal Method
+
+The legal history must distinguish the law applicable at the time of conduct from later reform, and the existence of a prohibition from practical enforceability. British interception arrangements, computer misuse, data protection, harassment and civil remedies should be examined alongside American federal and state developments without assuming equivalent terminology or institutional powers. Watergate, Malone and Fleet Street phone hacking require separate documentary case histories, including the distinction between allegations and established findings.
+
+| Field | Required Documentation |
+|---|---|
+| Jurisdiction and date | Applicable legal system and period |
+| Authority | Original statutory text, judgment or official finding |
+| Facts and issues | Established facts, disputed matters and legal question |
+| Outcome | Decision, remedy, subsequent appeal or reform |
+| Limitation | What the authority does not establish |
+
+### 🏛️ Multidimensional Regulatory Lag
+
+Recognition of harm, legal provision, technical implementation, investigative capacity, access to enforcement and effective restoration are separate dimensions. An institution may possess authority but lack appropriate resources; a person may possess a formal right without a practical route to exercise it. These possibilities require evidence in each case. A historical study should ask whether protective measures existed, whether they were available to the relevant population and what consequences followed. No particular motive follows merely from the observation of a failure.
 
 ## 🔬 The Crimes That History May Not Have Counted
 
@@ -855,6 +1144,24 @@ Occupational history provides a methodological analogy: a worker can perform tec
 
 We should not mistake the motivations our institutions are equipped to recognise for the full distribution of motivations that actually exist. Neither an unusual observation nor an institutional failure to investigate independently establishes its cause. Technical faults, ordinary system behaviour, unauthorised interference and unresolved explanations must remain distinguishable.
 
+### 🔬 An Operational Evidence Classification
+
+| Status | Meaning |
+|---|---|
+| Directly documented | Relevant source supports the specified proposition |
+| Independently corroborated | Sufficiently independent sources support it |
+| Reported experience | Attributed account, not automatically a finding about cause |
+| Historical inference | Interpretation with an identified evidential basis |
+| Research hypothesis | Proposition requiring investigation |
+| Unresolved | Evidence does not establish an explanation |
+| Unsupported or contradicted | Insufficient support or conflict with established evidence |
+
+These classifications are claim-specific. A source can directly document a report without proving the explanation offered in that report. Independence must be assessed rather than inferred from the number of publications repeating an account.
+
+### 📙 Historical Ascertainment And Comparative Design
+
+Recover the population at risk, relevant terminology, recording arrangements and access to reporting for each environment. Compare records produced for different purposes, such as complaints, administrative statistics, court proceedings and community archives, while respecting restrictions on sensitive information. A change in classification may create a discontinuity in a series even when the underlying behaviour has not changed. Where denominators are unavailable, descriptive findings may remain valuable, but numerical prevalence claims should not be manufactured. Preserve uncertainty about technical faults, ordinary system behaviour, unauthorised conduct and other explanations until the available evidence supports a distinction.
+
 ## 💸 Commercialisation And The Changing Internet
 
 The expansion of commercial internet services altered the relationship between infrastructure, users and revenue. The transition away from the NSFNET backbone in the mid-1990s is one important American historical landmark, but commercialisation was neither a single event nor a uniform international process.
@@ -890,6 +1197,23 @@ A system can become easier to use while becoming harder to understand, maintain 
 The proposed enclosure research asks who can acquire technical knowledge and on what terms. The practical sovereignty research asks what people can do independently with the technology they acquire. Commercial purpose drift asks whether changing provider incentives remain aligned with the purposes for which users originally purchased a service. These are related questions, but they should not be treated as established findings before the expanded research is undertaken.
 
 The educational treatment belongs principally in [🧶 Bridging The Digital Generation Gap](./🧶_bridging_the_digital_generation_gap.md); this node retains the historical foundations.
+
+### 💰 Commercial Models And The Distribution Of Autonomy
+
+| Arrangement | Comparative Question |
+|---|---|
+| Connectivity | Who pays for transmission and access? |
+| Software distribution | What can the recipient retain, run or modify? |
+| Subscription services | What happens when payment or provision ends? |
+| Advertising | How are audiences measured and attention valued? |
+| Information markets | What records are acquired, processed and transferred? |
+| Automated services | Who controls processing, outputs and correction? |
+
+These arrangements overlap rather than forming a universal succession. The historical comparison should trace contracts, prices, interoperability, portability, repair and access to instruction. Earlier direct marketing and commercial records belong in the genealogy of information markets, while the changing scale and persistence of digital processing require separate examination. The economic value of collective technical work is not identical to the revenue captured by a particular intermediary.
+
+### 🌱 Independent Technical Economies And The Nerd Dividend
+
+Local repair businesses, independent software publishers, clubs, community servers and makerspaces are candidate examples of environments in which technical skills and recreation can support one another. The Nerd Dividend is a proposed regenerative economic framework: accessible opportunities may support curiosity and learning; fair compensation and sufficient leisure may permit people to reinvest in the environments they value. Neither link is guaranteed. Research should examine actual costs, labour, funding and cultural continuity, including cases where reinvestment is not economically possible. The right to enjoy a hobby does not depend upon its contribution to industrial productivity.
 
 ## 🧶 From The Original Populations To The Present
 
@@ -949,6 +1273,14 @@ flowchart TD
 
 This proposed feedback model identifies questions for historical investigation, not an inevitable sequence. People should be able to inherit the achievements of earlier generations without inheriting unnecessary barriers to participation.
 
+### 🧬 Overlapping And Interrupted Technological Biographies
+
+A comparison of formative populations should record first exposure, independent use, sustained participation, equipment, software, community, mentorship, safeguarding education, interruption and continuity. It should permit more than one formative tradition per participant. A person may learn programming at work, participate in a dial-up community, share educational games with children and later enjoy contemporary online recreation. A chronological age category cannot adequately represent that history.
+
+### 🏮 Local Industry And Collective Historical Agency
+
+Regional exchanges, factories, technical colleges, local software businesses, libraries and community workshops are candidate sources for a history that does not begin and end with prestigious institutions. Recovering local achievement can provide opportunities for education and collective pride without treating residents as identical inheritors of that achievement. Reciprocal digital literacy should recognise the knowledge of earlier and later participants while respecting their right to decline requests for unpaid instruction or personal access.
+
 ## 🗺️ Concluding Synthesis
 
 The history of computing is not simply the history of machines becoming smaller, faster and more widely available. It is also a history of people developing communities around those machines, negotiating access, inventing conventions, creating knowledge and arguing about who is entitled to do what.
@@ -971,6 +1303,23 @@ flowchart TD
 ```
 
 This model proposes relationships to investigate, not an inevitable causal chain. The history of communications is a history of collective achievement, unequal opportunities and changing institutional arrangements. It can inform better governance without assigning individual culpability on the basis of demographic or cultural membership.
+
+### 🌱 The Great Nerd Dividend And Constructive Inheritance
+
+```mermaid
+flowchart TD
+ A[Accessible technical cultures] --> B[Recreational curiosity]
+ B --> C[Informal learning]
+ C --> D[Accumulated expertise]
+ D -. possible participation .-> E[Fairly compensated economic work]
+ E -. time and resources may permit .-> F[Cultural reinvestment]
+ F -. possible renewal .-> A
+ B --> G[Enjoyment as an independent good]
+```
+
+*Proposed regenerative relationships, not a validated economic model or a requirement to monetise recreation.* Independent games, educational software, repair, community servers, crafts, tabletop gaming and magnificently unnecessary Minecraft railways can all be considered within the cultural ecology. The point is not to demand that every recreational enthusiast become productive, but to investigate the conditions in which people can continue to create, learn, contribute or simply enjoy themselves.
+
+We are not trying to save computing from the nerds. We are trying to make computing safe enough for people to enjoy being nerds again.
 
 ---
 
@@ -1184,6 +1533,23 @@ research_checkpoint:
   repository_modified: false
 -->
 
+## 📚 Research Foundations And Selected Documentary Checks
+
+The following sources were consulted in the 29 December corrective integration at the level specified. They do not constitute a complete bibliography or independent verification of the retained manuscript. Earlier source leads remain preserved in the hidden registers.
+
+| Source | Scope Of Check | Limitation |
+|---|---|---|
+| [Feigenbaum And Gross, Answering The Call Of Automation (2024)](https://scholars.duke.edu/publication/1629699) | Publication record and abstract; cohort distinction | Full article and methods review outstanding |
+| [Jisc, Janet Network Connection Policy](https://www.jisc.ac.uk/janet/policies/connection) | Published policy description and institutional scope | Does not establish original JANET history |
+| [Computer History Museum, Internet History: 1980s](https://www.computerhistory.org/internethistory/1980s/) | Selected network history entries | Primary documents and detailed chronology outstanding |
+| [Hambridge, RFC 1855 (October 1995)](https://www.rfc-editor.org/rfc/rfc1855.html) | Selected guidance on communication and administration | Earlier conventions and implementation not established |
+| [CERN, The Birth Of The Web](https://home.cern/science/computing/the-birth-of-the-web/) and [Licensing The Web](https://home.cern/science/computing/the-birth-of-the-web/licensing-web) | Historical purpose and software release | Wider adoption and comparative evidence outstanding |
+| [GNU Project Documentation](https://gcc.gnu.org/onlinedocs/gcc/GNU-Project.html) | Project's stated launch and purpose | Independent movement history outstanding |
+
+Historical and legal claims elsewhere in the manuscript require their own claim-level citations. Comparative tables introduced in this revision identify the evidence required; they do not present invented numerical series.
+
+---
+
 ## 🌌 Constellations
 ☎️ 🕸️ 🧠 ♻️ 🧶 — historical labour, infrastructural ownership, computing cultures, cultural feedback and reciprocal education.
 
@@ -1218,4 +1584,4 @@ internet history, telecommunications labour, computing culture, occupational seg
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-28_
+_Last updated: 2026-12-29_
