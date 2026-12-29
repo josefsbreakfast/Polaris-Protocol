@@ -116,3 +116,5 @@ Pretty sure you’re overdue on the 24 Dec DOJ deadline, btw.
 
 Appreciate you are filling your calendars with sadism on flood the zone levels, recently.  
 
+I genuinely don’t know if Donald is just trying to get impeached rn.  
+
