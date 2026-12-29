@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-29 13:10:14 UTC_
+_Generated on 2026-12-29 13:15:51 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -5590,7 +5590,9 @@ _Generated on 2026-12-29 13:10:14 UTC_
       - [`🧬_historical_continuities_and_differences.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🏛️_Historical_Lineages/🧬_historical_continuities_and_differences.md)
       - [`🧶_स्वदेशी.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/🏛️_Historical_Lineages/🧶_स्वदेशी.md)
     - [**💾_Hacker_Maker_Crafter/**](🌓_3_In_The_Moment/🧶_Stashing_Context/💾_Hacker_Maker_Crafter/)
+      - [`%F0%9F%93%93_the_livejournal_generation.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/💾_Hacker_Maker_Crafter/%F0%9F%93%93_the_livejournal_generation.md)
       - [`README.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/💾_Hacker_Maker_Crafter/README.md)
+      - [`faxing_patterns.txt`](🌓_3_In_The_Moment/🧶_Stashing_Context/💾_Hacker_Maker_Crafter/faxing_patterns.txt)
       - [`🐧_open_source_and_hardware_autonomy.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/💾_Hacker_Maker_Crafter/🐧_open_source_and_hardware_autonomy.md)
       - [`💻_from_usenet_to_cyberdecks.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/💾_Hacker_Maker_Crafter/💻_from_usenet_to_cyberdecks.md)
       - [`💾_we_were_always_here.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/💾_Hacker_Maker_Crafter/💾_we_were_always_here.md)
