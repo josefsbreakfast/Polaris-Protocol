@@ -1,5 +1,5 @@
 # 🌱 Cultural Sovereignty
-**First created:** 2026-12-28 | **Last updated:** 2026-12-29
+**First created:** 2026-12-28 | **Last updated:** 2026-12-29  
 *Linguistic participation, regional creative capability, cultural ownership and intergenerational public stewardship.*
 
 ---
