@@ -717,3 +717,263 @@ We can prune the garden without losing the seed bank.
 
 - - - - -   
 
+Yes. We can make the seven areas the principal analytical nodes, rather than merely categories containing numerous smaller documents.
+
+All 36 thematic node plans can migrate into these seven manuscripts as structured sections and learning objectives. We retain the historical timeline, parent node and README separately.
+
+🏛️ Proposed Seven-Part Architecture
+
+🏛️_Imperial_History/
+├── README.md
+├── 🏛️_imperial_history.md
+├── 🕰️_historical_timeline.md
+│
+├── ⚓️_the_accumulation_of_power.md
+├── 📻_the_institutionalisation_of_power.md
+├── 🌱_the_transformation_of_power.md
+├── 🕸️_the_inheritance_of_power.md
+├── ✊_the_legitimacy_of_power.md
+├── 🛡️_the_governance_of_power.md
+└── 🌳_the_cultivation_of_power.md
+
+Ten core documents, with the possibility of adding specific historical case studies or supplementary timelines where justified.
+
+⚓️ I — The Accumulation Of Power
+
+Ships, trade, empire and communications infrastructure.
+
+Absorbs four original node plans:
+
+Original Subject	Destination Section
+Ships, Trade And Correspondence	Maritime Information Networks
+Communications And Imperial Administration	Information As Administrative Power
+1902 — The All Red Line	Communications Infrastructure And Sovereignty
+1914 — Communications And Warfare	The Militarisation Of Communications
+
+The narrative moves from ships carrying correspondence alongside commodities and enslaved people, through imperial administration, to the separation of information transmission from physical transportation.
+
+Historical destination: the technological and institutional conditions from which national broadcasting emerged.
+
+📻 II — The Institutionalisation Of Power
+
+The BBC, class, propaganda and editorial independence.
+
+Absorbs six original node plans:
+
+Original Subject	Destination Section
+1922 — The Birth Of The BBC	The Formation Of National Broadcasting
+1926 — The General Strike	Class Power And Editorial Authority
+1932 — The Empire Service	Broadcasting Imperial Identity
+1938 — Arabic Broadcasting	Language And Geopolitical Competition
+1939 — Wartime Broadcasting	Propaganda, Credibility And Warfare
+1939 — BBC Monitoring	The Institutionalisation Of Information Analysis
+
+This establishes the BBC as an institution operating within existing distributions of class, political and imperial power, whilst developing its own professional expertise and claims to editorial independence.
+
+Historical destination: the accumulation of institutional capabilities extending far beyond domestic entertainment.
+
+🌱 III — The Transformation Of Power
+
+Decolonisation, education and cultural circulation.
+
+Absorbs seven original node plans:
+
+Original Subject	Destination Section
+1943 — Caribbean Voices	Colonial Authorship And Cultural Production
+1948 — Windrush	Migration And Domestic Cultural Transformation
+1956 — The Suez Crisis	Editorial Independence And Foreign Policy
+Decolonisation And Broadcasting	Redistribution Of Institutional Authority
+1965 — The World Service	Post-Imperial Broadcasting
+1971 — The Open University	Communications As Educational Infrastructure
+1997 — BBC Online	The Transformation Of Distribution
+
+This examines how the accumulated infrastructure was adapted, contested and repurposed as Britain’s relationship with the wider world changed.
+
+Historical destination: understanding how an institution embedded within imperial power developed capabilities capable of serving substantially different social purposes.
+
+🕸️ IV — The Inheritance Of Power
+
+Diaspora, digital networks and semantic capital.
+
+Absorbs five original node plans:
+
+Original Subject	Destination Section
+Black Music And Literary Circulation	Transnational Cultural Networks
+Inherited Cultural Topologies	Historically Accumulated Cultural Relationships
+The Politics Of Apolitical Content	Cultural Production And Political Economy
+From Broadcasting To The Internet	Digital Convergence And Historical Persistence
+Accumulated Semantic Capital	The Computational Representation Of Britishness
+
+This explores how historical information networks continue to shape cultural relationships, including relationships between African, Caribbean, British and American communities.
+
+It also introduces the hypothesis that accumulated cultural production contributes to Britain’s contemporary computational representation through search, metadata, archives and AI-mediated discovery.
+
+Analytical destination: understanding what contemporary information environments have inherited from earlier communications systems.
+
+✊ V — The Legitimacy Of Power
+
+Representation, participation, affordability and class.
+
+Absorbs four original node plans:
+
+Original Subject	Destination Section
+Universality Without Uniformity	The Meaning Of Universal Public Service
+Why Audiences Leave	Audience Departure As Institutional Feedback
+Class And Institutional Legitimacy	Representation, Affordability And Dissent
+Creative Capital Regeneration	Cultural Participation And Public Investment
+
+This moves the discussion away from whether the public is becoming ungovernable and towards understanding why particular communities may no longer perceive the institution as serving their interests.
+
+It examines affordability, taste, accessibility, trust, class representation and the wider economic and cultural value of creative participation.
+
+Analytical destination: establishing what makes collective ownership and financing socially legitimate.
+
+🛡️ VI — The Governance Of Power
+
+Security, sovereignty, independence and funding.
+
+Absorbs eight original node plans:
+
+Original Subject	Destination Section
+Dual-Use Mass Communication	The Responsibilities Of Communications Power
+The Soft Power Paradox	Independence As A Source Of Influence
+The Control–Capability Paradox	The Erosion Of Capability Through Excessive Control
+Information Security As Custodianship	Protecting Accumulated Informational Capital
+Security Without Securitisation	Strategic Protection Without Political Capture
+The Nuclear Analogy	Governance Of High-Consequence Infrastructure
+Strategic Funding Asymmetry	Continued Availability And Equitable Financing
+Whose Problem Is The BBC?	Cross-Departmental Institutional Responsibility
+
+This is likely to be the largest of the seven analytical nodes.
+
+It brings together the strategic significance of possessing communications infrastructure, the dangers of its misuse, the importance of editorial and creative independence, and the possibility of more equitable funding arrangements.
+
+Analytical destination: sovereign possession without government possession of the conversation.
+
+🌳 VII — The Cultivation Of Power
+
+What do we want the garden to look like?
+
+Absorbs two original node plans:
+
+Original Subject	Destination Section
+Institutional Ecology	Preservation, Redistribution And Regeneration
+What Do We Want From The BBC?	An Affirmative Vision Of Public Broadcasting
+
+This brings the historical and contemporary arguments together.
+
+It examines what happens to accumulated property, knowledge, expertise, intellectual property, infrastructure and audience relationships when institutions are abolished or transformed.
+
+It then considers what a more equitable, creative, independent and publicly accountable information institution could look like.
+
+Analytical destination: deliberate institutional transformation.
+
+We can’t just be cutting down trees and hoping for the best.
+
+🧬 Consolidation Accounting
+
+Initial architecture
+
+39
+
+Proposed documents
+
+Consolidated architecture
+
+10
+
+Core documents
+
+Accumulation
+
+4 → 1
+
+Institutionalisation
+
+6 → 1
+
+Transformation
+
+7 → 1
+
+Inheritance
+
+5 → 1
+
+Legitimacy
+
+4 → 1
+
+Governance
+
+8 → 1
+
+Cultivation
+
+2 → 1
+
+Thematic plans assigned
+
+36 / 36
+
+Orientation documents retained
+
+3 / 3
+
+Reduction in proposed file count
+
+74.4%
+
+🕰️ Potential Supplementary Nodes
+
+Rather than committing to these immediately, I would retain the option of standalone treatment for the following particularly substantial subjects:
+
+* ✊ 1926_the_general_strike.md
+* 📡 1939_the_birth_of_bbc_monitoring.md
+* 📚 1943_caribbean_voices.md
+* ⚖️ 1956_the_suez_crisis.md
+* 🎓 1971_the_open_university.md
+* 🎶 black_music_and_literary_circulation.md
+* 🧬 accumulated_semantic_capital.md
+* ☢️ the_strategic_funding_asymmetry.md
+
+We can decide whether each needs independent treatment when planning its principal manuscript. The historical cases EH-CASE01 and EH-CASE02 retain their existing identifiers regardless of whether they occupy independent files.
+
+🧿 Migration Status
+
+programme: EH
+assembly_reference: BBC-XI
+date: 2026-12-29
+initial_capture:
+  documents: 39
+  thematic_plans: 36
+  orientation_plans: 3
+  detailed_planning_complete: true
+consolidated_architecture:
+  principal_nodes: 7
+  orientation_nodes: 3
+  core_documents: 10
+  supplementary_nodes: undecided
+migration:
+  source_plans_assigned: 39
+  unassigned_source_plans: 0
+  detailed_objective_reconciliation: pending
+  authorial_anchorages_preserved_in_source_register: true
+  existing_case_identifiers_preserved: true
+assurance:
+  historical_verification: outstanding
+  original_research_closures_certified: 0
+  manuscript_generation: not_started
+  repository_changes: false
+next_action:
+  plan_seven_principal_nodes: true
+  inherit_original_learning_objectives: true
+  assess_standalone_case_requirements: true
+
+All 39 original plans now have identified destinations. The next planning stage would reconcile their individual learning objectives against the detailed outlines of the seven manuscripts, ensuring nothing is inadvertently lost.
+
+Seven principal nodes, three orientation documents, and a handful of historical exhibits if necessary.
+
+A garden, rather than an estate requiring its own groundskeeping department.
+
+🌳🍪 x
