@@ -1,5 +1,5 @@
 # 🧿 Cultural Sovereignty Evidence Register
-**First created:** 2026-12-28 | **Last updated:** 2026-12-29
+**First created:** 2026-12-28 | **Last updated:** 2026-12-29  
 *Source provenance, claim-level authentication, evidential reconciliation and institutional research assurance.*
 
 ---
