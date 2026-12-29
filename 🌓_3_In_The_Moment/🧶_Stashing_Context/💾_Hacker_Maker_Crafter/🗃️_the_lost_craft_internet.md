@@ -85,8 +85,8 @@ Local task labels are compact drafting labels; reconcile against V1 before closi
 - [ ] LCR76 — Reconcile All Eleven Sibling Cross-References
 - [ ] LCR77 — Complete Downstream Infrastructure Routing
 - [ ] LCR78 — Reconcile Revised Manuscript With Cluster README
-V2 retains original compact labels pending authoritative V1 task mapping. Drafting additions do not close empirical obligations.
-No external source authentication, private archive acquisition, scraping, participant identification or repository modification undertaken.
+V3 retains original compact labels pending authoritative V1 task mapping. LC-A–LC-G drafting reconciliation addressed; residual empirical obligations remain open. Drafting additions do not close empirical obligations.
+No fresh external source authentication, private archive acquisition, scraping, participant identification or repository modification undertaken during V3 generation.
 -->
 
 ---
@@ -95,6 +95,10 @@ No external source authentication, private archive acquisition, scraping, partic
 ## Part 1 — We Used To Know Where That Was
 
 ### 01. The Lost Craft Internet
+
+The working definition is the body of independently produced craft knowledge, technical documentation and associated intellectual relationships whose retention, accessibility, discoverability, attribution or operational usefulness has been impaired by changes to information infrastructure. Independence has four separate dimensions: authorship, publication, infrastructure and governance. A practitioner can independently develop a technique while publishing on a commercial platform. Neither independence nor public availability implies a particular licence.
+
+Mandate routing: LCMAND01 disappearing websites (LC01–03); LCMAND02 abandoned platforms (LC02, LC04); LCMAND03 broken links (LC03, LC07); LCMAND04 loss of independent craft knowledge (LC05–13).
 
 A missing tutorial is not simply a nostalgic inconvenience. It may represent the disappearance of an independently developed technical explanation, including the experiments and corrections that made it reliable. The original brief concerns disappearing websites, abandoned platforms, broken links and independently produced craft knowledge.
 
@@ -114,9 +118,13 @@ A tutorial can embody design, testing, photography, mathematical reasoning and e
 
 ### 05. Recovering The History Without Romanticising It
 
+Use overlapping historical periods rather than a universal chronology: pre-web communications; independent web publishing in the 1990s; distributed communities in the 2000s; changing platform dependencies in the 2010s; and preservation and discovery in the 2020s. These are organising periods, not claims that earlier infrastructures ceased to operate. Compare like technical activities across different publication arrangements.
+
 Early online communities also had barriers to access, unreliable instructions and exclusionary practices. Recover documented examples rather than constructing a universal golden age from the experiences of surviving participants.
 
 ### 06. Why Digital Loss Matters To Stashing Context
+
+The proposed units of analysis are LCU01 contribution, LCU02 resource, LCU03 version, LCU04 representation, LCU05 location, LCU06 dependency, LCU07 discussion or correction, LCU08 project record, LCU09 community, LCU10 hosting infrastructure, LCU11 archival collection and LCU12 stewardship arrangement. Assess existence, retention, accessibility, discoverability, technical integrity and contextual authority separately. A missing observation is not a negative finding.
 
 The programme requires both new tools and the preservation of existing intellectual resources. Reindexing should reconnect knowledge under appropriate authority rather than treat every surviving document as material available for ingestion.
 
@@ -175,9 +183,20 @@ Proposed record fields: infrastructure, operator, period, resource types, depend
 Expanded assessment fields: operator history; period boundaries; publication types; discovery mechanisms; evidence locator; counterexamples. Record unknown values explicitly; attach evidence at claim level. Do not assign a completion score in the absence of a defined task and evidence.
 
 
+**Operational specification (proposed).** Purpose: Historical Craft Information Infrastructure Register.
+
+- Unit: Historical publication or infrastructure arrangement.
+- Inputs: Historical locators, publication dates, independence dimensions and documentary evidence.
+- Procedure: Compare overlapping periods and infrastructure functions; distinguish publication from participation.
+- Output: Bounded chronology and comparative infrastructure record.
+- Completion criterion: Scope and source limitations recorded.
+- Limitation: Cannot establish undocumented participation.
+
 ## Part 3 — How Websites Disappear
 
 ### 13. When Somebody Stops Paying For The Hosting
+
+Record the hosting arrangement, renewal dependency, responsible party and evidence of discontinuity. A failure of payment, a deliberate withdrawal and a technical outage may produce similar visible results. Do not infer the cause from the appearance of an error page. Identify whether the failure affects a single resource, a shared service or the machinery needed to interpret a surviving copy.
 
 Hosting discontinuity can follow an expired payment or discontinued service. Establish whether backups or alternative locations survive before describing the resource as destroyed.
 
@@ -214,6 +233,15 @@ Proposed record fields: event, date, cause, affected resources, alternatives, ev
 Expanded assessment fields: event date; affected dependencies; backup availability; recovery attempts; cause confidence; alternative explanations. Record unknown values explicitly; attach evidence at claim level. Do not assign a completion score in the absence of a defined task and evidence.
 
 
+**Operational specification (proposed).** Purpose: Website Discontinuity And Infrastructure Failure Register.
+
+- Unit: Discontinuity event.
+- Inputs: Observed failures, operator notices, dependencies and alternative explanations.
+- Procedure: Separate observed symptoms from causes; identify affected resources and shared infrastructure.
+- Output: Event record with chronology and residual loss.
+- Completion criterion: Cause established or uncertainty retained.
+- Limitation: An outage is not proof of deletion.
+
 ## Part 4 — Broken Links And Referential Integrity
 
 ### 19. The Link That Used To Work
@@ -221,6 +249,8 @@ Expanded assessment fields: event date; affected dependencies; backup availabili
 Record the original reference, observation date and intended destination. A failed request is evidence about access at that moment, not a complete account of the resource's survival.
 
 ### 20. HTTP Errors, Redirects And Missing Resources
+
+RFC 9110 (June 2022, https://datatracker.ietf.org/doc/html/rfc9110) is a documentary lead for the semantics of HTTP responses. A successful response does not establish identity; a redirect requires destination assessment; refusal and authentication boundaries must be respected. A 404 does not establish permanent loss, and a 410 concerns the origin's expected availability rather than the existence of every copy. Record network outcome, resource identity and technical integrity as three separate observation layers. LCS states may overlap: an archived representation can also be partial.
 
 A 404 indicates that the server did not find a current representation or is unwilling to disclose one; 410 indicates likely permanent unavailability at that server. A 403 indicates refusal. None proves every copy has vanished.
 
@@ -239,6 +269,8 @@ A successful HTML response may contain a placeholder image, an empty attachment 
 A chart hosted elsewhere, a linked pattern revision or a correction in another thread can be essential. Model these as typed dependencies with criticality determined by the task.
 
 ### 24. Preserving Identity Beyond A Particular URL
+
+The observation record should include expected version, observation date, requested location, access authority, network outcome, HTTP status, redirect chain, final location, media type, observed title, identity and version assessments, applicable LCS states, surviving and missing components, capture identifier, uncertainty and reassessment conditions. Preserve concept, resource, version, representation and location identities separately. A fingerprint identifies file content, not necessarily authorship or permission.
 
 Distinguish resource, version, location, representation, content fingerprint and concept identifiers. Matching hashes establish matching bytes, not authorship or correctness; different representations may express the same instructions.
 
@@ -268,6 +300,15 @@ Proposed record fields: reference, intended resource, observed response, date, s
 Expanded assessment fields: intended identity; observed status; redirect chain; semantic match; observation date; alternative location. Record unknown values explicitly; attach evidence at claim level. Do not assign a completion score in the absence of a defined task and evidence.
 
 
+**Operational specification (proposed).** Purpose: Referential Integrity And Resource Identity Assessment.
+
+- Unit: Dated retrieval observation.
+- Inputs: Expected identity, version, locator and access authority.
+- Procedure: Assess network response, redirects, semantic identity and component integrity separately.
+- Output: Observation record with overlapping LCS states.
+- Completion criterion: Outcome and limitations recorded.
+- Limitation: Does not establish operational completeness.
+
 ## Part 5 — Abandoned Platforms And Community Migration
 
 ### 25. When The Platform Becomes The Archive
@@ -276,11 +317,15 @@ Central hosting can make a community's history easy to discover while concentrat
 
 ### 26. Historical Platform Closures
 
+The historical leads assembled in reconciliation include GeoCities (2009), Yahoo Groups (staged discontinuation in 2019–20), Craftster (2019) and Photobucket image-hosting disruption (2017). Their chronology, export conditions and effects must be checked against contemporaneous documentation. A participant account is not a substitute for a platform notice. A closure announcement, posting restriction, removal of historical access and final service termination are different events.
+
 GeoCities (2009), Yahoo Groups (2019–2020) and Craftster (2019) are candidate cases requiring original notices and resource-level evidence. Their inclusion is not a finding about the quantity of craft knowledge lost.
 
 For GeoCities, Yahoo Groups and Craftster, recover dated operator announcements, export arrangements, archive scope and documented missing components. These are case leads, not authenticated findings. Compare independent accounts with the operator's description before asserting what was lost.
 
 ### 27. Moving The Community Without Moving Its History
+
+The Lettuce Craft continuation is a candidate case for distinguishing migration of participants from migration of intellectual resources. Earlier reconciliation identified practitioner reports of archive-assisted republication. These reports should be checked against the original posts and historical captures before assigning a verified finding. Community continuity can be successful even where old account histories, images and corrections remain unavailable.
 
 Participants may regroup elsewhere while leaving tutorials and discussions behind. Document continuity of relationships separately from continuity of records.
 
@@ -307,6 +352,15 @@ Proposed record fields: platform, export scope, migration, missing relationships
 Expanded assessment fields: export scope; relationship retention; attachment retention; community continuation; archival continuation; documented exclusions. Record unknown values explicitly; attach evidence at claim level. Do not assign a completion score in the absence of a defined task and evidence.
 
 
+**Operational specification (proposed).** Purpose: Platform Discontinuity And Migration Register.
+
+- Unit: Platform discontinuity or migration.
+- Inputs: Closure notices, export arrangements, archived representations and community accounts.
+- Procedure: Compare event stages, resource survival, relationship survival and community continuation.
+- Output: Migration and discontinuity assessment.
+- Completion criterion: Export and archival gaps identified or marked unknown.
+- Limitation: Continuation does not prove complete migration.
+
 ## Part 6 — The Technical Knowledge That Disappears
 
 ### 31. Independent Patterns And Technical Instructions
@@ -314,6 +368,8 @@ Expanded assessment fields: export scope; relationship retention; attachment ret
 A pattern is a technical specification with assumptions about gauge, materials and construction. Recovery should identify its edition and permissions rather than circulate an unattributed copy.
 
 ### 32. Tutorials, Charts And Worked Examples
+
+A candidate case is the August 2020 illusion-shawl republication at https://forum.lettucecraft.com/t/illusion-shawl-formula/6843. Earlier reconciliation reported author-led recovery through the Wayback Machine, small revisions, an unavailable original motif chart and a reference to a separate chart-design tutorial. The original capture was reportedly not retrieved. These are source leads pending direct reauthentication, not a verified comparison of the original and revised versions. Exact motif reproduction, general construction and new chart design are distinct tasks.
 
 Written instructions and diagrams can encode different aspects of a procedure. Preserve their correspondence, legends and units, not just the largest surviving file.
 
@@ -325,6 +381,8 @@ An unsuccessful experiment can constrain future design choices. Preserve the con
 
 ### 34. Project Modifications And Practitioner Corrections
 
+The earlier arithmetic assessment reported cumulative counts of C+4, C+6, C+10, C+18 and C+14 at cast-on and rows 1, 3, 5 and 7 respectively. If the stated increases are two, four, four and four and the chart itself is count-neutral, the calculated sequence is C+4, C+6, C+10, C+14, C+18. The last two reported counts would therefore be transposed. This is a conditional calculation on a reported transcription, not an authenticated erratum or a physically tested correction. Preserve the source wording and proposed correction separately.
+
 A correction is evidence about a particular instruction under particular conditions. Record the original wording, proposed change, applicable version and any subsequent validation.
 
 IC06 and RV06 support version-specific correction records. Distinguish a suggested intervention, an attempted intervention and a reported successful result. The correction seventeen comments down may be the most useful part of the tutorial.
@@ -335,6 +393,8 @@ Substitutions depend on fibre behaviour, dimensions, tension and equipment. A pr
 
 ### 36. The Knowledge That Was Never Formally Published
 
+Classify criticality relative to the intended operation: LCK01 decorative; LCK02 descriptive; LCK03 explanatory; LCK04 operational; LCK05 corrective; LCK06 validatory; LCK07 conditional; LCK08 undetermined. A finished-object photograph can be decorative for stitch reproduction but necessary for reconstructing assembly. Record the reason for each classification and whether a missing component can be substituted.
+
 Forum replies and personal notes can be technically substantive without formal publication. Their recovery must distinguish historical significance from permission to disclose them.
 
 **LC05 — Technical Knowledge Loss And Recoverability Register**
@@ -344,9 +404,20 @@ Proposed record fields: resource, technique, missing representation, recoverabil
 Expanded assessment fields: technical task; required representation; missing component; restoration option; redevelopment option; validation status. Record unknown values explicitly; attach evidence at claim level. Do not assign a completion score in the absence of a defined task and evidence.
 
 
+**Operational specification (proposed).** Purpose: Technical Knowledge Loss And Recoverability Register.
+
+- Unit: Component relative to a task.
+- Inputs: Required components, intended operation and available representations.
+- Procedure: Classify criticality and assess survival and validated substitutes.
+- Output: Task-specific recoverability record.
+- Completion criterion: Necessary dependencies identified or uncertainty recorded.
+- Limitation: Unknown original requirements limit completeness.
+
 ## Part 7 — Losing The Context Around The Knowledge
 
 ### 37. A Tutorial Is More Than Its Text
+
+Proposed typed relationships: LCREL01 contains; LCREL02 requires; LCREL03 illustrates; LCREL04 explains; LCREL05 specifies; LCREL06 corrects; LCREL07 supersedes; LCREL08 validates; LCREL09 contradicts; LCREL10 implements; LCREL11 substitutes; LCREL12 references. Each edge connects identified versions or representations and records its evidence, task and uncertainty. The LCREL prefix avoids collision with existing LCD preservation decisions.
 
 Treat the resource as a compound object: instructions, representations, dependencies, provenance and correction history. The relevant completeness criterion depends on the intended operation.
 
@@ -369,6 +440,10 @@ Conflicting versions should remain separately identifiable. A later date does no
 An unattributed mirror can preserve useful instructions while obscuring their origin. Record attribution uncertainty without guessing identity or stripping a surviving pseudonym.
 
 ### 42. When Information Survives But Cannot Reliably Be Used
+
+Let R_T be the requirements for task T, S_T those satisfied by surviving applicable information, and V_T those satisfied by validated substitutes. Informational completeness requires R_T to be a subset of S_T union V_T. This is necessary, not sufficient, for implementation. Unknown requirements make the result provisional. Material conditions, equipment and practitioner competence remain separate.
+
+For LCE01, equal marginal survival probabilities of 0.9 for six components imply 53.1441% joint survival only under independence. Perfectly shared survival gives 90%; the general lower bound is max(0, 6 × 0.9 − 5) = 40%. The upper bound is 90%. Shared infrastructure can alter the joint outcome substantially; these are mathematical scenarios, not observed retention rates.
 
 Assess whether the remaining material supports a specified task. A partial record may be valuable historical evidence even when it cannot safely support implementation.
 
@@ -404,9 +479,20 @@ Proposed record fields: task, component, criticality, availability, correction, 
 Expanded assessment fields: parent version; dependency role; criticality; correction applicability; substitution evidence; uncertainty. Record unknown values explicitly; attach evidence at claim level. Do not assign a completion score in the absence of a defined task and evidence.
 
 
+**Operational specification (proposed).** Purpose: Contextual Dependency And Technical Integrity Assessment.
+
+- Unit: Version-specific compound resource.
+- Inputs: Typed relationships, conditions, corrections and validation evidence.
+- Procedure: Construct dependency graph; assess informational completeness and consistency.
+- Output: Technical integrity assessment.
+- Completion criterion: Consequential gaps and discrepancies recorded.
+- Limitation: Informational completeness is not physical validation.
+
 ## Part 8 — Recovering The Lost Craft Internet
 
 ### 43. Finding The Original Resource
+
+Define the intended resource and task before searching. Record the historical locator, alternative locators, query terms, search scope, date and authority. Follow public or otherwise authorised routes only. A failed retrieval is an observation about that route at that time. It does not establish destruction of all copies.
 
 Begin with known titles, citations, historical directories and permitted public references. Record unsuccessful searches and avoid treating search-engine absence as proof of nonexistence.
 
@@ -432,6 +518,10 @@ Compare original and recovered versions at the level of instructions, charts, co
 
 ### 48. Documenting What We Cannot Recover
 
+Stopping conditions include recovery of the intended resource, sufficient information for the defined task, an unlocated essential dependency, conflicting versions, an access boundary, exhausted recovery budget or withdrawal requiring authority review. Record why the attempt ended and what remains unresolved.
+
+Validation dimensions: LCV00 not assessed; LCV01 identity assessed; LCV02 dependencies assessed; LCV03 internal consistency assessed; LCV04 practitioner implementation report identified; LCV05 independent implementation validated. These are not a compulsory linear hierarchy. Attach the applicable version, operation, conditions and evidence to each assessment.
+
 Use explicit states such as unknown, not located, inaccessible and confirmed missing from a specified collection. Do not silently fill gaps with reconstructed instructions.
 
 A recovery log should include the attempted route, date, result, scope and uncertainty. Unlocated is a provisional status, not a claim of permanent destruction. Do not invent an author or reconstruct missing text without labelling the reconstruction.
@@ -443,9 +533,20 @@ Proposed record fields: original location, capture, version, attribution, permis
 Expanded assessment fields: capture date; publication date; original bytes; transformation history; attribution; permission; recovery log. Record unknown values explicitly; attach evidence at claim level. Do not assign a completion score in the absence of a defined task and evidence.
 
 
+**Operational specification (proposed).** Purpose: Historical Resource Recovery And Provenance Register.
+
+- Unit: Bounded recovery attempt.
+- Inputs: Historical locators, known identity and access authority.
+- Procedure: Apply twelve-stage workflow and stopping conditions.
+- Output: Recovery history and provenance record.
+- Completion criterion: Outcome and stopping condition documented.
+- Limitation: Failed retrieval is not universal destruction.
+
 ## Part 9 — Participation, Visibility And Historical Survival
 
 ### 49. Whose Knowledge Was Most Likely To Survive?
+
+The proposed selection pathway runs from intellectual participation through documentation, publication, infrastructure retention, archival selection, indexing and discovery, to contemporary recognition. It is not necessarily linear. Each transition may select a different subset. LCE04 starts at publication, not participation: equal original publication counts cannot establish equal undocumented intellectual activity.
 
 Preservation is selective. Differences in hosting, institutional support and backup practices can change the observed distribution of contributions independently of original participation.
 
@@ -454,6 +555,8 @@ Preservation is selective. Differences in hosting, institutional support and bac
 Institutions may have dedicated preservation budgets and cataloguing systems; independent practitioners may rely on personal resources. Neither arrangement guarantees completeness.
 
 ### 51. Gender, Class And The Resources Required For Preservation
+
+Candidate selection factors are LCB01 publication infrastructure; LCB02 documentation time; LCB03 technical and linguistic accessibility; LCB04 hosting affordability; LCB05 institutional recognition; LCB06 archival arrangements; LCB07 external media dependencies; LCB08 indexing coverage; LCB09 terminology and language; LCB10 attribution and pseudonymity; LCB11 privacy and withdrawal; LCB12 continuing stewardship. These are variables to investigate, not established demographic explanations. Do not infer demographic identity from names, usernames or photographs.
 
 Time, equipment, money and recognition can influence preservation capacity. Investigate these mechanisms using evidence rather than infer demographic loss rates from surviving sites.
 
@@ -471,6 +574,8 @@ A resource can survive offline, behind access controls or outside a search index
 
 ### 54. Historical Absence Is Not Evidence Of Technical Absence
 
+A historical directory provides a bounded reference population; contemporary search results alone do not. Stratify a future sample by period, infrastructure, technical domain, language, prominence and migration arrangements. Record the denominator and missingness. Earlier reconciliation identified archival selection research by Thelwall and Vaughan (2004), Hale, Blank and Alexander (2017), and Huurdeman and colleagues (2015); bibliographic and claim-level authentication remains outstanding. None supplies a craft-specific retention rate.
+
 Apply the participation framework: surviving records are selected observations of past activity. Missing documentation cannot independently establish missing competence.
 
 **LCE04 — Selection (Hypothetical).** Two communities produce 500 tutorials each. Retention of 80% and 20% leaves 400 and 100 respectively. The second community accounts for 20% of surviving records despite producing half the original material.
@@ -482,9 +587,20 @@ Proposed record fields: population, selection mechanism, surviving records, unkn
 Expanded assessment fields: sampling frame; selection mechanism; language; access conditions; denominator; unknowns. Record unknown values explicitly; attach evidence at claim level. Do not assign a completion score in the absence of a defined task and evidence.
 
 
+**Operational specification (proposed).** Purpose: Archival Selection And Historical Participation Assessment.
+
+- Unit: Defined historical reference population.
+- Inputs: Historical directory or records, archival observations and selection factors.
+- Procedure: Compare retention and discovery within defined strata; retain denominators.
+- Output: Selection assessment with uncertainty.
+- Completion criterion: Population boundaries and permissible inferences recorded.
+- Limitation: Cannot infer undocumented participation.
+
 ## Part 10 — The New Information Environment
 
 ### 55. From Independent Websites To Platform-Mediated Discovery
+
+Distinguish retention failure, indexing failure, retrieval failure and evaluation failure. A surviving hyperlink, anchor text, blogroll, project reference or correction discussion can provide evidence of a missing resource without constituting recovery of the resource itself. Relational discovery should retain the source of the reference and the uncertainty of the inferred identity.
 
 Discovery can shift from direct links and directories to ranked interfaces. Compare actual retrieval routes and dependencies without assuming that all platform mediation is detrimental.
 
@@ -500,15 +616,23 @@ Multiple copies may improve availability but do not necessarily provide independ
 
 ### 58. Generated Content And The Apparent Abundance Of Information
 
+LCE06 is an illustrative distribution, not a validated classification system. Separate intellectual relationship (original, derivative, synthesis, unresolved), production method (human-authored, machine-assisted, generated, unknown), provenance, technical validation and publication authority. Generated and unverified are not equivalent; neither human authorship nor machine assistance independently determines reliability.
+
 Generated explanations may be useful, incorrect or incomplete. Their availability neither proves historical displacement nor establishes independent validation; both questions require evidence.
 
 ### 59. Finding Reliable Technical Knowledge Among More Search Results
+
+Proposed benchmark: six query families with four positions each (24 total): LCQ01 known historical publication; LCQ02 construction technique; LCQ03 troubleshooting; LCQ04 substitution; LCQ05 correction or revision; LCQ06 structural reasoning. Fix the query set and relevance criteria before testing. A controlled comparison uses a common corpus; an ecological comparison uses actual environments with potentially different coverage. Neither alone establishes historical deterioration.
+
+LCQ-M01 intended resource retrieval; M02 relevance; M03 original contribution identification; M04 provenance; M05 version; M06 independent source diversity; M07 duplicate burden; M08 technical completeness; M09 corrections and validation; M10 applicability; M11 time to useful information; M12 verification effort (all with LCQ- prefix). Report dimensions separately. Recall requires a known relevant population; undefined denominators remain undefined. No benchmark has been run.
 
 Evaluate retrieval against a defined question and independently assessed relevance. Include practitioner effort, correction availability and technical completeness, not just result count.
 
 Assess precision, recall where a defensible relevant set exists, time to first usable resource, provenance and technical completeness. Report unknown denominators rather than assigning zero recall. Compare equivalent tasks and retain counterexamples.
 
 ### 60. More Content Does Not Necessarily Mean More Knowledge
+
+Total discovery effort is search time plus screening, retrieval, verification and adaptation time. A faster initial response may shift rather than remove labour. This is a testable relationship to H07-Y and H12, not evidence that a particular system externalises workload.
 
 The quantity of documents and accessibility of original, usable knowledge can vary independently. This is a testable proposition, not a measured historical trend in this manuscript.
 
@@ -525,6 +649,15 @@ Proposed record fields: query, relevance, provenance, precision, recall, workloa
 Expanded assessment fields: query; matched task; relevant set; provenance; completeness; retrieval time; precision; recall limitations. Record unknown values explicitly; attach evidence at claim level. Do not assign a completion score in the absence of a defined task and evidence.
 
 
+**Operational specification (proposed).** Purpose: Contemporary Discovery And Information Quality Assessment.
+
+- Unit: Query and practitioner task.
+- Inputs: Fixed queries, corpus or environment, relevance criteria and provenance.
+- Procedure: Compare retrieval, duplicates, applicability and verification effort.
+- Output: Multidimensional discovery assessment.
+- Completion criterion: Conditions and limitations documented.
+- Limitation: Contemporary comparison does not prove historical decline.
+
 ## Part 11 — The Political Economy Of Preservation
 
 ### 61. Somebody Has To Keep The Website Running
@@ -532,6 +665,8 @@ Expanded assessment fields: query; matched task; relevant set; provenance; compl
 Maintenance includes renewals, backups, updates, security and responding to broken references. Recognise this work even when it is invisible to visitors.
 
 ### 62. The Cost Of Preserving Independent Technical Knowledge
+
+Extend LCE05 using constant assumed prices and undiscounted costs. Lifecycle cost equals initial recovery plus annual continuing costs plus transition costs. With 250 resources, 24 minutes each and £30 per hour, initial labour is £3,000. Six maintenance hours monthly at the same rate cost £2,160 annually; £40 monthly infrastructure costs £480 annually. Five years of continuing costs total £13,200; the partial five-year total is £16,200, or £64.80 per resource. Initial recovery is 18.5% of that total. Legal review, migration, accessibility, validation and contingency are excluded unless included in the assumptions. These are illustrative figures, not observed market rates.
 
 Estimate discovery, capture, permission review, description, storage and ongoing verification separately. A one-off capture budget is not a continuing stewardship budget.
 
@@ -542,6 +677,8 @@ LCE09 — hypothetical reconstruction: locating and restoring an authorised back
 Free access describes the user's price, not the cost of production or maintenance. Funding arrangements should make those costs visible without assuming every resource needs a paywall.
 
 ### 64. Commercial Value And Uncompensated Preservation Labour
+
+Separate original development, documentation, preservation, avoided redevelopment and compensation actually received. LCE09 compares £90 restoration with £360 redevelopment under equivalent outcomes. If restoration succeeds with probability p and failure requires full redevelopment, expected cost is £90 + (1−p) × £360. Restoration first is cheaper in expectation when p exceeds 25%. This assumes no partial recovery benefit or additional transition cost. Avoided cost is not a licence valuation or evidence of payment.
 
 A maintained archive may support downstream commercial activity. Establish actual utilisation and benefit before attributing value extraction to a particular organisation.
 
@@ -554,6 +691,8 @@ Possible arrangements include voluntary succession, institutional deposit and co
 CD10 and CD11 route lifecycle costs and dependency assessment. A steward needs documented storage, software, hardware, restoration and succession arrangements. A backup that cannot be restored is not evidence of operational continuity.
 
 ### 66. Preservation As Continuing Intellectual Work
+
+The original LCLAB categories retain their labels. Discovery includes identification; authentication includes identity assessment; permission review includes contextual restrictions; capture includes authorised retrieval; dependency recovery includes relational reconstruction; format assessment includes conversion; version reconciliation includes comparison; provenance includes attribution; metadata includes descriptive maintenance; indexing includes retrieval maintenance; validation includes implementation evidence; accessibility includes accessible representations; storage includes infrastructure administration; security includes review; corrections include continuing editorial work; governance and succession include community support. Record who performs, funds and benefits from each activity.
 
 Cataloguing, version reconciliation and technical validation require judgement. Preservation should be recognised as intellectual work rather than an automatic consequence of storage.
 
@@ -585,6 +724,15 @@ Proposed record fields: activity, hours, cost, funding, responsibility, review. 
 Expanded assessment fields: activity; hours; rate; direct costs; recurring costs; funding; responsible steward; review date. Record unknown values explicitly; attach evidence at claim level. Do not assign a completion score in the absence of a defined task and evidence.
 
 
+**Operational specification (proposed).** Purpose: Preservation Labour And Sustainability Register.
+
+- Unit: Preservation operation or collection.
+- Inputs: Labour, infrastructure, validation, funding and maintenance assumptions.
+- Procedure: Calculate lifecycle costs and compare equivalent outcomes; identify responsible actors.
+- Output: Cost and labour distribution record.
+- Completion criterion: Assumptions and cost boundaries recorded.
+- Limitation: Cost is not intellectual property valuation.
+
 ## Part 12 — Preservation Without Appropriation
 
 ### 67. The Right To Retain And The Right To Withdraw
@@ -599,6 +747,8 @@ Historical public availability does not resolve every subsequent disclosure ques
 
 ### 69. Copyright, Permission And Historical Preservation
 
+Assess the applicable licence, consent, statutory basis or other authority for the particular operation, version, actor, purpose and jurisdiction. Record conditions, recipients, retention and review. Proposed states are authorised, conditional, restricted, unresolved, disputed and not applicable. An unresolved assessment is not a legal adjudication. A conservative system may defer operations until authority is established, subject to applicable duties and governed exceptions.
+
 Preservation exceptions, licences and contractual conditions depend on jurisdiction and operation. Obtain appropriate legal assessment rather than assume that historical interest creates a universal copying entitlement.
 
 Record applicable rights and permissions for each operation. Metadata-only indexing may be appropriate where copying a commercial pattern is not authorised, but metadata can itself contain personal or protected information. Legal conclusions require jurisdiction-specific assessment.
@@ -610,6 +760,8 @@ Retain chosen attribution where appropriate without linking it to a legal identi
 Preserve a contributor's chosen attribution where appropriate. Do not infer a civil identity from a pseudonym or connect separate identities merely because the archive makes that technically possible. Historical recovery need not require personal exposure.
 
 ### 71. Archiving Is Not Authorisation For Every Subsequent Use
+
+Proposed operation vocabulary: LCOP01 identification; LCOP02 metadata retention; LCOP03 indexing; LCOP04 retrieval; LCOP05 archival copying; LCOP06 format migration; LCOP07 annotation; LCOP08 republication; LCOP09 redistribution; LCOP10 computational analysis; LCOP11 embeddings; LCOP12 training; LCOP13 commercial utilisation; LCOP14 third-party disclosure; LCOP15 continuing retention; LCOP16 withdrawal and deletion. Map LCD01 to OP01/03, LCD02 to OP02, LCD03 to OP05/15, LCD04 to OP04, LCD05 to OP08, LCD06 to OP09/14, LCD07 to OP06/07, LCD08 to OP10/11, LCD09 to OP12 and LCD10 to OP13. OP16 is a separate lifecycle operation. All OP references use the LCOP prefix. Preservation does not require public disclosure or civil identity attribution; withdrawal cannot guarantee control of every independently held copy.
 
 Distinguish contribution E1, collection E2, authorisation E3, utilisation E4 and benefit E5. Evidence of preservation does not establish model training or commercial utilisation.
 
@@ -639,6 +791,15 @@ Proposed record fields: operation, authority, permission, restriction, withdrawa
 Expanded assessment fields: operation; authority; audience; retention; restrictions; withdrawal; review conditions. Record unknown values explicitly; attach evidence at claim level. Do not assign a completion score in the absence of a defined task and evidence.
 
 
+**Operational specification (proposed).** Purpose: Preservation Permissions And Contextual Authority Register.
+
+- Unit: Resource version, operation and actor.
+- Inputs: Rights information, contextual conditions and intended purpose.
+- Procedure: Assess authority, restrictions, scope and review requirements.
+- Output: Operation-specific permissions decision.
+- Completion criterion: Basis established or unresolved authority recorded.
+- Limitation: Does not adjudicate legal disputes.
+
 ## Part 13 — Reindexing The Commons
 
 ### 73. Recovering Independent Routes To Technical Knowledge
@@ -663,11 +824,15 @@ Open formats and documented interfaces can reduce dependence on a single provide
 
 ### 77. Independent Archives And Practitioner-Directed Infrastructure
 
+Practical autonomy requires legal permission, technical possibility, practical capacity and continuing authority. The archive itself has software, hardware, format, funding and stewardship dependencies. An export must be tested for reconstruction of relationships, not merely record counts. Candidate standards for assessment include Dublin Core, W3C PROV, SKOS, PREMIS, WARC, BagIt, ODRL, SPDX, WCAG and RSS/Atom. Their versions, suitability and implementation remain unverified. A checksum does not establish technical correctness; a rights expression does not establish legal authority.
+
 Develop requirements for export, accessible formats, backups, restoration tests and governance. No particular implementation has been tested or selected here.
 
 CD12 and the Digital Charkha route selective context retrieval into practitioner-directed computation. Use deterministic tools for defined calculations and optional model assistance only where appropriate. The architecture remains conceptual and requirements-stage, not a validated prototype.
 
 ### 78. From Historical Recovery To Continuing Stewardship
+
+Digital Charkha inheritance remains at concept and requirements scope (DC0–DC1). Context selection C = sigma(K,T,S,G) must respect task, project state, dependencies and governing conditions. A candidate acceptance scenario retrieves the historical tutorial, identifies its version and chart dependencies, assesses authority, performs a bounded deterministic stitch-count check, retains the original and proposed correction separately, and returns the decision to the practitioner. No prototype or physical validation is claimed.
 
 Recovery becomes sustainable when responsibility, review intervals, resources and succession are established. Record what remains uncertain and who may authorise changes.
 
@@ -703,6 +868,15 @@ Proposed record fields: identifier, metadata, interoperability, dependencies, st
 Expanded assessment fields: resource identity; portable formats; dependencies; backup; restoration; security; accessibility; succession. Record unknown values explicitly; attach evidence at claim level. Do not assign a completion score in the absence of a defined task and evidence.
 
 
+**Operational specification (proposed).** Purpose: Independent Preservation And Reindexing Architecture Assessment.
+
+- Unit: Collection and supporting infrastructure.
+- Inputs: Resource identities, dependencies, permissions and practitioner requirements.
+- Procedure: Apply sixteen requirements and acceptance conditions.
+- Output: Traceable architecture and validation specification.
+- Completion criterion: Responsibilities and residual risks documented.
+- Limitation: Requirements are not implementation evidence.
+
 ## Part 14 — We Should Not Have To Lose It Twice
 
 ### 79. What The Lost Craft Internet Can Teach Us
@@ -723,6 +897,8 @@ Prioritise at-risk resources, critical dependencies, corrections and provenance 
 
 ### 83. Independent Knowledge, Continuing Maintenance And Collective Authority
 
+The E1–E5 framework distinguishes contribution, collection, authorisation, utilisation and benefit. Each requires its own evidence. The preservation argument does not establish that a particular AI developer collected or trained on any of these resources. H05, H06, H08, H09 and H12 remain principal hypotheses, with H01, H03, H07 and H10 supporting. The manuscript develops ways to investigate them rather than declaring them proved.
+
 The objective is reliable discovery and retention under practitioner authority, not maximal accumulation. The infrastructure should remain accountable to those whose work it supports.
 
 ### 84. Somebody Had Already Worked Out How To Do That
@@ -737,6 +913,15 @@ Proposed record fields: finding, evidence, counterevidence, limitation, next act
 
 Expanded assessment fields: claim; evidence; counterevidence; technical consequence; limitation; next action; responsible steward. Record unknown values explicitly; attach evidence at claim level. Do not assign a completion score in the absence of a defined task and evidence.
 
+
+**Operational specification (proposed).** Purpose: Independent Craft Knowledge Preservation Synthesis Framework.
+
+- Unit: Integrated finding or hypothesis.
+- Inputs: Outputs of LC01–12, evidence status and unresolved obligations.
+- Procedure: Separate documentary findings, deductions, examples, hypotheses and requirements; route downstream.
+- Output: Bounded synthesis and residual register.
+- Completion criterion: Every claim has a basis and limitation.
+- Limitation: Synthesis does not close empirical obligations.
 
 ## Historical Case Leads
 
@@ -846,6 +1031,28 @@ Candidate leads only; historical cases and source details require authentication
 - LCT59 — OSHWA open hardware definition
 - LCT60 — W3C accessibility guidance
 
+## Reconciliation Documentary Leads
+
+The following locators were inherited from the reconciliation discussion. They have not been directly authenticated in this generation session; retain as leads (SV00) until the relevant inspection is recorded. Earlier reported retrieval is not a substitute for accessible source evidence. The historical capture and binding discussion were reportedly unsuccessful retrievals. No permanent destruction is inferred.
+
+| Existing Category Route | Documentary Lead |
+|---|---|
+| LCT02, LCT24 | [GeoCities](https://wiki.archiveteam.org/index.php/GeoCities) |
+| LCT04 | [Yahoo Groups](https://wiki.archiveteam.org/index.php/Yahoo%21_Groups) |
+| LCT05 | [Craftster catalogue](https://www.ravelry.com/patterns/sources/craftster/patterns) |
+| LCT07, LCT41 | [Lettuce Craft participant account](https://wittychild.ca/tag/lettucecraft/) |
+| LCT41 | [Photobucket discussion](https://towersstreet.com/talk/threads/photobucket-image-hosting.4445/) |
+| LCT41 | [Missing quilting photographs](https://www.quiltingboard.com/qb-help-center-f27/tutorials-missing-pictures-t290847.html) |
+| LCT41, LCT42 | [Binding tutorial recovery](https://forum.lettucecraft.com/t/mare-mares-binding-tutorial-from-the-bad-place/15452) |
+| LCT41, LCT42, LCT54 | [Illusion shawl republication](https://forum.lettucecraft.com/t/illusion-shawl-formula/6843) |
+| LCT42 | [Historical chart tutorial capture](https://web.archive.org/web/20150108210839/http://www.craftster.org/forum/index.php?topic=252020.0) |
+| LCT41, LCT42 | [Mobile republication](https://forum.lettucecraft.com/t/puffy-cloud-and-hearts-mobile-tutorial/28430) |
+| LCT41, LCT42 | [Calendar republication](https://forum.lettucecraft.com/t/family-birthday-wall-calendar-tutorial/28432) |
+| LCT13 | [Pew digital decay study](https://www.pewresearch.org/data-labs/2024/05/17/when-online-content-disappears/) |
+| LCT17 | [RFC 9110](https://datatracker.ietf.org/doc/html/rfc9110) |
+
+Additional bibliographic leads: Thelwall and Vaughan (2004), Hale, Blank and Alexander (2017), Huurdeman et al. (2015), archive retrieval bias research (LCT20/43), and the Digital Preservation Coalition Digital Preservation Handbook (LCT25). Exact bibliographic identities and claim-level support require confirmation.
+
 ## Candidate Failure Modes
 
 Proposed safeguards for downstream engineering.
@@ -920,6 +1127,10 @@ historical_resource:
   uncertainty: null
   sources: null
   verification_status: null
+  identity: null
+  capture_history: null
+  typed_dependencies: null
+  operation_permissions: null
 ```
 
 ```yaml
@@ -935,6 +1146,11 @@ infrastructure_loss_event:
   documented_loss: null
   sources: null
   verification_status: null
+  event_chronology: null
+  documentary_basis: null
+  alternative_explanations: null
+  community_continuation: null
+  unresolved_losses: null
 ```
 
 ```yaml
@@ -950,6 +1166,10 @@ technical_preservation_assessment:
   permissions: null
   stewardship: null
   uncertainty: null
+  task_criticality: null
+  implementation_conditions: null
+  consistency_findings: null
+  version_specific_validation: null
 ```
 
 ```yaml
@@ -969,6 +1189,10 @@ independent_index_record:
   next_review: null
   steward: null
   uncertainty: null
+  referential_observations: null
+  accessibility: null
+  terminology: null
+  reversible_deduplication: null
 ```
 
 ## Preservation Infrastructure Requirements
@@ -992,6 +1216,30 @@ Proposed requirements, not implemented capabilities.
 - LCREQ15 — Succession And Governance
 - LCREQ16 — Practitioner Authority Over Additional Utilisation
 
+
+**Proposed Acceptance Conditions**
+
+| Requirement | Acceptance Condition |
+|---|---|
+| LCREQ01 | Resource remains identifiable after location change |
+| LCREQ02 | Evidence and corrections resolve to applicable version |
+| LCREQ03 | Necessary relationships can be recorded and retrieved |
+| LCREQ04 | Missing essential components are identified |
+| LCREQ05 | Merge can be reversed without losing provenance |
+| LCREQ06 | Independent application can interpret export |
+| LCREQ07 | Authorised material retrievable without original provider |
+| LCREQ08 | Defined access policy prevents unauthorised operations |
+| LCREQ09 | Metadata indexing without compulsory full-content ingestion |
+| LCREQ10 | Practitioners can correct terminology and classification |
+| LCREQ11 | Historical versions and corrections remain distinguishable |
+| LCREQ12 | Defined accessibility requirements satisfied |
+| LCREQ13 | Security responsibilities and updates documented and assessed |
+| LCREQ14 | Restoration reproduces required resources and relationships |
+| LCREQ15 | Responsibility and authority transferable appropriately |
+| LCREQ16 | Additional operations require applicable authority assessment |
+
+These conditions require later testing; none is an implemented capability.
+
 ```yaml
 technical_recoverability:
   identifier: null
@@ -1008,6 +1256,9 @@ technical_recoverability:
   redevelopment_requirements: null
   operational_completeness: null
   uncertainty: null
+  validated_substitutions: null
+  recovery_stopping_conditions: null
+  expected_cost_comparison: null
 ```
 
 ```yaml
@@ -1027,6 +1278,11 @@ preservation_stewardship:
   succession_arrangements: null
   permissions_review: null
   unresolved_risks: null
+  responsible_authority: null
+  trust_boundaries: null
+  restoration_evidence: null
+  security_review: null
+  transition_costs: null
 ```
 
 ## Preservation Workflow
@@ -1034,7 +1290,7 @@ preservation_stewardship:
 Identify → establish identity → assess access → locate representations → identify dependencies → reconcile versions → assess permissions → preserve permitted material → index → record uncertainty → validate where appropriate → establish stewardship.
 
 ## 🌌 Constellations
-🗃️ 🧶 🕸️ 💾 🧿 — independent technical knowledge, historical recoverability and continuing stewardship.
+🧶 🕸️ 🧿 🛠️ ♻️ — independent technical knowledge, historical recoverability and continuing stewardship.
 
 ---
 
