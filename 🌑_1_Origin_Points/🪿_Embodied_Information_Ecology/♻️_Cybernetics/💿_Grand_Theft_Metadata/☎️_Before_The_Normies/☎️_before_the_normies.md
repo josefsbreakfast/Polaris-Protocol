@@ -3,6 +3,32 @@
 *A cultural history of networked computing, its original populations, competing aspirations and the conventions through which people learned to live together online.*
 
 <!--
+## Documentary Corrective Pass III — 2026-12-29
+Latest same-day checkpoint; earlier registers retained as historical records. Baseline: 183738 bytes. This pass adds targeted documentary research and integration, not independent closure of entire programmes.
+- [~] R06 / BTNGC.11 — FidoNet historical economics, Policy 4 sections 1–2 and British LETS Forum operator history integrated. Initial research broadened; representative tariffs, population denominators, accessibility, comparative international practice and complaint outcomes outstanding.
+- [~] R07 / BTNGC.12 — Usenet reorganisation secondary account, IRC founder recollection and Herring 1999 abstract integrated; independent archive recovery, full-text study review, list-specific social histories and multilingual participation outstanding.
+- [~] R08 / BTNGC.13 — initial documentary pass undertaken: 1978 and 1994 historical accounts, RFC 2635 indexed text, original CAN-SPAM Act section 2, indexed original PECR regulation 22 and Directive 2002/58/EC article 13. Terminological first-use chronology, filtering history, quantified costs, original event archives and regulatory outcomes outstanding.
+- [~] R09 / BTNGC.14 — initial documentary pass undertaken: RFC 1087 and selected RFC 1855 sections inspected; FidoNet policy compared. Earlier community-specific documents, actual compliance, governance outcomes and accessibility remain open.
+- [~] R13 / BTNGC.18 — Herring 1999 two-case study abstract provides historical evidence lead and limited integration; no prevalence or causal estimate inferred.
+- [~] BTNGC.29–32 — selective source checks, chronology, historical legal context and claim attribution advanced. Publisher full article and direct UK statutory page openings failed; indexed excerpts used explicitly, no full-text certification. RFC Editor RFC 2635 opening failed; IETF indexed excerpt available. No PDF analysed in this pass.
+- [x] BTNGC.38 — current Markdown/TXT mirrors byte-identical (validated at generation).
+R01–R05 initial thematic passes remain recorded; R06–R09 targeted documentary work undertaken, full scope not certified. R10–R17 initial research outstanding, with selected earlier material and R13 lead. R01.2h, R03.04, R05-GC and competing R05-E entries 2491–2550 remain open. RX, EDU, NS05, V, I and GC registers retained. Evidence-closed programmes: 0. Contextual high-water mark 2550; next entry 2551; no new identifiers allocated. Resume R10–R12, alongside unresolved R06–R09 source recovery and R05-E reconciliation. Repository not modified.
+-->
+
+<!--
+## Documentary Corrective Pass II — 2026-12-29
+This later same-day checkpoint supersedes status statements in earlier registers, which are retained verbatim for provenance. Baseline: 166851-byte corrective manuscript. No contextual identifiers allocated.
+- [~] R01.2h — published 61-page article recovered via secondary host; selected introduction, methods, Tables IV–VI discussion and conclusion examined. Full sequential reading, supplement, replication and table-image verification outstanding. Screenshot retrieval failed.
+- [~] R03.04 / BTNGC.05 — substantive historical account integrated: Computer Board, 1983 funding decision, 1984 launch, governance, financing, protocol transition and international links. Original predecessor inventory, funding records, participant list and period-specific policy verification outstanding.
+- [~] R05-GC / BTNGC.01 — original grouped scope recovered from earlier conversation: .01–.02 BBC; .03–.05 Sinclair/Commodore markets; .06–.07 schools/households; .08 gaming; .09–.11 gendered marketing, participation and intergenerational distribution. All groups represented in baseline. Verbatim individual task descriptions and competing entries 2491–2550 not recovered; BTNGC.02 remains open. Do not treat grouped scope as exact original wording.
+- [~] R06 / BTNGC.11 — first documentary batch: Community Memory, CBBS, FidoNet governance. Tariffs, population evidence, international comparison, social life and documented harm remain open.
+- [~] R07 / BTNGC.12 — first documentary batch: RFC 850, 1036, 1580 and 1459; governance comparison. Community archives, population studies, harm, migration and multilingual participation outstanding.
+- [~] BTNGC.29–30, .32 — selected claim-level documentary integration; not whole-manuscript verification.
+- [x] BTNGC.38 — current Markdown/TXT mirror byte equality checked.
+Core initial thematic passes previously recorded: R01–R05; R06–R07 now documentary work begun, not certified as full initial passes. R08–R17 remain outstanding. Evidence-closed programmes: 0. Contextual high-water mark: 2550; next entry: 2551. No register reconciliation by invented entries. Repository not modified. Resume R05-E recovery and R06–R07 completion, then R08–R09.
+-->
+
+<!--
 ## Current Corrective Integration Register — 2026-12-29
 Supersedes live status instructions dated 28 December; those registers remain preserved as historical snapshots. Baseline: supplied 28 December manuscript. Additive conceptual integration across all 17 programmes; selected source checks only. No new contextual identifiers allocated. R06–R17 initial thematic research remains outstanding; editorial additions do not certify research completion. R01.2h full text, R03.04 historical JANET, R05-GC and duplicate R05-E remain outstanding. No evidence-closed programme. Original R01 aliases retained. RX01–04 (238 proposed obligations), EDU (40), NS05 (13), V01–V10, I01–I12 and GC-A–GC-H remain subject to reconciliation; overlaps not counted as unique obligations.
 
@@ -459,6 +485,21 @@ Feigenbaum and Gross's 2024 article reports that American telephone switching au
 | Automation | Incumbent workers, prospective entrants and occupational changes |
 | Affordability | Rental, installation and call charges relative to disposable resources |
 
+### 🔬 The Distribution Of Displacement Across Working Lives
+
+The published study by Feigenbaum and Gross (2024), pp. 1879–1939, is now available for closer examination. In its linked-census analysis, exposure to dial conversion was associated with an estimated eight-percentage-point reduction in the likelihood that incumbent operators would still be operators ten years later. For those aged 26 or over at baseline, the estimated reduction in subsequent employment was about seven percentage points (Tables IV–V, pp. 1909–1914). These are comparative estimates, not the percentage of all operators who lost their jobs. The authors' separate analysis of later entrants identifies adjustment through other occupations. Their occupation scores approximate earnings using occupational median income; they are not direct longitudinal measurements of individual pay.
+
+[Published article, DOI](https://doi.org/10.1093/qje/qjae005); [retrieved full-article copy](https://gwern.net/doc/economics/automation/2024-feigenbaum.pdf). Selected passages reviewed; appendix and complete sequential review outstanding.
+
+| Outcome To Distinguish | Why It Matters |
+|---|---|
+| Retention Of The Original Occupation | Continuity Of Specialist Work |
+| Employment In Another Occupation | Employment Without Necessarily Preserving Expertise Or Status |
+| Exit From Employment | Lost Access To Independent Earnings |
+| Employment Of Later Entrants | Adjustment Of The Labour Market Rather Than Restoration Of Individual Careers |
+
+These are different policy outcomes. An institution evaluating automation through aggregate employment alone may miss the loss of a particular population's accumulated expertise. Conversely, a disappearance of the old occupation does not establish that future generations cannot find meaningful employment. The American study is evidence about its own historical setting; British telecommunications restructuring and present-day AI require separate investigation.
+
 ### 🔐 Independent Communication And Practical Protection
 
 Access to a household telephone can be conditional upon the account holder's consent, shared space and the ability to converse privately. Public facilities may permit communication independently of those arrangements. Directories, shared lines, billing and operator assistance each raise different questions about discoverability and confidentiality. The historical inquiry should recover actual arrangements for unlisted numbers, accessible equipment, complaints and unwanted calls, and ask whether the available remedy required the recipient to incur further costs or withdraw from ordinary communications. The distribution of protective work is part of the economic history, not an appendix to it.
@@ -567,6 +608,25 @@ JANET is important to the British history of academic access, but R03.04 remains
 ### 🎓 JANET, Institutional Access And Network Governance
 
 Jisc's published connection policy identifies Janet as a network serving UK education, research and other public-sector purposes and distinguishes the arrangements under which connected organisations provide connectivity to other populations. This contemporary document illustrates why the connection of an institution and an individual's entitlement to use its network are separate matters. It is not evidence of the original network's access rules. [Jisc, Janet Network Connection Policy](https://www.jisc.ac.uk/janet/policies/connection). The historical work under R03.04 must still recover predecessors, initial participating institutions, funding, technical transitions and period-specific policies.
+
+### 🎓 From Regional Provision To A National Academic Network
+
+A historical account published in the BMJ in 1999, [NHSnet—learning from academia](https://pmc.ncbi.nlm.nih.gov/articles/PMC1114843/), places JANET in the context of the Computer Board established in 1966. Investment in shared computing and separate academic networks preceded the decision in 1983 to finance a national network. JANET formally began on 1 April 1984. Its founding arrangements included common technical requirements, central funding without institutional connection or traffic charges, and local responsibility for system security. The retrospective also records subsequent changes in charging policy; the original arrangement should not be treated as an unchanging feature.
+
+| Period | Development | Evidence |
+|---|---|---|
+| 1966 | Computer Board established | BMJ retrospective |
+| 1975 | Investment and coordination recommended | BMJ retrospective |
+| 1983 | National network funding agreed | BMJ retrospective |
+| 1984 | JANET formally established | BMJ retrospective |
+| 1991 | IP pilot introduced alongside earlier X.25 provision | [Historical account](https://h2g2.com/approved_entry/A3126205) |
+| 1993 | X.25 and IP services, international links and SuperJANET development documented | [RIPE 16 minutes](https://www.ripe.net/meetings/ripe-meetings/ripe-16/) |
+
+The contemporary RIPE account is particularly useful because it records overlapping services rather than an instantaneous replacement of one networking tradition by another. The chronology remains selective; individual institutional connection dates and original funding documentation require further research.
+
+The funding model gives practical substance to the financial cost of curiosity. Where an institution does not face a marginal charge for each communication, the financial conditions for experimentation differ from those of a household paying for metered calls. This is a comparison of incentives, not evidence that every academic user enjoyed unrestricted access. A national network could enable communication across institutions while those institutions retained responsibility for accounts, local infrastructure and information protection.
+
+The later comparison with NHSnet also exposes a boundary to the transfer of governance arrangements. A model designed for academic collaboration cannot be assumed appropriate for confidential clinical records. The purpose and sensitivity of information, the distribution of technical expertise and the consequences of failure matter alongside network capacity.
 
 ### 🧶 Networks, Standards And The Labour Of Interoperability
 
@@ -788,6 +848,56 @@ FidoNet supplies a specific route into the history of inter-board communication;
 
 A community does not need an audience-growth strategy to be worth maintaining. The question of who absorbs the cost of sustaining recreational infrastructure belongs to the cultural history of these environments. R06 requires a documentary chronology, independent community cases and evidence of participation; these additions establish the analytical comparison, not completion of that programme.
 
+### ☎️ Public Terminals And The Hobbyist Bulletin Board
+
+The [Computer History Museum's account of early online communities](https://www.computerhistory.org/revolution/the-web/20/377) identifies Community Memory in 1973 as an early public-facing forum and describes social features in the PLATO educational system during the same period. Neither depended upon every participant owning a domestic computer. These cases complicate any history that equates the first online community with the first hobbyist dial-up board.
+
+Ward Christensen and Randy Suess developed CBBS in Chicago in 1978. Their project was described in the November 1978 issue of Byte; the [IEEE Spectrum historical account](https://spectrum.ieee.org/bulletin-board-system-bbs-history/pioneers-of-cyberspace-welcome-screens-from-various-computer-bulletin-board-systems-show-their-operators-wild-creativity) identifies its roots in amateur computing and the exchange of knowledge between hobbyists. The original article remains a retrieval target. This is not an assertion of an absolute first across every definition of electronic bulletin board.
+
+| Environment | Access Arrangement | Historical Question |
+|---|---|---|
+| Community Memory | Publicly located terminals | Who could participate without owning equipment? |
+| PLATO | Educational computing infrastructure | How did learning environments acquire social purposes? |
+| CBBS | Hobbyist-hosted dial-up system | Who paid for and maintained the shared resource? |
+
+The contrast matters because each arrangement distributes the cost of becoming Online differently. A publicly accessible terminal can reduce ownership barriers, but its physical location and opening hours still shape participation. A private board can support independent experimentation, while access depends on equipment, connectivity and the host's arrangements.
+
+### 🧶 FidoNet And Distributed Community Governance
+
+The [archived FidoNet Policy 4 text](https://meatballwiki.org/wiki/FidonetPolicyFour), dated 9 June 1989, describes a network growing from informal exchanges in 1984 into a system with geographically organised coordination and rules for participating operators. The document distinguishes the membership of the network from public access through individual boards. It also addresses local policy, communication responsibilities and disputes. A preserved policy text establishes the intended governance arrangements, not universal compliance; its archival provenance and implementation require further corroboration.
+
+This provides a useful counterexample to the assumption that distributed systems have no governance. A volunteer-operated network may require considerable administration precisely because no single institution owns every participating system. Local authority can coexist with shared rules, and a person may participate in a board without possessing the same rights or responsibilities as its operator.
+
+A community's technical topology does not establish its political constitution. Neither does volunteer status establish that its governance is adequate, safe or fair. The historical inquiry must still recover users' experiences, the costs of maintaining systems and the actual outcomes of disputes.
+
+### 💰 The Economics Of Maintaining A Digital Community
+
+Benj Edwards's [IEEE Spectrum history of bulletin boards](https://spectrum.ieee.org/bulletin-board-system-bbs-history/particle-6) describes the emergence of Fido networking in 1984 as a response to the isolation and expense of separate dial-up communities. Messages could wait on intermediary systems before onward transmission. Continuous connectivity was not a prerequisite for sustaining correspondence across distance.
+
+This is a material distinction from many contemporary services. The cost of maintaining a shared environment includes equipment, electricity, telecommunications and the time of those who maintain it. The distribution of those costs can determine who is able to sustain a community. A freely accessible bulletin board was not necessarily free to operate, and free admission did not necessarily eliminate the caller's telephone bill.
+
+### ☎️ A British Grassroots Case: LETS Forum
+
+The [LETS Forum operator's retrospective history](https://www.letsf.org.uk/forums/lets-forum-bbs-history-and-info/) records a free-access amateur bulletin board operating near Falmouth from April 1995 until 27 March 2002. It used an Atari ST and subsequently an Atari Falcon. Its principal subject was local exchange trading schemes and community initiatives; it also distributed public-domain and shareware material. It participated in FidoNet, NeST and LETSnet, and later continued discussion through Web-based forums.
+
+| Dimension | Historical Evidence |
+|---|---|
+| Equipment | Domestic Atari computers repurposed as community infrastructure |
+| Participation | No board admission charge reported; call costs not established |
+| Purpose | Local economic organisation and community information |
+| Connectivity | Participation in multiple amateur messaging networks |
+| Continuity | Later Web forum provision recorded by the operator |
+
+This is an attributed operator account, not a representative survey or independently audited financial history. It supplies a concrete example of recreational technical expertise sustaining a wider social purpose. A community did not need to maximise its audience in order to justify its existence. The historical Nerd Dividend inquiry should examine both the resources enabling such work and its value to the people who used it.
+
+### ⚖️ Distributed Responsibility And Confidentiality
+
+The archived [FidoNet Policy 4](https://region17.net/policy4a.html), dated 1989, describes volunteer operation and geographically organised administration. Sections 1.2 and 2.1 assign responsibilities to local operators and coordinators, including responsibility for traffic entering the wider network. Section 2.1.6 distinguishes the expectation of private correspondence from the technical possibility of access by intermediaries. The document also addresses disclosure and dispute procedures. Its account of more than 5,000 systems is an organisational self-report, not a count of individual users.
+
+The architecture therefore distributed responsibilities rather than eliminating them. An operator's ability to carry another person's correspondence did not, in the policy's own terms, confer unrestricted permission to disclose it. The existence of these rules does not establish compliance, enforcement consistency or the adequacy of available remedies. Those require actual complaint records and participant accounts.
+
+Language deserves similar attention: section 1.0 establishes English as the documentary language while encouraging translation. A shared administrative language may facilitate coordination while imposing additional burdens on participants who use other languages. The actual distribution of those burdens remains a historical question.
+
 ## 🕸️ Usenet, Mailing Lists And IRC
 
 Distributed discussion systems and real-time communication expanded the possibilities for communities organised around shared interests rather than geographical proximity.
@@ -819,6 +929,48 @@ These descriptions are simplified functional comparisons; implementation varies 
 ### 🌱 Ordinary Community Life And Cultural Migration
 
 The history should recover friendship, mutual assistance, shared humour, professional learning and creative collaboration alongside hostility and exclusion. Moderation records may disproportionately preserve disputes, while private correspondence may be unavailable or inappropriate to disclose. Gendered experiences, international participation and multilingual conventions require evidence drawn from more than prominent public incidents. An archive of messages is not an unrestricted licence to republish the private lives of their authors.
+
+### 📮 Usenet And The Documentary History Of Distributed Discussion
+
+[RFC 850](https://www.ietf.org/ietf-ftp/rfc/rfc850.html) (June 1983) and [RFC 1036](https://datatracker.ietf.org/doc/html/rfc1036) (December 1987) provide contemporary descriptions of Usenet message interchange. The earlier document addresses compatibility with electronic mail formats; the later one describes message fields, propagation and newsgroup administration. These are technical documents, not representative surveys of social conduct.
+
+They nevertheless establish a historical connection between the organisation of messages and the organisation of communities. Subject categories, distribution decisions and moderation arrangements shape who encounters a contribution. A technically deliverable message need not be welcome in every group. Conversely, an administrator's capacity to restrict distribution is not automatically a comprehensive mandate to adjudicate interpersonal harm.
+
+### 🧶 Mailing Lists And The Administration Of Membership
+
+[RFC 1580](https://datatracker.ietf.org/doc/rfc1580/) (March 1994) describes mailing-list resources and Usenet, including the availability of some BITNET list discussions through Usenet. [RFC 1739](https://datatracker.ietf.org/doc/html/rfc1739) (December 1994) provides further contemporary guidance on locating and using list services. The documents illustrate that the boundaries between services could be crossed without making their governance arrangements identical.
+
+A mailing list creates an administrative relationship between a participant, a subscriber population and the people operating the distribution service. The ability to subscribe, unsubscribe or submit a contribution is distinct from authority to determine membership or publication. These are questions for examining particular historical lists and their actual practices.
+
+### 🕸️ IRC And Real-Time Community Authority
+
+Oikarinen and Reed's [RFC 1459](https://datatracker.ietf.org/doc/rfc1459/) (May 1993) describes IRC as a system for text conversation, with servers, channels and distinct operator responsibilities. It recounts its development from chat associated with a bulletin board. The document is an historical technical description, not an IETF-endorsed Internet standard.
+
+Real-time communication creates different conditions for cultural transmission from correspondence that can be read later. Conversation can develop while participants are present; the absence of a participant at that moment may matter. Whether particular groups retained logs, how moderation worked in practice, and how relationships moved between services require independent historical records.
+
+| Service | Historical Documentary Anchor | Remaining Evidence |
+|---|---|---|
+| Usenet | RFC 850 and RFC 1036 | Community archives, participation, moderation outcomes |
+| Mailing Lists | RFC 1580 and RFC 1739 | Individual list histories, access policies, subscriber experiences |
+| IRC | RFC 1459 | Network and channel histories, cultural variation, documented harm |
+
+Technical documents help establish what arrangements were possible or prescribed. They cannot replace the history of how people lived with them.
+
+### 🧶 The Organisation Of Discussion And Its Cultural Consequences
+
+The [Living Internet account of Usenet's Great Renaming](https://www.livinginternet.com/u/ui_modern.htm) describes the restructuring of newsgroup categories from 1986 onwards as both an administrative and a contested cultural change. This secondary account is a starting point for recovering contemporary discussion, not a substitute for the original records. Classification decisions can affect what people find, which topics receive recognition and where administrators direct their maintenance effort.
+
+In his [retrospective history of IRC](https://www.mirc.com/history.html), Jarkko Oikarinen dates the project's origins to August 1988 and describes its development around OuluBox in Finland, followed by connections beyond Scandinavia. Read alongside RFC 1459, the account provides a bridge from local bulletin-board experimentation to internationally distributed real-time communication. Contributor recollection and protocol publication establish different kinds of evidence; neither establishes an exhaustive history of participation.
+
+### 🔬 Documented Gendered Harassment Before Social Media
+
+Susan Herring's [The Rhetorical Dynamics of Gender Harassment On-Line](https://doi.org/10.1080/019722499128466), *The Information Society*, 15(3), 151–167 (1999), compares two extended interactions, one in recreational IRC and another on an academic mailing list. The published abstract describes different mechanisms of exclusion: channel removal in IRC and linguistic intimidation in the list discussion. It also identifies the use of free-expression arguments to contest women's resistance to harassment.
+
+This is evidence of documented historical research into gendered harassment, not a prevalence survey. The full article, case selection, contextual details and methodological limitations require review before more specific findings are incorporated. The publisher's indexed abstract was accessible; the direct article opening failed in this pass.
+
+The comparison matters because technical controls and interpersonal influence are different sources of power. Removing an account from a channel is not identical to making participation sufficiently hostile that somebody leaves. An administrator may need to understand both forms of exclusion, rather than measuring only formal access restrictions. This is an analytical implication of the comparison, not a population-level causal finding.
+
+Freedom to express disagreement and entitlement to another person's continued participation are distinct propositions. Protection against harassment must also preserve legitimate criticism and proportionate opportunities to contest moderation decisions.
 
 ## 📮 Spam: An Early Contest Over Attention
 
@@ -873,6 +1025,33 @@ flowchart TD
 
 *Conceptual allocation model; no cost magnitude or causal effect is asserted.* The chronology of early messages, terminology, commercial controversies and jurisdiction-specific regulation remains an R08 research obligation.
 
+### 📮 A Documentary Chronology Of Unsolicited Communication
+
+| Date | Documentary Anchor | Evidential Boundary |
+|---|---|---|
+| 1978 | [Computer History Museum account of DEC's ARPANET promotional message](https://www.computerhistory.org/tdih/May/03/) | Widely documented early case; absolute priority and recipient counts not asserted |
+| 1989 | [RFC 1087, Ethics and the Internet](https://www.rfc-editor.org/info/rfc1087/) | Institutional recognition of resource misuse and disruption; not a spam-specific statute |
+| 1994 | [Trust and Safety Foundation retrospective on commercial Usenet postings](https://www.trustandsafetyfoundation.org/blog/blog/usenet-has-to-figure-out-how-to-deal-with-spam-april-1994) | Secondary account of community and provider responses; original archives outstanding |
+| 1995 | [RFC 1855, Netiquette Guidelines](https://www.rfc-editor.org/info/rfc1855/) | Informational guidance, not a compliance survey |
+| 1999 | [RFC 2635, DON'T SPEW](https://datatracker.ietf.org/doc/html/rfc2635.html) | Indexed text on mass unsolicited communication; full sequential review outstanding |
+| 2002 | [Directive 2002/58/EC, Article 13](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32002L0058) | Historical European direct-marketing framework; national implementation varies |
+| 2003 | [Original UK PECR, Regulation 22](https://www.legislation.gov.uk/uksi/2003/2426/regulation/22/made) | Indexed original provision on unsolicited direct marketing to individual subscribers; exceptions and amendments require separate review |
+| 2003 | [US CAN-SPAM Act, Public Law 108-187](https://www.govinfo.gov/content/pkg/PLAW-108publ187/html/PLAW-108publ187.htm) | Original federal statute; subsequent implementation and outcomes require separate review |
+
+The 1978 and 1994 cases concern distinct infrastructures and historical expectations. The former involved an early research network; the latter concerned distributed public discussion. The retrospective accounts establish historically documented controversies, not the first possible instances of unsolicited communication. The origins of the term spam itself remain a separate research obligation.
+
+### 💰 When Transferred Costs Became A Legislative Concern
+
+Section 2(a)(3), (4) and (6) of the original American CAN-SPAM Act identifies recipient expenditure, degradation of the usefulness of email and costs to providers and institutions. Of particular importance is the recognition that unwanted traffic can make wanted correspondence harder to identify. The statute's contemporary findings are evidence of legislative recognition, not independently verified contemporary traffic estimates or proof that the enacted rules subsequently resolved those costs.
+
+A protective intervention can itself have costs. A recipient who discards legitimate correspondence in an effort to avoid unwanted material may lose something valuable. An institution that introduces filtering must consider both unwanted material that gets through and wanted material that is incorrectly excluded. These are separate evaluation dimensions; neither follows simply from the amount of material removed.
+
+### ⚖️ Different Regulatory Arrangements
+
+Article 13 of Directive 2002/58/EC and the original British PECR regulation 22 provide historical examples of consent-based restrictions on electronic direct marketing, subject to scope and exceptions. The American statute provides a distinct federal framework. These historical sources should not be used interchangeably or treated as current comprehensive legal advice. This pass checked the indexed European and British texts and the original American congressional findings; a detailed comparison of exceptions, operative provisions, enforcement and amendments remains outstanding.
+
+The historical question is how protective duties came to be distributed between senders, operators and recipients. The presence of a remedy on paper is distinct from its accessibility, timeliness and effectiveness. Nor does a commercial-message rule independently establish the legal treatment of other unwanted interpersonal contact.
+
 ## ⚖️ Netiquette: Learning To Live Together Online
 
 Networked communities developed informal conventions because technical connectivity did not independently produce social cooperation. Being able to send a message did not establish when it was appropriate to send one, how to address another participant or what constituted an acceptable use of shared resources.
@@ -901,6 +1080,32 @@ Sally Hambridge's October 1995 [RFC 1855, Netiquette Guidelines](https://www.rfc
 ### ⚖️ From Guidance To Accountable Intervention
 
 A newcomer unfamiliar with quoting conventions, a participant disagreeing with a local norm and a person deliberately violating another's boundaries present different governance questions. A proportionate response requires attention to conduct, context, actual consequences and the authority of the intervening body. Local moderation may resolve a dispute without addressing harm beyond the service. Individual blocking may reduce exposure while leaving responsibility and wider safety unresolved. Historical research should recover actual procedures for notice, correction, appeal and escalation, and distinguish a published policy from its implementation.
+
+### 📙 Documentary Evidence Of Network Ethics In The 1980s
+
+The Internet Activities Board's [RFC 1087, Ethics and the Internet](https://www.rfc-editor.org/info/rfc1087/), January 1989, supplies a contemporary documentary anchor for institutional expectations before the mass Web. It identifies unauthorised access, interference with intended use, resource waste, information-integrity damage and privacy violations as unacceptable intentional conduct. It also discusses the responsibility of researchers to exercise care in experiments affecting shared infrastructure.
+
+The document reflects the public-investment and research context of its period. It is an institutional policy statement, not a statute or an empirical account of compliance. Its significance here is that responsible experimentation and privacy were already articulated concerns. Technical curiosity was not being treated as a general exemption from responsibility for effects on other users.
+
+### 🗝️ Privacy, Consent And Administrator Responsibilities In 1995
+
+Sally Hambridge's [RFC 1855](https://www.rfc-editor.org/info/rfc1855/) distinguishes individual correspondence, group communication and information services. Sections 2.1.1, 4.1 and 4.2 provide examples of expectations concerning permission to republish personal correspondence, respect for pseudonyms, restraint in requesting personal details and notification of intended publication of information collected from users. The document also addresses service administrators and their responsibility for clear policies and maintained information.
+
+These provisions demonstrate historically articulated expectations, not universal practice or an enforceable modern privacy code. The warning that correspondence may not be technically confidential does not negate the expectation that other people should respect its intended audience.
+
+### ⚖️ From Shared Conventions To Protective Responsibility
+
+| Documentary Context | Form Of Governance | Evidential Limitation |
+|---|---|---|
+| RFC 1087 (1989) | Institutional ethics and responsible resource use | Not a statute or a record of enforcement |
+| FidoNet Policy 4 (1989) | Distributed community administration and operator responsibility | Policy text does not establish actual complaint outcomes |
+| RFC 1855 (1995) | Guidance for participants and administrators | Informational, not a binding universal code |
+| RFC 2635 (1999) | Guidance concerning unsolicited mass communication | Full historical implementation review outstanding |
+| 2002–2003 legislation | Jurisdiction-specific legal duties concerning direct marketing | Effectiveness and subsequent legal development require evidence |
+
+These arrangements overlap and are not successive replacements for one another. Informal conventions may help people learn how to participate; institutional arrangements may help resolve disputes; law can establish obligations beyond those voluntarily adopted by a community. Each can fail in a different way.
+
+The historical task is to investigate how these layers interacted in practice, including notice, correction, proportionate intervention and opportunities to contest decisions. Ignorance of a local convention, disagreement with it and deliberate harm are different matters. None should be inferred merely from an unfamiliar cultural vocabulary.
 
 ## 🕸️ The Internet Before The World Wide Web
 
@@ -1137,6 +1342,12 @@ flowchart LR
 An increase in recorded incidents may reflect increased offending, improved recognition, changed reporting arrangements or a combination of factors. A lack of surviving records cannot independently establish either absence or prevalence.
 
 This distinction matters for contemporary governance. If an institution encounters an unfamiliar label, it should consider whether the underlying conduct is genuinely novel or whether established forms of harm are being expressed through a different cultural or technical environment.
+
+### 🔬 Linking Records Across Changes In Identity Metadata
+
+Feigenbaum and Gross's 2024 telephone automation study (pp. 1881–1883) uses genealogical material to assist in linking women's historical census records, including across marriage-related surname changes. This is an example of a methodological response to missing continuity in administrative identifiers. The study also applies weighting to address selection in its linked sample. [Article](https://doi.org/10.1093/qje/qjae005).
+
+The relevance to this manuscript is methodological rather than a claim of equivalence between census linkage and criminal investigation. A change in recorded identity need not indicate a change in the underlying person. Equally, records that appear similar do not independently establish identity. Linking historical records requires a stated method, assessment of errors and attention to the population that remains unlinked. Where evidence is sensitive, the legitimate purpose and privacy implications of linkage require their own scrutiny.
 
 ### Administrative Visibility And The Missing Denominator
 
@@ -1547,6 +1758,52 @@ The following sources were consulted in the 29 December corrective integration a
 | [GNU Project Documentation](https://gcc.gnu.org/onlinedocs/gcc/GNU-Project.html) | Project's stated launch and purpose | Independent movement history outstanding |
 
 Historical and legal claims elsewhere in the manuscript require their own claim-level citations. Comparative tables introduced in this revision identify the evidence required; they do not present invented numerical series.
+
+---
+
+## 📚 Documentary Addendum — Corrective Pass II
+
+The following documents were inspected during the second 29 December pass. This addendum supplements rather than replaces the preceding source register.
+
+| Source | Scope Of Inspection | Remaining Limitation |
+|---|---|---|
+| [Feigenbaum And Gross (2024), published article](https://gwern.net/doc/economics/automation/2024-feigenbaum.pdf) | Introduction, selected methods, Tables IV–VI discussion, conclusion | Complete sequential reading, supplement and visual table validation outstanding |
+| [NHSnet—learning from academia (1999)](https://pmc.ncbi.nlm.nih.gov/articles/PMC1114843/) | Creation, financing, connectivity and security policy | Retrospective account; original founding documents outstanding |
+| [RIPE 16 Minutes](https://www.ripe.net/meetings/ripe-meetings/ripe-16/) | Selected JANET and SuperJANET contemporary reporting | Detailed technical and institutional chronology outstanding |
+| [JANET Historical Account](https://h2g2.com/approved_entry/A3126205) | Selected X.25/IP transition chronology | Secondary account; original records required |
+| [Computer History Museum, Early Online Communities](https://www.computerhistory.org/revolution/the-web/20/377) | Community Memory and PLATO | Participant-level evidence outstanding |
+| [IEEE Spectrum, Pioneers Of Cyberspace](https://spectrum.ieee.org/bulletin-board-system-bbs-history/pioneers-of-cyberspace-welcome-screens-from-various-computer-bulletin-board-systems-show-their-operators-wild-creativity) | CBBS origin and historical publication | Original Byte article outstanding |
+| [FidoNet Policy 4](https://meatballwiki.org/wiki/FidonetPolicyFour) | Selected archived policy provisions | Provenance and actual implementation outstanding |
+| [RFC 850](https://www.ietf.org/ietf-ftp/rfc/rfc850.html), [RFC 1036](https://datatracker.ietf.org/doc/html/rfc1036) | Selected historical Usenet specifications | Community behaviour not established by specifications |
+| [RFC 1580](https://datatracker.ietf.org/doc/rfc1580/), [RFC 1739](https://datatracker.ietf.org/doc/html/rfc1739) | Selected contemporary descriptions of discussion services | Individual mailing-list histories outstanding |
+| [RFC 1459](https://datatracker.ietf.org/doc/rfc1459/) | Selected historical IRC specification | Channel-level practice and participant evidence outstanding |
+
+The findings above are selective. None certifies the entire corresponding research programme as complete. Operational recovery and reconciliation details remain in the hidden corrective register.
+
+---
+
+## 📙 Documentary Addendum — Corrective Pass III
+
+The following documentary checks supplement the preceding addenda. Source access and scope are recorded explicitly; no programme is evidence-closed by this revision.
+
+| Source | Inspection | Limitation |
+|---|---|---|
+| [IEEE Spectrum BBS history](https://spectrum.ieee.org/bulletin-board-system-bbs-history/particle-6) | Indexed historical account of Fido and store-and-forward communication | Original publications and financial records outstanding |
+| [LETS Forum operator history](https://www.letsf.org.uk/forums/lets-forum-bbs-history-and-info/) | Opened retrospective account, history and forum sections | Individual operator testimony; no representative denominator |
+| [FidoNet Policy 4](https://region17.net/policy4a.html) | Opened selected sections 1–2 | Actual implementation and provenance comparison outstanding |
+| [Usenet hierarchy history](https://www.livinginternet.com/u/ui_modern.htm) | Indexed secondary account | Original Great Renaming discussions outstanding |
+| [Oikarinen, History of IRC](https://www.mirc.com/history.html) | Indexed founder recollection | Independent participant and institutional records outstanding |
+| [Herring (1999)](https://doi.org/10.1080/019722499128466) | Indexed publisher abstract | Direct article opening failed; methods and full text not reviewed |
+| [Computer History Museum, May 3](https://www.computerhistory.org/tdih/May/03/) | Indexed historical entry | Original correspondence and competing chronology outstanding |
+| [Trust and Safety Foundation, April 1994](https://www.trustandsafetyfoundation.org/blog/blog/usenet-has-to-figure-out-how-to-deal-with-spam-april-1994) | Indexed retrospective account | Original postings and provider records outstanding |
+| [RFC 1087](https://www.rfc-editor.org/info/rfc1087/) | Opened institutional policy statement | Actual practice and enforcement not established |
+| [RFC 1855](https://www.rfc-editor.org/info/rfc1855/) | Opened selected sections on users and administrators | Complete bibliography and earlier conventions outstanding |
+| [RFC 2635](https://datatracker.ietf.org/doc/html/rfc2635.html) | Indexed IETF text | RFC Editor opening failed; full reading outstanding |
+| [Directive 2002/58/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32002L0058) | Indexed Article 13 material | Full legislative and national implementation review outstanding |
+| [PECR 2003, original Regulation 22](https://www.legislation.gov.uk/uksi/2003/2426/regulation/22/made) | Indexed original provision | Direct opening failed; exceptions and amendments outstanding |
+| [CAN-SPAM Act 2003](https://www.govinfo.gov/content/pkg/PLAW-108publ187/html/PLAW-108publ187.htm) | Opened original statute, section 2 findings | Operative provisions and enforcement outcomes not comprehensively reviewed |
+
+The source checks support the particular historical propositions attributed to them. They do not certify the retained historical narrative as a whole.
 
 ---
 
