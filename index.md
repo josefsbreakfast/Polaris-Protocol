@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-29 02:08:44 UTC_
+_Generated on 2026-12-29 02:11:03 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1812,9 +1812,7 @@ _Generated on 2026-12-29 02:08:44 UTC_
         - [`🪢_contact_dials.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🧿_Observation_Becomes_Intervention/🧠_HM_Dept_Coercive_Nudges/🪢_contact_dials.md)
         - [`🪩_self_silencing_cyclone_and_reverse_overton_window.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🧿_Observation_Becomes_Intervention/🧠_HM_Dept_Coercive_Nudges/🪩_self_silencing_cyclone_and_reverse_overton_window.md)
         - [`🫥_over_safety_as_containment.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🧿_Observation_Becomes_Intervention/🧠_HM_Dept_Coercive_Nudges/🫥_over_safety_as_containment.md)
-      - [`%F0%9F%90%95_sage_for_the_black_shuck_reconciled_pass3.md.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🧿_Observation_Becomes_Intervention/%F0%9F%90%95_sage_for_the_black_shuck_reconciled_pass3.md.txt)
       - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🧿_Observation_Becomes_Intervention/README.md)
-      - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🧿_Observation_Becomes_Intervention/notes.txt)
       - [`✉️_no_one_writes_letters_like_they_used_to.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🧿_Observation_Becomes_Intervention/✉️_no_one_writes_letters_like_they_used_to.md)
       - [`➰_horror_in_the_loop.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🧿_Observation_Becomes_Intervention/➰_horror_in_the_loop.md)
       - [`🌹_burnham_brecht.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🧿_Observation_Becomes_Intervention/🌹_burnham_brecht.md)
