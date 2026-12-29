@@ -1,3 +1,19 @@
+🏛️_Imperial_History/
+├── README.md
+├── 🏛️_imperial_history.md
+├── 🕰️_historical_timeline.md
+│
+├── ⚓️_the_accumulation_of_power.md
+├── 📻_the_institutionalisation_of_power.md
+├── 🌱_the_transformation_of_power.md
+├── 🕸️_the_inheritance_of_power.md
+├── ✊_the_legitimacy_of_power.md
+├── 🛡️_the_governance_of_power.md
+└── 🌳_the_cultivation_of_power.md
+
+
+- - - - - 
+
 it is possible this may have to be initial structure rather than preferred 7 part arc, due to context being vanished regularly.  
 
 🏛️_Imperial_History/
