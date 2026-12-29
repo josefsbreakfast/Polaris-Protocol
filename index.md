@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-29 03:15:10 UTC_
+_Generated on 2026-12-29 03:17:37 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1841,7 +1841,6 @@ _Generated on 2026-12-29 03:15:10 UTC_
           - [`🧿_semantic_integrity_synthesis.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/⚖️_Democratic_Value/🧿_semantic_integrity_synthesis.md)
         - [**🌱_Cultural_Sovereignty/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🌱_Cultural_Sovereignty/)
           - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🌱_Cultural_Sovereignty/README.md)
-          - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🌱_Cultural_Sovereignty/notes.txt)
           - [`🌱_cultural_sovereignty.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🌱_Cultural_Sovereignty/🌱_cultural_sovereignty.md)
           - [`🐉_minority_language_partnerships.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🌱_Cultural_Sovereignty/🐉_minority_language_partnerships.md)
           - [`🕸️_digital_linguistic_capital.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🌱_Cultural_Sovereignty/🕸️_digital_linguistic_capital.md)
