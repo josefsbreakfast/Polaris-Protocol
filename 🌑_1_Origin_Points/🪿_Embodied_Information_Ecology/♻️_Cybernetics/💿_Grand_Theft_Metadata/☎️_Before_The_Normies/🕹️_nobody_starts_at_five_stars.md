@@ -1,98 +1,6 @@
 # 🕹️ Nobody Starts At Five Stars
-**First created:** 2026-12-17 | **Last updated:** 2026-12-28
+**First created:** 2026-12-17 | **Last updated:** 2026-12-30
 *Behavioural development, experimental ethics, reinforcement, prevention and desistance within digitally mediated cultures.*
-
-<!--
-POLARIS — ACTIVE NODE RESEARCH AND PRODUCTION REGISTER
-Register updated: 2026-12-28
-Baseline manuscript: 2026-12-17
-Node: 🕹️_nobody_starts_at_five_stars.md
-
-Completion convention: [x] means the named activity has been undertaken; it does not imply independent source verification or evidence closure. Editorial NS05 identifiers are local to this node, not contextual research entry numbers.
-
-## Preparation
-- [x] Original manuscript reviewed for register placement and existing research foundations.
-- [x] Thematic gap-check plan established.
-- [x] Cross-node integration priorities identified.
-- [x] Active node-specific register created.
-
-## Ordered Corrective Integration
-- [ ] NS05.01 — Unequal developmental starting conditions (R01, R02, R05, RX02): household allocation, inherited expertise, permission, gendered access, age versus experience, aptitude versus opportunity.
-- [ ] NS05.02 — Constructive developmental trajectories (R02, R04, R05, RX04): TMRC, creative computing, Spacewar!, music, LOGO, clubs, type-in programming and games; conceptual pathways, not validated predictions.
-- [ ] NS05.03 — Accessible experimental environments (R02, R04, R05, RX03, RX04): time-sharing, domestic micros, public literacy, laboratories, repair and bounded authorised practice.
-- [ ] NS05.04 — Learning to fail safely (R04, R05, RX04): debugging, structured instruction, transfer, accidental error versus reckless or deliberate violation, corrective action.
-- [ ] NS05.05 — Mentorship and ethical transmission (R01–R04): workplace learning, manuals, correspondence, user groups, attribution, confidentiality, permission and suitability to supervise.
-- [ ] NS05.06 — Constructive reinforcement (R04, R05, RX01, RX04): craftsmanship, generosity, collaboration, enjoyment, recognition; reward versus demonstrated reinforcement.
-- [ ] NS05.07 — Economics of constructive alternatives (R01, R05, RX01, RX03): equipment, connectivity, subscriptions, time, disability, caring, geography and interrupted employment; affordable participation versus nominal availability.
-- [ ] NS05.08 — Institutional and cultural inheritance (R01–R04): documentation, community conventions, maintenance and ethical disagreement; defer detailed BBS, Usenet, IRC and netiquette history to R06–R09.
-- [ ] NS05.09 — Reciprocal adult learning (R02, R03, R05, RX03): BBC literacy, teacher training, adult education; technical competence versus safeguarding authority.
-- [ ] NS05.10 — Institutional experimental responsibilities (R01–R04): authorisation, scope, data stewardship, supervision, incident response, remediation and retained outputs; jurisdiction-specific duties require verification.
-- [ ] NS05.11 — Measurement and enforcement visibility (R13–R15): underlying conduct, reporting, recording, investigation and adjudication; no inference of unrecorded offending from archival absence.
-- [ ] NS05.12 — Intervention outcome evaluation (RX01–RX04): education, safeguarding, cessation, accountability, desistance and independently defined survivor recovery; attendance is not proof of behavioural change.
-- [ ] NS05.13 — Different developmental clocks (R13–R15, RX04): activity versus enduring consequences, cessation versus restoration, institutional closure versus survivor recovery.
-
-## Inherited Research Dependencies
-- [ ] R01–R05: integrate relevant historical context from existing research, distinguishing provisional leads from verified evidence. Initial thematic passes undertaken at cluster level; evidence closure not established.
-- [ ] R03.04: retain JANET documentary gap where relevant to institutional learning and network inheritance.
-- [ ] R05-GC: consolidated gap check and evidence reconciliation, including competing R05-E entry versions; do not silently renumber.
-- [ ] R06–R09: network communities, governance, unwanted participation and netiquette.
-- [ ] R10–R12: web, free software and civil liberties, cultural expansion and Eternal September.
-- [ ] R13–R15: embodied harm, legal and institutional response, historical under-ascertainment.
-- [ ] R16–R17: commercial enclosure and intergenerational inheritance.
-- [ ] RX01: economic precarity, informal expertise and cultural refuge (36 cluster obligations).
-- [ ] RX02: technological biography and cultural formation (42 cluster obligations).
-- [ ] RX03: educational enclosure and specialist workforce formation (60 cluster obligations).
-- [ ] RX04: practical sovereignty, repair, play and autonomy (100 cluster obligations).
-These are relevant dependencies, not an instruction to duplicate all 238 cluster tasks within this node.
-
-## Behavioural Literature And Legal Verification
-- [ ] Developmental and life-course criminology; cybercrime pathways and non-financial motivations (candidate additions: Moffitt, Sampson and Laub).
-- [ ] Social learning, differential association, group identity and peer influence (Bandura, Sutherland).
-- [ ] Operant conditioning, reinforcement, habituation and extinction (Skinner).
-- [ ] Neutralisation, moral disengagement, online disinhibition and diffusion of responsibility (Sykes and Matza, Suler).
-- [ ] Normalisation of deviance, organisational learning and institutional feedback (Vaughan).
-- [ ] Experimental criminality, capability acquisition, professionalisation and displacement.
-- [ ] Deterrence, perceived impunity and recognition lag.
-- [ ] Adolescent development, technical education, labelling and coercive recruitment (Becker).
-- [ ] Prevention, authorised pathways, desistance and rehabilitation (Maruna, McNeill; candidate addition Clarke).
-- [ ] Survivor autonomy, restorative boundaries, cumulative harm and practical irreversibility.
-- [ ] Constructionism, communities of practice, debugging and instructional transfer (candidate additions Papert, Lave and Wenger, Klahr and Carver).
-- [ ] Motivation, autonomy, cumulative opportunity and cultural resources (candidate additions Deci and Ryan, Merton, Bourdieu).
-- [ ] Jurisdiction-specific computer misuse, authorisation, consent, research ethics, safeguarding and evidential standards.
-All named literature remains candidate material unless separately documented as consulted and verified. Preserve the original visible Research foundations section.
-
-## Production And Integrity
-- [ ] Generate corrective manuscript in NS05 order, placing additions alongside relevant original sections.
-- [ ] Compare original substantive prose and preserve all four original Mermaid diagrams and relative links.
-- [ ] Reconcile terminology with the Nerd to Normie Bilingual Dictionary and neighbouring nodes.
-- [ ] Check semantic distinctions: curiosity versus intent; gaming versus offending; disadvantage or neurodevelopmental difference versus dangerousness; capability versus permission; cultural membership versus culpability; reward versus reinforcement; explanation versus exoneration; enforcement versus harm; rehabilitation versus survivor obligation.
-- [ ] Verify historical and behavioural sources, claims, attribution and legal jurisdiction independently.
-- [ ] Reconcile full contextual register and duplicate R05-E entries.
-- [ ] Validate Mermaid rendering and conceptual labels; avoid implied probabilities or measured durations.
-- [ ] Validate repository-wide relative link destinations and entity references.
-- [ ] Preserve survivor voice, sovereignty line and original first-created date.
-- [ ] Update active register after corrective generation and subsequent gap checks.
-
-## Machine-Readable Checkpoint
-```yaml
-node: nobody_starts_at_five_stars
-register_updated: '2026-12-28'
-baseline_date: '2026-12-17'
-register_created: true
-thematic_gap_check: undertaken
-corrective_integration: pending
-corrective_tasks_total: 13
-corrective_tasks_completed: 0
-independent_source_verification: outstanding
-cluster_proposed_high_water_mark: 2550
-cluster_next_proposed_entry: 2551
-cluster_expanded_obligations: 238
-cluster_resume_at: R05-GC
-contextual_ids_assigned_in_this_revision: 0
-reader_facing_revision: metadata_only
-```
-END ACTIVE REGISTER
--->
 
 ## 🛰️ Introduction
 
@@ -102,7 +10,7 @@ The acquisition of technical competence and the development of harmful conduct a
 
 This node follows [☎️ Before the Normies](./☎️_before_the_normies.md) and [👾 The Underground](./👾_the_underground.md). It moves from the historical and cultural environment to the development of behaviour within it. The question is how curiosity, opportunity, social relationships, rewards and institutional responses interact, and where constructive alternatives or appropriate intervention might change the outcome.
 
-This is a first analytical draft. The models are illustrative, not validated predictions. Historical, empirical and legal propositions require the deferred research pass identified below.
+This corrective edition integrates the thirteen scheduled NS05 research passes. The models are illustrative, not validated predictions. Historical, empirical and legal verification remains open; the accompanying working register records the outstanding obligations.
 
 ## 🕹️ The Wanted-Star Metaphor
 
@@ -139,6 +47,39 @@ flowchart TD
 
 The branches are possibilities, not stages or estimated probabilities. In particular, constructive expertise is not a preliminary stage of criminality. Prevention must not manufacture a suspect population out of people who happen to enjoy computers.
 
+## 🧬 Nobody Starts With The Same Inventory
+
+The computer in the household is not necessarily the computer a child is permitted to use. Household allocation, occupational inheritance, gendered expectations, disability, income and access to somebody who can explain an unfamiliar system all influence the opportunities available. Historical differences in these conditions require evidence specific to the period and population; they are not universal descriptions of families.
+
+Technological biography distinguishes first exposure, meaningful independent access, sustained participation, interruption and recognition. Chronological age tells us none of these on its own. Accumulated opportunity is not accumulated moral merit; recognising unequal opportunity does not diminish the effort involved in acquiring expertise.
+
+| Hypothetical Biography | Meaningful Access | Duration By Age 40 |
+|---|---|---:|
+| A | Ages 7–40 | 33 years |
+| B | Ages 18–24 and 33–40 | 13 years |
+| C | Ages 31–40 | 9 years |
+
+These invented histories measure duration, not competence or intelligence. The life-course perspective and the National Academies’ *How People Learn II* (2018) provide relevant theoretical comparators. The technological biography is a proposed Polaris framework.
+
+## 🕹️ There Are Other Skill Trees
+
+The history of computing includes creative play, music, games, mathematical exploration, repair and collective problem-solving. TMRC, Spacewar!, LOGO, time-sharing, domestic microcomputers, computer clubs and type-in programming offer historical routes for further investigation. Their existence does not establish universal accessibility or ethical conduct within their communities.
+
+Constructive technical development is an independent objective, not merely an alternative offered to prospective offenders. A library does not need to justify its existence by producing a list of crimes its readers might otherwise have committed.
+
+```mermaid
+flowchart TD
+ A[Curiosity] --> B[Accessible legitimate opportunities]
+ B --> C[Experimentation and learning]
+ C --> D[Creative participation]
+ C --> E[Optional professional development]
+ D -.-> F[Voluntary cultural contribution]
+ E -.-> F
+ F -.-> B
+```
+
+*Proposed contingent pathway, not a validated developmental sequence.*
+
 ## 🧠 Curiosity Is Not Criminal Intent
 
 There is pleasure in understanding why something works, why it fails and whether it can be made to work differently. Programming, electronics, creative computing and security research all provide opportunities to exercise that curiosity. Unexpected behaviour in a system may be an invitation to learn, not an invitation to exploit somebody.
@@ -170,6 +111,33 @@ Calling something research, development or testing does not settle those questio
 
 **A person is not a sandbox.**
 
+## 🧰 Somebody Has To Provide The Sandbox
+
+A laboratory, time-sharing account, domestic computer or public learning environment can provide opportunities for authorised experimentation. The relevant question is not merely whether equipment exists, but whether somebody can use it meaningfully, safely and with sufficient independence. Access must be sustainable, accessible and bounded by appropriate permission.
+
+## 🧪 Learning To Fail Safely
+
+Debugging allows learners to test explanations, observe errors and revise their understanding. Constructionism and research on instructional transfer provide relevant candidate literature (Papert; Klahr and Carver). Successful performance in one exercise does not establish transfer to another environment.
+
+| Circumstance | Appropriate Assessment |
+|---|---|
+| Authorised experimentation | Learning within agreed boundaries |
+| Accidental error | Correction and learning |
+| Negligent or reckless conduct | Evidence, foreseeable risk and applicable standards |
+| Deliberate violation | Evidence-based accountability |
+
+These are analytical distinctions, not jurisdiction-independent legal findings.
+
+```mermaid
+flowchart TD
+ A[Authorised task] --> B[Attempt]
+ B --> C[Observe result]
+ C --> D[Reflect and correct]
+ D --> B
+ C --> E[Stop if boundaries or safety are compromised]
+ E --> F[Appropriate assistance and remediation]
+```
+
 ## 🧱 Boundary Testing
 
 Boundaries can be technical, interpersonal, cultural, institutional, ethical or legal. A system may permit an action that a community prohibits; a community may applaud an action that violates another person's rights. A person may discover a boundary accidentally or deliberately test it. The distinction matters, as do their subsequent choices.
@@ -181,6 +149,34 @@ Curiosity, boredom, competition, frustration, grievance, excitement and peer app
 People learn from other people. Communities transmit techniques, expectations, language, ethical standards and accounts of what happens when rules are broken. They also transmit disagreements about those rules. A mentor can teach responsible disclosure; a peer group can normalise disregard for consent.
 
 Social learning and differential association are candidate explanatory frameworks for the research pass. They should help distinguish exposure to practices from adoption of practices, and adoption from persistence. Association with a community is not itself evidence of offending. Learning is selective, and people can reject the conventions they encounter.
+
+## 🧶 Somebody Taught Somebody
+
+Workplace learning, manuals, correspondence, user groups and informal mentorship transmit both practical knowledge and expectations about its use. Situated learning and communities of practice (Lave and Wenger) provide a relevant theoretical comparator. Mentoring research must be interpreted in its actual populations; the existence of mentorship does not establish its effectiveness or suitability in every setting.
+
+Documentation is distributed mentorship. Somebody has to keep the thing working. A manual can outlive its author, but preservation of an artefact does not guarantee preservation of the environment, practical knowledge or cultural context necessary to use it. A living cultural archive therefore distinguishes artefacts, technical environments, interactive experience, practical knowledge and cultural context.
+
+## 🏛️ Institutions Have Technological Biographies Too
+
+Organisational memory, maintenance and disagreement are part of technical inheritance. RFC 3 (1969), RFC 2026 (1996) and RFC 7282 (2014) provide documentary leads concerning evolving documentation and consensus practices. They have different statuses and must not be treated as interchangeable current standards. Detailed network-community history remains routed to R06–R09.
+
+A lesson recorded is not necessarily a lesson learned. Documentation is not validation; consensus is not unanimity; inheritance is not compulsory conformity. Organisational memory does not confer ownership of people.
+
+```mermaid
+flowchart TD
+ A[Existing knowledge] --> B[Voluntary knowledge exchange]
+ B --> C[Independent learning]
+ C -.-> D[Documentation and maintenance]
+ D -.-> E[Future learning opportunities]
+ E -.-> B
+ F[Consent and boundaries] --- B
+```
+
+## 🧠 Reciprocal Adult Learning
+
+The BBC Computer Literacy Project, teacher training and adult education illustrate why adults also needed opportunities to learn about computing. Technical competence, pedagogical competence, institutional authority and suitability to supervise are distinct. A child who knows more about a computer than an adult does not thereby become responsible for safeguarding the adult or other children.
+
+Recognition of informal expertise should not require abandonment of legitimate standards. UNESCO’s 2012 recognition, validation and accreditation guidelines offer a policy comparator. Access to knowledge is not access to its holder. Voluntary assistance does not create an indefinite obligation to teach, disclose or remain available.
 
 ## 🕸️ Belonging As A Behavioural Incentive
 
@@ -222,6 +218,54 @@ These concepts require precise attribution and verification during the research 
 | Financial | Revenue or material advantage |
 
 These are working categories, not an exhaustive taxonomy or a claim about any particular participant. Incentives can coexist and change. The absence of financial gain does not establish the absence of motivation. Perceived impunity is better treated as an expectation about consequences than as a reward in itself.
+
+## 💎 Constructive Reinforcement
+
+Craftsmanship, enjoyment, collaboration, generosity and recognition can make legitimate participation rewarding. Self-determination theory distinguishes autonomy, competence and relatedness; the literature on intrinsic and extrinsic motivation contains competing findings that require attention to task, reward and outcome definitions. A reward is not necessarily demonstrated reinforcement: the latter requires evidence of a change in subsequent behaviour.
+
+Recreational inefficiency is the independent value of doing something without a productivity requirement. Not every hobby is a professional development programme. Not every computing club is a crime-prevention intervention.
+
+## 💷 The Material Conditions Of Curiosity
+
+Equipment, connectivity, repairs, subscriptions, accessibility, geography, caring responsibilities and employment continuity all influence effective access. A free resource may still require expensive equipment or substantial unpaid maintenance. The costs borne by households and volunteers should not disappear from institutional accounts.
+
+| Hypothetical Weekly Allocation | A | B |
+|---|---:|---:|
+| Sleep | 56 | 56 |
+| Paid work | 40 | 40 |
+| Daily living | 28 | 28 |
+| Health-related needs | 8 | 18 |
+| Other obligations | 6 | 18 |
+| Discretionary time | 30 | 8 |
+| Total | 168 | 168 |
+
+These invented schedules illustrate temporal inequality, not population averages. Discretionary time is not necessarily usable learning time. Sometimes the appropriate use of Saturday afternoon is to do absolutely fuck all.
+
+## 🌱 The Nerd Dividend
+
+Accessible technical cultures may enable voluntary learning, competence, optional employment and fair remuneration. Some participants may subsequently choose to reinvest time or resources in future learning opportunities. This is a proposed conditional theory of change, not a validated economic law or an obligation to monetise curiosity.
+
+```mermaid
+flowchart TD
+ A[Accessible culture] --> B[Voluntary learning]
+ B --> C[Competence]
+ C -.-> D[Optional professional opportunities]
+ D -.-> E[Fair remuneration and discretionary time]
+ E -.-> F[Voluntary cultural reinvestment]
+ F -.-> A
+```
+
+## 🎁 The Goodwill Dividend
+
+Material security and autonomy may make voluntary generosity easier. Assistance, gifts and shared knowledge may reduce barriers for others. The distinction between enabling generosity and extracting it is essential. No contribution establishes an entitlement to another person's labour, relationships or private information.
+
+```mermaid
+flowchart TD
+ A[Material security] -.-> B[Discretionary time and autonomy]
+ B -.-> C[Voluntary participation]
+ C -.-> D[Assistance and gifts]
+ D -.-> E[Potential reduction of barriers]
+```
 
 ## 🪩 Transgression As Performance
 
@@ -378,6 +422,35 @@ flowchart TD
 
 Schools, employers, moderators, regulators and police can influence expectations through their responses. Responses are constrained by remit, evidence, resources and applicable duties. The loop does not establish that an institution caused subsequent conduct, or that it knew about the original conduct. See [🏛️ Institutional Spectatorship](../🛰️_The_State_Has_Entered_The_Chat/🏛️_institutional_spectatorship.md).
 
+## 🧪 Institutions Are Also Experimental Actors
+
+Institutional status is not unrestricted authorisation. Research and technical experimentation require appropriate scope, lawful information handling, supervision, risk assessment, interruption arrangements, incident response and remediation. Consent to participate and a lawful basis for processing personal data are distinct questions. Pseudonymisation is not necessarily anonymisation; approval is not immunity.
+
+The Computer Misuse Act 1990, data protection legislation, UKRI research integrity guidance and ESRC research ethics guidance provide relevant UK reference points. Applicability, statutory commencement, specialist regimes and jurisdiction require direct verification. In particular, changes under the Data (Use and Access) Act 2025 must be reconciled before making current legal claims.
+
+The experiment may end while its outputs remain in circulation. Retention, downstream reuse, accountability and affected-person assistance require separate consideration. Reporting an incident does not itself remedy its consequences.
+
+## 📊 The Conduct And Its Visibility Are Different Things
+
+```mermaid
+flowchart TD
+ A[Underlying conduct] --> B[Possible recognition]
+ B --> C[Possible reporting]
+ C --> D[Possible recording]
+ D --> E[Possible investigation]
+ E --> F[Possible evidential findings]
+ F --> G[Possible adjudication]
+ H[Institutional capacity and classification] -.-> B
+ H -.-> D
+ H -.-> E
+```
+
+*Contingent observation pathway; not a mandatory procedural sequence.*
+
+Crime surveys, police records, prosecution statistics and court outcomes measure different populations and units. Incidents, offences, suspects, defendants and convictions are not interchangeable denominators. ONS crime survey and police-recorded crime publications, Home Office outcomes statistics and Ministry of Justice criminal justice statistics are relevant sources for reconciliation.
+
+Zero wanted stars does not establish zero harm. High institutional visibility does not establish guilt. Changes in reporting, classification or investigative capacity can change recorded figures without equivalent changes in underlying conduct. Archival absence is neither proof of nonexistence nor proof of hidden offending.
+
 ## 🕯️ Recognition Lag As An Opportunity Structure
 
 Unfamiliar technology, unfamiliar cultural conventions, inadequate classification, limited investigative capacity and jurisdictional difficulties are different explanations for delayed recognition. They require different remedies.
@@ -433,6 +506,14 @@ Prevention should address the conditions in which harmful conduct develops, whil
 | Is there an authorised alternative? | Redirect curiosity constructively |
 
 These questions are educational prompts, not a legal checklist that guarantees permissibility. Practical communication belongs in [🧶 Bridging the Digital Generation Gap](./🧶_bridging_the_digital_generation_gap.md).
+
+## 🌱 Constructive Opportunities Are Worth Providing Anyway
+
+Universal educational provision, individually justified preventive assistance and responses to established harmful conduct have distinct purposes. Ordinary technical curiosity is not a risk finding. Disability, neurodivergence or prior victimisation do not establish dangerousness or harmlessness.
+
+Cyber Choices provides a contemporary British programme comparator. Its documented existence and delivery architecture do not establish independent effectiveness. The reported lead concerning 1,041 referrals remains an unresolved source-recovery obligation; no causal effect is asserted here.
+
+Formal availability is not effective accessibility. Equipment, time, transport, disability accommodations and material security may determine whether somebody can participate. Non-participation can also be a legitimate autonomous choice.
 
 ## 🗺️ Different Intervention Points
 
@@ -492,6 +573,35 @@ Environmental conditions can help explain behaviour without making people entire
 
 Explanatory frameworks, mitigating circumstances, coercion, legal defences and moral responsibility are not interchangeable. Their significance depends on the facts and applicable law. Understanding why conduct occurred is useful for prevention; it does not automatically determine the appropriate legal outcome.
 
+## 🎯 An Intervention Is Not Its Outcome
+
+HM Treasury’s *Magenta Book* and the MRC complex-intervention frameworks (2015 and 2021) distinguish delivery, mechanisms, context and outcomes. They are methodological comparators, not universal legal requirements for computing education.
+
+A before-and-after improvement is not necessarily attributable to an intervention. Comparison conditions, selection, missing outcomes and changing detection practices matter. General youth diversion research cannot establish a cybercrime-specific effect. The Wilson, Brennan and Olaghere (2018) review and the 2010 Campbell review of formal juvenile processing remain relevant empirical leads requiring claim-level reconciliation.
+
+In an invented programme with 200 entrants, 120 completers and 90 known improvements, improvement among completers is 75%, whereas confirmed improvement among all entrants is 45%. Outcomes for the other 80 entrants are unknown. Neither figure independently establishes causation.
+
+Moving a problem is not necessarily solving it. Displacement, diffusion of benefits and unintended consequences require examination beyond the immediate administrative boundary. Geographically focused policing evidence cannot automatically be generalised to digital environments.
+
+## 💷 Who Paid For The Success?
+
+Suppose a hypothetical programme costs an institution £100,000 and produces £160,000 in attributable monetised benefits over the same period. The institution-only benefit-cost ratio is 1.6. Including £20,000 in participant costs and £10,000 in other social costs reduces it to approximately 1.23. These are invented figures, not a programme estimate; non-monetised consequences remain outside the calculation.
+
+Restorative justice satisfaction, reduced reoffending and survivor restoration are distinct outcomes. The original Shapland evaluation tables and scheme-specific economic assumptions remain outstanding. Neither an apology nor participation establishes comprehensive restoration, forgiveness or waiver of rights.
+
+```mermaid
+flowchart TD
+ A[Constructive provision] --> B[Learning and autonomy outcomes]
+ C[Accountable response] --> D[Conduct and recurrence outcomes]
+ E[Independent assistance] --> F[Safety and restoration outcomes]
+ B --> G[Independent evaluation]
+ D --> G
+ F --> G
+ H[Attribution, accessibility and social costs] --> G
+```
+
+*Separate objectives and outcome measures. Survivor participation is not a prerequisite for another person's rehabilitation.*
+
 ## 🎯 Behavioural Development From The Survivor Side
 
 | Participant-side process | Possible survivor-side consequence |
@@ -506,6 +616,72 @@ Explanatory frameworks, mitigating circumstances, coercion, legal defences and m
 
 These relationships are conditional, not findings of causation. The participant's learning process and the affected person's life-course consequences operate on different timescales. The former may end while the latter continue. See [⏳ Grinding Just to Exist](../🎯_The_NPCs_Are_Real/⏳_grinding_just_to_exist.md) and [💀 There Is No Respawn Button](../🎯_The_NPCs_Are_Real/💀_there_is_no_respawn_button.md).
 
+## 🕰️ Different Developmental Clocks
+
+Chronological age does not establish accumulated opportunity. Lifelong learning remains possible, but plasticity does not erase lost opportunities. Adults beginning a new activity are not children; they bring prior knowledge, experience and independent rights. Sensitive-period research and domain-specific learning trajectories require specialist verification.
+
+| ID | Clock | Domain |
+|---|---|---|
+| DC.01 | Chronological | Elapsed life time |
+| DC.02 | Developmental | Domain-specific learning |
+| DC.03 | Technological | Access and experience |
+| DC.04 | Educational | Formal and informal opportunities |
+| DC.05 | Occupational | Professional continuity |
+| DC.06 | Material | Sustainable resources |
+| DC.07 | Accessibility | Meaningful participation |
+| DC.08 | Recognition | Identification of circumstances |
+| DC.09 | Institutional | Procedural progress |
+| DC.10 | Accountability | Resolution of responsibilities |
+| DC.11 | Rehabilitation | Sustained behavioural change |
+| DC.12 | Restoration | Independent recovery and remediation |
+
+These are proposed analytical dimensions, not numerical maturity measures or risk scores.
+
+## 🧶 Interrupted Is Not Uneducated
+
+An interruption can change access, circumstances and continuity without erasing previously acquired knowledge. Appropriate re-entry may involve recognition of prior learning, updated resources and targeted refresher provision. Legitimate professional standards remain applicable.
+
+```mermaid
+flowchart TD
+ A[Established learning] --> B[Interruption]
+ B --> C[Retained knowledge]
+ B --> D[Changed circumstances]
+ C --> E[Appropriate re-entry assessment]
+ D --> E
+ E --> F[Recognition and targeted support]
+ F --> G[Resumed participation]
+```
+
+A broken educational timeline does not necessarily mean a broken body of knowledge.
+
+## ⏳ The World Does Not Wait For The Administrative Process
+
+The UN Convention on the Rights of Persons with Disabilities, Article 24, provides an international reference point for inclusive education and lifelong learning. Domestic duties and remedies require jurisdiction-specific assessment. The Parliamentary and Health Service Ombudsman's *Principles for Remedy* recognise restoration where possible and appropriate consideration of lost opportunity and hardship.
+
+Correcting an established error does not necessarily recreate opportunities lost during the intervening period. Direct waiting time, administrative labour, foregone earnings, re-entry costs and irrecoverable timing require separate evidential assessment. Delay alone does not establish maladministration or causation.
+
+An administrative pause is not a pause button on somebody's life.
+
+## 🕯️ Nobody Else's Rehabilitation Clock Owns Your Future
+
+Protection, accountability, rehabilitation, material remediation and independent recovery need not proceed on identical timelines. Specific legal remedies may require findings, but independent assistance should not be unnecessarily conditional upon another person's rehabilitation or willingness to acknowledge harm. Longitudinal evaluation does not confer an entitlement to indefinite observation.
+
+```mermaid
+flowchart TD
+ A[Developmental opportunities] --> B[Technological and educational biography]
+ C[Interruption] --> B
+ D[Established harm] --> E[Recognition and institutional response]
+ E --> F[Accountability]
+ F --> G[Potential rehabilitation]
+ D --> H[Independent protection and assistance]
+ H --> I[Restoration and future opportunity]
+ J[Independent outcome evaluation] -.-> B
+ J -.-> G
+ J -.-> I
+```
+
+Recovery is not a performance requirement. A person learning to knit does not necessarily need their knitting evaluated as evidence of recovery. They are allowed to want an ordinary life. Future opportunity and retrospective remediation are distinct objectives.
+
 ## 🗺️ Concluding Synthesis
 
 Technical curiosity is valuable. Behaviour can develop through interactions between individual choices, communities, technologies and institutions. Non-financial rewards can matter; harmful conduct need not originate in personal animosity; escalation is neither universal nor inevitable.
@@ -514,9 +690,11 @@ The objective is to cultivate environments in which technical competence and cre
 
 Nobody starts at five stars. The point of education is not to hand everybody a wanted level in anticipation.
 
+Nobody should have to acquire one before somebody gives them a computer.
+
 ## 🔬 Research Foundations
 
-Deferred research register — candidates, not consulted sources or completed verification:
+Original deferred research register — candidates, not automatically consulted sources or completed verification:
 
 - Developmental and life-course criminology; cybercrime pathways and non-financial motivations.
 - Social learning, differential association, group identity and peer influence.
@@ -532,13 +710,31 @@ Deferred research register — candidates, not consulted sources or completed ve
 
 Candidate authors for literature mapping include Bandura, Sutherland, Skinner, Sykes and Matza, Vaughan, Suler, Becker, Maruna and McNeill. Specific works, applicability and attribution remain to be verified. The diagrams are conceptual and require no numerical interpretation. Working terminology should be reconciled with the bilingual dictionary before finalisation.
 
+## 🔬 Corrective Research And Evidence Status
+
+All thirteen scheduled NS05 passes have been undertaken. The references below are recoverable bibliographic leads from those passes, not a claim that complete primary texts, original tables or current statutory provisions have been independently checked during this editorial revision.
+
+| Research Family | Reference Points | Remaining Check |
+|---|---|---|
+| Learning and life course | National Academies, *How People Learn II* (2018); Elder; Baltes; UNESCO RVA guidelines (2012) | Primary works and domain applicability |
+| Mentorship and motivation | Lave and Wenger; DuBois et al.; Deci and Ryan; Cameron et al.; Cerasoli et al. | Original studies and competing effects |
+| Historical inheritance | RFC 3, 2026, 7282; BBC Computer Literacy Project; UNESCO digital heritage | Dates, versions and primary documentation |
+| Material accessibility | OECD adult learning analysis (2025); Ofcom; DSIT; Scope; Carers UK | Original denominators and populations |
+| Institutional responsibility | Computer Misuse Act 1990; UKRI; ESRC; ICO; Data (Use and Access) Act 2025 | Legal scope and commencement |
+| Measurement | ONS; Home Office; Ministry of Justice | Units, periods and under-ascertainment |
+| Evaluation | HM Treasury Magenta Book; Moore et al. (2015); Skivington et al. (2021) | Claim-level reconciliation |
+| Diversion and restoration | Wilson et al. (2018); Campbell review (2010); Shapland evaluations; UNODC handbook (2020); Rocque (2021) | Original tables, specialist applicability and longitudinal evidence |
+| Rights and remedies | CRPD Article 24; Equality Act 2010; PHSO Principles for Remedy | Domestic applicability and legal verification |
+
+The accompanying working research register preserves the original production obligations and the current verification holds. No new contextual identifiers are assigned. Proposed Polaris frameworks remain distinct from established scholarship. Comprehensive evidence closure and repository-wide publication assurance remain outstanding.
+
 ## 🌌 Constellations
-🕹️ 🧠 ♻️ 🌱 ⚖️ — behavioural development, reinforcement, constructive redirection and differentiated accountability.
+🕹️ 🧠 🧶 ♻️ 🌱 — technological development, cultural inheritance, constructive feedback, practical autonomy and differentiated accountability.
 
 ---
 
 ## ✨ Stardust
-behavioural development, cybercrime, technical curiosity, experimental criminality, social learning, reinforcement, normalisation of deviance, prevention, desistance, survivor autonomy
+behavioural development, cybercrime, technical curiosity, experimental criminality, social learning, reinforcement, normalisation of deviance, prevention, desistance, survivor autonomy, technological biography, constructive computing, experimental ethics, mentorship, cultural inheritance, reciprocal literacy, craftsmanship, recreational inefficiency, nerd dividend, goodwill dividend, practical sovereignty, temporal autonomy, institutional responsibility, recognition lag, measurement integrity, developmental continuity, independent restoration
 
 ---
 
@@ -565,4 +761,4 @@ behavioural development, cybercrime, technical curiosity, experimental criminali
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-28_
+_Last updated: 2026-12-30_
