@@ -39,3 +39,9 @@ my little word calculator is learning well.
 also if I’m not getting grok powered yaoi?  
 
 mechanised pits of Isengard tho.  
+
+- - -  
+
+btw if anyone wishes to pitch in on a v important task:  
+
+I have seen some sick costumes but am not able to find any Nazgûl on horseback, which I honestly feel would be key to making it feel real. Like you’re enjoying yourself then every hour or so you are chased by some hooded half-alive tall dude on horseback. …I like honouring canon.  
