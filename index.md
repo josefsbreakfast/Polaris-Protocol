@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-30 14:20:52 UTC_
+_Generated on 2026-12-30 15:16:53 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1822,6 +1822,7 @@ _Generated on 2026-12-30 14:20:52 UTC_
       - [`🐕_sage_for_the_black_shuck.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🧿_Observation_Becomes_Intervention/🐕_sage_for_the_black_shuck.md)
       - [`💐_robot_weddings.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🧿_Observation_Becomes_Intervention/💐_robot_weddings.md)
       - [`🚀_nationalise_lady_catherine_and_her_rockets_already.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🧿_Observation_Becomes_Intervention/🚀_nationalise_lady_catherine_and_her_rockets_already.md)
+      - [`🛰️_possum_springs_deserves_fibre.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🧿_Observation_Becomes_Intervention/🛰️_possum_springs_deserves_fibre.md)
       - [`🧵_community_vulnerability_and_early_canaries.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🧿_Observation_Becomes_Intervention/🧵_community_vulnerability_and_early_canaries.md)
       - [`🪲_mother_is_dealing_with_all_the_bugs.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🧿_Observation_Becomes_Intervention/🪲_mother_is_dealing_with_all_the_bugs.md)
     - [**🐣_The_Whole_Ecology/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/)
