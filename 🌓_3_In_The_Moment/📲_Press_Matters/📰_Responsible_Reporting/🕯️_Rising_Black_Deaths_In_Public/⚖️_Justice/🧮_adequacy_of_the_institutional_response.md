@@ -18,6 +18,12 @@ This node is the second analytical component of Justice. [🧾 Follow The Receip
 
 **Revision assurance:** AD-A–AD-M executed with residuals. Earlier register accounts remain attributed; V1.13 and the original August snapshot have not been directly inspected. No hold released. This is a review manuscript, not publication authorisation.
 
+```mermaid
+flowchart TD
+ A[Obligations And Capacity] --> B[Receipts] --> C[Adequacy] --> D[Premature Closure] --> E[Renewal]
+```
+
+
 ## ✨ Key Features
 
 - Compare responsibilities with actual provision, not merely announcements.
@@ -62,6 +68,14 @@ These dimensions are non-compensatory: excellent communication cannot compensate
 | AD-Q06 | Specialist assessment required |
 
 Record authority, activation, exercise, accessibility and protective effect independently. Assess action, case, pathway, programme or jurisdiction at its actual temporal scope. No aggregate numerical score; uncertainty is not default adequacy or deficiency. Preserve provenance, authentication, corroboration, applicability, quantitative and specialist assurance separately.
+
+```mermaid
+flowchart TD
+ A[Protective Need] --> B[Eight Separate Dimensions]
+ B --> C[Scoped Conclusions]
+ C --> D[Noncompensatory Review]
+```
+
 
 ## 🏛️ Institutional Responsibilities And Federalism
 
@@ -142,6 +156,12 @@ Rates per 100,000, Black non-Hispanic population; inherited CDC MMWR 74(35) tabl
 Unequal periods, variable ascertainment, unresolved unique-person overlap; not national incidence. August retrospective partition is not original August membership. NVDRS restricted extraction not obtained. Inherited 2023 male homicide crude rates: Black 50.6, AIAN 19.7, NHPI 11.1, Hispanic 10.7, multirace 5.5, White 3.5, Asian 1.8; partial county coverage in CA, FL, TX; not a national comparison without coverage reconciliation. No individual motive inference.
 
 GLS observational prevention comparator: inherited reductions 0.9 per 100,000 at one year, 1.1 at two, rural 2.4 at two; no significant effect after three or more years following cessation. Not Black youth-specific. Adult access and sex/geographic series remain recovery requirements.
+
+```mermaid
+flowchart LR
+ A[Need] --> B[Recognition] --> C[Commissioning] --> D[Delivery] --> E[Reach] --> F[Evaluation]
+```
+
 
 ## 🧠 Institutional Knowledge And Recognition
 
@@ -253,9 +273,24 @@ Examine DOJ Civil Rights Division activity, FBI referrals, US Attorney dispositi
 
 BJS FY2005–19 inherited 1,864 suspects: 82% declined, 17% prosecuted, 1% magistrate; separate adjudication 310 defendants, 284 convicted (91.6%). No linked conversion rate. §249(a)(5)/(6) counts unknown. OIG 23-112 selected 42 files from 4,330 closed complaints; no population merits inference. GAO-22-104456 11 recommendations, inherited 9 implemented/2 open; feasibility assessment is not deployment. Access → registration → screening → initiation/non-initiation → referral → investigation → disposition → remedy → sustainment. Reasoned non-initiation may be appropriate.
 
+```mermaid
+flowchart TD
+ A[Access] --> B[Registration] --> C[Screening]
+ C --> D[Initiation]
+ C --> E[Reasoned Noninitiation]
+ D --> F[Disposition] --> G[Remedy]
+```
+
+
 ## 🔬 Investigative Adequacy
 
 Assess scope, evidence, competence, methodology, independence, alternative explanations, supervision, communication and reconsideration separately from the determination. Compare original and independent examination commissioning, dates, qualifications, material, prior examination, ancillary tests, methods, scope, limitations and institutional response. Concordance, partial agreement, disagreement, unequal access, inconclusive and unavailable are different outcomes. Accreditation, licensure, certification, method validation and proficiency are not interchangeable.
+
+```mermaid
+flowchart LR
+ A[Examination] --> B[Preservation] --> C[Assessment] --> D[Certification] --> E[Reconsideration]
+```
+
 
 ## 🧬 Diagnostic Equity And Specialist Competence
 
@@ -323,6 +358,14 @@ Distinguish classification, severity, context, informant and safety outcomes. Co
 </details>
 
 RBA discrepancies retained: D178III-01 classification percentages; III-02 White arithmetic; III-03 age SD; D178V-01 HINTS sample; VI-01 SAAF recruitment; VII-01 comparator reuse; VII-02 prior verification; RBA-01 instrument validity; VIII-01 source reproduction; IX-01 T-SAAF item validity.
+
+<details>
+<summary>Specialist Literature And Applicability</summary>
+
+NIJ 2024 death investigation guidance, ANSI/ASB 125-21, NAME, IACME, ABPath, ABMDI and ISO 17025/17020 are inherited recovery leads, not universally operative standards. Verify edition, adoption, scope and individual competence separately. Scafide living-participant research cannot establish postmortem performance. Dror contextual experiment does not isolate race from caregiver context. For RBA-01 distinguish configural structure, metric loadings, scalar thresholds and differential item functioning; contrasting Butler, Gross and Lambert results require instrument-specific interpretation. Preserve all ten discrepancy entries and FR-RES10/23/24.
+
+</details>
+
 
 ## 🕸️ Inter-Agency Coordination
 
@@ -1146,6 +1189,12 @@ Nominal FY24–26 change −40.6%, positions −51.9%; actual FTE and expenditur
 
 MS 15PBJA-24-GG-03260-COVE $294,696; NC 15PBJA-24-GG-03262-COVE $656,527; GA 15PBJA-24-GG-03220-COVE $668,265; separate GA JAG 15PBJA-24-GG-04225-JAGX $5,321,113. Inherited awards not expenditures. Oregon OIG 25-088 two awards $606,662, drawdowns $404,995 (66.76%) 3 July 2025; turnaround 32% versus 80% target, denominator outstanding.
 
+```mermaid
+flowchart LR
+ A[Authority] --> B[Appropriation] --> C[Obligation] --> D[Expenditure] --> E[Delivery] --> F[Outcome]
+```
+
+
 ## 🛠️ Operational And Specialist Capacity
 
 10 FTE × 1,800 hours × 65% = 11,700 available; 1,200 cases × 12 = 14,400 required; 81.25% coverage, 2,700 hour shortfall (hypothetical). Opening backlog 300 + 200 incoming − 150 completed − 100 transferred = 250 locally, 350 consolidated. BJS historical 2018 ~2,040 offices, 11,000 FTE, 890 autopsy pathologists, 17% accredited; 2020 labs 326 systems/423 sites, 3.3m requests, 710,900 year-end backlog; stock/flow not ratio. NC 2025 16,843 referrals, 14,215 accepted (84.4%); other 2,628 not automatically improper. GLS $49.4m costs/$221.9m modelled savings = 4.49, not audited cash. Family $3,300 illustration not observed. Actual 2026 capacity outstanding.
@@ -1173,6 +1222,20 @@ The following comparators are research recovery leads from the earlier programme
 
 The original report and subsequent implementation record are required before assigning an adequacy finding. This comparator is included for its analytical relevance, not as proof of a connection to SET cases.
 
+<details>
+<summary>Original Findings, Mandate And Methodology</summary>
+
+DOJ OIG 23-112 examined 42 selected files from 4,330 closed complaints in FY2019–22. The inherited findings concern inconsistent instructions, workflow, coordination, pattern tracking and guidance; the sample did not establish systemic departure from existing procedures. All figures are inherited working, not newly authenticated.
+
+</details>
+
+<details>
+<summary>Corrective Implementation, Transferability And Remaining Assurance</summary>
+
+Six recommendations require individual status and implementation recovery. Test registration and screening against eligible complaints, not only closed files; a compliant administrative process may still fail to provide adequate protection. Retain AD-Q04 for unestablished wider adequacy and FR-RES21; original primary records remain required.
+
+</details>
+
 ### FBI Referral And Safeguarding
 
 **Recovery Lead:** DOJ OIG 21-093 and 24-096.
@@ -1191,6 +1254,20 @@ The original report and subsequent implementation record are required before ass
 </details>
 
 The original report and subsequent implementation record are required before assigning an adequacy finding. This comparator is included for its analytical relevance, not as proof of a connection to SET cases.
+
+<details>
+<summary>Original Findings, Mandate And Methodology</summary>
+
+DOJ OIG 21-093 and 24-096 concern safeguarding and subsequent corrective scrutiny. The latter inherited sample contains 327 incidents: 179 opened cases, 48 complaints and 100 transferred leads; 42 flagged for headquarters attention (12.84%). All figures are inherited working, not newly authenticated.
+
+</details>
+
+<details>
+<summary>Corrective Implementation, Transferability And Remaining Assurance</summary>
+
+Four recommendations reported open-resolved are not independently verified correction. Preserve positive specialist interviewing alongside referral and notification shortcomings. Test confirmed receipt, assignment and action; do not extrapolate the selected sample nationally. Retain AD-Q04 for unestablished wider adequacy and FR-RES21; original primary records remain required.
+
+</details>
 
 ### Death In Custody Reporting
 
@@ -1211,6 +1288,20 @@ The original report and subsequent implementation record are required before ass
 
 The original report and subsequent implementation record are required before assigning an adequacy finding. This comparator is included for its analytical relevance, not as proof of a connection to SET cases.
 
+<details>
+<summary>Original Findings, Mandate And Methodology</summary>
+
+GAO-22-106033 inherited FY2021 findings identify nearly 1,000 potentially missing deaths and incomplete information in 70% of submitted records. These are distinct measures of coverage and completeness. All figures are inherited working, not newly authenticated.
+
+</details>
+
+<details>
+<summary>Corrective Implementation, Transferability And Remaining Assurance</summary>
+
+One inherited recommendation closed-implemented and a separate congressional matter remain distinct. Reconcile reporting universe and records before assessing completeness; do not transfer custody-specific denominators to SET. Retain AD-Q04 for unestablished wider adequacy and FR-RES21; original primary records remain required.
+
+</details>
+
 ### Elijah McClain Independent Review
 
 **Recovery Lead:** Aurora independent review, February 2021.
@@ -1229,6 +1320,20 @@ The original report and subsequent implementation record are required before ass
 </details>
 
 The original report and subsequent implementation record are required before assigning an adequacy finding. This comparator is included for its analytical relevance, not as proof of a connection to SET cases.
+
+<details>
+<summary>Original Findings, Mandate And Methodology</summary>
+
+Aurora independent review, February 2021, is a recovery lead for separate examination of institutional conduct and medical response. The standalone dossier remains unavailable. All figures are inherited working, not newly authenticated.
+
+</details>
+
+<details>
+<summary>Corrective Implementation, Transferability And Remaining Assurance</summary>
+
+Recover original mandate, findings and municipal response; separate subsequent medicolegal, criminal, civil and administrative dispositions. Independent review is a mechanism for reconsideration, not proof that all corrective actions occurred. Retain AD-Q04 for unestablished wider adequacy and FR-RES21; original primary records remain required.
+
+</details>
 
 ### Louisville Policing
 
@@ -1249,6 +1354,20 @@ The original report and subsequent implementation record are required before ass
 
 The original report and subsequent implementation record are required before assigning an adequacy finding. This comparator is included for its analytical relevance, not as proof of a connection to SET cases.
 
+<details>
+<summary>Original Findings, Mandate And Methodology</summary>
+
+DOJ findings March 2023, proposed decree December 2024 and withdrawal May 2025 are distinct stages. The proposed decree was not an entered order. All figures are inherited working, not newly authenticated.
+
+</details>
+
+<details>
+<summary>Corrective Implementation, Transferability And Remaining Assurance</summary>
+
+Recover municipal reform commitments and independently measured implementation after withdrawal. Administrative closure does not erase original findings or establish sustained correction; transfer only the oversight mechanism, not case-specific findings. Retain AD-Q04 for unestablished wider adequacy and FR-RES21; original primary records remain required.
+
+</details>
+
 ### Federal Prison Death Reviews
 
 **Recovery Lead:** GAO and DOJ OIG death review reports.
@@ -1267,6 +1386,20 @@ The original report and subsequent implementation record are required before ass
 </details>
 
 The original report and subsequent implementation record are required before assigning an adequacy finding. This comparator is included for its analytical relevance, not as proof of a connection to SET cases.
+
+<details>
+<summary>Original Findings, Mandate And Methodology</summary>
+
+OIG 24-041 inherited sample of 344 selected nonnatural or unknown deaths is separate from GAO natural-death review. Inherited FY2024 figure of 45% healthcare deficiencies lacks recovered denominator. All figures are inherited working, not newly authenticated.
+
+</details>
+
+<details>
+<summary>Corrective Implementation, Transferability And Remaining Assurance</summary>
+
+GAO-27-108744 inherited 13 open recommendations address notification, records, mortality review and autopsy processes. Recover recommendation text and implementation; healthcare deficiencies do not automatically establish preventability. Retain AD-Q04 for unestablished wider adequacy and FR-RES21; original primary records remain required.
+
+</details>
 
 ### Forensic Grant Compliance
 
@@ -1287,26 +1420,40 @@ The original report and subsequent implementation record are required before ass
 
 The original report and subsequent implementation record are required before assigning an adequacy finding. This comparator is included for its analytical relevance, not as proof of a connection to SET cases.
 
-### Congressional Scrutiny Of SET Concerns
-
 <details>
 <summary>Original Findings, Mandate And Methodology</summary>
 
-Eight interventions in Section 08.
-
-</details>
-
-<details>
-<summary>Institutional Response And Adequacy Working</summary>
-
-Receipt and response are distinct; five Pressley requests remain AD-Q04.
+OIG 25-088 inherited Oregon awards total $606,662; drawdowns $404,995 as of 3 July 2025 (66.76%). Reported turnaround performance 32% against 80% target, a 48 percentage-point gap; original period and denominator held. All figures are inherited working, not newly authenticated.
 
 </details>
 
 <details>
 <summary>Corrective Implementation, Transferability And Remaining Assurance</summary>
 
-Recover original replies, activity and committee jurisdiction.
+Three recommendations require original status and correction evidence. Reconcile expenditure with staffing, validated turnaround and accessible service; drawdown alone does not establish operational delivery. Retain AD-Q04 for unestablished wider adequacy and FR-RES21; original primary records remain required.
+
+</details>
+
+### Congressional Scrutiny Of SET Concerns
+
+<details>
+<summary>Original Findings, Mandate And Methodology</summary>
+
+The inherited chronology contains six dated letters and two advocacy interventions: CBC (12 August), LDF (24 August), Crockett (2 September), Pressley coalition (8 September), Al Green (9 September), Wilson (28 September), December LDF priorities and Wells advocacy (22 December). These are different forms of scrutiny, not eight established federal investigations. The Pressley office reported a coalition count that requires signatory reconciliation. Original correspondence and committee jurisdiction remain recovery requirements.
+
+</details>
+
+<details>
+<summary>Institutional Response And Adequacy Working</summary>
+
+Assess the five Pressley request families separately: comprehensive investigation, independent documentary review with family permission, systematic data, reports to Congress and regular communication. Each remains AD-Q04 for demonstrated fulfilment. The 106 days from 8 September to 23 December are elapsed calendar time to a checkpoint, not an authenticated agency response interval. CBC correspondence concerning Wells has a reported receipt and a reported inadequate reply; the original reply is outstanding. Do not treat reported FBI assistance as established independent ownership.
+
+</details>
+
+<details>
+<summary>Corrective Implementation, Transferability And Remaining Assurance</summary>
+
+For each request recover the signed original, recipient, receipt, deadline if specified, substantive response, resulting action and subsequent scrutiny. A reasoned refusal may be appropriate within jurisdiction; silence in the available archive does not prove refusal. Apply AD-T08 and FR-RES20. Transferable lesson: legislative scrutiny needs traceable question-level follow-through, not simply a count of letters.
 
 </details>
 
@@ -1315,21 +1462,21 @@ Recover original replies, activity and committee jurisdiction.
 <details>
 <summary>Original Findings, Mandate And Methodology</summary>
 
-Seven Ring The Alarm recommendations in Section 07.
+The 2019 Congressional Black Caucus report provides seven recommendation families: research and engagement; culturally relevant interventions; school/workforce and crisis/screening provision; awareness; data repository; state/local action; continuing congressional oversight. Recommendation three has two analytical branches, not an eighth original recommendation. Earlier scientific recognition in 2015 and 2018 precedes this report.
 
 </details>
 
 <details>
 <summary>Institutional Response And Adequacy Working</summary>
 
-Targeted commissioning and pilots do not establish national reach.
+Inherited evidence includes targeted NIH commissioning, CA-LINC and WeCare research, school mental health funding and the SAMHSA initiative established in 2022. Two separate $500m school programme appropriations for FY2022–26 are not Black-youth-specific expenditure. The inherited 2018–23 age-adjusted Black suicide rates rise from 7.3 to 9.1 per 100,000; ages 25–44 rise from 11.8 to 15.2. Published changes and rounded-rate arithmetic differ. Recognition and selected commissioning are evidenced in the inherited working; equitable national delivery and adult coverage remain AD-Q04. No causal attribution of mortality trends to individual programmes is established.
 
 </details>
 
 <details>
 <summary>Corrective Implementation, Transferability And Remaining Assurance</summary>
 
-Recover actual delivery and age-specific outcomes.
+Recover original recommendation text, award actions, actual expenditure, recipient delivery, eligible populations, reach and evaluation. Distinguish pilot efficacy from national effectiveness, and modelled savings from cash savings. Use AD-T02 and AD-T04; FR-RES13–16 and 18–19 remain open. Constructive evaluated prevention provision should be retained within its studied population and period.
 
 </details>
 
@@ -1338,21 +1485,21 @@ Recover actual delivery and age-specific outcomes.
 <details>
 <summary>Original Findings, Mandate And Methodology</summary>
 
-2012 decree; 2018 milestone; 2023 partial and 2025 final termination.
+The inherited Seattle chronology distinguishes the 2012 consent decree, 2018 compliance milestone, 2023 partial termination and 2025 final termination. Judicial supervision, monitoring and staged termination provide a constructive comparator for longitudinal corrective assessment. Original orders, monitor reports and their precise scope remain recovery requirements; milestones do not establish universal compliance.
 
 </details>
 
 <details>
 <summary>Institutional Response And Adequacy Working</summary>
 
-Reported 60% serious force reduction from party motion citing monitor; original independently authenticated measure outstanding.
+The inherited reported 60% reduction in serious force comes from a party motion citing monitoring evidence. Recover the underlying measure, baseline, period, definition, exposure denominator and monitor methodology before treating it as independently authenticated. Preserve monitored progress and setbacks separately. Scoped constructive improvement is compatible with unresolved questions about other functions and later periods.
 
 </details>
 
 <details>
 <summary>Corrective Implementation, Transferability And Remaining Assurance</summary>
 
-Preserve monitored improvement and setbacks; post-termination sustainability unverified.
+Assess the transition from court supervision to ordinary governance: ownership of monitoring, complaint accessibility, public reporting, recurring deficiencies and corrective triggers. Termination is a distinct legal milestone, not proof of indefinite effectiveness. Apply AD-T06 and FR-RES21; post-termination sustainability remains unverified. Transfer the longitudinal assurance mechanism, not a claim that Seattle establishes the adequacy of unrelated investigations.
 
 </details>
 
@@ -1401,6 +1548,14 @@ Compare eligible populations, need, case circumstances, timeliness, specialist a
 
 Written alternatives, intelligible communication, lawful record access, independent advocacy, financial assistance, privacy, autonomy and protection against retaliation are practical participation conditions. Procedural justice, institutional trust, racial trauma and unresolved loss require specialist literature recovery. Do not make families responsible for institutional continuity; no family contact undertaken.
 
+<details>
+<summary>Practical Participation And Displaced Labour</summary>
+
+Record who must request records, arrange translation, commission independent expertise and chase referrals. Record actual costs separately from illustrative costs. Offer written communication and independent advocacy without requiring public participation or agreement with an official determination. Evaluate response time, accessibility and continuity; psychological and sociological source recovery remains held under FR-RES22 and FR-RES24.
+
+</details>
+
+
 ## 🧬 Evidential And Informational Infrastructure
 
 ```mermaid
@@ -1409,6 +1564,12 @@ flowchart LR
 ```
 
 Restore supporting Sections 08 and 09. Hashes establish byte concordance, not factual accuracy. Automated discovery and classification require human editorial review, provenance, validation and contestability. Found Hanging is a reported civic editorial workflow, not a new institutional comparator. Unexplained discrepancy does not establish intentional manipulation.
+
+```mermaid
+flowchart LR
+ A[Automated Discovery] --> B[Human Editorial Review] --> C[Attributed Record] --> D[Correction]
+```
+
 
 ## 📊 Measuring Meaningful Performance
 
@@ -1431,6 +1592,12 @@ Eligible concerns, registered matters, investigations and resolutions have diffe
 |AD-D07|Accountability|Independent scrutiny|
 
 Evidential gap: what happened unresolved. Accountability gap: discharge of responsibility unresolved. Implementation gap: delivery unresolved. Documented material deficiency requires affirmative evidence; do not convert absence of public records into a finding.
+
+```mermaid
+flowchart LR
+ A[Documented Shortfall] --> B[Classification] --> C[Owner] --> D[Correction] --> E[Verification]
+```
+
 
 ## 🏛️ Questions For Continuing Congressional Scrutiny
 
@@ -1491,12 +1658,24 @@ Do not add overlapping grant totals or count a budget request as enacted expendi
 
 Purpose: existing responsibility assessment. Record ID, subject, authority, period, need, expected provision, documented activity, source locator, authentication, limitation, conclusion, corrective owner and review date. Application: Identify operative §12601 authority and pattern threshold; no general appeal. Output: scoped AD-Q category and independent evidence status; no empirical validation implied.
 
+**Instrument-specific fields:** Operative authority; duty or discretion; activation facts; jurisdiction; review route.
+
+**Method:** Compare expected action against documented exercise; distinguish no power from unused power.
+
+**Acceptance:** Record missing inputs explicitly; retain source and specialist holds. Reassess after material new evidence.
+
 </details>
 
 <details>
 <summary>AD-T02 — Population Need Assessment</summary>
 
 Purpose: population need assessment. Record ID, subject, authority, period, need, expected provision, documented activity, source locator, authentication, limitation, conclusion, corrective owner and review date. Application: Q0116/0156 age 25–44 rates; provision AD-Q04. Output: scoped AD-Q category and independent evidence status; no empirical validation implied.
+
+**Instrument-specific fields:** Population definition; age band; period; rate type; denominator; uncertainty; coverage.
+
+**Method:** Compare need with commissioned and delivered provision, not recognition alone.
+
+**Acceptance:** Record missing inputs explicitly; retain source and specialist holds. Reassess after material new evidence.
 
 </details>
 
@@ -1505,12 +1684,24 @@ Purpose: population need assessment. Record ID, subject, authority, period, need
 
 Purpose: institutional performance assessment. Record ID, subject, authority, period, need, expected provision, documented activity, source locator, authentication, limitation, conclusion, corrective owner and review date. Application: GAO feasibility assessment scoped Q01, deployment Q04. Output: scoped AD-Q category and independent evidence status; no empirical validation implied.
 
+**Instrument-specific fields:** Eligible concerns; registration; screening; initiation; transfer; disposition; remedy.
+
+**Method:** Calculate stage-specific attrition; preserve reasoned non-initiation and missingness.
+
+**Acceptance:** Record missing inputs explicitly; retain source and specialist holds. Reassess after material new evidence.
+
 </details>
 
 <details>
 <summary>AD-T04 — Resource Adequacy Assessment</summary>
 
 Purpose: resource adequacy assessment. Record ID, subject, authority, period, need, expected provision, documented activity, source locator, authentication, limitation, conclusion, corrective owner and review date. Application: 11,700 versus 14,400 hypothetical hours. Output: scoped AD-Q category and independent evidence status; no empirical validation implied.
+
+**Instrument-specific fields:** Appropriation; obligation; expenditure; filled FTE; productive hours; demand; geography.
+
+**Method:** Calculate available versus required capacity; distinguish nominal budget and actual delivery.
+
+**Acceptance:** Record missing inputs explicitly; retain source and specialist holds. Reassess after material new evidence.
 
 </details>
 
@@ -1519,12 +1710,24 @@ Purpose: resource adequacy assessment. Record ID, subject, authority, period, ne
 
 Purpose: equitable protection assessment. Record ID, subject, authority, period, need, expected provision, documented activity, source locator, authentication, limitation, conclusion, corrective owner and review date. Application: Compare specialist access conditional on need and jurisdiction. Output: scoped AD-Q category and independent evidence status; no empirical validation implied.
 
+**Instrument-specific fields:** Comparator eligibility; case mix; access; timeliness; specialist competence; review.
+
+**Method:** Compare like with like; distinguish unexplained disparity from established discrimination.
+
+**Acceptance:** Record missing inputs explicitly; retain source and specialist holds. Reassess after material new evidence.
+
 </details>
 
 <details>
 <summary>AD-T06 — Independent Oversight Assessment</summary>
 
 Purpose: independent oversight assessment. Record ID, subject, authority, period, need, expected provision, documented activity, source locator, authentication, limitation, conclusion, corrective owner and review date. Application: Seattle monitored scope versus later sustainment. Output: scoped AD-Q category and independent evidence status; no empirical validation implied.
+
+**Instrument-specific fields:** Mandate; independence; report; recommendation ID; response; implementation; verification date.
+
+**Method:** Track each recommendation through operational and longitudinal assurance.
+
+**Acceptance:** Record missing inputs explicitly; retain source and specialist holds. Reassess after material new evidence.
 
 </details>
 
@@ -1533,12 +1736,24 @@ Purpose: independent oversight assessment. Record ID, subject, authority, period
 
 Purpose: institutional deficiency classification. Record ID, subject, authority, period, need, expected provision, documented activity, source locator, authentication, limitation, conclusion, corrective owner and review date. Application: Oregon target shortfall, denominator held. Output: scoped AD-Q category and independent evidence status; no empirical validation implied.
 
+**Instrument-specific fields:** Documented requirement; observed shortfall; material consequence; deficiency family; gap type.
+
+**Method:** Assign AD-D family only within evidence scope; distinguish legal liability and administrative deficiency.
+
+**Acceptance:** Record missing inputs explicitly; retain source and specialist holds. Reassess after material new evidence.
+
 </details>
 
 <details>
 <summary>AD-T08 — Congressional Oversight Question</summary>
 
 Purpose: congressional oversight question. Record ID, subject, authority, period, need, expected provision, documented activity, source locator, authentication, limitation, conclusion, corrective owner and review date. Application: Pressley original reply recovery. Output: scoped AD-Q category and independent evidence status; no empirical validation implied.
+
+**Instrument-specific fields:** Recipient; authority; original question; deadline; response; requested evidence; follow-up.
+
+**Method:** Separate actual correspondence from proposed questions; do not infer receipt from transmission.
+
+**Acceptance:** Record missing inputs explicitly; retain source and specialist holds. Reassess after material new evidence.
 
 </details>
 
@@ -1547,6 +1762,12 @@ Purpose: congressional oversight question. Record ID, subject, authority, period
 
 Purpose: specialist review requirement. Record ID, subject, authority, period, need, expected provision, documented activity, source locator, authentication, limitation, conclusion, corrective owner and review date. Application: Independent examination comparability, AD-Q06. Output: scoped AD-Q category and independent evidence status; no empirical validation implied.
 
+**Instrument-specific fields:** Specialty; question; material available; applicable standard; independence; limitations.
+
+**Method:** Specify what specialist judgement is needed and what evidence must be obtained first.
+
+**Acceptance:** Record missing inputs explicitly; retain source and specialist holds. Reassess after material new evidence.
+
 </details>
 
 <details>
@@ -1554,7 +1775,23 @@ Purpose: specialist review requirement. Record ID, subject, authority, period, n
 
 Purpose: overall adequacy assessment. Record ID, subject, authority, period, need, expected provision, documented activity, source locator, authentication, limitation, conclusion, corrective owner and review date. Application: Retain separate eight-dimensional conclusions without score. Output: scoped AD-Q category and independent evidence status; no empirical validation implied.
 
+**Instrument-specific fields:** Eight dimensions; scoped AD-Q categories; evidence status; non-compensatory flags; corrective owner.
+
+**Method:** Retain separate conclusions; material deficiency cannot be averaged away.
+
+**Acceptance:** Record missing inputs explicitly; retain source and specialist holds. Reassess after material new evidence.
+
 </details>
+
+```mermaid
+flowchart TD
+ A[AD-T01 To T06] --> B[AD-T07 Classification]
+ B --> C[AD-T08 Oversight]
+ B --> D[AD-T09 Specialist Review]
+ C --> E[AD-T10 Overall Assessment]
+ D --> E
+```
+
 
 ## 🩺 Recognising Specialist, Family And Community Labour
 
@@ -1610,6 +1847,12 @@ Primary allocation: Sections 02–04 (congressional developments, existing law a
 
 <details>
 <summary>Original 136 Requirements — Preserved Crosswalk</summary>
+
+```mermaid
+flowchart LR
+ A[Original Instruction] --> B[Output] --> C[Source] --> D[Authentication] --> E[Specialist Review] --> F[Authorial Review]
+```
+
 
 ## Original checklist — verbatim requirements with routing
 
@@ -1876,11 +2119,7 @@ Adequacy asks whether sufficient provision was made. Premature Closure asks whet
 
 ## ✨ Stardust
 
-institutional adequacy, civil rights, equitable protection, black suicide, forensic capacity, congressional oversight, public health, investigative quality, accountability
-
----
-
-institutional accountability, diagnostic equity, family participation, institutional renewal
+institutional adequacy, civil rights, equitable protection, black suicide, forensic capacity, congressional oversight, public health, investigative quality, accountability, institutional accountability, diagnostic equity, family participation, institutional renewal
 
 ## 🏮 Footer
 
