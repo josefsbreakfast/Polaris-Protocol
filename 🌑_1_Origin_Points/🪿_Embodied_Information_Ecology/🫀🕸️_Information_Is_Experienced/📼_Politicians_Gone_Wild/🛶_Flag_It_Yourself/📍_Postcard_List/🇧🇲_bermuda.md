@@ -420,6 +420,30 @@ Do not ruin it by putting a flag in a cahow burrow.
 
 ---
 
+Sigh.  
+
+Can someone please explain to these Yanks how the BOT treaty system works? I don’t think they get it.  
+
+[📹: Mirror Politics: “A United States politician has suggested British Overseas Territories in the Americas 'are next' in the wake of Trump's military strike against Cuba.”](https://vm.tiktok.com/YG7Ey2FrY/)  
+
+Get the absolute fuck away from Bermudian‘s land and home.  
+
+If they want to change the arrangement, they will advocate for that change, and the world will support their right to self-determination.  
+
+As it is, you are als a fucking coloniser, just as we were, and your politicians are getting far too vocal, given how much hot water some of you are in with the DOJ delays.  
+
+Absolutely fuck off.  
+
+You keep posturing at places and people you “think” are “British”; it’s a relationship you opted out of, and do not understand.  
+
+Get away from the Bermudians.  
+
+If some of you *do* understand BOT treaties, you will understand that one of your lawmakers is making direct territorial challenges to a NATO ally, and you will do what you must do to maintain diplomacy.  
+
+Alternatively, I am happy to be sent by gunboat to Florida. I have no understanding of how far away I’d be if I went by boat, but I don’t think the dude will get it if I show up as one of the Nazgûl.  
+
+- - - 
+
 ## Footer
 
 Bermuda is a postcard node inside 📍 Postcard List, part of 🛶 Flag It Yourself.
@@ -439,4 +463,4 @@ Several were told that “whither the fates carry us” is not permission to ign
 
 Survivor authorship is sovereign. Containment is never neutral.
 
-_Last updated: 2026-06-0
+_Last updated: 2026-12-30_  
