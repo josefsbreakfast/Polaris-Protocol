@@ -462,6 +462,10 @@ But seriously, what is America’s political scene trying to achieve, here? Your
 
 Get your menfolk under control, America.  
 
+“But first amendment …”  
+
+Yeah. And mythical women on horses as harbingers of doom. Consequences.  
+
 - - - 
 
 ## Footer
@@ -470,7 +474,7 @@ Bermuda is a postcard node inside 📍 Postcard List, part of 🛶 Flag It Yours
 
 It exists because “British Overseas Territory” is not one culture, one history, one politics, one habitat, or one Atlantic triangle joke.
 
-No politicians were harmed.
+No politicians were harmed. Just yelled at.  
 
 Several were told that “whither the fates carry us” is not permission to ignore customs.
 
