@@ -454,6 +454,12 @@ It means that Langevin's remarks come approximately one month after Britain publ
 
 The USA might want to get its Floridians in order.  
 
+Alternatively, if the MOD would like to send over a Ringwraith to Florida, I will serve.  
+
+Bermuda may wish to insist they are not responsible for a grumpy British woman dressed as a folklore-adjacent entity on horseback. This is understandable.  
+
+But seriously, what is America’s political scene trying to achieve, here? Your balls look pretty small when you do whatever *this* is.  
+
 - - - 
 
 ## Footer
