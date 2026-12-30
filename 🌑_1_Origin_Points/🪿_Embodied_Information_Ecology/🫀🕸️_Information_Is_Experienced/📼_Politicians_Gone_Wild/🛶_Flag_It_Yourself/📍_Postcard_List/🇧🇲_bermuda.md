@@ -442,6 +442,18 @@ If some of you *do* understand BOT treaties, you will understand that one of you
 
 Alternatively, I am happy to be sent by gunboat to Florida. I have no understanding of how far away I’d be if I went by boat, but I don’t think the dude will get it if I show up as one of the Nazgûl.  
 
+“There is an exceptionally relevant piece of diplomatic timing here.
+Between 23 and 26 November 2026, the UK and its Overseas Territories held their Joint Ministerial Council in London.
+The Prime Minister, Foreign Secretary, Minister for the Armed Forces and representatives from nine government departments participated.
+Their published communiqué states:
+‘For the purposes of security, Territories are deemed to be part of the homeland.’
+
+It then reaffirms the UK's commitment to defending sovereignty over each territory against external threats. ￼
+That is an unusually explicit contemporary statement of British security policy.
+It means that Langevin's remarks come approximately one month after Britain publicly reaffirmed that distinction between overseas territory and metropolitan territory should not diminish its security commitment.“  
+
+The USA might want to get its Floridians in order.  
+
 - - - 
 
 ## Footer
