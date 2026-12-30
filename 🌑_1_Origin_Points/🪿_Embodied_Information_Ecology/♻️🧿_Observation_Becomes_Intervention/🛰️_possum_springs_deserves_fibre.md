@@ -8,6 +8,12 @@ also if you’re what the problem is re the doj, I’m going to be pissed.
 
 like you would so obviously want the data holdings that it’s hard not to be sus.  
 
+(jee was also v comms/tls/mid-layer focussed.)  
+
+like can you just not?  
+
+this is going to worsen the risk of starvation that you claim doesn’t exist pretty directly, and can we just not ignore reality just because bro has bare liquidity tho?  
+
 “Yes. This is a live controversy surrounding Starlink, rural American broadband provision, and the contractual surrender of state-level regulatory protections.
 
 The specific development you are referring to is the Model Zero Outlay Agreement, announced on 23 November 2026 by the US National Telecommunications and Information Administration (NTIA), following negotiations with SpaceX.
