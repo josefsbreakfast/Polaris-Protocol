@@ -1,1001 +1,1916 @@
-# 🧶 Bridging The Digital Generation Gap
-**First created:** 2026-12-17 | **Last updated:** 2026-12-28
-*Historical technological biography, reciprocal digital education, proportionate safeguarding, specialist workforce formation and constructive technical cultures.*
-
-<!--
-Revision register — 2026-12-28
-[x] Baseline recovered and original sections retained (heading hierarchy changed).
-[x] Title Case headings applied.
-[x] Conceptual expansion drafted across thirteen parts.
-[ ] Full section-by-section post-drafting gap check GC-A–GC-T.
-[ ] Independent source verification and legal review.
-[ ] Repository-wide link resolution and Mermaid rendering.
-Checkpoint: 2550 proposed contextual entries; next 2551; no evidence closure claimed.
-R05-GC outstanding; conflicting R05-E entries must be reconciled without renumbering.
-RX01: 36; RX02: 42; RX03: 60; RX04: 100 inherited obligations; full descriptions not recovered here.
-Original 24 deferred domains retained below. Registers overlap.
-All candidate obligations below remain open for detailed reconciliation and evidence verification; conceptual coverage is not completion.
-[ ] BDGG.01 — Technological Biography
-[ ] BDGG.02 — Pre-Internet Knowledge
-[ ] BDGG.03 — Historical Educational Distribution
-[ ] BDGG.04 — BBC Literacy
-[ ] BDGG.05 — School Access
-[ ] BDGG.06 — Hidden Curriculum
-[ ] BDGG.07 — Informal Education
-[ ] BDGG.08 — Educational Enclosure
-[ ] BDGG.09 — Recognition Of Informal Expertise
-[ ] BDGG.10 — Practical Sovereignty
-[ ] BDGG.11 — Repair And Modification
-[ ] BDGG.12 — Play
-[ ] BDGG.13 — Whimsy And Material Culture
-[ ] BDGG.14 — Economics
-[ ] BDGG.15 — Accessibility
-[ ] BDGG.16 — International And Multilingual Education
-[ ] BDGG.17 — Institutional Learning
-[ ] BDGG.18 — Protected Knowledge
-[ ] BDGG.19 — Evaluation
-[ ] BDGG.20 — Goodwill
-[ ] BDGG.21 — The Zoombinis Generation
-[ ] BDGG.22 — Falling Technical Barriers And Emerging Safeguarding Risks
-[ ] BDGG.23 — Technical Competence Versus Safeguarding Competence
-[ ] BDGG.24 — Historical Parental Knowledge And Retrospective Judgement
-[ ] BDGG.25 — From Phreaking To Frictionless Connectivity
-[ ] BDGG.26 — Historical Telecommunications Misconduct
-[ ] BDGG.27 — When Did You Become Online?
-[ ] BDGG.28 — Chronological Age Versus Networked Experience
-[ ] BDGG.29 — Formative Platform Environments
-[ ] BDGG.30 — Intergenerational Transmission Of Harmful Practices
-[ ] BDGG.31 — Multiple Objectives Of Predatory Conduct
-[ ] BDGG.32 — Emerging Technology Safeguarding Lag
-[ ] BDGG.33 — Cybersecurity As Foundational Infrastructure
-[ ] BDGG.34 — Security By Design And Institutional Responsibility
-[ ] BDGG.35 — Anticipatory Safeguarding
-[ ] BDGG.36 — Safe Participation Without Specialist Expertise
-[ ] BDGG.37 — Class-Coded Recognition Of Criminal Sophistication
-[ ] BDGG.38 — Comparative Framing Of Youth Offending
-[ ] BDGG.39 — Racialised And Socioeconomic Assumptions About Dangerousness
-[ ] BDGG.40 — Cultural Infantilisation Of Technical Populations
-[ ] BDGG.41 — Loneliness Vulnerability And Accountability
-[ ] BDGG.42 — Technology As Instrument Of Offending
-[ ] BDGG.43 — Internet Vernacular And Minimisation Of Harm
-[ ] BDGG.44 — Behaviour-Based Safeguarding
-[ ] BDGG.45 — Consistent Developmental Considerations
-[ ] BDGG.46 — Comparative Childhood Criminal Exploitation
-[ ] BDGG.47 — County Lines And Digitally Mediated Recruitment
-[ ] BDGG.48 — Victim–Offender Overlap
-[ ] BDGG.49 — Unequal Distribution Of Developmental Compassion
-[ ] BDGG.50 — Childhood Victimisation And Subsequent Responsibility
-[ ] BDGG.51 — Safeguarding Across Criminal Subcultures
-[ ] BDGG.52 — Rehabilitation Without Survivor Obligations
-[ ] BDGG.53 — Consistency In Recognition Of Exploitation
-[ ] BDGG.54 — Historical Securitisation Of Youthful Computer Misuse
-[ ] BDGG.55 — National Security Framing And Actual Conduct
-[ ] BDGG.56 — Neurodivergence And Youth Justice
-[ ] BDGG.57 — Comparative Historical Sentencing
-[ ] BDGG.58 — Child-On-Child Abuse And Digitally Mediated Grooming
-[ ] BDGG.59 — Harmful Sexual Behaviour And Developmental Assessment
-[ ] BDGG.60 — Incarceration And Exposure To Criminal Networks
-[ ] BDGG.61 — Diversion Rehabilitation And Desistance
-[ ] BDGG.62 — Proportionate Intervention And Victim Protection
-[ ] BDGG.63 — Consistency Across Youth Justice Populations
-[ ] BDGG.64 — Racial And Class Coding Of Digital Criminality
-[ ] BDGG.65 — Cultural Coding Versus Demographics
-[ ] BDGG.66 — Unequal Attribution Of Psychological Complexity
-[ ] BDGG.67 — Racialised Adultification And Presumptions Of Innocence
-[ ] BDGG.68 — Language Of Wasted Potential
-[ ] BDGG.69 — Comparative Media Framing
-[ ] BDGG.70 — Distribution Of Rehabilitative Sympathy
-[ ] BDGG.71 — Detection Bias
-[ ] BDGG.72 — Perpetrator Narratives And Victim Visibility
-[ ] BDGG.73 — Equitable Developmental Justice
-[ ] BDGG.74 — Historical Under-Ascertainment
-[ ] BDGG.75 — Generational Investigative Visibility
-[ ] BDGG.76 — Technical Expertise And Investigative Capacity
-[ ] BDGG.77 — Occupational Authority And Scrutiny
-[ ] BDGG.78 — Historical Evidence Preservation
-[ ] BDGG.79 — Investigative Arms Race 2016–2026
-[ ] BDGG.80 — Executive Clemency
-[ ] BDGG.81 — Political Transitions And Enforcement Continuity
-[ ] BDGG.82 — Financial Infrastructure And Accountability
-[ ] BDGG.83 — International Investigative Dependencies
-[ ] BDGG.84 — Independent Scrutiny Of Institutional Protection
-[ ] BDGG.85 — Reactive Enforcement To Durable Safety
-[ ] BDGG.86 — Political Economy Of Cybersecurity
-[ ] BDGG.87 — Accumulated Economic Disruption
-[ ] BDGG.88 — Thresholds Of Institutional Intervention
-[ ] BDGG.89 — Unequal Recognition Of Digital Harm
-[ ] BDGG.90 — Corporate Loss Versus Individual Harm
-[ ] BDGG.91 — Cyber Insurance
-[ ] BDGG.92 — Systemic Economic Dependencies
-[ ] BDGG.93 — Distribution Of Cybersecurity Investment
-[ ] BDGG.94 — Historical Harm Before Commercial Recognition
-[ ] BDGG.95 — Survivor Inclusion In Reform
-[ ] BDGG.96 — Cybersecurity As Public Protective Asset
-[ ] BDGG.97 — Economic Incentives And Durable Reform
-[ ] BDGG.98 — Historical Undervaluation Of Cybersecurity Labour
-[ ] BDGG.99 — Invisibility Of Successful Prevention
-[ ] BDGG.100 — Workforce Burnout
-[ ] BDGG.101 — Occupational Moral Injury
-[ ] BDGG.102 — Vicarious Trauma
-[ ] BDGG.103 — Responsibility Without Authority
-[ ] BDGG.104 — Specialist Attrition And Institutional Memory
-[ ] BDGG.105 — Economics Of Preventative Labour
-[ ] BDGG.106 — Recognition Of Maintenance Professions
-[ ] BDGG.107 — Material Conditions For Recovery
-[ ] BDGG.108 — Protected Professional Dissent
-[ ] BDGG.109 — Sustainable Workforce Formation
-[ ] BDGG.110 — Political Economy Of Geopolitical Cyber Interference
-[ ] BDGG.111 — Strategic Utility Versus Total Cost
-[ ] BDGG.112 — Commercial Intelligence Markets
-[ ] BDGG.113 — Appin Evidential Review
-[ ] BDGG.114 — Black Cube Evidential Review
-[ ] BDGG.115 — Statutory Enforcement Beyond Prosecution
-[ ] BDGG.116 — Liability Across Commissioning Structures
-[ ] BDGG.117 — Commercial Risk Premiums
-[ ] BDGG.118 — Market Displacement And Regulatory Arbitrage
-[ ] BDGG.119 — Externalised Costs
-[ ] BDGG.120 — Shared Infrastructure Dependencies
-[ ] BDGG.121 — Economic Incentives For Restraint
-[ ] BDGG.122 — International Cooperation And Enforcement Continuity
-[ ] BDGG.123 — Nerd Dividend
-[ ] BDGG.124 — Cultural Origins Of Commercial Expertise
-[ ] BDGG.125 — Extraction From Informal Economies
-[ ] BDGG.126 — Reinvestment In Recreational Infrastructure
-[ ] BDGG.127 — Independent Cultural And Educational Production
-[ ] BDGG.128 — Leisure Time
-[ ] BDGG.129 — Regenerative Technical Economies
-[ ] BDGG.130 — Goodwill Dividend And Intergenerational Inheritance
-[ ] EDU.01 — Historical Development
-[ ] EDU.02 — Educational Publishing
-[ ] EDU.03 — School And Household Distribution
-[ ] EDU.04 — Logic And Computational Thinking
-[ ] EDU.05 — Scientific And Mechanical Experimentation
-[ ] EDU.06 — Historical And Geographical Simulation
-[ ] EDU.07 — Interactive Encyclopaedias
-[ ] EDU.08 — Intrinsic Motivation
-[ ] EDU.09 — Learning Transfer
-[ ] EDU.10 — Gender Accessibility And Inclusion
-[ ] EDU.11 — CD-ROM Multimedia
-[ ] EDU.12 — Preservation Compatibility And Abandonware
-[ ] EDU.13 — Edutainment Versus Gamification
-[ ] EDU.14 — Commercial Models And Autonomy
-[ ] EDU.15 — Nostalgia And Shared Learning
-[ ] EDU.16 — Encarta And Curated Knowledge
-[ ] EDU.17 — Child-Oriented Reference Design
-[ ] EDU.18 — Bounded Exploration
-[ ] EDU.19 — Family PC Revival
-[ ] EDU.20 — Second-Hand Software Markets
-[ ] EDU.21 — Offline Computing And Privacy
-[ ] EDU.22 — Liz The Developer Privacy Games
-[ ] EDU.23 — AI-Assisted Development
-[ ] EDU.24 — Data Broker Literacy
-[ ] EDU.25 — MediaSmarts Data Defenders
-[ ] EDU.26 — Parliamentary Scrutiny
-[ ] EDU.27 — Times Tables Rock Stars Evaluation
-[ ] EDU.28 — Adult Puzzle Culture
-[ ] EDU.29 — Intrinsic Motivation Versus Compulsion
-[ ] EDU.30 — Natural Stopping Points
-[ ] EDU.31 — Standalone Software Versus Platform Dependency
-[ ] EDU.32 — Algorithmic Exposure And Radicalisation
-[ ] EDU.33 — Safeguarding Through Architecture
-[ ] EDU.34 — Child Grooming And Platform Responsibilities
-[ ] EDU.35 — Proportionate Regulatory Priorities
-[ ] EDU.36 — Education Without Behavioural Surveillance
-[ ] EDU.37 — Age-Appropriate Design
-[ ] EDU.38 — Public-Interest Infrastructure
-[ ] EDU.39 — Procurement And Evidence Standards
-[ ] EDU.40 — Preserving Constructive Digital Childhoods
--->
+# 🧮 Adequacy Of The Institutional Response
+**First created:** 2026-12-22 | **Last updated:** 2026-12-30  
+*Examining whether institutional protection, investigation, public health provision and independent oversight are adequate to the responsibilities and needs they address.*
 
 ---
 
-## 🧬 Part I — Technological Biography And Becoming Online
+## 🛰️ Orientation
 
-### 🛰️ Introduction
+An institution can respond without responding adequately. It can acknowledge a death, issue a statement, refer a complaint, award a grant or close a recommendation. Each is an activity. None, independently, establishes that the people for whom the institution exists have received adequate protection.
 
-The internet has been around for long enough that several generations of people can now disagree about what constitutes ordinary internet behaviour. Some remember computers before domestic networking; others remember a web before social media; others have never known a world without a portable networked device. None of these experiences constitutes a complete education in digitally mediated society.
+The question is not simply whether America has institutions capable of responding. It is whether the powers, expertise and resources available to those institutions translate into meaningful protection for Black people, including when the harm they experience is not immediately legible to the institutions responsible for examining it.
 
-This node follows [☎️ Before the Normies](./☎️_before_the_normies.md), [👾 The Underground](./👾_the_underground.md) and [🕹️ Nobody Starts at Five Stars](./🕹️_nobody_starts_at_five_stars.md). It translates their historical, cultural and behavioural arguments into an educational proposition: people with different forms of knowledge should be able to learn from one another without being humiliated, criminalised or required to surrender their autonomy.
+A death determined to be suicide is not a reason to withdraw public concern. It changes the questions that must be asked. Public health provision, prevention, access to care, safeguarding and the circumstances preceding a death deserve examination in their own right. Neither suicide nor homicide should be presumed in a disputed case.
 
-The argument applies as much to institutions as to families. A person with authority over a digital safeguarding decision may know considerably less about the relevant community than the person asking for help. A technically sophisticated participant may know considerably less about safeguarding than the professional attempting to explain the consequences of an activity. Both need to be able to listen.
+This node is the second analytical component of Justice. [🧾 Follow The Receipts](./🧾_follow_the_receipts.md) traces documented activity; [🫥 Premature Closure](./🫥_premature_closure.md) examines the justification for concluding scrutiny. Here the question is whether the provision itself is sufficient.
 
-The original draft was a first draft; this revision expands its conceptual scope. Historical, empirical and legal propositions require the subsequent research passes; the frameworks and examples below are conceptual and educational, not validated assessment instruments.
+**Original evidence position (22 December, inherited):** Working draft based on the uploaded V1.13 register and recoverable planning context. Original research outputs and external primary documents have not been independently recovered in this pass. Register entries are attributed, not recertified. All inherited verification holds remain operative. Proposed assessments are not findings of individual institutional wrongdoing.
 
-### 🧶 There Is More Than One Digital Generation Gap
+**Revision assurance:** AD-A–AD-M executed with residuals. Earlier register accounts remain attributed; V1.13 and the original August snapshot have not been directly inspected. No hold released. This is a review manuscript, not publication authorisation.
 
-Age is only one dimension of digital experience. The age at which someone first encountered a computer, the resources available to them, the communities they joined and the purposes for which they use technology may all matter. Two people born in the same year may have almost entirely different digital lives.
+## ✨ Key Features
 
-| Dimension | What it concerns |
+- Compare responsibilities with actual provision, not merely announcements.
+- Examine population need, investigative accessibility, specialist capacity and equitable protection together.
+- Distinguish legal compliance, operational adequacy and public health effectiveness.
+- Follow federal recognition, congressional scrutiny, appropriations, awards, expenditure and independently verified outcomes.
+- Make case-specific working and quantitative assumptions inspectable.
+
+- Preserve 23 individual assessments, ten comparative assignments and ten reusable instruments.
+- Separate documentary recovery, scientific assurance and protective outcomes.
+
+## 🕯️ Adequacy Is About People
+
+The unit of administrative work may be a complaint, a grant or a case. The person experiencing harm is not an administrative unit. Families should not have to become forensic researchers, fundraisers or permanent public campaigners in order to secure ordinary institutional competence. Specialist labour deserves proper funding and respect; the absence of specialist capacity is a question for institutional accountability, not an invitation to substitute amateur certainty.
+
+Participation is an opportunity, not a condition of competent investigation. The cost of obtaining ordinary explanations must not be displaced onto bereaved people.
+
+## ⚖️ The Standard Against Which We Assess Provision
+
+Adequacy has several distinct dimensions. A legally permissible decision may still reveal a gap in service provision. A resource shortage may explain a deficiency without establishing discriminatory intent. A documented discriminatory practice may engage legal remedies even where an institution meets its aggregate performance targets.
+
+| Dimension | Evidence Required | Assessment Question |
+|---|---|---|
+| Legal | Operative duties, jurisdiction, decisions | Were applicable obligations discharged? |
+| Investigative | Registration, scope, evidence, supervision | Were material questions appropriately examined? |
+| Operational | Staffing, workloads, specialist access | Could the institution deliver its responsibilities? |
+| Public health | Mortality, need, access, evaluated services | Was provision proportionate to need? |
+| Equity | Comparable populations and case circumstances | Was protection meaningfully accessible across groups? |
+| Participation | Communication, review, advocacy, safeguards | Could affected people participate without undue burden? |
+| Evidential | Provenance, validation, completeness | Can findings be relied upon within their stated scope? |
+| Accountability | Independent review and sustained correction | Were deficiencies identified and remedied? |
+
+These dimensions are non-compensatory: excellent communication cannot compensate for an omitted mandatory examination. Nor does an unavailable public document establish that an examination was omitted.
+
+| Category | Meaning |
 |---|---|
-| Technical literacy | Systems, infrastructure, software and their limitations |
-| Cultural literacy | Community expectations, language and social practices |
-| Platform literacy | Particular interfaces, rules and affordances |
-| Historical literacy | Earlier technologies and their social contexts |
-| Legal literacy | Rights, permissions and obligations |
-| Institutional literacy | How organisations recognise and respond to concerns |
-| Safeguarding literacy | Recognition of exploitation, coercion and vulnerability |
-| Experiential literacy | Knowledge acquired through participation or lived experience |
-| Accessibility | The conditions under which participation and learning are possible |
-| Linguistic literacy | Interpretation of specialist and community-specific language |
+| AD-Q01 | Adequate within established scope |
+| AD-Q02 | Partially adequate: affirmative provision and shortfall |
+| AD-Q03 | Documented material deficiency, not automatically unlawful |
+| AD-Q04 | Insufficient evidence to assess |
+| AD-Q05 | Not applicable, with reasons |
+| AD-Q06 | Specialist assessment required |
 
-These are not scores. They are different questions about what a person knows and what conditions enable them to use that knowledge.
+Record authority, activation, exercise, accessibility and protective effect independently. Assess action, case, pathway, programme or jurisdiction at its actual temporal scope. No aggregate numerical score; uncertainty is not default adequacy or deficiency. Preserve provenance, authentication, corroboration, applicability, quantitative and specialist assurance separately.
 
-### ☎️ Different Generations, Different Internets
+## 🏛️ Institutional Responsibilities And Federalism
 
-The formative environments of computing overlap. Institutional computing, domestic programming, dial-up bulletin boards, the public Web, participatory forums, mobile platforms and commercial AI have not replaced one another in a neat sequence. Older systems persist; younger participants rediscover older practices; people enter computing at different points in their lives.
+Local police, state investigative agencies, medical examiners and coroners, prosecutors, courts, public health authorities and federal agencies exercise different powers. Tribal jurisdiction and sovereignty require separate examination rather than assimilation into a generic state model. Identify the competent authority, the operative legal instrument, the triggering conditions and the available review route before evaluating performance.
 
-Someone accustomed to a locally administered bulletin board may approach community governance differently from someone accustomed to a multinational platform. Someone who learned to program on a home computer may have a different understanding of ownership from someone whose software is delivered through a subscription. These are useful starting points for conversation, not predictions about individual beliefs.
+### Existing Law And Enforcement Obligations
 
-### 📲 The Digital Native Fallacy
+The following legal map identifies research anchors. It is not a certification of their current text or application to any particular case.
 
-Growing up with a smartphone does not automatically teach networking, software engineering, information rights or the political economy of platforms. A young person may navigate an interface fluently while knowing little about the infrastructure behind it. They may understand the social significance of a particular interaction far better than an adult who understands the infrastructure.
+| Authority | Relevance | Limitation |
+|---|---|---|
+| Fourteenth Amendment | Equal protection by state actors | Disparity alone does not establish unconstitutional intent |
+| DeShaney v Winnebago County; Town of Castle Rock v Gonzales | Limits on constitutional affirmative protection claims | Do not eliminate statutory duties or equal protection scrutiny |
+| 34 USC §12601 | Federal civil enforcement of patterns or practices of unlawful policing | Not a general federal appeal from every local investigation |
+| Title VI, 42 USC §2000d et seq. | Discrimination in federally assisted programmes | Verify funding nexus, operative regulations and remedies |
+| 18 USC §§241–242 | Federal criminal civil rights offences | Specific elements and criminal evidential thresholds apply |
+| 18 USC §§245, 249 | Specified federally protected activities and hate crime offences | Statutory elements and jurisdiction must be established |
+| Emmett Till Antilynching Act | Federal hate crime conspiracy provisions | Historical imagery does not establish statutory elements |
+| 18 USC §3771; 18 USC §20141 | Federal victim rights and services | Scope and procedural eligibility differ |
+| 34 USC §60105 | Death in Custody Reporting Act | Not a reporting mandate for every death in public |
+| 34 USC §§10561–10566 | Coverdell forensic improvement grants | Funding authority is not proof of adequate local provision |
 
-Education should identify the particular knowledge required rather than assume that familiarity with devices supplies every other competency. The same applies to recognising manipulation, assessing evidence and understanding what happens to information after it is shared.
+### The Difference Between Power And Duty
 
-### 🪜 The Technologically Incompetent Adult Stereotype
+For each authority, establish whether action is mandatory, discretionary, conditional on a referral or dependent upon a particular evidential threshold. Distinguish administrative inadequacy, negligence, unlawful discrimination, deliberate obstruction and criminal responsibility. They are not interchangeable findings.
 
-Many of the people who built earlier computing environments are now older adults. Some retain considerable technical expertise; others retain historical knowledge that is not easily reconstructed from documentation. Others have had little opportunity or desire to participate in digital life. None should be reduced to a generational caricature.
+Distinguish constitutional, mandatory statutory, discretionary statutory, regulatory, administrative, professional, funding, contractual, international and advisory responsibilities. Fifth Amendment federal equal protection principles are distinct from Fourteenth Amendment state obligations. Federal land ownership does not itself establish criminal or medicolegal jurisdiction. Verify historical editions and activation conditions; the 2022 Antilynching Act is not retrospective. Authorial positionality: this analysis requires US legal and Black community expertise; compensate specialist labour.
 
-It would be an extraordinary waste of historical knowledge to dismiss a retired telecommunications engineer because they do not understand the latest TikTok vernacular. It would be equally unhelpful to assume that the engineer understands contemporary youth culture merely because they understand telecommunications.
+## 📈 Population Need And Public Health
 
-### 🧩 Expertise Is Multidimensional
+A selected register of publicly reported deaths cannot estimate national incidence. National mortality data can establish population-level patterns but cannot establish the circumstances of individual deaths. Both forms of evidence matter, provided neither is asked to answer the other's question.
 
-Consider three hypothetical contributors: a systems engineer, a gaming enthusiast and a safeguarding practitioner. The engineer might explain infrastructure, the gamer might explain the social meaning of an interaction, and the practitioner might identify a protective obligation. Any of them could possess additional competencies. Their contributions should be assessed on their substance rather than their occupational label.
+Use NVSS mortality data for population rates, NVDRS for circumstances within its coverage and appropriate survey data for nonfatal victimisation and access. Preserve age-specific versus age-adjusted rates, race and ethnicity definitions, sex, geography, year, provisional status and denominator. Examine youth separately rather than allowing all-age averages to conceal age-specific changes. Examine classification uncertainty and geographic differences in medicolegal capacity. Never infer an individual's motive from an aggregate association.
 
-The objective is not to determine who wins at digital literacy. It is to establish what knowledge is needed and who can contribute it.
+### Quantitative Working From The Register
 
-### Technological Biography
+The following selected observations are reproduced for recovery and audit, not admitted as independently verified findings. They illustrate why source vintage and denominators matter.
 
-A birth date is not a network history. Record first access to computers, first network access, independent access, sustained social participation, formative communities, instruction, household resources, mentorship and interruptions. These are questions for voluntary contextual learning, not a screening score. Someone born in 1985 who joined networked communities in 1995 may have a different repertoire from a peer who became Online in 2020. Neither chronology establishes competence or moral character.
+| ID | Year | Population | Age | Sex | Value | Unit | Source | Inherited Status |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Q0114 | 2018 | Black NH | 10–24 | All | 8.2 | per 100,000 | S04 | Q-CAR |
+| Q0116 | 2018 | Black NH | 25–44 | All | 11.8 | per 100,000 | S04 | Q-CAR |
+| Q0118 | 2018 | Black NH | 45–64 | All | 7 | per 100,000 | S04 | Q-CAR |
+| Q0120 | 2018 | Black NH | 65+ | All | 4.4 | per 100,000 | S04 | Q-CAR |
+| Q0154 | 2023 | Black NH | 10–24 | All | 10.7 | per 100,000 | S04 | Q-CAR |
+| Q0156 | 2023 | Black NH | 25–44 | All | 15.2 | per 100,000 | S04 | Q-CAR |
+| Q0158 | 2023 | Black NH | 45–64 | All | 8.2 | per 100,000 | S04 | Q-CAR |
+| Q0160 | 2023 | Black NH | 65+ | All | 4.7 | per 100,000 | S04 | Q-CAR |
 
-### From Phreaking To Frictionless Connectivity
+The primary tables must be reopened before calculating trends or asserting changes. A rate difference is subtraction of comparable rates; a relative change is the difference divided by the earlier rate. Neither is meaningful if age bands, population definitions or data vintages differ. The V1.13 overlay takes precedence over historical verification labels.
 
-Earlier telecommunications experimentation included curiosity, charge circumvention and conduct that infringed privacy. Hoax calls also predated domestic networking. Distinguish permission, intent, consequences and applicable law rather than treating a whole culture as criminal or innocent. Later domestic software removed many technical prerequisites for participation.
+### From Recognition To Prevention
 
-### The Zoombinis Generation
+A meaningful response to Black suicide requires more than recognition of a mortality trend. Trace federal research funding, culturally responsive prevention, youth services, crisis access, community partnerships, bereavement support and independent evaluations. For each programme distinguish eligible population, people offered services, people receiving services and measured outcomes. Examine barriers to care without assuming a single explanation for deaths.
 
-Where are my Zoombinis, bro? The working term describes a transitional childhood of family computers, educational CD-ROMs and increasingly accessible networks. It is not a fixed birth cohort. A child did not need phone phreaking to solve a pizza puzzle. Access to sophisticated computing could precede knowledge of networked interpersonal risks. Household resources, geography, disability and mentorship complicate any generational boundary.
+The original federal recognition and programme chronology remains a recovery requirement. No conclusion about the adequacy of national prevention expenditure can be made from the selected mortality observations alone.
 
+### Inherited AD-C Mortality Working
 
----
+| Year | All ages adjusted | 10–24 | 25–44 | 45–64 | 65+ |
+|---|---:|---:|---:|---:|---:|
+|2018|7.3|8.2|11.8|7.0|4.4|
+|2019|7.5|8.5|12.1|7.1|4.3|
+|2020|7.8|9.9|12.7|6.6|4.4|
+|2021|8.7|11.2|14.5|6.8|4.3|
+|2022|8.9|10.7|14.8|7.7|5.2|
+|2023|9.1|10.7|15.2|8.2|4.7|
 
-## ☎️ Part II — Historical Distribution Of Technical Knowledge
+Rates per 100,000, Black non-Hispanic population; inherited CDC MMWR 74(35) table working. Published changes 25.2%, 29.4%, 29.2%, 17.4%, 6.7%; rounded-rate calculations 24.7%, 30.5%, 28.8%, 17.1%, 6.8%. Eight selected table concordances reported in AD-C, not independently reproduced here. Age 65+ change not significant in inherited account. Earlier NCHS leads: 2000 5.6, 2007 5.1, 2020 7.8; 2024 8.7, not harmonised. Bridge et al. 2018 age 5–12 IRR 1.82 (1.59–2.07), age 13–17 0.51 (0.48–0.53). Preserve age-specific contrast.
 
-### Learning Through Employment And Communities
+| Period | Strict | Other | Total |
+|---|---:|---:|---:|
+|2010–2019|10|2|12|
+|2020–2024|12|5|17|
+|2025–2026|9|4|13|
+|Total|31|11|42|
 
-Technical knowledge has circulated through employment, colleges, apprenticeships, manuals, magazines, correspondence and user groups. Distinguish instruction from credentials and credentials from authority. A person who maintains a system may know more about its operation than the person authorised to procure it. Informal instruction also requires time and labour; it should not be assumed to be costless.
+Unequal periods, variable ascertainment, unresolved unique-person overlap; not national incidence. August retrospective partition is not original August membership. NVDRS restricted extraction not obtained. Inherited 2023 male homicide crude rates: Black 50.6, AIAN 19.7, NHPI 11.1, Hispanic 10.7, multirace 5.5, White 3.5, Asian 1.8; partial county coverage in CA, FL, TX; not a national comparison without coverage reconciliation. No individual motive inference.
 
-### The BBC Computer Literacy Project
+GLS observational prevention comparator: inherited reductions 0.9 per 100,000 at one year, 1.1 at two, rural 2.4 at two; no significant effect after three or more years following cessation. Not Black youth-specific. Adult access and sex/geographic series remain recovery requirements.
 
-The historical project offers a research case for coordinating broadcasting, equipment, software, printed instruction and human support. Recover contemporary BBC records and distinguish audience reach from actual learning and access. Earlier R05 numerical claims remain provisional. A television programme can explain a computer without providing one.
+## 🧠 Institutional Knowledge And Recognition
 
-### A Computer In Every School Is Not Access For Every Child
+2015 and 2018 research preceded the 17 December 2019 Ring The Alarm report. NIMH notice NOT-MH-21-035 dated 15 October 2020, 303 days later; deadline 15 January 2021. Recognition is not delivery. Inherited funding leads: paired R01/R21 $2m/year planned; NIMHD $750k/year planned; CA-LINC $681,851 award actions; WeCare $5.8m reported. Do not sum overlapping commitments.
 
-Equipment counts cannot establish individual opportunity. Examine scheduling, teacher preparation, accessibility, peer allocation, household access and continued practice. The hidden curriculum includes who is encouraged to experiment, who controls the keyboard and who is expected to observe. Gendered allocation is a research question requiring contemporary evidence.
+<details>
+<summary>Ring The Alarm — Recommendation 1: Research and engagement</summary>
 
-### The Household And International Context
+Targeted NIH notices and awards; full portfolio and investigator participation unknown. Assess commissioning, award, delivery, reach and sustained outcomes separately; original records and independent evaluation remain held.
 
-Shared machines, siblings, technical parents, local clubs and inexpensive publications can support learning. They can also distribute opportunities unequally. Compare national infrastructure, language availability and household resources rather than universalising British experience.
+</details>
 
-```mermaid
-flowchart TD
- A[Public Awareness] --> B[Accessible Explanation] --> C[Material Access] --> D[Practical Instruction] --> E[Experimentation] --> F[Human Support And Progression]
-```
+<details>
+<summary>Ring The Alarm — Recommendation 2: Culturally relevant interventions</summary>
 
-This is a conceptual sequence, not a measured causal model.
+CA-LINC pilot, WeCare trial and Morehouse three-community work; national rollout not established. Assess commissioning, award, delivery, reach and sustained outcomes separately; original records and independent evaluation remain held.
 
+</details>
 
----
+<details>
+<summary>Ring The Alarm — Recommendation 3: School workforce and crisis screening</summary>
 
-## 🎓 Part III — Educational Enclosure And Specialist Workforce Formation
+Two distinct $500m FY22–26 programmes; no national Black youth-specific academy established. ASQ ages 8+, initiative ages 5–24; completed referrals and race-specific outcomes missing. Assess commissioning, award, delivery, reach and sustained outcomes separately; original records and independent evaluation remain held.
 
-### 🦾 Digital Accessibility Is Not Optional Context
+</details>
 
-Digital environments can enable participation for people with mobility limitations, sensory differences, chronic illness, neurodivergence or geographical isolation. Written and asynchronous communication may provide access where other formats do not.
+<details>
+<summary>Ring The Alarm — Recommendation 4: Awareness</summary>
 
-Restrictions, educational resources and institutional procedures should be considered in relation to these needs. A nominally available alternative is not necessarily an accessible one. Reducing digital participation is not inherently a beneficial outcome.
+SAMHSA initiative established June 2022; technical assistance, budget and reach unresolved. Assess commissioning, award, delivery, reach and sustained outcomes separately; original records and independent evaluation remain held.
 
-### 💰 The Economic Dimensions Of Digital Literacy
+</details>
 
-| Resource | Educational significance |
+<details>
+<summary>Ring The Alarm — Recommendation 5: Repository</summary>
+
+WISQARS, YRBS and 2024 strategy provide partial functions; younger children not covered by high-school YRBS. Assess commissioning, award, delivery, reach and sustained outcomes separately; original records and independent evaluation remain held.
+
+</details>
+
+<details>
+<summary>Ring The Alarm — Recommendation 6: State and local taskforces</summary>
+
+NY A1510/S1861 vetoed 2023; A6472 reintroduced 2025; funded national network not established. Assess commissioning, award, delivery, reach and sustained outcomes separately; original records and independent evaluation remain held.
+
+</details>
+
+<details>
+<summary>Ring The Alarm — Recommendation 7: Congressional oversight</summary>
+
+H.R.1475 passed House in 117th; H.R.2904 referred in 119th; H.Res.764 2025; enactment and annual review not established. Assess commissioning, award, delivery, reach and sustained outcomes separately; original records and independent evaluation remain held.
+
+</details>
+
+## 🏛️ Congressional Recognition And Response
+
+The register records the following institutional developments. The original letters, signatures, questions, deadlines, responses and subsequent actions must be recovered. A congressional request is evidence of scrutiny, not proof that the requested investigation occurred.
+
+| Date | Development | Source lead | Status |
+| --- | --- | --- | --- |
+| 2026-08-24 | LDF letters to Congress and UN | https://www.naacpldf.org/case-issue/suspicious-deaths-of-black-people/ | Prior research; retrieve letters |
+| 2026-09-10 | Congressional request | https://pressley.house.gov/ | Prior research; retrieve exact letter |
+| 2026-10 | ACLU UN intervention | https://transcripts.un.org/en/hrc/63/32 | Prior research; verify full transcript and response |
+| Date not specified | Lennon Lacy — Federal assessment closed 2016 | V1.6 Follow-up | Prior research; outcome not independently verified |
+| Date not specified | Otis James Byrd — Federal closure 2015; independent review proposed | V1.6 Follow-up | Prior research; outcome not independently verified |
+| Date not specified | Michael George Smith Jr. — ME suicide reported; federal referral | V1.6 Follow-up | Prior research; outcome not independently verified |
+| Date not specified | Malcolm Harsch — Family acknowledged apparent suicide after evidence review | V1.6 Follow-up | Prior research; outcome not independently verified |
+| Date not specified | Unnamed 17-year-old — Preliminary assessment; federal scrutiny requested | V1.6 Follow-up | Prior research; outcome not independently verified |
+| Date not specified | Mikayla Miller — Independent examination performed; bullying inquiry reported | V1.6 Follow-up | Prior research; outcome not independently verified |
+| Date not specified | Javion Magee — Official suicide reported; independent review sought | V1.6 Follow-up | Prior research; outcome not independently verified |
+| Date not specified | Dennoriss Richardson — Independent examination inconclusive; FBI review reported; judicial imagery order | V1.6 Follow-up | Prior research; outcome not independently verified |
+| Date not specified | Juliana Umba Nzita — Reported suicide; independent review sought; missing-child response concerns | V1.6 Follow-up | Prior research; outcome not independently verified |
+| Date not specified | Syriah Henderson — Reported suicide; community inquiry separate | V1.6 Follow-up | Prior research; outcome not independently verified |
+| Date not specified | Jayvon Maurice Givan — Delayed notification; NM DOJ review reported | V1.6 Follow-up | Prior research; outcome not independently verified |
+| Date not specified | Torrance Medley — Partial disclosure reported; independent review sought | V1.6 Follow-up | Prior research; outcome not independently verified |
+| Date not specified | Justice Kai James — Reported DOL review; family notification concern | V1.6 Follow-up | Prior research; outcome not independently verified |
+| 2026-04-27 | Saniyah Cheatham — pre-action disclosure order | https://www.nycourts.gov/reporter/pdfs/2026/2026_31723.pdf | Prior research; compliance unknown |
+| 2026-09 | Saniyah Cheatham — state assessment pending at published cutoff | https://ag.ny.gov/sites/default/files/2026-09/osi-reports-data-tables-2021-2026.pdf | Prior research; later disposition unknown |
+
+### Assessing The Significance Of Congressional Attention
+
+Compare the response to this series with other documented civil rights concerns using equivalent time windows, committee jurisdiction, number and type of requests, agency responses and follow-up. Do not infer that the response is unusually strong or weak without a comparator. Recover the August 24 checkpoint separately from subsequent developments. The 120th Congress should inherit unresolved questions, not an artificially finalised account of the 119th.
+
+| Intervention | Inherited response position |
 |---|---|
-| Reliable connectivity | Continuity of learning and relationships |
-| Appropriate equipment | Ability to undertake technical activities |
-| Quiet space | Concentration and experimentation |
-| Time | Capacity for independent learning |
-| Mentorship | Access to guidance and professional knowledge |
-| Accessible software | Participation across different needs |
-| Financial resources | Access to equipment and education |
+|12 Aug CBC Wells|Receipt reported 13 Aug; reply reported inadequate 2 Dec; original unavailable|
+|24 Aug LDF|Commission and data requested; completion not located|
+|2 Sep Crockett|Pattern review and criteria; receipt/reply outstanding|
+|8 Sep Pressley|Five request families; receipt attributed 17 Sep; separate FBI receipt and substantive answer outstanding|
+|9 Sep Al Green|Joint hearing requested; outcome outstanding|
+|28 Sep Wilson|NPS review; acknowledgement reported 2 Dec; decision unverified|
+|December LDF|Incoming priorities, not adopted policy|
+|22 Dec Wells advocacy|Congressional investigation and hearings requested|
 
-Unequal opportunity should not be mistaken for unequal aptitude. Education policy should consider the material conditions under which learning occurs, including the costs imposed by inaccessible services and equipment.
+Pressley issuing office says plus 59 colleagues; list reportedly 58 colleagues. Preserve discrepancy. 106 days Sep 8–Dec 23 and 112 days Aug 12–Dec 2 are checkpoint intervals, not response times. Five requests: comprehensive investigation, independent/documentary review with family permission, systematic data, reports to Congress, regular contact. All scoped AD-Q04. Wells is supplementary, not one of the thirteen cases.
 
-### 🛠️ Self-Taught Expertise And Unconventional Education
+## 🧮 Federal Enforcement Performance
 
-Programming, electronics, game modification, open-source collaboration and creative computing can provide substantial opportunities for independent learning. Formal qualifications remain important in many contexts, but they are not the only evidence of relevant knowledge.
+A useful assessment begins before prosecution: accessibility, registration, screening, referral, acceptance, initiation, investigation, disposition and review. A prosecution count alone excludes people whose concerns never reached an investigator. Civil enforcement, criminal enforcement and grant compliance have different objectives and denominators.
 
-Institutions should develop ways to assess demonstrated competence without abandoning appropriate standards. The question is whether someone can substantiate the expertise required for a particular task, not whether their educational biography looks familiar.
+<details>
+<summary>🧮 Show The Working — Identical Closure Rates, Unequal Access</summary>
 
-### 🌈 Cultural Inclusion And Technical Capacity
+Illustrative populations, not empirical data: two institutions each serve 1,000 people with comparable eligible concerns. A registers 900 and investigates 80% (720); B registers 600 and investigates 60% (360). Both resolve 75% of investigated matters, yielding 540 and 270 respectively. Their reported resolution rates among investigations are identical, but their resolution proportions among eligible concerns are 54% and 27%. The example demonstrates denominator sensitivity, not discrimination in an actual institution.
 
-Gendered assumptions, disability barriers, economic exclusion and narrow expectations of professional presentation may restrict access to technical education and employment. Removing unnecessary barriers may improve the range of knowledge available to society; the scale of that effect requires research.
+</details>
 
-Inclusion is not justified solely by national productivity. People have interests and rights independently of whether their participation produces a useful economic return. A person is entitled to learn things without first demonstrating strategic value to the country.
+Examine DOJ Civil Rights Division activity, FBI referrals, US Attorney dispositions, OJP compliance and independent oversight separately. Recover annual reports and original tables, distinguish fiscal and calendar years, and establish whether categories remain comparable. Do not equate favourable dispositions with population protection. Recover consent decree monitoring and sustained compliance evidence, rather than treating a signed agreement as implementation.
 
-### Educational Enclosure And Recognition
+BJS FY2005–19 inherited 1,864 suspects: 82% declined, 17% prosecuted, 1% magistrate; separate adjudication 310 defendants, 284 convicted (91.6%). No linked conversion rate. §249(a)(5)/(6) counts unknown. OIG 23-112 selected 42 files from 4,330 closed complaints; no population merits inference. GAO-22-104456 11 recommendations, inherited 9 implemented/2 open; feasibility assessment is not deployment. Access → registration → screening → initiation/non-initiation → referral → investigation → disposition → remedy → sustainment. Reasoned non-initiation may be appropriate.
 
-Investigate when informal learning becomes dependent on costly credentials, subscriptions or institutional affiliation. Legitimate competence assurance remains necessary, especially where others depend on professional decisions. Recognition pathways should permit demonstration of independently acquired expertise without dispensing with evidence. Expertise may survive unemployment or occupational exclusion; authority and credentials may not.
+## 🔬 Investigative Adequacy
 
-### Cumulative Workforce Formation
+Assess scope, evidence, competence, methodology, independence, alternative explanations, supervision, communication and reconsideration separately from the determination. Compare original and independent examination commissioning, dates, qualifications, material, prior examination, ancillary tests, methods, scope, limitations and institutional response. Concordance, partial agreement, disagreement, unequal access, inconclusive and unavailable are different outcomes. Accreditation, licensure, certification, method validation and proficiency are not interchangeable.
 
-Early opportunity can affect practice, recognition, recruitment and later authority over educational resources. Examine each transition separately rather than assuming a deterministic trajectory. Institutions are learners too: they need ways to recognise expertise outside their existing classifications.
+## 🧬 Diagnostic Equity And Specialist Competence
 
-```mermaid
-flowchart TD
- A[Opportunity] --> B[Experience] --> C[Recognition] --> D[Employment] --> E[Resources And Authority]
- E -.-> A
-```
+The register explicitly identifies the following diagnostic equity principles. They concern the quality and accessibility of examination, not a presumption that any particular finding is incorrect.
 
-The feedback is hypothetical; barriers and alternative routes must be investigated.
+| Principle | Audit requirement | Limitation |
+| --- | --- | --- |
+| Investigative sufficiency | Assess adequacy independently of manner | No case-specific deficiency established by this synthesis |
+| Time-sensitive contestability | Preservation, access and timing | No case-specific deficiency established by this synthesis |
+| Territorial diagnostic equivalence | Specialist referral and capability | No case-specific deficiency established by this synthesis |
+| Pigmentation-independent diagnostic equity | Validated competence across skin tones; distinguish optical contrast and training familiarity | No case-specific deficiency established by this synthesis |
+| Evidential comparability | Compare scope, material and reasoning | No case-specific deficiency established by this synthesis |
+| Evidential resolution gap | Track identification, preservation, access, assessment, institutional response | No case-specific deficiency established by this synthesis |
+| RBA-01 racialised behavioural ascertainment | Apply V1.11 RBA-01 to all conduct-related evidence; distinguish classification, severity, context, informant and safety outcomes. | Magnitude and direction of bias require instrument-specific evidence; no universal threshold established. |
 
+Examine forensic pathology workforce, accreditation, laboratory backlogs, geographic access, referral arrangements and competence across skin tones. Distinguish validated diagnostic performance from training familiarity. Compare original and independent examinations by scope, available evidence, qualifications, methodology and limitations. The absence of a publicly available autopsy report is not proof that no autopsy occurred.
 
----
+<details>
+<summary>Investigative Sufficiency</summary>
 
-## 🛠️ Part IV — Practical Sovereignty And Technological Autonomy
+Assess adequacy independently of manner; disagreement alone is not deficiency. Specialist review and applicable edition remain outstanding; no individual missed finding inferred.
 
-### Six Dimensions Of Practical Sovereignty
+</details>
 
-Practical sovereignty is a working analytical term, not six asserted legal rights.
+<details>
+<summary>Time-Sensitive Contestability</summary>
 
-| Dimension | Conditions |
-|---|---|
-| Material | Equipment, ownership, repair and physical access |
-| Computational | Ability to operate and configure systems |
-| Informational | Privacy and meaningful control of information |
-| Educational | Independent access to learning |
-| Temporal | Time to learn, rest and experiment |
-| Economic | Affordable participation and maintenance |
+Preservation, access and timing; NISTIR 8387 hash integrity does not establish truth or completeness. Specialist review and applicable edition remain outstanding; no individual missed finding inferred.
 
-Access through a subscription can be valuable without providing the autonomy of ownership. Conversely ownership does not guarantee security, accessibility or permission to interfere with others.
+</details>
 
-### Somewhere To Experiment And Repair Things
+<details>
+<summary>Territorial Diagnostic Equivalence</summary>
 
-Provide safe, authorised environments where errors are reversible and experimentation does not expose other people to harm. Repair and documentation transmit knowledge across generations. The costs of tools, spare parts, instruction and time belong in any assessment of practical access. Cross-reference the constructive developmental argument in the sibling node rather than making experimentation a test of criminal propensity.
+Specialist referral and capability; comparable access need not mean identical offices. Specialist review and applicable edition remain outstanding; no individual missed finding inferred.
 
+</details>
 
----
+<details>
+<summary>Pigmentation-Independent Diagnostic Equity</summary>
 
-## 🕹️ Part V — Play, Edutainment And Recreational Computing
+Validated competence across skin tones; optical contrast, training familiarity and contextual bias are distinct. Scafide 2020 inherited living-adult sample 157, adjusted OR 5.34 (4.35–6.56) and 4.08 (3.36–4.96); related studies not independent cohorts. No postmortem extrapolation. Specialist review and applicable edition remain outstanding; no individual missed finding inferred.
 
-### Learning Through Play And Contraptions
+</details>
 
-Playing, investigating, modifying and creating games are different activities, not a hierarchy of human worth. The pleasure of a Wallace & Gromit contraption or an unnecessarily elaborate Minecraft railway can sustain curiosity without a commercial objective. Investigate material culture, portable audio, colourful computers, personalisation and affordable aftermarket repair as parts of technological desirability.
+<details>
+<summary>Evidential Comparability</summary>
 
-### The Educational CD-ROM Era
+Compare scope, material and reasoning; Dror 2021 inherited 133 pathologists experiment varied race and caregiver context together; no ground truth or universal directional inference. Specialist review and applicable edition remain outstanding; no individual missed finding inferred.
 
-Zoombinis, The Incredible Machine, Carmen Sandiego and The Oregon Trail are candidate case studies of classification, mechanical reasoning, geography and historical simulation. Recover original editions and educational evaluations. Enjoyment and improvement within a game do not establish transfer to other tasks. Examine publishing, school procurement, household distribution, accessibility and gendered participation.
+</details>
 
-### Encarta And Bounded Exploration
+<details>
+<summary>Evidential Resolution Gap</summary>
 
-Encarta was a general-purpose multimedia encyclopaedia, not exclusively a children’s product. Its editorially bounded collection and activities such as MindMaze offer a contrast with open-web discovery. Children can investigate complex subjects without unrestricted external contact or recommendation feeds. Curated environments still require accurate, inclusive content and progressive autonomy; open resources can also be used safely.
+Track identification, preservation, access, assessment and institutional response. Specialist review and applicable edition remain outstanding; no individual missed finding inferred.
 
-### The Return Of The Family Computer
+</details>
 
-A shared refurbished desktop and second-hand educational discs may offer a relatively inexpensive alternative to persistent personal connectivity. Verify contemporary household examples when supplied. Account for compatibility, licensing, accessibility, electricity and obsolete operating-system security; offline operation can reduce some exposure but is not a universal safety guarantee.
+<details>
+<summary>RBA-01 — Racialised Behavioural Ascertainment</summary>
 
-### Public-Interest Privacy Games And AI-Assisted Education
+Distinguish classification, severity, context, informant and safety outcomes. Configural, metric and scalar/threshold invariance, DIF and criterion validity are instrument-specific. Butler 2013 n397, Gross 2007 n682, Lambert 2018 n4856 inherited contrasting findings; no universal threshold. Specialist review and applicable edition remain outstanding; no individual missed finding inferred.
 
-Recover Liz The Developer’s original privacy games and verify her teaching and development background, intended audience, AI assistance and advice about data brokers. Do not substitute a sponsorship link. MediaSmarts Data Defenders is a separate candidate. Experienced educators using AI to extend their reach is a different proposition from unreviewed generated instruction. Both require accuracy and accessibility checks.
+</details>
 
-### Gamification, Repetition And Natural Stopping Points
+RBA discrepancies retained: D178III-01 classification percentages; III-02 White arithmetic; III-03 age SD; D178V-01 HINTS sample; VI-01 SAAF recruitment; VII-01 comparator reuse; VII-02 prior verification; RBA-01 instrument validity; VIII-01 source reproduction; IX-01 T-SAAF item validity.
 
-Recover parliamentary evidence concerning Times Tables Rock Stars and the academic critique identified in discussion. Distinguish practice from duration rewards, competition, streak pressure and commercial engagement incentives. Adults returning to Wordle, Scrabble or chess illustrate why repeated enjoyment alone does not establish compulsion. Evaluate learning, stopping points, accessibility and unnecessary data collection. Prioritise documented serious safeguarding risks without dismissing educational design concerns.
-
-### Preserving Educational Software Heritage
-
-Investigate archives, emulation, documentation, licensing and continued access. Preserve educational environments without assuming that obsolete software is secure online. Public-interest procurement should consider evidence of learning, privacy, maintainability and the ability to use resources without persistent accounts. The right to enjoy computing does not depend on measurable productivity.
-
-
----
-
-## 🌱 Part VI — Intergenerational Safeguarding And Emerging Technology Risks
-
-### Technical Competence Is Not Safeguarding Competence
-
-A programmer may understand systems without knowing how children are recruited or manipulated through them. Historical parental decisions must be evaluated against knowledge available at the time, not solely later research. Parents cannot substitute for protective architecture and institutional responsibility.
-
-### The Emerging Technology Safeguarding Lag
-
-Investigate whether adoption has outpaced recognition and prevention of harmful uses across telecommunications, domestic networking, social platforms and AI. Anticipatory design can interrupt this sequence.
-
-```mermaid
-flowchart TD
- A[New Capability] --> B[Adoption] --> C[Exposure To Risk] --> D[Recognition And Reporting] --> E[Protective Redesign]
- A -.-> E
-```
-
-The sequence is conceptual and not inevitable.
-
-### Protective Architecture And Multiple Objectives Of Exploitation
-
-Examine recommendation systems, social reinforcement and recruitment without treating internet access as a sufficient cause of radicalisation. Harmful contact may pursue sexual exploitation, financial benefit, forced criminality, labour exploitation or control. Legal classifications require evidence. Contact boundaries, privacy-preserving design, reporting and age-appropriate exploration can reduce exposure without universal surveillance.
-
-### 🚨 Disclosure Without Automatic Punishment
-
-```mermaid
-flowchart TD
- A[Disclosure] --> B[Automatic punitive response]
- A --> C[Listening and contextual assessment]
- B --> D[Possible loss of trust or participation]
- D --> E[Possible reluctance to disclose again]
- C --> F[Proportionate protection and explanation]
- F --> G[Possible continued communication]
-```
-
-A young person may hesitate to report harassment if they expect to lose their device, friendships or independence. They may fear blame or involuntary disclosure of private information. These possible barriers should be considered before interpreting delayed disclosure as evidence that a problem was insignificant.
-
-Protection can require restrictions. The distinction is between a measure justified by safety and a punishment imposed because somebody disclosed an experience. The diagram illustrates possible feedback, not guaranteed outcomes.
-
-### 🪫 When Confiscating The Device Confiscates The Community
-
-A device may provide access to friends, education, creative projects, assistive tools, personal records and support. Removing it may remove all of those things simultaneously. This is a collateral consequence of intervention, not necessarily its intended purpose.
-
-Where restrictions are necessary, consider their scope, duration, review and whether safe alternatives can preserve legitimate participation. Immediate safety may take priority, but a temporary protective measure should not automatically become indefinite exclusion.
-
-### 🚏 Why Leaving Is Not Always Simple
-
-Leaving a platform may not end shared school relationships, workplace dependencies, persistent publication, reputational consequences or contact through other people. It may also impose significant social and educational costs.
-
-The distinction between formal exit and meaningful exit matters. A person should not have to abandon every legitimate interest in order to obtain protection from particular harmful conduct. See [Leaving the Game](../🚨_Removing_The_Wanted_Stars/🚪_leaving_the_game.md) for the wider restorative analysis.
-
-### 🚨 Recognising When Intervention Is Necessary
-
-Credible threats, coercion, grooming, sexual exploitation, blackmail, malicious disclosure of personal information, persistent harassment and serious financial exploitation may require protective intervention. Immediate physical danger warrants emergency assistance.
-
-Protective needs and evidential conclusions are separate questions. An adult can take proportionate steps to protect a child while relevant professionals establish what happened. Cultural literacy is not a reason to postpone protection until every technical question has been answered.
-
-### ⚖️ Proportionate Intervention
-
-| Consideration | Question |
-|---|---|
-| Immediate safety | Is somebody currently at risk? |
-| Conduct | What is reported or established? |
-| Consent | Is participation voluntary? |
-| Development | Are children or particular vulnerabilities involved? |
-| Persistence | Is the conduct continuing? |
-| Power | Can the affected person meaningfully refuse? |
-| Consequences | What harm has occurred or may occur? |
-| Options | What protective measures are available? |
-| Collateral effects | What legitimate participation could be disrupted? |
-| Responsibility | Who is competent and authorised to intervene? |
-
-This is an educational framework, not a professional safeguarding assessment. Protective decisions require context, appropriate expertise and applicable legal duties. Where possible, explain decisions, preserve safe participation and review restrictions.
-
-### 🗝️ Privacy Is Not The Enemy Of Safeguarding
-
-Confidential communication may enable disclosure. Privacy can support identity development, friendship and independent participation. Monitoring may sometimes be justified by a protective responsibility, but unnecessary surveillance can undermine trust and expose information unrelated to the concern.
-
-The relevant questions include purpose, necessity, proportionality, access, retention and review. Privacy should not be treated as evidence of wrongdoing. Nor should confidentiality be promised without explaining relevant limits where a safeguarding duty may require disclosure.
-
-### 🌱 Evolving Capacities And Childhood Autonomy
-
-Children acquire knowledge, judgement and independence over time. Protective arrangements should respond to development rather than treat childhood as a single unchanging category. Age-appropriate explanation, opportunities to express preferences and respect for dissent can support informed participation.
-
-The transition into adulthood also raises questions about historical permissions, records and representations. The detailed rights framework belongs in [Childhood Is Not a Tutorial Level](../🎯_The_NPCs_Are_Real/🧸_childhood_is_not_a_tutorial_level.md); legal particulars remain for verification.
-
-### 🫆 The Child's Digital Identity Is Not Parental Property
-
-Parental responsibility is not an unlimited entitlement to publish, commercialise or indefinitely control a child's identity. Family photographs and accounts of childhood may be meaningful to families while also creating persistent representations of a person who develops their own preferences.
-
-Ethical review should consider the child's interests, changing wishes, audience, purpose and future consequences. Historical permission does not settle every question about subsequent use. This is a normative argument; specific legal rights and remedies require jurisdiction-specific review.
-
-### 💡 Teaching Boundaries Without Teaching Fear
-
-Teach the distinction between capability and authorisation, the importance of consent, the recognition of coercion, respect for privacy and the consequences of audience participation. Provide opportunities for authorised experimentation and creative computing alongside discussion of risk.
-
-The internet is not a single dangerous place from which children must eventually be rescued. It is part of the society in which they are learning to exercise autonomy. Education should prepare them for that participation.
-
-### 🧰 Knowing When Not To Investigate
-
-Families and young people should not be encouraged to infiltrate suspected criminal communities, confront suspected offenders or acquire dangerous material to establish proof. Ordinary observation and appropriate reporting differ from professional investigation.
-
-Do not download, copy or circulate suspected child sexual abuse material. Use appropriate reporting channels and seek specialist guidance on safe handling of relevant information. Evidence stewardship is a professional responsibility where specialist intervention is required. The educational task is not to turn families into amateur intelligence services.
-
-### Safe Participation Without Specialist Expertise
-
-Children should not need advanced cybersecurity competence to learn or play. Parents should not need to become forensic investigators. Assess regulatory priorities by severity, likelihood, preventability and evidence; excessive multiplication practice is not equivalent to predatory contact.
-
-
----
-
-## ⚖️ Part VII — Cultural Coding, Childhood Exploitation And Developmental Justice
-
-### The Internet As An Instrument Rather Than A Motive
-
-Technology may be the means rather than the motivation of offending. Loneliness, technical talent and social awkwardness establish neither innocence nor culpability. As the discussion put it: “You can be lonely and pathetic and also a piece of shit.” Personal adversity and responsibility for harm can coexist.
-
-### Historical Securitisation Of Youthful Computer Misuse
-
-Recover court records for historical cases involving young defendants, including neurodivergent defendants. Distinguish public websites from restricted systems, attempted from successful access, actual harm from potential harm and curiosity from documented intent. Computer misuse is not automatically terrorism. Neurodivergence requires appropriate individual assessment and accommodations, not assumptions of danger or harmlessness.
-
-### Comparative Childhood Criminal Exploitation
-
-Compare county lines, computer misuse, harmful sexual behaviour and digitally mediated exploitation. Children in any of these settings may have been recruited or coerced; prevalence cannot be assumed. A teenager may also deliberately manipulate younger children. Previous victimisation does not predetermine offending or extinguish the rights of subsequent victims.
-
-### Race, Class And The Distribution Of Developmental Compassion
-
-Investigate whether digital offending is culturally coded as white and middle class and whether this affects the psychological complexity attributed to defendants. Distinguish actual demographics, detection, media portrayal and institutional treatment. Compare language of giftedness and wasted potential with collective criminal labels; examine racialised adultification and presumptions of innocence. Control for offence, age, jurisdiction, evidence and culpability. This is a hypothesis, not a demographic finding.
-
-### Youth Justice, Diversion And Victim Protection
-
-Assess intent, developmental understanding, exploitation, harm, continuing risk and effective intervention. Custody can incapacitate immediately without necessarily reducing long-term offending; investigate education, network exposure and desistance. Alternatives must protect victims. Rehabilitation is an institutional responsibility, not an entitlement to forgiveness, contact or unpaid survivor labour. Compassion should not be class-coded; accountability should not be racially coded.
-
-
----
-
-## 👁️‍🗨️ Part VIII — Historical Under-Ascertainment And Institutional Accountability
-
-### The Visible Offending Population
-
-Reports, investigations, prosecutions and convictions are different populations. The age distribution of prosecuted defendants does not establish the age distribution of underlying offending. Investigate historical evidence loss, reporting barriers, specialist knowledge asymmetries and jurisdictional fragmentation without presuming hidden offenders or attributing guilt to older professionals.
-
-### The Investigative Arms Race, 2016–2026
-
-Construct a chronology of digital forensics, specialist policing, financial investigation and international cooperation. Improved detection can change recorded incidence without a corresponding change in underlying conduct. Professional authority and conflicts of interest may affect scrutiny in documented cases; professional success itself proves neither innocence nor guilt.
-
-### Executive Clemency And Enforcement Continuity
-
-Verify official records concerning Ross Ulbricht, BitMEX recipients and Changpeng Zhao before making case-specific claims. Distinguish offences, legal effects and jurisdictions; do not imply a common network. Examine how political transitions affect long-running investigations and cross-border cooperation. Durable safety requires independent scrutiny, lawful evidence preservation, preventative design and accessible remedies.
-
-
----
-
-## 🪫 Part IX — Cybersecurity Labour And The Political Economy Of Protection
-
-### Economic Disruption And Institutional Recognition
-
-Investigate business interruption, supply chains, insurance, public services and productivity. Accumulated economic costs may increase incentives for reform, but no imminent threshold is established. Individual harm, lost education, privacy and defensive expenditure may be poorly captured by financial loss measures. The economic recognition of a problem is not the beginning of its human history.
-
-### The Invisibility Of Successful Prevention
-
-Preventative work often succeeds by making an incident absent. Investigate whether organisations reward visible emergency response more readily than maintenance. Cybersecurity belongs alongside physical infrastructure, privacy, education and accessible remedies. Increased spending alone does not establish equitable protection.
-
-### Workforce Exhaustion, Moral Injury And Vicarious Trauma
-
-Investigate staffing, continuous incident response, disrupted rest, ignored warnings, responsibility without authority and exposure to abusive material. Burnout, moral injury and vicarious trauma are distinct concepts; do not diagnose a whole profession. Recover workforce surveys and occupational research. Loss of experienced personnel may also remove institutional knowledge.
-
-```mermaid
-flowchart TD
- A[Underinvestment] --> B[Incident Workload] --> C[Exhaustion And Attrition] --> D[Loss Of Knowledge] --> E[Reduced Preventative Capacity]
- E -.-> B
-```
-
-This is a proposed feedback mechanism, not measured causation.
-
-### Material Recognition And Protected Dissent
-
-Appropriate compensation, staffing, rest, training, authority and safe disclosure mechanisms matter more than heroic rhetoric. Include maintainers, investigators, systems administrators and trust and safety staff. Investigate insurance incentives and workforce formation alongside survivor inclusion. These people were always important; recognition should not require extracting still more labour.
-
-
----
-
-## 🕸️ Part X — Commercial Intelligence, Geopolitical Incentives And Accountability
-
-### Strategic Utility And Externalised Costs
-
-Distinguish lawful intelligence activity from unlawful surveillance and other actionable conduct. Financial procurement costs are only one component of legal, diplomatic, regulatory and remediation costs. Harm may be borne by civilians, institutions and protective workforces rather than commissioning entities. Examine liability and statutory powers by jurisdiction.
-
-### Commercial Intelligence Markets
-
-Appin and Black Cube are separate research leads. Recover corporate histories, court records, documented activities, allegations and responses before making substantive claims. No connection between them is asserted. Credible enforcement might affect pricing, availability and risk premiums, but no company prices or forecasts are established. Investigate displacement and regulatory arbitrage.
-
-### International Accountability And Shared Resilience
-
-Criminal prosecution is one mechanism alongside applicable civil, regulatory, licensing, procurement and sanctions measures. Shared dependence on financial, healthcare and communications infrastructure may create incentives for restraint; deterrence is not inevitable. The objective is not merely to price unlawful services beyond the reach of less wealthy customers, but to reduce harm through lawful accountability.
-
-
----
-
-## ♻️ Part XI — Reciprocal Literacy And Protected Knowledge Exchange
-
-### ♻️ Reciprocal Digital Literacy
+## 🕸️ Inter-Agency Coordination
 
 ```mermaid
 flowchart LR
- A[Historical and technical experience] <--> B[Contemporary cultural experience]
- A --> C[Shared understanding]
- B --> C
- D[Legal and safeguarding knowledge] <--> C
- E[Experiential knowledge] <--> C
- C --> F[Informed cooperation]
+ A[Transmission] --> B[Confirmed Receipt] --> C[Acceptance] --> D[Assignment] --> E[Initiation] --> F[Completion] --> G[Communication]
 ```
 
-Adults should be able to ask younger people what a term means without experiencing this as a loss of authority. Younger people should be able to ask adults about legal or historical matters without being treated as intellectually deficient. The categories in the diagram are complementary, not age-exclusive.
+Record sending and receiving authority, date, acceptance, ownership, activity, disposition and continuity. A transfer is not completed protection. Tribal sovereignty and specialist referral require separate jurisdictional examination.
 
-### 🌱 Young People As Legitimate Knowledge Holders
+## 📊 Contemporary Case Studies
 
-A young person may know how a gaming community functions, how peer groups interpret a particular joke, or why a moderation decision has consequences beyond the platform. Their account can supply information unavailable to an adult observer.
+The thirteen register entries are retained, with their original tiers. These are adequacy questions grounded in the register, not independent findings of inadequate investigation. Each case requires the applicable jurisdictional standard and original documentation before a definitive assessment.
 
-Recognising that knowledge does not transfer adult responsibilities to the child. Children are not obliged to educate professionals, investigate suspected offending or demonstrate their experiences to secure protection. Listening to them is part of adult responsibility, not a mechanism for delegating it.
+### Earl D. Smith — US-2025-001
 
-### 🕯️ Older Generations As Cultural Historians
+**Register Tier:** Strict · **Strict Set:** Yes · **Jurisdiction:** Albany, NY
 
-A grandparent who used a bulletin board and a grandchild who uses a contemporary chat service may have more to discuss than either initially realises. Both may have experienced community rules, friendships, moderators, disagreements and the loss of a familiar social environment.
+Resolve chronology and establish the basis and scope of the reported disposition.
 
-Comparing those experiences can reveal continuity beneath technological change. It can also identify genuine differences, including the scale of audiences, commercial incentives and persistence of information. Historical memory is useful precisely because it allows us to ask which problems are new and which have merely acquired new interfaces.
+<details>
+<summary>🔖 Register Evidence And Institutional Provision</summary>
 
-### 🪜 Learning Without Humiliation
+| Dimension | Inherited Register Account |
+| --- | --- |
+| Initial position | Preliminary circumstances described as consistent with suicide; no evidence incident was criminal |
+| Latest determination | Police said medical examiner findings supported suicide / no criminality |
+| Examination | Medical examiner referenced by police |
+| Independent examination | Not located |
+| Family/community concerns | Yes — family/community doubts reported |
+| External involvement | Not located |
+| Investigation status | Closed / publicly treated as suicide |
 
-Embarrassment can obstruct education. Adults may conceal unfamiliarity to preserve authority; young people may conceal interests to avoid being labelled suspicious; specialists may exclude newcomers through unnecessary jargon. A person who expects ridicule may stop asking questions.
+</details>
 
-The [Nerd to Normie Bilingual Dictionary](../📖_nerd_to_normie_bilingual_dictionary.md) is intended to reduce this barrier. Zero assumed cultural literacy is not zero assumed intelligence. Nobody needs to pass an initiation ceremony before being allowed to understand a public policy problem.
+<details>
+<summary>🧮 Show The Working — Adequacy Assessment</summary>
 
-### 🧠 Intellectual Humility As A Professional Competency
+The register identifies this limitation: Date discrepancy retained: contemporaneous Times Union and NABJ reporting give June 11; a later Black Enterprise article gives June 18. June 11 is used as the register date pending primary police/ME records.
 
-Recognising the limits of one's expertise is part of professional competence. A decision-maker should distinguish an unfamiliar account from an implausible one, and an implausible account from one contradicted by evidence. Appropriate consultation is preferable to filling gaps with stereotypes.
+11 versus 18 June 2025 date discrepancy; police attributed ME determination; recover original certificate and scope before assessing closure. The relevant institutional provision remains AD-Q04; specialist interpretation AD-Q06 where applicable.
 
-Technical specialists have the reciprocal obligation to recognise when a problem requires legal, clinical, safeguarding or other expertise. Knowing how a system works does not settle what ought to be done with it.
+</details>
 
-### 📮 The Internet Has Its Own Vernacular
+<details>
+<summary>Outstanding Evidence, Specialist Review And Corrective Questions</summary>
 
-Language carries community history. A term may have originated in a technical environment, acquired a gaming meaning and subsequently become ordinary slang. Its present use may bear little relationship to its origin.
+RG-V16-038 — 11 versus 18 June 2025 date discrepancy; police attributed ME determination; recover original certificate and scope before assessing closure. Obtain original records through lawful routes; no family contact undertaken. Direct V1.13 reconciliation remains held.
 
-The dictionary provides historical and technical context. Interpretation still requires attention to the particular interaction, audience and relationships. A dictionary entry is a starting point for understanding, not a finding about the person using the word.
+</details>
 
-### 🕹️ Gaming Language Outside Gaming
+**Assessment:** Institutional adequacy is not independently established by this entry. Preserve the recorded procedural position and the outstanding evidential question.
 
-| Term | Contextual question |
+### Demartravion “Trey” Reed — US-2025-002
+
+**Register Tier:** Strict · **Strict Set:** Yes · **Jurisdiction:** Cleveland, MS
+
+Establish the scope and comparability of independent examination and the response to federal referral.
+
+<details>
+<summary>🔖 Register Evidence And Institutional Provision</summary>
+
+| Dimension | Inherited Register Account |
+| --- | --- |
+| Initial position | No evidence of foul play stated early by campus/local officials |
+| Latest determination | Mississippi state autopsy: cause hanging; manner suicide |
+| Examination | State autopsy completed |
+| Independent examination | Yes / family-commissioned review reported |
+| Family/community concerns | Yes — family and civil-rights advocates sought further review |
+| External involvement | FBI/federal review requested/referred in reporting |
+| Investigation status | Official suicide finding; broader scrutiny continued |
+
+</details>
+
+<details>
+<summary>🧮 Show The Working — Adequacy Assessment</summary>
+
+The register identifies this limitation: Preserve official suicide ruling separately from family/advocate concerns and independent-review claims.
+
+15 September 2025; state autopsy and independent physical examination distinct; final independent report delivery and federal ownership outstanding. The relevant institutional provision remains AD-Q04; specialist interpretation AD-Q06 where applicable.
+
+</details>
+
+<details>
+<summary>Outstanding Evidence, Specialist Review And Corrective Questions</summary>
+
+RG-V16-032 — 15 September 2025; state autopsy and independent physical examination distinct; final independent report delivery and federal ownership outstanding. Obtain original records through lawful routes; no family contact undertaken. Direct V1.13 reconciliation remains held.
+
+</details>
+
+**Assessment:** Institutional adequacy is not independently established by this entry. Preserve the recorded procedural position and the outstanding evidential question.
+
+### Torrance “Tory” Medley — US-2025-003
+
+**Register Tier:** Strict · **Strict Set:** Yes · **Jurisdiction:** Brookfield, WI
+
+Distinguish preliminary police assessment from final medicolegal determination.
+
+<details>
+<summary>🔖 Register Evidence And Institutional Provision</summary>
+
+| Dimension | Inherited Register Account |
+| --- | --- |
+| Initial position | Police said evidence pointed to suicide; no indication crime involved |
+| Latest determination | Police continued to describe death as believed suicide / no indication of foul play; final ME disposition not located |
+| Examination | Unknown / final ME document not located |
+| Independent examination | Family reportedly commissioned or sought independent review |
+| Family/community concerns | Yes — family and NAACP demanded transparency |
+| External involvement | NAACP involvement |
+| Investigation status | Brookfield Police investigation still reported ongoing as of 2025-12-22 |
+
+</details>
+
+<details>
+<summary>🧮 Show The Working — Adequacy Assessment</summary>
+
+The register identifies this limitation: Scene mechanism is well-supported by local reporting. Public police position consistently pointed to suicide/no foul play, but a final Waukesha County medical-examiner cause/manner document has not been located in this pass. Do not upgrade 'believed suicide' to final ME ruling without that record.
+
+13 November 2025; ongoing status reported 22 December 2025; final ME and independent review outstanding. The relevant institutional provision remains AD-Q04; specialist interpretation AD-Q06 where applicable.
+
+</details>
+
+<details>
+<summary>Outstanding Evidence, Specialist Review And Corrective Questions</summary>
+
+RG-V16-039 — 13 November 2025; ongoing status reported 22 December 2025; final ME and independent review outstanding. Obtain original records through lawful routes; no family contact undertaken. Direct V1.13 reconciliation remains held.
+
+</details>
+
+**Assessment:** Institutional adequacy is not independently established by this entry. Preserve the recorded procedural position and the outstanding evidential question.
+
+### Kyle Bassinga — US-2026-001
+
+**Register Tier:** Strict · **Strict Set:** Yes · **Jurisdiction:** Marietta, GA
+
+Establish actual closure date, examination scope and applicable review.
+
+<details>
+<summary>🔖 Register Evidence And Institutional Provision</summary>
+
+| Dimension | Inherited Register Account |
+| --- | --- |
+| Initial position | Police said no indicators of foul play; evidence indicated he was alone |
+| Latest determination | Authorities publicly described/rule as suicide |
+| Examination | Investigation/autopsy details not fully captured yet |
+| Independent examination | Not located |
+| Family/community concerns | Community concern reported |
+| External involvement | Not located |
+| Investigation status | Police later said death not considered suspicious / nearing closure |
+
+</details>
+
+<details>
+<summary>🧮 Show The Working — Adequacy Assessment</summary>
+
+The register identifies this limitation: Need final ME cause/manner document and exact closure date.
+
+18 February 2026; police nearing completion 24 March; identity/date and privacy constraints require reconciliation. The relevant institutional provision remains AD-Q04; specialist interpretation AD-Q06 where applicable.
+
+</details>
+
+<details>
+<summary>Outstanding Evidence, Specialist Review And Corrective Questions</summary>
+
+RG-V16-040 — 18 February 2026; police nearing completion 24 March; identity/date and privacy constraints require reconciliation. Obtain original records through lawful routes; no family contact undertaken. Direct V1.13 reconciliation remains held.
+
+</details>
+
+**Assessment:** Institutional adequacy is not independently established by this entry. Preserve the recorded procedural position and the outstanding evidential question.
+
+### Juliana Umba Nzita — US-2026-002
+
+**Register Tier:** Strict · **Strict Set:** Yes · **Jurisdiction:** Charlotte, NC
+
+Establish child-specific duties, examination scope and accessible reconsideration.
+
+<details>
+<summary>🔖 Register Evidence And Institutional Provision</summary>
+
+| Dimension | Inherited Register Account |
+| --- | --- |
+| Initial position | CMPD treated death as suicide and closed case quickly |
+| Latest determination | Medical examiner ruled suicide |
+| Examination | No autopsy in original investigation, per Charlotte Observer reporting |
+| Independent examination | Family later sought independent autopsy |
+| Family/community concerns | Yes — family, finder, church/community and Community Relations Committee raised questions |
+| External involvement | Civil-rights attorney retained; local committee review |
+| Investigation status | Police case closed; public accountability questions ongoing |
+
+</details>
+
+<details>
+<summary>🧮 Show The Working — Adequacy Assessment</summary>
+
+The register identifies this limitation: Important investigative-process case: no original autopsy reported; phone reportedly not located before closure.
+
+8 May 2026; reported rapid closure and no initial autopsy; 30 July committee account offered file access; 12 versus 15 May closure discrepancy; verify safeguarding and reconsideration. The relevant institutional provision remains AD-Q04; specialist interpretation AD-Q06 where applicable.
+
+</details>
+
+<details>
+<summary>Outstanding Evidence, Specialist Review And Corrective Questions</summary>
+
+RG-V16-033 — 8 May 2026; reported rapid closure and no initial autopsy; 30 July committee account offered file access; 12 versus 15 May closure discrepancy; verify safeguarding and reconsideration. Obtain original records through lawful routes; no family contact undertaken. Direct V1.13 reconciliation remains held.
+
+</details>
+
+**Assessment:** Institutional adequacy is not independently established by this entry. Preserve the recorded procedural position and the outstanding evidential question.
+
+### Cedric Longanga Tayuhe — US-2026-003
+
+**Register Tier:** Reported / unconfirmed by authority · **Strict Set:** No · **Jurisdiction:** Harrisburg, NC
+
+Establish independent institutional confirmation before evaluating provision.
+
+<details>
+<summary>🔖 Register Evidence And Institutional Provision</summary>
+
+| Dimension | Inherited Register Account |
+| --- | --- |
+| Initial position | Sheriff’s office reportedly said evidence consistent with suicide / no foul play |
+| Latest determination | Later local reporting says sheriff viewed evidence as consistent with suicide; final ME cause/manner not located |
+| Examination | Pending / not located |
+| Independent examination | Not located |
+| Family/community concerns | Public concern emerged later |
+| External involvement | Not located |
+| Investigation status | Primary Cabarrus County sheriff/ME disposition not located in public web search |
+
+</details>
+
+<details>
+<summary>🧮 Show The Working — Adequacy Assessment</summary>
+
+The register identifies this limitation: Weakest included case on primary-record access. Identity/date are independently supported, but scene and sheriff-position reporting remain largely secondary. No public Cabarrus County sheriff release or North Carolina ME disposition was located in this pass.
+
+6 June 2026; original sheriff and ME records unavailable; source dependency prevents certification. The relevant institutional provision remains AD-Q04; specialist interpretation AD-Q06 where applicable.
+
+</details>
+
+<details>
+<summary>Outstanding Evidence, Specialist Review And Corrective Questions</summary>
+
+RG-V16-041 — 6 June 2026; original sheriff and ME records unavailable; source dependency prevents certification. Obtain original records through lawful routes; no family contact undertaken. Direct V1.13 reconciliation remains held.
+
+</details>
+
+**Assessment:** Institutional adequacy is not independently established by this entry. Preserve the recorded procedural position and the outstanding evidential question.
+
+### To’Nea Nicole Miller — US-2026-004
+
+**Register Tier:** Reported / unconfirmed by authority · **Strict Set:** No · **Jurisdiction:** Miami, FL
+
+Distinguish disclosure restrictions from absent investigation; respect differing family accounts.
+
+<details>
+<summary>🔖 Register Evidence And Institutional Provision</summary>
+
+| Dimension | Inherited Register Account |
+| --- | --- |
+| Initial position | Miami-Dade Sheriff’s Office reportedly told journalist no foul play suspected; apparent suicide |
+| Latest determination | Miami-Dade Sheriff’s Office and county medical examiner reportedly concluded circumstances were consistent with suicide and found no evidence of foul play |
+| Examination | Medical examiner participated in review; full autopsy report not publicly available in retrieved reporting |
+| Independent examination | Family has discussed/pursued independent review; completion not verified |
+| Family/community concerns | Yes — sister and advocates dispute official conclusion; aunt reportedly accepts it |
+| External involvement | NAACP/civil-rights advocacy |
+| Investigation status | Official disposition supports suicide/no foul play; exact scene mechanism remains absent from official public statement |
+
+</details>
+
+<details>
+<summary>🧮 Show The Working — Adequacy Assessment</summary>
+
+The register identifies this limitation: Official disposition is stronger than the scene-mechanism evidence: reporting quoting the Miami-Dade Sheriff’s Office says detectives and the medical examiner jointly found no evidence of foul play and circumstances consistent with suicide. The same reporting notes that the official statement did not disclose the tree-suspension detail. Full autopsy material is reportedly restricted from public release under Florida law absent next-of-kin authorization.
+
+18 June 2026; attributed determination and differing family positions; independent funding and lawful access are separate from scientific findings. The relevant institutional provision remains AD-Q04; specialist interpretation AD-Q06 where applicable.
+
+</details>
+
+<details>
+<summary>Outstanding Evidence, Specialist Review And Corrective Questions</summary>
+
+RG-V16-042 — 18 June 2026; attributed determination and differing family positions; independent funding and lawful access are separate from scientific findings. Obtain original records through lawful routes; no family contact undertaken. Direct V1.13 reconciliation remains held.
+
+</details>
+
+**Assessment:** Institutional adequacy is not independently established by this entry. Preserve the recorded procedural position and the outstanding evidential question.
+
+### Justice Kai James — US-2026-005
+
+**Register Tier:** Adjacent · **Strict Set:** No · **Jurisdiction:** Albany, GA
+
+Trace changing classifications and responsible institutions without conflating them.
+
+<details>
+<summary>🔖 Register Evidence And Institutional Provision</summary>
+
+| Dimension | Inherited Register Account |
+| --- | --- |
+| Initial position | Albany Police classified death as suspicious; coroner said homicide not suspected at that stage |
+| Latest determination | Later secondary reporting says death was ruled suicide on 2026-07-20; primary coroner/ME record not located |
+| Examination | GBI autopsy was ordered; final report not located |
+| Independent examination | Not located |
+| Family/community concerns | Yes — family demanded answers |
+| External involvement | Not located |
+| Investigation status | Initial suspicious-death investigation; later suicide disposition reported secondarily |
+
+</details>
+
+<details>
+<summary>🧮 Show The Working — Adequacy Assessment</summary>
+
+The register identifies this limitation: Albany Police initially classified the death as suspicious and the Dougherty County coroner ordered a GBI autopsy. Later reporting says the death was ruled suicide on July 20, but this pass did not locate a primary coroner, GBI, or Albany Police document publishing that final disposition. Keep the final ruling attributed to secondary reporting.
+
+21 June 2026; GBI examination ordered, 20 July reported determination; DOL administrative review of residential programme separate. The relevant institutional provision remains AD-Q04; specialist interpretation AD-Q06 where applicable.
+
+</details>
+
+<details>
+<summary>Outstanding Evidence, Specialist Review And Corrective Questions</summary>
+
+RG-V16-043 — 21 June 2026; GBI examination ordered, 20 July reported determination; DOL administrative review of residential programme separate. Obtain original records through lawful routes; no family contact undertaken. Direct V1.13 reconciliation remains held.
+
+</details>
+
+**Assessment:** Institutional adequacy is not independently established by this entry. Preserve the recorded procedural position and the outstanding evidential question.
+
+### Jerard “Jay” Jackson — US-2026-006
+
+**Register Tier:** Reported / coroner-to-family · **Strict Set:** No · **Jurisdiction:** Rothbury, MI
+
+Distinguish private reported communication from formal certification and public statements.
+
+<details>
+<summary>🔖 Register Evidence And Institutional Provision</summary>
+
+| Dimension | Inherited Register Account |
+| --- | --- |
+| Initial position | Michigan State Police said apparent suicide and no indication of foul play |
+| Latest determination | Michigan State Police described apparent suicide/no indication of foul play; final ME disposition not located |
+| Examination | Medical examiner review was pending in contemporaneous reporting |
+| Independent examination | Not located |
+| Family/community concerns | Family scepticism reported in later coverage |
+| External involvement | Not located |
+| Investigation status | Police apparent-suicide position public; final ME record not located |
+
+</details>
+
+<details>
+<summary>🧮 Show The Working — Adequacy Assessment</summary>
+
+The register identifies this limitation: Contemporaneous Michigan State Police/local reporting says apparent suicide and no indication of foul play, with medical-examiner review pending. Later Atlanta Black Star reporting says the coroner told Jackson’s family he was found suspended from a tree. No public coroner/ME report confirming mechanism or final manner was located.
+
+30 June 2026; June/July discrepancy; coroner-to-family account and preliminary police account require final record. The relevant institutional provision remains AD-Q04; specialist interpretation AD-Q06 where applicable.
+
+</details>
+
+<details>
+<summary>Outstanding Evidence, Specialist Review And Corrective Questions</summary>
+
+RG-V16-044 — 30 June 2026; June/July discrepancy; coroner-to-family account and preliminary police account require final record. Obtain original records through lawful routes; no family contact undertaken. Direct V1.13 reconciliation remains held.
+
+</details>
+
+**Assessment:** Institutional adequacy is not independently established by this entry. Preserve the recorded procedural position and the outstanding evidential question.
+
+### Syriah Henderson — V16-2026-010
+
+**Register Tier:** Strict · **Strict Set:** Yes · **Jurisdiction:** St Petersburg, FL
+
+Assess available documentation and preserve anonymity.
+
+<details>
+<summary>🔖 Register Evidence And Institutional Provision</summary>
+
+| Dimension | Inherited Register Account |
+| --- | --- |
+| Initial position | Not independently retrieved |
+| Latest determination | Suicide reported |
+| Examination | Not directly retrieved |
+| Independent examination | Not established |
+| Family/community concerns | Community inquiry; family concerns reported |
+| External involvement | Community inquiry separate |
+| Investigation status | Closure outstanding |
+
+</details>
+
+<details>
+<summary>🧮 Show The Working — Adequacy Assessment</summary>
+
+The register identifies this limitation: WMNF and Axios original reporting identified previously; community inquiry separate
+
+1 July 2026; community inquiry is not formal investigation; strict worksheet versus candidate crosswalk discrepancy. The relevant institutional provision remains AD-Q04; specialist interpretation AD-Q06 where applicable.
+
+</details>
+
+<details>
+<summary>Outstanding Evidence, Specialist Review And Corrective Questions</summary>
+
+RG-V16-035 — 1 July 2026; community inquiry is not formal investigation; strict worksheet versus candidate crosswalk discrepancy. Obtain original records through lawful routes; no family contact undertaken. Direct V1.13 reconciliation remains held.
+
+</details>
+
+**Assessment:** Institutional adequacy is not independently established by this entry. Preserve the recorded procedural position and the outstanding evidential question.
+
+### Tasia Fortune — US-2026-007
+
+**Register Tier:** Strict · **Strict Set:** Yes · **Jurisdiction:** Jackson, MS
+
+Establish whether community information reached and was considered by a competent authority.
+
+<details>
+<summary>🔖 Register Evidence And Institutional Provision</summary>
+
+| Dimension | Inherited Register Account |
+| --- | --- |
+| Initial position | Active death investigation; police initially withheld causal interpretation |
+| Latest determination | ME classified homicide on 10 September, police chief reported 11 September |
+| Examination | Autopsy completed; original report not obtained |
+| Independent examination | Not located |
+| Family/community concerns | Yes — mother publicly rejects suicide explanation |
+| External involvement | City council member requested U.S. Attorney assistance |
+| Investigation status | One case referred to grand jury 30 September; another remanded 17 November; another defendant released 8 December for insufficient evidence. No guilt established. |
+
+</details>
+
+<details>
+<summary>🧮 Show The Working — Adequacy Assessment</summary>
+
+The register identifies this limitation: Family retained lawyer and investigator; official homicide finding distinct from individual responsibility. Alleged motive not established.
+
+3 August 2026; 5 August federal assistance request; 10–11 September ME announcement; 30 September probable cause, 17 November further investigation, 8 December release for insufficient evidence at stage. No guilt inferred. The relevant institutional provision remains AD-Q04; specialist interpretation AD-Q06 where applicable.
+
+</details>
+
+<details>
+<summary>Outstanding Evidence, Specialist Review And Corrective Questions</summary>
+
+RG-V16-031 — 3 August 2026; 5 August federal assistance request; 10–11 September ME announcement; 30 September probable cause, 17 November further investigation, 8 December release for insufficient evidence at stage. No guilt inferred. Obtain original records through lawful routes; no family contact undertaken. Direct V1.13 reconciliation remains held.
+
+</details>
+
+**Assessment:** Institutional adequacy is not independently established by this entry. Preserve the recorded procedural position and the outstanding evidential question.
+
+### Raleigh Anonymised Record — US-2026-008
+
+**Register Tier:** Strict · **Strict Set:** Yes · **Jurisdiction:** Raleigh, NC
+
+Distinguish medical classification from criminal attribution and separate legal processes.
+
+<details>
+<summary>🔖 Register Evidence And Institutional Provision</summary>
+
+| Dimension | Inherited Register Account |
+| --- | --- |
+| Initial position | Police attributed determination to investigative evidence; original record outstanding |
+| Latest determination | Medical examiner review pending in retrieved reporting |
+| Examination | ME review pending |
+| Independent examination | Not applicable/unknown |
+| Family/community concerns | Public scrutiny due to racial history and initial information vacuum |
+| External involvement | Not located |
+| Investigation status | Police position suicide; ME review pending |
+
+</details>
+
+<details>
+<summary>🧮 Show The Working — Adequacy Assessment</summary>
+
+The register identifies this limitation: Name has not been publicly released in sources retrieved.
+
+15 August 2026; police account is not final ME determination; protect anonymity. The relevant institutional provision remains AD-Q04; specialist interpretation AD-Q06 where applicable.
+
+</details>
+
+<details>
+<summary>Outstanding Evidence, Specialist Review And Corrective Questions</summary>
+
+RG-V16-045 — 15 August 2026; police account is not final ME determination; protect anonymity. Obtain original records through lawful routes; no family contact undertaken. Direct V1.13 reconciliation remains held.
+
+</details>
+
+**Assessment:** Institutional adequacy is not independently established by this entry. Preserve the recorded procedural position and the outstanding evidential question.
+
+### Upper Marlboro Anonymised Record — US-2026-009
+
+**Register Tier:** Strict · **Strict Set:** Yes · **Jurisdiction:** Upper Marlboro, MD
+
+Establish final medicolegal status without exposing private identity.
+
+<details>
+<summary>🔖 Register Evidence And Institutional Provision</summary>
+
+| Dimension | Inherited Register Account |
+| --- | --- |
+| Initial position | Police suspected suicide |
+| Latest determination | ME suicide determination reported 21 September |
+| Examination | ME determination reported; original report not obtained |
+| Independent examination | Not identified |
+| Family/community concerns | Community distress documented |
+| External involvement | Not located |
+| Investigation status | Open at last reporting |
+
+</details>
+
+<details>
+<summary>🧮 Show The Working — Adequacy Assessment</summary>
+
+The register identifies this limitation: Family requested privacy; no later closure located
+
+20 September 2026; reported ME determination 21 September, police still open; family privacy. The relevant institutional provision remains AD-Q04; specialist interpretation AD-Q06 where applicable.
+
+</details>
+
+<details>
+<summary>Outstanding Evidence, Specialist Review And Corrective Questions</summary>
+
+RG-V16-037 — 20 September 2026; reported ME determination 21 September, police still open; family privacy. Obtain original records through lawful routes; no family contact undertaken. Direct V1.13 reconciliation remains held.
+
+</details>
+
+**Assessment:** Institutional adequacy is not independently established by this entry. Preserve the recorded procedural position and the outstanding evidential question.
+
+## 🕯️ Historical Case Studies
+
+Contemporaneous duties, subsequent review duties and present learning are distinct. No retrospective application of 2022 legislation or 2016 professional guidance.
+
+### Lennon Lacy — PRE-2014-001
+
+<details>
+<summary>Historical Documentary Record</summary>
+
+2014; federal closure 16 June 2016; FOIA 20-00117-F partial March 2020 (inherited account; RG-V16-012).
+
+</details>
+
+<details>
+<summary>Historically Applicable Institutional Adequacy Assessment</summary>
+
+Recover closure reasoning and disclosure scope; partial release not complete file. AD-Q04; AD-Q06 for specialist conclusions. Verify operative state standards.
+
+</details>
+
+<details>
+<summary>Subsequent Review, Learning And Outstanding Requirements</summary>
+
+Recover closure reasoning and disclosure scope; partial release not complete file. Original records, dates and specialist review remain held; no common cause inferred.
+
+</details>
+
+### Otis James Byrd — PRE-2015-001
+
+<details>
+<summary>Historical Documentary Record</summary>
+
+2015; federal closure 29 May 2015; independent examination proposed (inherited account; RG-V16-013).
+
+</details>
+
+<details>
+<summary>Historically Applicable Institutional Adequacy Assessment</summary>
+
+Verify whether proposed review occurred and its scope. AD-Q04; AD-Q06 for specialist conclusions. Verify operative state standards.
+
+</details>
+
+<details>
+<summary>Subsequent Review, Learning And Outstanding Requirements</summary>
+
+Verify whether proposed review occurred and its scope. Original records, dates and specialist review remain held; no common cause inferred.
+
+</details>
+
+### Ben M. Keita — PRE-2017-001
+
+<details>
+<summary>Historical Documentary Record</summary>
+
+2017; manner revised undetermined; local closure reported 31 March (inherited account; RG-V16-016).
+
+</details>
+
+<details>
+<summary>Historically Applicable Institutional Adequacy Assessment</summary>
+
+Recover 195-page police file, amended certificate and federal disposition. AD-Q04; AD-Q06 for specialist conclusions. Verify operative state standards.
+
+</details>
+
+<details>
+<summary>Subsequent Review, Learning And Outstanding Requirements</summary>
+
+Recover 195-page police file, amended certificate and federal disposition. Original records, dates and specialist review remain held; no common cause inferred.
+
+</details>
+
+### Willie Andrew Jones Jr. — PRE-2018-001
+
+<details>
+<summary>Historical Documentary Record</summary>
+
+2018; official undetermined; Baden documentary homicide opinion; civil default reported (inherited account; RG-V16-017).
+
+</details>
+
+<details>
+<summary>Historically Applicable Institutional Adequacy Assessment</summary>
+
+Documentary opinion not established physical re-examination; civil outcome separate. AD-Q04; AD-Q06 for specialist conclusions. Verify operative state standards.
+
+</details>
+
+<details>
+<summary>Subsequent Review, Learning And Outstanding Requirements</summary>
+
+Documentary opinion not established physical re-examination; civil outcome separate. Original records, dates and specialist review remain held; no common cause inferred.
+
+</details>
+
+### Malcolm Harsch — BASE-2020-001
+
+<details>
+<summary>Historical Documentary Record</summary>
+
+2020; family acknowledged apparent suicide after evidence review (inherited account; RG-V16-019).
+
+</details>
+
+<details>
+<summary>Historically Applicable Institutional Adequacy Assessment</summary>
+
+Constructive communication; recover certification and federal disposition; do not misattribute Fuller records. AD-Q04; AD-Q06 for specialist conclusions. Verify operative state standards.
+
+</details>
+
+<details>
+<summary>Subsequent Review, Learning And Outstanding Requirements</summary>
+
+Constructive communication; recover certification and federal disposition; do not misattribute Fuller records. Original records, dates and specialist review remain held; no common cause inferred.
+
+</details>
+
+### Robert Fuller — BASE-2020-003
+
+<details>
+<summary>Historical Documentary Record</summary>
+
+2020; official suicide; independent physical examination preliminary concordance (inherited account; RG-V16-021).
+
+</details>
+
+<details>
+<summary>Historically Applicable Institutional Adequacy Assessment</summary>
+
+Final independent opinion outstanding; concordance not universal assurance. AD-Q04; AD-Q06 for specialist conclusions. Verify operative state standards.
+
+</details>
+
+<details>
+<summary>Subsequent Review, Learning And Outstanding Requirements</summary>
+
+Final independent opinion outstanding; concordance not universal assurance. Original records, dates and specialist review remain held; no common cause inferred.
+
+</details>
+
+### Mikayla Miller — ID outstanding
+
+<details>
+<summary>Historical Documentary Record</summary>
+
+2021; independent examination performed; bullying inquiry reported (inherited account; RG-V16-026).
+
+</details>
+
+<details>
+<summary>Historically Applicable Institutional Adequacy Assessment</summary>
+
+Recover examination scope and separate inquiry disposition. AD-Q04; AD-Q06 for specialist conclusions. Verify operative state standards.
+
+</details>
+
+<details>
+<summary>Subsequent Review, Learning And Outstanding Requirements</summary>
+
+Recover examination scope and separate inquiry disposition. Original records, dates and specialist review remain held; no common cause inferred.
+
+</details>
+
+### Yolna Lubrin — BASE-2023-001
+
+<details>
+<summary>Historical Documentary Record</summary>
+
+2023; independent pathologist retained; age 30/31 disputed (inherited account; RG-V16-027).
+
+</details>
+
+<details>
+<summary>Historically Applicable Institutional Adequacy Assessment</summary>
+
+Recover final opinion and access history; reconcile age. AD-Q04; AD-Q06 for specialist conclusions. Verify operative state standards.
+
+</details>
+
+<details>
+<summary>Subsequent Review, Learning And Outstanding Requirements</summary>
+
+Recover final opinion and access history; reconcile age. Original records, dates and specialist review remain held; no common cause inferred.
+
+</details>
+
+### Javion Magee — BASE-2024-002
+
+<details>
+<summary>Historical Documentary Record</summary>
+
+2024; examination 13 September, release 7 May 2025; family disagreement (inherited account; RG-V16-029).
+
+</details>
+
+<details>
+<summary>Historically Applicable Institutional Adequacy Assessment</summary>
+
+Independent review sought; SBI disposition outstanding; age 21 versus 18 correction; congressional hearing request. AD-Q04; AD-Q06 for specialist conclusions. Verify operative state standards.
+
+</details>
+
+<details>
+<summary>Subsequent Review, Learning And Outstanding Requirements</summary>
+
+Independent review sought; SBI disposition outstanding; age 21 versus 18 correction; congressional hearing request. Original records, dates and specialist review remain held; no common cause inferred.
+
+</details>
+
+### Dennoriss Richardson — BASE-2024-003
+
+<details>
+<summary>Historical Documentary Record</summary>
+
+2024; official suicide; independent physical examination inconclusive (inherited account; RG-V16-030).
+
+</details>
+
+<details>
+<summary>Historically Applicable Institutional Adequacy Assessment</summary>
+
+Reported missing documentation/material access; FBI review requested; March 2026 imagery order scope/compliance unknown. AD-Q04; AD-Q06 for specialist conclusions. Verify operative state standards.
+
+</details>
+
+<details>
+<summary>Subsequent Review, Learning And Outstanding Requirements</summary>
+
+Reported missing documentation/material access; FBI review requested; March 2026 imagery order scope/compliance unknown. Original records, dates and specialist review remain held; no common cause inferred.
+
+</details>
+
+## 🧩 Cross-Case Institutional Learning
+
+Compare examination, certification, independent access, referral, communication, reconsideration and correction. Harsch communication, Fuller concordance and Keita reconsideration are constructive within reported scope; Richardson inconclusive review illustrates access limits. 23 selected assessments are not the 42-observation register or an epidemiological sample.
+
+## 💰 Resources, Funding And Compliance
+
+Appropriation, obligation, award, expenditure and service delivery are different stages. Compare actual staffing and specialist access with workload, geographic need and statutory responsibilities. Recover enacted appropriations separately from executive budget requests. Do not assume an announced grant opportunity represents an award or that an award represents a delivered service.
+
+### Existing Federal Policy Leads
+
+| Topic | Authority / activity | Status | Implementation question | URL |
+| --- | --- | --- | --- | --- |
+| Congressional letter | 10 Sep 2026 Pressley + 59 colleagues | Reported prior research | Retrieve signed letter and agency response |  |
+| Coverdell | 34 USC 10561–10566 | Existing authority | Eligible spending and accreditation conditions | https://www.law.cornell.edu/uscode/text/34/10564 |
+| Civil rights | Title VI; 34 USC 10228(c); 12601 | Existing authority | Establish jurisdiction and evidence | https://www.law.cornell.edu/uscode/text/34/12601 |
+| Coordination | Federal MDI interagency working group | Prior research | Current activity and outputs |  |
+| FY2026 | Coverdell $32.5m | Reported enacted; source retrieval pending | Disaggregate medicolegal funding |  |
+| FY2027 | House proposal $28m incl. $2.5m medicolegal | Proposal; not enacted status | Verify final appropriation |  |
+| Independent review | Regional pilot | Policy option | Eligibility, qualified review, preservation and response |  |
+| National audit | CDC/BJS/NIJ comparative research | Policy option | Representative denominators and privacy |  |
+| Family safeguards | Classification-independent basic protections | Policy option | State/federal authority and costs |  |
+
+### Illustrative Review Capacity Costs
+
+The register contains the following scenario model. These are hypothetical planning assumptions, not observed costs, available appropriations or a recommendation to adopt a particular programme size.
+
+| Scenario | Reviews | Physical share | Physical unit USD | Other unit USD | Overhead share | Fixed USD | Total USD |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Limited pilot | 500 | 0.35 | 7500 | 2000 | 0.25 | 5000000 | 7453125 |
+| Regional | 2000 | 0.35 | 7500 | 2000 | 0.25 | 5000000 | 14812500 |
+| Larger | 5000 | 0.35 | 7500 | 2000 | 0.25 | 5000000 | 29531250 |
+| Expanded | 10000 | 0.35 | 7500 | 2000 | 0.25 | 5000000 | 54062500 |
+
+Hypothetical inputs, not national demand or official budget estimate.
+
+<details>
+<summary>🧮 Show The Working — Limited Pilot</summary>
+
+500 reviews × [0.35 × $7,500 + 0.65 × $2,000] = $1,962,500 direct variable cost. Adding 25% overhead yields $2,453,125. Adding $5 million fixed cost yields $7,453,125. The arithmetic reconciles to the register scenario. This does not validate the unit costs, demand assumptions or fixed cost. Specialist commissioning, regional variation and overlap with existing programmes require independent economic assessment.
+
+</details>
+
+Funding remedies must not inadvertently remove protection from the population whose rights are at issue. Examine technical assistance, targeted restrictions, corrective plans and independent monitoring within lawful authority. Distinguish inability to deliver from unwillingness to comply.
+
+| FY | CRT provision USD m | Positions |
+|---|---:|---:|
+|2024|181.611|734|
+|2025|166.132|626|
+|2026|107.794|353|
+|2027 request|164.467|639|
+
+Nominal FY24–26 change −40.6%, positions −51.9%; actual FTE and expenditure not established.
+
+| FY | Coverdell awards | USD |
+|---|---:|---:|
+|2016|74|11,959,348|
+|2017|62|10,606,081|
+|2018|77|27,195,042|
+|2019|80|27,370,932|
+|2020|75|26,469,758|
+|2021|77|29,696,561|
+|2022|66|29,392,409|
+|2023|68|31,270,782|
+|2024|65|29,469,578|
+|2025|69|28,591,905|
+
+MS 15PBJA-24-GG-03260-COVE $294,696; NC 15PBJA-24-GG-03262-COVE $656,527; GA 15PBJA-24-GG-03220-COVE $668,265; separate GA JAG 15PBJA-24-GG-04225-JAGX $5,321,113. Inherited awards not expenditures. Oregon OIG 25-088 two awards $606,662, drawdowns $404,995 (66.76%) 3 July 2025; turnaround 32% versus 80% target, denominator outstanding.
+
+## 🛠️ Operational And Specialist Capacity
+
+10 FTE × 1,800 hours × 65% = 11,700 available; 1,200 cases × 12 = 14,400 required; 81.25% coverage, 2,700 hour shortfall (hypothetical). Opening backlog 300 + 200 incoming − 150 completed − 100 transferred = 250 locally, 350 consolidated. BJS historical 2018 ~2,040 offices, 11,000 FTE, 890 autopsy pathologists, 17% accredited; 2020 labs 326 systems/423 sites, 3.3m requests, 710,900 year-end backlog; stock/flow not ratio. NC 2025 16,843 referrals, 14,215 accepted (84.4%); other 2,628 not automatically improper. GLS $49.4m costs/$221.9m modelled savings = 4.49, not audited cash. Family $3,300 illustration not observed. Actual 2026 capacity outstanding.
+
+## 🧿 Comparative Institutional Adequacy
+
+The following comparators are research recovery leads from the earlier programme. They are not additional SET deaths. Original reports have not been reopened in this pass.
+
+### OJP Civil Rights Complaint Handling
+
+**Recovery Lead:** DOJ OIG 23-112.
+
+<details>
+<summary>🧮 Show The Working — Comparative Adequacy</summary>
+
+| Assessment Element | Required Evidence |
 |---|---|
-| NPC | Fictional character, social joke or dehumanising description? |
-| Grinding | Repeated gameplay, ordinary work or burdensome labour? |
-| Loot | Fictional reward, metaphor or appropriation of real resources? |
-| Guild | Gaming group, friendship network or another collective? |
-| Griefing | Gameplay disruption, rule violation or interpersonal harm? |
-| Lore | Fictional history, community memory or representation of real people? |
-| Skill issue | Banter, criticism or dismissal of a genuine difficulty? |
-| Respawn | Game mechanic or metaphor obscuring enduring consequences? |
+| Mandate | Original statutory and administrative responsibilities |
+| Performance | Original report findings and methods |
+| Principal question | Whether complaint screening, documentation and closure adequately support civil rights compliance |
+| Correction | Recommendation, response, implementation and independent verification |
+| Limitation | OJP grant compliance is not the entire federal civil rights enforcement system. |
 
-Vocabulary alone cannot establish criminal intent. Equally, describing conduct through gaming language does not convert its real consequences into fictional ones.
+</details>
 
-### 👾 Understanding Memes Without Becoming An Internet Archaeologist
+The original report and subsequent implementation record are required before assigning an adequacy finding. This comparator is included for its analytical relevance, not as proof of a connection to SET cases.
 
-A reader need not reconstruct the entire genealogy of a meme to understand its immediate significance. Ask what the format means here, whether it refers to a real person and what the audience is expected to understand. Historical origins can help, but shared use of a meme does not establish shared ideology or coordination.
+### FBI Referral And Safeguarding
 
-The practical objective is sufficient contextual understanding to recognise when further explanation is necessary. Requiring every parent to maintain an exhaustive catalogue of internet references would be a fairly ambitious way of ensuring that nobody has time to parent.
+**Recovery Lead:** DOJ OIG 21-093 and 24-096.
 
-### 🪩 Irony, Humour And Contextual Interpretation
+<details>
+<summary>🧮 Show The Working — Comparative Adequacy</summary>
 
-Humour can support friendship, criticism, creativity and resistance to authority. It can also facilitate humiliation or provide a means of avoiding responsibility. These possibilities cannot be distinguished by vocabulary alone.
-
-| Consideration | Question |
+| Assessment Element | Required Evidence |
 |---|---|
-| Audience | Who is expected to understand? |
-| Relationship | What relationships exist between participants? |
-| Subject | Is the humour fictional, general or directed at someone? |
-| Consent | Is the affected person participating voluntarily? |
-| Reciprocity | Can participants respond or withdraw? |
-| Power | Are there significant asymmetries? |
-| Persistence | Is the conduct continuing? |
-| Consequences | What effects are observable or reported? |
+| Mandate | Original statutory and administrative responsibilities |
+| Performance | Original report findings and methods |
+| Principal question | Whether referral, initiation, safeguarding and subsequent corrective action were adequate |
+| Correction | Recommendation, response, implementation and independent verification |
+| Limitation | Separate original findings from follow-up verification; do not generalise to every FBI investigation. |
 
-These questions support interpretation. They do not constitute a legal test. A joke may be offensive without being unlawful, and an ambiguous joke may accompany conduct whose consequences are independently assessable.
+</details>
 
-### 📣 Asking What Something Means
+The original report and subsequent implementation record are required before assigning an adequacy finding. This comparator is included for its analytical relevance, not as proof of a connection to SET cases.
 
-Ask how a term is ordinarily used, whether its meaning changes between communities and what it means in the interaction under discussion. Accept that the answer may be uncertain or disputed. Nobody needs to pretend to understand a reference to preserve their dignity.
+### Death In Custody Reporting
 
-A useful conversation may end with a better question rather than a definitive translation.
+**Recovery Lead:** GAO-22-106033.
 
-### 🕸️ Online Communities Are Social Communities
+<details>
+<summary>🧮 Show The Working — Comparative Adequacy</summary>
 
-Friendship, collaboration, education, romance and mutual support can all be mediated through networked environments. The medium does not determine the significance of the relationship. For people facing geographical or accessibility barriers, digital participation may be particularly important.
-
-Communities can also contain exploitation, coercion or conflicting relationships. Recognising their value does not require denying their risks. It helps explain why a person might seek protection from particular conduct without wanting to lose the entire community.
-
-### 🧶 How To Have Conversations About Online Experiences
-
-| Avoid beginning with | Consider asking |
+| Assessment Element | Required Evidence |
 |---|---|
-| Why are you on that website? | What do people generally do there? |
-| Who are these strangers? | How did you come to know them? |
-| Why would anyone find that funny? | Can you explain the joke? |
-| Are you hacking? | What are you learning or trying to understand? |
-| Why don't you just leave? | What would leaving mean for you? |
-| Why don't you block them? | Would blocking resolve the problem? |
-| It's only online. | Has this affected anything outside the platform? |
-| Why didn't you tell me? | Was there something that made telling someone difficult? |
-| Are all your friends like this? | How do different people respond? |
+| Mandate | Original statutory and administrative responsibilities |
+| Performance | Original report findings and methods |
+| Principal question | Whether reporting completeness permits meaningful oversight |
+| Correction | Recommendation, response, implementation and independent verification |
+| Limitation | Custody reporting has a different statutory scope from the SET register. |
 
-These are invitations to conversation, not interrogation scripts. A person may decline to discuss an ordinary private interaction. Where a protective duty arises, the adult should explain what needs to happen and why, as far as it is safe and appropriate to do so.
+</details>
 
-### 👁️‍🗨️ Listening Before Classification
+The original report and subsequent implementation record are required before assigning an adequacy finding. This comparator is included for its analytical relevance, not as proof of a connection to SET cases.
 
-Separate what somebody observed, what they experienced, their interpretation, the uncertainties, the consequences and the assistance they need. They may not know the relevant legal or technical category. That does not prevent a useful account of the experience.
+### Elijah McClain Independent Review
 
-Listening does not require confirming every proposed explanation. It requires taking the account seriously enough to distinguish established facts, reported experiences and hypotheses, and to respond appropriately to the person's needs.
+**Recovery Lead:** Aurora independent review, February 2021.
 
-### 🏛️ When The People With Authority Lack Cultural Literacy
+<details>
+<summary>🧮 Show The Working — Comparative Adequacy</summary>
 
-Institutions may possess considerable legal authority while lacking familiarity with the cultural environments they govern. Potential consequences include misclassification, inappropriate interventions and failure to recognise established forms of harm.
+| Assessment Element | Required Evidence |
+|---|---|
+| Mandate | Original statutory and administrative responsibilities |
+| Performance | Original report findings and methods |
+| Principal question | Whether distinct institutional responsibilities were examined and corrective action followed |
+| Correction | Recommendation, response, implementation and independent verification |
+| Limitation | Separate medical, criminal and administrative outcomes. |
 
-The solution is not to assume that every institutional decision is malicious or that every specialist account is correct. It is to establish appropriate access to expertise, clear referral routes and the ability to distinguish uncertainty from evidence. General institutional duties must be distinguished from knowledge of particular incidents.
+</details>
 
-### ⚖️ Digital Literacy In Policing
+The original report and subsequent implementation record are required before assigning an adequacy finding. This comparator is included for its analytical relevance, not as proof of a connection to SET cases.
 
-Policing requires access to expertise capable of interpreting relevant technical and cultural evidence. Officers need not all become programmers, but they should be able to recognise when distributed participation, persistent exposure or online-to-offline consequences require specialist input.
+### Louisville Policing
 
-Technical possibility is not proof of deployment. Similar language is not proof of coordination. Equally, unfamiliar terminology should not prevent recognition of a reported human consequence. Protective action, investigation and findings of responsibility require differentiated consideration.
+**Recovery Lead:** DOJ findings, March 2023.
 
-### 📣 Digital Literacy In Journalism
+<details>
+<summary>🧮 Show The Working — Comparative Adequacy</summary>
 
-Reporting should distinguish technical expertise, political activism, privacy practices and criminal conduct. Sensational descriptions can obscure these differences; romantic descriptions can obscure harm. Both can produce misleading accounts of communities and individuals.
+| Assessment Element | Required Evidence |
+|---|---|
+| Mandate | Original statutory and administrative responsibilities |
+| Performance | Original report findings and methods |
+| Principal question | Whether documented discriminatory practices and investigative deficiencies were addressed |
+| Correction | Recommendation, response, implementation and independent verification |
+| Limitation | Keep separate findings separate and recover subsequent monitoring. |
 
-Journalists should consider source confidentiality, contextual interpretation, the risk of secondary dissemination and the consequences of identifying people. Public understanding does not necessarily require publication of every available detail.
+</details>
 
-### 🩺 Digital Literacy In Healthcare And Safeguarding
+The original report and subsequent implementation record are required before assigning an adequacy finding. This comparator is included for its analytical relevance, not as proof of a connection to SET cases.
 
-Digitally mediated relationships, exposure and harassment may affect health, social participation and access to services. Practitioners should be able to discuss these consequences without requiring a patient to become a forensic investigator.
+### Federal Prison Death Reviews
 
-Taking reported distress and functional consequences seriously is compatible with uncertainty about technical mechanisms or attribution. Appropriate specialist input can help distinguish these questions. Accessible communication and confidentiality arrangements are part of the practical response, not incidental administrative details.
+**Recovery Lead:** GAO and DOJ OIG death review reports.
 
-### 🎓 Digital Literacy In Education
+<details>
+<summary>🧮 Show The Working — Comparative Adequacy</summary>
 
-Schools, colleges and universities can support technical competence, ethical experimentation, digital citizenship and constructive peer relationships. Responses to boundary testing should reflect the conduct, developmental context and protective needs rather than treat technical interest itself as suspicious.
+| Assessment Element | Required Evidence |
+|---|---|
+| Mandate | Original statutory and administrative responsibilities |
+| Performance | Original report findings and methods |
+| Principal question | Whether completed reviews identify deficiencies and communicate appropriately with families |
+| Correction | Recommendation, response, implementation and independent verification |
+| Limitation | A healthcare deficiency is not automatically a preventable death. |
 
-Authorised laboratories, mentorship and creative projects can provide meaningful alternatives for experimentation. Education should recognise both conventional qualifications and independent learning while maintaining appropriate academic and safeguarding standards.
+</details>
 
-### 🏛️ Digital Literacy In Political Institutions
+The original report and subsequent implementation record are required before assigning an adequacy finding. This comparator is included for its analytical relevance, not as proof of a connection to SET cases.
 
-Legislative and regulatory decisions require understanding the society affected by technology. Interface familiarity is insufficient for questions about ownership, platform incentives, information rights, public protection and democratic participation.
+### Forensic Grant Compliance
 
-We are not asking politicians to become hackers. We are asking them to become competent governors of a digitally mediated society. This includes consulting relevant expertise, recognising uncertainty and scrutinising the consequences of policy across different populations.
+**Recovery Lead:** DOJ OIG 25-088, Oregon Coverdell grant audit.
 
-### 🧠 Safeguarding Literacy Within Technical Communities
+<details>
+<summary>🧮 Show The Working — Comparative Adequacy</summary>
 
-Reciprocal education also requires technical specialists to understand consent, developmental vulnerability, relational harm, accessibility, information governance and survivor autonomy. A technically elegant solution can remain ethically inadequate if it ignores the people affected.
+| Assessment Element | Required Evidence |
+|---|---|
+| Mandate | Original statutory and administrative responsibilities |
+| Performance | Original report findings and methods |
+| Principal question | Whether grant expenditure and performance documentation establish improved forensic provision |
+| Correction | Recommendation, response, implementation and independent verification |
+| Limitation | A resolved recommendation is not necessarily independently verified implementation. |
 
-Technical communities should be able to discuss the limits of authorised experimentation, the responsibilities attached to access and the difference between preserving evidence and unnecessarily reproducing harmful information. Human consequences are not an optional module appended to technical competence.
+</details>
 
-### 🕸️ Cultural Interoperability
+The original report and subsequent implementation record are required before assigning an adequacy finding. This comparator is included for its analytical relevance, not as proof of a connection to SET cases.
+
+### Congressional Scrutiny Of SET Concerns
+
+<details>
+<summary>Original Findings, Mandate And Methodology</summary>
+
+Eight interventions in Section 08.
+
+</details>
+
+<details>
+<summary>Institutional Response And Adequacy Working</summary>
+
+Receipt and response are distinct; five Pressley requests remain AD-Q04.
+
+</details>
+
+<details>
+<summary>Corrective Implementation, Transferability And Remaining Assurance</summary>
+
+Recover original replies, activity and committee jurisdiction.
+
+</details>
+
+### Federal Recognition Of Black Suicide Mortality
+
+<details>
+<summary>Original Findings, Mandate And Methodology</summary>
+
+Seven Ring The Alarm recommendations in Section 07.
+
+</details>
+
+<details>
+<summary>Institutional Response And Adequacy Working</summary>
+
+Targeted commissioning and pilots do not establish national reach.
+
+</details>
+
+<details>
+<summary>Corrective Implementation, Transferability And Remaining Assurance</summary>
+
+Recover actual delivery and age-specific outcomes.
+
+</details>
+
+### Seattle — Constructive Institutional Improvement
+
+<details>
+<summary>Original Findings, Mandate And Methodology</summary>
+
+2012 decree; 2018 milestone; 2023 partial and 2025 final termination.
+
+</details>
+
+<details>
+<summary>Institutional Response And Adequacy Working</summary>
+
+Reported 60% serious force reduction from party motion citing monitor; original independently authenticated measure outstanding.
+
+</details>
+
+<details>
+<summary>Corrective Implementation, Transferability And Remaining Assurance</summary>
+
+Preserve monitored improvement and setbacks; post-termination sustainability unverified.
+
+</details>
+
+## ⚖️ Independent Oversight And Corrective Implementation
+
+15 reports, 85 parent recommendations; GAO 5/32 (17 implemented, 15 open inherited), OIG 10/53 incomplete statuses. Separate Maryland 84, judicial 4 dossiers, congressional matter 1, National Academies count unknown.
+
+| Report | Parent recommendations |
+|---|---:|
+|GAO-22-104456|11|
+|GAO-23-105231|3|
+|OIG19-01|4|
+|GAO-22-106033|1|
+|OIG24-041|12|
+|GAO-27-108744|13|
+|OIG23-112|6|
+|OIG21-093|4|
+|OIG24-096|11|
+|OIG25-088|3|
+|GAO-19-216|4|
+|OIG20-040|6|
+|OIG27-016|1|
+|I-2006-002|3|
+|I-2008-001|3|
+
+DCRA FY21 nearly 1,000 potentially missing, 70% submitted incomplete; current completeness unknown. OIG24-041 344 selected deaths; separate GAO FY24 natural deaths 45% healthcare deficiencies, not preventability. FBI 42/327 flagged (12.84%), 179 cases/48 complaints/100 transferred leads; 1/26 transfers fully compliant inherited. Positive specialist interviewing retained. Louisville proposed decree withdrawn May 2025, not entered order or correction. GAO-27-108744 13 inherited open objectives: notification recipients, locate kin, record attempts, monitor records, clarify disclosure, monitor disclosure, family guidance, medical access, delayed reviews, track recommendations, recurring deficiencies, autopsy requests/refusals, guidance after refusal.
 
 ```mermaid
 flowchart TD
- A[Technical communities] --- C[Shared language and referral]
- B[Law enforcement] --- C
- D[Safeguarding and healthcare] --- C
- E[Education and journalism] --- C
- F[Political institutions and civil society] --- C
- G[Experiential expertise] --- C
- C --> H[Cooperation with differentiated responsibilities]
+ A[Independent Examination] --> B[Finding] --> C[Recommendation] --> D[Response] --> E[Corrective Action] --> F[Implementation Evidence] --> G[Independent Verification] --> H[Operational Effectiveness] --> I[Sustained Improvement]
 ```
 
-Cultural interoperability is a working Polaris term for the capacity of communities and institutions with different knowledge, conventions and responsibilities to communicate and cooperate. It does not require uniform expertise or the unrestricted exchange of information.
+Assurance levels: not established, self-report, internal verification, independent documentary, independent operational, independent longitudinal. No composite.
 
-Shared terminology, secure and accessible communication, appropriate referral and clear responsibilities are practical components. Information sharing remains subject to applicable permissions, confidentiality and protective duties.
+## ⚖️ Equitable Protection
 
-### 🗝️ Protected Participation And Knowledge Access
+Under-protection and over-enforcement can coexist. A community can experience intrusive enforcement whilst receiving insufficient assistance when reporting harm. Examine comparable case circumstances, accessibility, initiation, specialist examination, timeliness and review. Distinguish statistical disparities from established discriminatory intent. Historical racial terror provides essential context, not proof of a contemporary common mechanism.
 
-People with relevant expertise may face employment restrictions, confidentiality duties, responsible disclosure obligations, personal security risks or accessibility barriers. Pseudonymous contributors may have established reputations without wishing to disclose their legal identities publicly.
+Family communication is a component of institutional provision. Examine access to records, independent advocacy, written communication, financial barriers, privacy and protection against retaliation. Support must not be conditional upon accepting an official explanation. Families may disagree with each other or decline public involvement. Neither grief nor distress establishes the correctness or incorrectness of an evidential claim.
 
-Institutions should consider appropriate routes for receiving and assessing expertise without requiring unnecessary public exposure. This does not mean accepting anonymous claims without scrutiny. It means separating verification needs from demands for public identification, and recognising that different contexts require different safeguards. See the knowledge-access analysis in [Grand Theft Metadata](../🗺️_grand_theft_metadata.md).
+Procedural fairness and humane treatment also matter in criminal proceedings and custody. They do not diminish the primary harm to victims or excuse wrongdoing; they strengthen the legitimacy of accountability.
 
-### 🛰️ Reciprocal Literacy As National Resilience
+Compare eligible populations, need, case circumstances, timeliness, specialist access and review. Disparity, unexplained disparity, documented discriminatory practice and unlawful discrimination are separate conclusions. Under-enforcement and over-enforcement can coexist.
 
-The ability to recognise technological developments and their social consequences may depend partly on cooperation between formal institutions and independent technical communities. Unnecessary cultural exclusion can plausibly reduce access to relevant knowledge. This is a cross-party policy argument, not an established quantitative finding.
+## 🕯️ Family, Witness And Complainant Participation
 
-Preserving historical expertise, supporting accessible education and enabling protected contributions are potential components of resilience. Comparative workforce and institutional evidence will be required before making claims about the scale of national effects.
+Written alternatives, intelligible communication, lawful record access, independent advocacy, financial assistance, privacy, autonomy and protection against retaliation are practical participation conditions. Procedural justice, institutional trust, racial trauma and unresolved loss require specialist literature recovery. Do not make families responsible for institutional continuity; no family contact undertaken.
 
-### 🪴 Conversations At Home
-
-| Optional activity | Educational purpose |
-|---|---|
-| Compare first computers | Explore historical differences |
-| Explain a favourite game | Understand community conventions |
-| Discuss an earlier internet community | Identify continuity and change |
-| Explain a meme | Practise contextual interpretation |
-| Compare spam across periods | Explore commercial incentives |
-| Discuss anonymous participation | Understand privacy and identity |
-| Compare online friendships | Recognise embodied relationships |
-| Discuss leaving a community | Understand belonging and exit |
-
-These activities should be voluntary conversations. Nobody needs to disclose private messages, identify friends or demonstrate their innocence to participate.
-
-### 🕹️ Learning Through Shared Participation
-
-Playing a game together, building a simple website, exploring an older computing interface or undertaking an authorised programming exercise can make unfamiliar environments easier to understand. The activity should suit the interests and accessibility needs of those involved.
-
-Shared participation is not covert monitoring. Agree what is being explored and respect the boundaries of other participants and communities. An educational exercise should not become an excuse to enter somebody else's private social environment.
-
-### 📙 Using The Bilingual Dictionary
-
-The [Nerd to Normie Bilingual Dictionary](../📖_nerd_to_normie_bilingual_dictionary.md) uses ski-run classifications to indicate assumed familiarity:
-
-| Register | Purpose |
-|---|---|
-| 🟢 Beginner | Foundational vocabulary |
-| 🔵 Intermediate | Specialist practices and technologies |
-| 🔴 Advanced | Analytical, institutional and legal concepts |
-| 🖤💎 Chronically online | Historical vernacular and cultural references |
-
-These are not intelligence rankings, threat classifications or measures of criminal propensity. A senior security professional may require the chronically online register; a teenager fluent in that register may require beginner-level infrastructure explanations. Use whichever entry helps with the question at hand.
-
-### 🧩 Contextual Learning Scenarios
-
-| Hypothetical situation | Discussion objective |
-|---|---|
-| A teenager uses unfamiliar gaming slang | Distinguish language from conduct |
-| A hobbyist discovers unexpected software behaviour | Discuss authorisation and responsible experimentation |
-| A creator's audience targets someone | Distinguish individual contributions and aggregate effects |
-| A researcher declines public identification | Discuss privacy and verification |
-| A young person fears losing device access after disclosure | Explore barriers to seeking help |
-| An older programmer encounters an unfamiliar meme | Practise reciprocal explanation |
-| A specialist dismisses an interpersonal concern | Recognise limits of technical knowledge |
-| A public official misunderstands specialist language | Identify appropriate clarification and consultation |
-
-These scenarios do not ask participants to identify criminals from incomplete information. They invite discussion of what is known, what remains uncertain and which responsibilities arise.
-
-### 📝 A Shared Literacy Checklist
-
-Optional reflection prompts, without scoring or assessment of other people:
-
-- [ ] I can ask about unfamiliar terminology without embarrassment.
-- [ ] I understand that online relationships can have offline consequences.
-- [ ] I can distinguish capability from authorisation.
-- [ ] I recognise legitimate privacy and pseudonymity.
-- [ ] I distinguish cultural affiliation from evidence of wrongdoing.
-- [ ] I understand that humour does not establish consent.
-- [ ] I recognise that blocking or leaving may not resolve every problem.
-- [ ] I understand when safeguarding assistance may be necessary.
-- [ ] I recognise expertise outside conventional institutions.
-- [ ] I distinguish technological possibility from demonstrated conduct.
-- [ ] I recognise the limits of my expertise.
-- [ ] I am willing to learn from people with different experiences.
-
-### ⚖️ What Reciprocal Literacy Must Not Become
-
-| Do not turn | Into |
-|---|---|
-| Cultural education | Surveillance of young people |
-| Technical curiosity | Presumed criminal propensity |
-| Vocabulary learning | Ideological profiling |
-| Safeguarding | Unnecessary restriction of autonomy |
-| Historical expertise | Automatic contemporary authority |
-| Contemporary familiarity | Assumed technical competence |
-| Youth participation | Unpaid institutional responsibility |
-| Informal expertise | Exemption from evidential scrutiny |
-| Privacy | Presumed concealment |
-| Reciprocal learning | Compulsory personal disclosure |
-| Community membership | Presumed collective liability |
-| Cultural understanding | Excusing harmful conduct |
-
-The objective is better communication and judgement, not an expanded population of people subjected to suspicion. The frameworks in this node should not be converted into covert screening instruments.
-
-### 🎯 Survivor Literacy
-
-Survivor knowledge is a distinct form of experiential knowledge. It may concern cumulative harm, defensive expenditure, unpaid corrective labour, persistent exposure, relational consequences, loss of opportunity and the practical difficulty of achieving meaningful exit. The end of an incident does not necessarily mark the end of its consequences.
-
-Institutions should not require survivors to repeatedly narrate or demonstrate their experiences merely to compensate for educational deficiencies. Appropriate documentation, accessible communication and responsible knowledge transfer can reduce unnecessary repetition. Recognition of experiential expertise does not require a person to make their life available for public examination.
-
-The detailed analysis belongs in [The NPCs Are Real](../🎯_The_NPCs_Are_Real/README.md). The person affected retains an independent life, including the right not to participate in somebody else's educational project.
-
-### Institutional Learning Without Extractive Practices
-
-Access to knowledge does not confer access to its holder. Consent, confidentiality, accessibility, compensation and the right to decline must remain meaningful. Institutions should develop their own capacity rather than repeatedly requiring survivors or young people to supply unpaid corrective labour.
-
-
----
-
-## 💎 Part XII — The Nerd Dividend And Cultural Regeneration
-
-### The Nerd Dividend
-
-The ironic promise of finally receiving the trickle-down economy is a working cultural proposition, not a prediction. Commercial technology benefits from knowledge cultivated in recreational communities, public education and informal learning. Investigate the relationship rather than assuming every professional followed the same path.
-
-### Reinvestment And Recreational Inefficiency
-
-Specialist prosperity could support independent games, public-interest software, makerspaces, open-source maintenance, local gaming shops, craft businesses and affordable repairable equipment. It can also support the time needed to participate. An unnecessarily elaborate Minecraft railway, perhaps with extra servers, is an entirely acceptable cultural dividend. Commercial viability is not a prerequisite. The point is freedom to create or support something magnificent without a monetisation strategy.
-
-### Regenerative Technical Economies And The Goodwill Dividend
-
-Reinvestment may replenish the conditions that support curiosity and expertise. Investigate cultural economics, leisure and independent production rather than claiming measured returns.
+## 🧬 Evidential And Informational Infrastructure
 
 ```mermaid
-flowchart TD
- A[Recreational Curiosity] --> B[Informal Learning] --> C[Specialist Expertise] --> D[Professional Participation] --> E[Fair Compensation And Leisure] --> F[Cultural Reinvestment]
- F -.-> A
+flowchart LR
+ A[Identified] --> B[Preserved] --> C[Accessible] --> D[Authenticated] --> E[Assessed] --> F[Addressed] --> G[Correction]
 ```
 
-This is a proposed regenerative cycle, not a compulsory trajectory: recreation is valuable even when it never becomes employment.
+Restore supporting Sections 08 and 09. Hashes establish byte concordance, not factual accuracy. Automated discovery and classification require human editorial review, provenance, validation and contestability. Found Hanging is a reported civic editorial workflow, not a new institutional comparator. Unexplained discrepancy does not establish intentional manipulation.
 
+## 📊 Measuring Meaningful Performance
 
----
+Use separate indicators for registration, appropriate initiation, non-initiation reasoning, evidence preservation, specialist quality, referral acceptance, communication, review and sustained correction. Record missing, unknown, suppressed, provisional and not applicable separately from zero. Use representative audits alongside risk-based review. Compare like with like and report both unadjusted and appropriately adjusted disparities. Do not impose reclassification or prosecution quotas.
 
-## 🧶 Part XIII — Where Do We Go From Here?
+A recommendation accepted is not a recommendation implemented. Implementation is not independent verification. Verification at one date is not sustained improvement. Follow the full sequence.
 
-### Constructive Institutional Priorities
+Eligible concerns, registered matters, investigations and resolutions have different denominators. Missing, excluded, unavailable and zero are distinct. Goodhart and Campbell target distortion are analytical risks, not evidence of intentional gaming. Preserve age, geography, vintage, case mix, confidence intervals and calculation inputs. No incidence inference from selected cases.
 
-Evaluate reciprocal education through accessibility, autonomy, learning and unintended consequences. Support independent development, curated educational software, safe experimental environments and repair. Anticipate emerging risks without universal surveillance. Apply developmental justice consistently, investigate historical conduct without collective suspicion, protect the protective workforce and sustain international accountability. These are proposed priorities, not validated assessment instruments.
+## 🧮 Institutional Deficiencies And Corrective Directions
 
-### The Right To A Life Beyond Defensive Computing
+| ID | Family | Direction |
+|---|---|---|
+|AD-D01|Authority|Clarify lawful power|
+|AD-D02|Responsibility|Assign ownership|
+|AD-D03|Capacity|Staff and fund provision|
+|AD-D04|Accessibility|Remove practical barriers|
+|AD-D05|Implementation|Verify delivery|
+|AD-D06|Supervision|Competent review|
+|AD-D07|Accountability|Independent scrutiny|
 
-The next generation should inherit knowledge rather than injury. People should not need to devote their lives to defending themselves against preventable technological harm. The purpose of safety is to make independent participation, relationships, creativity and rest possible. We are trying to make computing safe enough for people to enjoy being nerds again.
+Evidential gap: what happened unresolved. Accountability gap: discharge of responsibility unresolved. Implementation gap: delivery unresolved. Documented material deficiency requires affirmative evidence; do not convert absence of public records into a finding.
 
-### 🧶 Concluding Synthesis
+## 🏛️ Questions For Continuing Congressional Scrutiny
 
-The objective is not to make adults behave like teenagers or teenagers behave like adults. It is to enable people with different knowledge to cooperate, recognise harm and exercise their respective responsibilities.
+Proposed questions, not submitted or adopted.
 
-A retired engineer, a young gamer, a safeguarding practitioner and a self-taught programmer may each have something useful to contribute. They do not need to become one another. They need to be able to ask questions without humiliation, distinguish uncertainty from evidence and recognise the rights of the people affected by their decisions.
+- AD-OQ01: What records, responsible authority, period, denominator and independent assurance establish departmental responses?
+- AD-OQ02: What records, responsible authority, period, denominator and independent assurance establish complaint registration?
+- AD-OQ03: What records, responsible authority, period, denominator and independent assurance establish reasoned non-initiation?
+- AD-OQ04: What records, responsible authority, period, denominator and independent assurance establish referral sharing?
+- AD-OQ05: What records, responsible authority, period, denominator and independent assurance establish timeliness?
+- AD-OQ06: What records, responsible authority, period, denominator and independent assurance establish staffing?
+- AD-OQ07: What records, responsible authority, period, denominator and independent assurance establish demographic information?
+- AD-OQ08: What records, responsible authority, period, denominator and independent assurance establish section 249 enforcement?
+- AD-OQ09: What records, responsible authority, period, denominator and independent assurance establish remedies?
+- AD-OQ10: What records, responsible authority, period, denominator and independent assurance establish family participation?
+- AD-OQ11: What records, responsible authority, period, denominator and independent assurance establish corrective implementation?
+- AD-OQ12: What records, responsible authority, period, denominator and independent assurance establish protective need?
 
-Curiosity should not be criminalised. Safeguarding should not unnecessarily destroy legitimate participation. Technical competence does not establish ethical competence; institutional authority does not establish cultural competence. Privacy and autonomy remain important throughout development.
+## 🌱 From Diagnosis To Renewal
 
-Nobody needs to understand everything. Everybody needs to understand that somebody else might know something they do not.
-
-
----
-
-## 🔬 Research Foundations — Deferred Register
-
-The original draft consulted no external sources. This revision integrates conceptual discussion; external evidence has not been independently verified for this revision. The following are research domains, not a bibliography of verified findings.
-
-| Domain | Subsequent research task |
+| Documented Problem | Appropriate Reform Question |
 |---|---|
-| Digital literacy frameworks | Compare multidimensional competency models and their limitations |
-| Digital native concept | Examine critiques and empirical evidence |
-| Intergenerational learning | Identify evidence for reciprocal educational approaches |
-| Historical computing populations | Verify participation histories and generational variation |
-| Informal expertise | Examine independent learning and recognition pathways |
-| Online belonging | Assess evidence on relationships and social support |
-| Vernacular | Ground contextual interpretation in cultural research |
-| Childhood disclosure | Examine help-seeking and barriers to reporting |
-| Parental mediation | Compare approaches and outcomes |
-| Device restrictions | Assess collateral effects and protective benefits |
-| Childhood privacy | Verify evolving capacities and applicable rights |
-| Technology-facilitated safeguarding | Review current professional guidance |
-| Accessibility | Examine digital participation and independent living |
-| Economic inequality | Review access to connectivity, devices and learning |
-| Workforce inclusion | Assess gender, disability and educational barriers |
-| Policing | Review training and specialist referral arrangements |
-| Journalism | Examine reporting ethics and cultural literacy |
-| Healthcare and safeguarding | Review recognition and accessible communication |
-| Education and political institutions | Examine competency and consultation frameworks |
-| Interdisciplinary exchange | Ground cultural interoperability in relevant literature |
-| Protected expertise | Examine confidentiality, disclosure and participation mechanisms |
-| National resilience | Assess comparative evidence and avoid unsupported causal claims |
-| Survivor experiential knowledge | Examine institutional recognition and burden transfer |
-| Childhood information governance | Verify jurisdiction-specific law and ethical frameworks |
+| Unclear authority | Is statutory clarification needed? |
+| Insufficient capacity | What specialist workforce or funding is required? |
+| Existing duties not discharged | What supervision, enforcement or correction is available? |
+| Inaccessible reconsideration | What independent review mechanisms are practicable? |
+| Incomplete data | What reporting and validation standards are needed? |
+| Unequal access | What safeguards and comparative assurance are appropriate? |
 
-Integration tasks: reconcile terminology with the dictionary; distinguish established concepts from working Polaris terms; verify legal and safeguarding guidance; review diagrams and links; test accessibility; check all outline sections against the draft. The illustrative scenarios and reflection prompts are not validated instruments.
+Recover all thirteen Section 11 research outputs: hearings, follow-up correspondence, GAO review, Inspector General scrutiny, disputed-death review, investigative standards, civil rights reporting, funding compliance, family protection, Black suicide research, public information infrastructure, evidential integrity and equitable performance. Reserve full legislative design and consolidated costing for Renewal.
+
+Original Section 11 denominator 13; exact instructions unrecovered. Provisional AD-K-R01–R13 routing is not original equivalence: authority, ownership, investigative access, specialist capacity, diagnostic equity, prevention, funding, workforce, participation, evidence infrastructure, enforcement, independent oversight, sustained evaluation. Connect each to documented need, responsible body, corrective action and evaluation; do not certify recovery.
+
+## 🧰 Institutional Adequacy Assessment Toolkit
+
+<details>
+<summary>🧮 Reusable Adequacy Working</summary>
+
+| Responsibility | Applicable Standard | Population Need | Documented Provision | Independent Finding | Limitation | Outstanding Action |
+|---|---|---|---|---|---|---|
+
+For every entry, identify jurisdiction, date, source locator, verification status and whether the finding concerns authority, capacity, implementation or outcome. Keep the question already asked by Congress separate from a proposed new question.
+
+</details>
+
+<details>
+<summary>💰 Financial Accountability Working</summary>
+
+| Programme | Enacted Authority | Appropriation | Award | Expenditure | Delivered Service | Evaluated Outcome |
+|---|---|---|---|---|---|---|
+
+Do not add overlapping grant totals or count a budget request as enacted expenditure.
+
+</details>
+
+<details>
+<summary>AD-T01 — Existing Responsibility Assessment</summary>
+
+Purpose: existing responsibility assessment. Record ID, subject, authority, period, need, expected provision, documented activity, source locator, authentication, limitation, conclusion, corrective owner and review date. Application: Identify operative §12601 authority and pattern threshold; no general appeal. Output: scoped AD-Q category and independent evidence status; no empirical validation implied.
+
+</details>
+
+<details>
+<summary>AD-T02 — Population Need Assessment</summary>
+
+Purpose: population need assessment. Record ID, subject, authority, period, need, expected provision, documented activity, source locator, authentication, limitation, conclusion, corrective owner and review date. Application: Q0116/0156 age 25–44 rates; provision AD-Q04. Output: scoped AD-Q category and independent evidence status; no empirical validation implied.
+
+</details>
+
+<details>
+<summary>AD-T03 — Institutional Performance Assessment</summary>
+
+Purpose: institutional performance assessment. Record ID, subject, authority, period, need, expected provision, documented activity, source locator, authentication, limitation, conclusion, corrective owner and review date. Application: GAO feasibility assessment scoped Q01, deployment Q04. Output: scoped AD-Q category and independent evidence status; no empirical validation implied.
+
+</details>
+
+<details>
+<summary>AD-T04 — Resource Adequacy Assessment</summary>
+
+Purpose: resource adequacy assessment. Record ID, subject, authority, period, need, expected provision, documented activity, source locator, authentication, limitation, conclusion, corrective owner and review date. Application: 11,700 versus 14,400 hypothetical hours. Output: scoped AD-Q category and independent evidence status; no empirical validation implied.
+
+</details>
+
+<details>
+<summary>AD-T05 — Equitable Protection Assessment</summary>
+
+Purpose: equitable protection assessment. Record ID, subject, authority, period, need, expected provision, documented activity, source locator, authentication, limitation, conclusion, corrective owner and review date. Application: Compare specialist access conditional on need and jurisdiction. Output: scoped AD-Q category and independent evidence status; no empirical validation implied.
+
+</details>
+
+<details>
+<summary>AD-T06 — Independent Oversight Assessment</summary>
+
+Purpose: independent oversight assessment. Record ID, subject, authority, period, need, expected provision, documented activity, source locator, authentication, limitation, conclusion, corrective owner and review date. Application: Seattle monitored scope versus later sustainment. Output: scoped AD-Q category and independent evidence status; no empirical validation implied.
+
+</details>
+
+<details>
+<summary>AD-T07 — Institutional Deficiency Classification</summary>
+
+Purpose: institutional deficiency classification. Record ID, subject, authority, period, need, expected provision, documented activity, source locator, authentication, limitation, conclusion, corrective owner and review date. Application: Oregon target shortfall, denominator held. Output: scoped AD-Q category and independent evidence status; no empirical validation implied.
+
+</details>
+
+<details>
+<summary>AD-T08 — Congressional Oversight Question</summary>
+
+Purpose: congressional oversight question. Record ID, subject, authority, period, need, expected provision, documented activity, source locator, authentication, limitation, conclusion, corrective owner and review date. Application: Pressley original reply recovery. Output: scoped AD-Q category and independent evidence status; no empirical validation implied.
+
+</details>
+
+<details>
+<summary>AD-T09 — Specialist Review Requirement</summary>
+
+Purpose: specialist review requirement. Record ID, subject, authority, period, need, expected provision, documented activity, source locator, authentication, limitation, conclusion, corrective owner and review date. Application: Independent examination comparability, AD-Q06. Output: scoped AD-Q category and independent evidence status; no empirical validation implied.
+
+</details>
+
+<details>
+<summary>AD-T10 — Overall Adequacy Assessment</summary>
+
+Purpose: overall adequacy assessment. Record ID, subject, authority, period, need, expected provision, documented activity, source locator, authentication, limitation, conclusion, corrective owner and review date. Application: Retain separate eight-dimensional conclusions without score. Output: scoped AD-Q category and independent evidence status; no empirical validation implied.
+
+</details>
+
+## 🩺 Recognising Specialist, Family And Community Labour
+
+> This is complex in its literature and associated knowledge gaps; please use expertise wherever possible and treat specialist labour with the respect it deserves.
+
+Found Hanging — reported first-party attribution Andre Torres; Strange Fruit Map — secondary attribution @BlackBeltBabe; original locators outstanding. Preserve BLM Georgia, Black Male Archives, The Black Board, Unresolved, Maven365, Legal Defense Fund, Faces in the Footnotes, CrowdSleuth as research leads, not authenticated authorship. Found Hanging reported 73 people/23 states separate from SET. Recognise and compensate legal, forensic, statistical, public health, psychological, sociological, archival, journalistic and community labour.
+
+## 📲 Responsible Reporting Of Institutional Adequacy
+
+Editorial checks: identify source; attribute official account; distinguish preliminary/final; separate medical/legal; preserve privacy; avoid unnecessary method details; avoid motive speculation; distinguish referral/acceptance; award/expenditure; closure/resolution; discrepancy/wrongdoing; report uncertainty; recognise constructive correction; retain review and correction route. No common cause or individual guilt inferred.
+
+## 🔖 Research Assurance And Remaining Work
+
+Primary allocation: Sections 02–04 (congressional developments, existing law and federal enforcement performance). Supporting allocation: Sections 01, 05–07, 10 and 11. Recover the exact original task instructions and outputs before certifying coverage. The original 131-task denominator is unchanged.
+
+- Recover original congressional letters and agency responses, including follow-up and committee jurisdiction.
+- Recover original legal authorities, operative regulations and historical versions; obtain specialist legal review where required.
+- Reconcile population mortality tables, youth and demographic series, data vintages and source holds; recover original prevention programme and funding research.
+- Recover federal enforcement activity, denominators, grant expenditure, actual staffing, independent evaluations and consent decree implementation.
+- Recover full comparative reports, page-specific findings, recommendations and subsequent verification; add a verified constructive comparator.
+- Recover original case documentation, applicable state and Tribal standards, independent examination reports and participation evidence.
+- Recover historical baseline case research and select contrasting trajectories without assuming common causation.
+- Recover specialist literature on racial trauma, procedural justice, diagnostic equity, under-protection and responsible reporting.
+- Populate case-specific adequacy assessments with original evidence rather than methodological placeholders.
+- Preserve all V1.13 holds and residual requirements; verify cross-links against the actual repository before publication.
+
+131 original tasks; 37 Adequacy (13/14/10), 45 overlapping Receipts. 13 Section 02 instructions recovered, 12 traceable outputs; 14 Section 03 subjects, exact mapping incomplete; 10 Section 04 instructions outstanding. Supporting 01,05–11. 87 sources, 378 observations, 54 residual requirements, 54 matched hashes, zero released. These are inherited inventories, not fully recovered individual records.
+
+- FR-RES01: Original research inventory and missing instructions — open.
+- FR-RES02: Original outputs and calculation artifacts — open.
+- FR-RES03: August snapshot — open.
+- FR-RES04: V1.13 workbook and overlay — open.
+- FR-RES05: Historical eligibility overlap amendments — open.
+- FR-RES06: Source inventories and external dependencies — open.
+- FR-RES07: Contemporary original records — open.
+- FR-RES08: Historical original records — open.
+- FR-RES09: Medicolegal and certification histories — open.
+- FR-RES10: Independent examinations and specialist access — open.
+- FR-RES11: Federal referral acceptance activity disposition — open.
+- FR-RES12: Separate institutional and judicial dispositions — open.
+- FR-RES13: Mortality reproduction — open.
+- FR-RES14: Demographic and geographical mortality — open.
+- FR-RES15: NVDRS feasibility coverage — open.
+- FR-RES16: Public health delivery evaluation — open.
+- FR-RES17: Departmental financial execution — open.
+- FR-RES18: Grant transactions delivery — open.
+- FR-RES19: Workforce retention distribution — open.
+- FR-RES20: Congressional responses continuing action — open.
+- FR-RES21: Recommendation histories corrective effectiveness — open.
+- FR-RES22: Family participation financial access — open.
+- FR-RES23: Preservation technical standards civic attribution — open.
+- FR-RES24: Independent specialist and publication assurance — open.
+
+<details>
+<summary>Original 136 Requirements — Preserved Crosswalk</summary>
+
+## Original checklist — verbatim requirements with routing
+
+### A01 — Requirements 001–006
+**Pass:** AD-A | **Candidate dependencies:** AD-S01–06
+**Package status:** Partial recovery; final Receipts edition and original outputs outstanding.
+
+- [ ] **AD-R001** — Reconcile all thirteen contemporary case identities, identifiers, jurisdictions, headings and analytical allocations against V1.13.
+- [ ] **AD-R002** — Correct the misaligned case studies for Tasia Fortune, Syriah Henderson, Raleigh and Upper Marlboro.
+- [ ] **AD-R003** — Recover the original 37 primary research tasks across Sections 02–04, including their instructions, research outputs, source inventories and outstanding verification requirements.
+- [ ] **AD-R004** — Recover relevant supporting research from Sections 01 and 05–11.
+- [ ] **AD-R005** — Coordinate research recovery across all three Justice nodes to avoid unnecessary duplication.
+- [ ] **AD-R006** — Establish a research-to-publication crosswalk demonstrating where each original research task has been substantively integrated.
+
+### A02 — Requirements 007–010
+**Pass:** AD-B | **Candidate dependencies:** AD-S02
+**Package status:** Relevant excerpts inspected; application and original authorities outstanding.
+
+- [ ] **AD-R007** — Expand the institutional responsibility baseline across local, state, Tribal and federal authorities.
+- [ ] **AD-R008** — Complete the legal analysis of existing constitutional, statutory, regulatory and professional obligations.
+- [ ] **AD-R009** — Recover original judicial authorities and verify the temporal applicability of relevant legal provisions.
+- [ ] **AD-R010** — Distinguish mandatory responsibilities, discretionary powers, jurisdictional limitations and operational capacity.
+
+### A03 — Requirements 011–019
+**Pass:** AD-C | **Candidate dependencies:** AD-S01, AD-S04, AD-S06
+**Package status:** Partial inheritance; mortality reproduction and delivery assessment outstanding.
+
+- [ ] **AD-R011** — Complete the longitudinal analysis of Black suicide mortality from 2010 onwards.
+- [ ] **AD-R012** — Integrate age-specific, age-adjusted, sex-specific and geographical mortality research.
+- [ ] **AD-R013** — Integrate relevant homicide mortality research and appropriate comparison populations.
+- [ ] **AD-R014** — Examine mortality classification, ascertainment, diagnostic equity and statistical limitations.
+- [ ] **AD-R015** — Develop the standalone institutional knowledge chronology establishing when relevant population needs became identifiable and when institutions recognised them.
+- [ ] **AD-R016** — Recover the existing CDC, NIH, NIMH and SAMHSA research.
+- [ ] **AD-R017** — Establish the chronology of research commissioning, policy commitments, funding and prevention programmes.
+- [ ] **AD-R018** — Examine actual public health programme delivery, accessibility, population reach, effectiveness and continuity.
+- [ ] **AD-R019** — Assess whether public health provision kept pace with changing population needs.
+
+### A04 — Requirements 020–026
+**Pass:** AD-D | **Candidate dependencies:** AD-S01
+**Package status:** Original instruction map recovered; response and delivery assessment outstanding.
+
+- [ ] **AD-R020** — Recover original civil rights organisation correspondence and congressional correspondence.
+- [ ] **AD-R021** — Establish congressional signatories, committee responsibilities, substantive questions, requested actions and response deadlines.
+- [ ] **AD-R022** — Recover departmental acknowledgements, substantive responses and supporting documentation.
+- [ ] **AD-R023** — Develop a question-by-question assessment of the adequacy of departmental responses.
+- [ ] **AD-R024** — Integrate subsequent congressional correspondence, hearings, testimony, legislative developments and appropriations.
+- [ ] **AD-R025** — Integrate relevant Congressional Black Caucus activity and documented political commitments.
+- [ ] **AD-R026** — Examine comparative congressional interventions and outstanding matters relevant to the 120th Congress.
+
+### A05 — Requirements 027–031
+**Pass:** AD-D | **Candidate dependencies:** AD-S03
+**Package status:** Relevant instruments inspected; original instructions and empirical assurance outstanding.
+
+- [ ] **AD-R027** — Complete the empirical analysis of federal civil rights enforcement performance.
+- [ ] **AD-R028** — Integrate research concerning the DOJ Civil Rights Division, FBI, United States Attorneys' Offices and OJP.
+- [ ] **AD-R029** — Examine complaint accessibility, registration, screening, referral, investigative initiation, non-initiation and attrition.
+- [ ] **AD-R030** — Integrate longitudinal investigative and prosecutorial performance data.
+- [ ] **AD-R031** — Examine pattern-or-practice investigations, consent decrees, remedial agreements and independent monitoring.
+
+### A06 — Requirements 032–038
+**Pass:** AD-E | **Candidate dependencies:** AD-S02–04, AD-S06
+**Package status:** Partial inheritance; specialist evidence and case application outstanding.
+
+- [ ] **AD-R032** — Develop the standalone investigative adequacy analysis.
+- [ ] **AD-R033** — Recover substantive research supporting the seven diagnostic equity principles incorporated from V1.13.
+- [ ] **AD-R034** — Expand the specialist literature concerning pigmentation-independent diagnostic equity, optical contrast, examination methodology and racialised behavioural ascertainment.
+- [ ] **AD-R035** — Integrate research concerning forensic pathology, medical examiner and coroner systems, laboratory capacity, accreditation and specialist qualifications.
+- [ ] **AD-R036** — Examine geographical disparities in specialist provision and accessibility of independent examination.
+- [ ] **AD-R037** — Develop the standalone inter-agency coordination analysis.
+- [ ] **AD-R038** — Examine referral transmission, confirmed receipt, acceptance, assignment, initiation, completion and communication.
+
+### A07 — Requirements 039–046
+**Pass:** AD-F | **Candidate dependencies:** AD-S02, AD-S06
+**Package status:** Earlier Receipts edition inspected; final chronologies and register required.
+
+- [ ] **AD-R039** — Expand all thirteen contemporary case studies with substantive case-specific documentary and analytical working.
+- [ ] **AD-R040** — Establish applicable legal, professional and institutional responsibilities for each contemporary case.
+- [ ] **AD-R041** — Examine actual institutional activity against applicable responsibilities.
+- [ ] **AD-R042** — Integrate original and independent specialist examinations, including scope, comparability and limitations.
+- [ ] **AD-R043** — Integrate documented family communication, participation and access to independent scrutiny.
+- [ ] **AD-R044** — Replace repeated generic case-study methodology with substantive case-specific analysis.
+- [ ] **AD-R045** — Provide differentiated case conclusions reflecting the available evidence and material limitations.
+- [ ] **AD-R046** — Complete case-specific source references and verification histories.
+
+### A08 — Requirements 047–049
+**Pass:** AD-G | **Candidate dependencies:** AD-S02, AD-S06
+**Package status:** Historical leads recovered; completed chronologies not directly inspected.
+
+- [ ] **AD-R047** — Develop the missing historical case-study section.
+- [ ] **AD-R048** — Recover and integrate the historical research concerning Malcolm Harsch, Robert Fuller, Lennon Lacy, Otis James Byrd, Ben M. Keita, Willie Andrew Jones Jr., Mikayla Miller, Yolna Lubrin, Javion Magee and Dennoriss Richardson.
+- [ ] **AD-R049** — Verify historical case allocations against the original research and applicable historical standards.
+
+### A09 — Requirements 050–061
+**Pass:** AD-I | **Candidate dependencies:** AD-S01, AD-S04–06
+**Package status:** Partial inheritance; specific comparator evidence requires reconciliation.
+
+- [ ] **AD-R050** — Develop the comparative case study of congressional scrutiny of SET concerns.
+- [ ] **AD-R051** — Develop the comparative case study of federal recognition and response to Black suicide mortality.
+- [ ] **AD-R052** — Develop the Louisville policing comparative case study.
+- [ ] **AD-R053** — Develop the OJP civil rights complaint handling comparative case study using DOJ OIG Report 23-112.
+- [ ] **AD-R054** — Develop the Death in Custody Reporting Act comparative case study using GAO-22-106033 and subsequent documentation.
+- [ ] **AD-R055** — Develop the federal prison death review comparative case study using relevant GAO and DOJ OIG findings.
+- [ ] **AD-R056** — Develop the FBI referral and safeguarding comparative case study using DOJ OIG Reports 21-093 and 24-096.
+- [ ] **AD-R057** — Develop the Paul Coverdell forensic science grant comparative case study.
+- [ ] **AD-R058** — Develop the Elijah McClain independent institutional review comparative case study.
+- [ ] **AD-R059** — Identify and develop a constructive comparator demonstrating independently verified and sustained institutional improvement.
+- [ ] **AD-R060** — Recover original comparative reports, methodologies, findings, recommendations, institutional responses and implementation evidence.
+- [ ] **AD-R061** — Provide substantive expandable working for each comparative case study.
+
+### A10 — Requirements 062–070
+**Pass:** AD-H | **Candidate dependencies:** AD-S01, AD-S04, AD-S06
+**Package status:** Relevant assurance and capacity excerpts inspected; execution and need comparison outstanding.
+
+- [ ] **AD-R062** — Complete the analysis of actual federal appropriations, allocations, obligations, awards, expenditure and operational delivery.
+- [ ] **AD-R063** — Verify the reported FY2026 and proposed FY2027 Coverdell funding figures against original appropriations documentation.
+- [ ] **AD-R064** — Integrate actual workforce data, including authorised, funded and filled positions, vacancies, qualifications, workloads and retention.
+- [ ] **AD-R065** — Examine specialist capacity, laboratory backlogs, information infrastructure and geographical coverage.
+- [ ] **AD-R066** — Compare documented population and operational needs with actual resources and service provision.
+- [ ] **AD-R067** — Examine funding continuity, compliance monitoring and corrective mechanisms.
+- [ ] **AD-R068** — Distinguish actual historical resource provision from hypothetical future reform costs.
+- [ ] **AD-R069** — Verify illustrative cost calculations, assumptions and limitations.
+- [ ] **AD-R070** — Examine the potential consequences of financial sanctions for protective service provision.
+
+### A11 — Requirements 071–074
+**Pass:** AD-I | **Candidate dependencies:** AD-S05
+**Package status:** Matrix inventory and assurance recovered; recommendation-level application outstanding.
+
+- [ ] **AD-R071** — Expand the standalone independent oversight analysis.
+- [ ] **AD-R072** — Examine oversight accessibility, jurisdiction, independence, specialist expertise, information access, methodology and remedial powers.
+- [ ] **AD-R073** — Integrate original GAO and Inspector General findings.
+- [ ] **AD-R074** — Develop recommendation-by-recommendation analyses of institutional responses, implementation, independent verification and sustained improvement.
+
+### A12 — Requirements 075–078
+**Pass:** AD-J | **Candidate dependencies:** AD-S02–03
+**Package status:** Partial inheritance; comparable provision and legal applicability outstanding.
+
+- [ ] **AD-R075** — Develop the standalone equitable protection analysis.
+- [ ] **AD-R076** — Integrate research concerning discriminatory under-enforcement, over-enforcement and institutional under-protection.
+- [ ] **AD-R077** — Examine comparable investigative provision, specialist accessibility, timeliness and reconsideration.
+- [ ] **AD-R078** — Establish appropriate comparison populations and account for relevant differences in case circumstances.
+
+### A13 — Requirements 079–082
+**Pass:** AD-J | **Candidate dependencies:** AD-S02, AD-S04, AD-S06
+**Package status:** Participation sources and methods partly recovered; specialist literature and application outstanding.
+
+- [ ] **AD-R079** — Develop the standalone family, witness and complainant participation analysis.
+- [ ] **AD-R080** — Integrate research concerning communication, record accessibility, written alternatives, independent advocacy and practical assistance.
+- [ ] **AD-R081** — Examine financial barriers, privacy safeguards, retaliation protections and secondary victimisation.
+- [ ] **AD-R082** — Recover supporting psychological and sociological research concerning procedural justice, institutional trust, racial trauma, unresolved loss and community-level consequences.
+
+### A14 — Requirements 083–088
+**Pass:** AD-J | **Candidate dependencies:** AD-S03–04, AD-S06
+**Package status:** Partial inheritance; infrastructure and validation assessment outstanding.
+
+- [ ] **AD-R083** — Develop the standalone evidential and informational infrastructure analysis.
+- [ ] **AD-R084** — Integrate research concerning record preservation, provenance, chain of custody, authentication and scientific validation.
+- [ ] **AD-R085** — Examine information system reliability, complaint tracking, referral tracking and record correction.
+- [ ] **AD-R086** — Integrate relevant research concerning automated analysis, specialist validation and human oversight where applicable.
+- [ ] **AD-R087** — Examine privacy-preserving public information accessibility and independent scrutiny.
+- [ ] **AD-R088** — Distinguish incomplete information, inadequate system design, documented record loss and established deliberate interference.
+
+### A15 — Requirements 089–096
+**Pass:** AD-B, AD-K | **Candidate dependencies:** Original Adequacy; AD-S03, AD-S05
+**Package status:** Original eight dimensions and example retained; methodology and statistical literature outstanding.
+
+- [ ] **AD-R089** — Expand the eight-dimensional institutional adequacy framework into a substantive assessment methodology.
+- [ ] **AD-R090** — Restore differentiated adequacy assessment categories and separate verification statuses.
+- [ ] **AD-R091** — Populate the adequacy assessment framework for relevant contemporary cases, historical cases, institutional comparators, public health programmes and oversight mechanisms.
+- [ ] **AD-R092** — Preserve non-compensatory assessment principles and avoid a single aggregate numerical adequacy score.
+- [ ] **AD-R093** — Complete the standalone statistical and comparative integrity analysis.
+- [ ] **AD-R094** — Examine denominators, missingness, selection effects, comparative case mix, historical classification changes and uncertainty.
+- [ ] **AD-R095** — Recover specialist research concerning Goodhart's Law, Campbell's Law and target-based performance distortion.
+- [ ] **AD-R096** — Retain and appropriately contextualise the existing hypothetical resolution-rate calculation.
+
+### A16 — Requirements 097–100
+**Pass:** AD-K | **Candidate dependencies:** AD-S02–05
+**Package status:** Analytical development outstanding.
+
+- [ ] **AD-R097** — Expand the institutional deficiency classification framework.
+- [ ] **AD-R098** — Distinguish deficiencies of authority, responsibility, capacity, accessibility, implementation, supervision and accountability.
+- [ ] **AD-R099** — Distinguish administrative inadequacy, professional deficiencies, established unlawful conduct and insufficient evidence.
+- [ ] **AD-R100** — Connect each documented deficiency to an appropriate corrective direction.
+
+### A17 — Requirements 101–103
+**Pass:** AD-K | **Candidate dependencies:** AD-S01–05
+**Package status:** Section 11 outputs and corrective questions outstanding.
+
+- [ ] **AD-R101** — Develop the standalone questions for continuing congressional scrutiny.
+- [ ] **AD-R102** — Connect proposed oversight questions to documented findings, existing responsibilities and outstanding institutional questions.
+- [ ] **AD-R103** — Substantively integrate all thirteen Section 11 research areas into the bridge towards Renewal.
+
+### A18 — Requirements 104–113
+**Pass:** AD-L | **Candidate dependencies:** AD-S03–06
+**Package status:** Existing instruments partially inspected; Adequacy tools outstanding.
+
+- [ ] **AD-R104** — Complete the reusable existing responsibility assessment toolkit.
+- [ ] **AD-R105** — Complete the reusable population need assessment toolkit.
+- [ ] **AD-R106** — Complete the reusable institutional performance assessment toolkit.
+- [ ] **AD-R107** — Complete the reusable resource adequacy assessment toolkit.
+- [ ] **AD-R108** — Complete the reusable equitable protection assessment toolkit.
+- [ ] **AD-R109** — Complete the reusable independent oversight assessment toolkit.
+- [ ] **AD-R110** — Complete the reusable institutional deficiency classification toolkit.
+- [ ] **AD-R111** — Complete the reusable congressional oversight question toolkit.
+- [ ] **AD-R112** — Complete the reusable specialist review requirement toolkit.
+- [ ] **AD-R113** — Complete the reusable overall adequacy assessment toolkit.
+
+### A19 — Requirements 114–119
+**Pass:** AD-L | **Candidate dependencies:** AD-S01, AD-S05–06
+**Package status:** Original attribution and reporting development outstanding.
+
+- [ ] **AD-R114** — Develop the dedicated section recognising specialist, family and community labour.
+- [ ] **AD-R115** — Recover original attribution and methodological context for Strange Fruit Map, Found Hanging and relevant independent community research.
+- [ ] **AD-R116** — Restore the original governing instruction concerning specialist expertise, complexity and respect for specialist labour.
+- [ ] **AD-R117** — Develop the standalone responsible reporting of institutional adequacy section.
+- [ ] **AD-R118** — Examine reporting distinctions between institutional activity, effectiveness, administrative deficiencies, unlawful conduct and independently established findings.
+- [ ] **AD-R119** — Recognise independently verified corrective improvements alongside documented institutional deficiencies.
+
+### A20 — Requirements 120–136
+**Pass:** AD-M | **Candidate dependencies:** All dependencies
+**Package status:** Assurance and publication checks outstanding.
+
+- [ ] **AD-R120** — Develop the consolidated Sources And Further Reading section.
+- [ ] **AD-R121** — Replace general source leads with original documents, precise references and relevant page or section locators.
+- [ ] **AD-R122** — Preserve all inherited source verification holds, quantitative verification holds and unresolved discrepancies.
+- [ ] **AD-R123** — Preserve the original evidence-tier distinctions and case-series limitations.
+- [ ] **AD-R124** — Preserve responsible suicide-reporting safeguards, family privacy and evidential neutrality.
+- [ ] **AD-R125** — Identify outstanding questions requiring specialist legal, forensic, epidemiological, statistical or psychological review.
+- [ ] **AD-R126** — Restore explicit supporting research allocations for Sections 08 and 09 within Research Assurance.
+- [ ] **AD-R127** — Correct malformed Markdown tables and misplaced explanatory rows.
+- [ ] **AD-R128** — Apply Title Case consistently to all H1–H6 headings and expandable summary labels.
+- [ ] **AD-R129** — Complete the Footer cross-references to Reassurance Requires Evidence and What Good Reporting Would Ask.
+- [ ] **AD-R130** — Verify all relative repository paths and Return To breadcrumbs.
+- [ ] **AD-R131** — Preserve canonical Polaris metadata, Constellations, Stardust, Footer and survivor sovereignty statement.
+- [ ] **AD-R132** — Preserve UTF-8 encoding and verify expandable Markdown rendering.
+- [ ] **AD-R133** — Undertake a final additive gap analysis against the complete original node plan.
+- [ ] **AD-R134** — Confirm that no substantive research, unresolved question or outstanding verification requirement has been lost during integration.
+- [ ] **AD-R135** — Preserve the original 131-task research denominator without treating publication completion tasks as additional original research assignments.
+- [ ] **AD-R136** — Complete final research, evidential, legal, statistical, specialist and publication assurance before treating the node as complete.
+
+## Integrity
+
+No source, quantitative, specialist or publication hold discharged. No repository edit. No manuscript generation. All original checklist wording preserved; IDs and package routing are added editorial metadata.
+
+
+</details>
+
+## 📙 Sources And Further Reading
+
+Original source leads: CDC MMWR 74(35) [mortality table](https://www.cdc.gov/mmwr/volumes/74/wr/mm7435a2.htm); NCHS Data Brief 450; Bridge et al. 2015/2018; CBC Ring The Alarm 2019; NIMH NOT-MH-21-035; BJS federal hate crime FY2005–19 and medicolegal 2018/laboratories 2020; report identifiers in oversight table; NIJ Death Investigation guide 2024, ANSI/ASB 125-21, NAME, IACME, ABPath, ABMDI, ISO 17025/17020, NISTIR 8387; Scafide, Dror, Butler, Gross, Lambert studies as inherited leads. Precise locators and original editions not independently recovered in generation. Companion nodes and original crosswalk are dependency records, not primary authentication.
+
+## 🧮 Closing Argument
+
+Adequacy cannot be inferred from the existence of a response. The relevant question is whether the response delivered the protection, examination, care and accountability that people were entitled to receive, and whether its limitations have been honestly identified and addressed.
+
+There is no requirement to manufacture a different explanation for a death in order to take that death seriously. There is a requirement, when assessing public institutions, to ask what their work actually achieved.
+
+Adequacy asks whether sufficient provision was made. Premature Closure asks whether ending scrutiny was justified. Renewal must examine whether correction improves protection and remains effective.
 
 ## 🌌 Constellations
-🧶 🧠 ♻️ 🌱 ⚖️ — reciprocal learning, cultural feedback, accessible participation and differentiated responsibility.
+
+🧮 ⚖️ 🧬 🕯️ 🌱 — institutional adequacy, equitable protection, evidential integrity, human consequences and renewal.
 
 ---
 
 ## ✨ Stardust
-digital literacy, intergenerational learning, internet culture, safeguarding, accessibility, informal expertise, survivor literacy, cultural interoperability, protected participation, institutional learning
+
+institutional adequacy, civil rights, equitable protection, black suicide, forensic capacity, congressional oversight, public health, investigative quality, accountability
 
 ---
 
+institutional accountability, diagnostic equity, family participation, institutional renewal
+
 ## 🏮 Footer
 
-*Bridging the digital generation gap* is a living node of the **Polaris Protocol**. It provides the educational and safeguarding bridge between historical computing cultures and the wider analysis of digitally mediated harm, institutional recognition and survivor sovereignty.
+*Adequacy Of The Institutional Response* is a living node of the **Polaris Protocol**. It evaluates institutional provision against protective need and responsibility.
 
-> 📡 Cross-references:
+> 📡 Cross-references (candidate paths; repository not inspected):
 >
-> - [☎️ Before the Normies](./☎️_before_the_normies.md) — *historical foundations*
-> - [👾 The Underground](./👾_the_underground.md) — *cultural conventions and specialist communities*
-> - [🕹️ Nobody Starts at Five Stars](./🕹️_nobody_starts_at_five_stars.md) — *behavioural development and constructive redirection*
-> - [📖 Nerd to Normie Bilingual Dictionary](../📖_nerd_to_normie_bilingual_dictionary.md) — *accessible vocabulary and cultural translation*
-> - [🗺️ Grand Theft Metadata](../🗺️_grand_theft_metadata.md) — *wider analytical architecture*
+> - [Justice](./README.md) — *orientation*
+> - [Follow The Receipts](./🧾_follow_the_receipts.md) — *documentary accountability*
+> - [Premature Closure](./🫥_premature_closure.md) — *closure*
+> - [Congressional Scrutiny](./🏛️_congressional_scrutiny.md) — *scrutiny*
+> - [Existing Obligations](./📜_existing_obligations.md) — *responsibilities*
+> - [Federal Enforcement](./⚖️_federal_enforcement.md) — *enforcement*
+> - [Institutional Capacity](./💰_institutional_capacity.md) — *resources*
+> - [Independent Oversight](./🔍_independent_oversight.md) — *correction*
+> - [Evidence Base](../📊_Evidence_Base/) — *research*
+> - [Liberation](../⛓️‍💥_Liberation/) — *human consequences*
+> - [Renewal](../🌱_Renewal/) — *corrective policy*
+> - Reassurance Requires Evidence — path unresolved.
+> - What Good Reporting Would Ask — path unresolved.
+
+> 🏮 Return To (candidate paths):
 >
-> 🏮 Return To:
->
-> - [☎️ Before the Normies](./README.md) — *1up*
-> - [💿 Grand Theft Metadata](../README.md) — *2up*
-> - [♻️ Cybernetics](../../README.md) — *3up*
-> - [🪿 Embodied Information Ecology](../../../README.md) — *4up*
-> - [🌑 Origin Points](../../../../README.md) — *5up*
-> - [🌌 Polaris Protocol — Root](../../../../../README.md) — *root*
+> - [Justice](./README.md) — *1up*
+> - [Rising Black Deaths In Public](../README.md) — *2up*
+> - [Responsible Reporting](../../README.md) — *3up*
+> - [Press Matters](../../../README.md) — *4up*
+> - [In The Moment](../../../../README.md) — *5up*
+> - [Polaris Protocol](../../../../../README.md) — *root*
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-28_
+_Last updated: 2026-12-30_
