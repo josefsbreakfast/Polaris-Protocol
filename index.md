@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-30 20:45:51 UTC_
+_Generated on 2026-12-30 20:56:01 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -4136,6 +4136,8 @@ _Generated on 2026-12-30 20:45:51 UTC_
     - [`📮_answers_on_a_postcard.md`](🌓_3_In_The_Moment/🌌_Polaris_Specific_Memeing/📮_answers_on_a_postcard.md)
     - [`📮_the_polaris_mail_box.md`](🌓_3_In_The_Moment/🌌_Polaris_Specific_Memeing/📮_the_polaris_mail_box.md)
     - [`🛒_the_data_drift_wedding_registry.md`](🌓_3_In_The_Moment/🌌_Polaris_Specific_Memeing/🛒_the_data_drift_wedding_registry.md)
+  - [**🍄_Hear_Me_Out/**](🌓_3_In_The_Moment/🍄_Hear_Me_Out/)
+    - [`README.md`](🌓_3_In_The_Moment/🍄_Hear_Me_Out/README.md)
   - [**🐈‍⬛_Antifacist_Propaganda_Machine/**](🌓_3_In_The_Moment/🐈‍⬛_Antifacist_Propaganda_Machine/)
     - [`README.md`](🌓_3_In_The_Moment/🐈‍⬛_Antifacist_Propaganda_Machine/README.md)
     - [`🌱_plantseer_data_mining_coop.md`](🌓_3_In_The_Moment/🐈‍⬛_Antifacist_Propaganda_Machine/🌱_plantseer_data_mining_coop.md)
