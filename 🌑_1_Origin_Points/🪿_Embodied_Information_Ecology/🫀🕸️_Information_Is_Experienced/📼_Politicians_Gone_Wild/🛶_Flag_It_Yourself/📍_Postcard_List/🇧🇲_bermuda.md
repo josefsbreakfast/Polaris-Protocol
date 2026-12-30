@@ -460,6 +460,8 @@ Bermuda may wish to insist they are not responsible for a grumpy British woman d
 
 But seriously, what is America’s political scene trying to achieve, here? Your balls look pretty small when you do whatever *this* is.  
 
+Get your menfolk under control, America.  
+
 - - - 
 
 ## Footer
