@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-30 16:11:49 UTC_
+_Generated on 2026-12-30 16:17:38 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1851,7 +1851,7 @@ _Generated on 2026-12-30 16:11:49 UTC_
           - [`🧿_cultural_sovereignty_evidence_register.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🌱_Cultural_Sovereignty/🧿_cultural_sovereignty_evidence_register.md)
         - [**🏛️_Imperial_History/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🏛️_Imperial_History/)
           - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🏛️_Imperial_History/README.md)
-          - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🏛️_Imperial_History/notes.txt)
+          - [`cultivation.jpg`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🏛️_Imperial_History/cultivation.jpg)
           - [`⚓️_the_accumulation_of_power.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🏛️_Imperial_History/⚓️_the_accumulation_of_power.md)
           - [`✊_the_legitimacy_of_power.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🏛️_Imperial_History/✊_the_legitimacy_of_power.md)
           - [`🌊_caribbean_voices_and_cultural_circulation.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🏛️_Imperial_History/🌊_caribbean_voices_and_cultural_circulation.md)
