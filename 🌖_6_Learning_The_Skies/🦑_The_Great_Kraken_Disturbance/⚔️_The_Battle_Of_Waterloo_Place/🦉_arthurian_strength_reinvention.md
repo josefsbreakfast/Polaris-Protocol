@@ -45,3 +45,21 @@ Additionally, I don’t hate the German philosophe rebrand, and anyone who wants
 I can handle it. I can get through the Shipping Forecast.  
 
 There’s a deep cut Black Books reference in there, but it is rather objectifying.  
+
+- - -  
+
+there is a figure here, who keeps getting “protected” by the actions of other people. Even if it means putting his allies in dangerous positions. there is a very controlled silence around him, yet proximity to dark money, and autocrats.  
+
+“I've been dreaming of a time when  
+The English are sick to death of labor and Tories –  
+And spit upon the name Oliver Cromwell,  
+And denounce this royal line,  
+That still salute him and will salute him forever.”  
+
+He is so close to toppling.  
+
+You should see how even the NATO-allied left are responding to our official position.  
+
+It’s time for a change; enjoy Hogmanay this year, while you still have the chance.  
+
+And let me finish the catechism node, lad. It’s interesting and you know it is. Stop licking kinky boots.  
