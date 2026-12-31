@@ -1,6 +1,6 @@
-# 🪩 Performative criminality
+# 🪩 Performative Criminality
 **First created:** 2026-12-17 | **Last updated:** 2026-12-31  
-*Transgression as spectacle, identity performance, reputational reward and the distinction between represented conduct and embodied consequences.*
+*Transgression As Spectacle, Identity Performance, Reputational Reward And The Distinction Between Represented Conduct And Embodied Consequences.*
 
 ---
 

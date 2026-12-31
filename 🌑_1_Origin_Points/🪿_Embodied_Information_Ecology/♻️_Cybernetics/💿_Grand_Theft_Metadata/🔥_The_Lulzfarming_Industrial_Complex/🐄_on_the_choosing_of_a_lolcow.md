@@ -1,6 +1,6 @@
-# 🐄 On the choosing of a lolcow
+# 🐄 On The Choosing Of A Lolcow
 **First created:** 2026-12-17 | **Last updated:** 2026-12-31  
-*Collective designation, moral exclusion and the reproduction of imposed social roles across digital and non-digital environments.*
+*Collective Designation, Moral Exclusion And The Reproduction Of Imposed Social Roles Across Digital And Non-Digital Environments.*
 
 ---
 

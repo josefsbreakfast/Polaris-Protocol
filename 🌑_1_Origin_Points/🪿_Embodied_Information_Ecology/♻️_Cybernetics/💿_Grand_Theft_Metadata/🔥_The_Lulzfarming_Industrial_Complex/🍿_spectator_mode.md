@@ -1,6 +1,6 @@
-# 🍿 Spectator mode
+# 🍿 Spectator Mode
 **First created:** 2026-12-17 | **Last updated:** 2026-12-31  
-*Audience participation, cultural reinforcement, secondary dissemination and the independence of the person being observed across digital and non-digital environments.*
+*Audience Participation, Cultural Reinforcement, Secondary Dissemination And The Independence Of The Person Being Observed Across Digital And Non-Digital Environments.*
 
 ---
 

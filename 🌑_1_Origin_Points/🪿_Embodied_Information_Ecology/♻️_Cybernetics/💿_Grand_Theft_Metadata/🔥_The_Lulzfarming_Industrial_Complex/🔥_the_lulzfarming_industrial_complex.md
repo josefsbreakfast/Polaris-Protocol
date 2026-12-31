@@ -1,6 +1,6 @@
-# 🔥 The lulzfarming industrial complex
+# 🔥 The Lulzfarming Industrial Complex
 **First created:** 2026-12-17 | **Last updated:** 2026-12-31  
-*The cultural cybernetics of attention, amusement, belonging, prestige and the collective reproduction of harmful conduct across digital and non-digital environments.*
+*The Cultural Cybernetics Of Attention, Amusement, Belonging, Prestige And The Collective Reproduction Of Harmful Conduct Across Digital And Non-Digital Environments.*
 
 ---
 

@@ -1,6 +1,6 @@
-# 🔥 The lulzfarming industrial complex
+# 🔥 The Lulzfarming Industrial Complex
 **First created:** 2026-12-17 | **Last updated:** 2026-12-31  
-*Folder orientation: cultural incentives, collective organisation, imposed social roles, performative harm and audience participation across digital and non-digital environments.*
+*Folder Orientation: Cultural Incentives, Collective Organisation, Imposed Social Roles, Performative Harm And Audience Participation Across Digital And Non-Digital Environments.*
 
 ---
 

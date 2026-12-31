@@ -1,6 +1,6 @@
-# 🕸️ The boys have formed a guild
+# 🕸️ The Boys Have Formed A Guild
 **First created:** 2026-12-17 | **Last updated:** 2026-12-31  
-*Collective identity, informal organisation, criminal socialisation and the cultural reinforcement of harmful conduct across digital and non-digital environments.*
+*Collective Identity, Informal Organisation, Criminal Socialisation And The Cultural Reinforcement Of Harmful Conduct Across Digital And Non-Digital Environments.*
 
 ---
 
