@@ -44,4 +44,4 @@ Additionally, I don’t hate the German philosophe rebrand, and anyone who wants
 
 I can handle it. I can get through the Shipping Forecast.  
 
-There’s a deep cut Bad Books reference in there, but it is rather objectifying.  
+There’s a deep cut Black Books reference in there, but it is rather objectifying.  
