@@ -278,7 +278,9 @@ All entries below are recovery locators (V4), not authenticated citations. Exact
 | EMP | UNESCO sexuality education; Walsh et al.; Peragallo Urrutia et al.; Lemaigre et al.; Hailes et al.; Smith and Freyd; OECD Family Database; ILO Care at Work; Turnaway Study; reproductive coercion research; Ging; Marwick and Caplan; Ribeiro et al.; Ofcom; ISD; self-determination theory; peer norms and religious socialisation |
 | NF | Original November 2024 publication; subsequent explanations and corrections; Catholic self-identification; abortion, marriage, masculinity, Rosary, grace, political and Jewish commentary; complete interviews; countervailing evidence; independently documented circulation and effects |
 | JUD | Tanakh; Shabbat 31a; Pirkei Avot 1:12–14; Mishnah Sanhedrin and Makkot; Josephus; Philo; Dead Sea Scrolls; Jewish scholarship on Jesus, Paul, Pharisees and Second Temple Judaism; Yad Vashem and USHMM; independent Jewish reception of Catholic documents |
-| ETH | Catholic social teaching; UN Guiding Principles; OECD due diligence; ILO labour standards; Modern Slavery Act s54; EU Directive 2024/1760 and amendments; Palestinian agricultural, cooperative and artisan records; provenance and worker testimony |
+| ETH | Catholic social teaching; UN Guiding Principles; OECD due diligence; ILO labour standards; Modern Slavery Act s54; EU Directive 2024/1760 and amendments; Palestinian agricultural, cooperative and artisan records; provenance and worker testimony |  
+
+<!-- Oh, I’m sorry… did you think I just read some St Joan of Arc poetry en Français and that’s as intellectually demanding as it got on a Sunday? He had been monumentally “of his time” in regard to women, and I play to win. -->
 
 ### 15.2. Authority And Evidence
 
