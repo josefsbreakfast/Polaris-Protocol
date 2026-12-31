@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-31 02:04:00 UTC_
+_Generated on 2026-12-31 04:49:38 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -3172,6 +3172,7 @@ _Generated on 2026-12-31 02:04:00 UTC_
       - [`🇺🇸_the_american_f_word.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🇺🇸_the_american_f_word.md)
       - [`🌲_baiting_metsänviha.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🌲_baiting_metsänviha.md)
       - [`🌳_the_parting_glass_of_hearth_and_hall.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🌳_the_parting_glass_of_hearth_and_hall.md)
+      - [`🍊_predatory_gangster.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🍊_predatory_gangster.md)
       - [`🎶_but_was_jerusalem_builded_here.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🎶_but_was_jerusalem_builded_here.md)
       - [`🎶_poking_the_watershed.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🎶_poking_the_watershed.md)
       - [`🎶_what_i_will_pay_£180_for.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🫀🕸️_Information_Is_Experienced/🎶_what_i_will_pay_£180_for.md)
