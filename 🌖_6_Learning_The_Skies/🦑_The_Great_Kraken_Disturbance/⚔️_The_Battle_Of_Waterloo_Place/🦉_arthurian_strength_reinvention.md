@@ -37,3 +37,11 @@ For free:
 UK questions for journalists would be precisely why the NHS roll-out failed, look at the structure, and then what information inputs and decision outputs for IHL in regard to the decisions around Palestine.  
 
 That gets you much closer to the meat of the thing.  
+
+- - -  
+
+Additionally, I don’t hate the German philosophe rebrand, and anyone who wants to get Peter speaking auf Deutsch for an hour?  
+
+I can handle it. I can get through the Shipping Forecast.  
+
+There’s a deep cut Bad Books reference in there, but it is rather objectifying.  
