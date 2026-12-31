@@ -71,3 +71,9 @@ Ach….
 Happy new years, lads. You lot did deserve it this year, kinky boots and all.  
 
 There’s whiskey in the jar if you take it.  
+
+- - -  
+
+Also: [the vibes](https://youtu.be/O2S0R0WIN40?is=hfMnuBdADJOYtz66).  
+
+(Not on Spotify; in head since 🧸🫜🤖.)  
