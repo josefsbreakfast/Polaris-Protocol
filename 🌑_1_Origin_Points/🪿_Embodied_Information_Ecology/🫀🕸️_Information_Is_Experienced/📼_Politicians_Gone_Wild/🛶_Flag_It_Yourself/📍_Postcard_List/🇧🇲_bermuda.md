@@ -468,6 +468,16 @@ Yeah. And mythical women on horses as harbingers of doom. Consequences.
 
 I make a point of it, particularly as with Russian missiles in Finland, the Big Hard Boys Club be moving real sketchy with that DOJ deadline. It might be a nice time to, idk, calm the fuck down and not do boom boom.  
 
+Also please let me be in the room when someone explains how exactly America achieves the military reach that it currently has.  
+
+Please. I’ll pay entry fees.  
+
+Which sovereign territories does it typically use?  
+
+I don’t think that they use Russian ones, and it may be worth remembering that.  
+
+Tldr leave Bermuda alone. Don’t be dicks.  
+
 - - - 
 
 ## Footer
