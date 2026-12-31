@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-31 22:45:56 UTC_
+_Generated on 2026-12-31 22:47:11 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1911,6 +1911,7 @@ _Generated on 2026-12-31 22:45:56 UTC_
           - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/README.md)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/notes.txt)
           - [`⚖️_the_distribution_of_value.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/⚖️_the_distribution_of_value.md)
+          - [`🌳_intergenerational_public_value.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/🌳_intergenerational_public_value.md)
           - [`💎_national_capital.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/💎_national_capital.md)
           - [`💰_financial_and_material_capital.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/💰_financial_and_material_capital.md)
           - [`📉_depletion_and_capability_preservation.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/📉_depletion_and_capability_preservation.md)
