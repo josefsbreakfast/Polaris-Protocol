@@ -1,9 +1,6 @@
 # 📚 Learn Your Catechism, Kid
-**First created:** 2026-12-30 | **Last updated:** 2026-12-31
-
-*An examination of Catholic moral responsibility, masculine formation, bodily autonomy and the distinction between protecting human beings and claiming ownership of them.*
-
-> **Editorial status:** Reconstructed working manuscript from the available drafting checkpoint, not a verbatim assembly of D01–D25. Documentary locators are provisional; subject-specific attribution, quotations, legal and clinical claims require verification before publication. Proposed direct address remains subject to authorial approval.
+**First created:** 2026-12-30 | **Last updated:** 2026-12-31  
+*An examination of Catholic moral responsibility, masculine formation, bodily autonomy and the distinction between protecting human beings and claiming ownership of them.*  
 
 ---
 
