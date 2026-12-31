@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-31 19:06:45 UTC_
+_Generated on 2026-12-31 19:10:13 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1905,6 +1905,7 @@ _Generated on 2026-12-31 19:06:45 UTC_
           - [`20261219_002.PNG`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/👾_Glitches/20261219_002.PNG)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/👾_Glitches/notes.txt)
         - [**💎_National_Capital/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/)
+          - [`%F0%9F%92%B0_financial_and_material_capital.md.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/%F0%9F%92%B0_financial_and_material_capital.md.txt)
           - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/README.md)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/notes.txt)
           - [`💎_national_capital.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/💎_national_capital.md)
