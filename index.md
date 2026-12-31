@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-31 21:56:49 UTC_
+_Generated on 2026-12-31 22:25:57 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1911,6 +1911,9 @@ _Generated on 2026-12-31 21:56:49 UTC_
           - [`💰_financial_and_material_capital.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/💰_financial_and_material_capital.md)
           - [`📉_depletion_and_capability_preservation.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/📉_depletion_and_capability_preservation.md)
           - [`📊_social_and_economic_value.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/📊_social_and_economic_value.md)
+          - [`🕸️_institutional_and_relational_capital.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/🕸️_institutional_and_relational_capital.md)
+          - [`🗃️_intellectual_and_archival_capital.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/🗃️_intellectual_and_archival_capital.md)
+          - [`🗝️_semantic_and_linguistic_capital.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/🗝️_semantic_and_linguistic_capital.md)
           - [`🛠️_outstanding_national_capital_research.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/🛠️_outstanding_national_capital_research.md)
           - [`🧬_productive_and_cultural_capital.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/🧬_productive_and_cultural_capital.md)
           - [`🧿_national_capital_evidence_register.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/🧿_national_capital_evidence_register.md)
