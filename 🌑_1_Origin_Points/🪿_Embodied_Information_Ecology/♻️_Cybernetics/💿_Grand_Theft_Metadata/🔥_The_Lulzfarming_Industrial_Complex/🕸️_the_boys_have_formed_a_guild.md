@@ -1,5 +1,5 @@
 # 🕸️ The boys have formed a guild
-**First created:** 2026-12-17 | **Last updated:** 2026-12-31
+**First created:** 2026-12-17 | **Last updated:** 2026-12-31  
 *Collective identity, informal organisation, criminal socialisation and the cultural reinforcement of harmful conduct across digital and non-digital environments.*
 
 ---
@@ -27,7 +27,7 @@ Williams et al. (2006) examined World of Warcraft guilds through observation and
 Ducheneaut et al. (2007) provide a further comparative research route concerning the persistence and changing composition of guilds [C-S02]. Research on trust in massively multiplayer games [C-S03] suggests that trust can vary with social proximity. Both leads retain methodological verification holds.
 
 | Ordinary guild function | Independent human value |
-|---|---|
+| --- | --- |
 | Cooperative achievement | Shared enjoyment and accomplishment |
 | Informal teaching | Acquisition and transmission of competence |
 | Friendship | Continuing relationships beyond an individual activity |
@@ -92,7 +92,7 @@ Research on stigma and moral exclusion developed in Pass D distinguishes categor
 
 The relevant question concerns the treatment justified by a designation. Neither an established narrative nor a claim of collective disapproval establishes that the underlying allegation is accurate. The person's ability to participate in unrelated environments should not be made conditional upon acceptance by this one.
 
-## 🚪 Recruitment And Entry
+## 🗝️ Recruitment And Entry
 
 Recruitment here means entry into a social environment, whether through invitation, ordinary participation or more formal arrangements. It is not inherently criminal. Entry into a community and entry into harmful activity are separate events and may never coincide.
 
@@ -111,7 +111,7 @@ The distinction between learning a convention and endorsing it matters. Understa
 The behavioural research integrated into the Industrial Complex distinguishes direct reinforcement from adjustment to observable norms. Here the distinction is applied to socialisation rather than repeated as a separate review. A person may understand a norm before participating in the activity concerned; a person may also act without endorsing the norm that others ascribe to the activity.
 
 | Analytical distinction | Question |
-|---|---|
+| --- | --- |
 | Exposure | What practices or accounts were encountered? |
 | Understanding | What meaning did the individual acquire? |
 | Adoption | What behaviour or expressed position actually changed? |
@@ -161,7 +161,7 @@ Informal influence should be examined through actual decisions and relationships
 Pass C developed the following original analytical dimensions of authority. Formal and informal sources can coexist; this is not a taxonomy derived verbatim from the gaming studies.
 
 | Dimension | Basis of authority or influence |
-|---|---|
+| --- | --- |
 | Formal | Assigned role and recognised decision-making powers |
 | Technical | Competence relevant to the activity |
 | Relational | Trust and interpersonal relationships |
@@ -196,12 +196,12 @@ Munger's 2017 field experiment on responses to racist harassment (B-S05) provide
 
 A person does not acquire a duty to tolerate wrongdoing because an influential member approves of it. Neither should an institution assign the burden of intervention to whichever affected person is thought most likely to persuade the group.
 
-## 🧭 Leadership And Influence
+## 🗺️ Leadership And Influence
 
 Leadership may be formal, informal, distributed or contested. Influence is not synonymous with command. A person can set a cultural example without directing a particular act; a formal administrator can be unaware of conduct occurring elsewhere.
 
 | Distinction | Evidence question |
-|---|---|
+| --- | --- |
 | Formal authority | What responsibilities and powers were assigned? |
 | Informal influence | What actual influence is documented? |
 | Direction | Is there evidence of instructions concerning the conduct? |
@@ -234,7 +234,7 @@ The distinction between aggregate outcomes and individual contribution is not a 
 
 Collective-action research recovered during C02 provides a comparative foundation for examining network relationships without presuming that all opportunities for cooperation are exercised. The detailed measurement thresholds and applicability of those studies remain verification obligations.
 
-## 🪢 Reciprocal Obligations
+## 🧶 Reciprocal Obligations
 
 Groups often develop expectations of mutual assistance. These can be constructive and voluntary, or become burdensome when refusal carries disproportionate consequences. A person may feel an obligation to support a friend without agreeing with everything that friend does.
 
@@ -305,7 +305,7 @@ Alternative explanations include coincidence, independent decisions, common expo
 C02 recovered studies of legitimate networked collective action and measured online coordination [C-S04–05]. Their relevance is methodological: a network relationship may represent an opportunity for interaction rather than an exercised relationship; measured coordination can also occur for legitimate purposes. Original definitions, thresholds and validation remain under review.
 
 | Phenomenon | What it describes |
-|---|---|
+| --- | --- |
 | Concurrent activity | Activity occurring during a similar period |
 | Convergence | Similarity of observed conduct |
 | Collective action | Contributions towards a shared or aggregate outcome |
@@ -313,7 +313,7 @@ C02 recovered studies of legitimate networked collective action and measured onl
 
 The terms are not mutually exclusive. None alone demonstrates an unlawful purpose. Evidence of a common outcome should not be substituted for evidence of a common intention.
 
-## 📡 Explicit Coordination
+## 📣 Explicit Coordination
 
 Explicit coordination concerns evidence of people arranging or directing activity together. It is distinct from emergent collective effects and from ordinary cooperation. Whether particular coordination is unlawful depends on conduct, intent, jurisdiction and the relevant legal elements.
 
@@ -339,7 +339,7 @@ The legal and forensic responsibility for assessing such matters belongs to appr
 A person experiencing harm may encounter the combined consequences of many contributions. The distribution of those contributions does not distribute the person's experience into equally small or independent harms. Nevertheless, aggregate harm does not establish identical responsibility for every participant.
 
 | Dimension | Question |
-|---|---|
+| --- | --- |
 | Conduct | What did the individual actually do? |
 | Knowledge | What information was available to them? |
 | Intention | What can be established about purpose? |
@@ -352,7 +352,7 @@ The person affected may need support even where the complete allocation of respo
 
 The wider evidential treatment belongs in [Evidence Is Not A High Score](../🚨_Removing_The_Wanted_Stars/⚖️_evidence_is_not_a_high_score.md). The guild manuscript retains the group-level distinction and does not attempt to state jurisdiction-specific doctrines of complicity, conspiracy or liability.
 
-## 🪢 Coercive Belonging
+## 🧶 Coercive Belonging
 
 Belonging may become coercive when a person faces threats, dependency, manipulation or serious penalties for refusing participation. The existence and nature of coercion require evidence. Social discomfort is not automatically equivalent to coercion, and the absence of visible resistance does not establish free agreement.
 
@@ -363,7 +363,7 @@ Rodríguez-Carballeira et al. (2015; C-S06) provide a candidate taxonomy of grou
 Subsequent Spanish-language validation and well-being research [C-S08–09] remain comparative leads. The reported sample structures, effect estimates and possible overlap require verification before numerical incorporation. No group-abuse instrument is adopted here as a Polaris score.
 
 | Relationship | Distinct issue |
-|---|---|
+| --- | --- |
 | Commitment | Voluntary investment in an activity |
 | Loyalty | Attachment to people or principles |
 | Dependency | Reliance on resources or relationships |
@@ -385,7 +385,7 @@ Plain-text equivalent: membership has formal and practical dimensions; formal ex
 
 The substantive comparison concerns whether ordinary autonomy remains available. An intensive hobby, strong friendship or unusual belief is not itself evidence of coercion. Support should improve the availability of independent choices rather than merely replace one compulsory relationship with another.
 
-## 🛡️ Exploitation Within The Group
+## 🧯 Exploitation Within The Group
 
 Members of harmful groups may themselves experience exploitation, abuse or coercion. Victimisation and offending can overlap without being equivalent or inevitable. A person can require protection while also being accountable for their own conduct.
 
@@ -406,7 +406,7 @@ The relevant concern is the freedom to maintain ordinary relationships without b
 The Pass C literature includes experimental work on stigma by association (Hebl and Mannix, 2003; C-S10), theoretical workplace research (Kulik et al., 2008; C-S11) and a review of ostracism (Williams, 2007; C-S12). These are comparative foundations; original experimental methods and specific outcomes retain verification holds. The laboratory study of weight stigma is not evidence about harassment networks or a particular employment decision.
 
 | Concept | Principal distinction |
-|---|---|
+| --- | --- |
 | Associative stigma | Negative evaluation linked to association |
 | Associative discrimination | Differential treatment linked to association |
 | Retaliation | Adverse response to an identifiable action |
@@ -506,7 +506,7 @@ The point is not to replace a guild with a compulsory programme of personal impr
 ## ⚖️ Evidential Boundaries
 
 | Distinguish | From |
-|---|---|
+| --- | --- |
 | Affiliation | Criminal participation |
 | Shared vocabulary | Shared intent |
 | Influence | Direction |
@@ -540,17 +540,17 @@ Seven conditional diagrams address group formation, dimensions of authority, col
 
 This revision integrates the existing B–F research working. Source access is not uniform. The following references distinguish material checked during this revision from inherited leads. The latter must not be represented as fully inspected publications. Reference identifiers are those of the existing conversational research allocation, not a new research programme.
 
-### Selected publication records checked during revision
+### Selected Publication Records Checked During Revision
 
-- C-S01: Williams, D., Ducheneaut, N., Xiong, L., Zhang, Y., Yee, N. and Nickell, E. (2006), *From Tree House to Barracks: The Social Life of Guilds in World of Warcraft*, Games and Culture 1(4), 338–361. [Publisher record](https://doi.org/10.1177/1555412006292616). Available abstract and methodological extracts checked; complete sampling verification remains outstanding.
-- C-S07: Saldaña, O., Rodríguez-Carballeira, Á., Almendros, C. and Escartín, J. (2017), *Development and validation of the Psychological Abuse Experienced in Groups Scale*. [Journal text](https://journals.copmadrid.org/ejpalc/art/j.ejpal.2017.01.002). Available text and abstract checked; comparative validity and generalisation remain qualified.
-- F-S15: Leukfeldt and Bekkers (2026), *Pathways Out of Cybercrime: Perceived Desistance From Criminal Hacking*. [Publisher text](https://doi.org/10.1177/08944393261501868). Available results and limitation passages checked; self-reported cessation is not independently established desistance.
-- F-S11: NCA/NPCC, *Cyber Prevent: A Descriptive Evaluation of Cohort Reoffending* (2026). [Original report](https://www.nationalcrimeagency.gov.uk/who-we-are/publications/788-nca-report-cyber-prevent-reoffending/file). Publication record recovered; numerical cohort details carried forward from Pass F, not independently re-extracted from the table in this revision. Full methodological verification remains outstanding.
+- **C-S01:** Williams, D., Ducheneaut, N., Xiong, L., Zhang, Y., Yee, N. and Nickell, E. (2006), *From Tree House to Barracks: The Social Life of Guilds in World of Warcraft*, Games and Culture 1(4), 338–361. [Publisher record](https://doi.org/10.1177/1555412006292616). Available abstract and methodological extracts checked; complete sampling verification remains outstanding.
+- **C-S07:** Saldaña, O., Rodríguez-Carballeira, Á., Almendros, C. and Escartín, J. (2017), *Development and validation of the Psychological Abuse Experienced in Groups Scale*. [Journal text](https://journals.copmadrid.org/ejpalc/art/j.ejpal.2017.01.002). Available text and abstract checked; comparative validity and generalisation remain qualified.
+- **F-S15:** Leukfeldt and Bekkers (2026), *Pathways Out of Cybercrime: Perceived Desistance From Criminal Hacking*. [Publisher text](https://doi.org/10.1177/08944393261501868). Available results and limitation passages checked; self-reported cessation is not independently established desistance.
+- **F-S11:** NCA/NPCC, *Cyber Prevent: A Descriptive Evaluation of Cohort Reoffending* (2026). [Original report](https://www.nationalcrimeagency.gov.uk/who-we-are/publications/788-nca-report-cyber-prevent-reoffending/file). Publication record recovered; numerical cohort details carried forward from Pass F, not independently re-extracted from the table in this revision. Full methodological verification remains outstanding.
 
-### Inherited research leads
+### Inherited Research Leads
 
 | Identifier | Publication or research family | Remaining qualification |
-|---|---|---|
+| --- | --- | --- |
 | B-S03 | Pratt et al. (2010), [social learning meta-analysis](https://doi.org/10.1080/07418820903379610) | Original tables, selection and influence |
 | B-S04 | Reicher, Spears and Postmes (1995), [social identity model](https://doi.org/10.1080/14792779443000049) | Full text and boundary conditions |
 | B-S05 | Munger (2017), [counterspeech field experiment](https://doi.org/10.1007/s11109-016-9373-5) | Denominators and outcome measures |
@@ -569,12 +569,12 @@ This revision integrates the existing B–F research working. Source access is n
 | F-S13 | [Cyber-dependent crime pathways review](https://doi.org/10.1080/15564886.2024.2370295) | Full review inspection outstanding |
 | F-S14 | [Hacker Journeys](https://doi.org/10.1080/0144929X.2025.2604061) | Sampling and longitudinal confirmation |
 
-### Original deferred research obligations
+### Original Deferred Research Obligations
 
 All fifteen original questions remain traceable. Integration indicates initial substantive development, not evidential closure.
 
 | ID | Original research question | Revised disposition |
-|---|---|---|
+| --- | --- | --- |
 | GLD01 | How do legitimate guilds organise cooperation and belonging? | Integrated; C01 methods holds |
 | GLD02 | How do group identities influence conduct across contexts? | Integrated with B03 qualifications |
 | GLD03 | What evidence supports learning of unlawful practices? | Integrated; B02 tables outstanding |
@@ -605,16 +605,17 @@ collective identity, guilds, socialisation, cultural cybernetics, informal hiera
 
 ## 🏮 Footer
 
-*🕸️ The boys have formed a guild* is a living node of the **Polaris Protocol**. It examines collective organisation and cultural reinforcement across digital and non-digital environments, distinguishing legitimate affiliation from demonstrated harmful conduct and preserving the independence of affected people.
+*🕸️ The boys have formed a guild* is a living node of the **Polaris Protocol**.  
+It examines collective organisation and cultural reinforcement across digital and non-digital environments, distinguishing legitimate affiliation from demonstrated harmful conduct and preserving the independence of affected people.
 
 > 📡 Cross-references:
 >
-> - [🔥 The lulzfarming industrial complex](./🔥_the_lulzfarming_industrial_complex.md) — *ecosystem-level incentives.*
-> - [🧠 The cybernetics of lulzfarming](../🧠_the_cybernetics_of_lulzfarming.md) — *foundational feedback model.*
-> - [🕹️ Nobody starts at five stars](../☎️_Before_The_Normies/🕹️_nobody_starts_at_five_stars.md) — *individual development and prevention.*
-> - [🐄 On the choosing of a lolcow](./🐄_on_the_choosing_of_a_lolcow.md) — *cultural designation analysis.*
-> - [🪩 Performative criminality](./🪩_performative_criminality.md) — *spectacle analysis.*
-> - [🍿 Spectator mode](./🍿_spectator_mode.md) — *audience analysis.*
+> - [🔥 The lulzfarming industrial complex](./🔥_the_lulzfarming_industrial_complex.md) — *ecosystem-level incentives*
+> - [🧠 The cybernetics of lulzfarming](../🧠_the_cybernetics_of_lulzfarming.md) — *foundational feedback model*
+> - [🕹️ Nobody starts at five stars](../☎️_Before_The_Normies/🕹️_nobody_starts_at_five_stars.md) — *individual development and prevention*
+> - [🐄 On the choosing of a lolcow](./🐄_on_the_choosing_of_a_lolcow.md) — *cultural designation analysis*
+> - [🪩 Performative criminality](./🪩_performative_criminality.md) — *spectacle analysis*
+> - [🍿 Spectator mode](./🍿_spectator_mode.md) — *audience analysis*
 >
 > 🏮 Return To:
 >

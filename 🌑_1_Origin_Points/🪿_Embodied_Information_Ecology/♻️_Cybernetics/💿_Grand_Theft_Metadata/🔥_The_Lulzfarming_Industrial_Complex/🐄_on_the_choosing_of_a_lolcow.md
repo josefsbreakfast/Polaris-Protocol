@@ -26,7 +26,7 @@ There is a distinction between studying a term and accepting the world view that
 
 The [bilingual dictionary](../📖_nerd_to_normie_bilingual_dictionary.md) supplies the reciprocal cultural-literacy context. The precise genealogy of the term remains an unresolved historical obligation, shared with the existing Underground research. No first-use date or linear genealogy is asserted here.
 
-## 🕰️ The Phenomenon Before The Internet
+## 🌓 The Phenomenon Before The Internet
 
 A useful starting point is the ordinary social environment rather than a particular website. Repeated humiliation, exclusion and collective characterisation can arise in schools, families, workplaces, institutions and local communities. Their purposes and mechanisms differ: blame displacement is not necessarily entertainment, and a coercive initiation ritual is not necessarily a persistent campaign against one person.
 
@@ -35,7 +35,7 @@ The common question is whether a group has developed an exception to its ordinar
 Historical scholarship concerning charivari, shivaree and rough music offers a comparative research route. The inherited D01 working identifies *Informal Justice in England and Wales, 1760–1914*, historical exchanges between Natalie Zemon Davis and E. P. Thompson, and research on the local press. These are retained bibliographic leads, not newly inspected historical primary records. They concern forms of informal public censure with different purposes, including challenges to authority and enforcement of social conventions. Their comparison with contemporary ridicule must therefore preserve variation in power, purpose and legitimacy.
 
 | Comparative domain | Object of enquiry | Limit of comparison |
-|---|---|---|
+| --- | --- | --- |
 | Informal public censure | Collective expression of disapproval | Censure can serve legitimate accountability. |
 | Scapegoating | Disproportionate allocation of blame | Blame need not be entertaining. |
 | Hazing | Harm associated with membership or hierarchy | Membership practices need not involve a permanent designated outsider. |
@@ -75,7 +75,7 @@ An organisational account must distinguish documented incidents, managerial deci
 Verkuil, Atasayi and Molendijk's [2015 meta-analysis](https://doi.org/10.1371/journal.pone.0135225) examines workplace bullying and mental health using cross-sectional and longitudinal data. The published results report the following cross-sectional associations across 65 effect sizes (reported N = 115,783):
 
 | Outcome | Correlation | 95% confidence interval |
-|---|---:|---:|
+| --- | ---: | ---: |
 | Depression | 0.28 | 0.23–0.34 |
 | Anxiety | 0.34 | 0.29–0.40 |
 | Stress-related complaints | 0.37 | 0.30–0.44 |
@@ -117,7 +117,7 @@ An institutional description should remain distinguishable from an observation, 
 A record has both informational content and administrative function. A statement may have been recorded for one decision and subsequently become relevant to another. Appropriate reuse requires attention to accuracy, context and the actual purpose of the later assessment. Not every repeated description is erroneous; equally, repetition cannot repair an original evidential defect.
 
 | Record function | Appropriate distinction |
-|---|---|
+| --- | --- |
 | Initial report | What was communicated and by whom? |
 | Professional interpretation | What judgement was made, and on what basis? |
 | Established finding | What process and evidence support the finding? |
@@ -196,7 +196,7 @@ The ethical test is not whether the affected person is liked. It is whether the 
 Opotow's [1990 introduction to moral exclusion](https://doi.org/10.1111/j.1540-4560.1990.tb00268.x) examines the boundaries within which people consider ethical rules applicable. The paper is a theoretical account which itself calls for further empirical work. It does not establish that every insult involves a withdrawal of moral consideration.
 
 | Concept | Principal concern |
-|---|---|
+| --- | --- |
 | Stigmatisation | Devaluation and differential treatment in a context of power |
 | Ostracism | Exclusion from interaction |
 | Moral exclusion | Unequal application of ethical consideration |
@@ -245,7 +245,7 @@ Consistency is not achieved by ignoring context. An employer and an employee may
 ## ⚖️ Legitimate Criticism
 
 | Legitimate critical practice | Distinct concern requiring assessment |
-|---|---|
+| --- | --- |
 | Examining a public claim | Treating unrelated private life as permanently available |
 | Reporting substantiated misconduct | Repeated humiliation without a relevant purpose |
 | Challenging an argument | Interference with ordinary relationships |
@@ -296,7 +296,7 @@ This is an evidential issue, not a claim that observation is inherently harmful.
 Independence has several dimensions. An observer may be independent of an initial event but obtain their account from a person who was involved. Two witnesses may have different perspectives but rely on a common source for part of their information. An independent professional can also encounter incomplete records without being responsible for the omissions. These circumstances affect the weight and interpretation of evidence; they do not independently establish complicity.
 
 | Evidence dimension | Appropriate distinction |
-|---|---|
+| --- | --- |
 | Direct observation | What the observer personally perceived |
 | Reported information | What somebody else communicated |
 | Interpretation | The meaning attributed to available material |
@@ -362,7 +362,7 @@ Miranda Fricker's *Epistemic Injustice: Power and the Ethics of Knowing* (2007) 
 Carel and Kidd's 2014 [philosophical analysis of epistemic injustice in healthcare](https://pubmed.ncbi.nlm.nih.gov/24740808/) is an inherited institutional application. Its relevance concerns the need to recognise first-person knowledge alongside professional knowledge, including the conditions under which an account can be communicated effectively. It does not establish the inadequacy of a particular clinical assessment or warrant avoiding medical assistance.
 
 | Evidential responsibility | Practical implication |
-|---|---|
+| --- | --- |
 | Fair consideration | Evaluate the relevant account without prejudicial dismissal. |
 | Accessibility | Provide appropriate means for communicating information. |
 | Provenance | Preserve the source and context of reported information. |
@@ -395,7 +395,7 @@ There is a further distinction between the accuracy of a representation and its 
 ## 🧿 The Person And The Character
 
 | Independent person | Imposed cultural character |
-|---|---|
+| --- | --- |
 | Has a changing biography | Reduced to selected episodes |
 | Has relationships with independent people | Relationships interpreted as narrative material |
 | Has preferences and boundaries | Expected to remain available |
@@ -418,7 +418,7 @@ The social-learning research integrated in the Industrial Complex and Guild manu
 
 For a responsible archive, cultural inheritance creates an obligation to retain the evidential status of material alongside the material itself. A qualification omitted in successive summaries can change how a reader understands the account. A later correction should remain associated with the relevant claim. The aim is accurate knowledge, rather than preserving the dramatic coherence of a narrative.
 
-## 🕰️ Persistence And Reputational Inertia
+## 🌓 Persistence And Reputational Inertia
 
 Reputational inertia is a working description of the persistence of an established characterisation despite changing circumstances or new information. It may arise through ordinary memory, institutional records or digital archives. The existence of an old record is not itself evidence of current harmful use.
 
@@ -429,7 +429,7 @@ Walter and Tukachinsky's [meta-analysis of the continued influence of misinforma
 Three forms of persistence should be assessed independently:
 
 | Form | Object of assessment | Possible remediation objective |
-|---|---|---|
+| --- | --- | --- |
 | Informational | Continuing availability or use of a representation | Correct or restrict inappropriate information use |
 | Cognitive | Continuing reliance upon an earlier interpretation | Enable fair reconsideration |
 | Material | Continuing effects on opportunities or relationships | Restore appropriate access and practical choices |
@@ -451,7 +451,7 @@ The distinction is important in both directions. Continuing availability does no
 ## 📲 Technological Amplification
 
 | Dimension | Non-digital and digital comparison |
-|---|---|
+| --- | --- |
 | Reach | Local or geographically dispersed audiences may become larger through networked circulation. |
 | Persistence | Oral and written memory may be supplemented by searchable archives. |
 | Portability | Material may travel between social environments with reduced contextual information. |
@@ -541,7 +541,7 @@ Meaningful exit is more than the formal ability to close an account or leave a r
 The affected person need not reconcile with participants, provide new material for public consumption or demonstrate forgiveness as a condition of restoration. Detailed questions of remediation and independent futures belong in [Leaving The Game](../🚨_Removing_The_Wanted_Stars/🚪_leaving_the_game.md).
 
 | Protective objective | Independent outcome |
-|---|---|
+| --- | --- |
 | Cessation | Established unwanted conduct has stopped. |
 | Informational remediation | Identified inaccuracies or inappropriate uses have been addressed. |
 | Practical access | Relevant barriers to ordinary participation have been reduced. |
@@ -575,7 +575,7 @@ Research involving affected people should distinguish participation in a study f
 ## ⚖️ Analytical Boundaries
 
 | Observation | What it does not establish by itself |
-|---|---|
+| --- | --- |
 | Repeated jokes | Shared criminal intent |
 | Similar narratives | Explicit coordination |
 | A person's distress | Its precise cause |
@@ -617,7 +617,7 @@ This revision incorporates the B–F initial research working, principally D01�
 The original sixteen requirements remain individually traceable. Integration means initial research material has been incorporated, not independent evidential closure.
 
 | ID | Original requirement | Current position |
-|---|---|---|
+| --- | --- | --- |
 | LOL01 | Vernacular history and variation | Qualified; exact origins remain unverified. |
 | LOL02 | Historical and anthropological scapegoating and collective ridicule | Integrated; historical primary records and broad theory require further verification. |
 | LOL03 | Bullying, power asymmetry and developmental contexts | Integrated with qualification of original review statistics and causal grading. |
@@ -653,7 +653,8 @@ cultural cybernetics, collective ridicule, scapegoating, moral exclusion, social
 
 ## 🏮 Footer
 
-*🐄 On the choosing of a lolcow* is a living node of the **Polaris Protocol**. It examines the cultural designation of unwilling people as objects of collective entertainment across digital and non-digital environments. Its models are provisional analytical infrastructure for recognition, research and prevention.
+*🐄 On the choosing of a lolcow* is a living node of the **Polaris Protocol**.  
+It examines the cultural designation of unwilling people as objects of collective entertainment across digital and non-digital environments. Its models are provisional analytical infrastructure for recognition, research and prevention.
 
 > 📡 Cross-references:
 >

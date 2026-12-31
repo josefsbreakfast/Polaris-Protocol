@@ -192,7 +192,7 @@ Participatory spectatorship describes overlap between watching and contributing 
 In harmful settings, audience contributions may shape the social environment surrounding the conduct. The following categories are descriptive, not a ladder of severity or liability.
 
 | Role | Principal distinction |
-|---|---|
+| --- | --- |
 | Incidental exposure | Encounter without necessarily choosing it |
 | Witnessing | Observation, potentially for protective or evidential purposes |
 | Consumption | Engagement with material |
@@ -247,7 +247,7 @@ Reach is a measure of distribution, not a complete measure of injury. Sensitivit
 A useful assessment separates the available audience metrics from the affected person's documented circumstances. It should also recognise uncertainty: an unknown audience size is not proof of an enormous audience, nor does it establish that no exposure occurred.
 
 | Measurement | What it can support | What it cannot independently establish |
-|---|---|---|
+| --- | --- | --- |
 | Views | Recorded exposure according to a service definition | Approval or unique informed observers |
 | Shares | Recorded redistribution | Common purpose or complete downstream reach |
 | Audience size | Scale within a specified measurement frame | Severity of individual injury |
@@ -321,7 +321,7 @@ An account of commercial conversion requires evidence of the relevant transactio
 Many people may make small contributions to a cultural environment while one person experiences overlapping consequences. This asymmetry is a possible structural relationship, not a universal quantitative law.
 
 | Audience-side experience | Possible affected-person consequence |
-|---|---|
+| --- | --- |
 | Brief amusement | Repeated exposure or distress |
 | Passing conversation | Reputational consequences |
 | A single redistribution | Additional corrective or protective work |
@@ -350,7 +350,7 @@ The cyber-specific meta-analysis recovered during Pass F (F-S02, 2021; original 
 The 2026 review [Effects of bystander interventions on school bullying](https://pubmed.ncbi.nlm.nih.gov/42987270/) includes 23 studies and reports evidence of reductions in traditional bullying perpetration and victimisation, whilst evidence for cyberbullying and defensive behaviour remains limited. Its findings provide an important qualification to a general claim of intervention effectiveness. These review denominators must not be added: overlapping primary studies, differing outcome definitions and methodological choices remain material.
 
 | Evaluation domain | Evidential interpretation |
-|---|---|
+| --- | --- |
 | Bystander knowledge | Evidence of understanding, not necessarily of action |
 | Confidence to intervene | Evidence of perceived capacity, not necessarily actual capacity |
 | Reported defending behaviour | Evidence concerning a defined response measure |
@@ -428,7 +428,7 @@ The objective is not to insist upon public participation. Somebody may prefer pr
 Formal exit means leaving a particular service, group or activity. Meaningful exit concerns whether the person can actually cease unwanted participation without disproportionate penalties or continuing exposure.
 
 | Question | Analytical purpose |
-|---|---|
+| --- | --- |
 | Can the person stop participating? | Formal freedom |
 | Can unwanted circulation be interrupted? | Practical exposure |
 | Can ordinary relationships and services remain accessible? | Cost of withdrawal |
@@ -479,7 +479,7 @@ Responsibility should be assessed through conduct, knowledge, intention, consequ
 An audience may include witnesses, critics, unwilling recipients, supporters and direct participants. Evidence of one person's conduct cannot simply be assigned to everybody else. Conversely, the absence of a single organiser does not make independently evidenced harmful acts disappear.
 
 | Distinction | Question for appropriate assessment |
-|---|---|
+| --- | --- |
 | Observation and participation | What did the person actually do? |
 | Exposure and knowledge | What information was available and understood? |
 | Approval and assistance | What independently assessable contribution occurred? |
@@ -531,7 +531,7 @@ Terminology for harmonisation with the [nerd-to-normie dictionary](../📖_nerd_
 The original sixteen research obligations are retained below. Initial research coverage is not independent evidential closure. The revised text incorporates checked publication material and distinguishes inherited comparative leads from verified findings. A routed obligation remains a responsibility of its existing companion node; routing is not completion.
 
 | ID | Original domain | Integration and remaining responsibility |
-|---|---|---|
+| --- | --- | --- |
 | SPC01 | Historical sociology | Integrate qualified historical comparisons from D01; original historical source checks retained. |
 | SPC02 | Audience studies | Integrate reception distinctions; Hall's archival text remains a verification requirement. |
 | SPC03 | Behavioural science | Integrate B01 and cross-reference the ecosystem research; preserve causal limits. |
@@ -577,16 +577,17 @@ spectatorship, audience reinforcement, participatory victimisation, secondary di
 
 ## 🏮 Footer
 
-*🍿 Spectator mode* is a living node of the **Polaris Protocol**. It develops the audience-side analysis of cultural cybernetics, distinguishing legitimate witnessing from contributions to harmful conduct and preserving the independence of affected people's lives.
+*🍿 Spectator mode* is a living node of the **Polaris Protocol**.  
+It develops the audience-side analysis of cultural cybernetics, distinguishing legitimate witnessing from contributions to harmful conduct and preserving the independence of affected people's lives.
 
 > 📡 Cross-references:
 >
-> - [🔥 The lulzfarming industrial complex](./🔥_the_lulzfarming_industrial_complex.md) — *ecosystem-level incentives.*
-> - [🕸️ The boys have formed a guild](./🕸️_the_boys_have_formed_a_guild.md) — *collective organisation and solidarity.*
-> - [🐄 On the choosing of a lolcow](./🐄_on_the_choosing_of_a_lolcow.md) — *imposed cultural designation.*
-> - [🪩 Performative criminality](./🪩_performative_criminality.md) — *conduct, representation and reception.*
-> - [🧠 The cybernetics of lulzfarming](../🧠_the_cybernetics_of_lulzfarming.md) — *foundational feedback model.*
-> - [🎯 The NPCs are real](../🎯_The_NPCs_Are_Real/README.md) — *embodied consequences analysis.*
+> - [🔥 The lulzfarming industrial complex](./🔥_the_lulzfarming_industrial_complex.md) — *ecosystem-level incentives*
+> - [🕸️ The boys have formed a guild](./🕸️_the_boys_have_formed_a_guild.md) — *collective organisation and solidarity*
+> - [🐄 On the choosing of a lolcow](./🐄_on_the_choosing_of_a_lolcow.md) — *imposed cultural designation*
+> - [🪩 Performative criminality](./🪩_performative_criminality.md) — *conduct, representation and reception*
+> - [🧠 The cybernetics of lulzfarming](../🧠_the_cybernetics_of_lulzfarming.md) — *foundational feedback model*
+> - [🎯 The NPCs are real](../🎯_The_NPCs_Are_Real/README.md) — *embodied consequences analysis*
 >
 > 🏮 Return To:
 >

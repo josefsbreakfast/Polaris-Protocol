@@ -4,7 +4,7 @@
 
 ---
 
-## 🛰️ Central proposition
+## 🛰️ Central Proposition
 
 A system does not need to generate money to generate incentives.
 
@@ -14,13 +14,13 @@ The five substantive nodes examine different dimensions of that question. They a
 
 The revised nodes draw upon selected research in behavioural science, sociology, criminology, media studies, information ethics and intervention evaluation. They distinguish established research concepts from the working vocabulary of Polaris and retain the limits of the available evidence. They are educational analyses, not findings about particular individuals or communities.
 
-## 🔥 Why an industrial complex?
+## 🔥 Why An Industrial Complex?
 
 The title is an analytical metaphor for interacting incentives, practices and contributions. It does not imply that every instance of harassment involves a business, a central organiser, a criminal conspiracy or a paying audience. Informal social conventions can persist without any of these things.
 
 The distinction matters because a response directed exclusively at financial incentives may overlook the cultural value that participants perceive. Equally, the presence of shared interests or common language does not establish harmful organisation. The explanatory task is to identify actual relationships between conduct, responses and subsequent practices, not to infer a particular organisational structure from the title of a folder.
 
-## ♻️ Cultural cybernetics
+## ♻️ Cultural Cybernetics
 
 Cultural cybernetics is used here as a working framework for examining how social responses influence subsequent conduct. A joke may receive laughter, silence, disapproval or an objection. These responses may affect what people subsequently regard as rewarding, permissible or worth repeating.
 
@@ -28,7 +28,7 @@ A reward is an outcome perceived as desirable. Reinforcement concerns an effect 
 
 The revised ecosystem analysis distinguishes learning from one's own consequences from learning through observation of other people's conduct and prevailing norms. Neither mechanism can be inferred simply from a shared vocabulary or a visible response. The research on social feedback and learning is useful because it permits these propositions to be tested separately.
 
-## 🧠 The foundational model
+## 🧠 The Foundational Model
 
 Start with [the cybernetics of lulzfarming](../🧠_the_cybernetics_of_lulzfarming.md), which introduces the five-stage conceptual relationship between transgression, reaction, social reward, reinforcement and possible escalation.
 
@@ -36,12 +36,12 @@ Lulz refers to amusement, often at somebody else's expense. Farming describes re
 
 The present folder extends that model to collective cultural reproduction. It asks not only why a participant might repeat an act, but how an environment may sustain a practice after particular participants have departed. The foundational model is conditional, not a validated prediction or a finding about a specific case. A person responding to mistreatment is not responsible for managing somebody else's reward system.
 
-## 🏛️ Beyond the internet
+## 🏛️ Beyond The Internet
 
 The internet did not invent the village scapegoat. Nor did it invent public humiliation, workplace gossip, informal hierarchies or the pressure to laugh along with a group.
 
 | Perspective | Non-digital comparison | Potential technological change |
-|---|---|---|
+| --- | --- | --- |
 | Ecosystem | Social economies of amusement and prestige | Quantified attention and amplification |
 | Group | Cliques and informal associations | Distributed membership and communication |
 | Designation | Scapegoating, bullying and mobbing | Persistent, portable characterisations |
@@ -52,10 +52,10 @@ The revised designation node considers historical collective censure alongside r
 
 Offline harm can be extensive and persistent; online communities can be bounded and supportive. Information can move in either direction between environments. The person experiencing the consequences does not acquire a separate life for each medium.
 
-## 🗺️ Five analytical perspectives
+## 🗺️ Five Analytical Perspectives
 
 | Node | Unit of analysis | Central question |
-|---|---|---|
+| --- | --- | --- |
 | [🔥 The lulzfarming industrial complex](./🔥_the_lulzfarming_industrial_complex.md) | Ecosystem | What makes harmful conduct culturally rewarding? |
 | [🕸️ The boys have formed a guild](./🕸️_the_boys_have_formed_a_guild.md) | Group | How do collective identities and conventions influence conduct? |
 | [🐄 On the choosing of a lolcow](./🐄_on_the_choosing_of_a_lolcow.md) | Designation | How does differential treatment become socially permissible? |
@@ -64,7 +64,7 @@ Offline harm can be extensive and persistent; online communities can be bounded 
 
 These are complementary perspectives, not sequential stages of offending or a classification of people. Each may be read independently; their shared distinctions make it possible to move between them without having to assume a single explanation for every kind of harm.
 
-## 🔥 The lulzfarming industrial complex
+## 🔥 The Lulzfarming Industrial Complex
 
 [Read the ecosystem node](./🔥_the_lulzfarming_industrial_complex.md).
 
@@ -74,7 +74,7 @@ The revision develops behavioural reinforcement and norm learning, the reproduct
 
 Readers should come away able to distinguish reward from reinforcement, cultural value from financial value, and collective reproduction from demonstrated central organisation.
 
-## 🕸️ The boys have formed a guild
+## 🕸️ The Boys Have Formed A Guild
 
 [Read the group node](./🕸️_the_boys_have_formed_a_guild.md).
 
@@ -86,7 +86,7 @@ The revision draws upon gaming-community sociology, criminological learning rese
 
 Readers should distinguish affiliation from participation, emergent collective effects from explicit coordination, and collective consequences from individual responsibility.
 
-## 🧿 On the choosing of a lolcow
+## 🧿 On The Choosing Of A Lolcow
 
 [Read the designation node](./🐄_on_the_choosing_of_a_lolcow.md).
 
@@ -98,7 +98,7 @@ A response to mistreatment is not necessarily independent evidence for the narra
 
 Readers should understand why a human being is not obliged to maintain continuity with somebody else's lore.
 
-## 🪩 Performative criminality
+## 🪩 Performative Criminality
 
 [Read the conduct node](./🪩_performative_criminality.md).
 
@@ -110,7 +110,7 @@ A boast is not proof that the claimed act occurred. Conversely, an actual injury
 
 Readers should distinguish technical achievement from ethical legitimacy, motive from legal intent, and the duration of spectacle from the duration of its consequences.
 
-## 🎬 Spectator mode
+## 🎬 Spectator Mode
 
 [Read the audience node](./🍿_spectator_mode.md).
 
@@ -122,7 +122,7 @@ The revision brings together reception theory, research on vicarious reward and 
 
 Readers should understand that visibility is not unrestricted authorisation, and that witnessing an experience does not confer ownership of it.
 
-## 🕸️ The coupled framework
+## 🕸️ The Coupled Framework
 
 ```mermaid
 flowchart TD
@@ -145,10 +145,10 @@ Plain-text fallback: social environments influence group conventions and audienc
 
 The arrows identify possible relationships, not necessary causal sequences. No affected person is a resource belonging to the system. The diagram describes consequences for a life that exists independently of the participants' objectives.
 
-## 💎 Non-financial cultural rewards
+## 💎 Non-Financial Cultural Rewards
 
 | Perceived reward | Analytical distinction |
-|---|---|
+| --- | --- |
 | Attention | Visibility need not imply endorsement. |
 | Amusement | Humour need not depend upon unwilling participation. |
 | Prestige | Recognition is not ethical legitimacy. |
@@ -158,7 +158,7 @@ The arrows identify possible relationships, not necessary causal sequences. No a
 
 These rewards are neither exhaustive nor mutually exclusive. They are not scores to assign to individuals. Establishing motivation requires evidence; the existence of a possible incentive does not establish that somebody acted upon it.
 
-## 🧮 The missing balance sheet
+## 🧮 The Missing Balance Sheet
 
 A participant may experience a brief moment of amusement while another person bears continuing costs. These might include time spent correcting misinformation, loss of privacy, disruption of relationships or restrictions on ordinary participation. A group may distribute its contributions across many people while the consequences are concentrated upon one person.
 
@@ -166,14 +166,14 @@ This is a qualitative asymmetry, not a universal quantitative law. Participant e
 
 The same distinction applies to evaluating protective interventions. Activity, audience reach, severity of conduct, displacement, experienced safety and autonomy are independently assessable outcomes. Content removal can be worthwhile without settling all six questions. An affected person's ability to work, study, maintain relationships and choose future participation deserves assessment in its own right. Privacy must not depend upon compulsory disappearance.
 
-## ⚖️ Understanding without endorsement
+## ⚖️ Understanding Without Endorsement
 
 The shared evidential discipline is to distinguish observation from inference, representation from conduct, association from coordination, attention from approval, and harm from legally established offending. A cultural explanation is not an exoneration. Nor does a compelling conceptual model establish that it applies to a particular person or institution.
 
 The same discipline applies to collective responsibility. Individual knowledge, actions, duties and consequences may differ substantially. Criticism, legitimate investigation, public-interest reporting and consensual entertainment must not be conflated with exploitative participation.
 
 | Distinguish | From |
-|---|---|
+| --- | --- |
 | Cultural reward | Demonstrated reinforcement |
 | Group affiliation | Participation in wrongdoing |
 | Cultural designation | Intrinsic personal characteristics |
@@ -183,10 +183,10 @@ The same discipline applies to collective responsibility. Individual knowledge, 
 
 Taking testimony seriously means enabling a fair account, preserving its provenance and distinguishing experience from causal inference. Neither automatic disbelief nor automatic confirmation is a substitute for evidence. Protection and support have different purposes from adjudication; an unresolved attribution need not prevent appropriate support.
 
-## 🪜 Suggested reading pathways
+## 🪜 Suggested Reading Pathways
 
 | Reader or purpose | Suggested route |
-|---|---|
+| --- | --- |
 | New to internet culture | Dictionary → foundational model → ecosystem → remaining nodes |
 | Familiar with workplace or school safeguarding | Designation → group → audience → ecosystem |
 | Gaming or technical background | Group → performance → audience → designation → ecosystem |
@@ -196,16 +196,16 @@ Taking testimony seriously means enabling a fair account, preserving its provena
 
 The full folder can be read in its listed order. These alternative routes recognise that readers bring different kinds of expertise. No generation or profession has a monopoly on understanding human behaviour.
 
-## 📙 Companion resources
+## 📙 Companion Resources
 
 The [nerd to normie bilingual dictionary](../📖_nerd_to_normie_bilingual_dictionary.md) provides vocabulary across gaming, computing, internet culture and analytical registers. The [foundational cybernetics node](../🧠_the_cybernetics_of_lulzfarming.md) supplies the introductory feedback framework. The parent [Grand theft metadata overview](../🗺️_grand_theft_metadata.md) situates the folder within the broader educational project.
 
-## 🌌 The wider cluster
+## 🌌 The Wider Cluster
 
 The surrounding folders have distinct analytical responsibilities. These routes describe the intended division of work; they do not certify the completion or evidential status of neighbouring manuscripts.
 
 | Folder | Function |
-|---|---|
+| --- | --- |
 | [☎️ Before the Normies](../☎️_Before_The_Normies/README.md) | Historical culture, learning and reciprocal literacy |
 | [🎯 The NPCs Are Real](../🎯_The_NPCs_Are_Real/README.md) | Embodied consequences, identity, developmental harm and defensive expenditure |
 | [💸 Monetising the Lulz](../💸_Monetising_The_Lulz/README.md) | Financial extraction, commercial infrastructure and automation |
@@ -214,7 +214,7 @@ The surrounding folders have distinct analytical responsibilities. These routes 
 
 Routing a research responsibility to its existing destination does not establish that the responsibility has been discharged there.
 
-## 🎓 Educational use
+## 🎓 Educational Use
 
 The material is designed to help readers recognise and discuss cultural mechanisms without profiling people or conducting amateur investigations. A useful conversation might ask what makes a joke reciprocal, what happens when somebody asks for it to stop, or whether an audience is seeing an event independently of the people who produced its representation.
 
@@ -222,12 +222,12 @@ Do not turn an affected person's experience into teaching material without consi
 
 Constructive communities, creative performance and ordinary spectatorship are valuable in their own right, not merely as instruments of crime prevention. Rehabilitation does not create an entitlement to forgiveness, reconciliation or renewed interpersonal access.
 
-## 🔬 Research foundations
+## 🔬 Research Foundations
 
 The five substantive manuscripts have been revised following the agreed initial research programme and reconciliation of their original deferred research registers. Twenty consolidated substantive tasks were undertaken; the 82 original obligations were individually allocated, including those requiring qualified treatment, verification or work in existing companion nodes. These are programme accounting statements, not counts of independently verified publications.
 
 | Research tradition | Principal integration destination |
-|---|---|
+| --- | --- |
 | Behavioural psychology and cultural feedback | Industrial Complex |
 | Gaming studies, group sociology and desistance | Guild |
 | Historical sociology, stigma and epistemic injustice | Designation |
