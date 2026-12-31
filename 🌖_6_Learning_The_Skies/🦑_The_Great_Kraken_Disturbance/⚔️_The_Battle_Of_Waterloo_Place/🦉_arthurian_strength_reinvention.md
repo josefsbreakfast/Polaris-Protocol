@@ -79,3 +79,5 @@ Also: [the vibes](https://youtu.be/O2S0R0WIN40?is=hfMnuBdADJOYtz66).
 (Not on Spotify; in head since 🧸🫜🤖.)  
 
 Or, if you need me to be the stereotype, [sure](https://youtu.be/ZhCYn9aOxL4?is=T8qPFTXoUi7uF06j). I can dehumanise the rich. Just actually share some of the power you’re supposed to be redistributing after Maggie.  
+
+I think I know why a favour is suddenly being cashed in by the UAE; Qatar also knows. Time is getting close.  
