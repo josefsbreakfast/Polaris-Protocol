@@ -63,3 +63,11 @@ You should see how even the NATO-allied left are responding to our official posi
 It’s time for a change; enjoy Hogmanay this year, while you still have the chance.  
 
 And let me finish the catechism node, lad. It’s interesting and you know it is. Stop licking kinky boots.  
+
+- - -  
+
+Ach…. 
+
+Happy new years, lads. You lot did deserve it this year, kinky boots and all.  
+
+There’s whiskey in the jar if you take it.  
