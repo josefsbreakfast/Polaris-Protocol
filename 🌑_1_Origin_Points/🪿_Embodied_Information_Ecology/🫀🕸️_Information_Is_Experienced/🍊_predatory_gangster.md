@@ -11,3 +11,7 @@ Whilst I understand that there are addotional barriers for many people especiall
 This is also why I've become a big, unexpected, Thomas Massie fan. This is why Ro Khanna is a boss. (Let's be honest - I was more likely to side blue.)  
 
 Katie Phang is an absolute GODDESS without a doubt, but it's really important to recognise how uniquely relieving and liberating and destressing it is to hear men call this shit out.  
+
+I say this, not unaware that the Falklands, that Bermuda, and through a proxy, our PM over here have all been threatened within the last 24 hours; it wouldn’t be a suprise to learn of connections in that pressure, and frankly: this isn’t even typical authoritarian regime pressure, so much as it reads like a tired old man acting out.  
+
+His apparant fear over paperwork is notable.  
