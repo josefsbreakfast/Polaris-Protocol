@@ -466,6 +466,8 @@ Get your menfolk under control, America.
 
 Yeah. And mythical women on horses as harbingers of doom. Consequences.  
 
+I make a point of it, particularly as with Russian missiles in Finland, the Big Hard Boys Club be moving real sketchy with that DOJ deadline. It might be a nice time to, idk, calm the fuck down and not do boom boom.  
+
 - - - 
 
 ## Footer
@@ -487,4 +489,4 @@ Several were told that “whither the fates carry us” is not permission to ign
 
 Survivor authorship is sovereign. Containment is never neutral.
 
-_Last updated: 2026-12-30_  
+_Last updated: 2026-12-31_  
