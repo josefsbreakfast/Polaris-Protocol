@@ -14,7 +14,7 @@ This node develops the reflection prompted by the reported exchange between Dona
 
 The central proposition is that acknowledging another country's sovereignty is not merely good diplomacy. It is part of justice, and it is part of the grace we ought to be developing as countries capable of living alongside one another.
 
-## 01. What Panama recovered
+## 01. What Panama Recovered
 
 The 1903 Hay–Bunau-Varilla Treaty granted the United States extensive rights in the Canal Zone, including powers it could exercise as if it were sovereign. The distinction between the Republic of Panama's territorial sovereignty and the exercise of jurisdiction within the Zone became central to the subsequent dispute. The canal opened in 1914. It was an extraordinary engineering undertaking, but engineering achievement did not settle the question of political authority indefinitely.
 
@@ -24,9 +24,9 @@ The eventual transition was negotiated over successive administrations and throu
 
 There is a difference between remembering the people who built a canal and insisting that their country must administer it forever. There is room for both engineering history and Panamanian political history without one cancelling the other.
 
-## 02. A dollar is not a treaty
+## 02. A Dollar Is Not A Treaty
 
-The principal Panama Canal Treaty is not a receipt for a one-dollar purchase. Article XIII provides for the transfer of operational responsibility and specified property interests; paragraph 2 expressly provides for relevant transfers without charge. The treaty also establishes financial arrangements concerning canal revenues. Those arrangements should not be collapsed into a fictional purchase price.
+The principal Panama Canal Treaty is not a receipt for a one-dollar purchase. Article XIII provides for the transfer of operational responsibility and specified property interests; paragraph 2 expressly provides for relevant transfers without charge. The treaty also establishes financial arrangements concerning canal revenues. Those arrangements should not be collapsed into a purchase price unsupported by the principal treaty.
 
 The 1903 treaty itself contained payments to Panama in exchange for treaty rights. Those payments belong to a different instrument and historical relationship. Nor should the American purchase of French canal-company assets be confused with the eventual transfer to Panama.
 
@@ -40,7 +40,7 @@ The 1903 treaty itself contained payments to Panama in exchange for treaty right
 
 The 1977 settlement addressed these questions through a negotiated transition. It did not make sovereignty a commodity. A nominal sum in an individual subsidiary conveyance, if one were identified, would not establish that the canal itself was sold for that amount. The present draft does not claim to have inspected every such conveyance.
 
-## 03. Twenty-seven years of administration
+## 03. Twenty-Seven Years Of Administration
 
 The Panama Canal Authority operates within a Panamanian constitutional and statutory framework. Its administration has included the expansion inaugurated in 2016, following a national referendum in 2006. It must also confront water scarcity, infrastructure investment, labour conditions and the distribution of public benefits.
 
@@ -48,7 +48,7 @@ These are matters for serious examination, not a perpetual examination of whethe
 
 Sovereignty is not a performance-related reward. A country's right to administer its own territory does not expire because somebody else thinks they could run its infrastructure better.
 
-## 04. Britain has its own history
+## 04. Britain Has Its Own History
 
 We ought to be able to say this as British people without pretending that our own history is uncomplicated. The Suez Canal Company was established through Egyptian concessions. Britain's acquisition of a substantial shareholding in 1875 was an acquisition of corporate interests, not a purchase of Egypt. British occupation from 1882 and subsequent military arrangements belonged to a wider imperial architecture.
 
@@ -56,7 +56,7 @@ The geography of British power included Gibraltar, Malta, Suez, Aden and routes 
 
 The Anglo-Egyptian agreement of 1954 recognised the canal as an integral part of Egypt whilst acknowledging its international importance and the principle of freedom of navigation. This distinction is already present in Britain's own diplomatic inheritance.
 
-## 05. Seventy years after Suez
+## 05. Seventy Years After Suez
 
 In July 1956 Egypt nationalised the Suez Canal Company. Nationalising a company is not the same legal act as annexing foreign territory. The compensation question was real and was subsequently addressed through negotiation, including the 1958 settlement facilitated by the International Bank for Reconstruction and Development.
 
@@ -66,7 +66,7 @@ The United Nations did not magically remove the inequalities of the internationa
 
 The canal's subsequent history includes the prolonged closure from 1967 to 1975. Sovereign administration does not eliminate war, environmental pressures or commercial disruption. Neither does foreign administration. The relevant question is how those risks can be addressed lawfully and effectively.
 
-## 06. America's own diplomatic inheritance
+## 06. America's Own Diplomatic Inheritance
 
 Eisenhower's correspondence during the Suez Crisis distinguished Egypt's legal authority to nationalise the company from the international interest in dependable navigation. American opposition to the intervention also reflected Cold War and strategic considerations. We do not have to turn that history into an account of pure altruism to acknowledge the diplomatic distinction.
 
@@ -76,7 +76,7 @@ The record also includes the American veto of a Panama-related Security Council 
 
 There is no requirement to choose between an entirely flattering national history and an entirely condemnatory one. We can inherit a diplomatic achievement without defending an imperial failure.
 
-## 07. International access is not international ownership
+## 07. International Access Is Not International Ownership
 
 A waterway can serve the world without belonging to the world.
 
@@ -100,7 +100,7 @@ flowchart TD
  A -. does not itself establish .-> E[Territorial entitlement]
 ```
 
-## 08. Hormuz: the consistency test
+## 08. Hormuz: The Consistency Test
 
 Sea law is like bird law, but wet. Unfortunately, the seagulls have not simplified the treaty reservations.
 
@@ -116,7 +116,7 @@ Britain has its own relevant judicial precedent. In the 1949 Corfu Channel judgm
 
 Recognition of sovereignty is not recognition of unlimited discretion. The same distinction should apply regardless of whether we find the government concerned agreeable.
 
-## 09. What the United Nations was intended to do
+## 09. What The United Nations Was Intended To Do
 
 The Charter combines sovereign equality, peaceful settlement and restrictions on the use of force. Article 33 identifies negotiation, mediation, arbitration, judicial settlement and other peaceful means. These are not guarantees of success. They are institutional alternatives to the assumption that superior military capacity settles entitlement.
 
@@ -124,7 +124,7 @@ The permanent-member veto is itself an accommodation of unequal power. Suez and 
 
 The declarations on decolonisation (1514 (XV)) and permanent sovereignty over natural resources (1803 (XVII)) belong to a wider transformation of the international order. Their legal status and subject matter differ from treaty obligations governing artificial canals. They should be read as part of that history, not as shortcuts around the relevant legal instruments.
 
-## 10. Grace as a component of justice
+## 10. Grace As A Component Of Justice
 
 The point is not simply that acknowledging another country's history is good manners. It is part of the kind of grace we are developing. And it is part of justice.
 
@@ -134,7 +134,7 @@ Nancy Fraser's account of misrecognition as institutionalised subordination offe
 
 Grace cannot substitute for compensation, restitution, legal compliance or institutional reform. Nor should it be a paternalistic performance in which a powerful country congratulates itself for permitting somebody else to exist. The grace at issue is reciprocal: the capacity to acknowledge another's standing without experiencing that acknowledgement as a loss of one's own.
 
-## 11. The fallacy of national diminishment
+## 11. The Fallacy Of National Diminishment
 
 There is nothing inherently weak about trusting other countries to exercise authority over their own territory and assets. That does not mean trust must be unconditional or that material interests never conflict.
 
@@ -149,7 +149,7 @@ Relinquishing an imperial privilege may involve a real loss of revenue, military
 
 We can explain these distinctions to our own people. We do not have to sell every movement towards justice as an unfortunate concession extracted from us by somebody else.
 
-## 12. The strategic vulnerability of compulsory dominance
+## 12. The Strategic Vulnerability Of Compulsory Dominance
 
 When somebody has a continuous need to establish that they are the big dog in the room, we do not ordinarily interpret that as conclusive evidence of excellent self-esteem. At the level of diplomacy, the useful question is not the private psychology of any particular leader. It is whether a political system makes visible superiority a compulsory outcome of every encounter.
 
@@ -168,7 +168,7 @@ flowchart TD
 
 The diagram describes a conditional hypothesis. Credible commitments can also improve deterrence; restraint can be misread; and counterparts do not invariably reciprocate goodwill. The capacity to be correctable is valuable precisely because it preserves the ability to distinguish a genuine security challenge from an unnecessary contest over prestige.
 
-## 13. Diplomacy across linguistic registers
+## 13. Diplomacy Across Linguistic Registers
 
 A speech can be interpersonal, diplomatic, historical and public at the same time. It may also travel through an interpreter, a translated transcript, a news report and a later historical account.
 
@@ -184,7 +184,7 @@ flowchart LR
 
 Chilton's work on political politeness and Bartłomiejczyk's research on interpreted parliamentary humour provide relevant frameworks. Neither establishes how the participants in the reported Panama exchange felt. Without the authenticated recording and bilingual transcription, this node does not attribute tone, gestures or private intention to them.
 
-## 14. Historical accountability without self-abasement
+## 14. Historical Accountability Without Self-Abasement
 
 From a British perspective, there is no reason we cannot acknowledge Egypt's sovereign authority, recognise American diplomacy during Suez, celebrate Panama's negotiated transition and examine our own imperial history with some precision.
 
@@ -192,7 +192,7 @@ The same standard applies to the United States. The construction of the canal an
 
 This is not an argument for replacing national pride with national shame. It is an argument for a national confidence capable of accommodating accurate history.
 
-## 15. Counterarguments and limits
+## 15. Counterarguments And Limits
 
 | Objection | Response | Limit |
 |---|---|---|
@@ -203,7 +203,7 @@ This is not an argument for replacing national pride with national shame. It is 
 | Domestic audiences may punish compromise | Explain the substantive achievement and distinguish concessions from recognition | Political consequences vary |
 | Grace can become paternalism | Recognise existing standing rather than confer approval | Courtesy cannot replace substantive justice |
 
-## 16. Sovereignty without insecurity
+## 16. Sovereignty Without Insecurity
 
 A nation's dignity need not depend upon another nation's subordination. We can protect our legitimate interests without treating another country's geography as an entitlement to govern it. We can celebrate an achievement that is not ours without losing the ability to celebrate our own.
 
@@ -213,7 +213,7 @@ Happy New Year to Panama.
 
 ---
 
-## 17. Sources and evidential qualifications
+## 17. Sources And Evidential Qualifications
 
 The following are documentary anchors and bibliographic references for the draft. Stable institutional entry points are provided where available. They are not represented as a newly completed source-by-source audit.
 
@@ -243,13 +243,21 @@ The following are documentary anchors and bibliographic references for the draft
 ## 🌌 Constellations
 ⚖️ 🕊️ 🏛️ 🫀 🌊 — Sovereign equality, diplomatic recognition and reciprocal maritime governance.
 
+---
+
 ## ✨ Stardust
-sovereignty, diplomatic grace, historical justice, decolonisation, national dignity, maritime governance, strategic restraint, panama canal, suez crisis, hormuz, transit passage, recognition, diplomatic interpretation
+sovereignty, diplomatic grace, historical justice, decolonisation, national dignity, maritime governance, strategic restraint, panama canal, suez crisis, hormuz transit passage
+
+---
 
 ## 🏮 Footer
 
-*That's Not True* is a living node of the **Polaris Protocol**. It examines how historical information, diplomatic language and institutional authority are experienced across unequal political relationships.
+*That's not true* is a living node of the **Polaris Protocol**. It examines how historical information, diplomatic language and institutional authority are experienced across unequal political relationships.
 
+> 📡 Cross-references:
+>
+> - [Embodied Information Ecology](../README.md) — *context for the relationship between information, institutional authority and lived experience*
+>
 > 🏮 Return To:
 >
 > - [Information Is Experienced](./README.md) — *1up*
