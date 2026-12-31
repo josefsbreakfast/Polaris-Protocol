@@ -29,3 +29,11 @@ I also love seeing Vladimir nervous, Bibi applying settler colonial principles t
 Glory to the heroes.  
 
 (Dw still need to see the legislature of multiple countries and NATO partners including my own country, move the fuck along on human rights and decolonisation. I haven’t stopped. I did say I’m down with “complex” and systems improvement.)  
+
+- - -  
+
+For free:  
+
+UK questions for journalists would be precisely why the NHS roll-out failed, look at the structure, and then what information inputs and decision outputs for IHL in regard to the decisions around Palestine.  
+
+That gets you much closer to the meat of the thing.  
