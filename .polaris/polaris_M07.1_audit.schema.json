@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:polaris:audit:1.0.0",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "repository": {
+      "type": "string",
+      "minLength": 1
+    },
+    "commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "blob": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "content_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "profile": {
+      "enum": [
+        "manuscript_node",
+        "cluster_readme",
+        "governance_node",
+        "template",
+        "evidence_asset",
+        "machine_infrastructure",
+        "unknown"
+      ]
+    },
+    "lifecycle": {
+      "enum": [
+        "scaffolding",
+        "incubation",
+        "manuscript_development",
+        "integrity_review",
+        "author_approved_publication",
+        "archived",
+        "unknown"
+      ]
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "rule_id": {
+            "enum": [
+              "POL-NAME-001",
+              "POL-META-001",
+              "POL-META-002",
+              "POL-STRUCT-001",
+              "POL-STRUCT-002",
+              "POL-STRUCT-003",
+              "POL-CONST-001",
+              "POL-CONST-002",
+              "POL-STAR-001",
+              "POL-STAR-002",
+              "POL-STRUCT-004",
+              "POL-FOOT-001",
+              "POL-FOOT-002",
+              "POL-FOOT-003",
+              "POL-FOOT-004",
+              "POL-FOOT-005",
+              "POL-FOOT-006",
+              "POL-LINK-001",
+              "POL-LINK-002",
+              "POL-LINK-003",
+              "POL-INDEX-001",
+              "POL-ROUTE-001",
+              "POL-VERSION-001",
+              "POL-DRAFT-001",
+              "POL-VOICE-001",
+              "POL-VOICE-002",
+              "POL-VOICE-003",
+              "POL-ETHICS-001",
+              "POL-ETHICS-002",
+              "POL-OPS-001",
+              "POL-OPS-002"
+            ]
+          },
+          "status": {
+            "enum": [
+              "pass",
+              "fail",
+              "review_required",
+              "not_applicable",
+              "deferred",
+              "not_evaluated",
+              "error"
+            ]
+          },
+          "observation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "line_start": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "line_end": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "rule_id",
+          "status",
+          "observation"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "repository_write": {
+      "const": false
+    },
+    "publication_authorised": {
+      "const": false
+    },
+    "created": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": [
+    "schema_version",
+    "repository",
+    "commit",
+    "path",
+    "blob",
+    "content_sha256",
+    "profile",
+    "lifecycle",
+    "findings",
+    "repository_write",
+    "publication_authorised",
+    "created"
+  ],
+  "additionalProperties": false
+}

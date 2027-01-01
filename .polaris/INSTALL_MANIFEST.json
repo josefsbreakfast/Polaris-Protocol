@@ -1,0 +1,356 @@
+{
+  "release_version": "0.1.0-rc.1",
+  "status": "staged_inactive_not_authorised_for_live_activation",
+  "source_recovery_sha256": "0b273728a9e1e8afe18ed8a2831d9e5645c114e4061ca40dd6e00020a74a06e6",
+  "destination_repository": "josefsbreakfast/Polaris-Protocol",
+  "destination_directory": ".polaris/",
+  "source_count": 40,
+  "file_count_excluding_manifest": 44,
+  "file_count_including_manifest": 45,
+  "manifest_self_excluded": true,
+  "contains_github_workflow": false,
+  "contains_admin_kit_edit": false,
+  "repository_write_performed": false,
+  "hold_count": 88,
+  "packaging_check": {
+    "environment": {
+      "python": "3.13.5",
+      "dependencies": {
+        "markdown-it-py": "3.0.0",
+        "regex": null,
+        "PyYAML": "6.0.2",
+        "jsonschema": "4.19.2",
+        "mdurl": "0.1.2",
+        "attrs": "25.3.0",
+        "referencing": "0.36.2",
+        "rpds-py": "0.21.0",
+        "jsonschema-specifications": "2023.12.1"
+      }
+    },
+    "fixture_status": {
+      "polaris_M07.2_fixtures.py": "passed",
+      "polaris_M08.1_fixtures.py": "not_rerun_missing_regex",
+      "polaris_M08.2_fixtures.py": "not_rerun_missing_regex",
+      "polaris_M08.3_fixtures.py": "not_rerun_missing_regex",
+      "polaris_M09.1_fixtures.py": "passed",
+      "polaris_M09.2_fixtures.py": "passed",
+      "polaris_M10.1_fixtures.py": "passed",
+      "polaris_M10.2_fixtures.py": "passed",
+      "polaris_M11.1_fixtures.py": "passed",
+      "polaris_M11.2_fixtures.py": "passed",
+      "polaris_M12.2_fixtures.py": "passed",
+      "polaris_M12.3_fixtures.py": "not_rerun_missing_regex"
+    },
+    "scope": "Packaging smoke check only; not the original dependency environment. No fresh dependency install, pinned dependency verification, Windows test or GitHub execution."
+  },
+  "files": [
+    {
+      "path": ".polaris/.gitattributes",
+      "kind": "packaging",
+      "bytes": 80,
+      "sha256": "794c289e75eef9ec34b68e0c651d1eb488c95e82d038630fc6450b6e84abac7d",
+      "provenance": "staging metadata"
+    },
+    {
+      "path": ".polaris/.gitignore",
+      "kind": "packaging",
+      "bytes": 168,
+      "sha256": "8d87db55ea6a320590abf5446a63f38ce84d5b1ef271f68fdf0575fef6919f14",
+      "provenance": "staging metadata"
+    },
+    {
+      "path": ".polaris/README.md",
+      "kind": "packaging",
+      "bytes": 3394,
+      "sha256": "4e1dda438fe701707cc02a482715e5065e9f3bd33f01e41831329f76c256dbb2",
+      "provenance": "staging metadata"
+    },
+    {
+      "path": ".polaris/_house_style.md.txt",
+      "kind": "source_snapshots",
+      "bytes": 9861,
+      "sha256": "a2c5449e238213bd66e77a94c709b67c57c22e4a05750a748bc162015c3e7521",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/_template_node.md.txt",
+      "kind": "source_snapshots",
+      "bytes": 1486,
+      "sha256": "12576882d6a98425d9b8386c546cbe6b21cc6276f11e94f4babab37a9ac9c782",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/_visual_palette.md.txt",
+      "kind": "source_snapshots",
+      "bytes": 1417,
+      "sha256": "1ead8321d12992f0d84a25fa7c632e8909f3d0c751fc99ccf7843644a5f681a8",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M06.1_registry.yaml",
+      "kind": "registries",
+      "bytes": 88373,
+      "sha256": "ab61932e2c7e78d18106824f1d259bb59e0f140b3e1d40273b9a4bb5f3962035",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M06.2_rules.yaml",
+      "kind": "registries",
+      "bytes": 27914,
+      "sha256": "24427ca6e59c7f12c1d2388d86c0f18de405beb1e6aefbf14cfb0ee8a3f0f84a",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M06.3_registries.yaml",
+      "kind": "registries",
+      "bytes": 27193,
+      "sha256": "040e8e179dc4510c0bcaac6e9a3b9863454d30d697626d2ce45aa33336fd3fd3",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M06.4_review.yaml",
+      "kind": "registries",
+      "bytes": 13627,
+      "sha256": "e8fc6d939c689684f3ecbd3b63936a6aab5739951f4412267b52df376842365c",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M07.1_audit.schema.json",
+      "kind": "schemas",
+      "bytes": 3360,
+      "sha256": "ad80064df8256621fb16d5b641d034ae0aa503fd3b3ba6c9d6eb293ffea8fa72",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M07.1_configuration.schema.json",
+      "kind": "schemas",
+      "bytes": 1769,
+      "sha256": "9910159f2031c285589df4f39ed5fc52561b57d521aef4b4f2bab69461b131e1",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M07.1_exception.schema.json",
+      "kind": "schemas",
+      "bytes": 1530,
+      "sha256": "aca187226fe4462b5e6a49b5c43bda6a3f23a9675efbaf0cbddf36c2f3642fa8",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M07.1_rule.schema.json",
+      "kind": "schemas",
+      "bytes": 1953,
+      "sha256": "389777bb6b8c766ef2a1b6bc307be2dae921e03e9080d70dabce4a7e10f59bc7",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M07.2_fixtures.py",
+      "kind": "fixtures",
+      "bytes": 2693,
+      "sha256": "2e3c54ff0a128543587eaf8b403d5e6b8b95b6d4c58bf26fca2018ef7d4b7d2f",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M07.2_loader.py",
+      "kind": "runtime",
+      "bytes": 2060,
+      "sha256": "bb683ffa03a2f37a3b0426bf5272e1b7a7ebd6d02d092039e1952f1c35cedef3",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M08.1_fixtures.py",
+      "kind": "fixtures",
+      "bytes": 2445,
+      "sha256": "5fe1cc3c2084c01efbf8ece66f3bfc781c0a9e76f7d8663b1fbfd739771d2e57",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M08.1_parser.py",
+      "kind": "runtime",
+      "bytes": 2461,
+      "sha256": "ee06cfc8a8df9ab94020b340cf22b9c323410de57fc5cd576ade64dd1ef6b85e",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M08.2_fixtures.py",
+      "kind": "fixtures",
+      "bytes": 3033,
+      "sha256": "62f22d343cb75e0e7016022b7aed4266580b84daa62644a0c1730bf97e711697",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M08.2_footer.py",
+      "kind": "runtime",
+      "bytes": 3163,
+      "sha256": "b4e330170591d70245e17c561a9bb94ff09e5a49bb8b5935d772259b1aa7d2b1",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M08.3_fixtures.py",
+      "kind": "fixtures",
+      "bytes": 2932,
+      "sha256": "cca1304f256e3b622828042e98f0651c19aa97048e5616f9baa128368dd63ebb",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M08.3_unicode.py",
+      "kind": "runtime",
+      "bytes": 3508,
+      "sha256": "e53a3bae76a98fee37c79469aada8ebc82ff257421a3a4d98de16bff7d26db2e",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M09.1_fixtures.py",
+      "kind": "fixtures",
+      "bytes": 2497,
+      "sha256": "208a9ac47857feca9d20da67da8dcd0549435228ea390a4a6803444613c33772",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M09.1_navigation.py",
+      "kind": "runtime",
+      "bytes": 3149,
+      "sha256": "2399f14a4b33f63da58146401cacb821db31b3b5d98c1f4f1f1e0ad014068192",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M09.2_fixtures.py",
+      "kind": "fixtures",
+      "bytes": 1910,
+      "sha256": "ae57e452885df7fb9830e0e08035d77786fb61d5c0ad0157e3306ad5f3dcff72",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M09.2_graph.py",
+      "kind": "runtime",
+      "bytes": 1704,
+      "sha256": "d7b5793986bbe1cef7431ffb6b22a8893919f1ba7f6549da97582982a2f4b65b",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M10.1_fixtures.py",
+      "kind": "fixtures",
+      "bytes": 2947,
+      "sha256": "d90215179cef952410f7c3f1be66634f2f10e5cd99c3fd49196052c853a00dc2",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M10.1_prompt.md",
+      "kind": "support",
+      "bytes": 1282,
+      "sha256": "2a44245751f5a519a11a57931589c4a9dd587c7d08b606521306f1eb9514af35",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M10.1_review.schema.json",
+      "kind": "schemas",
+      "bytes": 2393,
+      "sha256": "415d02a577e3e5a04217dc26ae8f29579afe785748be5c62c0620372eef71937",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M10.1_semantic.py",
+      "kind": "runtime",
+      "bytes": 3605,
+      "sha256": "496f45d117175bcbb4e8769fbd91338f3e6d0c1cd471e6e844f7767f33c723bf",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M10.2_ethics.py",
+      "kind": "runtime",
+      "bytes": 2566,
+      "sha256": "7ba4e121686e13144983856438c54f9e2701ddf1d34e30a2b55c4342127de71c",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M10.2_fixtures.py",
+      "kind": "fixtures",
+      "bytes": 1985,
+      "sha256": "60bc0638875624748003d8ef9f267dd3212ed8ff82e2a06004d659db65c0203b",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M11.1_fixtures.py",
+      "kind": "fixtures",
+      "bytes": 2039,
+      "sha256": "c08c8d418e7e548c86c8b034d6079767b3bca5df3710d8f536efc6b82faa7c2b",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M11.1_patch.py",
+      "kind": "runtime",
+      "bytes": 2076,
+      "sha256": "27a3b7af0c04a047f1e28f42f032604fc690374794734721b2732acf49c71dc1",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M11.2_fixtures.py",
+      "kind": "fixtures",
+      "bytes": 2600,
+      "sha256": "7453f1eb7df667b9ce69ed9f115191c6782fa6039d1c26350c2f06c397e9f394",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M11.2_guard.py",
+      "kind": "runtime",
+      "bytes": 2267,
+      "sha256": "44b16cfde5ea076f677dc28d924398cf7a9240a1323f78d8a0c9002d90b79ff8",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M12.2_fixtures.py",
+      "kind": "fixtures",
+      "bytes": 2354,
+      "sha256": "384e7b4405f014a7b54ecd749455725e85cc5bf23e4423a554898d1b6d6aaa5d",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M12.2_recovery.py",
+      "kind": "runtime",
+      "bytes": 2656,
+      "sha256": "1042967bd1501b1584552bac5000691a8adf98ffd0d64e2d8efd25ea2df54aac",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_M12.3_fixtures.py",
+      "kind": "fixtures",
+      "bytes": 5526,
+      "sha256": "578ea9519e082cb317fddd9fdaf9087a8848c15f88e18f209b633b71cb7880d9",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/polaris_audit.py",
+      "kind": "runtime",
+      "bytes": 1431,
+      "sha256": "cd69e7b79590eb5038a20c8d20d861dfcce7921771859935602e1b2a8a7a3e29",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/requirements-polaris.txt",
+      "kind": "support",
+      "bytes": 172,
+      "sha256": "d00cc1bc7b978f9c5206e901e3ef0156cf91756e98cc192820dd1b3810bb3a3d",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/verification-holds.yaml",
+      "kind": "release_status",
+      "bytes": 9408,
+      "sha256": "97985c6492dc837165f692911d31cf5558fe59a5d18a83edecf0305f25944236",
+      "provenance": "staging metadata"
+    },
+    {
+      "path": ".polaris/️_polaris_drafting_rules_survivor_voice_fidelity.md.txt",
+      "kind": "source_snapshots",
+      "bytes": 2175,
+      "sha256": "01d7dbc44edbf683a694bf49dc5810888be880211008ceb9bb5e9e2af8b34144",
+      "provenance": "unchanged release archive member"
+    },
+    {
+      "path": ".polaris/️_protocol_integrity_sop.md.txt",
+      "kind": "source_snapshots",
+      "bytes": 4016,
+      "sha256": "1a98390f043a52fb3d8786be0a338b73cda8d747be83f23ca618eb906126d346",
+      "provenance": "unchanged release archive member"
+    }
+  ]
+}

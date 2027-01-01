@@ -1,0 +1,2 @@
+# Preserve exact release-candidate bytes across Git checkout platforms.
+* -text

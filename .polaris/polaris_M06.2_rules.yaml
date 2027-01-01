@@ -1,0 +1,881 @@
+allocation: M06.2
+status: verified_explicit_holds
+source_registry: polaris_M06.1_registry.yaml
+mode: design_only
+repository_write: false
+rules:
+- id: POL-NAME-001
+  source_ids:
+  - HS-NAME-01
+  - HS-NAME-02
+  - HS-NAME-03
+  - HS-NAME-04
+  - HS-INTEGRITY-02
+  - SOP-STRUCT-01
+  assessment: mixed
+  assertion: Emoji grapheme prefix; underscore separator; lowercase snake case Markdown
+    stem; dated evidence exception; category suitability reviewed separately
+  governance_package: G02
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: H01 H02
+  enabled: false
+- id: POL-META-001
+  source_ids:
+  - HS-STRUCT-02
+  - HS-STRUCT-05
+  - HS-VERSION-01
+  - HS-INTEGRITY-03
+  - SOP-STRUCT-02
+  assessment: deterministic
+  assertion: Opening metadata has First created and Last updated in ISO calendar dates;
+    creation not after update
+  governance_package: G02
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: H06 H09
+  enabled: false
+- id: POL-META-002
+  source_ids:
+  - HS-STRUCT-02
+  - HS-STRUCT-05
+  assessment: mixed
+  assertion: Opening one-line italic scope summary; assess meaning separately
+  governance_package: G02
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: null
+  enabled: false
+- id: POL-STRUCT-001
+  source_ids:
+  - HS-STRUCT-02
+  - HS-STRUCT-03
+  - HS-STRUCT-07
+  - HS-INTEGRITY-04
+  assessment: deterministic
+  assertion: One top-level H1 with emoji prefix; main H2 and subordinate H3; ignore
+    fenced examples
+  governance_package: G01
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: H01 H08
+  enabled: false
+- id: POL-STRUCT-002
+  source_ids:
+  - HS-STRUCT-04
+  - HS-STRUCT-01
+  - HS-STRUCT-08
+  - HS-STRUCT-09
+  - HS-STRUCT-10
+  assessment: contextual
+  assertion: Review sentence case, modularity, orientation and analysis; optional
+    tools and examples not required
+  governance_package: G01
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: H08
+  enabled: false
+- id: POL-STRUCT-003
+  source_ids:
+  - HS-CONST-01
+  - HS-STAR-01
+  - HS-FOOT-01
+  - HS-FOOT-07
+  - SOP-STRUCT-03
+  - HS-INTEGRITY-05
+  - HS-INTEGRITY-07
+  - HS-INTEGRITY-08
+  assessment: deterministic
+  assertion: Applicable completed manuscript has ordered H2 Constellations, Stardust,
+    Footer; Footer final H2
+  governance_package: G02
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: P01 H01 H08
+  enabled: false
+- id: POL-CONST-001
+  source_ids:
+  - HS-CONST-05
+  - SOP-VISUAL-01
+  - VP-REG-01
+  - VP-REG-02
+  - VP-REG-03
+  - VP-REG-04
+  - VP-REG-05
+  assessment: deterministic
+  assertion: Two to five exact palette graphemes in constellation prefix; allow spacing;
+    no silent substitution
+  governance_package: G03
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: H07 P04 P05 D01
+  enabled: false
+- id: POL-CONST-002
+  source_ids:
+  - HS-CONST-02
+  - HS-CONST-03
+  - HS-CONST-06
+  - SOP-VISUAL-02
+  assessment: mixed
+  assertion: One short conceptual routing line; optional media; review thematic relevance
+  governance_package: G03
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: null
+  enabled: false
+- id: POL-STAR-001
+  source_ids:
+  - HS-STAR-04
+  - HS-STAR-05
+  - HS-STAR-06
+  assessment: mixed
+  assertion: Comma-separated lowercase phrases without emoji; five to ten default
+    advisory; review broad-to-specific ordering
+  governance_package: G03
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: null
+  enabled: false
+- id: POL-STAR-002
+  source_ids:
+  - HS-STAR-02
+  - SOP-VISUAL-03
+  assessment: contextual
+  assertion: Review discoverability and thematic coverage; no invented keywords
+  governance_package: G03
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: null
+  enabled: false
+- id: POL-STRUCT-004
+  source_ids:
+  - HS-CONST-07
+  - HS-STAR-07
+  assessment: deterministic
+  assertion: Horizontal rules before Stardust and Footer in applicable profile
+  governance_package: G02
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: null
+  enabled: false
+- id: POL-FOOT-001
+  source_ids:
+  - HS-FOOT-02
+  - HS-FOOT-03
+  - HS-FOOT-15
+  assessment: contextual
+  assertion: Review archival framing, purpose, ecosystem and continuity; one to three
+    sentences expected
+  governance_package: G01
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: null
+  enabled: false
+- id: POL-FOOT-002
+  source_ids:
+  - HS-FOOT-04
+  - HS-FOOT-08
+  - HS-FOOT-09
+  - HS-LINK-03
+  assessment: mixed
+  assertion: Cross-reference block with at least one relevant link and functional
+    descriptions
+  governance_package: G04
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: P06
+  enabled: false
+- id: POL-FOOT-003
+  source_ids:
+  - HS-FOOT-10
+  - HS-FOOT-11
+  - HS-FOOT-12
+  - BUG-RETURN-01
+  assessment: mixed
+  assertion: Return To follows cross-references; actual ancestor README paths and
+    depth labels; relevance reviewed
+  governance_package: G04
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: H03 P06
+  enabled: false
+- id: POL-FOOT-004
+  source_ids:
+  - HS-FOOT-06
+  - HS-FOOT-13
+  - HS-INTEGRITY-09
+  - SOP-VOICE-03
+  - SVF-LINK-02
+  assessment: deterministic
+  assertion: Exact sovereignty statement unless explicit scoped alternative; preserve
+    original
+  governance_package: G06
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: null
+  enabled: false
+- id: POL-FOOT-005
+  source_ids:
+  - HS-FOOT-14
+  - HS-VERSION-01
+  assessment: deterministic
+  assertion: Final update line matches header date; terminal newline permitted; other
+    whitespace held
+  governance_package: G02
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: H09
+  enabled: false
+- id: POL-FOOT-006
+  source_ids:
+  - BUG-FOOTER-01
+  assessment: contextual
+  assertion: Review branding seal against canonical footer; do not add or replace
+    automatically
+  governance_package: G03
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: branding footer conflict
+  enabled: false
+- id: POL-LINK-001
+  source_ids:
+  - HS-LINK-01
+  - HS-INTEGRITY-06
+  - SOP-LINK-01
+  assessment: deterministic
+  assertion: Internal repository links relative; external evidence URLs allowed; exact
+    pinned path resolution; fragments separately held
+  governance_package: G04
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: H04 P06
+  enabled: false
+- id: POL-LINK-002
+  source_ids:
+  - HS-LINK-02
+  - HS-LINK-03
+  assessment: contextual
+  assertion: Review unexplained filenames and functional link descriptions
+  governance_package: G04
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: null
+  enabled: false
+- id: POL-LINK-003
+  source_ids:
+  - SOP-LINK-02
+  - SVF-LINK-01
+  assessment: mixed
+  assertion: Check reciprocal relationships only for relevant rule clusters; do not
+    require all links reciprocal
+  governance_package: G04
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: P06 V06
+  enabled: false
+- id: POL-INDEX-001
+  source_ids:
+  - SOP-LINK-03
+  assessment: mixed
+  assertion: Check relevant index membership after verifying actual index paths and
+    scope
+  governance_package: G04
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: P03 P06
+  enabled: false
+- id: POL-ROUTE-001
+  source_ids:
+  - HS-ROUTE-01
+  - HS-ROUTE-02
+  - HS-ROUTE-03
+  - HS-ROUTE-04
+  - HS-ROUTE-05
+  - HS-ROUTE-06
+  - WTG-ROUTE-L009
+  - WTG-ROUTE-L011
+  - WTG-ROUTE-L012
+  - WTG-ROUTE-L013
+  - WTG-ROUTE-L014
+  - WTG-ROUTE-L015
+  - WTG-ROUTE-L016
+  - WTG-ROUTE-L017
+  - WTG-ROUTE-L018
+  - WTG-ROUTE-L019
+  - WTG-ROUTE-L025
+  - WTG-ROUTE-L026
+  - WTG-ROUTE-L027
+  - WTG-ROUTE-L033
+  - WTG-ROUTE-L034
+  - WTG-ROUTE-L035
+  - WTG-ROUTE-L036
+  - WTG-ROUTE-L037
+  - WTG-ROUTE-L038
+  - WTG-ROUTE-L039
+  - WTG-ROUTE-L042
+  - WTG-ROUTE-L043
+  - WTG-ROUTE-L046
+  - WTG-ROUTE-L047
+  - WTG-ROUTE-L053
+  - WTG-ROUTE-L054
+  - WTG-ROUTE-L055
+  - WTG-ROUTE-L056
+  - WTG-ROUTE-L057
+  - WTG-ROUTE-L058
+  - WTG-ROUTE-L061
+  - WTG-ROUTE-L062
+  - WTG-ROUTE-L063
+  - WTG-ROUTE-L064
+  - WTG-ROUTE-L067
+  - WTG-ROUTE-L068
+  - WTG-ROUTE-L069
+  - WTG-ROUTE-L070
+  - WTG-ROUTE-L073
+  - WTG-ROUTE-L074
+  - WTG-ROUTE-L075
+  - WTG-ROUTE-L076
+  - WTG-ROUTE-L079
+  - WTG-ROUTE-L080
+  - WTG-ROUTE-L081
+  - WTG-ROUTE-L084
+  - WTG-ROUTE-L085
+  - WTG-ROUTE-L086
+  - WTG-ROUTE-L087
+  - WTG-ROUTE-L088
+  - WTG-ROUTE-L094
+  - WTG-ROUTE-L095
+  - WTG-ROUTE-L096
+  - WTG-ROUTE-L097
+  - WTG-ROUTE-L098
+  - WTG-ROUTE-L099
+  - WTG-ROUTE-L105
+  - WTG-ROUTE-L106
+  - WTG-ROUTE-L107
+  - WTG-ROUTE-L108
+  - WTG-ROUTE-L109
+  - WTG-ROUTE-L112
+  - WTG-ROUTE-L113
+  - WTG-ROUTE-L114
+  - WTG-ROUTE-L115
+  - WTG-ROUTE-L116
+  - WTG-ROUTE-L117
+  - WTG-ROUTE-L123
+  - WTG-ROUTE-L124
+  - WTG-ROUTE-L125
+  - WTG-ROUTE-L126
+  - WTG-ROUTE-L133
+  - WTG-ROUTE-L134
+  - WTG-ROUTE-L135
+  - WTG-ROUTE-L136
+  - WTG-ROUTE-L137
+  - WTG-ROUTE-L138
+  - WTG-ROUTE-L139
+  - WTG-ROUTE-L140
+  - WTG-ROUTE-L146
+  - WTG-ROUTE-L147
+  - WTG-ROUTE-L148
+  - WTG-ROUTE-L149
+  - WTG-ROUTE-L150
+  - WTG-ROUTE-L156
+  assessment: contextual
+  assertion: Suggest conceptual route using original questions; verify modern destination;
+    never move files
+  governance_package: G04
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: H03
+  enabled: false
+- id: POL-VERSION-001
+  source_ids:
+  - HS-VERSION-02
+  - HS-VERSION-03
+  - HS-VERSION-04
+  - SOP-VERSION-01
+  - SOP-VERSION-02
+  - SOP-VERSION-03
+  assessment: mixed
+  assertion: Compare revisions for material version change, linked date sync and major
+    revision/deletion record; require history and author judgement
+  governance_package: G05
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: D03
+  enabled: false
+- id: POL-DRAFT-001
+  source_ids:
+  - SCF-META-01
+  - SCF-PURPOSE-01
+  - SCF-FRAGMENT-01
+  - SCF-POLISH-01
+  - SCF-STOP-01
+  assessment: mixed
+  assertion: Recognise top metadata scaffolding and low energy; defer completion checks,
+    preserve fragments; no inferred health status
+  governance_package: G01
+  applicability: resolve profile and lifecycle before evaluation
+  unresolved: review_required
+  hold: profile matrix pending
+  enabled: false
+coverage:
+  mapped:
+  - BUG-FOOTER-01
+  - BUG-RETURN-01
+  - HS-CONST-01
+  - HS-CONST-02
+  - HS-CONST-03
+  - HS-CONST-05
+  - HS-CONST-06
+  - HS-CONST-07
+  - HS-FOOT-01
+  - HS-FOOT-02
+  - HS-FOOT-03
+  - HS-FOOT-04
+  - HS-FOOT-06
+  - HS-FOOT-07
+  - HS-FOOT-08
+  - HS-FOOT-09
+  - HS-FOOT-10
+  - HS-FOOT-11
+  - HS-FOOT-12
+  - HS-FOOT-13
+  - HS-FOOT-14
+  - HS-FOOT-15
+  - HS-INTEGRITY-02
+  - HS-INTEGRITY-03
+  - HS-INTEGRITY-04
+  - HS-INTEGRITY-05
+  - HS-INTEGRITY-06
+  - HS-INTEGRITY-07
+  - HS-INTEGRITY-08
+  - HS-INTEGRITY-09
+  - HS-LINK-01
+  - HS-LINK-02
+  - HS-LINK-03
+  - HS-NAME-01
+  - HS-NAME-02
+  - HS-NAME-03
+  - HS-NAME-04
+  - HS-ROUTE-01
+  - HS-ROUTE-02
+  - HS-ROUTE-03
+  - HS-ROUTE-04
+  - HS-ROUTE-05
+  - HS-ROUTE-06
+  - HS-STAR-01
+  - HS-STAR-02
+  - HS-STAR-04
+  - HS-STAR-05
+  - HS-STAR-06
+  - HS-STAR-07
+  - HS-STRUCT-01
+  - HS-STRUCT-02
+  - HS-STRUCT-03
+  - HS-STRUCT-04
+  - HS-STRUCT-05
+  - HS-STRUCT-07
+  - HS-STRUCT-08
+  - HS-STRUCT-09
+  - HS-STRUCT-10
+  - HS-VERSION-01
+  - HS-VERSION-02
+  - HS-VERSION-03
+  - HS-VERSION-04
+  - SCF-FRAGMENT-01
+  - SCF-META-01
+  - SCF-POLISH-01
+  - SCF-PURPOSE-01
+  - SCF-STOP-01
+  - SOP-LINK-01
+  - SOP-LINK-02
+  - SOP-LINK-03
+  - SOP-STRUCT-01
+  - SOP-STRUCT-02
+  - SOP-STRUCT-03
+  - SOP-VERSION-01
+  - SOP-VERSION-02
+  - SOP-VERSION-03
+  - SOP-VISUAL-01
+  - SOP-VISUAL-02
+  - SOP-VISUAL-03
+  - SOP-VOICE-03
+  - SVF-LINK-01
+  - SVF-LINK-02
+  - VP-REG-01
+  - VP-REG-02
+  - VP-REG-03
+  - VP-REG-04
+  - VP-REG-05
+  - WTG-ROUTE-L009
+  - WTG-ROUTE-L011
+  - WTG-ROUTE-L012
+  - WTG-ROUTE-L013
+  - WTG-ROUTE-L014
+  - WTG-ROUTE-L015
+  - WTG-ROUTE-L016
+  - WTG-ROUTE-L017
+  - WTG-ROUTE-L018
+  - WTG-ROUTE-L019
+  - WTG-ROUTE-L025
+  - WTG-ROUTE-L026
+  - WTG-ROUTE-L027
+  - WTG-ROUTE-L033
+  - WTG-ROUTE-L034
+  - WTG-ROUTE-L035
+  - WTG-ROUTE-L036
+  - WTG-ROUTE-L037
+  - WTG-ROUTE-L038
+  - WTG-ROUTE-L039
+  - WTG-ROUTE-L042
+  - WTG-ROUTE-L043
+  - WTG-ROUTE-L046
+  - WTG-ROUTE-L047
+  - WTG-ROUTE-L053
+  - WTG-ROUTE-L054
+  - WTG-ROUTE-L055
+  - WTG-ROUTE-L056
+  - WTG-ROUTE-L057
+  - WTG-ROUTE-L058
+  - WTG-ROUTE-L061
+  - WTG-ROUTE-L062
+  - WTG-ROUTE-L063
+  - WTG-ROUTE-L064
+  - WTG-ROUTE-L067
+  - WTG-ROUTE-L068
+  - WTG-ROUTE-L069
+  - WTG-ROUTE-L070
+  - WTG-ROUTE-L073
+  - WTG-ROUTE-L074
+  - WTG-ROUTE-L075
+  - WTG-ROUTE-L076
+  - WTG-ROUTE-L079
+  - WTG-ROUTE-L080
+  - WTG-ROUTE-L081
+  - WTG-ROUTE-L084
+  - WTG-ROUTE-L085
+  - WTG-ROUTE-L086
+  - WTG-ROUTE-L087
+  - WTG-ROUTE-L088
+  - WTG-ROUTE-L094
+  - WTG-ROUTE-L095
+  - WTG-ROUTE-L096
+  - WTG-ROUTE-L097
+  - WTG-ROUTE-L098
+  - WTG-ROUTE-L099
+  - WTG-ROUTE-L105
+  - WTG-ROUTE-L106
+  - WTG-ROUTE-L107
+  - WTG-ROUTE-L108
+  - WTG-ROUTE-L109
+  - WTG-ROUTE-L112
+  - WTG-ROUTE-L113
+  - WTG-ROUTE-L114
+  - WTG-ROUTE-L115
+  - WTG-ROUTE-L116
+  - WTG-ROUTE-L117
+  - WTG-ROUTE-L123
+  - WTG-ROUTE-L124
+  - WTG-ROUTE-L125
+  - WTG-ROUTE-L126
+  - WTG-ROUTE-L133
+  - WTG-ROUTE-L134
+  - WTG-ROUTE-L135
+  - WTG-ROUTE-L136
+  - WTG-ROUTE-L137
+  - WTG-ROUTE-L138
+  - WTG-ROUTE-L139
+  - WTG-ROUTE-L140
+  - WTG-ROUTE-L146
+  - WTG-ROUTE-L147
+  - WTG-ROUTE-L148
+  - WTG-ROUTE-L149
+  - WTG-ROUTE-L150
+  - WTG-ROUTE-L156
+  unmapped:
+  - id: HS-NAME-05
+    force: example
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: HS-STRUCT-06
+    force: example
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: HS-LINK-04
+    force: example
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: HS-CONST-04
+    force: example
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: HS-STAR-03
+    force: example
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: HS-FOOT-05
+    force: example
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: HS-VOICE-01
+    force: conditional
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: HS-VOICE-02
+    force: optional
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: HS-VOICE-03
+    force: expected
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: HS-VOICE-04
+    force: expected
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: HS-VOICE-05
+    force: expected
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: HS-INTEGRITY-01
+    force: expected
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: HS-INTEGRITY-10
+    force: expected
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: TN-01
+    force: example
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: TN-02
+    force: example
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: TN-03
+    force: example
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: TN-04
+    force: example
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: TN-05
+    force: example
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: TN-06
+    force: example
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: TN-07
+    force: example
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: TN-08
+    force: example
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: TN-09
+    force: example
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: TN-10
+    force: example
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: VP-NAV-01
+    force: example
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SOP-PURPOSE-01
+    force: context
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SOP-VOICE-01
+    force: mandatory
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SOP-VOICE-02
+    force: mandatory
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SOP-RUN-01
+    force: expected
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SOP-RUN-02
+    force: optional
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SOP-LEGAL-01
+    force: mandatory
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SOP-LEGAL-02
+    force: mandatory
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SOP-LEGAL-03
+    force: mandatory
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SOP-LEGAL-04
+    force: context
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SOP-BOUNDARY-01
+    force: mandatory
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SOP-BOUNDARY-02
+    force: mandatory
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SOP-BOUNDARY-03
+    force: optional
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SOP-BOUNDARY-04
+    force: context
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SOP-FOOT-01
+    force: example
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SVF-PURPOSE-01
+    force: context
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SVF-WORDS-01
+    force: mandatory
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SVF-WORDS-02
+    force: conditional
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SVF-TONE-01
+    force: default
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SVF-TONE-02
+    force: mandatory
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SVF-DUAL-01
+    force: mandatory
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SVF-DUAL-02
+    force: mandatory
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SVF-NEUTRAL-01
+    force: conditional
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SVF-NEUTRAL-02
+    force: default
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SVF-USAGE-01
+    force: mandatory
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SVF-USAGE-02
+    force: context
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SVF-FOOT-01
+    force: example
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SVF-FOOT-02
+    force: example
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SVF-FOOT-03
+    force: example
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: HS-EXAMPLE-01
+    force: example
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: HS-EXAMPLE-02
+    force: example
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: BUG-HEADER-01
+    force: guidance
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: BUG-TABLE-01
+    force: guidance
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: BUG-PAYLOAD-01
+    force: guidance
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: BUG-GRAMMAR-01
+    force: guidance
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: BUG-CORE-01
+    force: guidance
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: BUG-SIGNAL-01
+    force: guidance
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: BUG-SPICE-01
+    force: guidance
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: BUG-WARM-01
+    force: guidance
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: BUG-COOL-01
+    force: guidance
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: BUG-COMPASS-01
+    force: guidance
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SCF-RHYTHM-01
+    force: guidance
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+  - id: SCF-VOICE-01
+    force: guidance
+    disposition: retained for M06.3/M06.4 or example/context reconciliation; not discarded
+holds:
+- No repository writes or workflow enablement.
+- Rule conflicts remain for M03.
+- No tool selection until M05
+- No dependency licensing or security evaluation completed
+- No external rules adopted as Polaris policy
+- No repository modifications
+- No final parser selection; no dependency installation; GFM parity unverified.
+- 'M01.3: live path inventory, GitHub anchor parity, symlinks and external checking
+  untested; ftfy and Lychee documentation only.'
+- 'M01.4: YAML 1.2 scalar parity, resource limits, CI execution and dependency review
+  outstanding.'
+- 'M01.5: recommendations provisional; all original register holds and limitations
+  retained in inheritance register.'
+- README, non-Markdown, governance and template applicability unresolved
+- Dated example uses hyphens despite punctuation restriction
+- Historic routing names require live reconciliation
+- Relative-only wording versus external evidential citations
+- House Style own footer uses ./ instead of README and omits Constellations/Stardust
+- Template placeholders and fixed example dates/depth not production values
+- Palette membership of template symbols requires M02.2
+- Exact heading names versus flexible section names; distinguish body and reserved
+  blocks
+- Meaning of absolute end with trailing newline, date equality and severity not yet
+  defined
+- SOP line 23 literal 🏾 Footer conflicts with own line 80 and House Style 🏮 Footer
+- SOP line 42 names 🧢 Visual Palette; canonical source title 🧿 Visual Palette
+- SOP line 30 literal 🏾en_where_to_go.md differs from own line 89 🏮_where_to_go.md;
+  verify actual path
+- 'Palette-only scope unresolved: SOP itself uses symbols absent from palette; distinguish
+  structural headings, filenames, quotations and constellation selection'
+- Template H1 🪐 absent from palette; no automatic substitution
+- Circular linkage and relevant index membership need live inventory and applicability
+  decisions
+- Ethical flags are review prompts, not findings of wrongdoing; no automatic redaction
+- Manual weekly recommendation versus upload trigger and major edit trigger needs
+  reconciliation
+- 'V01: Explicit neutral-pass scope, duration and evidence of authorisation not defined
+  in source.'
+- 'V02: Dual-register obligation versus explicitly requested forensic-only exception;
+  reconcile precedence.'
+- 'V03: Weekly project-folder placement and rotating environment applicability require
+  operational definition.'
+- 'V04: Drafting Rules own footer uses directory link and lacks Constellations/Stardust;
+  inherited applicability hold.'
+- 'V05: Contextual voice assessments cannot objectively certify fidelity; proposed
+  review boundary.'
+- 'V06: Relevant suppression-mode/counter-nudge links require contextual and repository
+  verification.'
+- 'M02.4: family mapping is not rule deduplication; resolve precedence in M03.'
+- M03.1 recommendations not approved; all 23 holds retained; three additional observations.
+- 'M03.2: all seven packages and proposed precedence awaiting explicit approval; no
+  enforcement.'
+- No commit pinned; branch may change.
+- Declared index paths not exhaustive directory inventory.
+- All eight governance file contents need live verification; three additional sources
+  require coverage review.
+- G01–G07 remain provisional.
+- No writes.
+- Evidence assets and machine infrastructure not sampled; carry to M04.3 or M13.
+- Additional source full rule extraction and precedence reconciliation outstanding
+  before M06.
+- No exhaustive directory inventory, HEAD confirmation, or project/live byte comparison.
+- No live enforcement or writes.
+- Only aggregate tree results retained, not complete path manifest
+- No actual interrupted traversal recovery test
+- No symlink, anchor, binary content, or external link validation
+- Evidence and machine infrastructure content sampling outstanding
+- Additional governance extraction and source byte equality outstanding
+- Versions observed are not production lockfile or security approval
+- Python 3.12 compatibility and OS portability untested
+- Dependency license and vulnerability review pending
+- GFM parity, YAML 1.2 parity, resource limits and recovery tests pending
+- No implementation or installation performed in this allocation
+- Controls are design only; no implementation or adversarial testing performed
+- Retention duration, encryption and access controls depend on deployment and require
+  review
+- Dependency security, CI permissions, resource limits and recovery tests remain outstanding
+- Architecture approval pending; M05.3 acceptance not yet met
+- Dependency metadata inspected only; security, license text and transitive/platform
+  closure not verified
+- No production lockfile, implementation, or installation
+- All inherited holds preserved
+- Additional source raw bytes and exact question excerpts not retained; line references
+  and destination literals retained; full source coverage review before enforcement
+- No executable rules or enforcement
+- All inherited holds retained
+- 'M06.2: assertions are declarative, not executable; profile matrix, severity, schema,
+  source coverage and anchor parity pending.'
+next: M06.3

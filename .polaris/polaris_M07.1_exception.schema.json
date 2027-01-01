@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:polaris:exception:1.0.0",
+  "type": "object",
+  "properties": {
+    "rule_id": {
+      "enum": [
+        "POL-NAME-001",
+        "POL-META-001",
+        "POL-META-002",
+        "POL-STRUCT-001",
+        "POL-STRUCT-002",
+        "POL-STRUCT-003",
+        "POL-CONST-001",
+        "POL-CONST-002",
+        "POL-STAR-001",
+        "POL-STAR-002",
+        "POL-STRUCT-004",
+        "POL-FOOT-001",
+        "POL-FOOT-002",
+        "POL-FOOT-003",
+        "POL-FOOT-004",
+        "POL-FOOT-005",
+        "POL-FOOT-006",
+        "POL-LINK-001",
+        "POL-LINK-002",
+        "POL-LINK-003",
+        "POL-INDEX-001",
+        "POL-ROUTE-001",
+        "POL-VERSION-001",
+        "POL-DRAFT-001",
+        "POL-VOICE-001",
+        "POL-VOICE-002",
+        "POL-VOICE-003",
+        "POL-ETHICS-001",
+        "POL-ETHICS-002",
+        "POL-OPS-001",
+        "POL-OPS-002"
+      ]
+    },
+    "document_scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authorisation_reference": {
+      "type": "string",
+      "minLength": 1
+    },
+    "duration_or_expiry": {
+      "type": "string",
+      "minLength": 1
+    },
+    "review_condition": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "rule_id",
+    "document_scope",
+    "reason",
+    "authorisation_reference",
+    "duration_or_expiry",
+    "review_condition"
+  ],
+  "additionalProperties": false
+}

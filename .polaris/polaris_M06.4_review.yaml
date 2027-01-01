@@ -1,0 +1,357 @@
+allocation: M06.4
+status: verified_explicit_holds
+enabled: false
+repository_write: false
+rules:
+- id: POL-VOICE-001
+  assertion: Preserve phrasing and emphasis; compare original and proposed text; contextual
+    review, not sentiment scoring.
+  source_ids:
+  - HS-VOICE-03
+  - HS-VOICE-04
+  - SOP-VOICE-01
+  - SVF-WORDS-01
+  - SVF-PURPOSE-01
+  assessment: contextual
+  governance_package: G06
+  enabled: false
+  unresolved: review_required
+  automatic_edit: false
+- id: POL-VOICE-002
+  assertion: Preserve irony, grief, humour and subtle undertone without exaggeration;
+    forensic clarity and testimony coexist.
+  source_ids:
+  - HS-VOICE-02
+  - SOP-VOICE-02
+  - SVF-TONE-01
+  - SVF-TONE-02
+  - SVF-DUAL-01
+  - SVF-DUAL-02
+  - SVF-NEUTRAL-02
+  - SCF-VOICE-01
+  assessment: contextual
+  governance_package: G06
+  enabled: false
+  unresolved: review_required
+  automatic_edit: false
+- id: POL-VOICE-003
+  assertion: Neutral or forensic-only pass requires explicit scoped authorisation;
+    preserve original and do not extend permission.
+  source_ids:
+  - HS-VOICE-01
+  - SVF-WORDS-02
+  - SVF-NEUTRAL-01
+  assessment: contextual
+  governance_package: G06
+  enabled: false
+  unresolved: review_required
+  automatic_edit: false
+- id: POL-ETHICS-001
+  assertion: Flag places, businesses and identifiable individuals; assess evidential
+    necessity and exposure or misrepresentation; author decides redaction, anonymisation
+    or context.
+  source_ids:
+  - SOP-LEGAL-01
+  - SOP-LEGAL-02
+  - SOP-LEGAL-03
+  - SOP-LEGAL-04
+  assessment: contextual
+  governance_package: G06
+  enabled: false
+  unresolved: review_required
+  automatic_edit: false
+- id: POL-ETHICS-002
+  assertion: Flag sexualised phrasing in context; assess necessity, distortion, trivialisation
+    or retraumatisation; retain, reword, footnote, remove or mask only with scoped
+    approval.
+  source_ids:
+  - SOP-BOUNDARY-01
+  - SOP-BOUNDARY-02
+  - SOP-BOUNDARY-03
+  - SOP-BOUNDARY-04
+  assessment: contextual
+  governance_package: G06
+  enabled: false
+  unresolved: review_required
+  automatic_edit: false
+- id: POL-OPS-001
+  assertion: Review major edits, uploads and routing passes; manual batch review weekly
+    recommended; automation optional.
+  source_ids:
+  - HS-INTEGRITY-01
+  - HS-INTEGRITY-10
+  - SOP-PURPOSE-01
+  - SOP-RUN-01
+  - SOP-RUN-02
+  assessment: mixed
+  governance_package: G05
+  enabled: false
+  unresolved: review_required
+  automatic_edit: false
+- id: POL-OPS-002
+  assertion: Retain extended drafting guidance and weekly project anchor; verify applicability
+    to current environment.
+  source_ids:
+  - HS-VOICE-05
+  - SVF-USAGE-01
+  - SVF-USAGE-02
+  assessment: mixed
+  governance_package: G05
+  enabled: false
+  unresolved: review_required
+  automatic_edit: false
+coverage:
+  total: 238
+  previous_mapped: 172
+  previous_contextual: 34
+  additional: 32
+  remaining_unallocated: 0
+  dispositions:
+  - id: HS-VOICE-03
+    rule_id: POL-VOICE-001
+    source_obligation: Precision and readability without flattening emotional reality
+  - id: HS-VOICE-04
+    rule_id: POL-VOICE-001
+    source_obligation: Clarity, precision, modularity and Polaris undertone
+  - id: SOP-VOICE-01
+    rule_id: POL-VOICE-001
+    source_obligation: Check alignment with drafting rules
+  - id: SVF-WORDS-01
+    rule_id: POL-VOICE-001
+    source_obligation: Preserve survivor phrasing and emphasis
+  - id: SVF-PURPOSE-01
+    rule_id: POL-VOICE-001
+    source_obligation: Drafting scope and fidelity purpose
+  - id: HS-VOICE-02
+    rule_id: POL-VOICE-002
+    source_obligation: Irony, grief, humour and sharpness may coexist with documentary
+      voice
+  - id: SOP-VOICE-02
+    rule_id: POL-VOICE-002
+    source_obligation: Preserve undertone and avoid unrequested neutralisation
+  - id: SVF-TONE-01
+    rule_id: POL-VOICE-002
+    source_obligation: Subtle bite, irony or humanity in forensic register
+  - id: SVF-TONE-02
+    rule_id: POL-VOICE-002
+    source_obligation: Do not overplay undertone
+  - id: SVF-DUAL-01
+    rule_id: POL-VOICE-002
+    source_obligation: Forensic record and survivor undertone
+  - id: SVF-DUAL-02
+    rule_id: POL-VOICE-002
+    source_obligation: Do not erase anger, humour or grief
+  - id: SVF-NEUTRAL-02
+    rule_id: POL-VOICE-002
+    source_obligation: Default to undertone-true drafts
+  - id: SCF-VOICE-01
+    rule_id: POL-VOICE-002
+    source_obligation: Recover undertone from existing writing
+  - id: HS-VOICE-01
+    rule_id: POL-VOICE-003
+    source_obligation: Do not over-neutralise unless explicitly requested
+  - id: SVF-WORDS-02
+    rule_id: POL-VOICE-003
+    source_obligation: No neutralisation or over-translation without explicit request
+  - id: SVF-NEUTRAL-01
+    rule_id: POL-VOICE-003
+    source_obligation: Forensic-only text only on explicit request
+  - id: SOP-LEGAL-01
+    rule_id: POL-ETHICS-001
+    source_obligation: Flag places, businesses and identifiable individuals
+  - id: SOP-LEGAL-02
+    rule_id: POL-ETHICS-001
+    source_obligation: Review necessity and exposure or misrepresentation
+  - id: SOP-LEGAL-03
+    rule_id: POL-ETHICS-001
+    source_obligation: Project lead decides redaction, anonymisation or contextual
+      note
+  - id: SOP-LEGAL-04
+    rule_id: POL-ETHICS-001
+    source_obligation: Maintain forensic accuracy and avoid unnecessary exposure or
+      defamation risk
+  - id: SOP-BOUNDARY-01
+    rule_id: POL-ETHICS-002
+    source_obligation: Flag sexualised language in humour, metaphor or assault context
+  - id: SOP-BOUNDARY-02
+    rule_id: POL-ETHICS-002
+    source_obligation: Ask about necessity, distortion, trivialisation or retraumatisation
+  - id: SOP-BOUNDARY-03
+    rule_id: POL-ETHICS-002
+    source_obligation: Retain, reword, footnote, remove or mask as context warrants
+  - id: SOP-BOUNDARY-04
+    rule_id: POL-ETHICS-002
+    source_obligation: Protect dignity, narrative integrity and reader safety without
+      erasing testimony
+  - id: HS-INTEGRITY-01
+    rule_id: POL-OPS-001
+    source_obligation: Review major uploads, edits and routing passes
+  - id: HS-INTEGRITY-10
+    rule_id: POL-OPS-001
+    source_obligation: Structural coherence supports survivability, routing and integrity
+  - id: SOP-PURPOSE-01
+    rule_id: POL-OPS-001
+    source_obligation: Recurring checks on major edits or uploads
+  - id: SOP-RUN-01
+    rule_id: POL-OPS-001
+    source_obligation: Manual pass after upload batch; weekly recommended
+  - id: SOP-RUN-02
+    rule_id: POL-OPS-001
+    source_obligation: Optional metadata, cross-link and constellation script
+  - id: HS-VOICE-05
+    rule_id: POL-OPS-002
+    source_obligation: Refer to extended drafting guidance
+  - id: SVF-USAGE-01
+    rule_id: POL-OPS-002
+    source_obligation: Place file in new project folder each week
+  - id: SVF-USAGE-02
+    rule_id: POL-OPS-002
+    source_obligation: Persistent style anchor across named environments
+review_contract:
+  required:
+  - rule_id
+  - path
+  - revision
+  - blob
+  - evidence_locator
+  - context
+  - uncertainty
+  - review_question
+  - proposed_options
+  - author_decision
+  - approval_reference
+  default: review_required
+  distinguish:
+  - testimony
+  - allegation
+  - independently_verified_fact
+  - interpretation
+  - satire
+  prohibited:
+  - automatic neutralisation
+  - automatic redaction
+  - legal certification
+  - automatic publication
+  - treating flags as findings of wrongdoing
+  private_by_default: true
+  original_bytes_preserved: true
+  approval_scope:
+  - exact path
+  - revision
+  - patch digest
+  - operation
+  - expiry or review condition
+  stale_approval: abort and review
+retrieval_regression:
+  observed: Other chat reported file search failure; direct GitHub fetch of first
+    five lines succeeded in this chat
+  path: 🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🧿_Observation_Becomes_Intervention/🛰️_possum_springs_deserves_fibre.md
+  observed_blob: c29224e54662cb26217a2ea6f23a293c8c98f709
+  cause: unknown
+  fallback:
+  - exact path at pinned revision
+  - tree traversal
+  - search then verify pinned path
+  - verified local copy with revision disclosed
+  - manual upload
+  allocations:
+  - M09.1
+  - M09.2
+  - M12.1
+  - M12.3
+  cross_chat_availability: untested
+holds:
+- No repository writes or workflow enablement.
+- Rule conflicts remain for M03.
+- No tool selection until M05
+- No dependency licensing or security evaluation completed
+- No external rules adopted as Polaris policy
+- No repository modifications
+- No final parser selection; no dependency installation; GFM parity unverified.
+- 'M01.3: live path inventory, GitHub anchor parity, symlinks and external checking
+  untested; ftfy and Lychee documentation only.'
+- 'M01.4: YAML 1.2 scalar parity, resource limits, CI execution and dependency review
+  outstanding.'
+- 'M01.5: recommendations provisional; all original register holds and limitations
+  retained in inheritance register.'
+- README, non-Markdown, governance and template applicability unresolved
+- Dated example uses hyphens despite punctuation restriction
+- Historic routing names require live reconciliation
+- Relative-only wording versus external evidential citations
+- House Style own footer uses ./ instead of README and omits Constellations/Stardust
+- Template placeholders and fixed example dates/depth not production values
+- Palette membership of template symbols requires M02.2
+- Exact heading names versus flexible section names; distinguish body and reserved
+  blocks
+- Meaning of absolute end with trailing newline, date equality and severity not yet
+  defined
+- SOP line 23 literal 🏾 Footer conflicts with own line 80 and House Style 🏮 Footer
+- SOP line 42 names 🧢 Visual Palette; canonical source title 🧿 Visual Palette
+- SOP line 30 literal 🏾en_where_to_go.md differs from own line 89 🏮_where_to_go.md;
+  verify actual path
+- 'Palette-only scope unresolved: SOP itself uses symbols absent from palette; distinguish
+  structural headings, filenames, quotations and constellation selection'
+- Template H1 🪐 absent from palette; no automatic substitution
+- Circular linkage and relevant index membership need live inventory and applicability
+  decisions
+- Ethical flags are review prompts, not findings of wrongdoing; no automatic redaction
+- Manual weekly recommendation versus upload trigger and major edit trigger needs
+  reconciliation
+- 'V01: Explicit neutral-pass scope, duration and evidence of authorisation not defined
+  in source.'
+- 'V02: Dual-register obligation versus explicitly requested forensic-only exception;
+  reconcile precedence.'
+- 'V03: Weekly project-folder placement and rotating environment applicability require
+  operational definition.'
+- 'V04: Drafting Rules own footer uses directory link and lacks Constellations/Stardust;
+  inherited applicability hold.'
+- 'V05: Contextual voice assessments cannot objectively certify fidelity; proposed
+  review boundary.'
+- 'V06: Relevant suppression-mode/counter-nudge links require contextual and repository
+  verification.'
+- 'M02.4: family mapping is not rule deduplication; resolve precedence in M03.'
+- M03.1 recommendations not approved; all 23 holds retained; three additional observations.
+- 'M03.2: all seven packages and proposed precedence awaiting explicit approval; no
+  enforcement.'
+- No commit pinned; branch may change.
+- Declared index paths not exhaustive directory inventory.
+- All eight governance file contents need live verification; three additional sources
+  require coverage review.
+- G01–G07 remain provisional.
+- No writes.
+- Evidence assets and machine infrastructure not sampled; carry to M04.3 or M13.
+- Additional source full rule extraction and precedence reconciliation outstanding
+  before M06.
+- No exhaustive directory inventory, HEAD confirmation, or project/live byte comparison.
+- No live enforcement or writes.
+- Only aggregate tree results retained, not complete path manifest
+- No actual interrupted traversal recovery test
+- No symlink, anchor, binary content, or external link validation
+- Evidence and machine infrastructure content sampling outstanding
+- Additional governance extraction and source byte equality outstanding
+- Versions observed are not production lockfile or security approval
+- Python 3.12 compatibility and OS portability untested
+- Dependency license and vulnerability review pending
+- GFM parity, YAML 1.2 parity, resource limits and recovery tests pending
+- No implementation or installation performed in this allocation
+- Controls are design only; no implementation or adversarial testing performed
+- Retention duration, encryption and access controls depend on deployment and require
+  review
+- Dependency security, CI permissions, resource limits and recovery tests remain outstanding
+- Architecture approval pending; M05.3 acceptance not yet met
+- Dependency metadata inspected only; security, license text and transitive/platform
+  closure not verified
+- No production lockfile, implementation, or installation
+- All inherited holds preserved
+- Additional source raw bytes and exact question excerpts not retained; line references
+  and destination literals retained; full source coverage review before enforcement
+- No executable rules or enforcement
+- All inherited holds retained
+- 'M06.2: assertions are declarative, not executable; profile matrix, severity, schema,
+  source coverage and anchor parity pending.'
+- Profile matrix provisional; candidate is not enabled; non-Markdown exclusions conditional
+  on confirmed profile and format.
+- No exception authorisations created.
+- Palette discrepancies and all inherited holds retained.
+- Full source coverage and live applicability still outstanding.
+next: M07.1
