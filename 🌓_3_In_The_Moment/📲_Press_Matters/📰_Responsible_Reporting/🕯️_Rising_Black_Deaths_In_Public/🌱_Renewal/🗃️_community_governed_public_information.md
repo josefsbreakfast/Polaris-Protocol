@@ -187,18 +187,17 @@ community governance, civic technology, public information, documentary stewards
 > 📡 Cross-references:
 >
 > - [Mapping What Institutions Miss](./🗺️_mapping_what_institutions_miss.md) — *documentary foundations and methodological limitations*
-> - [Public Participation And The Right To Question](../../⛓️‍💥_Liberation/🗣️_public_participation_and_the_right_to_question.md) — *community agency and administrative burden*
-> - [Children, Parents, Families And Communities](../../⛓️‍💥_Liberation/🫂_children_parents_families_and_communities.md) — *family autonomy and continuing support*
+> - [Public Participation And The Right To Question](../⛓️‍💥_Liberation/🗣️_public_participation_and_the_right_to_question.md) — *community agency and administrative burden*
+> - [Children, Parents, Families And Communities](../⛓️‍💥_Liberation/🫂_children_parents_families_and_communities.md) — *family autonomy and continuing support*
 >
 > 🏮 Return To:
 >
-> - [Constructive Civic Technology](./README.md) — *1up; scheduled*
-> - [Renewal](../README.md) — *2up; scheduled*
-> - [Rising Black Deaths In Public](../../README.md) — *3up*
-> - [Responsible Reporting](../../../README.md) — *4up*
-> - [Press Matters](../../../../README.md) — *5up*
-> - [In The Moment](../../../../../README.md) — *6up*
-> - [🌌 Polaris Protocol — Root](../../../../../../README.md) — *root*
+> - [🌱 Renewal](./README.md) — *1up*
+> - [🕯️ Rising Black Deaths In Public](../README.md) — *2up*
+> - [📰 Responsible Reporting](../../README.md) — *3up*
+> - [📲 Press Matters](../../../README.md) — *4up*
+> - [🌓 In The Moment](../../../../README.md) — *5up*
+> - [🌌 Polaris Protocol — Root](../../../../../README.md) — *root*
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 

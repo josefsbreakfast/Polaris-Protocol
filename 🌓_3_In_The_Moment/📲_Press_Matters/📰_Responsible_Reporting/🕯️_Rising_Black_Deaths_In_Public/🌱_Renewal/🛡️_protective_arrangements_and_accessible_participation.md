@@ -112,15 +112,17 @@ bereaved family support, witness protection, accessible participation, independe
 > 📡 Cross-references:
 >
 > - [⚖️ Independent Review And National Investigative Standards](./⚖️_independent_review_and_national_investigative_standards.md)
-> - [📹 Visibility, Detection And Intervention](../📹_Visibility_Detection_And_Intervention/📹_visibility_detection_and_intervention.md)
-> - [🩺 If It Is Suicide The Story Changes](../📰_Responsible_Reporting/🩺_if_it_is_suicide_the_story_changes.md)
+> - [📹 Visibility, Detection And Intervention](./📹_visibility_detection_and_intervention.md)
+> - [🩺 If It Is Suicide The Story Changes](./🩺_if_it_is_suicide_the_story_changes.md)
 >
 > 🏮 Return To:
 >
-> - [Institutional Reform](./README.md) — *1up*
-> - [Renewal](../README.md) — *2up*
-> - [Rising Black Deaths In Public](../../README.md) — *3up*
-> - [🌌 Polaris Protocol — Root](../../../../../../README.md) — *root*
+> - [🌱 Renewal](./README.md) — *1up*
+> - [🕯️ Rising Black Deaths In Public](../README.md) — *2up*
+> - [📰 Responsible Reporting](../../README.md) — *3up*
+> - [📲 Press Matters](../../../README.md) — *4up*
+> - [🌓 In The Moment](../../../../README.md) — *5up*
+> - [🌌 Polaris Protocol — Root](../../../../../README.md) — *root*
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 

@@ -133,17 +133,16 @@ institutional reform, medicolegal investigation, forensic capacity, workforce pl
 >
 > - [⚖️ Independent Review And National Investigative Standards](./⚖️_independent_review_and_national_investigative_standards.md) — *investigative requirements*
 > - [🛡️ Protective Arrangements And Accessible Participation](./🛡️_protective_arrangements_and_accessible_participation.md) — *protective service requirements*
-> - [🔏 Evidential Integrity In The Age Of Synthetic Media](../🧬_Emerging_Criminal_And_Technological_Risks/🔏_evidential_integrity_in_the_age_of_synthetic_media.md) — *documentary infrastructure*
+> - [🔏 Evidential Integrity In The Age Of Synthetic Media](./🔏_evidential_integrity_in_the_age_of_synthetic_media.md) — *documentary infrastructure*
 >
 > 🏮 Return To:
 >
-> - [Institutional Reform](./README.md) — *1up*
-> - [Renewal](../README.md) — *2up*
-> - [Rising Black Deaths In Public](../../README.md) — *3up*
-> - [Responsible Reporting](../../../README.md) — *4up*
-> - [Press Matters](../../../../README.md) — *5up*
-> - [In The Moment](../../../../../README.md) — *6up*
-> - [🌌 Polaris Protocol — Root](../../../../../../README.md) — *root*
+> - [🌱 Renewal](./README.md) — *1up*
+> - [🕯️ Rising Black Deaths In Public](../README.md) — *2up*
+> - [📰 Responsible Reporting](../../README.md) — *3up*
+> - [📲 Press Matters](../../../README.md) — *4up*
+> - [🌓 In The Moment](../../../../README.md) — *5up*
+> - [🌌 Polaris Protocol — Root](../../../../../README.md) — *root*
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 

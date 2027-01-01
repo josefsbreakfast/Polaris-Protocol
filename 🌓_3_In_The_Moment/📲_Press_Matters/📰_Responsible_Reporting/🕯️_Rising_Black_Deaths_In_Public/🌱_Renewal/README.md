@@ -12,14 +12,63 @@ Black communities have long undertaken the labour of documenting injustice, pres
 
 ## ✨ Workstream Directory
 
-| Workstream | Purpose |
-|---|---|
-| [🗺️ Constructive Civic Technology](./🗺️_Constructive_Civic_Technology/README.md) | Community documentation, provenance, stewardship and sustainable public information. |
-| [🧬 Emerging Criminal And Technological Risks](./🧬_Emerging_Criminal_And_Technological_Risks/README.md) | Emerging harms, synthetic media, independent examination and evidential integrity. |
-| [📹 Visibility, Detection And Intervention](./📹_Visibility_Detection_And_Intervention/README.md) | Accessible emergency communications, appropriate intervention and continuing support. |
-| [📰 Responsible Reporting](./📰_Responsible_Reporting/README.md) | Public health context, documentary responsibility and scrutiny beyond the news cycle. |
-| [🏛️ Congressional Oversight](./🏛️_Congressional_Oversight/README.md) | Hearings, correspondence, GAO, inspectors general and continuing corrective accountability. |
-| [🛠️ Institutional Reform](./🛠️_Institutional_Reform/README.md) | Independent review, protective participation, funded capability and equitable assurance. |
+All twelve Renewal manuscripts are now directly inside this folder. The thematic sequence below preserves the orientation previously supplied by six workstream READMEs, without recreating their child folders.
+
+### 🗺️ Constructive Civic Technology
+
+- [🗺️ Mapping What Institutions Miss](./🗺️_mapping_what_institutions_miss.md)
+- [🗃️ Community-Governed Public Information](./🗃️_community_governed_public_information.md)
+
+Independent civic documentation makes dispersed records discoverable without claiming the authority of an official investigation. The first node examines mapping, missingness, attribution and the distinction between documented cases and incidence. The second addresses community stewardship, consent, differentiated access, provenance, corrections and maintenance. Historical continuity is context for inquiry, not proof about an individual contemporary death.
+
+**Research retained:** CT-R01–R14; CT-P01–P12: project attribution and methodology, correction histories, family consent, accessibility, privacy, funding and independent validation.
+
+### 🧬 Emerging Criminal And Technological Risks
+
+- [🧬 Emerging Criminal And Technological Risks](./🧬_emerging_criminal_and_technological_risks.md)
+- [🔏 Evidential Integrity In The Age Of Synthetic Media](./🔏_evidential_integrity_in_the_age_of_synthetic_media.md)
+
+The first node distinguishes documented harms, demonstrated capabilities, plausible risks and hypotheses; the second specifies preservation, provenance, examination, corroboration and opportunities for independent challenge. A capability does not establish its use in a particular case; a valid provenance credential or hash does not certify factual accuracy. Safeguards should not default to indiscriminate surveillance.
+
+**Research retained:** TR-R01–R16; TR-P01–P13: differential exposure, applicable law, forensic standards, detection reliability, institutional controls and specialist assurance.
+
+### 📹 Visibility, Detection And Intervention
+
+- [📹 Visibility, Detection And Intervention](./📹_visibility_detection_and_intervention.md)
+
+Visibility, detection, recognition, escalation, intervention, continuity and outcome are separate proposed stages. An answered call is not necessarily an accessible or suitable response; a referral does not prove completion. Independent evaluation must examine access, service suitability, handovers, rights, distribution and sustained outcomes without asserting retrospective preventability.
+
+**Research retained:** VI-R01–R10; VI-P01–P10: jurisdictional access, EMS disparities, rural and tribal services, detection validation, privacy and longitudinal outcomes.
+
+### 📰 Responsible Reporting
+
+- [🩺 If It Is Suicide The Story Changes](./🩺_if_it_is_suicide_the_story_changes.md)
+- [📣 Sensationalism Is Not Scrutiny](./📣_sensationalism_is_not_scrutiny.md)
+
+Classification is not an account of causes or preventability. Public health context, racial trauma, access to services, attribution and family autonomy should inform the reporting of sensitive deaths. Documentary preservation is different from repeated public exposure. Editorial intensity, engagement and revenue cannot replace evidence, corrections or continuing institutional scrutiny. Companion parent-level nodes: [🫂 Reassurance Requires Evidence](../🫂_reassurance_requires_evidence.md) and [🧭 What Good Reporting Would Ask](../🧭_what_good_reporting_would_ask.md).
+
+**Research retained:** RR-R01–R17; RR-P01–P13: suicide reporting guidance, mortality classification, disaggregated research, Black-led prevention, consent, correction histories and indicator testing.
+
+### 🏛️ Congressional Oversight
+
+- [🏛️ Congressional Oversight And Continuing Accountability](./🏛️_congressional_oversight_and_continuing_accountability.md)
+
+A hearing is an event; oversight requires follow-through. Congressional committees, GAO, inspectors general and implementing institutions have distinct legal roles. The proposed documentary chain tracks questions, findings, commitments, resourcing, implementation, verification and outcomes. The adopted rules and jurisdiction of the 120th Congress remain subject to verification.
+
+**Research retained:** CO-R01–R10; CO-P01–P08: congressional rules, procedure, agency audit history, appropriations constraints, witness safeguards and item-level Justice reconciliation.
+
+### 🛠️ Institutional Reform
+
+- [⚖️ Independent Review And National Investigative Standards](./⚖️_independent_review_and_national_investigative_standards.md)
+- [🛡️ Protective Arrangements And Accessible Participation](./🛡️_protective_arrangements_and_accessible_participation.md)
+- [🏗️ Institutional Capacity And Implementation](./🏗️_institutional_capacity_and_implementation.md)
+- [🧮 National Equitable Institutional Performance And Assurance Framework](./🧮_national_equitable_institutional_performance_and_assurance_framework.md)
+
+The four manuscripts connect twelve proposed investigative functions, ten protective service requirements, eleven expenditure families, eight readiness gates and twelve assurance domains. Distinguish investigation from review, referral from meaningful participation, statutory obligations from proposed frameworks, and reported implementation from verified outcomes. REN-17 remains the designated financial interface so shared costs are not counted repeatedly; independent review, advocacy and community stewardship retain their autonomy.
+
+**Research retained:** IR-R01–R46; IR-P01–P17: jurisdiction and tribal authority, standards and review powers, family safeguards, baseline capacity, funding, equity measures and community/specialist validation.
+
+The original six workstream README texts are preserved verbatim as historical planning context in the consolidated [notes.txt](./notes.txt). Their obsolete directory links are archival, not live navigation.
 
 ## 🧿 From Recognition To Protection
 
@@ -52,7 +101,7 @@ The institutional reform workstream proposes twelve minimum investigative functi
 
 The first-round programme routes 113 Renewal objectives across six workstreams: 44 have drafting-level support and 69 have partial coverage. Seventy-three residual research families remain, alongside inherited Justice and Liberation obligations and nine Proxy Fracture annotation families. These counts describe different units and are not a deduplicated total. The original 131-task crosswalk remains unresolved.
 
-The proposed architectures require independent legal, forensic, clinical, financial, accessibility and community assurance. Publication development does not establish individual causation, certify existing institutional performance or release outstanding evidential obligations. The consolidated [research notes](./notes.txt) are scheduled for the next pass.
+The proposed architectures require independent legal, forensic, clinical, financial, accessibility and community assurance. Publication development does not establish individual causation, certify existing institutional performance or release outstanding evidential obligations. The consolidated [research notes](./notes.txt) preserve residual research and inherited obligations for a separately authorised subsequent round.
 
 ---
 

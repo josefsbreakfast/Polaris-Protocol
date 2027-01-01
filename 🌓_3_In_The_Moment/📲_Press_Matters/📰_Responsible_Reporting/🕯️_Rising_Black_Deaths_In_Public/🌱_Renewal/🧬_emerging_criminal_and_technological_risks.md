@@ -160,18 +160,17 @@ synthetic media, impersonation, technological risk, algorithmic discrimination, 
 
 > 📡 Cross-references:
 >
-> - [Structural Violence And Unequal Protection](../../⛓️‍💥_Liberation/⚖️_structural_violence_and_unequal_protection.md) — *unequal exposure and protective effectiveness*
-> - [Complainants, Witnesses And Retaliation](../../⛓️‍💥_Liberation/🛡️_complainants_witnesses_and_retaliation.md) — *participation and protective requirements*
+> - [Structural Violence And Unequal Protection](../⛓️‍💥_Liberation/⚖️_structural_violence_and_unequal_protection.md) — *unequal exposure and protective effectiveness*
+> - [Complainants, Witnesses And Retaliation](../⛓️‍💥_Liberation/🛡️_complainants_witnesses_and_retaliation.md) — *participation and protective requirements*
 >
 > 🏮 Return To:
 >
-> - [Emerging Criminal And Technological Risks](./README.md) — *1up; scheduled*
-> - [Renewal](../README.md) — *2up; scheduled*
-> - [Rising Black Deaths In Public](../../README.md) — *3up*
-> - [Responsible Reporting](../../../README.md) — *4up*
-> - [Press Matters](../../../../README.md) — *5up*
-> - [In The Moment](../../../../../README.md) — *6up*
-> - [🌌 Polaris Protocol — Root](../../../../../../README.md) — *root*
+> - [🌱 Renewal](./README.md) — *1up*
+> - [🕯️ Rising Black Deaths In Public](../README.md) — *2up*
+> - [📰 Responsible Reporting](../../README.md) — *3up*
+> - [📲 Press Matters](../../../README.md) — *4up*
+> - [🌓 In The Moment](../../../../README.md) — *5up*
+> - [🌌 Polaris Protocol — Root](../../../../../README.md) — *root*
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 

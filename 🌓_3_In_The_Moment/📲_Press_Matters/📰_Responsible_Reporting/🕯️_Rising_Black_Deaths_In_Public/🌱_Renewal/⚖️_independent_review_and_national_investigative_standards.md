@@ -127,19 +127,18 @@ medicolegal death investigation, independent review, national investigative stan
 
 > 📡 Cross-references:
 >
-> - [⚖️ Justice](../../⚖️_Justice/) — *existing obligations and investigative scrutiny*
-> - [🗣️ Public Participation And The Right To Question](../../⛓️‍💥_Liberation/🗣️_public_participation_and_the_right_to_question.md) — *meaningful participation*
-> - [🔏 Evidential Integrity In The Age Of Synthetic Media](../🧬_Emerging_Criminal_And_Technological_Risks/🔏_evidential_integrity_in_the_age_of_synthetic_media.md) — *evidential assurance*
+> - [⚖️ Justice](../⚖️_Justice/) — *existing obligations and investigative scrutiny*
+> - [🗣️ Public Participation And The Right To Question](../⛓️‍💥_Liberation/🗣️_public_participation_and_the_right_to_question.md) — *meaningful participation*
+> - [🔏 Evidential Integrity In The Age Of Synthetic Media](./🔏_evidential_integrity_in_the_age_of_synthetic_media.md) — *evidential assurance*
 >
 > 🏮 Return To:
 >
-> - [Institutional Reform](./README.md) — *1up*
-> - [Renewal](../README.md) — *2up*
-> - [Rising Black Deaths In Public](../../README.md) — *3up*
-> - [Responsible Reporting](../../../README.md) — *4up*
-> - [Press Matters](../../../../README.md) — *5up*
-> - [In The Moment](../../../../../README.md) — *6up*
-> - [🌌 Polaris Protocol — Root](../../../../../../README.md) — *root*
+> - [🌱 Renewal](./README.md) — *1up*
+> - [🕯️ Rising Black Deaths In Public](../README.md) — *2up*
+> - [📰 Responsible Reporting](../../README.md) — *3up*
+> - [📲 Press Matters](../../../README.md) — *4up*
+> - [🌓 In The Moment](../../../../README.md) — *5up*
+> - [🌌 Polaris Protocol — Root](../../../../../README.md) — *root*
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 

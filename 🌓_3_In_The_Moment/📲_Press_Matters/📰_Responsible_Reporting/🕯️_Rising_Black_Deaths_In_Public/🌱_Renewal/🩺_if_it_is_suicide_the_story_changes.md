@@ -130,17 +130,19 @@ Black suicide prevention, responsible reporting, medicolegal classification, rac
 
 > 📡 Cross-references:
 >
-> - [Racial Trauma And Psychological Consequences](../../⛓️‍💥_Liberation/🧠_racial_trauma_and_psychological_consequences.md)
-> - [Children, Parents, Families And Communities](../../⛓️‍💥_Liberation/🫂_children_parents_families_and_communities.md)
-> - [Reassurance Requires Evidence](../../🫂_reassurance_requires_evidence.md)
-> - [What Good Reporting Would Ask](../../🧭_what_good_reporting_would_ask.md)
+> - [Racial Trauma And Psychological Consequences](../⛓️‍💥_Liberation/🧠_racial_trauma_and_psychological_consequences.md)
+> - [Children, Parents, Families And Communities](../⛓️‍💥_Liberation/🫂_children_parents_families_and_communities.md)
+> - [Reassurance Requires Evidence](../🫂_reassurance_requires_evidence.md)
+> - [What Good Reporting Would Ask](../🧭_what_good_reporting_would_ask.md)
 >
 > 🏮 Return To:
 >
-> - [Responsible Reporting](./README.md) — *1up*
-> - [Renewal](../README.md) — *2up*
-> - [Rising Black Deaths In Public](../../README.md) — *3up*
-> - [🌌 Polaris Protocol — Root](../../../../../../README.md) — *root*
+> - [🌱 Renewal](./README.md) — *1up*
+> - [🕯️ Rising Black Deaths In Public](../README.md) — *2up*
+> - [📰 Responsible Reporting](../../README.md) — *3up*
+> - [📲 Press Matters](../../../README.md) — *4up*
+> - [🌓 In The Moment](../../../../README.md) — *5up*
+> - [🌌 Polaris Protocol — Root](../../../../../README.md) — *root*
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 

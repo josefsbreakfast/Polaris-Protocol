@@ -174,18 +174,17 @@ synthetic media, digital evidence, provenance, authentication, chain of custody,
 > 📡 Cross-references:
 >
 > - [Emerging Criminal And Technological Risks](./🧬_emerging_criminal_and_technological_risks.md) — *companion risk architecture*
-> - [Complainants, Witnesses And Retaliation](../../⛓️‍💥_Liberation/🛡️_complainants_witnesses_and_retaliation.md) — *protective participation*
-> - [Public Participation And The Right To Question](../../⛓️‍💥_Liberation/🗣️_public_participation_and_the_right_to_question.md) — *accessible challenge*
+> - [Complainants, Witnesses And Retaliation](../⛓️‍💥_Liberation/🛡️_complainants_witnesses_and_retaliation.md) — *protective participation*
+> - [Public Participation And The Right To Question](../⛓️‍💥_Liberation/🗣️_public_participation_and_the_right_to_question.md) — *accessible challenge*
 >
 > 🏮 Return To:
 >
-> - [Emerging Criminal And Technological Risks](./README.md) — *1up; scheduled*
-> - [Renewal](../README.md) — *2up; scheduled*
-> - [Rising Black Deaths In Public](../../README.md) — *3up*
-> - [Responsible Reporting](../../../README.md) — *4up*
-> - [Press Matters](../../../../README.md) — *5up*
-> - [In The Moment](../../../../../README.md) — *6up*
-> - [🌌 Polaris Protocol — Root](../../../../../../README.md) — *root*
+> - [🌱 Renewal](./README.md) — *1up*
+> - [🕯️ Rising Black Deaths In Public](../README.md) — *2up*
+> - [📰 Responsible Reporting](../../README.md) — *3up*
+> - [📲 Press Matters](../../../README.md) — *4up*
+> - [🌓 In The Moment](../../../../README.md) — *5up*
+> - [🌌 Polaris Protocol — Root](../../../../../README.md) — *root*
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 

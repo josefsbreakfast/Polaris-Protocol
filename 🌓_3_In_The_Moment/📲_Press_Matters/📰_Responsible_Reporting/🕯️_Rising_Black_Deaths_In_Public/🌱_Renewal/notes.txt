@@ -364,3 +364,406 @@ REN-P09 Empirical validation.
 REN-P10 Comparative research.
 
 NEXT: Pass 40 final local integrity audit and publication bundle. Do not initiate a second research round.
+
+
+==============================================================================
+ARCHIVED FIRST-ROUND WORKSTREAM README CONTEXT — HISTORICAL, NOT ACTIVE ROUTING
+==============================================================================
+
+The following six workstream README documents are preserved verbatim from the completed first-round bundle. Their former links, folder-relative paths and passage-specific status language belong to the 2027-01-01 nested layout and MUST NOT be treated as current GitHub navigation. The active flat-layout index and manuscript links are in 🌱 Renewal/README.md. All residual research identifiers remain live obligations.
+
+
+------------------------------------------------------------------------------
+ARCHIVED ORIGINAL: 🏛️_Congressional_Oversight/README.md
+------------------------------------------------------------------------------
+# 🏛️ Congressional Oversight
+**First created:** 2027-01-01 | **Last updated:** 2027-01-01  
+*Continuing scrutiny, corrective action and independently examinable outcomes.*
+
+---
+
+## 🛰️ Orientation
+
+A hearing is an event; accountability is a continuing function. This workstream builds on Justice's historical scrutiny without reopening its case research. It proposes a documentary route from an identified deficiency through scrutiny, findings, corrective action, resourced implementation, independent verification and outcome evaluation.
+
+## ✨ Publication Directory
+
+| Manuscript | Function |
+|---|---|
+| [🏛️ Congressional Oversight And Continuing Accountability](./🏛️_congressional_oversight_and_continuing_accountability.md) | Connects hearings, correspondence, GAO, inspectors general and appropriations to continuing accountability. |
+
+## 🧿 Reading The Workstream
+
+Congressional committees, GAO, inspectors general and implementing institutions have distinct responsibilities. Their records should be connected without treating a recommendation as a binding order or a committee finding as a judicial determination. Appropriations scrutiny should distinguish authorisation, appropriation, obligation, outlay and actual service delivery.
+
+The proposed correspondence and recommendation registers preserve unanswered questions, jurisdictional limits, evidence and subsequent dispositions. Reported implementation is distinct from verified implementation and evaluated effectiveness. Families should not have to sustain a permanent campaign to maintain institutional memory.
+
+The 120th Congress's adopted rules and committee jurisdiction require confirmation. No specific committee routing or correspondence is authorised here. Connect the proposed lifecycle to [Institutional Reform](../🛠️_Institutional_Reform/README.md) for operational capacity and independent assurance.
+
+## 🔬 Evidence Boundaries And Continuing Research
+
+CO-R01–R10 and CO-P01–P08 remain retained. The Pass 18 register identifies outstanding adopted rules, detailed procedure, agency-specific audit and recommendation histories, appropriations constraints, continuity, witness protection and accessibility, evaluation and item-level Justice reconciliation. The original Justice matrices remain outstanding. External references are inherited, not freshly audited.
+
+These first-round publications retain outstanding obligations for a subsequent authorised research programme.
+
+---
+
+## 🌌 Constellations
+🏛️ ⚖️ 🧮 — Continuing institutional accountability and protective capability.
+
+---
+
+## ✨ Stardust
+congressional oversight, GAO, inspectors general, appropriations, corrective action, institutional memory
+
+---
+
+## 🏮 Footer
+
+*Congressional Oversight* is a living workstream of the **Polaris Protocol**. It provides a navigational and conceptual route through Renewal.
+
+> 🏮 Return To:
+>
+> - [Renewal](../README.md) — *1up; scheduled*
+> - [Rising Black Deaths In Public](../../README.md) — *2up*
+> - [Responsible Reporting](../../../README.md) — *3up*
+> - [Press Matters](../../../../README.md) — *4up*
+> - [In The Moment](../../../../../README.md) — *5up*
+> - [🌌 Polaris Protocol — Root](../../../../../../README.md) — *root*
+
+*Survivor authorship is sovereign. Containment is never neutral.*
+
+_Last updated: 2027-01-01_
+
+
+
+------------------------------------------------------------------------------
+ARCHIVED ORIGINAL: 📰_Responsible_Reporting/README.md
+------------------------------------------------------------------------------
+# 📰 Responsible Reporting
+**First created:** 2027-01-01 | **Last updated:** 2027-01-01  
+*Documentary integrity, public health context and continuing scrutiny.*
+
+---
+
+## 🛰️ Orientation
+
+Reporting should make institutional questions intelligible without turning the people affected into consumable spectacle. This workstream connects careful reporting of disputed or sensitive deaths with continuing scrutiny of institutional responsibilities.
+
+## ✨ Publication Directory
+
+| Manuscript | Function |
+|---|---|
+| [🩺 If It Is Suicide The Story Changes](./🩺_if_it_is_suicide_the_story_changes.md) | Distinguishes classification from explanation and considers Black suicide, racial trauma, access to care and prevention. |
+| [📣 Sensationalism Is Not Scrutiny](./📣_sensationalism_is_not_scrutiny.md) | Examines documentary purpose, repeated exposure, commercial incentives, family autonomy and continuing editorial accountability. |
+| [🫂 Reassurance Requires Evidence](../../🫂_reassurance_requires_evidence.md) | Existing parent publication; retained in its original location. |
+| [🧭 What Good Reporting Would Ask](../../🧭_what_good_reporting_would_ask.md) | Existing parent publication; retained in its original location. |
+
+## 🧿 Reading The Workstream
+
+An attributed determination is not a complete explanation of the circumstances surrounding a death. Reporting should distinguish official findings, unresolved questions, attributed disagreements and independently established facts. Population-level evidence cannot establish individual causation. Public health context should inform prevention and scrutiny without graphic detail or speculation about individual motives.
+
+Documentary preservation and public circulation are separate decisions. Legitimate evidence can be preserved without requiring repeated public exposure. Families should be able to disengage without losing access to institutional accountability. Attention, engagement and revenue are not substitutes for verification, corrections or follow-up.
+
+Candidate editorial assurance measures cover attribution, uncertainty, separation of reporting and commentary, accessibility, corrections, follow-up, sensitive information, support information, expertise and corrective action. These require validation. The two parent publications are navigational cross-references, not newly reviewed manuscripts.
+
+## 🔬 Evidence Boundaries And Continuing Research
+
+RR-R01–R17 and RR-P01–P13 remain retained. Outstanding work includes guidance reconciliation, mortality classification, disaggregated epidemiology, racial trauma, help-seeking, Black-led prevention, bereavement, representation, commercial distribution, consent, corrections, indicator validation and parent manuscript reconciliation. The standalone W03 register is unavailable locally; the two manuscripts and their checkpoints are the immediate documentary basis.
+
+These are first-round publications, not completed specialist assurance. Outstanding obligations remain allocated to a subsequent authorised research programme.
+
+---
+
+## 🌌 Constellations
+📰 🕯️ 🧿 — Protective capability and accountable information.
+
+---
+
+## ✨ Stardust
+responsible reporting, Black suicide, documentary integrity, editorial accountability, family autonomy, continuing scrutiny
+
+---
+
+## 🏮 Footer
+
+*Responsible Reporting* is a living workstream of the **Polaris Protocol**. It contributes a navigational and conceptual route through Renewal.
+
+> 🏮 Return To:
+>
+> - [Renewal](../README.md) — *1up; scheduled*
+> - [Rising Black Deaths In Public](../../README.md) — *2up*
+> - [Responsible Reporting](../../../README.md) — *3up*
+> - [Press Matters](../../../../README.md) — *4up*
+> - [In The Moment](../../../../../README.md) — *5up*
+> - [🌌 Polaris Protocol — Root](../../../../../../README.md) — *root*
+
+*Survivor authorship is sovereign. Containment is never neutral.*
+
+_Last updated: 2027-01-01_
+
+
+
+------------------------------------------------------------------------------
+ARCHIVED ORIGINAL: 📹_Visibility_Detection_And_Intervention/README.md
+------------------------------------------------------------------------------
+# 📹 Visibility, Detection And Intervention
+**First created:** 2027-01-01 | **Last updated:** 2027-01-01  
+*Recognition, accessible response and continuing protective capability.*
+
+---
+
+## 🛰️ Orientation
+
+Being visible to an institution is not the same as receiving protection. This workstream examines the transitions between a request for assistance, its receipt and recognition, escalation, suitable intervention and continuing support. Each transition requires its own capability and assurance.
+
+## ✨ Publication Directory
+
+| Manuscript | Function |
+|---|---|
+| [📹 Visibility, Detection And Intervention](./📹_visibility_detection_and_intervention.md) | Develops a protective chain, accessible emergency communications, appropriate response, confirmed handovers and outcome assessment. |
+
+## 🧿 Reading The Workstream
+
+Visibility → detection → recognition → escalation → intervention → continuity → outcome is a proposed analytical chain, not a validated causal model. A recorded contact does not establish that a service understood the need or had the authority and resources to respond. A referral is not completion unless responsibility and the next steps are established.
+
+Emergency communications, clinical and community response, and technology-assisted detection require distinct assessments. Speed alone cannot establish suitability. Existing communication pathways should be made accessible before additional monitoring is considered. Community provision should be properly resourced rather than used to transfer public responsibilities to unpaid families.
+
+The proposed measures examine accessibility, recognition, response availability, timeliness, suitability, handovers, continuing care, participant experience, rights, distribution, independent review and sustained outcomes. These are candidates for the [institutional assurance framework](../🛠️_Institutional_Reform/🧮_national_equitable_institutional_performance_and_assurance_framework.md), not validated targets.
+
+## 🔬 Evidence Boundaries And Continuing Research
+
+VI-R01–R10 and VI-P01–P10 are retained. Jurisdictional accessibility, emergency medical disparities, rural and tribal coverage, application-specific detection validation, comparative response models, handovers, privacy law and longitudinal outcomes require further examination. The Pass 16 register is available and has been inspected; its external source leads have not been freshly verified. No individual death is assessed as preventable here.
+
+These are first-round publications, not completed specialist assurance. Outstanding obligations remain allocated to a subsequent authorised research programme.
+
+---
+
+## 🌌 Constellations
+📹 🛡️ 🧿 — Protective capability and accountable information.
+
+---
+
+## ✨ Stardust
+visibility, emergency communications, accessible response, confirmed handover, protective capability, privacy
+
+---
+
+## 🏮 Footer
+
+*Visibility, Detection And Intervention* is a living workstream of the **Polaris Protocol**. It contributes a navigational and conceptual route through Renewal.
+
+> 🏮 Return To:
+>
+> - [Renewal](../README.md) — *1up; scheduled*
+> - [Rising Black Deaths In Public](../../README.md) — *2up*
+> - [Responsible Reporting](../../../README.md) — *3up*
+> - [Press Matters](../../../../README.md) — *4up*
+> - [In The Moment](../../../../../README.md) — *5up*
+> - [🌌 Polaris Protocol — Root](../../../../../../README.md) — *root*
+
+*Survivor authorship is sovereign. Containment is never neutral.*
+
+_Last updated: 2027-01-01_
+
+
+
+------------------------------------------------------------------------------
+ARCHIVED ORIGINAL: 🗺️_Constructive_Civic_Technology/README.md
+------------------------------------------------------------------------------
+# 🗺️ Constructive Civic Technology
+**First created:** 2027-01-01 | **Last updated:** 2027-01-01  
+*Workstream orientation and navigation within Renewal.*
+
+---
+
+## 🛰️ Orientation
+
+Independent civic documentation can make dispersed records discoverable without assuming the authority of an official investigation. This workstream recognises the documentary labour of Black researchers, families and communities, and considers the infrastructure required to preserve that work without appropriating it.
+
+The distinction between a documented event, an official determination and an independently established finding runs throughout both manuscripts. Historical memory informs contemporary questions; it does not settle individual contemporary cases.
+
+## ✨ Publication Directory
+
+| Manuscript | Function |
+|---|---|
+| [🗺️ Mapping What Institutions Miss](./🗺️_mapping_what_institutions_miss.md) | Examines Strange Fruit Map, Found Hanging, historical documentation, selection and missingness. |
+| [🗃️ Community-Governed Public Information](./🗃️_community_governed_public_information.md) | Develops stewardship, consent, differentiated access, provenance, corrections and sustainable infrastructure. |
+
+## 🧿 Reading The Workstream
+
+The first manuscript asks what independent documentation can establish. The second asks who should govern the information, how it should be maintained and how institutions may engage with it without displacing community authority.
+
+Public discoverability is not unrestricted disclosure. A mapped record is not a population denominator, and a concentration of markers is not a verified statistical cluster. Public authorities retain responsibility for competent investigation and accessible review.
+
+The proposed infrastructure separates source records, community stewardship, public or protected disclosure, and preservation. Accessibility, correction routes, attribution and recurring maintenance are integral functions rather than optional additions.
+
+## 🔬 Evidence Boundaries And Continuing Research
+
+CT-R01–R14 and CT-P01–P12 remain within the inherited workstream register. Original project documentation, creator attribution, inclusion criteria, correction histories, consent arrangements, accessibility testing, legal requirements, funding and evaluation remain subject to further verification. No map count or claim of completeness is certified here. The standalone consolidated research register is not available locally; the two manuscript evidence sections remain the immediate documentary basis.
+
+These are first-round publications, not completed specialist assurance. The remaining obligations will be retained in the cluster notes for a subsequent authorised programme.
+
+---
+
+## 🌌 Constellations
+🗺️ 🧿 🕯️ — Community documentation, discoverability and accountable stewardship.
+
+---
+
+## ✨ Stardust
+community mapping, Black-led documentation, public information, provenance, community governance, archival preservation, missingness
+
+---
+
+## 🏮 Footer
+
+*Constructive Civic Technology* is a living workstream of the **Polaris Protocol**. It contributes a navigational and conceptual route through Renewal.
+
+> 🏮 Return To:
+>
+> - [Renewal](../README.md) — *1up; scheduled*
+> - [Rising Black Deaths In Public](../../README.md) — *2up*
+> - [Responsible Reporting](../../../README.md) — *3up*
+> - [Press Matters](../../../../README.md) — *4up*
+> - [In The Moment](../../../../../README.md) — *5up*
+> - [🌌 Polaris Protocol — Root](../../../../../../README.md) — *root*
+
+*Survivor authorship is sovereign. Containment is never neutral.*
+
+_Last updated: 2027-01-01_
+
+
+
+------------------------------------------------------------------------------
+ARCHIVED ORIGINAL: 🛠️_Institutional_Reform/README.md
+------------------------------------------------------------------------------
+# 🛠️ Institutional Reform
+**First created:** 2027-01-01 | **Last updated:** 2027-01-01  
+*From investigative obligations to sustainable and equitable protective capability.*
+
+---
+
+## 🛰️ Orientation
+
+Institutional reform requires more than a declaration of intent. This workstream connects lawful authority, independent investigation, protective participation, operational resources and independently examinable outcomes. Its proposals respect the distinct responsibilities of federal, state, local and tribal institutions.
+
+## ✨ Publication Directory
+
+| Manuscript | Function |
+|---|---|
+| [⚖️ Independent Review And National Investigative Standards](./⚖️_independent_review_and_national_investigative_standards.md) | Proposes minimum investigative functions and independent review. |
+| [🛡️ Protective Arrangements And Accessible Participation](./🛡️_protective_arrangements_and_accessible_participation.md) | Develops accessible participation, independent advocacy and continuing support. |
+| [🏗️ Institutional Capacity And Implementation](./🏗️_institutional_capacity_and_implementation.md) | Connects authority, resources, workforce and implementation readiness. |
+| [🧮 National Equitable Institutional Performance And Assurance Framework](./🧮_national_equitable_institutional_performance_and_assurance_framework.md) | Integrates measurement, civil rights reporting, public health and independent assurance. |
+
+## 🧿 Reading The Workstream
+
+The four manuscripts are complementary. Twelve proposed investigative functions define the work to be supported; ten protective service requirements describe conditions for meaningful participation; eleven expenditure families and eight readiness gates connect these obligations to delivery. The proposed National Equitable Institutional Performance And Assurance Framework integrates twelve assurance domains. These are candidate designs, not adopted national standards or validated targets.
+
+The architecture distinguishes compliance from investigative quality, referral from protective completion and reported implementation from independently verified outcomes. Aggregate improvement can coexist with widening disparities. Equity must therefore be assessed across functions as well as within a dedicated domain. Public reporting requires appropriate privacy and disclosure controls; shared infrastructure does not imply unrestricted access or loss of independent review.
+
+The workstream connects to [Congressional Oversight](../🏛️_Congressional_Oversight/README.md) for continuing corrective action, [Visibility, Detection And Intervention](../📹_Visibility_Detection_And_Intervention/README.md) for protective outcomes and [Responsible Reporting](../📰_Responsible_Reporting/README.md) for public health context.
+
+## 🔬 Evidence Boundaries And Continuing Research
+
+IR-R01–R46 and IR-P01–P17 remain retained. Pass 19 records outstanding jurisdictional mapping, standards, review powers, Justice reconciliation, protective law and accessibility, clinical continuity, workforce, grants, costing, procurement, readiness, civil rights reporting, demographic comparability, Black-led suicide and racial trauma research, indicator validation and independent specialist and community assurance. Exact original wording for IR-R35–46 remains unrecovered. No national budget or new statutory obligation is asserted.
+
+These first-round publications retain outstanding obligations for a subsequent authorised research programme.
+
+---
+
+## 🌌 Constellations
+🛠️ ⚖️ 🛡️ 🧮 — Continuing institutional accountability and protective capability.
+
+---
+
+## ✨ Stardust
+institutional reform, independent review, accessibility, workforce, equitable performance, civil rights reporting
+
+---
+
+## 🏮 Footer
+
+*Institutional Reform* is a living workstream of the **Polaris Protocol**. It provides a navigational and conceptual route through Renewal.
+
+> 🏮 Return To:
+>
+> - [Renewal](../README.md) — *1up; scheduled*
+> - [Rising Black Deaths In Public](../../README.md) — *2up*
+> - [Responsible Reporting](../../../README.md) — *3up*
+> - [Press Matters](../../../../README.md) — *4up*
+> - [In The Moment](../../../../../README.md) — *5up*
+> - [🌌 Polaris Protocol — Root](../../../../../../README.md) — *root*
+
+*Survivor authorship is sovereign. Containment is never neutral.*
+
+_Last updated: 2027-01-01_
+
+
+
+------------------------------------------------------------------------------
+ARCHIVED ORIGINAL: 🧬_Emerging_Criminal_And_Technological_Risks/README.md
+------------------------------------------------------------------------------
+# 🧬 Emerging Criminal And Technological Risks
+**First created:** 2027-01-01 | **Last updated:** 2027-01-01  
+*Workstream orientation and navigation within Renewal.*
+
+---
+
+## 🛰️ Orientation
+
+Emerging technological capabilities can change the conditions under which existing harms occur and evidence is examined. This workstream considers synthetic media, impersonation, discriminatory classification, institutional digital dependency and the protective capacity necessary to respond to legitimate concerns.
+
+The existence of a capability does not establish its use in a particular case. Equally, uncertainty about a mechanism need not prevent proportionate support or competent examination of available evidence.
+
+## ✨ Publication Directory
+
+| Manuscript | Function |
+|---|---|
+| [🧬 Emerging Criminal And Technological Risks](./🧬_emerging_criminal_and_technological_risks.md) | Distinguishes documented harms, demonstrated capabilities, plausible risks and speculative hypotheses. |
+| [🔏 Evidential Integrity In The Age Of Synthetic Media](./🔏_evidential_integrity_in_the_age_of_synthetic_media.md) | Develops preservation, provenance, authentication, examination, accessible challenge and continuing assurance. |
+
+## 🧿 Reading The Workstream
+
+The risk manuscript identifies protective questions; the integrity manuscript develops an examination lifecycle. Together they distinguish authenticity from factual accuracy and technical findings from legal determinations.
+
+The liar’s dividend creates a further reason to preserve and examine legitimate evidence rather than reject material simply because fabrication is possible. Provenance credentials and hashes have bounded functions; neither independently establishes the truth of a representation. Institutional records must be open to appropriate examination as well as material submitted by members of the public.
+
+Protective capability should include accessible reporting, competent independent examination and reasoned explanations. It does not require indiscriminate surveillance or unrestricted access to personal information.
+
+## 🔬 Evidence Boundaries And Continuing Research
+
+TR-R01–R16 and TR-P01–P13 remain within the inherited workstream register. Differential exposure, jurisdiction-specific law, current forensic standards, detection benchmarks, institutional controls and independent technical assurance remain outstanding. Specific foreign influence or algorithmic causal hypotheses are not established by general capability research. The standalone consolidated research register is not available locally; the two manuscript evidence sections remain the immediate documentary basis.
+
+These are first-round publications, not completed specialist assurance. The remaining obligations will be retained in the cluster notes for a subsequent authorised programme.
+
+---
+
+## 🌌 Constellations
+🧬 🧿 🛡️ — Technological risk, evidential integrity and protective accountability.
+
+---
+
+## ✨ Stardust
+synthetic media, technological risk, digital evidence, authentication, provenance, independent examination, protective capability
+
+---
+
+## 🏮 Footer
+
+*Emerging Criminal And Technological Risks* is a living workstream of the **Polaris Protocol**. It contributes a navigational and conceptual route through Renewal.
+
+> 🏮 Return To:
+>
+> - [Renewal](../README.md) — *1up; scheduled*
+> - [Rising Black Deaths In Public](../../README.md) — *2up*
+> - [Responsible Reporting](../../../README.md) — *3up*
+> - [Press Matters](../../../../README.md) — *4up*
+> - [In The Moment](../../../../../README.md) — *5up*
+> - [🌌 Polaris Protocol — Root](../../../../../../README.md) — *root*
+
+*Survivor authorship is sovereign. Containment is never neutral.*
+
+_Last updated: 2027-01-01_
+

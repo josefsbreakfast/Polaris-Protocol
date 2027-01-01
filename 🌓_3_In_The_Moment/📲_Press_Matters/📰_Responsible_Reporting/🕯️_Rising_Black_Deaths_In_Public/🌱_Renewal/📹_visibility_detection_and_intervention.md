@@ -162,18 +162,17 @@ institutional protection, emergency communications, accessibility, crisis respon
 
 > 📡 Cross-references:
 >
-> - [Structural Violence And Unequal Protection](../../⛓️‍💥_Liberation/⚖️_structural_violence_and_unequal_protection.md) — *distinguishes enforcement from protection*
-> - [Public Participation And The Right To Question](../../⛓️‍💥_Liberation/🗣️_public_participation_and_the_right_to_question.md) — *participation and administrative burden*
+> - [Structural Violence And Unequal Protection](../⛓️‍💥_Liberation/⚖️_structural_violence_and_unequal_protection.md) — *distinguishes enforcement from protection*
+> - [Public Participation And The Right To Question](../⛓️‍💥_Liberation/🗣️_public_participation_and_the_right_to_question.md) — *participation and administrative burden*
 >
 > 🏮 Return To:
 >
-> - [Visibility, Detection And Intervention](./README.md) — *1up*
-> - [Renewal](../README.md) — *2up*
-> - [Rising Black Deaths In Public](../../README.md) — *3up*
-> - [Responsible Reporting](../../../README.md) — *4up*
-> - [Press Matters](../../../../README.md) — *5up*
-> - [In The Moment](../../../../../README.md) — *6up*
-> - [🌌 Polaris Protocol — Root](../../../../../../README.md) — *root*
+> - [🌱 Renewal](./README.md) — *1up*
+> - [🕯️ Rising Black Deaths In Public](../README.md) — *2up*
+> - [📰 Responsible Reporting](../../README.md) — *3up*
+> - [📲 Press Matters](../../../README.md) — *4up*
+> - [🌓 In The Moment](../../../../README.md) — *5up*
+> - [🌌 Polaris Protocol — Root](../../../../../README.md) — *root*
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 

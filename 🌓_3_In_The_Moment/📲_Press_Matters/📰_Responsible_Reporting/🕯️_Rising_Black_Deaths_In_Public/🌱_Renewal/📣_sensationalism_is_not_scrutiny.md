@@ -127,16 +127,18 @@ responsible reporting, sensationalism, Black visual culture, media exposure, sec
 > 📡 Cross-references:
 >
 > - [If It Is Suicide The Story Changes](./🩺_if_it_is_suicide_the_story_changes.md)
-> - [When The Image Has A History](../../⛓️‍💥_Liberation/🕯️_when_the_image_has_a_history.md)
-> - [Reassurance Requires Evidence](../../🫂_reassurance_requires_evidence.md)
-> - [What Good Reporting Would Ask](../../🧭_what_good_reporting_would_ask.md)
+> - [When The Image Has A History](../⛓️‍💥_Liberation/🕯️_when_the_image_has_a_history.md)
+> - [Reassurance Requires Evidence](../🫂_reassurance_requires_evidence.md)
+> - [What Good Reporting Would Ask](../🧭_what_good_reporting_would_ask.md)
 >
 > 🏮 Return To:
 >
-> - [Responsible Reporting](./README.md) — *1up*
-> - [Renewal](../README.md) — *2up*
-> - [Rising Black Deaths In Public](../../README.md) — *3up*
-> - [🌌 Polaris Protocol — Root](../../../../../../README.md) — *root*
+> - [🌱 Renewal](./README.md) — *1up*
+> - [🕯️ Rising Black Deaths In Public](../README.md) — *2up*
+> - [📰 Responsible Reporting](../../README.md) — *3up*
+> - [📲 Press Matters](../../../README.md) — *4up*
+> - [🌓 In The Moment](../../../../README.md) — *5up*
+> - [🌌 Polaris Protocol — Root](../../../../../README.md) — *root*
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
