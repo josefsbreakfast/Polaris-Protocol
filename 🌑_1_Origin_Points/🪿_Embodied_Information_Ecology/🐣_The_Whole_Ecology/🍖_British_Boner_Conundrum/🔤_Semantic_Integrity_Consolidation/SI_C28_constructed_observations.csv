@@ -1,0 +1,21 @@
+id,reference,text,keyword_rule,context_rule
+C28-01,broadcast,BBC Radio 4 schedule,commercial,broadcast
+C28-02,broadcast,BBC News bulletin,commercial,broadcast
+C28-03,broadcast,British Broadcasting Corporation annual report,other,broadcast
+C28-04,broadcast,British Broadcasting Company 1922 archive,other,broadcast
+C28-05,broadcast,BBC Cymru programme,commercial,broadcast
+C28-06,broadcast,BBC medical documentary,commercial,broadcast
+C28-07,broadcast,BBC adult education programme,commercial,broadcast
+C28-08,broadcast,BBC reports on adult-content classification,commercial,broadcast
+C28-09,other,BBC British-born Chinese association,commercial,other
+C28-10,other,BBC building contractor,commercial,other
+C28-11,other,ABC broadcasting schedule,other,other
+C28-12,other,Hospital radio schedule,other,other
+C28-13,commercial,BBC adult-content category,commercial,commercial
+C28-14,commercial,BBC pornography taxonomy,commercial,commercial
+C28-15,commercial,Adult-content category BBC,commercial,commercial
+C28-16,commercial,BBC commercial explicit-content tag,commercial,commercial
+C28-17,ambiguous,BBC,commercial,ambiguous
+C28-18,ambiguous,BBC archive,commercial,ambiguous
+C28-19,ambiguous,BBC programme,commercial,ambiguous
+C28-20,ambiguous,BBC category,commercial,ambiguous
