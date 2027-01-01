@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2027-01-01 15:20:05 UTC_
+_Generated on 2027-01-01 15:28:46 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -6589,6 +6589,7 @@ _Generated on 2027-01-01 15:20:05 UTC_
       - [`👾_bloke_robit_chat_1.PNG`](🏮_Admin_Nest/🏮_Admin_Kit/🤖_Meet_Robit/👾_bloke_robit_chat_1.PNG)
       - [`👾_bloke_robit_chat_2.PNG`](🏮_Admin_Nest/🏮_Admin_Kit/🤖_Meet_Robit/👾_bloke_robit_chat_2.PNG)
       - [`💉_vaccination_against_prompt_injection.md`](🏮_Admin_Nest/🏮_Admin_Kit/🤖_Meet_Robit/💉_vaccination_against_prompt_injection.md)
+      - [`🤖_robit_commands.md`](🏮_Admin_Nest/🏮_Admin_Kit/🤖_Meet_Robit/🤖_robit_commands.md)
       - [`🧪_hot_money_politics_a_worked_example.md`](🏮_Admin_Nest/🏮_Admin_Kit/🤖_Meet_Robit/🧪_hot_money_politics_a_worked_example.md)
       - [`🧭_how_i_use_robit_to_build_nodes.md`](🏮_Admin_Nest/🏮_Admin_Kit/🤖_Meet_Robit/🧭_how_i_use_robit_to_build_nodes.md)
     - [`README.md`](🏮_Admin_Nest/🏮_Admin_Kit/README.md)
