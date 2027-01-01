@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2027-01-01 04:15:27 UTC_
+_Generated on 2027-01-01 04:34:18 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -4152,7 +4152,6 @@ _Generated on 2027-01-01 04:15:27 UTC_
     - [`🛒_the_data_drift_wedding_registry.md`](🌓_3_In_The_Moment/🌌_Polaris_Specific_Memeing/🛒_the_data_drift_wedding_registry.md)
   - [**🌹_Red_Witches/**](🌓_3_In_The_Moment/🌹_Red_Witches/)
     - [`README.md`](🌓_3_In_The_Moment/🌹_Red_Witches/README.md)
-    - [`notes.txt`](🌓_3_In_The_Moment/🌹_Red_Witches/notes.txt)
     - [`⏳_the_return_of_the_long_winter.md`](🌓_3_In_The_Moment/🌹_Red_Witches/⏳_the_return_of_the_long_winter.md)
     - [`🏰_the_many_kingdoms.md`](🌓_3_In_The_Moment/🌹_Red_Witches/🏰_the_many_kingdoms.md)
     - [`📜_the_necromancy_of_statute.md`](🌓_3_In_The_Moment/🌹_Red_Witches/📜_the_necromancy_of_statute.md)
