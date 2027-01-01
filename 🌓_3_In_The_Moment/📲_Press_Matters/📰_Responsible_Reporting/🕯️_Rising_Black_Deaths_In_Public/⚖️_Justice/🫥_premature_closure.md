@@ -455,7 +455,7 @@
 -->
 
 # 🫥 Premature Closure
-**First created:** 2026-12-22 | **Last updated:** 2026-12-22  
+**First created:** 2026-12-22 | **Last updated:** 2027-01-01  
 *Examining the distinction between administrative finality, evidential resolution and justice.*
 
 ---
@@ -468,7 +468,7 @@ The question here is whether the decision to stop examining a matter was justifi
 
 This is not an argument for investigations without end. It is an argument for reasoned decisions, appropriate specialist labour and meaningful access to reconsideration. Independent scrutiny may confirm an original determination. That is a valuable outcome, not a failed investigation.
 
-**Evidence position:** Working integration draft, 22 December 2026. The case material below is recovered from the existing Follow The Receipts draft, which attributes its accounts to V1.13. It has not been independently recertified in this pass. Earlier research outputs and original external documents remain to be recovered. No case is classified here as prematurely closed merely because it appears in the series. The original 131-task denominator remains unchanged.
+**Evidence position:** Expanded working integration draft, 31 December 2026. This is an additive assembly from the supplied baseline and recoverable analytical working, not a complete independently assured publication. The case material below is recovered from the existing Follow The Receipts draft, which attributes its accounts to V1.13. It has not been independently recertified in this pass. Earlier research outputs and original external documents remain to be recovered. No case is classified here as prematurely closed merely because it appears in the series. The original 131-task denominator remains unchanged.
 
 ## ✨ Key Features
 
@@ -526,6 +526,21 @@ Preserve original records, relevant physical and digital evidence, provenance, v
 
 Potential indicators include unexamined material discrepancies, omitted mandatory examination, unsupported certainty, unconfirmed referral, inadequate supervision and inaccessible reconsideration. Each requires evidence of occurrence, an applicable standard, materiality and consideration of alternative explanations. Resource constraints may explain deficiencies without making inadequate provision acceptable. Neither reputational incentives nor deliberate obstruction should be attributed without evidence.
 
+## 🏛️ Institutional Conditions Affecting Closure
+
+Capacity is not an abstract institutional attribute. A duty must have an owner, competent personnel, sufficient time, access to specialist facilities and a route for supervision. The companion Institutional Capacity and Adequacy publications distinguish financial authority from expenditure, funded posts from filled posts, and recommendation acceptance from operational correction. None establishes a case-specific explanation merely by identifying a system-level constraint.
+
+| Condition | Required Documentary Test | Limit |
+|---|---|---|
+| Staffing | Establish vacancies, workload, allocation and supervision at the relevant date | National headcounts do not establish local provision |
+| Specialist access | Establish referral, acceptance, waiting time, scope and report delivery | Commissioning does not establish completion |
+| Funding | Trace appropriation, obligation, expenditure and delivered service | Awards are not delivered capacity |
+| Fragmentation | Identify receiving authority, assignment and continuing responsibility | Transmission is not acceptance |
+| Incentives | Recover actual performance definitions and management arrangements | A hypothetical incentive is not an established motive |
+| Learning | Compare recommendations, implementation and independently verified outcomes | Administrative recommendation closure is not sustained correction |
+
+A closure decision should be examined against the conditions under which it was made, without converting an explanation into an excuse or attributing a deficiency to an individual without evidence.
+
 ## 📊 When Closure Becomes A Performance Metric
 
 <details>
@@ -554,6 +569,18 @@ Uncertainty after bereavement can have practical, social and emotional consequen
 
 Support should be voluntary and accessible, not conditional upon agreement with an institutional explanation. Distress neither corroborates an allegation nor invalidates an evidential question. Families may decline public participation.
 
+## 🫂 Ambient Fear And Terror Through Omission
+
+Historical knowledge can shape the meaning of contemporary uncertainty. The burden of reassurance is not distributed independently of the history of protection. This does not determine the forensic explanation of any individual death. It explains why a technically narrow institutional statement may fail to answer a wider question about access to protection.
+
+The proposed relationship between uncertainty, institutional confidence, reporting and unmet protective needs is a research framework, not an established causal sequence within SET. Each relationship requires its own population, exposure definition, comparison and evidence. Psychological distress cannot substitute for corroboration; nor does it invalidate a material question. Children and young people require age-appropriate support and protection from unnecessary exposure to distressing imagery. Specialist evidence on bereavement, racial trauma, procedural justice and reporting behaviour remains subject to source authentication.
+
+## 🏮 Public Participation And Protection
+
+Meaningful participation requires accessible information, written alternatives where appropriate, a competent recipient for concerns, practical assistance and a reasoned response. Distinguish a legal entitlement from professional guidance, institutional commitments and proposed improvements. The CVRA, investigative-stage victim services under 34 USC §20141, disability accessibility obligations and state-specific mechanisms have different eligibility and scope. No universal entitlement to a publicly funded independent autopsy is established here.
+
+Families may contribute evidence, seek independent advice, decline publicity or withdraw from advocacy. Record the institutional function, responsible authority, accessibility of provision, any displaced family labour and the corrective requirement. Administrative, evidential, financial and emotional labour are distinct; unpaid hours and actual expenditure must not be invented. Protected records must not be used to reidentify individuals or contact families. Confidentiality may constrain publication without demonstrating investigative omission.
+
 ## 📣 Narrative Closure And Premature Reassurance
 
 A headline can outlive the preliminary statement on which it was based. Responsible reporting must establish the scope and date of institutional statements, distinguish provisional findings from certification and revisit materially changed accounts. Accurate quotation alone does not guarantee accurate representation of procedural status. Difficulty locating follow-up coverage does not establish deliberate suppression.
@@ -574,7 +601,7 @@ The inherited account describes police closure and a medical examiner finding. T
 <details>
 <summary>🔖 Inherited Documentary Record</summary>
 
-| Stage | Register account |
+| Stage | Register Account |
 |---|---|
 | Initial official position | Preliminary circumstances described as consistent with suicide; no evidence incident was criminal |
 | Latest Public Determination | Police said medical examiner findings supported suicide / no criminality |
@@ -625,7 +652,7 @@ The official medical finding and reported independent review are separate. A req
 <details>
 <summary>🔖 Inherited Documentary Record</summary>
 
-| Stage | Register account |
+| Stage | Register Account |
 |---|---|
 | Initial official position | No evidence of foul play stated early by campus/local officials |
 | Latest Public Determination | Mississippi state autopsy: cause hanging; manner suicide |
@@ -672,7 +699,7 @@ The inherited account describes an ongoing investigation at its last dated check
 <details>
 <summary>🔖 Inherited Documentary Record</summary>
 
-| Stage | Register account |
+| Stage | Register Account |
 |---|---|
 | Initial official position | Police said evidence pointed to suicide; no indication crime involved |
 | Latest Public Determination | Police continued to describe death as believed suicide / no indication of foul play; final ME disposition not located |
@@ -723,7 +750,7 @@ The wording nearing closure is not equivalent to a dated closure decision. The a
 <details>
 <summary>🔖 Inherited Documentary Record</summary>
 
-| Stage | Register account |
+| Stage | Register Account |
 |---|---|
 | Initial official position | Police said no indicators of foul play; evidence indicated he was alone |
 | Latest Public Determination | Authorities publicly described/rule as suicide |
@@ -778,7 +805,7 @@ The inherited account reports police closure, no original autopsy and a missing 
 <details>
 <summary>🔖 Inherited Documentary Record</summary>
 
-| Stage | Register account |
+| Stage | Register Account |
 |---|---|
 | Initial official position | CMPD treated death as suicide and closed case quickly |
 | Latest Public Determination | Medical examiner ruled suicide |
@@ -829,7 +856,7 @@ The reported sheriff position depends substantially on secondary reporting. A fi
 <details>
 <summary>🔖 Inherited Documentary Record</summary>
 
-| Stage | Register account |
+| Stage | Register Account |
 |---|---|
 | Initial official position | Sheriff’s office reportedly said evidence consistent with suicide / no foul play |
 | Latest Public Determination | Later local reporting says sheriff viewed evidence as consistent with suicide; final ME cause/manner not located |
@@ -880,7 +907,7 @@ Reported official conclusions and restricted access to underlying records must b
 <details>
 <summary>🔖 Inherited Documentary Record</summary>
 
-| Stage | Register account |
+| Stage | Register Account |
 |---|---|
 | Initial official position | Miami-Dade Sheriff’s Office reportedly told journalist no foul play suspected; apparent suicide |
 | Latest Public Determination | Miami-Dade Sheriff’s Office and county medical examiner reportedly concluded circumstances were consistent with suicide and found no evidence of foul play |
@@ -929,7 +956,7 @@ An initial suspicious-death classification and a later reported suicide determin
 <details>
 <summary>🔖 Inherited Documentary Record</summary>
 
-| Stage | Register account |
+| Stage | Register Account |
 |---|---|
 | Initial official position | Albany Police classified death as suspicious; coroner said homicide not suspected at that stage |
 | Latest Public Determination | Later secondary reporting says death was ruled suicide on 2026-07-20; primary coroner/ME record not located |
@@ -980,7 +1007,7 @@ The public police account was preliminary and the reported private communication
 <details>
 <summary>🔖 Inherited Documentary Record</summary>
 
-| Stage | Register account |
+| Stage | Register Account |
 |---|---|
 | Initial official position | Michigan State Police said apparent suicide and no indication of foul play |
 | Latest Public Determination | Michigan State Police described apparent suicide/no indication of foul play; final ME disposition not located |
@@ -1029,7 +1056,7 @@ Community inquiry is distinct from formal investigation. The inherited account l
 <details>
 <summary>🔖 Inherited Documentary Record</summary>
 
-| Stage | Register account |
+| Stage | Register Account |
 |---|---|
 | Initial official position | Not independently retrieved |
 | Latest Public Determination | Suicide reported |
@@ -1072,7 +1099,7 @@ The reported homicide classification and separate legal dispositions must not be
 <details>
 <summary>🔖 Inherited Documentary Record</summary>
 
-| Stage | Register account |
+| Stage | Register Account |
 |---|---|
 | Initial official position | Active death investigation; police initially withheld causal interpretation |
 | Latest Public Determination | ME classified homicide on 10 September, police chief reported 11 September |
@@ -1125,7 +1152,7 @@ The inherited account describes a preliminary police position and pending medica
 <details>
 <summary>🔖 Inherited Documentary Record</summary>
 
-| Stage | Register account |
+| Stage | Register Account |
 |---|---|
 | Initial official position | Police reported an apparent suicide; underlying evidence not independently examined. |
 | Latest Public Determination | Medical examiner review pending in retrieved reporting |
@@ -1170,7 +1197,7 @@ The inherited account reports a medical determination and an investigation open 
 <details>
 <summary>🔖 Inherited Documentary Record</summary>
 
-| Stage | Register account |
+| Stage | Register Account |
 |---|---|
 | Initial official position | Police suspected suicide |
 | Latest Public Determination | ME suicide determination reported 21 September |
@@ -1217,11 +1244,11 @@ The historical leads below require reconciliation with the baseline cohort befor
 
 **Roosevelt Champion III.** Inherited research lead: GBI suicide reported. Recover the original decision, contemporaneous evidence and subsequent review before assessing closure.
 
-**Michael George Smith Jr..** Inherited research lead: ME suicide reported; federal referral. Recover the original decision, contemporaneous evidence and subsequent review before assessing closure.
+**Michael George Smith Jr.** Inherited research lead: ME suicide reported; federal referral. Recover the original decision, contemporaneous evidence and subsequent review before assessing closure.
 
 **Ben M. Keita.** Inherited research lead: Manner revised to undetermined. Recover the original decision, contemporaneous evidence and subsequent review before assessing closure.
 
-**Willie Andrew Jones Jr..** Inherited research lead: Official undetermined; independent homicide reported; civil default reported. Recover the original decision, contemporaneous evidence and subsequent review before assessing closure.
+**Willie Andrew Jones Jr.** Inherited research lead: Official undetermined; independent homicide reported; civil default reported. Recover the original decision, contemporaneous evidence and subsequent review before assessing closure.
 
 **Titi Gulley.** Inherited research lead: Official suicide; family dispute; privacy requests. Recover the original decision, contemporaneous evidence and subsequent review before assessing closure.
 
@@ -1263,13 +1290,34 @@ The historical leads below require reconciliation with the baseline cohort befor
 
 **Unnamed Raleigh man.** Inherited research lead: Police conclusion; final certification separate. Recover the original decision, contemporaneous evidence and subsequent review before assessing closure.
 
-**Mario Kaiser Jr..** Inherited research lead: Journalist obtained certificate; no autopsy reported. Recover the original decision, contemporaneous evidence and subsequent review before assessing closure.
+**Mario Kaiser Jr.** Inherited research lead: Journalist obtained certificate; no autopsy reported. Recover the original decision, contemporaneous evidence and subsequent review before assessing closure.
 
 **Mingo Demond Allen II.** Inherited research lead: Family reports lost opportunity for independent examination. Recover the original decision, contemporaneous evidence and subsequent review before assessing closure.
 
 **Michael Lynch.** Inherited research lead: Potential memorial match not established. Recover the original decision, contemporaneous evidence and subsequent review before assessing closure.
 
 **Saniyah Cheatham.** Inherited research lead: Custodial exclusion; disclosure order and state assessment reported. Recover the original decision, contemporaneous evidence and subsequent review before assessing closure.
+
+## 🕰️ Developed Historical Closure Working
+
+These ten priority trajectories remain inherited documentary accounts, not fresh authentication of the underlying reports. The remaining historical leads above are preserved separately; overlap with contemporary entries is not a new person count.
+
+| Trajectory | Distinct Procedural Question | Material Outstanding Receipt |
+|---|---|---|
+| Lennon Lacy | Reported federal closure in 2016 following local examination | Original federal decision, scope and evidence inventory |
+| Otis James Byrd | Federal closure announced 29 May 2015; separate medical and independent examination questions | Certification and independent examination records |
+| Ben M. Keita | Reported revision from suicide to undetermined | Amended certificate, police file and federal disposition |
+| Willie Andrew Jones Jr. | Undetermined medical manner, reported independent homicide opinion and separate civil judgment | Original opinion, judgment and subsequent procedural history |
+| Malcolm Harsch | Family reportedly acknowledged apparent suicide after further evidence in June 2020 | Final certification and federal disposition; not proof of independent specialist confirmation |
+| Robert Fuller | Official determination dated 9 July 2020; preliminary independent concordance reported | Both signed reports, comparable scope and material access |
+| Mikayla Miller | Reported medical determination in May 2021 distinct from wider inquiry | Independent findings and separate investigative dispositions |
+| Yolna Lubrin | Family-funded specialist scrutiny and access to records | Commissioning, material delivery, signed findings and consideration |
+| Javion Magee | Reported determination and subsequent publication distinct from examination date | Certification, communication chronology and independent review |
+| Dennoriss Richardson | Reported independent examination with limitations; wider federal and judicial questions | Full reports, scope of federal review and compliance with reported evidence order |
+
+The assessment must use contemporaneous standards. A later amendment is not itself proof of an unreasonable earlier decision. Equally, confirmation of a medical determination does not establish adequacy of every separate institutional process.
+
+Inherited original-document locators: [Byrd federal announcement](https://www.justice.gov/archives/opa/pr/federal-officials-close-investigation-death-otis-james-byrd); [Keita county record](https://snohomishcountywa.gov/ArchiveCenter/ViewFile/Item/5808#page=11); [Fuller medical examiner announcement](https://me.lacounty.gov/2020/press-releases/cause-of-death-robert-fuller/); [Miller police records announcement](https://hopkintonpdnews.com/2021/05/19/hopkinton-police-department-releases-records-related-to-mikayla-miller-death-investigation/). These locators are retained for verification, not represented as newly inspected.
 
 ## 🏛️ Comparative Institutional Examination
 
@@ -1399,116 +1447,549 @@ Require evidence of implementation and sustained independently verified improvem
 
 Record each process separately as open, closure not established, closure documented but basis unavailable, supported within scope, supported with limitations, documented deficiency, documented premature closure, reconsideration underway or inconclusive. Record subsequent confirmation or revision separately. Verification status is independent of assessment status. Good communication cannot compensate for an omitted mandatory examination.
 
-## 🔄 Meaningful Reconsideration
+### Decision Threshold And Evidential Timing
 
-Existing mechanisms vary by jurisdiction: certification correction, medical examiner or coroner reconsideration, administrative review, independent examination, judicial remedies and federal scrutiny where applicable. Recover Section 11.5 research on actual eligibility, deadlines, independence, cost and access. A proportionate review may begin with documentary examination and proceed to specialist review where justified. Material error, new evidence or documented procedural deficiency can warrant review without proof of criminal conduct. Reconsideration should not be judged by the number of determinations overturned.
+A documented premature closure finding requires four jointly supported propositions: a defined process concluded; a material responsibility applied; that responsibility was inadequately discharged; and the deficiency materially affects the justification for concluding that process. This is an analytical threshold, not a universal statutory definition. An unknown proposition cannot be scored as satisfied. A process may have a documented deficiency without meeting the threshold for premature closure.
 
-## 🏛️ Continuing Congressional Scrutiny
+| Temporal Position | Required Distinction |
+|---|---|
+| Created | Evidence existed at a particular date |
+| Available | Evidence could lawfully and practically be obtained |
+| Received | Evidence reached the competent institution |
+| Accessed | The relevant decision-maker obtained access |
+| Considered | Assessment is documented |
+| Published | Material became publicly accessible |
 
-Congressional oversight can examine federal performance, reporting completeness, funding, specialist capacity and independent review within its authority. Recover original correspondence before attributing any particular request to Congress. Proposed questions include how non-initiation is recorded, how closure is supervised, how subsequent evidence is considered, what disparities are measured, how families access review and whether corrective recommendations were implemented. Connect each question to an existing responsibility and documented concern rather than assuming federal jurisdiction over every individual death.
+Subsequent material may be newly created, discovered, accessible, previously overlooked, newly interpreted by a specialist, later disclosed or formally amended. Record identification, transmission, receipt, materiality assessment, reconsideration, communicated outcome and implementation of necessary correction separately. Later evidence does not automatically invalidate an earlier reasonable decision; later confirmation does not cure every earlier procedural omission.
 
-## 🌱 From Justice Towards Renewal
+### Attribution Boundaries
 
-Sections 11.5, 11.6, 11.7, 11.9, 11.12 and 11.13 provide the principal routes towards disputed-death review, investigative standards, reporting, participation safeguards, evidential integrity and equitable performance. Sections 11.1–4, 11.8, 11.10 and 11.11 support oversight, funding, public health and information infrastructure. Fuller institutional design belongs in Renewal. The objective is reliable and accessible scrutiny, not indefinite investigations or predetermined reclassification quotas.
+Common cause requires evidence of a shared causal mechanism; racial motive requires evidence relevant to motivation; institutional complicity requires evidence of the relevant conduct, knowledge and involvement; technological attribution requires authenticated technical and causal evidence. Historical context, descriptive association and documented institutional deficiency are not interchangeable with those conclusions. No such attribution is established merely by inclusion in the selected SET records.
 
-## 🧰 Reusable Assessment Toolkit
+## 🧮 Cross-Case Assessment Working
 
-The following blank templates are reusable instruments, not completed empirical assessments.
+Apply the seven dimensions independently to each process. A finding of documented premature closure requires four propositions: a defined process concluded; an applicable material responsibility existed; evidence establishes that it was inadequately discharged; and the deficiency materially affects the justification for concluding scrutiny. Missing records alone cannot establish the third proposition.
+
+| Contemporary Record | Closure Position Inherited | Principal Assessment Boundary |
+|---|---|---|
+| Smith | Police closure reported | Original certification and decision dates |
+| Reed | Medical determination reported | Federal acceptance and independent report delivery distinct |
+| Medley | Investigation reported ongoing | Final medical record not established |
+| Bassinga | Nearing closure reported | Actual dated decision not established |
+| Nzita | Police closure reported | Applicable child-specific examination duty and evidence inventory |
+| Tayuhe | Final disposition not established | Primary institutional confirmation |
+| To’Nea Miller | Official conclusion reported | Scope and lawful disclosure limitations |
+| Justice Kai James | Later determination reported | GBI, coroner and other administrative processes distinct |
+| Jerard Jackson | Preliminary police position | Final medical certification and prior contact separate |
+| Henderson | Closure outstanding | Community inquiry is not formal reopening |
+| Fortune | Separate medical and legal dispositions | Individual legal outcomes and their scope |
+| Raleigh | Closure not established | Protected record; final certification separate |
+| Upper Marlboro | Medical determination reported; investigation open at last checkpoint | Protected record; subsequent procedural status |
+
+For every record maintain separate contemporaneous evidence, subsequent evidence, independent examination, reconsideration, public narrative and family participation registers. Evidence existence, availability, receipt, access and documented consideration are different propositions. Later evidence may be newly created, discovered, accessible, previously overlooked or newly interpreted. A response requires more than transmission: establish receipt, materiality assessment, decision and communication. Missingness must distinguish unknown, not recovered, restricted, inapplicable, negative, disputed and inconclusive. No aggregate premature closure rate is supported.
+
+### Seven Cross-Case Working Matrices
+
+The following matrices preserve 161 record–function relationships (23 selected records × seven functions). These are analytical allocations based on the inherited manuscript and earlier working summaries, not 161 independently verified findings. All rows remain subject to original-record recovery. No blank or missing record is interpreted as a negative finding.
 
 <details>
 <summary>🧮 Multiple Closure Status</summary>
 
-| Process | Authority | Status | Date | Source | Review Route |
-| --- | --- | --- | --- | --- | --- |
-|   |   |   |   |   |   |
-
-</details>
-
-<details>
-<summary>🧮 Non-Initiation</summary>
-
-| Concern | Threshold | Decision | Reasoning | Review | Limitation |
-| --- | --- | --- | --- | --- | --- |
-|   |   |   |   |   |   |
-
-</details>
-
-<details>
-<summary>🧮 Closure Decision</summary>
-
-| Requirement | Standard | Evidence | Assessment | Limitation |
-| --- | --- | --- | --- | --- |
-|   |   |   |   |   |
+| Record | Inherited Position Or Outstanding Examination |
+| --- | --- |
+| Smith | Police closure reported; certification missing |
+| Reed | Medical finding reported; federal disposition unknown |
+| Medley | Police ongoing at checkpoint; ME final unknown |
+| Bassinga | Nearing closure; actual date unknown |
+| Nzita | Police closure and medical finding reported |
+| Tayuhe | Primary disposition not established |
+| To’Nea Miller | Official conclusion reported; scope uncertain |
+| Justice Kai James | Initial inquiry; later medical determination reported |
+| Jerard Jackson | Preliminary police position; ME pending at checkpoint |
+| Henderson | Closure outstanding |
+| Fortune | Medical homicide reported; separate legal dispositions |
+| Raleigh | Preliminary police position; ME pending at checkpoint |
+| Upper Marlboro | Medical finding reported; police open at checkpoint |
+| Lacy | Federal closure reported 2016 |
+| Byrd | Federal closure announcement inherited |
+| Keita | Medical manner revised to undetermined |
+| Jones Jr. | Medical undetermined; civil judgment reported |
+| Harsch | Final certification not recovered |
+| Fuller | Official determination reported July 2020 |
+| Mikayla Miller | Medical determination reported; wider inquiry separate |
+| Lubrin | Police determination reported |
+| Magee | Medical determination reported |
+| Richardson | Medical finding reported; federal scope unknown |
 
 </details>
 
 <details>
 <summary>🧮 Contemporaneous Evidence</summary>
 
-| Evidence | Date Available | Decision-Maker Access | Materiality | Consideration |
-| --- | --- | --- | --- | --- |
-|   |   |   |   |   |
+| Record | Inherited Position Or Outstanding Examination |
+| --- | --- |
+| Smith | Police account of ME findings; access inventory absent |
+| Reed | State examination reported; original inventory absent |
+| Medley | Preliminary police position |
+| Bassinga | Police and ME process reported |
+| Nzita | No autopsy reported; phone question |
+| Tayuhe | Secondary sheriff account |
+| To’Nea Miller | Detective and ME review reported |
+| Justice Kai James | Autopsy ordered; original report absent |
+| Jerard Jackson | Police statement; prior contact separate |
+| Henderson | Original institutional position not retrieved |
+| Fortune | Autopsy reported; original record absent |
+| Raleigh | Underlying evidence not independently examined |
+| Upper Marlboro | Original ME report absent |
+| Lacy | Original decision inventory absent |
+| Byrd | Original evidence inventory absent |
+| Keita | Original certification absent |
+| Jones Jr. | Original medical record absent |
+| Harsch | Original examination record absent |
+| Fuller | Original signed report absent |
+| Mikayla Miller | Original report absent |
+| Lubrin | Original record absent |
+| Magee | Original certification absent |
+| Richardson | Original report absent |
 
 </details>
 
 <details>
 <summary>🧮 Subsequent Evidence</summary>
 
-| Evidence | Date | Materiality | Response | Current Position |
-| --- | --- | --- | --- | --- |
-|   |   |   |   |   |
+| Record | Inherited Position Or Outstanding Examination |
+| --- | --- |
+| Smith | June date discrepancy; no material revision established |
+| Reed | Independent review reported; delivery uncertain |
+| Medley | Independent review sought or commissioned |
+| Bassinga | Later public briefing; no amendment established |
+| Nzita | Committee scrutiny and family request |
+| Tayuhe | No verified later disposition |
+| To’Nea Miller | Family concerns; no formal amendment established |
+| Justice Kai James | Later reported determination |
+| Jerard Jackson | Reported family communication |
+| Henderson | Community inquiry |
+| Fortune | Grand jury referral, remand and release reported |
+| Raleigh | Later certification not recovered |
+| Upper Marlboro | Later police disposition not located |
+| Lacy | Later developments not established |
+| Byrd | Independent scrutiny proposed |
+| Keita | Amendment reported |
+| Jones Jr. | Independent homicide opinion and civil judgment reported |
+| Harsch | Family acknowledged apparent suicide after further evidence |
+| Fuller | Preliminary independent concordance |
+| Mikayla Miller | Independent examination reported |
+| Lubrin | Family-funded scrutiny |
+| Magee | Later publication and review request |
+| Richardson | Independent limitations and judicial evidence order reported |
 
 </details>
 
 <details>
 <summary>🧮 Independent Examination</summary>
 
-| Question | Original Examination | Independent Examination | Comparability | Limitation |
+| Record | Inherited Position Or Outstanding Examination |
+| --- | --- |
+| Smith | Not located |
+| Reed | Compare signed state and independent reports |
+| Medley | Completion not established |
+| Bassinga | Not located |
+| Nzita | Independent examination sought |
+| Tayuhe | Not located |
+| To’Nea Miller | Completion not verified |
+| Justice Kai James | Not located |
+| Jerard Jackson | Not located |
+| Henderson | Not established |
+| Fortune | Not located |
+| Raleigh | Unknown |
+| Upper Marlboro | Not identified |
+| Lacy | Not established |
+| Byrd | Completion not established |
+| Keita | Basis requires original record |
+| Jones Jr. | Original opinion absent |
+| Harsch | Independent specialist confirmation not established |
+| Fuller | Both reports required for comparability |
+| Mikayla Miller | Findings undisclosed in inherited account |
+| Lubrin | Signed findings not recovered |
+| Magee | Outcome not established |
+| Richardson | Partial agreement; manner inconclusive in inherited account |
+
+</details>
+
+<details>
+<summary>🧮 Reconsideration And Corrective Action</summary>
+
+| Record | Inherited Position Or Outstanding Examination |
+| --- | --- |
+| Smith | Dated closure and certification review |
+| Reed | Establish receipt and reasoned consideration |
+| Medley | Obtain later disposition before closure assessment |
+| Bassinga | Obtain dated decision and reasoning |
+| Nzita | Check child-specific duty and evidence availability |
+| Tayuhe | Recover primary record first |
+| To’Nea Miller | Verify lawful disclosure and review route |
+| Justice Kai James | Separate GBI, coroner and administrative processes |
+| Jerard Jackson | Establish final decision before assessment |
+| Henderson | Establish registration and competent receipt |
+| Fortune | Recover each court disposition separately |
+| Raleigh | Privacy-preserving procedural review only |
+| Upper Marlboro | Privacy-preserving procedural review only |
+| Lacy | Recover original federal scope |
+| Byrd | Separate medical and federal review |
+| Keita | Recover amended certificate and police disposition |
+| Jones Jr. | Separate amendment and judicial history |
+| Harsch | Recover final certification |
+| Fuller | Confirmation legitimate; scope limited |
+| Mikayla Miller | Recover separate investigative dispositions |
+| Lubrin | Assess access and delivery |
+| Magee | Separate examination, signing and notification |
+| Richardson | Recover scope, reports and order compliance |
+
+</details>
+
+<details>
+<summary>🧮 Public Narrative And Reporting History</summary>
+
+| Record | Inherited Position Or Outstanding Examination |
+| --- | --- |
+| Smith | Preliminary to reported final; reconcile dates |
+| Reed | Federal referral not acceptance |
+| Medley | Believed suicide not final certification |
+| Bassinga | Nearing closure not completed |
+| Nzita | Separate reported omissions from established breach |
+| Tayuhe | Attribute secondary claims |
+| To’Nea Miller | Distinguish official statement from secondary scene claims |
+| Justice Kai James | Initial suspicion not inconsistent with later finding |
+| Jerard Jackson | Private account not certification |
+| Henderson | Community inquiry not reopening |
+| Fortune | Release not comprehensive dismissal; no guilt inferred |
+| Raleigh | Do not upgrade preliminary finding |
+| Upper Marlboro | Medical determination not police closure |
+| Lacy | Federal and local processes distinct |
+| Byrd | Federal closure not universal finality |
+| Keita | Earlier finding requires qualification |
+| Jones Jr. | Civil judgment not criminal conviction |
+| Harsch | Family acknowledgement not signed specialist finding |
+| Fuller | Preliminary concordance not full assurance |
+| Mikayla Miller | Medical finding not resolution of wider questions |
+| Lubrin | Commissioning not completed findings |
+| Magee | Publication date not decision date |
+| Richardson | Inconclusive not contrary determination |
+
+</details>
+
+<details>
+<summary>🧮 Family Communication And Participation</summary>
+
+| Record | Inherited Position Or Outstanding Examination |
+| --- | --- |
+| Smith | Communication record absent |
+| Reed | Family commissioning reported; delivery uncertain |
+| Medley | Family request for clarity reported |
+| Bassinga | Family communication reported; protect privacy |
+| Nzita | Family access and child safeguards |
+| Tayuhe | Participation unknown |
+| To’Nea Miller | Differing preferences; lawful access |
+| Justice Kai James | Communication chronology missing |
+| Jerard Jackson | Reported communication; original record absent |
+| Henderson | Participation record absent |
+| Fortune | Family retained assistance reported |
+| Raleigh | Protected identity; no contact |
+| Upper Marlboro | Reported privacy request |
+| Lacy | Communication record absent |
+| Byrd | Family meeting reported; original record needed |
+| Keita | Advocacy correspondence inherited |
+| Jones Jr. | Participation record incomplete |
+| Harsch | Family statement reported |
+| Fuller | Family commissioning reported |
+| Mikayla Miller | Communication and access incomplete |
+| Lubrin | Financial accessibility material |
+| Magee | Communication chronology outstanding |
+| Richardson | Access to materials and family communication outstanding |
+
+</details>
+
+## 🔄 Meaningful Reconsideration
+
+Existing mechanisms vary by jurisdiction: certification correction, medical examiner or coroner reconsideration, administrative review, independent examination, judicial remedies and federal scrutiny where applicable. Recover Section 11.5 research on actual eligibility, deadlines, independence, cost and access. A proportionate review may begin with documentary examination and proceed to specialist review where justified. Material error, new evidence or documented procedural deficiency can warrant review without proof of criminal conduct. Reconsideration should not be judged by the number of determinations overturned.
+
+### Four Proportionate Review Tiers
+
+| Tier | Scope | Required Output |
+|---|---|---|
+| 1 | Preliminary documentary review by competent authority | Reasoned assessment of material concern and review route |
+| 2 | Independent specialist records review | Signed comparison, qualifications, conflicts, materials and limitations |
+| 3 | Independent specialist examination where lawful, feasible and proportionate | Signed findings, delivery, receipt and documented consideration |
+| 4 | Independent investigative review within a lawful mandate | Defined scope, findings, disposition and corrective responsibility |
+
+These are proposed analytical tiers, not universal statutory entitlements or compulsory exhaustion requirements. Urgent or parallel review may be appropriate. Preserve applicable deadlines. Confirmation, qualification, correction, formal reclassification, reopening, referral and inconclusive outcomes are distinct. Referral alone is not reopening.
+
+Jurisdiction-specific recovery priorities include Mississippi Code §41-61-65(3), Maryland Health–General §5-309(d)(2), and Wisconsin §§69.11–69.12. Their eligibility, operative versions, deadlines, costs and remedies require direct legal verification before use. General certificate amendment routes must not be represented as equivalent to substantive medical reconsideration.
+
+### Reconsideration Decision Record
+
+A request should identify the process, competent authority, material question, available evidence, missing evidence, applicable review ground and requested scope. Review grounds may include newly available evidence, overlooked evidence, material error, procedural deficiency, specialist disagreement or unresolved responsibility. These are analytical grounds, not a statement that every jurisdiction recognises each as a statutory entitlement.
+
+| Outcome | Evidence Required |
+|---|---|
+| Confirmation | Reasoned finding within defined scope |
+| Qualification | Identified limitation and revised interpretation |
+| Correction | Documented error and amended record |
+| Reclassification | Competent authority and formal amendment |
+| Reopening | Actual resumption of authorised investigative activity |
+| Referral | Transmission, receipt, acceptance and assignment separately recorded |
+| Inconclusive | Explicit limitations and any proportionate remaining route |
+
+Independent review must establish competence, conflicts, remuneration, lawful access, method, scope and signed reporting. The seven stages of specialist examination are commissioning, material receipt, examination, written findings, signed report delivery, competent institutional receipt and documented consideration. No stage may be inferred solely from the preceding one.
+
+The Mississippi, Maryland and Wisconsin routes identified above are inherited legal recovery leads. North Carolina written contest, Michigan certificate correction and general amendment mechanisms elsewhere require separate jurisdictional examination. No deadline, entitlement or cost allocation is certified by this manuscript.
+
+## 🏛️ Continuing Congressional Scrutiny
+
+Congressional oversight can examine federal performance, reporting completeness, funding, specialist capacity and independent review within its authority. Recover original correspondence before attributing any particular request to Congress. Proposed questions include how non-initiation is recorded, how closure is supervised, how subsequent evidence is considered, what disparities are measured, how families access review and whether corrective recommendations were implemented. Connect each question to an existing responsibility and documented concern rather than assuming federal jurisdiction over every individual death.
+
+### Oversight Questions And Required Receipts
+
+| Domain | Proposed Question | Required Receipt |
+|---|---|---|
+| Initiation | How are concerns registered, screened and assigned? | Screening rules, decision records and referral acceptance |
+| Closure | How are material limitations and supervisory decisions recorded? | Dated decisions and applicable standards |
+| Expertise | How are independent findings received and considered? | Commissioning, reports, delivery and reasoned responses |
+| Equity | How is access compared across relevant populations? | Defined denominators, stratification and limitations |
+| Participation | How can families obtain accessible information and review? | Service provision, accessibility and complaint outcomes |
+| Performance | What measures distinguish completion from quality? | Definitions, attrition and independent audit |
+| Integrity | How are original records and amendments preserved? | Retention, provenance and audit records |
+| Correction | Which recommendations have been independently verified? | Recommendation histories and operational assurance |
+
+These are proposed questions, not quotations from Congress. The inherited correspondence inventory includes CBC August 2026, Crockett September 2026, Pressley September 2026 and Green September 2026. Original replies, dispatch and receipt histories, signatory reconciliation and continuing action remain outstanding. The 120th Congress is a prospective oversight route, not evidence that action has been taken.
+
+### Proposed Congressional Question Register
+
+These 51 questions reconstruct the developed thematic allocations for publication use. They are proposals, not original congressional wording or a verbatim recovered intermediate register. Recipients must be selected according to actual jurisdiction: DOJ or FBI for federal responsibilities, relevant grant administrators for funding compliance, GAO or Inspectors General for appropriate independent oversight. Each response requires a dated documentary receipt, applicable authority, scope and limitations; transmission is not a substantive answer.
+
+<details>
+<summary>🏛️ INIT — Proposed Oversight Questions</summary>
+
+| Identifier | Question |
+| --- | --- |
+| INIT01 | Which channels accept concerns and provide accessible written alternatives? |
+| INIT02 | How are received concerns registered and acknowledged? |
+| INIT03 | What screening thresholds apply to each process? |
+| INIT04 | Who documents and supervises non-initiation? |
+| INIT05 | How are referrals tracked through acceptance and assignment? |
+| INIT06 | What independent review exists for declined or unregistered concerns? |
+
+</details>
+
+<details>
+<summary>🏛️ CLOSE — Proposed Oversight Questions</summary>
+
+| Identifier | Question |
+| --- | --- |
+| CLOSE01 | Who has authority to conclude each process? |
+| CLOSE02 | What contemporaneous evidence inventory is required? |
+| CLOSE03 | How are material contradictions and missing evidence assessed? |
+| CLOSE04 | What supervision and specialist sign-off apply? |
+| CLOSE05 | How are scope and limitations communicated? |
+| CLOSE06 | How are subsequent material developments reviewed? |
+
+</details>
+
+<details>
+<summary>🏛️ SPEC — Proposed Oversight Questions</summary>
+
+| Identifier | Question |
+| --- | --- |
+| SPEC01 | What qualifications and scope are required? |
+| SPEC02 | How is specialist access distributed geographically? |
+| SPEC03 | How are conflicts and independence assessed? |
+| SPEC04 | How are original materials preserved and made lawfully accessible? |
+| SPEC05 | How are independent reports received and compared? |
+| SPEC06 | How are inconclusive findings communicated? |
+| SPEC07 | What practical assistance enables proportionate independent review? |
+
+</details>
+
+<details>
+<summary>🏛️ EQUITY — Proposed Oversight Questions</summary>
+
+| Identifier | Question |
+| --- | --- |
+| EQUITY01 | What eligible comparison populations are defined? |
+| EQUITY02 | How is access to registration measured? |
+| EQUITY03 | How are initiation and scope compared? |
+| EQUITY04 | How are specialist access and timeliness compared? |
+| EQUITY05 | How are closure and reconsideration disparities assessed? |
+| EQUITY06 | What independent examination distinguishes disparity from unlawful discrimination? |
+
+</details>
+
+<details>
+<summary>🏛️ FAMILY — Proposed Oversight Questions</summary>
+
+| Identifier | Question |
+| --- | --- |
+| FAMILY01 | What information is provided at each stage? |
+| FAMILY02 | How are accessible written communications delivered? |
+| FAMILY03 | How can families raise material questions without public advocacy? |
+| FAMILY04 | What practical and financial assistance is available? |
+| FAMILY05 | How are privacy and lawful restrictions explained? |
+| FAMILY06 | What protective mechanisms address documented retaliation risks? |
+| FAMILY07 | How is voluntary support separated from agreement with findings? |
+
+</details>
+
+<details>
+<summary>🏛️ PERF — Proposed Oversight Questions</summary>
+
+| Identifier | Question |
+| --- | --- |
+| PERF01 | What counts as closure in each metric? |
+| PERF02 | What is the eligible denominator? |
+| PERF03 | How are unregistered and screened concerns represented? |
+| PERF04 | How are transfers and duplicate records reconciled? |
+| PERF05 | How is substantive quality independently assessed? |
+| PERF06 | How are workload and complexity accounted for? |
+| PERF07 | How is sustained equitable improvement verified? |
+
+</details>
+
+<details>
+<summary>🏛️ EVID — Proposed Oversight Questions</summary>
+
+| Identifier | Question |
+| --- | --- |
+| EVID01 | What retention and preservation duties apply? |
+| EVID02 | How are provenance and versions documented? |
+| EVID03 | How are chain of custody and authentication assessed? |
+| EVID04 | How are contradictory records retained? |
+| EVID05 | Where automation is documented, how are validation and human oversight evidenced? |
+| EVID06 | How are missingness, loss and established interference distinguished? |
+
+</details>
+
+<details>
+<summary>🏛️ AUDIT — Proposed Oversight Questions</summary>
+
+| Identifier | Question |
+| --- | --- |
+| AUDIT01 | Which independent recommendations remain outstanding? |
+| AUDIT02 | What evidence supports claimed implementation? |
+| AUDIT03 | Who independently verifies operational correction? |
+| AUDIT04 | How are recurring deficiencies escalated? |
+| AUDIT05 | How is sustained improvement measured over time? |
+| AUDIT06 | What reporting and follow-up will Congress receive? |
+
+</details>
+
+## 🌱 From Justice Towards Renewal
+
+Sections 11.5, 11.6, 11.7, 11.9, 11.12 and 11.13 provide the principal routes towards disputed-death review, investigative standards, reporting, participation safeguards, evidential integrity and equitable performance. Sections 11.1–4, 11.8, 11.10 and 11.11 support oversight, funding, public health and information infrastructure. Fuller institutional design belongs in Renewal. The objective is reliable and accessible scrutiny, not indefinite investigations or predetermined reclassification quotas.
+
+### Corrective Responsibility
+
+Distinguish authority, responsibility, capacity, accessibility, implementation, supervision and accountability. A proposed correction must identify the applicable responsibility, documentary evidence, deficiency, material consequence, corrective direction, responsible owner and independent assurance requirement. Existing lawful powers should be examined before new powers are proposed. A funding award is not delivery, acceptance of a recommendation is not implementation, and implementation is not sustained correction.
+
+The thirteen Section 11 directions remain allocated: discriminatory under-enforcement hearings; follow-up correspondence; GAO examination; Inspector General examination; disputed-death review; investigative standards; civil rights reporting; funding compliance; complainant, witness and family protection; Black suicide and racial trauma; public information; evidential integrity; equitable performance. Detailed institutional design and costing remain within Renewal.
+
+## 🧰 Reusable Assessment Toolkit
+
+The following blank templates are reusable instruments, not completed empirical assessments.
+
+<details>
+<summary>🧮 Multiple Closure Status Register</summary>
+
+| Process | Responsible Institution | Status | Date | Source | Review Route |
+| --- | --- | --- | --- | --- | --- |
+|   |   |   |   |   |   |
+
+</details>
+
+<details>
+<summary>🧮 Non-Initiation Assessment</summary>
+
+| Concern | Applicable Threshold | Documented Decision | Reasoning | Review | Limitation |
+| --- | --- | --- | --- | --- | --- |
+|   |   |   |   |   |   |
+
+</details>
+
+<details>
+<summary>🧮 Closure Decision Assessment</summary>
+
+| Requirement | Applicable Standard | Documented Evidence | Assessment | Limitation |
 | --- | --- | --- | --- | --- |
 |   |   |   |   |   |
 
 </details>
 
 <details>
-<summary>🧮 Family Communication</summary>
+<summary>🧮 Contemporaneous Evidence Register</summary>
 
-| Requirement | Communication | Accessibility | Limitation | Correction |
+| Evidence | Date Available | Decision-Maker Access | Materiality | Documented Consideration |
 | --- | --- | --- | --- | --- |
 |   |   |   |   |   |
 
 </details>
 
 <details>
-<summary>🧮 Public Narrative</summary>
+<summary>🧮 Subsequent Evidence Register</summary>
 
-| Statement | Reporting | Qualification | Subsequent Development | Correction |
+| Subsequent Evidence | Date | Materiality | Institutional Response | Current Position |
 | --- | --- | --- | --- | --- |
 |   |   |   |   |   |
 
 </details>
 
 <details>
-<summary>🧮 Reconsideration</summary>
+<summary>🧮 Independent Examination Comparison</summary>
 
-| Ground | Evidence | Authority | Response | Outcome |
+| Question | Original Examination | Independent Examination | Comparability | Outstanding Question |
 | --- | --- | --- | --- | --- |
 |   |   |   |   |   |
 
 </details>
 
 <details>
-<summary>🧮 Specialist Review</summary>
+<summary>🧮 Family Communication Assessment</summary>
 
-| Question | Expertise | Available Evidence | Missing Evidence | Scope |
+| Required Communication | Documented Communication | Accessibility | Limitation | Corrective Requirement |
 | --- | --- | --- | --- | --- |
 |   |   |   |   |   |
 
 </details>
 
 <details>
-<summary>🧮 Congressional Oversight</summary>
+<summary>🧮 Public Narrative Assessment</summary>
 
-| Concern | Responsibility | Evidence | Question | Recipient | Required Receipt |
+| Original Statement | Reporting | Material Qualification | Subsequent Development | Correction |
+| --- | --- | --- | --- | --- |
+|   |   |   |   |   |
+
+</details>
+
+<details>
+<summary>🧮 Reconsideration Assessment</summary>
+
+| Review Ground | Available Evidence | Responsible Authority | Response | Documented Outcome |
+| --- | --- | --- | --- | --- |
+|   |   |   |   |   |
+
+</details>
+
+<details>
+<summary>🧮 Specialist Review Requirement</summary>
+
+| Outstanding Question | Required Expertise | Available Evidence | Missing Evidence | Review Scope |
+| --- | --- | --- | --- | --- |
+|   |   |   |   |   |
+
+</details>
+
+<details>
+<summary>🧮 Congressional Oversight Question</summary>
+
+| Documented Concern | Applicable Responsibility | Evidence | Question | Recipient | Required Receipt |
 | --- | --- | --- | --- | --- | --- |
 |   |   |   |   |   |   |
 
@@ -1517,11 +1998,30 @@ The following blank templates are reusable instruments, not completed empirical 
 <details>
 <summary>🧮 Overall Closure Assessment</summary>
 
-| Dimension | Assessment | Verification | Finding | Outstanding Requirement |
+| Dimension | Assessment | Verification Status | Material Finding | Outstanding Requirement |
 | --- | --- | --- | --- | --- |
 |   |   |   |   |   |
 
 </details>
+
+### Using The Instruments
+
+For each completed instrument record the case identifier, process, jurisdiction, decision date, evidence cutoff, retrieval date, source identifiers, verification status, limitations, version and supersession history. Record privacy restrictions and accessibility requirements without exposing protected identities. The following applications demonstrate the instruments without inventing unavailable evidence.
+
+| Instrument | Illustrative Application | Required Receipt |
+| --- | --- | --- |
+| Multiple Closure Status | Upper Marlboro: medical finding and open police process coexist | Original certification and subsequent police disposition |
+| Non-Initiation | Henderson: community inquiry does not establish institutional registration | Receipt and screening decision |
+| Closure Decision | Nzita: reported closure and examination question | Applicable duty and dated decision |
+| Contemporaneous Evidence | Smith: distinguish June chronology discrepancy from decision evidence | Original evidence inventory |
+| Subsequent Evidence | Keita: reported amended manner | Amended certificate and reasoned response |
+| Independent Examination | Fuller: preliminary concordance | Comparable signed reports |
+| Family Communication | Lubrin: family-funded scrutiny | Access, delivery and assistance records |
+| Public Narrative | Medley: preliminary police position | Original statements and later publication history |
+| Reconsideration | Richardson: independent limitations | Reports and competent response |
+| Specialist Review | Reed: reported independent review | Scope, signed report and receipt |
+| Congressional Oversight | Byrd: federal disposition distinct from medical review | Original federal decision and scope |
+| Overall Closure Assessment | Fortune: separate legal and medical outcomes | Original certification and individual court records |
 
 ## 🕯️ Recognising Specialist And Community Labour
 
@@ -1529,9 +2029,46 @@ This is complex in its literature and associated knowledge gaps; please use expe
 
 Forensic pathologists, medical examiners, coroners, investigators, legal specialists, epidemiologists, psychologists, bereavement practitioners, journalists and archivists contribute different expertise. Community documentation, including Strange Fruit Map and Found Hanging, requires original attribution and methodological context. Families should not have to perform these institutional functions themselves.
 
+### Labour Is Not A Substitute For Institutional Provision
+
+Distinguish administrative labour (requests, forms and correspondence), evidential labour (locating and preserving records), financial labour (funding advice and examination), advocacy labour and emotional labour. Record who was responsible, what was provided, whether it was accessible, what families had to substitute, actual expenditure where documented, duration, consequence and correction. Do not estimate individual costs without records or equate unpaid hours with verified financial expenditure.
+
+The classification of a death may affect access to particular services or compensation schemes. This is a potential resource-access problem requiring jurisdiction-specific examination, not an established universal entitlement or exclusion. Independent civic work can complement institutional provision but cannot replace preservation, investigation, medical examination, referral, communication, legal review, public health and accountability functions.
+
+Specialist qualifications, organisational accreditation, laboratory scope, method validation, proficiency and peer review are distinct assurances. Psychological support must remain voluntary. Neither distress nor calmness determines evidential credibility.
+
+### Specialist Questions And Assurance Boundaries
+
+| Domain | Outstanding Independent Question |
+|---|---|
+| Forensic pathology | Are determinations supported by examination material? |
+| Medicolegal investigation | Were material investigative opportunities pursued? |
+| Laboratory science | Were methods validated and appropriately applied? |
+| Criminal investigation | Were material lines of inquiry examined? |
+| Civil-rights law | Which enforceable protections applied? |
+| State and administrative law | Which certification and review mechanisms applied? |
+| Digital forensics | Can evidence and provenance be authenticated? |
+| Epidemiology | Are populations and denominators appropriate? |
+| Statistics | Are comparisons reproducible? |
+| Psychology and bereavement | Which concepts and findings are applicable? |
+| Sociology | How are participation and burdens distributed? |
+| Public health | What preventive provision was delivered and evaluated? |
+| Independent oversight | Were corrections implemented and sustained? |
+| Journalism and archives | Are accounts accurately attributed and updated? |
+
+Review requires a defined question, relevant competence, independence, original and missing material, applicable standards, methods, findings, uncertainty and documented delivery. These domains do not imply fourteen commissions per case. Specialist work must not be contingent on a preferred conclusion.
+
 ## 📣 Responsible Reporting Of Closure
 
 Identify the process, responsible authority, date and scope. Preserve uncertainty and distinguish preliminary from final findings. Report subsequent material developments and independently supported reassurance. Avoid unnecessary graphic detail, unsupported allegations and simplistic explanations of suicide. Respect privacy and do not treat public visibility as a condition of access to protection.
+
+### Reporting Lifecycle And Correction
+
+A report should identify authority, process, decision, date, scope, basis, limitation and subsequent development. Distinguish initial, preliminary, pending examination, pending report, final, amended, reconsideration and current status unknown. Examination date, determination date, publication date and retrieval date are different.
+
+An accurate earlier article may need an update rather than a correction. Clarification, correction, retraction, follow-up and editorial note have different purposes. Preserve the original publication, affected proposition, subsequent information, source, material significance, editorial action, date and propagation to derivative records. Continuing scrutiny should be specific, material, assigned to a responsible institution, realistically recoverable and proportionate. It need not continue indefinitely once material questions are resolved or limitations properly stated.
+
+Historical context explains why reassurance matters; forensic evidence determines the death. Neither institutional reputation nor a preferred alternative explanation should determine the result. See [What Good Reporting Would Ask](../🧭_what_good_reporting_would_ask.md) and [Reassurance Requires Evidence](../🫂_reassurance_requires_evidence.md).
 
 ## 🔖 Research Assurance And Outstanding Work
 
@@ -1539,9 +2076,105 @@ Primary allocations are Sections 03, 04, 06 and 07. Recover exact original instr
 
 The historical leads require cohort reconciliation. The contemporary case accounts and source identifiers are inherited from Follow The Receipts; reconcile directly against V1.13 and preserve all source and quantitative holds. Original legal authorities, contemporaneous professional standards, independent examination reports and oversight records require retrieval. Populate cross-case matrices from verified case-specific evidence rather than inventing unavailable dates or findings. The comparative studies above remain preliminary. The public narrative analysis requires original publication histories. Specialist review remains necessary where legal, medical, statistical or psychological judgments exceed generalist competence.
 
+### Assurance And Preservation Ledger
+
+The 366 publication-development requirements in the original comment are distinct from the 131 original research assignments. This assembly retains the checklist without marking unresolved evidence obligations complete. The inherited 54 individual residual requirements and 24 consolidated families are not a newly deduplicated inventory. The 87 held sources, 378 held quantitative observations and 54 previously matched artifact hashes remain inherited counts, not recertified results.
+
+| Residual Families | Outstanding Domain |
+|---|---|
+| 01–04 | Original instructions, outputs, August snapshot, V1.13 workbook and overlay |
+| 05–06 | Cohort eligibility, identifiers, source inventory and dependencies |
+| 07–12 | Original contemporary and historical records, certification, independent examinations, federal referrals and separate dispositions |
+| 13–16 | Mortality observations, intersectional analysis, NVDRS coverage and programme delivery |
+| 17–19 | Financial execution, award transactions and workforce provision |
+| 20–21 | Congressional responses and sustained corrective assurance |
+| 22–24 | Family accessibility, preservation and civic attribution, independent specialist assurance |
+
+Earlier working-pass claims of fresh external authentication in PC-T2, W2, W3 and Y1–Y3 are not supported by recoverable tool results. Treat the associated bibliographic leads, civic tracker counts, recommendation statuses and quantitative literature claims as unverified. No source or quantitative hold is released. No case classification is changed. The original V1.13 workbook and complete original research output inventory remain necessary for final assurance.
+
+### Consolidated Residual Families
+
+| Identifier | Recovery Requirement | Position |
+| --- | --- | --- |
+| FR-RES01 | Original 131-task inventory and missing instructions | Retained; not released |
+| FR-RES02 | Original outputs and calculation artifacts | Retained; not released |
+| FR-RES03 | Original August snapshot | Retained; not released |
+| FR-RES04 | V1.13 workbook and verification overlay | Retained; not released |
+| FR-RES05 | Historical eligibility, identifiers, overlaps and amendments | Retained; not released |
+| FR-RES06 | Source inventory, dependencies and discrepancies | Retained; not released |
+| FR-RES07 | Contemporary original institutional records | Retained; not released |
+| FR-RES08 | Historical original institutional records | Retained; not released |
+| FR-RES09 | Examination, certification and amendment | Retained; not released |
+| FR-RES10 | Independent commissioning, access, findings and delivery | Retained; not released |
+| FR-RES11 | Federal receipt, acceptance, scope, assignment and disposition | Retained; not released |
+| FR-RES12 | Separate investigative, administrative, prosecutorial and judicial records | Retained; not released |
+| FR-RES13 | Mortality extraction and observation verification | Retained; not released |
+| FR-RES14 | Childhood, sex, geography and intersectional analysis | Retained; not released |
+| FR-RES15 | NVDRS coverage and feasibility | Retained; not released |
+| FR-RES16 | Programme implementation, reach and evaluation | Retained; not released |
+| FR-RES17 | Appropriations, obligations, outlays and expenditure | Retained; not released |
+| FR-RES18 | Award transactions, amendments and delivery | Retained; not released |
+| FR-RES19 | Workforce recruitment, vacancies, retention and distribution | Retained; not released |
+| FR-RES20 | Original congressional responses and continuing action | Retained; not released |
+| FR-RES21 | Recommendation histories and verified sustained correction | Retained; not released |
+| FR-RES22 | Family participation and financial accessibility | Retained; not released |
+| FR-RES23 | Preservation standards, civic attribution and lawful access | Retained; not released |
+| FR-RES24 | Independent legal, forensic, statistical, public-health and publication assurance | Retained; not released |
+
+The 121 undeduplicated PC-J working entries remain distinct from these families and the original 54 individual residuals. Earlier working summaries report 18 exact entries mapped and 103 not recovered. This is not a fresh deduplication or a certification of complete preservation.
+
+### Final Development And Publication Position
+
+The bounded development programme addressed 366 allocations across 28 packages. This records analytical and editorial coverage, not verification of 366 propositions or completion of the original 131 research assignments. The primary sections are 03, 04, 06 and 07; supporting sections are 01, 02, 05 and 08–11. Exact individual assignment reconciliation remains incomplete.
+
+| Assurance Domain | Position |
+|---|---|
+| Original checklist | Retained without marking unresolved requirements complete |
+| Historical architecture | Recovered in earlier working; complete line-level comparison outstanding |
+| V1.13 and overlay | Not recovered |
+| Original August snapshot | Not recovered |
+| Individual residual register | 54 inherited; exact recovery incomplete |
+| Case documentation and legal authority | Partial; original records and applicable versions outstanding |
+| Forensic, psychological, sociological, statistical and public-health review | Independent assurance outstanding |
+| Publication | Qualified integrated draft; authorial approval and live rendering outstanding |
+
+The remaining work is documentary recovery and independent assurance, not a new thematic research programme. No source hold, quantitative hold or case classification is changed by this editorial revision.
+
 ## 📚 Sources And Further Reading
 
 Internal recovery sources: V1.13 evidence register; Follow The Receipts; Adequacy Of The Institutional Response; original research Sections 01–11. The case-specific source leads are retained above. External recovery targets include the original opinions in DeShaney and Castle Rock, operative federal and state statutes, NIJ death investigation guidance, applicable professional standards, DOJ OIG and GAO reports identified above, original congressional correspondence, specialist bereavement and procedural justice literature, and responsible suicide-reporting guidance. This is a recovery inventory rather than a verified bibliography.
+
+### Documentary And Specialist Source Architecture
+
+The following locators are inherited research leads, not fresh authentication. The applicable edition, internal locator, proposition, jurisdiction, date and limitations must be recorded before a source is used as independent assurance.
+
+| Domain | Inherited Locator Or Recovery Target |
+| --- | --- |
+| Death investigation | [NIJ 2024 guide](https://nij.ojp.gov/library/publications/death-investigation-guide-scene-investigator-2024); [ANSI/ASB 125](https://www.aafs.org/asb-standard/organizational-and-foundational-standard-medicolegal-death-investigation); [OSAC registry](https://www.nist.gov/osac/registry) |
+| Specialist provision | [NAME accreditation](https://www.thename.org/inspection-accreditation); [BJS 2018 offices](https://bjs.ojp.gov/library/publications/medical-examiner-and-coroner-offices-2018) |
+| Digital evidence | NISTIR 8387; FRE 901/902; 18 USC §2703(f); FRCP 37(e); 44 USC chapter 31 — applicability requires verification |
+| Oversight | GAO-22-104456; GAO-22-106033; DOJ OIG 21-093, 24-096, 23-112, 24-041, 25-088 — original findings and recommendation histories outstanding |
+| Family accessibility | [Berkeley Living With Impunity](https://www.law.berkeley.edu/experiential/clinics/human-rights-clinic/projects-and-cases/featured-reports-and-projects/living-with-impunity-unsolved-oakland-murders/); [OVC model standards](https://ovc.ojp.gov/sites/ovc/files/model-standards/6/pfv.html) |
+| Reporting | [WHO 2023 guidance](https://www.who.int/publications/i/item/9789240076846) |
+| Psychology and sociology | Original bereavement, ambiguous loss, racial trauma, procedural justice and reporting-barrier literature remains under specialist verification hold |
+
+### Civic Documentation
+
+| Resource | Inherited Locator | Outstanding Methodological Question |
+| --- | --- | --- |
+| Found Hanging | https://foundhanging.org/ | Original attribution, inclusion and coverage |
+| Kaitlin Quinn | https://www.kaitlinquinn.com/found-hanging/ | Project description and relationship to tracker |
+| Strange Fruit Map | https://strangefruitmap.com/ | Authorship and method |
+| BLM Georgia | https://www.blmgeorgia.org/exposed/index.php | Dependencies and inclusion |
+| Black Male Archives | https://blackmalearchives.org/modern-lynching-register/ | Crosswalk and discrepancies |
+| Black Board | https://theblackboard.black/witness/found-hanging | Attribution and editorial dependencies |
+| Unresolved | https://unresolvedcase.com/ | Method and upstream sources |
+| Maven365 | https://maven365pi.com/undetermined-deaths | Method and coverage |
+| LDF | https://www.naacpldf.org/case-issue/suspicious-deaths-of-black-people/ | Original advocacy correspondence |
+| Faces in Footnotes | https://facesinthefootnotes.com/tasia-fortune-timeline/ | Source dependencies |
+| CrowdSleuth | https://crowdsleuth.app/cases/tasia-fortune | Source dependencies |
+
+Preserve creator attribution, inclusion and exclusion rules, source lineage, dates, editorial and specialist review, automation where documented, corrections, privacy and reuse restrictions. Shared upstream sources do not constitute independent corroboration. These resources are discovery and documentation leads, not authenticated population censuses.
 
 ## 🌱 Closing Argument
 
@@ -1563,19 +2196,22 @@ justice, premature closure, investigative adequacy, evidential sufficiency, admi
 
 ## 🏮 Footer
 
-*Premature Closure* is a living node of the **Polaris Protocol**. It examines the justification for concluding institutional scrutiny and the distinction between administrative disposition and substantive resolution. Repository paths beyond the known sibling filenames remain provisional pending integrity review.
+*Premature Closure* is a living node of the **Polaris Protocol**. It examines the justification for concluding institutional scrutiny and the distinction between administrative disposition and substantive resolution. The documentary limitations and outstanding specialist assurance requirements remain part of this publication.
 
 > 📡 Cross-references:
 >
 > - [🧾 Follow The Receipts](./🧾_follow_the_receipts.md) — *documentary chronology and disposition*
 > - [🧮 Adequacy Of The Institutional Response](./🧮_adequacy_of_the_institutional_response.md) — *institutional responsibilities and provision*
-> - [📊 Evidence Base](../📊_Evidence_Base/) — *case evidence and verification*
+> - 📊 Evidence Base — *case evidence and verification; repository destination not established*
 > - [⛓️‍💥 Liberation](../⛓️‍💥_Liberation/) — *historical and human consequences*
 > - [🌱 Renewal](../🌱_Renewal/) — *constructive reform and oversight*
 >
+> - [🫂 Reassurance Requires Evidence](../🫂_reassurance_requires_evidence.md) — *evidential reassurance*
+> - [🧭 What Good Reporting Would Ask](../🧭_what_good_reporting_would_ask.md) — *responsible reporting*
+>
 > 🏮 Return To:
 >
-> - [⚖️ Justice](./) — *1up*
+> - [⚖️ Justice](./README.md) — *1up*
 > - [🕯️ Rising Black Deaths In Public](../README.md) — *2up*
 > - [📰 Responsible Reporting](../../README.md) — *3up*
 > - [📲 Press Matters](../../../README.md) — *4up*
@@ -1584,4 +2220,4 @@ justice, premature closure, investigative adequacy, evidential sufficiency, admi
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-22_
+_Last updated: 2027-01-01_
