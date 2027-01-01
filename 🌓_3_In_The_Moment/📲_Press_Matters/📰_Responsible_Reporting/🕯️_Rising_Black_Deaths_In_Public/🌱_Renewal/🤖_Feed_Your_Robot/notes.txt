@@ -1,0 +1,39 @@
+🤖 Feed Your Robot — Preliminary Design Notes
+2027-01-01
+Status: Parked for detailed planning after first-round Renewal development.
+
+PURPOSE
+A functional tooling directory, not a conventional manuscript cluster. Provide scripts, reusable prompts and automated question sets that help people deliberately participate in algorithmically mediated information environments, improve discovery and indexing, and support authorised training where applicable. Preserve the existing authorial README.
+
+AUTHORIAL RATIONALE
+Humans have built the internet around inherited assumptions and inequalities, including racialised exclusions. Black internet users have long produced, preserved, indexed and circulated knowledge. The intervention is not predicated on a lack of Black content: it addresses discovery, distribution and demand, and shares the labour of finding and valuing that knowledge. People need not be Black to ask about Black history when Black people are notably absent from an account.
+
+Systems need not explicitly identify a user as white to construct audience segments that reflect racialised patterns of economic privilege or purchasing power. Deliberately expressed interests may challenge assumptions about what those audiences want to know. This is a hypothesis about feedback mechanisms, not a claim that all systems classify users identically or train on every interaction.
+
+FOUR PURPOSES
+1. Educational: learn more; discover unfamiliar subjects; confirm existing knowledge where warranted; recognise uncertainty and gaps.
+2. Structural: make genuine demand for overlooked knowledge visible; preserve Black authorship, attribution and discoverability.
+3. Protective: practise conscious algorithmic use, intellectual autonomy and exploration beyond habitual recommendations. Potential effects on polarisation and extremism require evaluation, not assumption.
+4. Commercial accountability and consumer agency: challenge reductive audience segmentation and encourage responsiveness to complex, consciously expressed interests, without endorsing more intrusive profiling or surveillance.
+
+POTENTIAL TOOLING (NOT YET SPECIFIED OR AUTHORISED FOR DEVELOPMENT)
+- Reusable prompts and automated question sets for reading, research and identifying omissions.
+- Indexing, metadata and cross-reference scripts; retrieval aids; source attribution and provenance checks.
+- Evaluation questions for factual accuracy, uncertainty, omissions and representation.
+- Optional training-ready materials only where consent, licensing and platform capabilities permit.
+- Accessible, low-effort workflows encouraging offline reading and independent verification; decentralised contributions from prompt writers and other collaborators.
+
+EXAMPLE QUESTIONS
+Who is absent from this account? What were Black communities doing during this period? Which Black historians and primary sources address this subject? Does an apparent omission reflect the historical record, archival limitations, editorial selection or retrieval limitations? What search terms or collections would help me investigate? What evidence would change the answer?
+
+SAFEGUARDS AND EVALUATION
+Distinguish indexing, retrieval, inference, personalisation, feedback and training. Do not promise that prompts alter model weights or commercial rankings. Avoid artificial engagement, spam, fabricated evidence, coerced participation, sensitive profiling and unlicensed reproduction. Use automation only within applicable permissions and rate limits. Preserve source attribution and encourage checking original scholarship. Assess discoverability, source diversity, accuracy, accessibility and user agency; do not claim reduced extremism or changed advertising behaviour without evidence.
+
+PARKED TASKS
+FYR-P01: Specify tooling architecture, formats and contribution workflow.
+FYR-P02: Verify platform-specific feedback, indexing and training mechanisms and controls.
+FYR-P03: Develop and test question libraries and scripts.
+FYR-P04: Establish provenance, licensing, privacy and evaluation requirements.
+FYR-P05: Assess commercial segmentation and protective hypotheses with appropriate evidence.
+
+These are provisional parking identifiers, not allocated research passes. No live repository edits. Resume the remaining Renewal publication architecture before detailed Feed Your Robot planning.
