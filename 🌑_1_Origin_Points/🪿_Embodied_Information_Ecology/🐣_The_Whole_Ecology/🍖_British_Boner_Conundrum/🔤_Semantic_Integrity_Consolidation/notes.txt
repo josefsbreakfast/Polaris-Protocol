@@ -1,1 +1,47 @@
+SEMANTIC INTEGRITY CONSOLIDATION — PARKED WORK AND DELIVERY NOTES
+2027-01-01 | SI-C46 | No additional passes authorised.
 
+Authoritative detailed routes: 📋_outstanding_semantic_integrity_research.md and 📚_semantic_integrity_evidence_register.md.
+Original notes.txt contained only a newline; this is its first substantive content.
+
+RESIDUAL GAP FAMILIES (all retained)
+SI-G01 [P1] Original register and Batch C mapping: Original task wording and 13 candidate associations; retain unresolved if unavailable
+SI-G02 [P1] Candidate source authentication: Exact source, edition, date, passage and relevance; no automatic closure
+SI-G03 [P3] Institutional acronym provenance: Dated institutional attestations
+SI-G04 [P1] Competing usage and internet propagation: Dated attestations; no unsupported origin claim
+SI-G05 [P2] Historical racialisation and full studies: Cowan, Fritz, Goss and historical comparisons
+SI-G06 [P2] Commercial taxonomy and metadata: IAB versions and commercial classification
+SI-G07 [P2] Brand safety methodology: Reuters–IAS and publisher studies
+SI-G08 [P2] Prevalence and analytics: Sampling frame, denominators, access limits
+SI-G09 [P2] Search infrastructure and live metadata: Crawling, identity, syndication and recommendation controls
+SI-G10 [P2] Multilingual and independent discovery: Language-specific retrieval and alternative routes
+SI-G11 [P2] Corpus and model evidence: Corpus provenance, model-specific tests, comparative studies
+SI-G12 [P1] External trials and replication: Matched controls, raw observations, null results; access dependent
+SI-G13 [P1] Causal and material evidence: Counterfactuals and alternatives; no inference of intent from outputs
+SI-G14 [P2] Institutional assets and dependencies: Live asset inventory, retained rights and recoverability
+SI-G15 [P2] Operative legal protections: Notices, commencement, jurisdiction and EMFA eligibility
+SI-G16 [P2] Standards and independent assurance: Proposed criteria, feasibility and independent validation
+SI-G17 [P3] Supplementary historical catalogues and comparisons: Supplementary only; park if inaccessible
+SI-G18 [delivery] Parent routing and archival integrity: Verify links, raw bytes, mirrors and package hashes
+
+COMMONS INHERITANCE HOLDS
+SEOCREQ22 maintenance budget
+SEOCREQ23 dependency exit
+SEOCREQ24 periodic review
+HTMREQ23 labour accounting untested
+HTMREQ24 independent restoration untested
+
+INDEPENDENT DISCOVERY ACCEPTANCE CRITERIA (untested)
+SI-X01: Authoritative identity survives migration
+SI-X02: Alternative discovery after provider loss
+SI-X03: Metadata preserves identity and context
+SI-X04: Multilingual retrieval accommodates variation
+SI-X05: Corrections propagate and can be checked
+SI-X06: Discovery and computational permissions distinguishable
+SI-X07: Permitted exports support independent reconstruction
+
+CONSTITUTIONAL INHERITANCE
+51 holds retained separately in cumulative checkpoint; no reopening or closure.
+
+DELIVERY
+Parent README exists but contains only a newline. Reciprocal navigation requires separate authorisation. Cross-programme routes are conceptual; exact paths not verified. Toolkit not yet pinned or executed. Pass 47 SOP and pass 48 packaging remain. No new research or repository writes.
