@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2027-01-01 01:10:13 UTC_
+_Generated on 2027-01-01 01:33:34 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -4147,6 +4147,12 @@ _Generated on 2027-01-01 01:10:13 UTC_
     - [`🛒_the_data_drift_wedding_registry.md`](🌓_3_In_The_Moment/🌌_Polaris_Specific_Memeing/🛒_the_data_drift_wedding_registry.md)
   - [**🌹_Red_Witches/**](🌓_3_In_The_Moment/🌹_Red_Witches/)
     - [`README.md`](🌓_3_In_The_Moment/🌹_Red_Witches/README.md)
+    - [`⏳_the_return_of_the_long_winter.md`](🌓_3_In_The_Moment/🌹_Red_Witches/⏳_the_return_of_the_long_winter.md)
+    - [`🏰_the_many_kingdoms.md`](🌓_3_In_The_Moment/🌹_Red_Witches/🏰_the_many_kingdoms.md)
+    - [`📜_the_necromancy_of_statute.md`](🌓_3_In_The_Moment/🌹_Red_Witches/📜_the_necromancy_of_statute.md)
+    - [`🕯️_name_me_the_witch.md`](🌓_3_In_The_Moment/🌹_Red_Witches/🕯️_name_me_the_witch.md)
+    - [`🕸️_the_witchfinders_web.md`](🌓_3_In_The_Moment/🌹_Red_Witches/🕸️_the_witchfinders_web.md)
+    - [`🪞_the_besieged_crown.md`](🌓_3_In_The_Moment/🌹_Red_Witches/🪞_the_besieged_crown.md)
   - [**🍄_Hear_Me_Out/**](🌓_3_In_The_Moment/🍄_Hear_Me_Out/)
     - [`README.md`](🌓_3_In_The_Moment/🍄_Hear_Me_Out/README.md)
     - [`🪨_mechanised_pits_of_isengard.md`](🌓_3_In_The_Moment/🍄_Hear_Me_Out/🪨_mechanised_pits_of_isengard.md)
