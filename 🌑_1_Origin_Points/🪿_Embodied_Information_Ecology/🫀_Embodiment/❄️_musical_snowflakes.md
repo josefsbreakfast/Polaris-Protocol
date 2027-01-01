@@ -38,6 +38,6 @@ quite affordable, very good for the price.
 
 I assume my reactionary right readers actually care about defence and history of our forces, so perhaps you’ll enjoy it.  
 
-The fun thing about this country, is that there is room for all of us.  
+The fun thing about this country, is that there is room for all of us, to call these islands our home.  
 
 Even those of us who purr at [this](https://vm.tiktok.com/YG7dcNadB/) noise.  
