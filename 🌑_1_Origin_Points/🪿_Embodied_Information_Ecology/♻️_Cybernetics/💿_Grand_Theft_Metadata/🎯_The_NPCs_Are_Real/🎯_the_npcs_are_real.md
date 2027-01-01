@@ -1,22 +1,22 @@
-﻿# 🎯 The NPCs are real
-**First created:** 2026-12-17 | **Last updated:** 2026-12-17  
+# 🎯 The NPCs Are Real
+**First created:** 2026-12-17 | **Last updated:** 2027-01-01  
 *Personhood, dehumanisation and coupled cultural cybernetics.*
 
 ---
 
-## Central proposition
+## Central Proposition
 
 Other people's lives are not recreational infrastructure. A person subjected to harmful conduct has a life independent of the conduct, the audience and the subsequent investigation. The purpose of survivor-side analysis is to recognise that life, not to improve its usefulness to observers.
 
-## What is an NPC?
+## What Is An NPC?
 
 A non-player character is a character controlled by a game rather than a player. The metaphor describes a failure of recognition when applied to actual people; it does not describe a class of human beings. Games are legitimate recreation.
 
-## The person outside the game
+## The Person Outside The Game
 
 A person has relationships, bodily needs, aspirations and private activities that need not be visible to anyone else. The limits of an observer's knowledge are not the limits of that person's existence.
 
-## Pre-digital antecedents
+## Pre-Digital Antecedents
 
 Scapegoating, public humiliation and institutional objectification predate digital networks. Compare their mechanisms without treating distinct historical practices as interchangeable. Technology changes the conditions of circulation, not the underlying entitlement to dignity.
 
@@ -24,139 +24,175 @@ Scapegoating, public humiliation and institutional objectification predate digit
 
 Dehumanisation concerns diminished recognition of another's humanity. It can occur through language, treatment or institutional practice; a single metaphor does not establish a person's psychological state.
 
+Haslam's integrative review distinguishes animalistic dehumanisation, involving denial of attributes understood as distinctively human, from mechanistic dehumanisation, involving denial of attributes associated with human nature. The latter is particularly relevant to the NPC metaphor. These are theoretical distinctions, not a means of diagnosing the speaker from a phrase or inferring the existence of a coordinated campaign. [R01.2-S01](https://doi.org/10.1207/s15327957pspr1003_4).
+
 ## Objectification
 
 Objectification describes treatment that reduces a person to an object or attribute. A representation can be legitimate without entitling its user to disregard the person represented.
+
+The analytical question is whether the person's interests, autonomy and boundaries remain meaningful within the relationship. Objectification, instrumentalisation and commodification are overlapping but not interchangeable concepts. The specialist philosophical and experimental literature remains allocated to R01.2 and R05.3; its detailed findings require source reconciliation before further expansion here.
 
 ## Instrumentalisation
 
 People routinely cooperate towards shared objectives. The ethical problem arises when somebody's independent interests and boundaries are subordinated to an external objective without adequate justification or authority.
 
-## Moral distancing
+## Moral Distancing
 
 Physical separation, mediation through screens and bureaucratic division of work can obscure consequences. Distance is neither necessary nor sufficient for cruelty; direct contact can also coexist with disregard.
 
-## Moral exclusion
+Bandura's account of moral disengagement identifies ways in which people may suspend ordinary moral restraints: reframing conduct as justified, sanitising its description, comparing it favourably with worse conduct, shifting or dispersing responsibility, minimising injury, blaming affected people and denying their humanity. These mechanisms can inform the examination of organisational arrangements as well as individual conduct. They do not establish the intentions of a particular actor. [R01.2-S04](https://doi.org/10.1207/s15327957pspr0303_3).
+
+## Moral Exclusion
 
 A group may treat an individual as outside ordinary expectations of fairness. Rights do not depend on membership, popularity or the approval of an audience.
 
-## The person and the character
+## The Person And The Character
 
 The imposed character may be assembled from selected episodes, while the person continues to develop. The character is not entitled to continuity at the expense of the person's future.
 
-## Asymmetric knowledge
+## Asymmetric Knowledge
 
 An audience may possess extensive information without knowing the person in any reciprocal sense. Conversely, an affected person may not know what representations circulate. Neither condition alone proves a particular mechanism of harm.
 
-## Asymmetric power
+## Asymmetric Power
 
 Capacity to publish, decide, access resources or influence institutions may be unequally distributed. Assess actual authority and effects rather than inferring power from confidence or notoriety.
 
-## Asymmetric participation
+## Asymmetric Participation
 
 Voluntary participation in a community is distinct from involuntary involvement in its activities. Prior participation does not authorise every later use of personal information.
 
-## Asymmetric exit
+## Asymmetric Exit
 
 An observer may close a browser or leave a group while an affected person still encounters consequences. Exit must be assessed in practical terms, not merely by the availability of a logout button.
 
-## The survivor as a resource
+A protective measure that removes access to education, employment, healthcare or supportive relationships may introduce a new cost. Assess safety and continued participation separately; disconnection is not synonymous with restoration.
+
+## The Survivor As A Resource
 
 Attention, information and reactions may acquire value for others. That value does not establish a right of extraction. A person is not an inventory of available resources.
 
-## The survivor as entertainment
+## The Survivor As Entertainment
 
 Distress can be represented as amusement. The ethical distinction is between consensual performance and appropriation of an unwilling person's circumstances. Legitimate reporting remains possible without entertainment-oriented exploitation.
 
-## The survivor as an experimental environment
+## The Survivor As An Experimental Environment
 
 Experimentation involving people requires appropriate authority, safeguards and ethical justification. Technical curiosity does not supply consent. A person is not a sandbox.
 
-## The survivor as a status instrument
+## The Survivor As A Status Instrument
 
 A participant may perceive influence over another person as achievement. Perceived status is distinct from actual control and does not establish technical competence or legitimate authority.
 
-## Coupled cultural cybernetics
+## Coupled Cultural Cybernetics
 
 The foundational feedback node describes potential participant-side reinforcement. Here we add a distinct survivor-side account of exposure, protective adaptation and resource demands. The two systems may interact, but neither defines the person's life.
 
-## Offender-side feedback
+A feedback claim requires more than chronological succession. Identify the variable that changes, the response to that change and the evidence that the response affects subsequent behaviour or conditions. Similar events may arise independently. The existence of a possible loop does not demonstrate a shared controller.
+
+## Offender-Side Feedback
 
 Conduct may produce attention or approval, which may influence recurrence. Establish conduct and behavioural change independently; reward is not proof of reinforcement or criminal intent.
 
-## Survivor-side feedback
+Brady and colleagues (2021) examined online expressions of moral outrage through two preregistered observational studies involving 7,331 Twitter users and approximately 12.7 million tweets, alongside two preregistered experiments involving 240 participants. Their findings support a distinction between learning from social feedback and adapting to prevailing expressive norms. The study concerns outrage expression, not a direct experiment on harassment or survivor outcomes. [R02.2-S01](https://doi.org/10.1126/sciadv.abe5641).
+
+| Analytical pathway | Evidence needed |
+|---|---|
+| Direct reinforcement | Behavioural change following a consequence |
+| Norm learning | Evidence of adaptation to perceived group norms |
+| Vicarious learning | Evidence that observing others affects behaviour |
+| Norm enforcement | Conduct and context supporting the proposed interpretation |
+
+These pathways may overlap. Viewing, endorsement, contribution and coordination remain distinct.
+
+## Survivor-Side Feedback
 
 Exposure may require protective action, which may change available time, access or resources. Protective responses can be effective, costly, both or neither. They are not responsibility for the original conduct.
 
-## The defensive expenditure loop
+## The Defensive Expenditure Loop
 
 A person may spend time correcting an inaccurate record, encounter further administrative requirements and have less time for ordinary activities. The additional demand may arise from harm, institutional procedure or both; distinguish these sources.
 
-## The asymmetry of adaptation
+Distinguish active corrective labour, elapsed waiting time and foregone opportunities. They may overlap and should not be added indiscriminately. The companion accounting node develops the measurement framework.
+
+## The Asymmetry Of Adaptation
 
 An optional activity for one participant may create necessary work for another. The ability to adapt does not demonstrate that the original conditions were acceptable.
 
-## The missing balance sheet
+## The Missing Balance Sheet
 
 Record potential rewards and costs separately. Entertainment, prestige and belonging cannot be subtracted from another person's distress, lost privacy or interrupted education to establish an acceptable net balance.
 
-## Externalised harm
+## Externalised Harm
 
 Costs may fall outside the accounts of those benefiting from conduct. This is an analytical description, not a claim that all costs are financial or that every beneficiary caused them.
 
-## Concentrated consequences
+## Concentrated Consequences
 
 Many small contributions may produce substantial aggregate exposure. Individual responsibility still requires evidence of individual conduct and applicable duties.
 
-## Associative victimisation
+## Associative Victimisation
 
 Harm may extend to people offering friendship, support or professional assistance. Assess their circumstances separately and avoid treating their relationships as evidence of participation in wrongdoing.
 
-## Institutional mediation
+## Institutional Mediation
 
 Institutions can interrupt harm, provide access or introduce additional burdens. Distinguish documented failures, lawful competing duties and independent misconduct; institutional involvement alone proves none of these.
 
-## Unequal access to information
+## Unequal Access To Information
 
 An affected person may have limited access to the records required to correct a representation. Fair procedures should address evidential asymmetry without presuming the outcome of an investigation.
 
-## Adaptive behaviour and interpretation
+## Adaptive Behaviour And Interpretation
 
 Withdrawal, caution or repeated requests for clarification may have multiple explanations. Examine context and alternatives; neither protective behaviour nor distress independently proves an alleged cause.
 
-## The burden of legibility
+## The Burden Of Legibility
 
 Complex experiences may need to be translated into categories that institutions recognise. Assistance with that work should not require surrender of authorship or acceptance of an imposed account.
 
-## The limits of resilience
+## The Limits Of Resilience
 
 Coping can coexist with serious costs. Successful adaptation is not a licence to impose further demands, nor is difficulty adapting a moral failure.
 
-## Survivor heterogeneity
+## Survivor Heterogeneity
 
 People have different resources, preferences and responses. Do not prescribe disclosure, public advocacy, forgiveness or a particular recovery trajectory.
 
-## Human dignity
+## Human Dignity
 
 Dignity is independent of credibility determinations, usefulness and social approval. Fair adjudication and respect for a person's humanity are compatible.
+
+The Universal Declaration of Human Rights establishes equality in dignity and rights (Articles 1–2), recognition before the law (Article 6), fair hearing (Article 10) and protection against arbitrary interference with private life (Article 12). These principles coexist: respect for a person does not require prejudging an evidential dispute. The Declaration is not itself a domestic criminal statute. [R01.3-S03](https://www.un.org/en/about-us/universal-declaration-of-human-rights).
 
 ## Autonomy
 
 Autonomy includes the ability to make ordinary choices, maintain relationships and refuse participation. Protective measures should be proportionate and attentive to the person's preferences.
 
-## Survivor sovereignty
+Article 19 of the Convention on the Rights of Persons with Disabilities recognises equal choices concerning community living and the importance of assistance and accessible community services. Independence is not a requirement to manage without help. Support should enable participation rather than make the recipient's life an extension of somebody else's objectives. Domestic enforceability requires separate assessment. [R01.3-S09; R04.2](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-19-living-independently-and-being-included-in-the-community.html).
+
+## Survivor Sovereignty
 
 Survivor authorship means authority over one's own account, not an entitlement to dictate every independent finding or another person's testimony. Distinguish self-representation from adjudication.
 
-## The ordinary life
+## The Ordinary Life
 
 Reading a book, resting, learning, cooking or spending time with friends need no evidential or economic justification. These activities matter independently of their contribution to recovery.
 
-## Interruption and restoration
+## Interruption And Restoration
 
 Stopping conduct, determining responsibility and restoring access are distinct objectives. A person may need practical assistance even when attribution remains unresolved.
 
-## Analytical boundaries
+| Assessment | Independent question |
+|---|---|
+| Conduct | What can be established about the reported events? |
+| Support | What practical or clinical needs can be addressed now? |
+| Restoration | What opportunities and choices remain restricted? |
+| Accountability | What responsibilities can be established under applicable standards? |
+
+This is a proposed analytical separation, not a clinical or legal decision instrument.
+
+## Analytical Boundaries
 
 These models are conditional, not diagnostic or forensic instruments. They do not establish that particular conduct occurred, identify actors or prove coordination. Record observations, interpretations and uncertainties separately.
 
@@ -164,13 +200,9 @@ These models are conditional, not diagnostic or forensic instruments. They do no
 
 The survivor is neither an NPC nor a feedback mechanism. The value of a person's life is not contingent upon what somebody else can extract from it.
 
-## Supporting models and terminology
+## Supporting Models And Terminology
 
 The diagram below connects possible feedback relationships without making the survivor a component owned by the participant. The dictionary provides working terminology; Grinding develops resource accounting.
-
-## Deferred research register
-
-Review dehumanisation, objectification, moral exclusion, social reinforcement, trauma-informed practice, disability rights, administrative burden, relational autonomy and restorative justice. These are candidate research domains, not a consulted bibliography.
 
 ```mermaid
 flowchart TD
@@ -187,6 +219,21 @@ flowchart TD
 
 Plain-text fallback: conduct may affect exposure; protective adaptation may consume resources; audience responses may influence conduct. The person's independent life is not defined by either loop.
 
+## Research And Verification Register
+
+Interim integration NPC-I01, 1 January 2027. The original deferred domains remain allocated. This revision integrates bounded findings from five freshly checked source records: Haslam (abstract), Bandura (abstract), Brady et al. (abstract and discussion extract), UDHR (selected articles), CRPD (Article 19). No full methodological audit is claimed. Other additions are explicitly analytical synthesis or inherited conceptual framing.
+
+| Allocation | Remaining work |
+|---|---|
+| R01 | Nussbaum, Opotow, relational autonomy and full philosophical reconciliation |
+| R02 | Reinforcement methods, audience composition, original models and accounting assumptions |
+| R03 | Trauma-informed practice, heterogeneous recovery, victimology and institutional betrayal source audits |
+| R04 | Domestic accessibility duties, empirical burdens and intervention effectiveness |
+| R05–R06 | Specialist gendered harm and technology-facilitated abuse, statutory reconciliation and attribution limits |
+| R07–R18 | Unexecuted research and final restoration synthesis |
+
+NPC-P01–P06 remain open: expanded drafts, original C3 amendments, Batch A–G material, original diagrams and registers, original 864-hour assumptions and potentially newer artefacts. All earlier specialist holds remain in force unless independently discharged in the cumulative register. No repository modification is implied by this interim revision.
+
 ## 🌌 Constellations
 🫀 🧿 ♻️ 🕊️ — embodied autonomy, cultural feedback and survivor sovereignty.
 
@@ -199,23 +246,23 @@ survivor sovereignty, human dignity, cultural cybernetics, dehumanisation, defen
 
 ## 🏮 Footer
 
-*🎯 The NPCs are real* is a living node of the **Polaris Protocol**.
-Personhood, dehumanisation and coupled cultural cybernetics. This first draft provides an educational analytical framework, not a case finding.
+*🎯 The NPCs Are Real* is a living node of the **Polaris Protocol**.
+Personhood, dehumanisation and coupled cultural cybernetics. This interim revision provides an educational analytical framework, not a case finding.
 
 > 📡 Cross-references:
 >
-> - [🩸 Women are not DLC](./🩸_women_are_not_dlc.md) — *Gendered exploitation, sexual privacy and bodily autonomy.*
-> - [🧸 Childhood is not a tutorial level](./🧸_childhood_is_not_a_tutorial_level.md) — *Developmental vulnerability, childhood rights and evolving autonomy.*
-> - [🧬 Grand theft identity](./🧬_grand_theft_identity.md) — *Information provenance, identity appropriation and representational autonomy.*
-> - [⏳ Grinding just to exist](./⏳_grinding_just_to_exist.md) — *Defensive expenditure, corrective labour and resource accounting.*
-> - [💀 There is no respawn button](./💀_there_is_no_respawn_button.md) — *Cumulative harm, practical irreversibility and future autonomy.*
-> - [Foundational cybernetics](../🧠_the_cybernetics_of_lulzfarming.md) — *feedback framework*
-> - [Nerd to normie dictionary](../📖_nerd_to_normie_bilingual_dictionary.md) — *terminology*
-> - [The lulzfarming industrial complex](../🔥_The_Lulzfarming_Industrial_Complex/README.md) — *participant-side analysis*
+> - [🩸 Women Are Not DLC](./🩸_women_are_not_dlc.md) — *Gendered exploitation, sexual privacy and bodily autonomy.*
+> - [🧸 Childhood Is Not A Tutorial Level](./🧸_childhood_is_not_a_tutorial_level.md) — *Developmental vulnerability, childhood rights and evolving autonomy.*
+> - [🧬 Grand Theft Identity](./🧬_grand_theft_identity.md) — *Information provenance, identity appropriation and representational autonomy.*
+> - [⏳ Grinding Just To Exist](./⏳_grinding_just_to_exist.md) — *Defensive expenditure, corrective labour and resource accounting.*
+> - [💀 There Is No Respawn Button](./💀_there_is_no_respawn_button.md) — *Cumulative harm, practical irreversibility and future autonomy.*
+> - [Foundational Cybernetics](../🧠_the_cybernetics_of_lulzfarming.md) — *feedback framework*
+> - [Nerd To Normie Dictionary](../📖_nerd_to_normie_bilingual_dictionary.md) — *terminology*
+> - [The Lulzfarming Industrial Complex](../🔥_The_Lulzfarming_Industrial_Complex/README.md) — *participant-side analysis*
 >
 > 🏮 Return To:
 >
-> - [🎯 The NPCs are real](./README.md) — *1up*
+> - [🎯 The NPCs Are Real](./README.md) — *1up*
 > - [💿 Grand Theft Metadata](../README.md) — *2up*
 > - [♻️ Cybernetics](../../README.md) — *3up*
 > - [🪿 Embodied Information Ecology](../../../README.md) — *4up*
@@ -224,4 +271,4 @@ Personhood, dehumanisation and coupled cultural cybernetics. This first draft pr
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-17_
+_Last updated: 2027-01-01_
