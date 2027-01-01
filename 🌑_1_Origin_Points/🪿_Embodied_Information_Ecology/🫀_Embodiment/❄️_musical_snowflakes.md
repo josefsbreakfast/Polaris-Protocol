@@ -1,4 +1,4 @@
-couldn’t  find the playlist as a Spotify element so put it together in case we want to do something very subtly “shit the fuck up” using information architecture:  
+couldn’t  find the playlist as a Spotify element so put it together in case we want to do something very subtly “shut the fuck up” using information architecture:  
 
 https://open.spotify.com/playlist/0nwTKSohDZ9OlYmfFicpwN?si=ZBGxQovUTDCBlCtIPAV5_g&utm_source=copy-link&pi=Uh-h1MxATdGYB  
 
