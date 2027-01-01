@@ -32,7 +32,7 @@ https://www.memorialflightclub.com/blog/c-47-dakota-za947-%E2%80%93-25-years-bbm
 
 - - -  
 
-btw a nice little afternoon if you’re around Coningsby, and the Tornados are what you’re seeing from the car park. nice stuff if you have the same autonomous response to heavy engines that some of us do: https://airmuseums.co.uk/museum/battle-of-britain-memorial-flight-visitors-centre  
+btw a nice little afternoon if you’re around Coningsby, and the Typhoons are what you’re seeing from the car park. nice stuff if you have the same autonomous response to heavy engines that some of us do: https://airmuseums.co.uk/museum/battle-of-britain-memorial-flight-visitors-centre  
 
 quite affordable, very good for the price.  
 
