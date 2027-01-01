@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2027-01-01 02:01:32 UTC_
+_Generated on 2027-01-01 02:03:01 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1908,6 +1908,7 @@ _Generated on 2027-01-01 02:01:32 UTC_
           - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/README.md)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/notes.txt)
           - [`⚖️_the_distribution_of_value.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/⚖️_the_distribution_of_value.md)
+          - [`🌱_the_regeneration_of_capital.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/🌱_the_regeneration_of_capital.md)
           - [`🌳_intergenerational_public_value.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/🌳_intergenerational_public_value.md)
           - [`🏛️_ownership_control_and_benefit.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/🏛️_ownership_control_and_benefit.md)
           - [`💎_national_capital.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/💎_national_capital.md)
@@ -1918,6 +1919,7 @@ _Generated on 2027-01-01 02:01:32 UTC_
           - [`🗃️_intellectual_and_archival_capital.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/🗃️_intellectual_and_archival_capital.md)
           - [`🗝️_semantic_and_linguistic_capital.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/🗝️_semantic_and_linguistic_capital.md)
           - [`🛠️_outstanding_national_capital_research.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/🛠️_outstanding_national_capital_research.md)
+          - [`🛡️_strategic_resilience_and_recoverability.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/🛡️_strategic_resilience_and_recoverability.md)
           - [`🧬_productive_and_cultural_capital.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/🧬_productive_and_cultural_capital.md)
           - [`🧿_national_capital_evidence_register.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💎_National_Capital/🧿_national_capital_evidence_register.md)
         - [**💰_Financial_Architecture/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💰_Financial_Architecture/)
