@@ -1,0 +1,676 @@
+programme: MTL_W075
+date: '2027-01-01'
+development_hold_count: 116
+holds:
+- register: MTL_W075_D01_evidence.yaml
+  hold:
+    id: MTL-D01-H01
+    gap: MTL-G01
+    requirement: Recover historical primary circulation, revenue and privacy exploitation
+      records; distinguish revenue from profit.
+- register: MTL_W075_D01_evidence.yaml
+  hold:
+    id: MTL-D01-H02
+    gap: MTL-G05
+    requirement: Inspect original committee records and independent historical scholarship;
+      assess specific organisational functions.
+- register: MTL_W075_D01_evidence.yaml
+  hold:
+    id: MTL-D01-H03
+    gap: MTL-G09
+    requirement: Recover pre-digital international examples and primary instruments;
+      domestic interstate evidence is insufficient.
+- register: MTL_W075_D01_evidence.yaml
+  hold:
+    id: MTL-D01-H04
+    requirement: Recover original inherited historical registers and assess contemporary
+      comparisons empirically.
+- register: MTL_W075_D02_evidence.yaml
+  hold:
+    id: D02-H01
+    requirement: Full source passages and empirical methods review, including CMA
+      appendices C and D.
+    status: open
+- register: MTL_W075_D02_evidence.yaml
+  hold:
+    id: D02-H02
+    requirement: Contemporary and international market comparison; alternative subscription
+      and commission models.
+    status: open
+- register: MTL_W075_D02_evidence.yaml
+  hold:
+    id: D02-H03
+    requirement: Content-specific conversion and recipient attribution require transaction-level
+      evidence; no harmful-content revenue established.
+    status: open
+- register: MTL_W075_D02_evidence.yaml
+  hold:
+    id: D02-H04
+    requirement: Engagement metric validity and causal relationship to harmful conduct
+      require empirical studies.
+    status: open
+- register: MTL_W075_D03_evidence.yaml
+  hold:
+    id: D03-H01
+    requirement: Full original texts and methodology review, including Akerlof assumptions
+      and empirical estimates
+    status: open
+- register: MTL_W075_D03_evidence.yaml
+  hold:
+    id: D03-H02
+    requirement: Contemporary and international brokerage evidence; 2014 US sample
+      not representative of current global markets
+    status: open
+- register: MTL_W075_D03_evidence.yaml
+  hold:
+    id: D03-H03
+    requirement: Transaction-level attribution and distinction between data investment,
+      revenue and profit
+    status: open
+- register: MTL_W075_D03_evidence.yaml
+  hold:
+    id: D03-H04
+    requirement: Jurisdiction-specific lawful processing and externalities reserved
+      for allocated later passes
+    status: open
+- register: MTL_W075_D04_evidence.yaml
+  hold:
+    id: D04-H01
+    requirement: Full original scholarship and methodology review, including empirical
+      digital labour studies
+    status: open
+- register: MTL_W075_D04_evidence.yaml
+  hold:
+    id: D04-H02
+    requirement: Jurisdiction-specific employment and forced labour law and application
+      to established facts
+    status: open
+- register: MTL_W075_D04_evidence.yaml
+  hold:
+    id: D04-H03
+    requirement: Comparative media ethics, regulatory scope and adjudications
+    status: open
+- register: MTL_W075_D04_evidence.yaml
+  hold:
+    id: D04-H04
+    requirement: Measured corrective labour and transaction-level distribution of
+      costs; no double counting
+    status: open
+- register: MTL_W075_D05_evidence.yaml
+  hold:
+    id: D05-H01
+    requirement: Gender-disaggregated empirical evidence and representative prevalence
+      research
+    status: open
+- register: MTL_W075_D05_evidence.yaml
+  hold:
+    id: D05-H02
+    requirement: Full appellate reasoning and current comparative identity, privacy
+      and data protection law, including exceptions
+    status: open
+- register: MTL_W075_D05_evidence.yaml
+  hold:
+    id: D05-H03
+    requirement: Original FTC complaint and final order; transaction-level revenue
+      and profit evidence
+    status: open
+- register: MTL_W075_D05_evidence.yaml
+  hold:
+    id: D05-H04
+    requirement: Evidence of downstream reuse, consent scope and corrective costs;
+      no case-specific inference
+    status: open
+- register: MTL_W075_D06_evidence.yaml
+  hold:
+    id: D06-H01
+    requirement: Full legal texts, applicability, amendments and comparative jurisdictional
+      review
+    status: open
+- register: MTL_W075_D06_evidence.yaml
+  hold:
+    id: D06-H02
+    requirement: Empirical developmental and commercial profiling evidence, including
+      longitudinal outcomes
+    status: open
+- register: MTL_W075_D06_evidence.yaml
+  hold:
+    id: D06-H03
+    requirement: Safeguarding implementation, reporting accessibility and evidence
+      stewardship evaluation
+    status: open
+- register: MTL_W075_D06_evidence.yaml
+  hold:
+    id: D06-H04
+    requirement: Historical reuse, retention and transition to adulthood; original
+      inherited registers recovery
+    status: open
+- register: MTL_W075_D07_evidence.yaml
+  hold:
+    id: D07-H01
+    requirement: Full source and underlying economic literature review
+- register: MTL_W075_D07_evidence.yaml
+  hold:
+    id: D07-H02
+    requirement: Empirical estimates of privacy and corrective labour externalities
+- register: MTL_W075_D07_evidence.yaml
+  hold:
+    id: D07-H03
+    requirement: Validated counterfactuals, valuation and distributional methodology
+- register: MTL_W075_D07_evidence.yaml
+  hold:
+    id: D07-H04
+    requirement: Reconcile inherited accounting notation and overlaps in D27; recover
+      original registers
+- register: MTL_W075_D08_evidence.yaml
+  hold:
+    id: D08-H01
+    requirement: Independent criminological scholarship and empirical typologies
+- register: MTL_W075_D08_evidence.yaml
+  hold:
+    id: D08-H02
+    requirement: Full treaty scope, article 5 and interpretative materials
+- register: MTL_W075_D08_evidence.yaml
+  hold:
+    id: D08-H03
+    requirement: Domestic case law, territorial applicability and comparative statutory
+      tests
+- register: MTL_W075_D08_evidence.yaml
+  hold:
+    id: D08-H04
+    requirement: Case-specific evidence of conduct, purpose, benefit and individual
+      responsibility
+- register: MTL_W075_D09_evidence.yaml
+  hold:
+    id: D09-H01
+    requirement: Full statutory provisions, amendments, exceptions and case law
+    status: open
+- register: MTL_W075_D09_evidence.yaml
+  hold:
+    id: D09-H02
+    requirement: Comparative jurisdictional definitions and classification consistency
+    status: open
+- register: MTL_W075_D09_evidence.yaml
+  hold:
+    id: D09-H03
+    requirement: Empirical research on technological facilitation and scale
+    status: open
+- register: MTL_W075_D09_evidence.yaml
+  hold:
+    id: D09-H04
+    requirement: Case-specific provenance, authorisation, attribution and underlying
+      offence evidence
+    status: open
+- register: MTL_W075_D10_evidence.yaml
+  hold:
+    id: D10-H01
+    requirement: Independent empirical scholarship on trust and reputation
+    status: open
+- register: MTL_W075_D10_evidence.yaml
+  hold:
+    id: D10-H02
+    requirement: Full Europol reports and sampling methodology; comparability of 2024
+      and 2026
+    status: open
+- register: MTL_W075_D10_evidence.yaml
+  hold:
+    id: D10-H03
+    requirement: Market-specific empirical evidence and transaction provenance
+    status: open
+- register: MTL_W075_D10_evidence.yaml
+  hold:
+    id: D10-H04
+    requirement: Case-specific evidence of authority, knowledge and conduct
+    status: open
+- register: MTL_W075_D11_evidence.yaml
+  hold:
+    id: D11-H01
+    requirement: Independent empirical service ecosystem and crime-as-a-service scholarship;
+      no operational guidance.
+    status: open
+- register: MTL_W075_D11_evidence.yaml
+  hold:
+    id: D11-H02
+    requirement: Full standards review and sector-specific applicability.
+    status: open
+- register: MTL_W075_D11_evidence.yaml
+  hold:
+    id: D11-H03
+    requirement: Comparative intermediary duties and legal scope; route to D13 and
+      jurisdiction passes.
+    status: open
+- register: MTL_W075_D11_evidence.yaml
+  hold:
+    id: D11-H04
+    requirement: Case-specific service purpose, authorisation, knowledge, control
+      and conduct evidence.
+    status: open
+- register: MTL_W075_D12_evidence.yaml
+  hold:
+    id: D12-H01
+    requirement: Full current POCA provisions, amendments, exceptions and case law
+    status: open
+- register: MTL_W075_D12_evidence.yaml
+  hold:
+    id: D12-H02
+    requirement: Full current FATF standards and comparative implementation
+    status: open
+- register: MTL_W075_D12_evidence.yaml
+  hold:
+    id: D12-H03
+    requirement: Independent empirical financial crime research and authenticated
+      transaction evidence
+    status: open
+- register: MTL_W075_D12_evidence.yaml
+  hold:
+    id: D12-H04
+    requirement: Reconcile financial benefit, recovery, compensation and survivor-side
+      accounts at D27
+    status: open
+- register: MTL_W075_D13_evidence.yaml
+  hold:
+    id: D13-H01
+    requirement: Full current statutory text, case law and defences
+    status: open
+- register: MTL_W075_D13_evidence.yaml
+  hold:
+    id: D13-H02
+    requirement: Comparative professional standards and occupational misconduct scholarship
+    status: open
+- register: MTL_W075_D13_evidence.yaml
+  hold:
+    id: D13-H03
+    requirement: UK intermediary regime and full EU DSA scope and applicability
+    status: open
+- register: MTL_W075_D13_evidence.yaml
+  hold:
+    id: D13-H04
+    requirement: Authenticated case-specific access, purpose, knowledge, duties and
+      response evidence
+    status: open
+- register: MTL_W075_D14_evidence.yaml
+  hold:
+    id: D14-H01
+    requirement: Independent empirical crime prevention and intervention effectiveness
+      research
+    status: open
+- register: MTL_W075_D14_evidence.yaml
+  hold:
+    id: D14-H02
+    requirement: Full UNODC handbook and comparative restorative justice implementation
+      and applicability
+    status: open
+- register: MTL_W075_D14_evidence.yaml
+  hold:
+    id: D14-H03
+    requirement: Validated survivor-centred outcome measures, baselines and longitudinal
+      evaluation
+    status: open
+- register: MTL_W075_D14_evidence.yaml
+  hold:
+    id: D14-H04
+    requirement: Inherited restoration register recovery and accounting reconciliation
+      without duplication
+    status: open
+- register: MTL_W075_D15_evidence.yaml
+  hold:
+    id: D15-H01
+    requirement: Full comparative criminal jurisdiction legislation, treaty provisions
+      and case law
+    status: open
+- register: MTL_W075_D15_evidence.yaml
+  hold:
+    id: D15-H02
+    requirement: Full ECHR and ICCPR jurisprudence, including digital contexts and
+      applicability
+    status: open
+- register: MTL_W075_D15_evidence.yaml
+  hold:
+    id: D15-H03
+    requirement: Processing-specific jurisdictional and regulatory duties; reconcile
+      with D18
+    status: open
+- register: MTL_W075_D15_evidence.yaml
+  hold:
+    id: D15-H04
+    requirement: Authenticated factual connections, attribution and competent remedies;
+      inherited holds retained
+    status: open
+- register: MTL_W075_D16_evidence.yaml
+  hold:
+    id: D16-H01
+    requirement: Full treaty and domestic statutory texts, amendments and applicability
+    status: open
+- register: MTL_W075_D16_evidence.yaml
+  hold:
+    id: D16-H02
+    requirement: Full UNODC 2026 manual and comparative cooperation instruments
+    status: open
+- register: MTL_W075_D16_evidence.yaml
+  hold:
+    id: D16-H03
+    requirement: Empirical effectiveness, delays and procedural safeguards in practice
+    status: open
+- register: MTL_W075_D16_evidence.yaml
+  hold:
+    id: D16-H04
+    requirement: Case-specific evidence and D17–D20 integration, including administrative
+      burden
+    status: open
+- register: MTL_W075_D17_evidence.yaml
+  hold:
+    id: D17-H01
+    requirement: Full extradition legislation, arrangements, statutory bars and jurisprudence
+    status: open
+- register: MTL_W075_D17_evidence.yaml
+  hold:
+    id: D17-H02
+    requirement: Full Budapest Convention, protocols, reservations and domestic implementation
+    status: open
+- register: MTL_W075_D17_evidence.yaml
+  hold:
+    id: D17-H03
+    requirement: Comparative admissibility, forensic standards and empirical cooperation
+      effectiveness
+    status: open
+- register: MTL_W075_D17_evidence.yaml
+  hold:
+    id: D17-H04
+    requirement: Case-specific provenance, lawful authority and D18–D20 reconciliation
+    status: open
+- register: MTL_W075_D18_evidence.yaml
+  hold:
+    id: D18-H01
+    requirement: Full current UK and EU statutory texts, amendments including UK 2025
+      reforms, special regimes and exceptions
+    status: open
+- register: MTL_W075_D18_evidence.yaml
+  hold:
+    id: D18-H02
+    requirement: Full Schrems II judgment, subsequent jurisprudence and current adequacy
+      arrangements
+    status: open
+- register: MTL_W075_D18_evidence.yaml
+  hold:
+    id: D18-H03
+    requirement: Processing-specific lawful bases, special-category data, transfer
+      risk and effective remedies
+    status: open
+- register: MTL_W075_D18_evidence.yaml
+  hold:
+    id: D18-H04
+    requirement: Authenticated processing and transfer evidence, inherited register
+      recovery and D19/D25 reconciliation
+    status: open
+- register: MTL_W075_D19_evidence.yaml
+  hold:
+    id: D19-H01
+    requirement: Full current EU GDPR and DSA provisions, procedural reforms, jurisprudence
+      and applicability
+    status: open
+- register: MTL_W075_D19_evidence.yaml
+  hold:
+    id: D19-H02
+    requirement: Full Global CAPE arrangement, UK statutory powers and comparative
+      bilateral instruments; current status of MoU
+    status: open
+- register: MTL_W075_D19_evidence.yaml
+  hold:
+    id: D19-H03
+    requirement: Empirical cooperation effectiveness, timeliness and individual remedy
+      outcomes
+    status: open
+- register: MTL_W075_D19_evidence.yaml
+  hold:
+    id: D19-H04
+    requirement: Sector-specific financial and commercial regulatory cooperation;
+      case-specific competence and D20 burden reconciliation
+    status: open
+- register: MTL_W075_D20_evidence.yaml
+  hold:
+    id: D20-H01
+    requirement: Full administrative burden scholarship and independent empirical
+      methods review, including disability-disaggregated outcomes and cross-border
+      justice coordination measures.
+    status: open
+- register: MTL_W075_D20_evidence.yaml
+  hold:
+    id: D20-H02
+    requirement: Full current disability legislation, treaty implementation, sectoral
+      scope and comparative jurisprudence; no case applicability established.
+    status: open
+- register: MTL_W075_D20_evidence.yaml
+  hold:
+    id: D20-H03
+    requirement: Accessibility testing with affected users, assistive technology and
+      security/privacy safeguards; empirical defensive automation and correction effort
+      measures.
+    status: open
+- register: MTL_W075_D20_evidence.yaml
+  hold:
+    id: D20-H04
+    requirement: Recover inherited Grinding registers and reconcile unique task durations,
+      ordinary baseline, duplication subset, elapsed waiting and costs at D27; no
+      new survivor totals.
+    status: open
+- register: MTL_W075_D21_evidence.yaml
+  hold:
+    id: D21-H01
+    requirement: Full automation paper and historical terminology, including inherited
+      dictionary and BTN registers; empirical human coordination outcomes.
+    status: open
+- register: MTL_W075_D21_evidence.yaml
+  hold:
+    id: D21-H02
+    requirement: Full OECD memorandum, current EU AI Act scope, amendments, implementation
+      and comparative UK/international governance.
+    status: open
+- register: MTL_W075_D21_evidence.yaml
+  hold:
+    id: D21-H03
+    requirement: Full NIST framework and sector-specific application, independent
+      evaluation and governance effectiveness; reconcile A06/A09 in D24/D25.
+    status: open
+- register: MTL_W075_D21_evidence.yaml
+  hold:
+    id: D21-H04
+    requirement: Authenticated system-specific capability, deployment, effects and
+      actor attribution; no inference from output similarity or repetition.
+    status: open
+- register: MTL_W075_D22_evidence.yaml
+  hold:
+    id: D22-H01
+    requirement: Full NIST 2025 taxonomy, errata and 2026 draft/final status review;
+      validate precise definitions.
+    status: open
+- register: MTL_W075_D22_evidence.yaml
+  hold:
+    id: D22-H02
+    requirement: Independent empirical security research, false positives and mitigation
+      effectiveness across system types.
+    status: open
+- register: MTL_W075_D22_evidence.yaml
+  hold:
+    id: D22-H03
+    requirement: Full NCSC guidance and sector-specific governance applicability;
+      reconcile provenance and feedback at D26.
+    status: open
+- register: MTL_W075_D22_evidence.yaml
+  hold:
+    id: D22-H04
+    requirement: Authenticated evidence of actual data reuse, decision influence,
+      learning-system feedback, intent and attribution; no case inference.
+    status: open
+- register: MTL_W075_D23_evidence.yaml
+  hold:
+    id: D23-H01
+    requirement: Full methods and underlying benchmark price series; current comparable
+      costs, quality and lifecycle expenditure.
+    status: open
+- register: MTL_W075_D23_evidence.yaml
+  hold:
+    id: D23-H02
+    requirement: Full experimental methods, uncertainty, replication and independent
+      evidence across writing and software tasks.
+    status: open
+- register: MTL_W075_D23_evidence.yaml
+  hold:
+    id: D23-H03
+    requirement: Direct empirical corrective labour and accessibility outcomes for
+      affected people; no extrapolation from occupational studies.
+    status: open
+- register: MTL_W075_D23_evidence.yaml
+  hold:
+    id: D23-H04
+    requirement: Recover inherited defensive expenditure registers; reconcile unique
+      tasks, batching, concurrent labour and waiting at D27.
+    status: open
+- register: MTL_W075_D24_evidence.yaml
+  hold:
+    id: D24-H01
+    requirement: Full survey methods, denominators, uncertainty, sample overlap and
+      comparative definitions; no trend inference.
+    status: open
+- register: MTL_W075_D24_evidence.yaml
+  hold:
+    id: D24-H02
+    requirement: Full current UK statutory text, commencement, exceptions, child safeguarding
+      law and comparative EU implementation.
+    status: open
+- register: MTL_W075_D24_evidence.yaml
+  hold:
+    id: D24-H03
+    requirement: IWF classification, ascertainment and deduplication methodology;
+      independent empirical evidence of harms and remedy outcomes.
+    status: open
+- register: MTL_W075_D24_evidence.yaml
+  hold:
+    id: D24-H04
+    requirement: Technical provenance at D26, authenticated case-specific evidence
+      and inherited register reconciliation; no attribution.
+    status: open
+- register: MTL_W075_D25_evidence.yaml
+  hold:
+    id: D25-H01
+    requirement: Full UK GDPR and DPA 2018 amended regimes, secondary regulations,
+      exemptions and historical applicability.
+    status: open
+- register: MTL_W075_D25_evidence.yaml
+  hold:
+    id: D25-H02
+    requirement: Full EU GDPR and AI Act applicability dates, SCHUFA judgment and
+      subsequent jurisprudence; comparative law.
+    status: open
+- register: MTL_W075_D25_evidence.yaml
+  hold:
+    id: D25-H03
+    requirement: Full empirical methods, replication, field outcomes, disability accessibility
+      and review effectiveness.
+    status: open
+- register: MTL_W075_D25_evidence.yaml
+  hold:
+    id: D25-H04
+    requirement: Authenticated decision-specific evidence, reviewer authority, downstream
+      remediation and D26–D28 reconciliation.
+    status: open
+- register: MTL_W075_D26_evidence.yaml
+  hold:
+    id: D26-H01
+    requirement: Full W3C PROV constraints, C2PA normative specifications, version
+      history and interoperability testing.
+    status: open
+- register: MTL_W075_D26_evidence.yaml
+  hold:
+    id: D26-H02
+    requirement: Full NIST report, empirical detection error rates, privacy, credential
+      adoption and robustness evaluation.
+    status: open
+- register: MTL_W075_D26_evidence.yaml
+  hold:
+    id: D26-H03
+    requirement: Full recursive training methods, correction, replication and contrasting
+      data retention research; no generalisation to deployed systems.
+    status: open
+- register: MTL_W075_D26_evidence.yaml
+  hold:
+    id: D26-H04
+    requirement: Authenticated evidence for each feedback edge, independent source
+      lineage, accessible correction and D27–D28 reconciliation.
+    status: open
+- register: MTL_W075_D27_evidence.yaml
+  hold:
+    id: D27-H01
+    requirement: Recover original historical defensive expenditure registers and assumptions;
+      do not reconstruct or aggregate from illustrations.
+    status: open
+- register: MTL_W075_D27_evidence.yaml
+  hold:
+    id: D27-H02
+    requirement: Validate actual time-use, transaction identity, ordinary baseline
+      and uncertainty before any empirical aggregation.
+    status: open
+- register: MTL_W075_D27_evidence.yaml
+  hold:
+    id: D27-H03
+    requirement: Implement reconciled notation and account boundaries in D29–33; audit
+      at D34.
+    status: open
+- register: MTL_W075_D27_evidence.yaml
+  hold:
+    id: D27-H04
+    requirement: Full empirical valuation and legal recoverability remain separate;
+      reconcile documentary sources at D28.
+    status: open
+- register: MTL_W075_D28_evidence.yaml
+  hold:
+    id: D28-H01
+    requirement: Full original source authentication, passage-level verification and
+      bibliography deduplication; inherited S2/S3 classifications not independently
+      certified.
+    status: open
+- register: MTL_W075_D28_evidence.yaml
+  hold:
+    id: D28-H02
+    requirement: Complete point-in-time legal applicability, amendments, commencement,
+      territorial scope, exceptions and jurisprudence, including UK transfer reforms
+      and EU national implementation.
+    status: open
+- register: MTL_W075_D28_evidence.yaml
+  hold:
+    id: D28-H03
+    requirement: Full empirical methods, denominators, uncertainty, replication and
+      population applicability; no case-specific extrapolation.
+    status: open
+- register: MTL_W075_D28_evidence.yaml
+  hold:
+    id: D28-H04
+    requirement: Implement claim-source mapping during D29–D33; audit citations, residual
+      holds and governance at D34; recover historical originals without reconstruction.
+    status: open
+- register: MTL_W075_D34_evidence.yaml
+  hold:
+    id: D34-H01
+    requirement: Full source authentication, legal applicability, empirical methods
+      and external URL checks remain outstanding.
+    status: open
+- register: MTL_W075_D34_evidence.yaml
+  hold:
+    id: D34-H02
+    requirement: Mermaid rendering, remaining toolkit modules, dependency/security
+      and full Unicode/palette conformance not certified.
+    status: open
+- register: MTL_W075_D34_evidence.yaml
+  hold:
+    id: D34-H03
+    requirement: Author review of entity and sexual-boundary candidates, semantic
+      overlap and any material corrections; no automatic edits.
+    status: open
+- register: MTL_W075_D34_evidence.yaml
+  hold:
+    id: D34-H04
+    requirement: Publication approval and historical preservation obligations remain
+      open; reconcile any archive record discrepancies and structural observations
+      before publication.
+    status: open
+inherited_obligations: Unchanged; see original handover and S03 recovery, retained
+  verbatim in private archive. Not included in 116.
+holds_discharged: 0
