@@ -112,6 +112,14 @@ Distinguish active expenditure, elapsed delay and foregone opportunity. A ten-mi
 
 For each interval record duration, primary activity, ordinary or additional status, source and uncertainty. Use mutually exclusive categories for totals; secondary tags may overlap but must not be added again.
 
+## Recording Without Creating Another Job
+
+A defensive expenditure account should serve the person whose resources are being consumed. It should not become another compulsory administrative task. Existing records, approximate durations and voluntarily supplied summaries may be sufficient for the question being asked. Where appropriate, a trusted supporter can assist with recording without acquiring authority over the person's decisions.
+
+For the supplementary R13.3 model, distinguish observed intervals, estimates and unknown durations. Record the union of overlapping intervals when calculating total active time. A twenty-minute telephone call during a thirty-minute administrative task does not automatically produce fifty minutes of elapsed personal time. Where simultaneous activities are relevant, retain secondary tags or use an explicit allocation convention. Report additional effort descriptively rather than inventing additional minutes.
+
+A person may choose detailed recording, occasional sampling, supported recording or no recording at all. Missing entries are not evidence that no burden occurred. Equally, an estimate is not an observed measurement. The ledger should permit uncertainty and correction without requiring disclosure of intimate details.
+
 ## Corrective Labour Accounting
 
 Use the six-category model below. Privacy and reputational correction may overlap; assign the primary purpose consistently and retain secondary tags separately.
@@ -120,6 +128,23 @@ Use the six-category model below. Privacy and reputational correction may overla
 
 Sum unique intervals attributable to institutional processes. Subtract a comparable ordinary baseline; distinguish additional time from the subset reasonably avoidable.
 
+## Distributed Knowledge And Combined Workload
+
+An institution may know one part of a person's circumstances while another institution holds different information. Individual, departmental and organisational knowledge must be distinguished. Similar requests do not establish coordination, shared knowledge or improper intent. Nevertheless, the combined demands can be assessed from the person's actual experience of navigating them.
+
+The supplementary R14 model distinguishes necessary requirements, potentially avoidable duplication and unresolved demands. Assess the ordinary baseline against comparable tasks, accessibility needs and periods. A hypothetical 600 hours of activity against a baseline range of 90–150 hours produces 450–510 additional hours. This is a sensitivity range, not a statistical confidence interval or an estimate of legally recoverable loss.
+
+| Assessment Dimension | Question |
+|---|---|
+| Learning | What must the person discover or understand? |
+| Compliance | What actions and evidence are required? |
+| Psychological Demand | What demands are experienced, without converting distress into invented units? |
+| Temporal Concentration | Do deadlines and repeated requests compete for the same available time? |
+| Burden Transfer | Has work been removed or merely reassigned? |
+| Substantive Outcome | Has the underlying access problem been resolved? |
+
+Ten separate procedures may each appear manageable when viewed in isolation. The person has to live through all ten in the same life. Institutional efficiency should therefore be assessed alongside the combined workload, not solely from the perspective of each organisation.
+
 ## Resource Accounting
 
 Use separate stocks and flows for measurable resources. Time budgets are period allocations, not a stock that can be replenished after elapsed time.
@@ -127,6 +152,23 @@ Use separate stocks and flows for measurable resources. Time budgets are period 
 ## Financial Expenditure
 
 Record actual additional costs, reimbursements and dates. Do not automatically convert every hour into wages or assume all expenditure is legally recoverable.
+
+## Separate Accounts For Stocks And Flows
+
+The supplementary R15.3 framework retains the original resource equation while distinguishing cash, assets and liabilities. Borrowing can increase available cash without increasing net financial resources. For a defined accounting boundary, net assets equal assets minus liabilities. Principal repayment reduces both cash and debt; interest is a separate expense.
+
+Consider an illustrative opening cash balance of £500 with no debt. Borrowing £300 produces £800 cash and £300 debt, leaving £500 net assets. Spending £200 without acquiring a retained asset leaves £300 net assets. Repaying £100 principal leaves £500 cash and £200 debt, still £300 net assets. Paying £20 interest leaves £280 net assets. These are hypothetical transactions, not a personal financial assessment.
+
+| Account | Unit | Aggregation Boundary |
+|---|---|---|
+| Active defensive work | Hours | Unique intervals only |
+| Elapsed access delay | Days or months | Defined milestones; not active labour |
+| Additional expenditure | Currency | Net of relevant reimbursements |
+| Income interruption | Currency | Defined comparison and uncertainty |
+| Resource stock | Currency or specified physical unit | Opening and closing balances |
+| Functional or relational opportunity | Descriptive or appropriate validated measure | No automatic monetary conversion |
+
+A closing balance already reflects the flows included in it. Adding the same expenses to the resulting depletion as if they were independent losses counts them twice. The accounts can inform one another without being added into a single score.
 
 ## Cognitive Expenditure
 
@@ -164,6 +206,14 @@ Participant rewards and survivor costs belong in separate accounts. Institutiona
 
 Distinguish recorded additional time from estimated displaced activities. Report ranges where appropriate; do not invent a career, relationship or earnings trajectory.
 
+## Counterfactuals And Aggregation Gates
+
+An observed expenditure is different from an estimate of what would otherwise have happened. The supplementary R15 model separates occurrence, temporal sequence, plausible mechanism, contribution, competing influences and legal attribution. A comparison scenario should state its assumptions and why it is relevant.
+
+For example, suppose two hypothetical accounts begin with £10,000. One receives £24,000 and spends £20,000 on ordinary needs, closing at £14,000. The other receives £18,000, spends the same £20,000 and incurs £2,000 additional expenditure, closing at £6,000. The £8,000 closing difference already includes the £6,000 income difference and £2,000 additional expenditure. It is not a further £8,000 loss to add to those components.
+
+Before aggregation, check the unit, time period, person or organisation, comparison baseline, transaction identity and overlap. Distinguish an actual payment from a transfer between accounts. Where attribution or the comparison is uncertain, retain alternative scenarios rather than presenting an invented point estimate as fact. Opportunity cost is a question about alternatives, not permission to price every human experience.
+
 ## Valuation Boundaries
 
 Time, money, health and relationships are not interchangeable. Monetary valuation can answer specific questions without measuring the intrinsic value of a life.
@@ -183,6 +233,16 @@ Evaluate the burden before and after an intervention using comparable periods an
 Support may include practical assistance, access, financial redress or time for ordinary activity. Let the person determine priorities within applicable arrangements.
 
 The R03 framework distinguishes safety, clinical wellbeing, material resources, relational autonomy and independent futures. These are separate assessment domains, not a recovery score. Practical assistance need not await resolution of every attribution question.
+
+## Restoration As Released Capacity
+
+The supplementary R18.3 model asks whether an intervention returns usable capacity to the person rather than merely producing an administrative output. Measure the person's chosen outcomes, accessibility, continuity of access, residual demands and any new work created by the intervention. Where supporters undertake work, distinguish voluntary assistance from uncompensated burden transfer.
+
+For illustration, reducing additional work from five to two hours per week over forty weeks releases 120 hours. If implementation requires twelve additional hours and ongoing maintenance requires half an hour per week, the net release is 88 hours, provided those demands are distinct and not already included in the two-hour residual. This is a hypothetical future time budget, not recovery of elapsed historical time or a damages estimate.
+
+A person may spend released capacity on sleep, education, relationships, work, recreation or nothing in particular. The value of the intervention does not depend on converting every released hour into economic output. A person is not obliged to demonstrate productivity, gratitude or reconciliation to justify the reduction of an unnecessary burden.
+
+Assess whether benefits persist, whether barriers recur and whether the person can discontinue the intervention without disproportionate loss of access. Reduced correspondence alone is ambiguous: it may indicate resolution, exhaustion or exclusion. Meaningful exit requires attention to practical conditions and independent choice, not merely a quieter administrative record.
 
 ## Ethical Measurement
 
@@ -274,8 +334,12 @@ Plain-text fallback: additional demands may consume resources and constrain oppo
 | NPC-R05.3 | Participation constraints retained; numerical estimates withheld pending reconfirmation |
 | NPC-R06.2 | Protective intervention barriers retained as research leads |
 | NPC-P01–P06 | All historical preservation holds remain open, including original 864-hour assumptions |
+| NPC-R13.1–3 | Original M1/M2/M5 retained; supplementary non-overlap and optional recording integrated; time-use methods remain provisional |
+| NPC-R14.1–3 | Combined workload, baseline sensitivity and distributed knowledge integrated; original C3 expansions and empirical methods outstanding |
+| NPC-R15.1–3 | Original M4 retained; supplementary stock/flow and counterfactual examples integrated; valuation sources and legal applicability outstanding |
+| NPC-R18.1–3 | Released capacity and independent outcomes integrated conceptually; remedial authority and intervention effectiveness remain provisional |
 
-The dedicated resource-accounting and restoration packages remain unexecuted. No new source-level assurance is claimed in this interim integration.
+The Stage 05 working record reports all 54 objectives dispositioned. Stage 06 assigns provisional documentary leads S0 pending independent authentication. Earlier source-inspection claims are historical reports, not newly established assurance. The supplementary models above are analytical proposals, not validated instruments. All package-specific verification obligations remain open where not independently discharged; the cumulative register is not an exhaustive extraction of individual holds.
 
 ## 🌌 Constellations
 🫀 🧿 ♻️ 🕊️ — embodied autonomy, cultural feedback and survivor sovereignty.
@@ -290,7 +354,7 @@ survivor sovereignty, human dignity, cultural cybernetics, corrective labour, ti
 ## 🏮 Footer
 
 *⏳ Grinding Just To Exist* is a living node of the **Polaris Protocol**.
-Defensive expenditure, corrective labour and resource accounting. This interim revision provides an educational analytical framework, not a case finding.
+Defensive expenditure, corrective labour and resource accounting. This integrated revision provides an educational analytical framework, not a case finding.
 
 > 📡 Cross-references:
 >

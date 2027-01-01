@@ -36,7 +36,7 @@ A child's ability to understand and participate in decisions changes over time. 
 
 Article 5 of the Convention connects adult guidance to the child's developing capacities. The direction of support should therefore respond to development rather than treating historical dependency as a permanent designation. Article 12 connects the weight given to children's views with age and maturity. Neither provision removes safeguarding responsibilities.
 
-## Age-appropriate Autonomy
+## Age-Appropriate Autonomy
 
 Safeguarding should preserve appropriate choices and participation. Protection is not ownership.
 
@@ -56,7 +56,7 @@ Sexual abuse of children requires safeguarding and appropriate professional resp
 
 Exploitation involves abuse of power and vulnerability. Apparent participation, dependency or attachment must not be treated as evidence of valid consent to abuse.
 
-## Technology-mediated Exploitation
+## Technology-Mediated Exploitation
 
 Digital systems can mediate existing relationships or introduce new exposure. Assess the actual conduct and circumstances rather than treating all digital participation as dangerous.
 
@@ -69,6 +69,14 @@ Grooming is a safeguarding concept concerning preparation or manipulation for ex
 ## Developmental Vulnerability And Power
 
 A child's reliance on adults or services can constrain their options. Responsibility rests with those abusing that asymmetry, not with the child's adaptive responses.
+
+## Protection And Ordinary Participation
+
+Protection and development need to be considered together. A protective arrangement may address an immediate risk while also affecting education, friendship, recreation or access to trusted adults. Where safe alternatives exist, compare their practical consequences rather than treating exclusion as the default measure of safety.
+
+The supplementary R08 model separates the assessment of a concern, the protective response and the preservation of ordinary participation. Review whether the arrangement addresses the identified risk, whether communication is accessible, whether the child can obtain help, and whether restrictions remain necessary. A child's ability to continue learning or playing does not establish that a concern was unfounded; nor does a restriction alone establish that abuse occurred.
+
+The responsibility for making protective arrangements belongs to the responsible adults and institutions. Childhood is not an apprenticeship in safeguarding oneself.
 
 ## Childhood Privacy
 
@@ -83,6 +91,14 @@ The inherited C3.07 authorisation-provenance summary distinguishes original purp
 ## Developmental Authorisation Review
 
 Historical permission should be reviewed as capacities and circumstances change where appropriate. This is a proposed governance principle, not an assertion that every lawful record must be erased.
+
+## Developmental Authorisation Across Time
+
+A permission given for a child's participation in one activity should not be treated as a general permission for every later use of the resulting information. A school photograph, a clinical record and a safeguarding disclosure have different purposes and different reasons for being retained. Their existence does not make them interchangeable.
+
+The supplementary R07/R08 authorisation model asks who exercised authority, for what purpose, within what scope, and under which safeguards. It then asks whether the proposed subsequent use has an appropriate basis of its own. Changing maturity, a new audience, a change of purpose, a request for correction and transition into adulthood are possible review triggers. The appropriate response may be clarification, restricted access, correction, continued justified retention or cessation of a particular use. The model does not prescribe deletion where retention is necessary or lawful.
+
+The child should have an accessible opportunity to express wishes where appropriate. A review must not require the child to confront an alleged abuser, investigate a disclosure or assume responsibility for the adults' safeguarding decisions. This is a proposed design framework (R08.3), not a statement of universal legal requirements or the recovered expanded text of C3.10.
 
 ## Continuing Circulation
 
@@ -140,6 +156,14 @@ Earlier constraints may interact with later demands. Compounding is a possible r
 
 Interrupted access to learning can affect qualifications and belonging. Restoration may require flexible pathways rather than simply expecting a child or adult to catch up unaided.
 
+## Restorative Education And Renewed Participation
+
+The R09 working model distinguishes ordinary participation, interruption, continuing barriers, renewed access and substantive participation. Admission or enrolment may be an important milestone, but it is not equivalent to accessible teaching, recognition of existing attainment or the opportunity to complete an appropriate qualification.
+
+A proposed educational response should consider existing learning, remaining requirements, communication and disability adjustments, material resources, flexibility and opportunities for social belonging. The learner should not be required to repeat already demonstrated learning merely to make an administrative history appear orderly. Recognition of attainment remains subject to applicable educational and professional requirements.
+
+Later learning may be valuable without being identical to the missed experience. Evidence about school-age tutoring or recovery after institutional deprivation cannot simply be transferred to an individual adult returning to higher education. The R09.3 longitudinal and intervention literature remains a documentary verification obligation; no new effect estimate or individual prediction is asserted here.
+
 ## Play And Recreation
 
 Play has value beyond measurable developmental outcomes. A child does not owe productive use of every recovered hour.
@@ -176,7 +200,7 @@ Support disclosure on the person's terms within relevant safeguarding and legal 
 
 A survivor need not make their biography public to demonstrate worth or authenticity. Necessary evidence processes should minimise unnecessary exposure.
 
-## Life-course Consequences
+## Life-Course Consequences
 
 Effects may persist, diminish or change across life stages. Do not infer a particular outcome from the existence of childhood adversity.
 
@@ -186,13 +210,29 @@ Provide access to education, recreation, relationships and support as appropriat
 
 The R03 inheritance separates safety, clinical wellbeing, practical resources, relationships and independent futures. These domains can guide questions about support, but adult trauma studies must not be treated as validated child-specific interventions. Restoration should respond to the child's circumstances and preferences within appropriate safeguarding arrangements.
 
-## Non-deterministic Recovery
+## Historical Loss And Future Possibility
+
+The supplementary R17 classification distinguishes elapsed historical time, a specifically expired opportunity, a barrier that is presently difficult to reverse, and a possibility that remains accessible under changed conditions. These are not mutually exclusive descriptions of an entire life. They describe particular circumstances and should be reassessed when those circumstances change.
+
+A missed school year cannot be lived again as that same year. Education may nevertheless resume; new friendships may form; access to play, culture and affection may improve. Neither possibility negates the historical loss. Equally, evidence of an interruption does not establish that a particular qualification, friendship or later occupation would otherwise have resulted.
+
+For practical assessment, distinguish the date of interruption, the cessation of the restricting circumstances, restored access, actual participation and a substantive milestone. Elapsed time between those events is not automatically attributable to a single cause. The purpose of this distinction is to identify present barriers and appropriate support, not to assign a numerical value to a childhood.
+
+## Non-Deterministic Recovery
 
 Childhood adversity does not prescribe an individual's future. New opportunities can be valuable without erasing historical losses.
 
 ## Evidence Stewardship
 
 Use safe reporting and authorised preservation procedures. Avoid acquiring suspected abuse material or undertaking investigations that increase exposure.
+
+## Evidence Stewardship Without Repeated Exposure
+
+The supplementary R10 framework distinguishes the original record, its provenance, its purpose, authorised access, later interpretation and any correction or restriction. An allegation, an account of a disclosure, a professional opinion and a formal finding are different kinds of record. Preserving the fact that an account was given does not establish every proposition within it as fact.
+
+A child or adult survivor should not be expected to repeatedly reconstruct a history for unrelated audiences. Where lawful and appropriate, accountable information sharing and accessible summaries may reduce repeated disclosure. Preserve confidentiality limits, opportunities to challenge inaccurate information and necessary safeguards for other people. An accessible route to correction is not a requirement to make every historical record public.
+
+The R03/R04 inheritance also separates support needs from causal findings. Appropriate assistance may be considered without requiring a definitive account of every earlier event. The proposed stewardship model is not a substitute for statutory safeguarding, professional assessment or fair evidential procedures.
 
 ## Evidential Boundaries
 
@@ -210,7 +250,9 @@ Illustrative time accounting: five additional hours per week across forty weeks 
 
 Verify developmental science, childhood rights, safeguarding, trauma research, education access, disability, data governance, life-course studies and ethical evidence stewardship.
 
-Interim checkpoint NPC-I03: R01–R06.2 inheritance integrated selectively; dedicated childhood packages remain unexecuted. Preserve SPC11/SPC12, the original BDGG safeguarding and accessibility allocations and NPC-P01–P06. Exact historical registers and expanded C3 amendments remain unrecovered. Further work includes developmental science, domestic safeguarding law, age-specific consent, data protection, longitudinal outcomes and intervention effectiveness. No source assurance upgrade beyond the passages identified above is claimed.
+Stage 07C integration: the Stage 05 working record reports disposition of all 54 objectives. R03, R04, R07, R08, R09, R10 and R17 are the principal routes for this node. Supplementary conceptual material has been integrated without upgrading external source assurance. Earlier treaty passage and abstract inspection statements are retained as historical reports; the original passages, numerical denominators and study methods have not been freshly authenticated during this integration. The Stage 06 evidence register retains documentary leads as provisional pending claim-level verification.
+
+Preserve SPC11/SPC12, all twelve original BDGG safeguarding and accessibility allocations, NPC-P01–P06, the original expanded C3 amendments and the R08/R09 documentary and model-validation obligations. Exact historical registers, educational inheritance and expanded C3 wording remain incompletely recovered. Further verification includes domestic safeguarding law, age-specific consent, data protection, developmental and longitudinal research, accessibility and restorative education effectiveness. No original hold is retired; no new substantive research package is commissioned.
 
 ```mermaid
 flowchart TD
@@ -235,7 +277,7 @@ survivor sovereignty, human dignity, cultural cybernetics, childhood rights, dev
 ## 🏮 Footer
 
 *🧸 Childhood Is Not A Tutorial Level* is a living node of the **Polaris Protocol**.
-Developmental vulnerability, childhood rights and evolving autonomy. This interim revision provides an educational analytical framework, not a case finding.
+Developmental vulnerability, childhood rights and evolving autonomy. This integrated revision provides an educational analytical framework, not a case finding.
 
 > 📡 Cross-references:
 >

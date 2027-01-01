@@ -88,9 +88,17 @@ The inherited [McGlynn et al. study](https://doi.org/10.1177/0964663920947791) d
 
 Fabricated intimate depictions can violate privacy and dignity despite not recording an actual sexual event. Distinguish authenticity of material from the reality of its consequences.
 
-Section 138 of the [Data (Use and Access) Act 2025](https://www.legislation.gov.uk/ukpga/2025/18/section/138) adds offences concerning creation and requesting creation of purported intimate images of adults to the Sexual Offences Act 2003. [SI 2026/31](https://www.legislation.gov.uk/uksi/2026/31/made), regulation 2, commenced the provision on 6 February 2026. Section 66E requires intentional creation, absence of consent and absence of reasonable belief in consent. The statutory definition concerns an apparently intimate depiction of an adult that is not wholly an authentic photograph or film of that person. Creation and sharing require separate legal assessment; subsequent distribution is not a necessary element of section 66E. The full statutory definitions, exceptions, territorial application and later amendments remain subject to final review.
+Section 138 of the [Data (Use and Access) Act 2025](https://www.legislation.gov.uk/ukpga/2025/18/section/138) adds offences concerning creation and requesting creation of purported intimate images of adults to the Sexual Offences Act 2003. [SI 2026/31](https://www.legislation.gov.uk/uksi/2026/31/made), regulation 2, commenced the provision on 6 February 2026. Section 66E requires intentional creation, absence of consent and absence of reasonable belief in consent. The statutory definition concerns an apparently intimate depiction of an adult that is not wholly an authentic photograph or film of that person. Creation and sharing require separate legal assessment; subsequent distribution is not a necessary element of section 66E. The full statutory definitions, exceptions, territorial application and later amendments remain subject to final review. The preceding statutory account is retained from the interim manuscript and has not been independently reauthenticated during Stage 07B; it must not be relied upon as a current legal determination.
 
-Resemblance does not establish training-data provenance, production method or actor attribution. The specialist technical allocation R06.3 remains unexecuted.
+Resemblance does not establish training-data provenance, production method or actor attribution. R06.3 has been dispositioned in the working research record; its conceptual limits are integrated below, while external technical findings remain provisional.
+
+## Representation Is Not Permission
+
+A synthetic depiction may be technically convincing without being authentic. A genuine photograph may be accurately reproduced without its subsequent use being authorised. These are different problems. Neither technical authenticity nor technical fabrication settles the question of consent.
+
+Assess the depicted identity, provenance, factual attribution, authority for use and practical consequences separately. A resemblance, missing provenance record or available production technique does not establish who created a representation or which material was used. An established violation does not require a particular emotional response from the woman concerned.
+
+The R06.3 and R07.3 conceptual contributions distinguish the lifecycle of a representation from the lifecycle of its authorisation. Record the original purpose, subsequent purpose, relevant authority, limits and review conditions where necessary. Restriction, correction and justified preservation may coexist; universal deletion and unrestricted circulation are not the only alternatives. The specialist evidence lifecycle belongs in [Grand Theft Identity](./🧬_grand_theft_identity.md).
 
 ## Sexual Humiliation
 
@@ -122,7 +130,7 @@ Collective narratives may appropriate private experiences and freeze them into a
 
 Different expectations may attach to similar conduct depending on gender. Examine the actual social context rather than presuming every reputational dispute has the same cause.
 
-Endendijk, van Baar and Deković's [2020 meta-analysis](https://doi.org/10.1177/1088868319891310) included 99 studies and 123,343 participants. Studies comparing evaluations or expectations of men's and women's heterosexual conduct found a small average traditional double standard (d = 0.25). This supports a bounded claim about studied attitudes, not a universal account of women's experiences or proof of discrimination in a particular decision. Measurement and moderator differences require further extraction.
+Endendijk, van Baar and Deković's [2020 meta-analysis](https://doi.org/10.1177/1088868319891310) included 99 studies and 123,343 participants. Studies comparing evaluations or expectations of men's and women's heterosexual conduct found a small average traditional double standard (d = 0.25). This supports a bounded claim about studied attitudes, not a universal account of women's experiences or proof of discrimination in a particular decision. Measurement and moderator differences require further extraction. These inherited numerical findings have not been independently reauthenticated during Stage 07B and remain provisional.
 
 ## Victim Blaming And Respectability
 
@@ -146,11 +154,34 @@ Women are entitled to pursue relationships without having to perform those relat
 
 Decisions about whether and when to have children belong to the individual within applicable law. Time-sensitive barriers warrant attention without assuming any particular reproductive preference or outcome.
 
+## Foreclosed Opportunities And Independent Futures
+
+A woman may lose opportunities to meet people, develop friendships, pursue intimacy or access reproductive healthcare without there being evidence that a particular relationship or pregnancy would otherwise have occurred. The opportunity and its hypothetical outcome are distinct. Recognition of the former does not require certainty about the latter.
+
+| Dimension | Appropriate Assessment |
+|---|---|
+| Preference | What does the person independently want, if she wishes to say? |
+| Access | Are relevant services and opportunities practically available? |
+| Restriction | What barriers and durations are supported by evidence? |
+| Historical loss | Has a particular time-specific opportunity passed? |
+| Present possibility | What remains accessible, constrained or potentially recoverable? |
+| Future choice | What different or renewed opportunities might she wish to pursue? |
+
+Reproductive care, material circumstances, relational preferences and clinical prognosis have different timescales. Do not infer infertility from delayed access, or a particular reproductive outcome from population-level research. Individual clinical questions require appropriate assessment. No woman owes an institution an account of her reproductive intentions in order to justify ordinary access to services.
+
+Relational restoration respects the reciprocal autonomy of other people. Nobody is allocated a partner as compensation. Nor is abstinence, intimacy, parenthood or a return to an earlier relationship a required demonstration of recovery. This develops R16 and the recovered C3.04 summary; the original expanded amendment remains outstanding.
+
 ## Disability And Dependency
 
 Accessibility barriers and dependence on services may compound exposure or constrain exit. Avoid treating disability as incapacity or assuming all women face identical risks.
 
 A protective intervention may itself impose costs if it removes access to essential communications, education, healthcare or employment. Evaluate safety and accessibility independently. The effectiveness of accessibility-preserving interventions remains an empirical research obligation.
+
+## Supported Agency Without Substitution
+
+An accessible intervention should expand a woman's practical choices. Independent action, chosen assistance and authorised delegation are distinct from somebody else displacing her decisions. Dependence on a service does not itself establish incapacity, consent to unrelated uses of information or willingness to accept a particular protective arrangement.
+
+Assess the accessibility of communication, healthcare, transport and alternative participation alongside the intended protective benefit. A reduction in exposure achieved by removing essential access may introduce a different barrier. Record those consequences separately rather than treating them as an acceptable cost by default.
 
 ## Public Participation
 
@@ -183,6 +214,26 @@ Use non-graphic descriptions and proportionate evidence handling. Do not circula
 Removal, correction, access to support and renewed participation may be distinct needs. Neither disclosure nor reconciliation should be compulsory conditions of assistance.
 
 Article 18(3)–(4) of the Istanbul Convention addresses secondary victimisation, empowerment and economic independence, and separates provision of support services from willingness to pursue charges or give testimony. See the [Council of Europe article summary](https://www.coe.int/en/web/gender-matters/council-of-europe-convention-on-preventing-and-combating-violence-against-women-and-domestic-violence). This is an international obligation framework, not a finding of domestic liability or a guarantee of any particular remedy.
+
+## Restoration Without Compulsory Reconciliation
+
+Restorative justice is one possible process; restoration is the wider objective. A woman may want practical protection, correction, material assistance or appropriate care without wanting contact with anyone responsible for established harm. Forgiveness, gratitude, publicity and continued usefulness are not universal prerequisites for restoration. Applicable evidential obligations and the provision of support require separate assessment.
+
+An offered restorative process should be assessed for informed choice, safety, power imbalance, accessibility and the possibility of withdrawal. This is a normative design principle, not a determination that any particular process is legally available or suitable.
+
+## Independent Outcomes And Meaningful Exit
+
+| Institutional Output | Separate Human Outcome |
+|---|---|
+| Intimate material restricted | Unwanted exposure and practical consequences addressed |
+| Record corrected | Subsequent decisions appropriately reviewed |
+| Support referral made | Suitable accessible support actually obtained |
+| Protective measure introduced | Safety improved without unnecessary loss of ordinary access |
+| Restorative process offered | Independently desired participation or nonparticipation respected |
+
+These are illustrative evaluation questions, not validated recovery measures. The R18 framework distinguishes formal exit, practical exit and sustainable independent participation. A woman may choose to return to an activity, pursue a different one or decline participation altogether. The absence of further complaints or public activity does not independently establish successful restoration.
+
+The objective is not to make a woman better at managing unwanted attention. It is to enable her to live without having to organise her life around it.
 
 ## Analytical And Legal Boundaries
 
@@ -222,7 +273,7 @@ Plain-text fallback: gendered expectations may influence conduct and protective 
 
 ## Documentary Assurance And Deferred Research Register
 
-Interim integration NPC-I02, 2027-01-01. Freshly inspected: R05.3-S03 original meta-analysis abstract (S2); R05.2-S02 Council of Europe summary (S2), Article 18 reproduced in Council of Europe mapping report (S3); R06.2-S08 section 138 and R06.2-S09 commencement instrument (S3). These bounded checks do not upgrade uninspected inherited sources. Retain R05.2-H01–H09, R05.3-H01–H09, R06.1-H01–H08 and R06.2-H01–H09 subject to their recorded dispositions and final reconciliation. R06.3 remains pending. NPC-P01–P06 remain open. Original deferred domains: gender-based violence frameworks, technology-facilitated abuse, image-based sexual abuse, consent law, misogyny, disability, reproductive autonomy, media ethics and restorative approaches. No new research objective is created by this integration.
+Stage 07B integration, 2027-01-01. The interim NPC-I02 record reported S2 inspection of R05.3-S03 and R05.2-S02, and S3 inspection of Article 18 in a mapping report, R06.2-S08 and R06.2-S09. These are historical assurance reports, not fresh source authentication. The Stage 06 evidence register conservatively retains external documentary leads as provisional. R04–R07, R10, R16 and R18 are dispositioned in the working research record; the new sections integrate conceptual contributions, not unverified empirical findings or new operative legal claims. Retain all earlier holds, including R05.2-H01–H09, R05.3-H01–H09, R06.1-H01–H08, R06.2-H01–H09, NPC-P01–P06, LOL16, F-V08 and D-V12, and the subsequent objective-specific verification obligations in the Stage 06 register. Original deferred domains: gender-based violence frameworks, technology-facilitated abuse, image-based sexual abuse, consent law, misogyny, disability, reproductive autonomy, media ethics and restorative approaches. No new research objective is created by this integration.
 
 ## 🌌 Constellations
 🫀 🧿 ♻️ 🕊️ — embodied autonomy, cultural feedback and survivor sovereignty.
@@ -230,14 +281,14 @@ Interim integration NPC-I02, 2027-01-01. Freshly inspected: R05.3-S03 original m
 ---
 
 ## ✨ Stardust
-survivor sovereignty, human dignity, cultural cybernetics, sexual autonomy, gendered exploitation
+survivor sovereignty, human dignity, cultural cybernetics, sexual autonomy, gendered exploitation, reproductive autonomy, representational autonomy, meaningful exit
 
 ---
 
 ## 🏮 Footer
 
 *🩸 Women Are Not DLC* is a living node of the **Polaris Protocol**.
-Gendered exploitation, sexual privacy and bodily autonomy. This interim revision provides an educational analytical framework, not a case finding.
+Gendered exploitation, sexual privacy and bodily autonomy. This integrated revision provides an educational analytical framework, not a case finding.
 
 > 📡 Cross-references:
 >

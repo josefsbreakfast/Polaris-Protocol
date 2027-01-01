@@ -92,6 +92,14 @@ Successive uses may change context and meaning. A chain of transfers does not au
 
 Redistribution, transformation and aggregation are distinct operations. Their legitimacy depends on the circumstances and applicable rights and duties, not simply on whether the original material was accessible. The lifecycle model below is an analytical synthesis of R06.1, not a forensic reconstruction.
 
+## Authorisation Across The Information Lifecycle
+
+Permission is not an indefinitely transferable property of a record. Assess the original collection, each subsequent purpose, the authority of any intermediary and the continuing applicability of that authority. A person may authorise an agent to communicate one account without authorising that agent to produce another.
+
+A useful conceptual authorisation record distinguishes the represented person, the proposed operation, the relevant purpose, the decision-maker, the asserted basis of authority, its scope and any review or expiry conditions. Where authority is disputed or unknown, record that uncertainty rather than treating silence as permission. This is a governance prompt, not a universal legal consent form.
+
+Review may be appropriate when the audience, purpose, sensitivity, developmental context or intermediary changes. Possible responses include clarification, restricted access, correction, cessation or preservation under an applicable duty. None is automatically required in every case. The appropriate response depends on the relevant rights, duties and evidence. R07-M02–M04 provide the supplementary conceptual basis; original C3 amendments remain outstanding.
+
 ## Identity Appropriation
 
 Use of another person's identity beyond legitimate authority can displace their control. Establish the use and authority before drawing conclusions.
@@ -131,7 +139,24 @@ The ability to reproduce somebody's voice is not authority to speak for them. Te
 | Actor | Evidence of creation or distribution by that actor |
 | Consequences | Evidence of exposure and experienced effects |
 
-No single answer establishes the remainder. R06.3 retains responsibility for specialist synthetic-media research and technical attribution limits.
+No single answer establishes the remainder. R06.3 specialist synthetic-media research and technical attribution limits remain subject to documentary verification.
+
+## Authentication Is Not Attribution
+
+A technically intact representation can contain an inaccurate assertion. A genuine recording can be misleadingly edited or attributed to the wrong context. An authenticated signature may establish a particular signing event without establishing the identity of every person depicted, the truth of every assertion or permission for subsequent use.
+
+| Assessment Dimension | Distinct Question |
+|---|---|
+| Integrity | Has the artefact changed relative to a specified reference? |
+| Provenance | What origin and transformation history is supported? |
+| Factual Accuracy | Is the represented assertion supported by independent evidence? |
+| Attribution | Who created, spoke, edited or distributed the material? |
+| Authority | What permission or other applicable authority covers the operation? |
+| Consequences | What exposure, decisions or effects are actually evidenced? |
+
+The absence of a provenance credential does not establish fabrication; a failed validation does not establish deliberate concealment. A technical classifier is not a witness to a person's life. Record its scope and uncertainty rather than converting a detection score into a finding of responsibility.
+
+The R11-M04–M13 representation assessment is a supplementary conceptual framework. C2PA and NIST technical publications remain documentary leads pending source-specific verification. The R11.1 legal lead concerning fraud must likewise be assessed against the applicable statutory elements, jurisdiction and facts, rather than treating every identity-related wrong as fraud.
 
 ## Identity Displacement
 
@@ -154,6 +179,14 @@ People should have meaningful opportunities to communicate their experiences in 
 ## Survivor Authorship
 
 Preserve original testimony and identify subsequent edits. Authorship does not confer control over other witnesses or independent adjudication.
+
+## Narrative Agency Without Compulsory Coherence
+
+A person may describe different aspects of an experience at different times, decline to narrate it altogether or revise an interpretation as information becomes available. A coherent account may be useful in a particular setting, but coherence is neither a prerequisite for dignity nor independent proof of factual accuracy.
+
+Distinguish a person's original words from an authorised summary, an editorial interpretation, another witness's account and an independently established finding. Preserve the ability to challenge inaccurate attribution without requiring control over all discussion. Legitimate criticism, reporting and adjudication remain possible.
+
+An accessible intermediary may support communication, but assistance should not make the intermediary the owner of the story. The choice to communicate independently, with assistance, through an authorised delegate or not at all remains meaningful. The R12 narrative and epistemic-injustice research supplies candidate theoretical routes; the distinction developed here is a normative and conceptual proposition, not a validated clinical assessment.
 
 ## The Right To Change
 
@@ -213,6 +246,24 @@ Distinguish originals, copies, interpretations and amendments. Use authorised ac
 
 Multiple copies derived from one source do not constitute independent corroboration. Evidence preservation does not require public redistribution. Do not acquire or circulate suspected child sexual abuse material; use appropriate reporting channels.
 
+## Evidence Stewardship Across Institutions
+
+An evidential record should preserve the difference between observation, testimony, allegation, derivative material, interpretation, inference, professional opinion, verified finding and formal determination. These categories describe the status of a claim, not the worth or credibility of the person to whom it relates. A record may contain several categories simultaneously.
+
+| Lifecycle Function | Governance Question |
+|---|---|
+| Collection | What is necessary, and what is the source? |
+| Classification | What kind of claim is recorded, and with what uncertainty? |
+| Access And Use | Who needs access, for what purpose and under what authority? |
+| Challenge | Can the affected person contest an error through an accessible route? |
+| Correction | Can amendments and their relationship to the original be traced? |
+| Downstream Review | Which recipients or decisions may require review? |
+| Retention | What preservation duties, restrictions or disposal criteria apply? |
+
+Unavailable evidence, restricted evidence and evidence that has not been located are not interchangeable. Nor does a restriction establish the contents of a record. Preserve the reason for an access limitation where it can lawfully be recorded. A correction may require annotation rather than destruction, particularly where an original must be preserved for evidential purposes.
+
+The R10-M08–M12 lifecycle is a supplementary governance model, not a statement that every institution has identical statutory obligations. Data protection regimes, exemptions, commencement and sector-specific duties remain subject to verification. Do not make a person responsible for reconstructing every institutional transfer before considering an accessible correction or support request.
+
 ## Representational Autonomy
 
 This working framework concerns meaningful control over personal representation within applicable rights and duties. It is not an absolute veto over lawful reporting or records.
@@ -220,6 +271,16 @@ This working framework concerns meaningful control over personal representation 
 ## Restoration Without Conformity
 
 Access and support should not depend upon adopting an imposed narrative. Fair procedures can recognise uncertainty while protecting ordinary participation.
+
+## Correction Is Not The Same As Recovery
+
+A corrected record, a corrected belief and a restored opportunity are different outcomes. A correction may reach some recipients but not others; a changed interpretation may not alter a decision already made. Equally, an unchanged archive does not establish that it is still being consulted or that it continues to cause harm.
+
+Assess the original representation, documented circulation, interpretation, decisions and practical consequences separately. Where a link is uncertain, preserve the uncertainty. A plausible pathway is a question for investigation, not evidence that the pathway occurred.
+
+Restoration may involve accessible services, renewed participation, independent communication, appropriate privacy and reduced corrective demands. These outcomes should be assessed separately from publication of a correction or withdrawal of material. A person should not have to become a permanent full-time editor of their own reputation to qualify for ordinary participation.
+
+The R12-M09–M13 framework extends the inherited distinction between availability, exposure and harm. Correction research and longitudinal reputational outcomes remain provisional documentary routes under D-V11, D-V12 and F-V08. No empirical estimate of recovery effectiveness is asserted here.
 
 ## Analytical Boundaries
 
@@ -246,7 +307,9 @@ Verify information ethics, contextual integrity, data protection, identity fraud
 | R06.3 | Synthetic representations, repurposing and evidential limits |
 | NPC-P01–P06 | All historical preservation holds remain open |
 
-This interim revision integrates manuscript-level inheritance and conceptual synthesis. Linked publications and statutory leads have not been independently reopened in this pass. The original research denominator remains unchanged.
+Stage 07D integrates the available conceptual contributions from R06, R07, R10, R11 and R12 against the Stage 06 register. The inherited working record reports 54 of 54 research objectives dispositioned across the cluster; this is not a claim of documentary closure. External publications, numerical findings and operative statutory provisions have not been independently authenticated in this integration pass. Earlier reported source assurance is not upgraded.
+
+Retain all package-specific holds, including R07 authorisation and legal applicability, R10 evidence governance and statutory commencement, R11 technical standards and attribution, and R12 narrative theory, correction methods and longitudinal consequences. Exact individual hold extraction remains incomplete. The original expanded C3 amendments and diagrams are not reconstructed by these supplementary models.
 
 ```mermaid
 flowchart LR
@@ -291,7 +354,7 @@ survivor sovereignty, human dignity, cultural cybernetics, data provenance, narr
 ## 🏮 Footer
 
 *🧬 Grand Theft Identity* is a living node of the **Polaris Protocol**.
-Information provenance, identity appropriation and representational autonomy. This interim revision provides an educational analytical framework, not a case finding.
+Information provenance, identity appropriation and representational autonomy. This revision provides an educational analytical framework, not a case finding.
 
 > 📡 Cross-references:
 >

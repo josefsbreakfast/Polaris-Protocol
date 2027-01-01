@@ -22,6 +22,8 @@ Scapegoating, public humiliation and institutional objectification predate digit
 
 ## Dehumanisation
 
+The cited theoretical and empirical summaries retained from the interim revision remain subject to source-level verification; they are not newly authenticated in this integration.
+
 Dehumanisation concerns diminished recognition of another's humanity. It can occur through language, treatment or institutional practice; a single metaphor does not establish a person's psychological state.
 
 Haslam's integrative review distinguishes animalistic dehumanisation, involving denial of attributes understood as distinctively human, from mechanistic dehumanisation, involving denial of attributes associated with human nature. The latter is particularly relevant to the NPC metaphor. These are theoretical distinctions, not a means of diagnosing the speaker from a phrase or inferring the existence of a coordinated campaign. [R01.2-S01](https://doi.org/10.1207/s15327957pspr1003_4).
@@ -105,6 +107,10 @@ Brady and colleagues (2021) examined online expressions of moral outrage through
 
 These pathways may overlap. Viewing, endorsement, contribution and coordination remain distinct.
 
+## Audience Composition And Proximity
+
+An audience is not adequately described by its size. Its relationship to the person, access to information, authority over decisions, persistence and ability to redistribute material may matter independently. A small audience with decision-making responsibilities presents different questions from a large audience without such responsibilities. Neither proximity nor shared access establishes coordination. This supplementary C3.01 framework identifies variables for assessment, not a measure of culpability.
+
 ## Survivor-Side Feedback
 
 Exposure may require protective action, which may change available time, access or resources. Protective responses can be effective, costly, both or neither. They are not responsibility for the original conduct.
@@ -139,6 +145,12 @@ Harm may extend to people offering friendship, support or professional assistanc
 
 Institutions can interrupt harm, provide access or introduce additional burdens. Distinguish documented failures, lawful competing duties and independent misconduct; institutional involvement alone proves none of these.
 
+## Distributed Knowledge And Combined Burden
+
+What an individual knows, what a department records and what an organisation can appropriately establish are separate questions. Technical availability is not proof of actual knowledge. Legitimate investigation, research and learning may produce value without establishing improper benefit. Assess the purpose, authority, necessity and practical consequences of each activity.
+
+A procedure may be reasonable in isolation while its combination with other procedures produces substantial demands. Examine learning requirements, compliance work, psychological costs, temporal concentration and substantive outcomes. A reduction in staff workload is not necessarily a reduction in total workload if the work has simply moved to the person seeking assistance. The companion accounting node develops these distinctions. These are supplementary C3.11–C3.13 propositions, not recovered original amendments.
+
 ## Unequal Access To Information
 
 An affected person may have limited access to the records required to correct a representation. Fair procedures should address evidential asymmetry without presuming the outcome of an investigation.
@@ -159,6 +171,10 @@ Coping can coexist with serious costs. Successful adaptation is not a licence to
 
 People have different resources, preferences and responses. Do not prescribe disclosure, public advocacy, forgiveness or a particular recovery trajectory.
 
+## Support Without Predetermined Interpretation
+
+Appropriate support should respond to established needs without requiring agreement with every proposed explanation of their origin. Clinical assessment, factual investigation and practical assistance have different purposes. Neither a clinical formulation nor an unresolved allegation should substitute for independent assessment of relevant evidence. Recovery may fluctuate, and a person's ability to perform one activity does not establish their capacity for every other activity.
+
 ## Human Dignity
 
 Dignity is independent of credibility determinations, usefulness and social approval. Fair adjudication and respect for a person's humanity are compatible.
@@ -170,6 +186,12 @@ The Universal Declaration of Human Rights establishes equality in dignity and ri
 Autonomy includes the ability to make ordinary choices, maintain relationships and refuse participation. Protective measures should be proportionate and attentive to the person's preferences.
 
 Article 19 of the Convention on the Rights of Persons with Disabilities recognises equal choices concerning community living and the importance of assistance and accessible community services. Independence is not a requirement to manage without help. Support should enable participation rather than make the recipient's life an extension of somebody else's objectives. Domestic enforceability requires separate assessment. [R01.3-S09; R04.2](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-19-living-independently-and-being-included-in-the-community.html).
+
+## Supported Agency And Relational Autonomy
+
+Independent choice does not require independent performance of every task. A person may act directly, with assistance or through an appropriately authorised representative. Support becomes displacement when the person's preferences are unnecessarily replaced by somebody else's objectives. Assess the scope of authority and whether assistance remains wanted and usable.
+
+Friendship, intimacy, family life and chosen solitude are not institutional deliverables. Restoration may expand the conditions for freely chosen relationships, but it cannot guarantee a particular relationship or confer entitlement to another person's participation. A person's right to change their mind is not a failure of the intervention.
 
 ## Survivor Sovereignty
 
@@ -191,6 +213,16 @@ Stopping conduct, determining responsibility and restoring access are distinct o
 | Accountability | What responsibilities can be established under applicable standards? |
 
 This is a proposed analytical separation, not a clinical or legal decision instrument.
+
+## Meaningful Exit And Independent Outcomes
+
+The original Leaving The Game framework distinguishes formal exit, practical exit and meaningful exit. An available procedure is not necessarily an accessible route, and departure from one environment does not necessarily resolve consequences elsewhere. Protection should enable ordinary participation rather than require disappearance.
+
+Cessation, correction, material assistance, acknowledgement and prevention of recurrence address different needs. A completed referral is not proof of accessible care; a corrected record is not proof that downstream barriers have been removed; a closed case is not proof of restoration. Evaluate the relevant outcomes separately and account for the additional work required to obtain them.
+
+Restoration need not entail reconciliation, forgiveness, gratitude, publicity or continuing usefulness. Applicable lawful obligations remain distinct. Chosen re-entry, different participation and nonparticipation are all legitimate possibilities. The person need not provide an audience with a final episode.
+
+These principles inherit the conceptual framework in [Leaving The Game](../🚨_Removing_The_Wanted_Stars/🚪_leaving_the_game.md), including its distinction between institutional outputs and independent human outcomes. They are not a validated assessment instrument or a universal legal entitlement.
 
 ## Analytical Boundaries
 
@@ -221,18 +253,19 @@ Plain-text fallback: conduct may affect exposure; protective adaptation may cons
 
 ## Research And Verification Register
 
-Interim integration NPC-I01, 1 January 2027. The original deferred domains remain allocated. This revision integrates bounded findings from five freshly checked source records: Haslam (abstract), Bandura (abstract), Brady et al. (abstract and discussion extract), UDHR (selected articles), CRPD (Article 19). No full methodological audit is claimed. Other additions are explicitly analytical synthesis or inherited conceptual framing.
+Stage 07A integration, 1 January 2027. The original interim prose and its five previously reported source records are retained, with their assurance claims subject to independent documentary reconciliation. The Stage 06 register treats newly consolidated documentary leads as provisional. No additional numerical findings or operative legal claims are introduced here.
 
-| Allocation | Remaining work |
+| Allocation | Integration And Residual Work |
 |---|---|
-| R01 | Nussbaum, Opotow, relational autonomy and full philosophical reconciliation |
-| R02 | Reinforcement methods, audience composition, original models and accounting assumptions |
-| R03 | Trauma-informed practice, heterogeneous recovery, victimology and institutional betrayal source audits |
-| R04 | Domestic accessibility duties, empirical burdens and intervention effectiveness |
-| R05–R06 | Specialist gendered harm and technology-facilitated abuse, statutory reconciliation and attribution limits |
-| R07–R18 | Unexecuted research and final restoration synthesis |
+| R01 | Dignity and instrumentalisation retained; philosophical source reconciliation outstanding |
+| R02 | Audience composition and feedback boundaries integrated; original C3.01 and empirical methods outstanding |
+| R03 | Support and recovery heterogeneity integrated conceptually; clinical and empirical verification outstanding |
+| R04 | Supported agency and practical accessibility integrated; domestic duties and effectiveness outstanding |
+| R14 | Distributed knowledge and combined burden integrated; original C3.11–C3.13 and empirical validation outstanding |
+| R16 | Relational autonomy integrated; specialist evidence routed to companion nodes |
+| R18 | Meaningful exit and independent outcomes integrated from Leaving The Game; legal applicability and effectiveness outstanding |
 
-NPC-P01–P06 remain open: expanded drafts, original C3 amendments, Batch A–G material, original diagrams and registers, original 864-hour assumptions and potentially newer artefacts. All earlier specialist holds remain in force unless independently discharged in the cumulative register. No repository modification is implied by this interim revision.
+All 54 Stage 05 objectives have recorded dispositions, not comprehensive evidential closure. NPC-P01–P06 remain open: expanded drafts, original C3 amendments, Batch A–G material, original diagrams and registers, original 864-hour assumptions and potentially newer artefacts. All earlier specialist holds remain in force unless independently discharged. The Stage 06 evidence register preserves provisional leads and incomplete hold extraction. No repository modification is implied.
 
 ## 🌌 Constellations
 🫀 🧿 ♻️ 🕊️ — embodied autonomy, cultural feedback and survivor sovereignty.
@@ -240,14 +273,14 @@ NPC-P01–P06 remain open: expanded drafts, original C3 amendments, Batch A–G 
 ---
 
 ## ✨ Stardust
-survivor sovereignty, human dignity, cultural cybernetics, dehumanisation, defensive adaptation
+survivor sovereignty, human dignity, cultural cybernetics, dehumanisation, defensive adaptation, supported agency, meaningful exit, restorative access
 
 ---
 
 ## 🏮 Footer
 
 *🎯 The NPCs Are Real* is a living node of the **Polaris Protocol**.
-Personhood, dehumanisation and coupled cultural cybernetics. This interim revision provides an educational analytical framework, not a case finding.
+Personhood, dehumanisation and coupled cultural cybernetics. This integrated revision provides an educational analytical framework, not a case finding.
 
 > 📡 Cross-references:
 >
@@ -256,6 +289,7 @@ Personhood, dehumanisation and coupled cultural cybernetics. This interim revisi
 > - [🧬 Grand Theft Identity](./🧬_grand_theft_identity.md) — *Information provenance, identity appropriation and representational autonomy.*
 > - [⏳ Grinding Just To Exist](./⏳_grinding_just_to_exist.md) — *Defensive expenditure, corrective labour and resource accounting.*
 > - [💀 There Is No Respawn Button](./💀_there_is_no_respawn_button.md) — *Cumulative harm, practical irreversibility and future autonomy.*
+> - [🚪 Leaving The Game](../🚨_Removing_The_Wanted_Stars/🚪_leaving_the_game.md) — *Meaningful exit and independent futures.*
 > - [Foundational Cybernetics](../🧠_the_cybernetics_of_lulzfarming.md) — *feedback framework*
 > - [Nerd To Normie Dictionary](../📖_nerd_to_normie_bilingual_dictionary.md) — *terminology*
 > - [The Lulzfarming Industrial Complex](../🔥_The_Lulzfarming_Industrial_Complex/README.md) — *participant-side analysis*
