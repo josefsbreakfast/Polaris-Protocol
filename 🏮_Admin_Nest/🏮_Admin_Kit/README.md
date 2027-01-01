@@ -1,5 +1,5 @@
 # 🏮 Admin Kit  
-**First created:** 2026-05-25 | **Last updated:** 2026-05-25  
+**First created:** 2026-05-25 | **Last updated:** 2027-01-01  
 *Canonical governance systems, drafting infrastructure, routing guidance, and continuity scaffolding for the Polaris Protocol.*
 
 ---
@@ -38,6 +38,14 @@ Its purpose is to help the wider archive remain:
 | [`🧿 Visual Palette`](./🧿_visual_palette.md) | approved symbolic and emoji namespace system |
 | [`🪄 Branding Usage Guide`](./🪄_branding_usage_guide.md) | visual consistency and branding application guidance |
 | [`🪜 Scaffolding Mode — Low Energy Writing Protocol`](./🪜_scaffolding_mode_for_low_energy_writing.md) | adaptive drafting support for low-energy or cognitively overloaded states |
+
+---
+
+## 🛠️ Governance Toolkit
+
+The [Polaris Governance Toolkit](../../.polaris/README.md) is an optional, inactive release candidate (v0.1.0-rc.1). It supports local integrity observations and review proposals; it does not replace the canonical governance documents or confer editing, publication or enforcement authority.
+
+The toolkit's source snapshots are development inputs, not live governance replacements. Applicability, contextual interpretation and survivor voice remain subject to authorial review. Outstanding verification holds remain in force. No automation is activated by the presence of the toolkit.
 
 ---
 
@@ -112,4 +120,4 @@ The Admin Kit exists to help Polaris remain:
 
 *Survivor authorship is sovereign. Containment is never neutral.*  
 
-_Last updated: 2026-05-25_
+_Last updated: 2027-01-01_

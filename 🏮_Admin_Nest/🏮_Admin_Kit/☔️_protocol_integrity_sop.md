@@ -1,5 +1,5 @@
 # ☔️ Protocol Integrity SOP  
-**First created:** 2025-10-06 | **Last updated:** 2026-02-22  
+**First created:** 2025-10-06 | **Last updated:** 2027-01-01  
 *Routine checks for maintaining consistency, linkage, and fidelity across Polaris nodes.*  
 
 ---
@@ -20,14 +20,14 @@ This SOP defines **the recurring checks** we perform whenever major edits or fil
   - Main body  
   - `## 🌌 Constellations`  
   - `## ✨ Stardust`  
-  - `## 🏾 Footer`
+  - `## 🏮 Footer`
 
 ---
 
 ### 2. **Cross-Link Integrity**  
 - 🧨 Verify all relative links resolve correctly (no dead paths).  
 - 🧨 Check circular linkage in rule clusters (e.g. Pocket ↔ Polaris ↔ Cluster).  
-- 🧨 Ensure new nodes are referenced in `index.md` and `🏾en_where_to_go.md` if relevant.
+- 🧨 Ensure new nodes are referenced in `index.md` and `🏮_where_to_go.md` if relevant.
 
 ---
 
@@ -39,7 +39,7 @@ This SOP defines **the recurring checks** we perform whenever major edits or fil
 ---
 
 ### 4. **Visual & Semantic Alignment**  
-- 🧢 Validate emoji use from *🧢 Visual Palette* only.  
+- 🧢 Validate emoji use from *🧿 Visual Palette* only.  
 - 🔖 Ensure `## 🌌 Constellations` uses relevant symbols for context.  
 - ✨ Check `## ✨ Stardust` keywords for discoverability and theme coverage.
 
@@ -55,6 +55,12 @@ This SOP defines **the recurring checks** we perform whenever major edits or fil
 ### 6. **Automated or Manual Run**  
 - 🧮 Manual pass after each upload batch (recommended weekly).  
 - 🧠 Optional automation: integrity script that checks metadata, cross-links, and constellations automatically.
+
+The [Polaris Governance Toolkit](../../.polaris/README.md) is currently an inactive release candidate. Manual review remains available and is not contingent on toolkit use.
+
+Before any optional local run, review the code, dependencies, verification holds and operating environment. Pin the source revision and verify the exact Git blob. Review the document profile and lifecycle; unknown applicability remains unresolved. The current single-node CLI reports structural observations and a link count, not verified repository-wide link resolution or compliance certification.
+
+Keep audit outputs private. Treat findings as review prompts; retain original source bytes and require explicit scoped authorial approval for any correction. No automatic neutralisation, redaction, remote edits, publication or workflow activation is authorised. Contextual, ethical and legal decisions remain with the project lead. Record material revisions and unresolved findings; verify approved changes separately.
 
 ---
 
@@ -85,10 +91,10 @@ It documents recurring quality-control tasks ensuring the network remains intern
 > 📱 Cross-references:
 > 
 > - [🔮 House Style](./🔮_house_style.md) — *formatting rules*  
-> - [🎛 Drafting Rules — Survivor Voice Fidelity](./🎛_polaris_drafting_rules_survivor_voice_fidelity.md)  
+> - [🎛 Drafting Rules — Survivor Voice Fidelity](./🎛️_polaris_drafting_rules_survivor_voice_fidelity.md)  
 > - [🏮 Where to Go](./🏮_where_to_go.md) — *routing logic for new nodes*  
 
 *Survivor authorship is sovereign. Containment is never neutral.*  
 
-_Last updated: 2026-02-22_
+_Last updated: 2027-01-01_
 
