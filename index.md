@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2027-01-01 15:57:50 UTC_
+_Generated on 2027-01-01 15:59:41 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -2003,6 +2003,8 @@ _Generated on 2027-01-01 15:57:50 UTC_
           - [`🧿_constitutional_position_assessment.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/🧿_constitutional_position_assessment.md)
         - [**🔤_Semantic_Integrity_Consolidation/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🔤_Semantic_Integrity_Consolidation/)
           - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🔤_Semantic_Integrity_Consolidation/README.md)
+          - [`SI_C28_constructed_observations.csv`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🔤_Semantic_Integrity_Consolidation/SI_C28_constructed_observations.csv)
+          - [`SI_C28_local_pilot.py`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🔤_Semantic_Integrity_Consolidation/SI_C28_local_pilot.py)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🔤_Semantic_Integrity_Consolidation/notes.txt)
           - [`si_pilot_observations.csv`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🔤_Semantic_Integrity_Consolidation/si_pilot_observations.csv)
           - [`⚖️_semantic_interference_and_causal_attribution.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🔤_Semantic_Integrity_Consolidation/⚖️_semantic_interference_and_causal_attribution.md)
