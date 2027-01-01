@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2027-01-01 03:26:00 UTC_
+_Generated on 2027-01-01 03:33:10 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -1925,11 +1925,14 @@ _Generated on 2027-01-01 03:26:00 UTC_
         - [**💰_Financial_Architecture/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💰_Financial_Architecture/)
           - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💰_Financial_Architecture/README.md)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💰_Financial_Architecture/notes.txt)
+          - [`⚖️_financial_sustainability.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💰_Financial_Architecture/⚖️_financial_sustainability.md)
           - [`💰_financial_architecture.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💰_Financial_Architecture/💰_financial_architecture.md)
           - [`📈_commercial_returns.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💰_Financial_Architecture/📈_commercial_returns.md)
           - [`📉_liquidity_and_capital_preservation.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💰_Financial_Architecture/📉_liquidity_and_capital_preservation.md)
+          - [`📊_longitudinal_financial_performance.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💰_Financial_Architecture/📊_longitudinal_financial_performance.md)
           - [`📋_outstanding_financial_architecture_research.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💰_Financial_Architecture/📋_outstanding_financial_architecture_research.md)
           - [`📚_financial_architecture_evidence_register.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💰_Financial_Architecture/📚_financial_architecture_evidence_register.md)
+          - [`🧮_consolidated_accounts.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/💰_Financial_Architecture/🧮_consolidated_accounts.md)
         - [**📜_Constitutional_Consolidation/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/)
           - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/README.md)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/📜_Constitutional_Consolidation/notes.txt)
