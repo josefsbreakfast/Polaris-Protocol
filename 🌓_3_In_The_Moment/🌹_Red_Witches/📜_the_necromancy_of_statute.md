@@ -6,114 +6,157 @@
 
 ## 🛰️ Orientation
 
-**Planning status:** P01.3 complete; planning shell, not finished manuscript. Consolidated from the approved chat plans; all contemporary leads require independent authentication.
+A statute does not disappear because a generation has learned to be embarrassed by it. Cultural repudiation is not legislative repeal. Nor does the continued appearance of a provision in a legal code establish that a government can lawfully do everything its original sponsors intended.
 
-## 🧿 Proposed Manuscript Structure & Inherited Context
+The reported revival of the Communist Control Act at the end of December 2026 is the contemporary research question for this node. The reported presidential instrument and related military intervention in Cuba remain subject to direct source authentication for publication. This development draft examines the legal architecture independently of whether those reports are ultimately substantiated.
 
-### That Which Was Never Buried
+The question is not whether the witchfinder has found an old book. It is whether the words in it still confer the authority he claims, upon whom, under what conditions, and subject to whose review.
 
-Distinguish operative, partially repealed, judicially narrowed, constitutionally compromised, dormant and obsolete provisions, and powers dependent on discontinued machinery. Cultural repudiation is not legal repeal.
+## 🪦 That Which Was Never Buried
 
-### The McCarran Inheritance
+Legislative afterlife has several forms. A provision can remain operative, be narrowed by judicial interpretation, lose its administrative machinery, depend on repealed cross-references, become constitutionally unenforceable in particular applications, or simply fall into disuse. These conditions can coexist within the same Act.
 
-Recover original and current Smith Act 1940, Internal Security Act 1950, Immigration and Nationality Act 1952 and Communist Control Act 1954; compare purpose, definitions, thresholds, powers, institutions, amendments, judicial treatment and surviving provisions.
+| Question | Required evidence |
+|---|---|
+| Does the text survive? | Current code, amendments and repeal notes |
+| Does it have operative effect? | Definitions, dependencies and implementing machinery |
+| Is the proposed application constitutional? | Controlling judgments and facts |
+| Who may act? | Jurisdiction, delegation and procedural authority |
+| Has anyone acted? | Orders, investigative records or proceedings |
+| What remedy exists? | Review jurisdiction, standing and available relief |
 
-### The Necromancy Of Statute
+Dormancy is not a constitutional doctrine that automatically extinguishes federal legislation. Equally, rediscovery is not a doctrine that restores repealed provisions. A political announcement cannot supply a missing offence, penalty or jurisdictional predicate.
 
-Authenticate reported 31 December 2026 memorandum before reliance. Recover title, text, recipients, operative directions and all incorporated authorities. Verify 50 USC §§ 841–844 and annotations; party, successor, subsidiary, membership, force and violence provisions; distinguish review, investigation and prosecution. Verify whether language about Cuban government involvement appears and how defined.
+## 📚 The McCarran Inheritance
 
-### Name The Spell Precisely
+American anti-subversion law developed through overlapping instruments rather than a single coherent statute. The Smith Act of 1940 criminalised specified advocacy and organisational conduct concerning forcible overthrow. Its surviving criminal provision is codified at 18 USC §2385. The Internal Security Act of 1950 established a broader anti-communist administrative architecture, including registration machinery and emergency detention provisions. The Immigration and Nationality Act of 1952 consolidated immigration law, including ideological restrictions. The Communist Control Act of 1954 added organisational proscription and membership-related provisions.
 
-Distinguish statutory terminology from political labels, belief from conduct, knowing membership from individual liability, and advocacy from unlawful action; philosophical definitions remain RW01.
+| Instrument | Principal legal mechanism | Research dependency |
+|---|---|---|
+| Smith Act, 1940 | Criminal liability for specified conduct | Elements and controlling construction |
+| Internal Security Act, 1950 | Registration and security administration | Repeals and surviving dependencies |
+| INA, 1952 | Admission and removal | Subsequent amendments and exceptions |
+| Communist Control Act, 1954 | Organisational status and membership provisions | Current text and enforceability |
 
-### Unconstitutional Is Not Repealed
+The laws must be read as amended, not as a collection of Cold War quotations. An investigator relying on one instrument cannot borrow the powers of another merely because their historical purposes overlap.
 
-Recover Yates (1957), Scales (1961), Communist Party v Catherwood (1961), Aptheker (1964), Robel (1967), Brandenburg (1969), Blawis (1973); verify holdings, hierarchy, subsequent treatment and facial/as-applied scope. First, Fourth and Fifth Amendments, association, expression, due process, standing, remedies and delay.
+## 🔮 The Necromancy Of Statute
 
-### The Burial Of Old Laws
+The working statutory register identifies 50 USC §§841–844 as the Communist Control Act provisions requiring reconciliation. Section 841 contains congressional findings; §842 addresses the legal status of the Communist Party and specified successor organisations; §843 concerns membership and incorporates provisions of the earlier Internal Security Act; §844 identifies evidential considerations concerning membership. The precise current text, amendment notes and effect of surviving cross-references must be checked before any enforcement conclusion is published.
 
-Verify 1971 emergency detention repeal, SACB dismantling and funding, 1993 Public Law 103-199 and legislative history. Test deliberate retention, inertia, reliance on courts, political costs, compromise and oversight; no inference of intent from survival alone. Comparative law commissions, sunset and review mechanisms route to RW04.
+A finding by Congress is not itself a criminal conviction. A provision concerning organisational status does not establish the guilt of each person associated with an organisation. A list of evidential considerations does not relieve a prosecutor of the burden of proving applicable elements.
 
-### The Earlier Summoning
+The reported December 2026 memorandum is a separate instrument. Its exact text, recipients, scope, constitutional qualifications and appropriations language must be authenticated. A direction to assess applicability is different from an instruction to initiate a particular investigation, and neither is equivalent to a charge. The draft makes no finding that a named political organisation has been investigated under the 1954 Act.
 
-Trace INA ideological restrictions, McGovern amendment and Immigration Act 1990; verify origin of current foreign-policy exclusion/removal provisions. Examine Khalil, JVP and IfNotNow leads, and whether 1954 Act itself or adjacent statutes were invoked.
+## 🧿 Name The Spell Precisely
 
-### The Grimoire Of Existing Powers
+Communism as political philosophy, membership of a communist organisation, advocacy of constitutional political change, foreign-government direction and participation in unlawful conduct are different categories. A statute may define a narrower category than a politician uses in a speech. An administrative label may be broader still.
 
-EO 14161, EO 14188, NSPM-7, INA, FARA, FISA §702, material support, FBI guidelines and financial enforcement: establish scope, jurisdiction, predicate, authorisation, oversight and remedy. Executive directions do not independently create offences or amend legislation.
+The question is not whether an investigator can attach a label to someone. It is whether the facts satisfy a legally relevant threshold. Knowing membership, specific intent and conduct cannot be substituted with a general impression of ideological proximity. The companion node *Name Me The Witch* examines the classification problem in greater depth.
 
-### The Counsel Before The Sword
+## ⚖️ Unconstitutional Is Not Repealed
 
-Reported Cuba action is unverified. Recover Article I/II authority, War Powers Resolution, authorisations, consultation, notice, appropriations and OLC 2018 Syria precedent. Separately examine UN Charter, sovereignty, self-defence, necessity, proportionality and imminence. Verify contemporaneous advice; absence of public advice is not proof of absence.
+The following judgments form the working constitutional register. The summaries describe established historical legal principles, not a completed audit of current precedent or a legal opinion on a particular proposed prosecution.
 
-### The Crown Cannot Rewrite The Kingdom
+| Judgment | Relevant distinction |
+|---|---|
+| Yates v United States, 354 US 298 (1957) | Abstract doctrine versus advocacy of action under the Smith Act |
+| Scales v United States, 367 US 203 (1961) | Active membership, knowledge and specific intent in the membership prosecution considered |
+| Noto v United States, 367 US 290 (1961) | Insufficient evidence of the requisite unlawful advocacy |
+| Communist Party v Catherwood, 367 US 389 (1961) | Statutory construction concerning unemployment compensation; not wholesale invalidation of the 1954 Act |
+| Aptheker v Secretary of State, 378 US 500 (1964) | Unconstitutional breadth of passport restrictions |
+| United States v Brown, 381 US 437 (1965) | Bill of attainder challenge to a prohibition on communist union officers |
+| Elfbrandt v Russell, 384 US 11 (1966) | Constitutional limits on guilt by association in loyalty requirements |
+| United States v Robel, 389 US 258 (1967) | Overbreadth of defence-facility employment restrictions |
+| Brandenburg v Ohio, 395 US 444 (1969) | Advocacy directed to inciting imminent lawless action and likely to produce it |
+| Blawis v Bolin, 358 F Supp 349 (1973) | Lower federal court treatment of political exclusion; exact scope requires judgment inspection |
 
-Distribution of legislative, executive and judicial authority, federalism, oversight, Speech or Debate, statutory reporting and disclosure duties; distinguish legal challenge from adjudicated violation.
+These decisions address different statutes, facts and constitutional questions. Brandenburg does not establish immunity for independently criminal conduct; Scales does not authorise punishment of mere political belief. A district court ruling must not be represented as a nationwide Supreme Court holding.
 
-### The Serpent In The Garden Of Liberty
+The First Amendment protects expression and association, subject to applicable constitutional doctrine. The Fourth Amendment constrains unreasonable searches and seizures. The Fifth Amendment supplies due-process protections. The constitutional prohibition on bills of attainder is relevant where legislation imposes punishment upon identified persons or groups without judicial trial. Each protection has its own legal tests.
 
-Compare civil and economic libertarianism, constitutional and national-security conservatism, privacy, association, fiscal restraint, states’ rights and war powers; retain Anti-Ron Swanson satire as a transition, not a legal conclusion.
+The practical difficulty is that constitutional protection and timely access to a remedy are not identical. A person can lose employment, liberty or years of ordinary life before a court resolves the dispute. A safeguard that eventually works may still arrive too late to prevent considerable harm.
 
-## 📚 Master Capture Allocation
+## 🪦 The Burial Of Old Laws
 
-Primary sections: 07, 09, 10, 11, 13, 20, 31.
+The emergency detention provisions of the Internal Security Act were repealed in 1971. The Non-Detention Act, now 18 USC §4001(a), provides that no citizen shall be imprisoned or otherwise detained by the United States except pursuant to an Act of Congress. The later legislative history includes Public Law 103-199, §803, enacted in 1993, which repealed substantial portions of the 1950 framework. The precise repeal schedule and effect upon the 1954 Act remain a documentary obligation.
 
-Secondary sections: 01, 03, 06, 08, 12, 14, 17, 18, 21, 23, 24, 27, 28, 34, 38, 40, 41.
+Why might provisions survive? Deliberate retention, legislative inertia, reliance upon constitutional decisions, discontinued administrative machinery, political costs and drafting oversight are all possible explanations. Survival alone establishes none of them. The legislative record must answer that question, if it can.
 
-## 🌌 Existing Research Inheritance
+The retirement of a persecutory regime is not a single event. Enforcement may cease before repeal; repeal may precede correction of records; neither guarantees compensation or rehabilitation. The comparative mechanisms belong in *The Many Kingdoms*.
 
-- 💿 Grand Theft Metadata — surveillance, associative metadata and classification
-- 🪿 Embodied Information Ecology — institutional knowledge, observation and intervention
-- 🧶 Stashing Context — context sovereignty, custody, disclosure, correction and community memory
-- 📲 Press Matters — documentary chronology and political reporting
-- 🕯️ Justice Cluster — Congressional Scrutiny; Existing Obligations; Federal Enforcement; Institutional Capacity; Independent Oversight; Follow The Receipts; Adequacy Of The Institutional Response; Premature Closure
-- Epstein research — survivor justice, preservation, disclosure and cooperation
-- International-law research — sovereignty, military authority and cross-border cooperation
+## ⏳ The Earlier Summoning
 
-Verify original scope, evidence and repository locations before reuse. Do not reopen completed research without a material reason.
+Immigration law has its own history of ideological exclusions and later reforms. The current foreign-policy grounds in 8 USC §§1182(a)(3)(C) and 1227(a)(4)(C) must be read in their amended form, including the changes associated with the Immigration Act of 1990. They should not be attributed unchanged to the original 1952 legislation. The McGovern amendment and subsequent reforms require separate legislative tracing.
 
-## 🔬 Outstanding Research & Verification
+Earlier research identified litigation concerning Palestine-related activism, including proceedings involving Mahmoud Khalil. The relevant judgments, administrative decisions and applicable statutory provisions require direct reinspection. Even a verified immigration enforcement action would not, without further evidence, establish invocation of the Communist Control Act. Nor would it establish targeting of Jewish Voice for Peace or IfNotNow as organisations.
 
-- RW02.1 — Authenticate contemporary presidential instrument.
-- RW02.2 — CCA original/current text and dependencies.
-- RW02.3 — Smith/McCarran/INA legislative architecture.
-- RW02.4 — Constitutional jurisprudence and subsequent treatment.
-- RW02.5 — 1971/1993 repeal and legislative intent.
-- RW02.6 — Contemporary enforcement instruments.
-- RW02.7 — War powers and international law.
+Citizenship and immigration status can affect the applicable statutory regime and procedural route. They do not make evidential accuracy or human dignity optional.
 
-### Primary Holds
+## 🕸️ The Grimoire Of Existing Powers
 
-- VH01 — Authenticate reported December 2026 memorandum (open).
-- VH02 — Surviving statutory scope and enforceability (open).
-- VH03 — Earlier invocation of specific 1954 Act (open).
-- VH04 — Adjacent legislation and Palestine activism (open).
-- VH07 — Legislative intent behind incomplete repeal (open).
-- VH10 — Contemporaneous legal advice (open).
+The contemporary research register includes executive orders 14161 and 14188, NSPM-7, immigration provisions, foreign-agent registration, foreign intelligence surveillance, material-support offences and financial enforcement. These instruments are not interchangeable.
 
-### Shared Dependencies
+| Authority family | Distinction requiring preservation |
+|---|---|
+| INA | Admission or removal grounds, exceptions and review |
+| FARA, 22 USC §611 onwards | Statutory agency relationship and registration obligations |
+| 18 USC §951 | Acting as an agent of a foreign government under its own elements |
+| FISA §702 | Foreign intelligence collection and separate querying safeguards; current statutory status outstanding |
+| 18 USC §§2339A–2339B | Distinct material-support offences and statutory elements |
+| FBI investigative guidelines | Applicable assessment and investigation thresholds |
+| Executive orders and memoranda | Direction within existing legal authority, not independent creation of criminal offences |
+| Financial enforcement | Specific statutory jurisdiction, predicates and procedural protections |
 
-- VH05 — Reported targeting of anti-Zionist Jewish organisations (open).
-- VH08 — Cuba intelligence provenance (open).
-- VH09 — Reported threat and capability assessments (open).
-- VH11 — Official statement reconciliation (open).
-- VH12 — Congressional composition and leadership (open).
-- VH13 — Surveillance reauthorisation (open).
-- VH14 — Epstein statutes and deadlines (open).
-- VH17 — New Mexico litigation and Truth Commission (open).
-- VH26 — Confirmed targeting of lawmakers (open).
+A government may possess several lawful investigative routes without possessing a lawful route against every person it regards as politically inconvenient. The existence of a technical capability does not confer permission to use it. The collection, retention, querying and dissemination of information each raise separate legal questions.
 
-## 🚧 Editorial Boundaries
+## 🗡️ The Counsel Before The Sword
 
-- No new substantive research in Pass 01. Earlier conversational citations are leads, not authenticated sources. Correct or exclude unsupported claims.
-- Preserve the distinction between association and unlawful conduct, announced authority and actual enforcement, case-level patterns and population trends, temporal overlap and causation.
-- Preserve counterevidence, survivor confidentiality, historical specificity and the limitations of safeguards. No psychological attribution or predetermined political outcome.
-- Avoid duplicating companion manuscripts; use shared registers and verified relative links.
-- No additional manuscripts, directories or automatic research passes.
+The reported military intervention in Cuba requires a separate legal analysis from domestic political enforcement. Article I of the United States Constitution assigns Congress powers including declaring war, raising and supporting armies and appropriating funds. Article II makes the President commander in chief. The boundary between congressional and presidential authority over military operations is contested and depends upon the circumstances and applicable law.
+
+The War Powers Resolution provides for consultation where possible, reporting in specified circumstances within 48 hours, and termination requirements subject to statutory conditions and exceptions. A notification is not itself congressional authorisation. The 2018 Office of Legal Counsel opinion concerning strikes in Syria is a relevant executive-branch precedent, not a binding judicial determination of every subsequent operation.
+
+International law presents a separate inquiry. Article 2(4) of the UN Charter prohibits the threat or use of force against states subject to recognised exceptions; Article 51 preserves self-defence in the event of an armed attack. Questions of anticipatory self-defence remain contested. Necessity and proportionality must be assessed on the facts. Domestic executive authority does not automatically establish international legality.
+
+For the reported Cuba action, the original notification, intelligence assessments, contemporaneous legal advice and international-law justification must be authenticated. Foreign intelligence may inform a decision; it does not transfer legal responsibility for that decision to its source. The absence of publicly available legal advice does not prove that no advice was given.
+
+## 🏛️ The Crown Cannot Rewrite The Kingdom
+
+The separation of powers matters most when its operation is inconvenient to those exercising authority. Congress retains legislative and oversight functions; courts retain judicial functions; state authorities retain powers within their jurisdictions, subject to federal constitutional and statutory constraints. The Speech or Debate Clause protects legislative acts within its scope, not every activity of a legislator.
+
+An executive direction cannot amend a statute by assertion. Nor can a congressional majority automatically eliminate executive authority. The existence of oversight, judicial review or state jurisdiction does not guarantee that these mechanisms will operate promptly or successfully.
+
+The same distinction applies to existing disclosure and investigative duties. A new priority does not itself repeal an old obligation. Claims that one investigation has impaired another require evidence of resource allocation and actual consequences. *The Witchfinder's Web* develops that question without assuming causation.
+
+## 🐍 The Serpent In The Garden Of Liberty
+
+There is an obvious tension between a political tradition that celebrates limited government and a programme that expands state scrutiny of political association. The tension is not resolved by calling the latter national security. Nor are all conservative or libertarian traditions identical: they differ on executive power, national defence, economic regulation, privacy and federalism.
+
+The Anti-Ron Swanson comparison is satire, not jurisprudence. Its useful question is whether the same scepticism about government power applies when the government is investigating someone whose politics one dislikes. Fiscal restraint, privacy, association, due process and institutional accountability are not meaningful safeguards if they are available only to the politically agreeable.
+
+The spell is not more powerful because it is old. The law must still be read, the evidence tested and the authority justified. And the person caught in its application is still a person, not an administrative inconvenience.
+
+## 🔬 Evidence And Residual Obligations
+
+This is a development draft, not a certified legal opinion or publication-ready source audit. All seven RW02 objectives are retained: contemporary instrument; current and original CCA; Smith/McCarran/INA architecture; jurisprudence; repeal history; contemporary instruments; and war powers. Primary holds VH01, VH02, VH03, VH04, VH07 and VH10 remain subject to source-level reconciliation. Shared holds VH05, VH08, VH09, VH11, VH12, VH13, VH14, VH17 and VH26 are inherited without closure.
+
+### Documentary Retrieval Register
+
+The following are reference identifiers and retrieval routes, not a representation that the linked sources were opened in this drafting pass.
+
+- [US Code, Title 50, Chapter 23](https://uscode.house.gov/) — §§841–844 and amendment notes.
+- [GovInfo](https://www.govinfo.gov/) — original session laws, Public Law 103-199 §803 and congressional history.
+- [US Reports](https://www.loc.gov/collections/united-states-reports/) — controlling Supreme Court opinions identified above.
+- [Constitution Annotated](https://constitution.congress.gov/) — Articles I and II, constitutional rights and Speech or Debate.
+- [US Code](https://uscode.house.gov/) — 18 USC §§2385, 4001, 951, 2339A–B; 8 USC §§1182, 1227; 22 USC §611 onwards; 50 USC §§1541 onwards.
+- [Office of Legal Counsel](https://www.justice.gov/olc) — 2018 Syria opinion and relevant published advice.
+- [United Nations Charter](https://www.un.org/en/about-us/un-charter/full-text) — Articles 2 and 51.
+
+No live repository inheritance or contemporary source authentication is claimed in this drafting pass. Earlier research assertions remain leads until their underlying evidence is inspected. The full source audit is reserved for the scheduled reconciliation, without creating additional passes.
 
 ## 🌌 Constellations
 
-🌹 ⚖️ 🔮 🪦 🏛️ — Resurrected anti-subversion legislation, constitutional enforceability and executive interpretation.
+🌹 ⚖️ 🔮 🪦 📜 — Resurrected anti-subversion legislation, constitutional enforceability and executive interpretation.
 
 ## ✨ Stardust
 
@@ -121,7 +164,7 @@ legislative afterlife, communist control act, mccarran act, statutory repeal, wa
 
 ## 🏮 Footer
 
-*📜 The Necromancy Of Statute* is a living node of the **Polaris Protocol**. This planning shell preserves editorial allocation and outstanding evidence obligations.
+*📜 The Necromancy Of Statute* is a living node of the **Polaris Protocol**. This node examines legislative afterlife, constitutional safeguards and the limits of executive authority.
 
 > 📡 Cross-references:
 >
