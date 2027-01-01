@@ -1,24 +1,24 @@
-﻿# 💸 Monetising the lulz
-**First created:** 2026-12-17 | **Last updated:** 2026-12-17
+﻿# 💸 Monetising The Lulz
+**First created:** 2026-12-17 | **Last updated:** 2027-01-01
 *Political economy, criminal professionalisation, transnational activity and computational scale.*
 
 ---
 
-## Central proposition
+## Central Proposition
 
 How do cultural practices acquire commercial value, infrastructure and scale? This folder examines the political economy of technology-facilitated harm: the distribution of benefits, costs, capabilities and responsibilities across people, organisations and institutions.
 
 The internet did not invent organised crime. It did, however, give organised crime an IT department. The metaphor is an invitation to recognise familiar organisational and economic problems beneath unfamiliar technical vocabulary, not a claim that all harmful online communities constitute criminal enterprises.
 
-## From cultural rewards to economic value
+## From Cultural Rewards To Economic Value
 
 The [Lulzfarming Industrial Complex](../🔥_The_Lulzfarming_Industrial_Complex/README.md) examines attention, amusement, prestige and belonging as potential reinforcers of conduct. Those rewards need not be financial. Where attention or information becomes economically useful, additional incentives may emerge. The relationship is conditional: commercial exploitation can also originate independently of recreational communities, and informal participation need not develop into commercial activity.
 
-## The embodied balance sheet
+## The Embodied Balance Sheet
 
 [The NPCs Are Real](../🎯_The_NPCs_Are_Real/README.md) examines consequences for people subjected to harmful practices. The present folder does not replace that perspective with an enterprise-centred account. A reduction in the cost of producing or distributing material may coexist with an increase in the work required of the person affected. Ordinary life is not a spare resource available to absorb industrial inefficiency.
 
-## Social versus financial incentives
+## Social Versus Financial Incentives
 
 | Domain | Examples | Evidential question |
 |---|---|---|
@@ -29,11 +29,11 @@ The [Lulzfarming Industrial Complex](../🔥_The_Lulzfarming_Industrial_Complex/
 
 These domains may overlap but are not interchangeable. An audience is not a bank balance; a possible commercial application is not a documented transaction. Conversely, the absence of a payment does not establish the absence of exploitation.
 
-## Pre-digital antecedents
+## Pre-Digital Antecedents
 
 Public spectacle, commercial gossip, fraud, coercion and cross-border criminal enterprise all predate networked computing. Specialisation and automation are also older than contemporary artificial intelligence. Digital systems can change the speed, persistence, cost and geographic reach of these practices. Historical comparison should identify both continuity and change without treating distinct institutions or offences as equivalent.
 
-## 💸 Monetising the lulz
+## 💸 Monetising The Lulz
 
 [Read the economic node](./💸_monetising_the_lulz.md).
 
@@ -41,7 +41,7 @@ This node distinguishes direct monetisation, indirect monetisation and non-monet
 
 The central question is who captures value and who bears the costs. Platform incentives, intermediaries and value chains may be relevant without establishing that any particular provider knowingly participated in wrongdoing. The missing balance sheet includes unpaid defensive labour and non-market consequences as well as financial expenditure.
 
-## 💰 Organised crime gets an IT department
+## 💰 Organised Crime Gets An IT Department
 
 [Read the organisational node](./💰_organised_crime_gets_an_it_department.md).
 
@@ -49,7 +49,7 @@ This node introduces cyber-dependent and cyber-enabled crime, professionalisatio
 
 Technical expertise may be integrated into a wider enterprise, but expertise itself is not evidence of criminal intent. Non-technical contributions, entrusted authority and financial relationships may also matter. A computer is not a moral alibi; nor is proximity to a computer a basis for culpability.
 
-## 🐍 Griefing without borders
+## 🐍 Griefing Without Borders
 
 [Read the jurisdictional node](./🐍_griefing_without_borders.md).
 
@@ -57,7 +57,7 @@ The internet is not borderless. Its borders are simply not always in the same pl
 
 International cooperation, evidence stewardship and accessible procedures may reduce the burden created by fragmented responsibilities. Jurisdictional burden transfer is a provisional Polaris term for additional coordination work displaced onto affected people. The survivor is not an unpaid international liaison officer.
 
-## 🤖 Automating the lulzfarming
+## 🤖 Automating The Lulzfarming
 
 [Read the computational node](./🤖_automating_the_lulzfarming.md).
 
@@ -65,7 +65,7 @@ Automation and AI may change production costs, speed, persistence, replication a
 
 Automation also supports legitimate accessibility, safeguarding and remediation. The objective is not to make technology suspect, but to ensure that its use is accountable and that its efficiencies do not depend on transferring work to people least equipped to absorb it.
 
-## The integrated economic framework
+## The Integrated Economic Framework
 
 Scaling asymmetry is the shared analytical framework. It describes possible mismatches between the capacity to undertake an activity and the capacity of affected people and institutions to respond.
 
@@ -91,25 +91,25 @@ flowchart TD
 
 Plain-text fallback: cultural rewards may acquire economic utility; organisational investment, geographic reach and computational capacity may interact. Consequences must be established from evidence of conduct and assessed independently. Protection and accessible correction may reduce harm. The diagram is not a causal finding or an inevitable sequence.
 
-## Value chains and differentiated responsibility
+## Value Chains And Differentiated Responsibility
 
 Production, distribution, financing, administration and consumption can involve different actors. A commercial relationship is not automatically a relationship of criminal liability. Assess actual conduct, knowledge, control, authorisation and applicable duties separately. Receiving a benefit does not by itself establish knowing facilitation; lack of technical involvement does not by itself establish absence of responsibility.
 
-## Legitimate infrastructure and demonstrated misuse
+## Legitimate Infrastructure And Demonstrated Misuse
 
 Communications services, databases, payment systems, AI and cloud infrastructure have ordinary legitimate uses. Their existence does not demonstrate misuse. Evidence of misuse does not necessarily establish the identity or intent of every participant. Distinguish observed facts, technical possibilities, inferred relationships and findings reached through appropriate procedures. Nationality, professional affiliation and technical literacy are not substitutes for attribution.
 
-## Negative externalities
+## Negative Externalities
 
 In economic analysis, an externality concerns effects on others not adequately reflected in the relevant transaction or decision. The wider missing balance sheet also includes unrecorded burdens borne by direct parties. Keep these concepts distinct. Private cost reductions may transfer expenditure to households, public services or affected individuals rather than eliminate it. Commercial profitability does not establish social benefit.
 
-## The missing survivor-side balance sheet
+## The Missing Survivor-Side Balance Sheet
 
 The accounting in [Grinding just to exist](../🎯_The_NPCs_Are_Real/⏳_grinding_just_to_exist.md) distinguishes corrective, evidential, privacy, boundary, administrative and other defensive work. Record actual tasks once, with appropriate baselines and uncertainty. Time, financial expenditure, health and relational consequences are not interchangeable units. The absence of a defensible monetary valuation does not make a loss negligible.
 
 Cessation, accountability and restoration remain separate objectives. An efficient investigation is not necessarily an accessible one; a corrected record does not necessarily restore the opportunities lost while it was inaccurate.
 
-## Economic and technological models
+## Economic And Technological Models
 
 The companion nodes contain static models and illustrative assumptions, not measured estimates. The economic identity is profit = revenue − relevant costs. The simplified automation model is C(Q) = F + cQ, with average cost F/Q + c for Q > 0. Fixed and additional costs may change with capacity, quality and operating conditions.
 
@@ -117,11 +117,11 @@ For N distinct records, production labour P = Np/60 and review labour R = Nr/60 
 
 The jurisdictional node uses T_additional = T_inst − T_ordinary, where T_inst counts unique administrative task durations. Avoidable duplication is a subset of additional expenditure. Do not add hypothetical examples to actual survivor-side totals or count the same work under multiple models.
 
-## Educational and safeguarding use
+## Educational And Safeguarding Use
 
 The folder assumes no prior technical cultural literacy, not an absence of intelligence. Its purpose is recognition, discussion and lawful oversight, not operational instruction in offending or amateur attribution. Readers should distinguish fictional metaphors from actual people, and capability from evidence. Safeguarding should respect privacy, accessibility and the right not to disclose. Do not acquire or circulate suspected child abuse material for educational or evidential purposes.
 
-## Suggested reading pathways
+## Suggested Reading Pathways
 
 | Reader | Suggested route |
 |---|---|
@@ -132,17 +132,36 @@ The folder assumes no prior technical cultural literacy, not an absence of intel
 
 The nodes are complementary perspectives, not stages of a criminal career. Readers may enter at the question relevant to their work.
 
-## Companion resources
+## Companion Resources
 
 The [nerd to normie dictionary](../📖_nerd_to_normie_bilingual_dictionary.md) provides accessible terminology. The [foundational cybernetics node](../🧠_the_cybernetics_of_lulzfarming.md) provides the conditional reinforcement framework. The historical folder [Before the Normies](../☎️_Before_The_Normies/README.md) situates contemporary practices within earlier computing cultures. Use these resources to resolve terminology rather than treating a metaphor as a legal or technical definition.
 
-## Wider constellation
+## Wider Constellation
 
 The planned institutional folder, The State Has Entered the Chat, will examine state involvement and institutional spectatorship. The planned accountability folder, Removing Wanted Stars, will address evidence, lawful accountability and meaningful exit. Their analysis is not pre-empted here: state direction, tolerance, independent offending and legitimate public functions require distinct evidence and legal treatment.
 
-## Deferred research foundations
+## Interim Research Context — Four Perspectives, One Evidential Boundary
 
-The first drafts are analytical synthesis, not a consulted bibliography. Subsequent passes should verify economic and criminological terminology, platform incentives, data markets, organised crime definitions, international cooperation, data protection, AI security and governance, accessibility, safeguarding and administrative burden. Jurisdiction-specific legal propositions require dated primary sources. Empirical claims require suitable evidence; illustrative calculations must remain labelled as such. Reconcile notation across companion nodes and verify repository navigation before publication.
+The bounded research completed through MTL-D18 has sharpened the distinction between value, organisational responsibility, jurisdiction and computational capability. The cluster remains under development: 18 of 35 development passes are complete with outstanding holds, and no finding about an individual or enterprise follows from the research alone.
+
+| Perspective | Context Integrated At The D18 Pause | Still Reserved |
+|---|---|---|
+| [💸 Monetising The Lulz](./💸_monetising_the_lulz.md) | Attention and data value; consent and representation; labour, externalities and the separation of commercial, legal-recovery and survivor-side accounts. | Full documentary and empirical verification; D27 accounting reconciliation. |
+| [💰 Organised Crime Gets An IT Department](./💰_organised_crime_gets_an_it_department.md) | Definitions, technology-facilitated offences, differentiated authority, professional obligations and restoration. | Applicability, independent empirical research and specific conduct or financial evidence. |
+| [🐍 Griefing Without Borders](./🐍_griefing_without_borders.md) | Jurisdictional thresholds; assistance, extradition and evidence; distinction between processing authority and transfer safeguards. | Regulatory cooperation (D19), accessibility and administrative burden (D20). |
+| [🤖 Automating The Lulzfarming](./🤖_automating_the_lulzfarming.md) | Limited inherited child-information, governance, processing and accounting distinctions. | Dedicated computational research (D21–D26). |
+
+### Reading The Evidence
+
+The research registers distinguish source candidates (S0), source identity (S1), summaries or excerpts (S2), retrieved original passages (S3) and full assessment (S4). The interim context draws on S2 and S3 material, not S4 findings. Retrieved law and guidance are documentary material, not findings of applicability to a person or an instruction to pursue an authority. The proposed tables and accounting frameworks remain analytical models. Testimony retains its own status and must not silently be recast as an independently authenticated finding.
+
+D01–D18 retain 72 development verification holds in addition to the original research and historical preservation obligations. The publication and integration passes remain ahead. The closed development of The NPCs Are Real is inherited through its existing framework, not reopened. The cross-cluster links remain routes for reading, not assertions of shared attribution.
+
+The question remains who benefits, who has actual responsibilities, and where the costs go. Ordinary life is not an accounting residual.
+
+## Deferred Research Foundations
+
+The 17 December 2026 first drafts were analytical synthesis, not a consulted bibliography; the interim research context above records a separate bounded inheritance. Subsequent passes should verify economic and criminological terminology, platform incentives, data markets, organised crime definitions, international cooperation, data protection, AI security and governance, accessibility, safeguarding and administrative burden. Jurisdiction-specific legal propositions require dated primary sources. Empirical claims require suitable evidence; illustrative calculations must remain labelled as such. Reconcile notation across companion nodes and verify repository navigation before publication.
 
 ## Synthesis
 
@@ -164,7 +183,7 @@ political economy, technology-facilitated harm, scaling asymmetry, commodificati
 
 ## 🏮 Footer
 
-*💸 Monetising the lulz* is a living node of the **Polaris Protocol**. It integrates four educational perspectives on the political economy of technology-facilitated harm and routes readers towards the associated survivor-side and accountability frameworks.
+*💸 Monetising The Lulz* is a living node of the **Polaris Protocol**. It integrates four educational perspectives on the political economy of technology-facilitated harm and routes readers towards the associated survivor-side and accountability frameworks.
 
 > 📡 Cross-references:
 >
@@ -183,4 +202,4 @@ political economy, technology-facilitated harm, scaling asymmetry, commodificati
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-17_
+_Last updated: 2027-01-01_
