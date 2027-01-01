@@ -70,6 +70,10 @@ Territorial jurisdiction generally concerns a connection between conduct or even
 
 A legal analysis must identify the particular rule, the relevant facts and the territorial connection required by that rule. The location of a device, a server or an affected person cannot be treated as a universal answer to every jurisdictional question.
 
+### Human Rights Jurisdiction Is A Separate Question
+
+The territorial presumption and exceptional extraterritorial circumstances discussed in [Ukraine and the Netherlands v Russia, 2023, paras 553–559](https://hudoc.echr.coe.int/eng/?i=001-222889) (S3) concern the scope of Convention obligations. They are not a general rule for determining criminal jurisdiction. The right-to-life analysis in Human Rights Committee General Comment 36 likewise requires attention to its particular legal context. Technical access to information is not equivalent to effective control in the legal sense. A documented connection should be assessed against the specific obligation, the relevant authority and the facts, rather than against a universal map of digital proximity.
+
 ## Nationality And Other Jurisdictional Bases
 
 Some legal systems provide jurisdiction on grounds other than the physical location of conduct, including nationality in specified circumstances. Other bases may exist for particular categories of offences or regulatory obligations.
@@ -154,11 +158,19 @@ International data transfers may be subject to specific legal requirements, depe
 
 Distinguish the authority to transfer information from the authority to process it for a particular purpose. Research should verify the applicable rules, safeguards, exceptions and routes for redress before drawing legal conclusions.
 
+### A Date-Sensitive Transfer Framework
+
+The EU GDPR and the UK GDPR must be assessed separately. The D28 register records that section 85 of the Data (Use and Access) Act 2025 commenced on 5 February 2026 under [SI 2026/82 regulation 2](https://www.legislation.gov.uk/uksi/2026/82/regulation/2/made?view=plain) (S3). Earlier accounts of British transfer law therefore require a date check before use. The D18 material on EU GDPR Articles 3, 5 and 44–46 and the ICO's transfer guidance remains useful for distinguishing territorial scope, processing authority and transfer safeguards, but does not supply a complete current comparative analysis. Schrems II is historical context, not a substitute for checking present adequacy arrangements. The relevant processing purpose, roles, applicable law and available remedies must be established independently.
+
 ## Cross-Border Evidence
 
 Evidence may be held by a person, service provider or authority outside the jurisdiction of an inquiry. Preservation, acquisition, authentication and disclosure are separate activities with potentially different legal requirements.
 
 An affected person should not be expected to acquire restricted material or undertake unsafe personal investigation to resolve institutional access problems. Evidence stewardship includes protecting third-party privacy, preserving provenance and avoiding unnecessary onward circulation.
+
+### Preservation Is Not Permission
+
+The Budapest Convention passages registered in D17 distinguish preservation, mutual assistance and limited transborder access. A preservation request does not itself establish lawful acquisition, disclosure or subsequent use. The proposed stewardship record should identify the source entity, relevant version, documented custody, authority and purpose, integrity checks, and unresolved questions about admissibility and weight. A matching hash can support byte integrity relative to a reference; it cannot establish the truth of an assertion or the identity of its author. See [Budapest Convention, 2022 special edition, Articles 28–29](https://rm.coe.int/special-edition-budapest-convention-en-2022/1680a6992e#page=49) (S3) and [Budapest Convention, 2022 special edition, Articles 31–32](https://rm.coe.int/special-edition-budapest-convention-en-2022/1680a6992e#page=51) (S3). Full implementation and reservations remain verification obligations.
 
 ## International Cooperation
 
@@ -171,6 +183,10 @@ Cooperation should be assessed by its purpose, authority, safeguards and actual 
 Mutual legal assistance broadly refers to arrangements through which jurisdictions assist one another in legal matters, including certain evidence-related activities. The applicable mechanisms and requirements vary.
 
 It is not a universal shortcut around domestic procedure. Requests may require specified information, legal authority and review. A later research pass should examine relevant instruments and distinguish formal assistance from other lawful cooperation channels.
+
+### Cooperation Within Defined Powers
+
+The D16 register distinguishes police cooperation from formal mutual legal assistance. UNTOC Article 18 addresses assistance within its scope, including central authorities and conditions on use. The Home Office guidance considered in D16 describes post-Brexit arrangements rather than continued UK participation in the European Investigation Order framework. See [Home Office MLA guidelines, updated 19 August 2026](https://www.gov.uk/government/publications/mla-guidelines-for-authorities-outside-of-the-uk/request-for-mutual-legal-assistance-in-criminal-matters-guidelines-for-authorities-outside-of-the-uk-accessible-version) (S3). An available route is not evidence that assistance was requested, granted or effective. Assess the relevant authority, purpose, safeguards, response and outcome separately; do not treat cooperation as a general permission to exchange information.
 
 ## Extradition
 
@@ -190,6 +206,12 @@ Data protection, financial and commercial regulators may encounter conduct invol
 
 Regulatory action and criminal investigation serve different functions. A regulatory finding is not automatically a criminal conviction, and a criminal investigation does not necessarily resolve every regulatory or civil issue.
 
+### Regulatory Cooperation And Its Limits
+
+EU GDPR Articles 60–62 provide distinct arrangements for cooperation, mutual assistance and joint operations. Article 61's one-month response requirement concerns inter-authority assistance, not a universal deadline for resolving an individual's complaint. The DSA Articles 57–58 contain separate arrangements, including a two-month response requirement for specified requests subject to exceptions. See [EU GDPR Article 61](https://eur-lex.europa.eu/eli/reg/2016/679/2016-05-04/eng/pdf#page=57) (S3) and [EU Digital Services Act Articles 57–58](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32022R2065#page=84) (S3).
+
+The ICO's 2024 announcement of Global CAPE participation and its memorandum with the New Zealand Privacy Commissioner illustrate other forms of cooperation. The latter, as recorded in D19, excludes personal information sharing under that framework and does not impose mandatory cooperation. See [ICO Global CAPE announcement, 4 April 2024](https://cy.ico.org.uk/about-the-ico/media-centre/news-and-blogs/2024/04/ico-joins-global-data-protection-and-privacy-enforcement-programme/) (S2) and [ICO–New Zealand Privacy Commissioner MoU, clauses 1.5–1.6](https://ico.org.uk/media2/y2djyu44/ico-opc-mou.pdf#page=2) (S3). These arrangements must not be conflated with criminal mutual legal assistance or treated as universal enforcement powers. The proposed outcome assessment distinguishes competent referral, assistance, reasoned decision, enforcement and practical remedy.
+
 ## Human Rights Across Borders
 
 Human rights considerations may be relevant to privacy, fair procedures, protection from abuse and access to remedies. The precise obligations of a state or other actor depend on the applicable legal framework and jurisdictional facts.
@@ -208,11 +230,21 @@ Cross-border procedures may require translation, unfamiliar terminology and comm
 
 Translation is not merely replacing words. Legal and administrative concepts may lack direct equivalents. Accessible explanations, appropriate communication adjustments and qualified assistance can reduce the risk that a person's account is distorted through repeated institutional translation.
 
+### Accessibility Is Part Of Effective Participation
+
+The CRPD Articles 9 and 13 address accessibility and access to justice, including procedural accommodations. The Equality Act 2010 section 20 and Schedule 2 provide a separate domestic framework for reasonable adjustments where the duty applies. See [UN CRPD Article 13](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-13-access-to-justice.html) (S3) and [Equality Act 2010 s20](https://www.legislation.gov.uk/ukpga/2010/15/section/20) (S3). Neither the existence of a digital portal nor the availability of a telephone number establishes effective participation.
+
+WCAG 2.2 success criteria 3.3.7 and 3.3.8 address redundant entry within a process and accessible authentication, subject to their specified conditions and exceptions. See [W3C WCAG 2.2 Recommendation 2023-10-05](https://www.w3.org/TR/2023/REC-WCAG22-20231005/) (S3). These technical criteria are not a general authority for cross-agency data sharing. A person should be able to seek appropriate assistance without unnecessary repetition or loss of control over disclosure.
+
 ## Administrative Fragmentation
 
 An affected person may be asked to repeat the same chronology, submit overlapping documents or explain why another authority has not responded. Some repetition may be necessary for independent legal processes; other repetition may result from avoidable organisational failures.
 
 The distinction requires examination of actual requirements. A coherent record of referrals, decisions and outstanding responsibilities can help institutions identify duplicated work without requiring indiscriminate sharing of sensitive information.
+
+### Administrative Burden As An Empirical Question
+
+Moynihan, Herd and Harvey distinguish learning, compliance and psychological costs in their 2015 work ([Moynihan, Herd and Harvey (2015), JPART 25(1), 43–69](https://doi.org/10.1093/jopart/muu009) (S2)). Heinrich's 2016 study of the South African Child Support Grant supplies a bounded empirical example of interruptions associated with administrative burdens ([Heinrich (2016), The Bite of Administrative Burden, JPART 26(3), 403–420](https://cdn.vanderbilt.edu/vu-my/wp-content/uploads/sites/2135/2016/06/14135025/J-Public-Adm-Res-Theory-2016-Heinrich-403-20.pdf) (S3)). It does not establish a rate of cross-border administrative failure. Full methods and applicability remain open. The distinction between a formally available service and an accessible outcome is useful without importing estimates from one welfare programme into an unrelated jurisdiction or institution.
 
 ## The Jurisdictional Burden Transfer
 
@@ -227,6 +259,10 @@ The accounting framework in Grinding Just to Exist distinguishes ordinary admini
 For an illustrative period, suppose a person spends 36 hours on distinct administrative tasks, of which 8 hours would have been required in ordinary circumstances. Additional expenditure is 28 hours. If 10 of those hours are identified as avoidable duplication, they form a subset of the 28 hours, not an additional cost.
 
 This is a hypothetical accounting example, not an estimate of typical survivor experience. Time is not automatically equivalent to lost earnings, and neither measure captures every consequence.
+
+### One Task, One Active-Time Entry
+
+The D27 reconciliation retains the existing illustrative 36 hours of institutional activity less eight ordinary hours, yielding 28 additional hours. Ten hours of avoidable duplication are a subset, not another ten hours to add. Use a unique work-event identifier, person, period, duration, primary category, secondary tags, baseline and uncertainty. Overlapping intervals for the same person are counted once in active-time totals. Waiting time, machine processing, additional expenses and foregone opportunities remain separate. A task may be both cross-border coordination and corrective labour without becoming two tasks in the survivor-side account. No historical expenditure total or legally recoverable loss is inferred.
 
 ## The Asymmetry Of Mobility
 
@@ -334,7 +370,7 @@ D16's selected UNTOC Article 18 passages and Home Office guidance (S3) distingui
 | Lawful Acquisition And Use | What authority, purpose and limits governed acquisition, disclosure and later use? |
 | Regulatory Cooperation | Which regulator or regulators actually have relevant competence? |
 
-The last row is a routing question only; D19 is reserved for its documentary examination. This is not a procedural guide for obtaining evidence or bypassing any authority.
+The last row was initially a routing question; D19 has since supplied the bounded documentary examination integrated above. This is not a procedural guide for obtaining evidence or bypassing any authority.
 
 ### Evidence Stewardship Across Borders
 
@@ -348,11 +384,11 @@ For each documented information flow, the provisional assessment separates purpo
 
 ### The Survivor Is Not The Coordination Layer
 
-Record the difference between authorities exchanging information and practical protection reaching the affected person. Additional referrals, duplicate form-filling and repeated disclosure may impose distinct costs, but the accounting must use documented unique tasks and a reasonable baseline. D20 is reserved for empirical administrative-burden and disability-accessibility research; no estimate of delay or burden has been newly introduced here. The existence of a cooperative arrangement must not be mistaken for the existence of an accessible remedy.
+Record the difference between authorities exchanging information and practical protection reaching the affected person. Additional referrals, duplicate form-filling and repeated disclosure may impose distinct costs, but the accounting must use documented unique tasks and a reasonable baseline. D20 has since supplied bounded administrative-burden and disability-accessibility research; no cross-border estimate of delay or burden has been introduced here. The existence of a cooperative arrangement must not be mistaken for the existence of an accessible remedy.
 
 ### Research Status
 
- D01 and D15–D18 remain bounded, with S2/S3 source assurance only. Current legal applicability, case-specific provenance and authority, institutional effectiveness and empirical delays remain open. Regulatory cooperation and disability accessibility are explicitly reserved for D19 and D20.
+ D01 and D15–D18 remain bounded, with S2/S3 source assurance only. Current legal applicability, case-specific provenance and authority, institutional effectiveness and empirical delays remain open. D19 and D20 are now integrated for bounded development; their documentary and empirical verification holds remain open.
 
 ### Selected Documentary Reference Points
 
@@ -366,7 +402,7 @@ Record the difference between authorities exchanging information and practical p
 
 ## Deferred Research Register
 
-Future passes should examine comparative jurisdictional doctrine, international criminal cooperation, mutual legal assistance, extradition, cross-border evidence, data protection and international transfers, human rights jurisdiction, regulatory cooperation, administrative burden and disability accessibility. Relevant primary legislation, treaties, case law and official guidance should be checked against the jurisdiction and date concerned. Empirical research should distinguish measured delays and costs from illustrative models.
+Bounded research D15–D20 has addressed comparative jurisdictional doctrine, international criminal cooperation, mutual legal assistance, extradition, cross-border evidence, data protection and international transfers, human rights jurisdiction, regulatory cooperation, administrative burden and disability accessibility. Full documentary authentication, applicability and empirical verification remain outstanding. Relevant primary legislation, treaties, case law and official guidance should be checked against the jurisdiction and date concerned. Empirical research should distinguish measured delays and costs from illustrative models.
 
 ## 🌌 Constellations
 🐍 🗺️ ⚖️ ♻️ 🫀 — transnational information environments, fragmented authority and embodied protection.

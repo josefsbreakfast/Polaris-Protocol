@@ -36,6 +36,10 @@ Artificial intelligence is an umbrella term for computational systems performing
 
 An AI label does not tell us what information a system uses, whether it has access to personal records, whether its outputs are reliable or whether its deployment is authorised. Those are separate questions requiring separate evidence. Ordinary software may be more relevant than AI to a particular incident.
 
+### Functions Before Labels
+
+[Parasuraman, Sheridan and Wickens (2000), A Model for Types and Levels of Human Interaction with Automation, p.286](https://www.cs.uml.edu/~holly/91.550/papers/sheridan-autonomy.pdf#page=1) (S3) distinguishes automation of information acquisition, analysis, decision selection and action implementation. A system can automate one function while leaving others to people. The OECD's revised AI definition and the EU AI Act definition ([OECD (2024), Explanatory memorandum on updated OECD definition of an AI system, p.6](https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/03/explanatory-memorandum-on-the-updated-oecd-definition-of-an-ai-system_3c815e51/623da898-en.pdf#page=6) (S3); [Regulation (EU) 2024/1689, Article 3(1)](https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1788196173931&uri=CELEX%3A32024R1689) (S3)) serve different institutional purposes. Neither should be used to classify every script as AI. The working vocabulary here is descriptive; statutory classification depends on the applicable instrument and actual system.
+
 ## Machine Learning
 
 Machine learning involves deriving patterns or decision functions from data rather than specifying every relevant rule manually. The resulting model can be applied to new inputs, subject to the limitations of its training, evaluation and deployment conditions.
@@ -65,6 +69,10 @@ Attribution requires evidence connecting conduct to actors. A shared technology,
 Marginal cost is the additional cost associated with producing another unit of output. Automation may reduce some labour costs while introducing computational, licensing, review and maintenance costs.
 
 The relevant comparison is not simply between a human typing and a machine generating text. It includes the complete process required to produce an output of an appropriate quality. Cheap production of unreliable information may merely move the expensive part of the work elsewhere.
+
+### Price Is Not Total Cost
+
+The Stanford AI Index reports a decline from approximately $20 to $0.07 per million tokens between November 2022 and October 2024 at a comparable benchmark performance threshold ([Stanford AI Index 2025, chapter 1, figure 1.3.22](https://hai.stanford.edu/assets/files/hai_ai-index-report-2025_chapter1_final.pdf#page=41) (S3)). That is a benchmark-specific inference price comparison, not a measurement of total operating expenditure, reliability or the cost of correcting an output. Infrastructure, supervision, security and remediation remain distinct. Lower production prices do not demonstrate that a particular activity occurred or became profitable.
 
 ## Fixed Costs
 
@@ -138,11 +146,21 @@ Non-consensual sexual representations can violate sexual privacy and autonomy ev
 
 The survivor should not be required to circulate the material to establish the seriousness of the concern. Safeguarding and evidential procedures should minimise further exposure and distinguish necessary examination from unnecessary reproduction. Specific legal classifications require jurisdictional verification.
 
+### Consent And The Applicable Legal Framework
+
+Authenticity, attribution, authorisation and consequences require separate assessment. A fabricated representation may affect a real person's autonomy without documenting a real event. The D24 register distinguishes creation, requests, sharing and supply. In England and Wales, the purported intimate image creation and request offences introduced by the Data (Use and Access) Act 2025 commenced on 6 February 2026 ([Data (Use and Access) Act 2025 commencement no. 5, SI 2026/31](https://www.legislation.gov.uk/uksi/2026/31/made) (S3)). Other offences and duties require separate scope and commencement checks, including section 99 of the Crime and Policing Act 2026 ([Crime and Policing Act 2026 s99](https://www.legislation.gov.uk/ukpga/2026/20/section/99/2026-04-29) (S3)). Article 5 of Directive (EU) 2024/1385 addresses specified non-consensual publication of manipulated material; national transposition is not assumed ([Directive (EU) 2024/1385 Article 5](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32024L1385#page=17) (S3)). These are bounded legal reference points, not a determination of liability.
+
+The 2024 and 2026 survey studies registered in D24 use different samples and measures ([Umbach et al. 2024, CHI, ten-country survey](https://doi.org/10.1145/3613904.3642382) (S2); [Umbach et al. 2026, Computers in Human Behavior 179, 108935](https://doi.org/10.1016/j.chb.2026.108935) (S2)). Their reported prevalence estimates must not be treated as a longitudinal trend without methodological reconciliation. Protection and accessible remediation should not depend upon a person's ability to establish the technical origin of every representation.
+
 ## Synthetic Representations Of Children
 
 Children's information and representations require particular attention to developmental vulnerability, privacy and safeguarding. A generated representation is not ethically inconsequential simply because it does not record an actual event.
 
 Legal treatment of synthetic child sexual abuse material varies by jurisdiction and material type. Do not acquire, reproduce or redistribute suspected abuse material for amateur verification. Appropriate reporting and specialist evidence stewardship are preferable to creating another archive of harmful content.
+
+### Child Safeguarding And Administrative Counts
+
+The IWF's 2025 report records 491 reports of realistic AI-generated child sexual abuse imagery, compared with 193 in 2024 ([IWF 2025 annual data and insights report](https://www.iwf.org.uk/annual-data-insights-report-2025/emerging-and-persistent-harms/ai-generated-child-sexual-abuse-material/) (S3)). These are administrative report counts, not unique children or population prevalence. Changes in detection and reporting may affect the comparison. The child-information governance material inherited from D06 remains relevant to purpose limitation, evolving autonomy and retention. No imagery is reproduced or required for this discussion.
 
 ## Automated Impersonation
 
@@ -192,6 +210,10 @@ Provenance concerns the origin and history of information: where it came from, h
 
 Useful provenance distinguishes direct observations, attributed statements, derived assessments and generated material. It also records relevant uncertainty. Provenance is not the same as truth; a well-documented source may still be wrong. It enables a more informed assessment of the claim.
 
+### Provenance Is Not Truth
+
+W3C PROV distinguishes entities, activities and agents ([W3C PROV-DM, Recommendation 30 April 2013](https://www.w3.org/TR/prov-dm/) (S3)). C2PA credentials support verification of signed assertions about media history, not independent verification of every assertion or depicted event ([C2PA Content Credentials Explainer version 2.3](https://spec.c2pa.org/specifications/specifications/2.3/explainer/Explainer.html) (S3)). NIST's content transparency report considers provenance, watermarking and detection with their limitations ([NIST AI 100-4, November 2024, sections 3.1 and 3.2](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf#page=11) (S3)). A missing credential does not establish fabrication. A valid credential does not establish consent, completeness or lawful use. Multiple derivatives of a single assertion are not necessarily independent corroborations.
+
 ## Provenance Loss
 
 Information may lose its context when exported, summarised, copied or transformed. A qualification attached to an original assessment may disappear from a later representation.
@@ -203,6 +225,10 @@ This creates a governance problem even without malicious intent. A later reader 
 In machine learning security, data poisoning generally refers to deliberate manipulation of data used in a learning process to influence model behaviour. Related integrity attacks may affect other stages of a system, but terminology should identify the stage and mechanism involved.
 
 Ordinary inaccuracies, biased samples, disputed records and administrative errors are not automatically poisoning. Establishing deliberate interference requires evidence beyond the presence of an undesirable output. Use the broader term information integrity failure where the mechanism remains unknown.
+
+### Security Terminology And Alternative Explanations
+
+The NIST adversarial machine learning taxonomy ([NIST AI 100-2 E2025, March 2025](https://csrc.nist.gov/pubs/ai/100/2/e2025/final) (S2)) distinguishes security mechanisms from ordinary error. Drift, inaccurate source information, misclassification and loss of provenance need not involve deliberate interference. The NCSC secure development and maintenance guidance ([NCSC secure AI development guidelines, secure development](https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development/guidelines/secure-development) (S3); [NCSC secure AI development guidelines, operation and maintenance](https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development/guidelines/secure-operation-maintenance) (S3)) provides a governance reference for documenting access, changes, monitoring and correction. Technical integrity, semantic accuracy, evidential support, contextual fidelity and corrective accessibility are proposed separate assessment domains.
 
 ## Feedback Contamination
 
@@ -216,17 +242,29 @@ Earlier nodes examine how an imposed character can displace recognition of an in
 
 The mechanism is conditional. A repeated description is not proof of an automated feedback loop. Where such reuse is documented, correction should address the underlying information and its downstream applications, not demand that the person continually perform a more acceptable version of themselves.
 
+### Three Distinct Feedback Relationships
+
+Administrative recirculation, influence on a decision and actual learning-system feedback require separate documentary support. The recursive training research by Shumailov and colleagues ([Shumailov et al., Nature 631, 755–759 (2024)](https://www.nature.com/articles/s41586-024-07566-y) (S3)) concerns degradation under particular training conditions; the author correction and full methodology remain verification obligations. It does not establish that copying an administrative record constitutes retraining. For each proposed relationship record source and destination identifiers, relationship type, supporting evidence, time, assurance, alternative explanations and correction status. Unknown relationships remain unknown.
+
 ## Automated Decision-Making
 
 Automated decision-making involves computational processes contributing to or determining decisions. Its significance depends on the nature of the decision, the degree of automation and the consequences for affected people.
 
 A recommendation about entertainment differs from a decision affecting access to healthcare, education or employment. Applicable legal safeguards vary. Meaningful review, accessibility, appropriate explanation and correction should be examined in relation to the actual decision rather than assumed from the presence of a policy document.
 
+### Date-Sensitive Decision Safeguards
+
+Section 80 of the Data (Use and Access) Act 2025 introduced UK GDPR Articles 22A–22D, commencing on 5 February 2026 with savings for earlier decisions ([UK Data (Use and Access) Act 2025 s80](https://www.legislation.gov.uk/ukpga/2025/18/section/80) (S3); [SI 2026/82 reg 2](https://www.legislation.gov.uk/uksi/2026/82/regulation/2/made?view=plain) (S3); [SI 2026/82 reg 5](https://www.legislation.gov.uk/uksi/2026/82/regulation/5/made) (S3)). Meaningful involvement, significant decisions, special-category restrictions and safeguards require separate assessment. EU GDPR Article 22 remains a distinct regime ([EU GDPR Article 22](https://eur-lex.europa.eu/eli/reg/2016/679/2016-05-04/eng/pdf#page=21) (S3)). The SCHUFA judgment concerns circumstances in which an automated credit score plays a determining role in a subsequent decision ([SCHUFA C-634/21 paras 48–50](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=ecli%3AECLI%3AEU%3AC%3A2023%3A957#page=12) (S3)); it is not a universal rule for all assessment systems. Applicable high-risk systems also require consideration of EU AI Act Article 14 ([EU AI Act Article 14](https://eur-lex.europa.eu/eli/reg/2024/1689) (S3)). Sector-specific law and actual decision evidence remain outstanding.
+
 ## Automation Bias
 
 Automation bias describes inappropriate reliance on automated recommendations or outputs. A polished interface or numerical confidence indicator may encourage reliance beyond what the underlying evidence warrants.
 
 Human judgement is not infallible either. The objective is not to replace unquestioning trust in machines with unquestioning trust in people. It is to establish review arrangements capable of recognising error, uncertainty and relevant contextual information.
+
+### Meaningful Review And Cognitive Demands
+
+Buçinca, Malaya and Gajos's experimental research ([Buçinca, Malaya and Gajos (2021), To Trust or to Think](https://www.eecs.harvard.edu/~kgajos/papers/2021/bucinca2021trust.shtml) (S2)) found that interventions encouraging independent reasoning could reduce inappropriate reliance on AI recommendations while imposing usability trade-offs. This is not a measured error rate for public services. Proposed review criteria include competence, information, independence, authority, capacity, accessibility, accountability and restoration. Pre-decision human involvement and post-decision reconsideration are distinct. A reviewer must be able to examine relevant evidence and change an outcome where appropriate; nominal approval alone is insufficient evidence of meaningful review.
 
 ## Model Uncertainty
 
@@ -239,6 +277,10 @@ Uncertainty should remain visible when outputs move between systems or into cons
 Producing a representation and reviewing its consequences may require very different amounts of work. A generated record can be short while its correction requires contextual knowledge, documentary evidence and communication with several institutions.
 
 This is a resource asymmetry, not a universal empirical law. Some corrections can be automated or batched; some production processes are expensive. The model below isolates one possible mismatch and should be used to assess burden reduction rather than optimise harmful production.
+
+### Task-Specific Labour And Unique Work Events
+
+Noy and Zhang's writing-task experiment reported reduced completion time, whereas Becker and colleagues' study of experienced developers working on familiar repositories reported slower completion with AI assistance ([Noy and Zhang (2023), Science 381:187–192, doi:10.1126/science.adh2586](https://pubmed.ncbi.nlm.nih.gov/37440646/) (S2); [Becker et al. (2025), preprint abstract](https://arxiv.org/abs/2507.09089) (S2)). The tasks and populations differ; neither result can be extrapolated to survivor-side correction or pooled into a general productivity estimate. Retain the hypothetical 100-record illustration below. For actual correction work use R_unique = sum(t_j)/60, where t_j is active human minutes for distinct work events, deduplicated for each worker. Shared corrections count once; waiting, machine processing, expenditure and residual consequences remain separate. The D27 reconciliation prohibits adding illustrative hours to historical defensive expenditure totals.
 
 ## The Asymmetry Of Persistence
 
@@ -263,6 +305,10 @@ Detection should be distinguished from adjudication. A flag may justify appropri
 Governance should connect technical performance to purpose, authorisation, oversight and consequences. Evaluation must include the conditions under which a system actually operates, not merely a successful demonstration.
 
 Relevant questions include who can change a process, who can review an output, how errors are corrected, how information is retained and how affected people can challenge consequential decisions. A nominally efficient system may be administratively expensive if its correction mechanism is inaccessible.
+
+### Governance Across The Lifecycle
+
+NIST AI RMF 1.0 distinguishes govern, map, measure and manage functions ([NIST AI RMF 1.0 (2023), section 5, pp.20–21, 28, 31](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf#page=25) (S3)). This voluntary framework complements, rather than replaces, applicable legal duties. Assign responsibility for source quality, access, versioning, evaluation, incident response and accessible correction. Evaluate outcomes as well as institutional activity. A technical safeguard is not proof of effective protection, and a person affected by an error should not be required to administer the entire corrective process.
 
 ## Commercial Incentives
 
@@ -343,11 +389,11 @@ The comparison concerns resource constraints, not intelligence or moral worth.
 
 ## Interim Research Context — Inherited Governance Boundaries
 
-*Research inheritance from MTL-D01–D18, 1 January 2027. This is a limited interface update. Dedicated automation, AI, provenance, accessibility and safeguarding research remains scheduled for later passes; no empirical technical claims have been added.*
+*Research inheritance from MTL-D01–D18, 1 January 2027. This is a limited interface update. This historical interim section records the limited D18 interface update; D21–D26 research is now integrated in the preceding sections.*
 
 ### Purpose, Authority And The Processing Lifecycle
 
-D06's selected UN child-rights and ICO children's-code passages at S3, and the FTC's 2025 announcement at S2, reinforce the importance of considering the purpose of child-information processing, safeguards, changing autonomy and retention independently. Protective processing and commercial profiling are not interchangeable. These materials do not establish that any particular information was collected or retained, that an automated system was deployed, or that the relevant instruments apply to a specific operation. The full child-safeguarding and image-based abuse work remains reserved.
+D06's selected UN child-rights and ICO children's-code passages at S3, and the FTC's 2025 announcement at S2, reinforce the importance of considering the purpose of child-information processing, safeguards, changing autonomy and retention independently. Protective processing and commercial profiling are not interchangeable. These materials do not establish that any particular information was collected or retained, that an automated system was deployed, or that the relevant instruments apply to a specific operation. D24 has since addressed the allocated safeguarding and image-based abuse research; full verification remains outstanding.
 
 D11's NIST governance and supplier-risk passages (S3) provide a non-criminal comparative framework for examining assigned responsibilities and incident management. D15 and D18's jurisdiction and transfer material introduces distinct legal questions concerning activities, actual actors, applicable law, processing purpose and any international transfer. A system's network architecture does not establish its legal authority; the existence of authority for a particular transfer does not independently establish authority for the processing. Current scope, application and specific evidence remain outstanding.
 
@@ -362,15 +408,15 @@ D11's NIST governance and supplier-risk passages (S3) provide a non-criminal com
 | Review And Correction | Is meaningful, accessible human review available in practice? |
 | Retention And Further Use | What is known of retention, later processing and applicable safeguards? |
 
-This is a proposed review framework, not a diagnostic instrument or proof of deployment. D21–D26 retain definitions, empirical evidence, provenance standards, technical security, decision-making, safeguards and review obligations allocated by the programme.
+This is a proposed review framework, not a diagnostic instrument or proof of deployment. D21–D26 have addressed these allocated domains for bounded development; their verification obligations remain open.
 
 ### Accounting Boundary
 
-D07's externalities and resource-appraisal material supports the distinction between reduced private production costs and changed costs borne elsewhere. The production–correction illustration already in this node remains hypothetical. Machine elapsed time, human labour, opportunity costs and non-market consequences are different quantities. Avoid counting the same correction task under both automation and jurisdictional models. D27 retains accounting reconciliation.
+D07's externalities and resource-appraisal material supports the distinction between reduced private production costs and changed costs borne elsewhere. The production–correction illustration already in this node remains hypothetical. Machine elapsed time, human labour, opportunity costs and non-market consequences are different quantities. Avoid counting the same correction task under both automation and jurisdictional models. D27 has reconciled the accounting framework for bounded development.
 
 ### Research Status
 
- Only inherited governance, child-information, jurisdiction and accounting distinctions have been integrated. No automation or AI performance, prevalence, deployment, model identity, individual attribution or case-specific processing finding is asserted.
+The D18 interim update was limited to inherited governance, child-information, jurisdiction and accounting distinctions. D32 now integrates bounded technical and empirical research. No case-specific deployment, model identity, individual attribution or processing finding is asserted.
 
 ### Selected Documentary Reference Points
 
@@ -384,7 +430,7 @@ D07's externalities and resource-appraisal material supports the distinction bet
 
 ## Deferred Research Register
 
-Research passes should verify definitions of automation and AI; machine learning security terminology; empirical evidence on scaling costs, synthetic media and automated decision-making; provenance standards; accessibility and human review; child safeguarding and image-based sexual abuse law; data protection and applicable jurisdictional duties; and evidence on administrative burden. The candidate domains in this original register are not themselves a consulted bibliography. Reconcile the accounting notation with the foundational cybernetics and Grinding nodes before publication. No empirical performance or prevalence estimates are asserted in this node.
+Bounded research D21–D26 has addressed automation and AI definitions, security, scaling, synthetic media, automated decisions, provenance, accessibility, human review and safeguarding. D06, D15–D20 and D27–D28 supply complementary governance and accounting research. Full source authentication, methods, legal applicability, interoperability, deployment evidence and publication review remain outstanding. The original candidate domains are not themselves a consulted bibliography; the cited empirical results remain bounded to their study populations and measures.
 
 ## 🌌 Constellations
 🤖 ♻️ 🧬 🫀 💸 — computational scale, information integrity, embodied autonomy and political economy.

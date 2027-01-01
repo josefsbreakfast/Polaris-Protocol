@@ -16,6 +16,8 @@ Monetisation is the conversion of an activity, asset or service into revenue. Ec
 
 Commercial gossip, sensational reporting and public spectacle long predate networked computing. The sale of access to another person's private life is not a uniquely digital ethical problem. Digital distribution changes the costs, speed, persistence and possible reach of such material. Historical comparisons should identify particular mechanisms rather than collapse different media, periods and legal regimes into one category.
 
+The historical research register (D01) records nineteenth-century American newspaper circulation competition and sensational coverage in the US State Department and Library of Congress accounts (S2). These sources support a bounded comparison of incentives, not an uninterrupted lineage from the yellow press to digital abuse. The historical record does not establish firm-level profit from particular representations. The organised-crime historical comparisons belong in the companion organisational node.
+
 ## Social Economies
 
 People exchange attention, recognition, humour and assistance without necessarily exchanging money. These exchanges can sustain valuable communities. They can also sustain harmful conventions when recognition is attached to cruelty. The preceding folder examines those feedback relationships. Here the question is whether, and under what conditions, their products become economically useful to someone.
@@ -31,6 +33,10 @@ A cultural reputation may attract an audience; an audience may create commercial
 ## The Attention Economy
 
 Attention is scarce because people have finite time and competing interests. Businesses may derive revenue from services that attract attention, including advertising-supported services. This does not make attention inherently exploitative. The relevant question is how attention is obtained, what is represented, whose interests are affected and how the resulting benefits are distributed.
+
+Simon’s 1971 account of information abundance and attention scarcity (D02, S2) provides a conceptual basis for treating attention as a finite resource. The OECD’s 2018 multi-sided platform research and the CMA’s 2020 digital advertising study distinguish the service supplied to one group from the revenue received from another. A service can be free at the point of access without being costless to operate or without imposing demands on its users.
+
+The CMA’s 2022 report records approximately £14 billion of UK digital advertising expenditure in 2019, including £7.3 billion in search and £5.5 billion in display (D02-S04, S2). The £1.2 billion difference is an arithmetic residual, not an independently classified market segment. These historical market-level figures are not estimates of abusive content revenue. The market boundary, definitions and underlying methodology remain subject to verification.
 
 ## Audience Aggregation
 
@@ -60,6 +66,10 @@ Combining records can produce a resource that differs in utility and sensitivity
 
 An inference is not the same as an observation. A classification, prediction or assessment may acquire economic utility even when it is uncertain or wrong. Distinguish the information supplied, the method of derivation and the resulting claim. A derived product does not automatically inherit the accuracy or authorisation of every source from which it was constructed.
 
+Data may be non-rival in use while access remains restricted; copying a record does not necessarily exhaust its availability. OECD data valuation research (D03, S2) distinguishes production-cost, market-price and expected-income approaches. They measure different things and should not be substituted for one another. Akerlof’s information-asymmetry framework provides a conceptual comparison for uncertain quality, not a demonstration that a particular data market exhibits the same mechanism.
+
+The FTC’s 2014 study of nine data brokers reported that seven exchanged information with one another (D03-S06, S2). This is a bounded regulatory sample, not a representative estimate of all information intermediaries. It illustrates why provenance and independent corroboration matter: several derived records may originate in one assertion. Neither aggregation nor market utility establishes a right to process information. The applicable data protection regime must be determined separately; the UK transfer reforms commencing in February 2026 are addressed in Griefing Without Borders.
+
 ## Identity And Likeness
 
 People may legitimately license performances, photographs or other representations. Such arrangements have scope and conditions; they do not make the represented person an asset owned by the purchaser. The distinction between the person and the representation is central to Grand Theft Identity. Specific legal rights and exceptions vary and require a separate research pass.
@@ -68,9 +78,13 @@ People may legitimately license performances, photographs or other representatio
 
 The commercial use of sexual material is not synonymous with sexual exploitation. The relevant distinctions include voluntariness, age, coercion, authorisation, working conditions and subsequent use. Non-consensual sexual representations can cause harm independently of whether anybody profits. Revenue does not legitimise abuse, and an absence of revenue does not make it harmless.
 
+In the English passing-off litigation *Fenty v Arcadia* (2013 and 2015, D05, S3), permission to use a photograph and a representation of endorsement were distinct questions. The judgments do not create a general image right. The FTC’s 2015 allegations and 2016 final order announcement concerning non-consensual intimate images (D05, S2) likewise require separation of allegations, settlement obligations and independently adjudicated facts. No revenue figure is inferred. The later England and Wales offences concerning purported intimate images, and their commencement, are addressed in Automating The Lulzfarming (D24).
+
 ## Childhood Information
 
 Children's information requires particular attention to developmental vulnerability, evolving capacities and future autonomy. Historical permission to collect information is not an unlimited licence for subsequent commercial use. Preservation for a legitimate safeguarding purpose is distinct from making material available to an audience. Suspected child sexual abuse material should not be acquired or redistributed for private research.
+
+The UN Committee on the Rights of the Child’s General Comment No. 25 (2021), paragraphs 40–42, and the ICO Children’s Code provide distinct foundations for assessing commercial profiling and protective design (D06, S3). The FTC’s 2025 COPPA rule announcement is a separate US reference (S2). These instruments have different scope and legal effects. A child’s participation in a service is not permission for unrestricted subsequent commercial use. Protection, retention, correction and evolving autonomy should be assessed as separate purposes.
 
 ## Content Production
 
@@ -128,6 +142,10 @@ Informal exchange is not necessarily unlawful. Unlawful activity is not necessar
 
 Unpaid work can be voluntary, reciprocal and valuable. It can also be imposed or extracted. A person whose time is consumed by correcting a representation has not necessarily agreed to contribute labour to the system producing it. The existence of an economic benefit elsewhere does not establish an employment relationship or a particular legal remedy.
 
+Terranova’s 2000 account of free labour (D04, S2) offers a theoretical lens on cultural and technical contributions to digital economies. It does not establish the prevalence of exploitation. Distinguish paid employment, voluntary contribution, maintenance, defensive and corrective labour, and compelled work. Under ILO Convention No. 29, Article 2, the forced-labour definition concerns work or service exacted under menace of penalty and not offered voluntarily, subject to specified exceptions. Unpaid work is not automatically forced labour. The applicable legal elements require evidence.
+
+The IPSO Editors’ Code effective January 2025 supplies a bounded comparison for accuracy, privacy, harassment and public interest in regulated publishing (D04, S2). It is not universal platform law. The costs of correcting a misrepresentation should not disappear from the analysis merely because the represented person was never employed by the publisher.
+
 ## Extractive Relationships
 
 An extractive relationship, as used here, describes an asymmetric arrangement in which benefits are obtained from another person's resources while their independent interests or authority receive inadequate recognition. This is a working analytical term. It requires examination of the relationship, not merely evidence that somebody received a benefit.
@@ -144,6 +162,10 @@ Families, public services and affected people may undertake additional work resp
 
 The companion Grinding node separates defensive, corrective and administrative expenditure from ordinary life. That accounting should remain independent of any commercial account. A person may lose time, privacy, opportunities or access without suffering a directly measurable financial loss. Their dignity is not a residual entry after commercial benefits have been deducted.
 
+The D20 and D27 reconciliation distinguishes active human labour, elapsed delay, machine processing, direct expenses and foregone opportunities. Count each unique work event once, with non-additive secondary tags. A thirty-minute correction involving a foreign institution may be corrective labour, administrative burden and cross-border coordination; it remains thirty minutes of active labour. Compare additional expenditure with a stated ordinary-life baseline, and retain unknown durations as unknown. The existing companion illustrations are not empirical measurements and must not be added to a survivor’s historical expenditure account.
+
+A survivor-side ledger should serve the person whose resources are being consumed, not become another compulsory task. Voluntary summaries and accessible recording methods may be sufficient. Psychological, relational and physical consequences remain separately identifiable.
+
 ## Revenue Versus Profit
 
 In a simplified account, profit equals revenue minus relevant costs. Define the entity, period and cost boundary. A hypothetical enterprise receiving £1,000 and incurring £700 in recorded costs has £300 remaining under those assumptions. This says nothing about the costs borne by other parties, taxes, legality or the value of the underlying activity to society.
@@ -151,6 +173,8 @@ In a simplified account, profit equals revenue minus relevant costs. Define the 
 ## Private Benefit Versus Social Value
 
 Private returns can coexist with public costs. Equally, an activity may create social value without generating private profit. The distinction is familiar in economics and should not disappear when the subject is digital. Commercial success cannot by itself resolve questions of safeguarding, rights or legitimacy.
+
+The OECD’s 2022 data-value research and HM Treasury’s 2026 Green Book (D07, S3) support separating private returns, wider resource costs, transfers and distributional effects. A payment may be an expense in one account and a receipt in another without representing two separate resource losses. Legal recovery is a third account, not a synonym for turnover: the Proceeds of Crime Act 2002 and FATF materials considered in D12 require separate assessment of applicable legal elements and evidence. Neither a private gain nor an unpriced human consequence establishes a recoverable amount.
 
 ## The Limits Of Monetary Valuation
 
@@ -167,6 +191,8 @@ Removing a financial incentive may leave social incentives intact. Conversely, c
 ## Interruption And Economic Accountability
 
 Lawful intervention may involve consumer protection, regulatory oversight, safeguarding, civil remedies or criminal investigation, depending on the facts. The objective is not merely to reduce revenue but to interrupt harmful conduct and support restoration. Protective processes should avoid unnecessary disclosure and additional unpaid work for affected people.
+
+The restorative justice and victim-protection sources considered in D14 distinguish prevention, protection, remediation and restoration. Participation in restorative justice must be voluntary and appropriately safeguarded; restoration of autonomy does not require reconciliation. An institution’s completed procedure is an output, not proof that ordinary life has been restored. Assess the outcome and the additional work required of the affected person, not only the number of actions recorded by the institution.
 
 ## Evidential Boundaries
 
@@ -200,7 +226,7 @@ Plain-text fallback: social reward may become economically useful, and utility m
 
 Keep the domains separate. Do not sum overlapping costs, count hypothetical revenue as realised income or subtract participant enjoyment from another person's lost autonomy.
 
-## Interim Research Context — Economics And Embodied Costs
+## Research Synthesis — Economics And Embodied Costs
 
 *Research inheritance from MTL-D01–D18, 1 January 2027. These are bounded documentary summaries and provisional analytical distinctions; the supporting evidence registers retain source assurance and verification obligations. They are not findings about the survivor or any identified enterprise.*
 
@@ -247,15 +273,15 @@ D07's OECD data-externalities passages and HM Treasury appraisal material (S3) s
 | Legal Recovery | Proven benefit, legally recoverable property, orders or compensation. | General commercial turnover and assumed criminal origin. |
 | Survivor-Side | Unique additional tasks, actual expenditure, lost opportunities and non-market consequences. | Gross enterprise returns, overlapping tasks and hypothetical losses. |
 
-This is a provisional extension of the existing accounting framework, not a new valuation model. D27 retains notation and overlap reconciliation. D14 similarly distinguishes prevention, protection, remediation and restoration from administrative activity (selected UNODC and EU directive passages, S3). A completed institutional procedure does not establish that ordinary life has been restored. Any participation in restorative justice must be voluntary and appropriately safeguarded; restoration of autonomy does not require reconciliation.
+This is a provisional extension of the existing accounting framework, not a new valuation model. D27 reconciles notation and overlap boundaries across the companion manuscripts. D14 similarly distinguishes prevention, protection, remediation and restoration from administrative activity (selected UNODC and EU directive passages, S3). A completed institutional procedure does not establish that ordinary life has been restored. Any participation in restorative justice must be voluntary and appropriately safeguarded; restoration of autonomy does not require reconciliation.
 
 ### Research Status
 
- The above is an interim synthesis of D01–D08, D12, D14 and D18. Source IDs and URLs, objective dispositions and residual holds remain in the accompanying research registers. No case-specific revenue, prevalence, compelled-labour finding, individual attribution or quantified survivor loss has been established. Full source, methodology and legal verification remain outstanding.
+The above synthesis retains the D18 interim research context and incorporates the D27–D28 reconciliation. Source IDs and URLs, objective dispositions and residual holds remain in the accompanying research registers. No case-specific revenue, prevalence, compelled-labour finding, individual attribution or quantified survivor loss has been established. Full source, methodology and legal verification remain outstanding.
 
 ### Selected Documentary Reference Points
 
-*Prior-register source assurance is retained; these links are evidence citations, not Polaris routing links. They have not been independently re-audited during this editorial pause.*
+*Prior-register source assurance is retained; these links are evidence citations, not Polaris routing links. They have not been independently reauthenticated during this drafting pass.*
 
 - **MTL-D01:** [U.S. Diplomacy and Yellow Journalism, 1895–1898](https://history.state.gov/milestones/1866-1898/yellow-journalism) (S2); [The Spanish American War and the Yellow Press](https://blogs.loc.gov/headlinesandheroes/2024/02/the-spanish-american-war-and-the-yellow-press/) (S2).
 - **MTL-D02:** [Simon 1971, pp. 40–41](https://gwern.net/doc/design/1971-simon.pdf#page=4) (S2); [OECD 2018, p. 215 PDF](https://www.oecd.org/content/dam/oecd/en/publications/reports/2018/04/rethinking-antitrust-tools-for-multi-sided-platforms_2a887a98/a013f740-en.pdf#page=215) (S2); [CMA 2020 final report, introduction](https://assets.publishing.service.gov.uk/media/5fa557668fa8f5788db46efc/Final_report_Digital_ALT_TEXT.pdf#page=6) (S2).
@@ -269,9 +295,11 @@ This is a provisional extension of the existing accounting framework, not a new 
 - **MTL-D14:** [UNODC Handbook on Restorative Justice Programmes (2020), pp. 16, 114](https://www.antoniocasella.eu/restorative/UNODC_handbook_rj_2020.pdf) (S3); [Directive 2012/29/EU, Articles 12, 18, 20](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32012L0029) (S3).
 - **MTL-D18:** [Regulation (EU) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/) (S3); [ICO: A brief guide to international transfers](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/a-brief-guide-to-international-transfers/) (S3).
 
-## Deferred Research Register
+- **MTL-D02 supplementary:** [CMA 2022 State of UK Competition](https://www.gov.uk/government/publications/state-of-uk-competition-report-2022/the-state-of-uk-competition-report-april-2022) (S2).
 
-The research pass should examine attention economics, platform business models, information economics, data protection, labour and exploitation, media ethics, gendered commercial exploitation, childhood information governance, externalities, welfare economics, criminology and restorative justice. The candidate domains in this original register are not themselves a consulted bibliography. Particular legal propositions and empirical claims require verification against primary sources and appropriate scholarship.
+## Research Coverage And Outstanding Verification
+
+The original research register required examination of attention economics, platform business models, information economics, data protection, labour and exploitation, media ethics, gendered commercial exploitation, childhood information governance, externalities, welfare economics, criminology and restorative justice. The candidate domains in this original register are not themselves a consulted bibliography. D01–D07 have completed bounded development; D28 maps their documentary entries to this manuscript. Full source authentication, legal applicability, empirical methods, historical register recovery and publication review remain outstanding. No verification hold is discharged by drafting.
 
 ---
 

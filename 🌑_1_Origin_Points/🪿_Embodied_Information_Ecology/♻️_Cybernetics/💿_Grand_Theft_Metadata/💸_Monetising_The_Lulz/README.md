@@ -125,9 +125,9 @@ The folder assumes no prior technical cultural literacy, not an absence of intel
 
 | Reader | Suggested route |
 |---|---|
-| General reader | Monetising, then Organised crime, Griefing and Automating |
+| General reader | Monetising, then Organised Crime, Griefing and Automating |
 | Economics or policy reader | Monetising, then the accounting sections of Automating and Griefing |
-| Technical reader | Automating, then Organised crime and the survivor-side nodes |
+| Technical reader | Automating, then Organised Crime and the survivor-side nodes |
 | Safeguarding or public service reader | The NPCs Are Real, Griefing, then Monetising and Automating |
 
 The nodes are complementary perspectives, not stages of a criminal career. Readers may enter at the question relevant to their work.
@@ -140,28 +140,38 @@ The [nerd to normie dictionary](../📖_nerd_to_normie_bilingual_dictionary.md) 
 
 The planned institutional folder, The State Has Entered the Chat, will examine state involvement and institutional spectatorship. The planned accountability folder, Removing Wanted Stars, will address evidence, lawful accountability and meaningful exit. Their analysis is not pre-empted here: state direction, tolerance, independent offending and legitimate public functions require distinct evidence and legal treatment.
 
-## Interim Research Context — Four Perspectives, One Evidential Boundary
+## Research Synthesis — Four Perspectives, One Evidential Boundary
 
-The bounded research completed through MTL-D18 has sharpened the distinction between value, organisational responsibility, jurisdiction and computational capability. The cluster remains under development: 18 of 35 development passes are complete with outstanding holds, and no finding about an individual or enterprise follows from the research alone.
+The dedicated research and cumulative reconciliation completed through MTL-D28 sharpened the distinction between value, organisational responsibility, jurisdiction and computational capability. The four companion manuscripts now incorporate that research. Bounded development is not documentary authentication or a finding about any individual or enterprise.
 
-| Perspective | Context Integrated At The D18 Pause | Still Reserved |
+| Perspective | Research Integrated | Outstanding Verification |
 |---|---|---|
-| [💸 Monetising The Lulz](./💸_monetising_the_lulz.md) | Attention and data value; consent and representation; labour, externalities and the separation of commercial, legal-recovery and survivor-side accounts. | Full documentary and empirical verification; D27 accounting reconciliation. |
-| [💰 Organised Crime Gets An IT Department](./💰_organised_crime_gets_an_it_department.md) | Definitions, technology-facilitated offences, differentiated authority, professional obligations and restoration. | Applicability, independent empirical research and specific conduct or financial evidence. |
-| [🐍 Griefing Without Borders](./🐍_griefing_without_borders.md) | Jurisdictional thresholds; assistance, extradition and evidence; distinction between processing authority and transfer safeguards. | Regulatory cooperation (D19), accessibility and administrative burden (D20). |
-| [🤖 Automating The Lulzfarming](./🤖_automating_the_lulzfarming.md) | Limited inherited child-information, governance, processing and accounting distinctions. | Dedicated computational research (D21–D26). |
+| [💸 Monetising The Lulz](./💸_monetising_the_lulz.md) | Historical antecedents, attention economics, data valuation, consent, labour, childhood information governance and externalities (D01–D07). | Full documentary and empirical verification; application of the reconciled accounting framework. |
+| [💰 Organised Crime Gets An IT Department](./💰_organised_crime_gets_an_it_department.md) | Definitions, cybercrime, organisational sociology, infrastructure, financial accountability, occupational duties and restoration (D08–D14). | Legal applicability, independent empirical research and specific conduct or financial evidence. |
+| [🐍 Griefing Without Borders](./🐍_griefing_without_borders.md) | Jurisdiction, assistance, extradition, evidence stewardship, transfers, regulatory cooperation and accessibility (D15–D20). | Point-in-time legal verification, effective remedies and measured administrative burden. |
+| [🤖 Automating The Lulzfarming](./🤖_automating_the_lulzfarming.md) | Automation and AI governance, security, scaling, synthetic representation, human review and provenance (D21–D26). | Technical conformance, empirical applicability, legal safeguards and authenticated feedback relationships. |
 
 ### Reading The Evidence
 
-The research registers distinguish source candidates (S0), source identity (S1), summaries or excerpts (S2), retrieved original passages (S3) and full assessment (S4). The interim context draws on S2 and S3 material, not S4 findings. Retrieved law and guidance are documentary material, not findings of applicability to a person or an instruction to pursue an authority. The proposed tables and accounting frameworks remain analytical models. Testimony retains its own status and must not silently be recast as an independently authenticated finding.
+The research registers distinguish source candidates (S0), source identity (S1), summaries or excerpts (S2), retrieved original passages (S3) and full assessment (S4). The D28 reconciliation records 143 inherited documentary entries: 59 at S2 and 84 at S3. These are register entries, not independent corroborations or newly authenticated works. No S4 assurance is recorded. Retrieved law and guidance are documentary material, not findings of applicability to a person or an instruction to pursue an authority. The proposed tables and accounting frameworks remain analytical models. Testimony retains its own status and must not silently be recast as an independently authenticated finding.
 
-D01–D18 retain 72 development verification holds in addition to the original research and historical preservation obligations. The publication and integration passes remain ahead. The closed development of The NPCs Are Real is inherited through its existing framework, not reopened. The cross-cluster links remain routes for reading, not assertions of shared attribution.
+The 112 development verification holds remain open alongside original research and historical preservation obligations. The closed development of The NPCs Are Real is inherited through its existing framework, not reopened. The cross-cluster links remain routes for reading, not assertions of shared attribution.
+
+### Three Accounts And One Human Life
+
+The D27 reconciliation separates commercial accounts, legal recovery and survivor-side expenditure. Revenue and profit require evidence of transactions and relevant costs; recovery requires applicable law and evidence; additional human labour and embodied consequences need not depend upon proof of somebody else's profit. Wider social costs require a separate boundary. Record unique work intervals, distinguish active labour from elapsed delay, and retain secondary tags without adding them again. Unknown durations are not zero. Hypothetical calculations illustrate relationships, not measured losses or legally recoverable damages.
+
+### Authority, Accessibility And Correction
+
+The jurisdictional and computational nodes distinguish the authority to process information from the authority to transfer it, and human involvement from meaningful human review. The British data protection reforms commencing on 5 February 2026 require a separate reading from EU GDPR, including transitional provisions and applicable special regimes. The companion nodes contain the relevant documentary leads and outstanding legal checks. An accessible remedy requires more than a nominal route to complain: the person must be able to participate, and the responsible institution must have the capacity and authority to address the relevant outcome.
+
+Provenance may document origins, transformations and responsible agents without establishing factual truth or consent. Administrative recirculation, decision influence and learning-system feedback are distinct relationships requiring distinct evidence. Repeated copies of one assertion are not necessarily independent corroboration. These distinctions apply across the cluster, including the interpretation of economic and organisational evidence.
 
 The question remains who benefits, who has actual responsibilities, and where the costs go. Ordinary life is not an accounting residual.
 
-## Deferred Research Foundations
+## Research Coverage And Outstanding Verification
 
-The 17 December 2026 first drafts were analytical synthesis, not a consulted bibliography; the interim research context above records a separate bounded inheritance. Subsequent passes should verify economic and criminological terminology, platform incentives, data markets, organised crime definitions, international cooperation, data protection, AI security and governance, accessibility, safeguarding and administrative burden. Jurisdiction-specific legal propositions require dated primary sources. Empirical claims require suitable evidence; illustrative calculations must remain labelled as such. Reconcile notation across companion nodes and verify repository navigation before publication.
+The 17 December 2026 first drafts were analytical synthesis, not a consulted bibliography; the subsequent bounded research provides a separate documentary inheritance. D01–D26 developed the four research domains, D27 reconciled accounting and D28 reconciled documentary and legal evidence. Full authentication, empirical methodology, point-in-time legal applicability, historical register recovery and publication review remain outstanding. Jurisdiction-specific legal propositions require dated primary sources. Empirical claims require suitable evidence; illustrative calculations must remain labelled as such. The consolidated integrity and preservation passes remain separate from manuscript development.
 
 ## Synthesis
 
@@ -187,10 +197,10 @@ political economy, technology-facilitated harm, scaling asymmetry, commodificati
 
 > 📡 Cross-references:
 >
-> - [💸 Monetising the lulz](./💸_monetising_the_lulz.md) — *economic value and externalised costs*
-> - [💰 Organised crime gets an IT department](./💰_organised_crime_gets_an_it_department.md) — *organisation and infrastructure*
-> - [🐍 Griefing without borders](./🐍_griefing_without_borders.md) — *jurisdiction and protection*
-> - [🤖 Automating the lulzfarming](./🤖_automating_the_lulzfarming.md) — *computational scale and correction*
+> - [💸 Monetising The Lulz](./💸_monetising_the_lulz.md) — *economic value and externalised costs*
+> - [💰 Organised Crime Gets An IT Department](./💰_organised_crime_gets_an_it_department.md) — *organisation and infrastructure*
+> - [🐍 Griefing Without Borders](./🐍_griefing_without_borders.md) — *jurisdiction and protection*
+> - [🤖 Automating The Lulzfarming](./🤖_automating_the_lulzfarming.md) — *computational scale and correction*
 >
 > 🏮 Return To:
 >

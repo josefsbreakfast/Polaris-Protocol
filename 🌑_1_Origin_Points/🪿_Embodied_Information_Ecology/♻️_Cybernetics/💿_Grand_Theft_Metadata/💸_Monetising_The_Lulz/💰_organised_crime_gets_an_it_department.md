@@ -16,6 +16,10 @@ An IT department ordinarily supports the objectives of an organisation rather th
 
 Criminal enterprise has long involved relationships, exchange, transport, communication and financial administration. Digital systems can alter the speed and geographic reach of those functions. Historical comparison should distinguish continuity of organisational problems from changes in the means available to address them. A research pass should examine these continuities rather than assume a single historical lineage.
 
+### Historical Comparison And Its Limits
+
+The FBI's historical account of American organised crime during Prohibition and the US Senate's account of the Kefauver inquiry provide bounded historical comparisons (D01, S2). Both precede contemporary networked computing. They support the narrower observation that organisational coordination and public accountability are not inventions of the internet. They do not establish a continuous lineage between any historical enterprise and a present-day digital community. Historical comparisons require attention to the different legal, economic and institutional settings.
+
 ## Technology Adoption
 
 Organisations adopt technologies for many reasons, including reliability, convenience and access to information. The same general process can occur in unlawful enterprises. Adoption is not necessarily innovation: an existing tool may be used in a new context. The presence of that tool tells us little about the legality of its use without further evidence.
@@ -28,9 +32,19 @@ Cyber-dependent crime is a broad descriptive category for offences that depend o
 
 Cyber-enabled crime refers to established forms of offending facilitated or expanded by digital technology. Fraud, coercion and exploitation may have both digital and non-digital dimensions. An investigation focused exclusively on the device may miss the relationship or economic objective that gives the conduct its significance. The distinction from cyber-dependent crime is useful but not always exhaustive.
 
+### Classifying Conduct Rather Than Devices
+
+The CPS and UNODC explanatory sources (D09, S2) distinguish computer-dependent offending from offences facilitated by computing. Section 1 of the Computer Misuse Act 1990 (D09, S3) illustrates the need to establish intentional access, lack of authorisation and knowledge of that lack of authorisation. Other offences under the Act have distinct elements. An unexpected system response, an inaccurate record or a confidentiality failure can warrant investigation without establishing deliberate interference. Technical incident classification and criminal adjudication serve different purposes.
+
 ## Criminal Professionalisation
 
 Professionalisation describes the development of repeatable organisational capabilities and specialised expertise. It is not an honorific. A harmful enterprise may become more administratively competent without becoming more socially valuable. Conversely, technical competence alone is no evidence that a person participates in criminal activity. Professionalisation must be demonstrated through actual organisational evidence.
+
+### Criminological Description And Statutory Definition
+
+Article 2 of the United Nations Convention against Transnational Organized Crime (2000) describes an organised criminal group through a structured group of three or more persons, existing for a period and acting together with the aim of committing specified offences for financial or other material benefit. Its serious-crime definition refers to an offence punishable by a maximum deprivation of liberty of at least four years or a more serious penalty. A formal hierarchy is not required. These are treaty definitions, not a universal sociological classification.
+
+Section 45 of the Serious Crime Act 2015 provides a distinct domestic participation offence, with its own conduct and knowledge or reasonable-suspicion requirements and a definition of organised crime referring to a seven-year maximum imprisonment threshold and direct or indirect benefit. The two thresholds are not interchangeable. Neither group membership nor a person's occupation is a substitute for the elements of an applicable offence. These selected provisions were recorded at S3 in D08; full territorial applicability, amendments, defences and jurisprudence remain open.
 
 ## Division Of Labour
 
@@ -51,6 +65,10 @@ Organisations may retain information beyond the tenure of individual members. Re
 ## Infrastructure
 
 Infrastructure comprises the systems and services that support activity over time. Physical equipment, software, communications and administrative arrangements may all be relevant. Infrastructure is ordinarily shared with legitimate users, and its existence is not proof of criminal use. Oversight should distinguish the service itself from particular authorised or unauthorised activities undertaken through it.
+
+### Governance Of Legitimate Infrastructure
+
+NIST CSF 2.0 (2024), SP 1305 (2024) and SP 800-61r3 (2025) provide governance and incident-response reference points for supplier responsibilities, risk assessment and recovery (D11, S3). They are risk-management guidance, not criminal liability tests. The relevant question for a lawful review is whether a responsible organisation can identify its duties, respond to documented concerns and support recovery without imposing unnecessary burdens on unrelated users. Governance records may support accountability; their existence does not prove effective implementation.
 
 ## Fixed And Variable Costs
 
@@ -116,6 +134,10 @@ A hierarchy distributes authority across levels. Formal titles may not reflect a
 
 Real organisations may combine formal authority, informal relationships and external services. The categories are analytical aids rather than mutually exclusive legal classifications. A hybrid structure can complicate oversight, but complexity does not establish criminal intent. A useful account identifies specific functions and relationships rather than inventing a unified command structure to fill gaps in evidence.
 
+### Empirical Organisational Evidence
+
+Europol's 2024 executive summary describes a threat-selected population of 821 criminal networks involving more than 25,000 members; it reports that 86% used legal business structures and 34% had been active for more than ten years (D10, S2). The denominator is the selected networks, not all businesses or all offending. These findings cannot establish that a particular business is criminal, or estimate the prevalence of criminality in an occupation. The 2026 update is a separate source lead; comparison requires examination of selection criteria and methods. UNODC's overlapping organisational models likewise support distinguishing the structure of a group from the activity under examination.
+
 ## Criminal Socialisation
 
 The preceding guild node examines how group norms and perceived rewards may influence behaviour. Professionalisation can intersect with those processes, but neither social belonging nor technical learning necessarily leads to offending. Prevention should preserve legitimate communities and opportunities for learning while addressing demonstrated harmful conduct.
@@ -135,6 +157,12 @@ Insider abuse concerns misuse of entrusted access or authority. Legitimate acces
 ## Occupational And Professional Misconduct
 
 Professional standards, employment obligations, regulatory duties and criminal law are distinct frameworks. Conduct may breach one without necessarily breaching another. A finding under one framework should not be silently converted into a finding under another. Appropriate oversight depends on identifying the relevant standard and the evidence required to apply it.
+
+### Occupational Permission And Lawful Purpose
+
+The D13 review of Data Protection Act 2018 section 170, using the point-in-time text dated 10 March 2026, identifies specified knowing or reckless handling of personal data without controller consent, subject to statutory defences. GMC confidentiality guidance separately addresses lawful disclosure, minimisation, protection and documentation. Technical permission to open a record is not the same as professional authority to use it for a particular purpose. Professional duties and data protection duties must both be considered where applicable.
+
+For EU intermediary services, Digital Services Act Articles 6–9 and 16 distinguish conditional hosting exemptions, voluntary measures, limits on general monitoring obligations, specific orders and notice mechanisms. Neither universal immunity nor automatic liability follows from service provision. These D13 passages retain S3 assurance; the UK intermediary regime and service-specific applicability require further verification.
 
 ## Organisational Boundary Ambiguity
 
@@ -160,6 +188,12 @@ Revenue, expenditure, assets and proceeds are distinct accounting categories. Fi
 
 Financial crime encompasses diverse offences, including money laundering under applicable legal definitions. This node does not provide methods for concealing proceeds or evading controls. Its educational purpose is to distinguish underlying conduct, financial relationships and the separate legal questions raised by handling assets. Detailed legal treatment belongs in the research pass.
 
+### Financial Attribution And Separate Accounts
+
+The D12 register distinguishes the definition of criminal property in section 340 of the Proceeds of Crime Act 2002 from the principal laundering offences in sections 327–329. The latter passages include historical enacted text; current amendments and exceptions require review. The FATF recommendations provide international standards rather than a finding of liability under domestic law. Establishing criminal origin and the applicable mental element remains distinct from recording a transaction.
+
+The D27 reconciliation retains three accounts: commercial revenue and expenditure; legally established recovery and compensation; and survivor-side additional expenditure and consequences. An unexplained payment is not automatically criminal property. A reduction in an organisation's expenditure is not automatically a social saving. The affected person's costs do not depend on proving that another party made a profit. Record each actual expense or work interval once, distinguish reimbursements and transfers, and retain elapsed delays separately from active labour. No hypothetical illustration in the companion nodes is an empirical estimate of criminal proceeds or recoverable loss.
+
 ## Organisational Resilience
 
 Continuity may depend on shared systems, relationships and institutional knowledge rather than a single individual. This is a general organisational observation, not a prediction about a particular criminal enterprise. Lawful disruption should assess whether harmful conduct actually ceases and whether affected people obtain relief, rather than treating an organisational change as sufficient evidence of success.
@@ -175,6 +209,20 @@ Responsibility depends on conduct, knowledge, intention, authority and applicabl
 ## Disruption And Prevention
 
 Prevention includes accessible reporting, appropriate governance, lawful investigation and support for legitimate technical communities. Disruption should be evaluated against actual reductions in harm and restoration of ordinary participation. Removing a service or identifying an actor is not necessarily the end of the problem. The affected person's independent needs remain relevant throughout.
+
+### Evaluating Protection Rather Than Activity
+
+D14's UNODC restorative justice handbook (2020, third-party mirror) and EU Victims' Rights Directive 2012/29/EU passages distinguish voluntary participation, safety, protection and the minimisation of unnecessary interviews (S3). Their legal applicability and implementation remain subject to verification. The proposed assessment below is not a validated outcome instrument.
+
+| Assessment Dimension | Proposed Outcome Question |
+|---|---|
+| Prevention | Has exposure to documented harm reduced? |
+| Protection | Can the affected person obtain safe and accessible support? |
+| Remediation | Have established errors and their downstream consequences been addressed? |
+| Restoration | Can ordinary participation and autonomous choices be recovered? |
+| Independent Review | Are outcomes sustained and capable of being challenged? |
+
+Counts of investigations, referrals and closures are institutional outputs. They are not substitutes for these outcomes. Restoration does not require contact with an offender, forgiveness or reconciliation. The work of obtaining protection should not become a further unpaid job for the person seeking it.
 
 ## Evidential And Legal Boundaries
 
@@ -258,7 +306,7 @@ D14 reviewed normative restorative-justice and victim-protection material (S3). 
 
 ### Research Status
 
- D01 and D08–D14 provide S2/S3 documentary context and proposed distinctions. Independent empirical research, full statutory and standards review, source provenance, specific transactions and case-level evidence remain open. No organisation or individual has been newly identified or attributed conduct.
+ D01 and D08–D14 provide S2/S3 documentary context and proposed distinctions. D27 and D28 reconcile accounting and documentary boundaries. The dedicated research programme is complete for bounded development, not full publication verification. The preceding interim synthesis is retained for continuity. Independent empirical research, full statutory and standards review, source provenance, specific transactions and case-level evidence remain open. No organisation or individual has been newly identified or attributed conduct.
 
 ### Selected Documentary Reference Points
 
