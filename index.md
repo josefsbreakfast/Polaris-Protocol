@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2027-01-01 03:42:08 UTC_
+_Generated on 2027-01-01 04:04:51 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -4849,12 +4849,18 @@ _Generated on 2027-01-01 03:42:08 UTC_
           - [`🧾_follow_the_receipts.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/🧾_follow_the_receipts.md)
           - [`🫥_premature_closure.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/🫥_premature_closure.md)
         - [**⛓️‍💥_Liberation/**](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⛓️‍💥_Liberation/)
+          - [`README.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⛓️‍💥_Liberation/README.md)
           - [`notes.txt`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⛓️‍💥_Liberation/notes.txt)
           - [`⚖️_structural_violence_and_unequal_protection.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⛓️‍💥_Liberation/⚖️_structural_violence_and_unequal_protection.md)
           - [`🌫️_ambient_fear_and_terror_through_omission.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⛓️‍💥_Liberation/🌫️_ambient_fear_and_terror_through_omission.md)
           - [`🏛️_institutional_complicity_and_omission.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⛓️‍💥_Liberation/🏛️_institutional_complicity_and_omission.md)
           - [`🕯️_when_the_image_has_a_history.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⛓️‍💥_Liberation/🕯️_when_the_image_has_a_history.md)
           - [`🕰️_historical_racial_terror.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⛓️‍💥_Liberation/🕰️_historical_racial_terror.md)
+          - [`🗣️_public_participation_and_the_right_to_question.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⛓️‍💥_Liberation/🗣️_public_participation_and_the_right_to_question.md)
+          - [`🛡️_complainants_witnesses_and_retaliation.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⛓️‍💥_Liberation/🛡️_complainants_witnesses_and_retaliation.md)
+          - [`🧠_racial_trauma_and_psychological_consequences.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⛓️‍💥_Liberation/🧠_racial_trauma_and_psychological_consequences.md)
+          - [`🧵_historical_continuity_and_contemporary_distinctions.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⛓️‍💥_Liberation/🧵_historical_continuity_and_contemporary_distinctions.md)
+          - [`🫂_children_parents_families_and_communities.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⛓️‍💥_Liberation/🫂_children_parents_families_and_communities.md)
         - [**🌱_Renewal/**](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/🌱_Renewal/)
           - [**🤖_Feed_Your_Robot/**](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/🌱_Renewal/🤖_Feed_Your_Robot/)
             - [`README.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/🌱_Renewal/🤖_Feed_Your_Robot/README.md)
