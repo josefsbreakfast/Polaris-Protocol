@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2026-12-31 23:06:44 UTC_
+_Generated on 2027-01-01 01:10:13 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -4145,6 +4145,8 @@ _Generated on 2026-12-31 23:06:44 UTC_
     - [`📮_answers_on_a_postcard.md`](🌓_3_In_The_Moment/🌌_Polaris_Specific_Memeing/📮_answers_on_a_postcard.md)
     - [`📮_the_polaris_mail_box.md`](🌓_3_In_The_Moment/🌌_Polaris_Specific_Memeing/📮_the_polaris_mail_box.md)
     - [`🛒_the_data_drift_wedding_registry.md`](🌓_3_In_The_Moment/🌌_Polaris_Specific_Memeing/🛒_the_data_drift_wedding_registry.md)
+  - [**🌹_Red_Witches/**](🌓_3_In_The_Moment/🌹_Red_Witches/)
+    - [`README.md`](🌓_3_In_The_Moment/🌹_Red_Witches/README.md)
   - [**🍄_Hear_Me_Out/**](🌓_3_In_The_Moment/🍄_Hear_Me_Out/)
     - [`README.md`](🌓_3_In_The_Moment/🍄_Hear_Me_Out/README.md)
     - [`🪨_mechanised_pits_of_isengard.md`](🌓_3_In_The_Moment/🍄_Hear_Me_Out/🪨_mechanised_pits_of_isengard.md)
