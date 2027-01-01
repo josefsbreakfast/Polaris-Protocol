@@ -1,5 +1,5 @@
 # 🕸️ Modern Webrings
-**First created:** Unverified (original placeholder predates manuscript) | **Last updated:** 2026-12-31  
+**First created:** Unverified (original placeholder predates manuscript) | **Last updated:** 2027-01-01  
 *Distributed discovery, voluntary membership and continuing independent publication.*
 
 ---
@@ -203,6 +203,8 @@ Withdrawal should terminate the participant's active membership according to a c
 
 The removal of a current membership record does not necessarily erase every previously published reference or distributed representation. The community should identify the records under its practical control and explain relevant limitations before accepting participation. Nor does departure automatically require the destruction of independently lawful historical records, a question requiring contextual legal and ethical assessment. Independent exit also means that a departing practitioner retains their own publication infrastructure and is not required to surrender resources or unrelated rights. A proposed exit test should verify that active navigation is repaired, authorised exports remain usable and unnecessary continuing administrative access is removed. The test must not assume deletion capabilities that have not been demonstrated.
 
+The exit assessment in *Personalised Maker Data*, §15.6, adds a productive-capacity criterion to the navigation repair test. A departing member should be able to maintain their own publication and its relevant correction history independently of the ring. A hypothetical exit exercise would distinguish the member’s originals, shared navigation descriptions, continuing permissions and records needed for collective accountability. It should test whether the remaining ring can repair its links without demanding unrelated material from the departing member. Withdrawal should not be represented as automatically cancelling earlier lawful grants or erasing all acquired copies. The legal position and practical deletion capabilities require separate verification.
+
 ### 30. Governance Without Compulsory Centralisation
 
 A ring can coordinate shared discovery without placing every aspect of publication under a common authority. Its governance remit should concern the operations necessary for the agreed network: membership, navigation, correction, maintenance and the use of shared records. Authority over those operations should not expand by implication into control over members' independent editorial decisions or additional utilisation of their intellectual resources.
@@ -405,81 +407,81 @@ The framework developed here preserves resource custody, voluntary membership, a
 
 ## 🛠️ Analytical Instruments
 
-### MWR01 — Membership authority matrix
+### MWR01 — Membership Authority Matrix
 
 **Sections:** 01–06,25–30. **Inputs:** Proposed membership terms, resource descriptions, role grants. **Procedure:** Map join, edit, suspend, publish and leave operations to their authorised actors; distinguish site custody from ring administration. **Output:** Operation-authority ledger. **Boundary:** A link is not permission to ingest or endorse.
 
-### MWR02 — Historical reconstruction sheet
+### MWR02 — Historical Reconstruction Sheet
 
 **Sections:** 07–12. **Inputs:** Dated captures, participant accounts, software records. **Procedure:** Record topology, management service, capture dates and unavailable evidence; compare cases without counting surviving sites as a population. **Output:** Historical case inventory. **Boundary:** Survival bias remains explicit.
 
-### MWR03 — Topology reachability audit
+### MWR03 — Topology Reachability Audit
 
 **Sections:** 13–18. **Inputs:** Versioned vertices and edges, direction, availability assumptions. **Procedure:** Compute reachability from every start; delete edges and vertices separately; record ordered unreachable pairs. **Output:** Reachability and disruption matrix. **Boundary:** Graph reachability is not task completion.
 
-### MWR04 — Architecture selection rubric
+### MWR04 — Architecture Selection Rubric
 
 **Sections:** 18–24. **Inputs:** Reader tasks, steward capacity, dependencies, threat assumptions. **Procedure:** Reject architectures failing privacy, accessibility or exit gates before comparing complexity and cost. **Output:** Reasoned architecture choice. **Boundary:** Decentralisation is not a proxy for independence.
 
-### MWR05 — Manifest validation
+### MWR05 — Manifest Validation
 
 **Sections:** 19,40,56. **Inputs:** Schema, versioned membership export, permitted fields. **Procedure:** Reject duplicate identifiers, unknown references, invalid versions and disallowed fields; test import and deterministic ordering. **Output:** Validation and exception report. **Boundary:** Syntax is not authorisation.
 
-### MWR06 — Navigation service dependency map
+### MWR06 — Navigation Service Dependency Map
 
 **Sections:** 20–21,41. **Inputs:** Service inventory, scripts, endpoint and recovery documentation. **Procedure:** Identify each component required for next and previous links; simulate service unavailability using an offline fixture. **Output:** Dependency and fallback map. **Boundary:** No live disruption authorised.
 
-### MWR07 — Feed exchange audit
+### MWR07 — Feed Exchange Audit
 
 **Sections:** 22,38–40. **Inputs:** Feed samples, resource identifiers, correction notices. **Procedure:** Check update ordering, duplicate handling, attribution and missing dependencies; distinguish freshness from correctness. **Output:** Exchange consistency report. **Boundary:** Feed visibility is not consent to training.
 
-### MWR08 — Metadata minimisation review
+### MWR08 — Metadata Minimisation Review
 
 **Sections:** 23,27,53. **Inputs:** Public fields, optional fields, proposed audiences. **Procedure:** Assess necessity and contextual inference for each field; test removal and inspect public export. **Output:** Permitted field profile. **Boundary:** Do not collect sensitive participant data for the exercise.
 
-### MWR09 — Admission and appeal worksheet
+### MWR09 — Admission And Appeal Worksheet
 
 **Sections:** 25–30,50. **Inputs:** Published criteria, hypothetical applications and decisions. **Procedure:** Apply the same criteria to contrasting cases; check reasons, conflicts, appeal and reversal. **Output:** Decision audit. **Boundary:** No actual applicant assessment authorised.
 
-### MWR10 — Specialist classification crosswalk
+### MWR10 — Specialist Classification Crosswalk
 
 **Sections:** 31–36. **Inputs:** Practitioner terms, languages, technique descriptions. **Procedure:** Record exact, broader, narrower and disputed mappings; preserve original terms and contextual notes. **Output:** Reversible vocabulary map. **Boundary:** Translation does not establish technical equivalence.
 
-### MWR11 — Reader task accessibility audit
+### MWR11 — Reader Task Accessibility Audit
 
 **Sections:** 35,58. **Inputs:** Representative navigation tasks and interaction modes. **Procedure:** Test link labels, focus order, keyboard paths and script-free alternatives in a fixture. **Output:** Task-specific barrier register. **Boundary:** Not an accessibility certification.
 
-### MWR12 — Link continuity and health log
+### MWR12 — Link Continuity And Health Log
 
 **Sections:** 37–38,49. **Inputs:** Declared links, dated observations, redirect chains. **Procedure:** Distinguish temporary failure, move, changed content and confirmed withdrawal; check identity before replacement. **Output:** Link-state and review ledger. **Boundary:** A single failed request is not abandonment.
 
-### MWR13 — Correction propagation tracker
+### MWR13 — Correction Propagation Tracker
 
 **Sections:** 39–40. **Inputs:** Versioned corrections, recipients, acknowledgement states. **Procedure:** Trace correction issue, receipt and applied version; preserve superseded records and unresolved conflicts. **Output:** Propagation latency and gaps. **Boundary:** Acknowledgement does not prove correction applied.
 
-### MWR14 — Stewardship and absence plan
+### MWR14 — Stewardship And Absence Plan
 
 **Sections:** 41–42,57. **Inputs:** Roles, recovery procedures, consented delegation scope. **Procedure:** Allocate maintenance and handback responsibilities; rehearse absence with synthetic records. **Output:** Continuity and escalation plan. **Boundary:** No access transfer without authority.
 
-### MWR15 — Network labour ledger
+### MWR15 — Network Labour Ledger
 
 **Sections:** 43–48. **Inputs:** Task logs, time valuation assumptions, recurring expenditure. **Procedure:** Separate setup, maintenance, reader verification, coordination and exit costs by actor. **Output:** Distributional cost statement. **Boundary:** Unpaid time is not zero cost.
 
-### MWR16 — Discovery benefit comparison
+### MWR16 — Discovery Benefit Comparison
 
 **Sections:** 45–48,54,58. **Inputs:** Comparable tasks and routes, predefined time budgets. **Procedure:** Compare ring, directory and direct search on adequacy, diversity and time; retain failed tasks and counterevidence. **Output:** Task-level comparative results template. **Boundary:** No ranking or economic benefit presumed.
 
-### MWR17 — Integrity and adverse outcome review
+### MWR17 — Integrity And Adverse Outcome Review
 
 **Sections:** 49–54. **Inputs:** Synthetic failure scenarios, governance rules, permissions. **Procedure:** Test exclusion, misdescription, unauthorised reuse and fallback failures; assign remediation and stopping criteria. **Output:** Non-compensatory risk register. **Boundary:** Popularity cannot cancel a critical failure.
 
-### MWR18 — Exit and interoperability rehearsal
+### MWR18 — Exit And Interoperability Rehearsal
 
 **Sections:** 55–60. **Inputs:** Export schema, independent importer, withdrawal instructions. **Procedure:** Reconstruct authorised membership and links in a second fixture; simulate withdrawal and record stale copies. **Output:** Migration and exit report. **Boundary:** Cannot guarantee third-party deletion.
 
 ## 🧮 Formal Models
 
-### MWR-M01 — Topology and reachability
+### MWR-M01 — Topology And Reachability
 
 **Definition:** Let G=(V,E) be a finite directed graph of member publication locations and declared navigation edges. For each ordered pair (u,v), define R(u,v)=1 if an edge path exists, including the zero-length self-path, and 0 otherwise. For n≥2 define coverage Q=Σ(u≠v)R(u,v)/[n(n−1)]. An intact directed cycle has Q=1 and maximum shortest path n−1; an undirected cycle has diameter floor(n/2).
 
@@ -489,7 +491,7 @@ The framework developed here preserves resource custody, voluntary membership, a
 
 **Limitation:** A path does not establish technical relevance, permission or actual availability.
 
-### MWR-M02 — Reliability under disruption
+### MWR-M02 — Reliability Under Disruption
 
 **Definition:** For scenario s define G_s after removing failed components and Q_s as in M01. With explicitly assumed scenario weights p_s summing to one, expected reachability is Σ p_s Q_s. Also report min_s Q_s for the selected scenarios and critical failure cases separately.
 
@@ -499,7 +501,7 @@ The framework developed here preserves resource custody, voluntary membership, a
 
 **Limitation:** A high average can conceal complete failure for a minority of readers.
 
-### MWR-M03 — Overlapping discovery networks
+### MWR-M03 — Overlapping Discovery Networks
 
 **Definition:** Represent memberships as a bipartite graph between sites and rings. Project shared memberships into a site graph only where a permitted navigational route exists. For task t let A_t be the set of adequate resource versions and D_t(k) the distinct versions discovered within k navigation operations. Define recall_t(k)=|A_t∩D_t(k)|/|A_t| when A_t is nonempty and adequately enumerated.
 
@@ -509,7 +511,7 @@ The framework developed here preserves resource custody, voluntary membership, a
 
 **Limitation:** Recall on a fixture cannot establish real-world completeness or equitable visibility.
 
-### MWR-M04 — Maintenance labour and benefit distribution
+### MWR-M04 — Maintenance Labour And Benefit Distribution
 
 **Definition:** For actor i and period t record labour h_it, valuation w_it and direct expenditure f_it. Total cost C=Σ_i,t(w_it h_it+f_it). Compare task time under baseline and intervention using ΔH_i=H_baseline,i−H_intervention,i with comparable tasks. Report maintenance and reader savings separately; net valued change requires consistent valuation and no double counting.
 
@@ -519,7 +521,7 @@ The framework developed here preserves resource custody, voluntary membership, a
 
 **Limitation:** Aggregate net benefit does not establish fair compensation or consent.
 
-### MWR-M05 — Manifest consistency and exit
+### MWR-M05 — Manifest Consistency And Exit
 
 **Definition:** Let M_v be the authorised manifest at version v, P_i the last applied permitted projection at node i, and U the set of fields authorised for that node. Define discrepancy d_i=|P_i △ projection_U(M_v)| using canonical record-field-value tuples. For a withdrawal event e record receipt time, application time and independently observed removal separately.
 
@@ -531,89 +533,89 @@ The framework developed here preserves resource custody, voluntary membership, a
 
 ## 🧪 Worked Applications — Hypothetical
 
-### MWR-W01 — Knitting blogs
+### MWR-W01 — Knitting Blogs
 
 **Scenario:** Six independently hosted blogs agree to share technique descriptions but not pattern files. **Proposed procedure:** Use a public manifest with stable site identifiers and next/previous links; compare discovery of a specified cast-on with a searchable index. **Expected conditional result:** A reader may encounter relevant explanations without central copying. **Verification hold:** Test adequacy and navigation rather than count links.
 
-### MWR-W02 — Crochet pattern websites
+### MWR-W02 — Crochet Pattern Websites
 
 **Scenario:** Two sites use different national stitch names. **Proposed procedure:** Publish qualified terminology labels and retain each original notation; link to an explanation of differences. **Expected conditional result:** A directory search can resolve ambiguity while ring navigation preserves association. **Verification hold:** Practitioners must validate equivalence.
 
-### MWR-W03 — Regional weaving traditions
+### MWR-W03 — Regional Weaving Traditions
 
 **Scenario:** A community wishes to list public teaching pages but keep restricted descriptions private. **Proposed procedure:** Publish only approved resource-level descriptions; keep restricted material outside the manifest. **Expected conditional result:** Discovery of public material does not require disclosure of restricted practice. **Verification hold:** Confirm community authority and field-level permissions.
 
-### MWR-W04 — Multilingual sewing resources
+### MWR-W04 — Multilingual Sewing Resources
 
 **Scenario:** Four sites describe garment construction in different languages. **Proposed procedure:** Store language tags and original labels; provide optional separately attributed glosses and accessible link labels. **Expected conditional result:** Readers can choose language paths without erasing original terminology. **Verification hold:** Translation accuracy and accessibility remain untested.
 
-### MWR-W05 — Electronics repair communities
+### MWR-W05 — Electronics Repair Communities
 
 **Scenario:** A repair page has a revised diagram for a specific board. **Proposed procedure:** Record version-specific link and correction notice; distinguish older hardware revision from superseded instructions. **Expected conditional result:** The ring can route readers to relevant versions without claiming safety certification. **Verification hold:** Require technical verification before reliance.
 
-### MWR-W06 — Local craft guilds
+### MWR-W06 — Local Craft Guilds
 
 **Scenario:** A volunteer becomes unavailable during a renewal period. **Proposed procedure:** Use a bounded delegated maintenance role, shared documented procedures and a handback event. **Expected conditional result:** Navigation continuity may be maintained without acquiring editorial control. **Verification hold:** No presumption that absence authorises delegation.
 
-### MWR-W07 — Independent dyers
+### MWR-W07 — Independent Dyers
 
 **Scenario:** A ring contains sites with very unequal audiences. **Proposed procedure:** Allow optional reciprocal references without quotas; track reader task usefulness and labour distribution. **Expected conditional result:** Unequal traffic need not invalidate cooperation. **Verification hold:** No promise of commercial returns.
 
-### MWR-W08 — Overlapping specialist rings
+### MWR-W08 — Overlapping Specialist Rings
 
 **Scenario:** A weaving site joins both textile and regional rings. **Proposed procedure:** Maintain separate membership IDs linked to one site identity and allow independently governed exit. **Expected conditional result:** Cross-ring discovery can occur without merging governance. **Verification hold:** Verify permitted metadata projections and duplicate handling.
 
-### MWR-W09 — Broken member recovery
+### MWR-W09 — Broken Member Recovery
 
 **Scenario:** An eight-member ring has one unavailable adjacency. **Proposed procedure:** In a fixture compare forward-only navigation, bidirectional fallback and directory access; log unreachable pairs. **Expected conditional result:** The ideal directed path loses half its ordered reachability; a directory may bypass the break. **Verification hold:** Real resource availability still unknown.
 
-### MWR-W10 — Migration between implementations
+### MWR-W10 — Migration Between Implementations
 
 **Scenario:** A ring service is scheduled for retirement. **Proposed procedure:** Export permitted membership metadata and import into a second fixture; reconcile ordering, links and corrections before handback. **Expected conditional result:** A portable representation could reduce service dependency. **Verification hold:** No live migration or actual provider claim.
 
 ## 🧿 Counterexamples — Hypothetical
 
-### MWR-C01 — Single shared service failure
+### MWR-C01 — Single Shared Service Failure
 
 **Condition:** All member widgets rely on one unavailable endpoint. **Adverse outcome:** Independent sites remain online but ring navigation fails. **Response and stopping criterion:** Require a documented fallback and test service loss. If the critical failure cannot be remedied within agreed capacity, suspend the affected function rather than presume benefit.
 
-### MWR-C02 — Exclusion through admission criteria
+### MWR-C02 — Exclusion Through Admission Criteria
 
 **Condition:** A board requires prestigious credentials unrelated to technical adequacy. **Adverse outcome:** Useful practitioner resources are excluded. **Response and stopping criterion:** Review criteria against purpose and provide reasoned appeal. If the critical failure cannot be remedied within agreed capacity, suspend the affected function rather than presume benefit.
 
-### MWR-C03 — Reciprocity as obligation
+### MWR-C03 — Reciprocity As Obligation
 
 **Condition:** Membership requires a fixed quota of promotional links. **Adverse outcome:** Readers receive irrelevant links and members lose editorial discretion. **Response and stopping criterion:** Remove quotas and separate navigation from endorsement. If the critical failure cannot be remedied within agreed capacity, suspend the affected function rather than presume benefit.
 
-### MWR-C04 — False endorsement
+### MWR-C04 — False Endorsement
 
 **Condition:** A ring badge is treated as evidence of technical validation. **Adverse outcome:** Readers overestimate safety or accuracy. **Response and stopping criterion:** Describe membership separately from claim-level testing. If the critical failure cannot be remedied within agreed capacity, suspend the affected function rather than presume benefit.
 
-### MWR-C05 — Privacy through aggregation
+### MWR-C05 — Privacy Through Aggregation
 
 **Condition:** Individually ordinary metadata reveals sensitive associations when combined. **Adverse outcome:** A public manifest expands inference beyond intended disclosure. **Response and stopping criterion:** Minimise fields and assess combinations before release. If the critical failure cannot be remedied within agreed capacity, suspend the affected function rather than presume benefit.
 
-### MWR-C06 — Stale correction
+### MWR-C06 — Stale Correction
 
 **Condition:** A disconnected member continues linking to an outdated version. **Adverse outcome:** Readers may follow superseded instructions. **Response and stopping criterion:** Expose version and last-reviewed state; propagate corrections without silent replacement. If the critical failure cannot be remedied within agreed capacity, suspend the affected function rather than presume benefit.
 
-### MWR-C07 — Fragmented specialist networks
+### MWR-C07 — Fragmented Specialist Networks
 
 **Condition:** Many tiny rings describe the same resource inconsistently. **Adverse outcome:** Readers spend more time locating and reconciling resources. **Response and stopping criterion:** Compare a shared directory and maintain reversible identity mapping. If the critical failure cannot be remedied within agreed capacity, suspend the affected function rather than presume benefit.
 
-### MWR-C08 — Maintenance concentration
+### MWR-C08 — Maintenance Concentration
 
 **Condition:** One unpaid steward performs most critical tasks. **Adverse outcome:** The network becomes fragile despite growing membership. **Response and stopping criterion:** Distribute responsibilities voluntarily or reduce scope. If the critical failure cannot be remedied within agreed capacity, suspend the affected function rather than presume benefit.
 
-### MWR-C09 — Export without portability
+### MWR-C09 — Export Without Portability
 
 **Condition:** A manifest exports labels but omits order and stable identifiers. **Adverse outcome:** A successor cannot reconstruct navigational relationships. **Response and stopping criterion:** Require an independent import and task test. If the critical failure cannot be remedied within agreed capacity, suspend the affected function rather than presume benefit.
 
-### MWR-C10 — Better existing directory
+### MWR-C10 — Better Existing Directory
 
 **Condition:** A practitioner seeks a known version of a pattern. **Adverse outcome:** Sequential browsing is slower than targeted retrieval. **Response and stopping criterion:** Prefer directory or hybrid access for that task. If the critical failure cannot be remedied within agreed capacity, suspend the affected function rather than presume benefit.
 
-## 🗃️ Machine-Readable Templates
+## 🧰 Machine-Readable Templates
 
 ### MWR-T01 — Ring Manifest
 
@@ -833,33 +835,33 @@ exit_record:
   schema_status: candidate
 ```
 
-## 🔎 Candidate Source Routes — SV00
+## 🛰️ Candidate Source Routes — SV00
 
-### MWR-S01 — Early personal web
+### MWR-S01 — Early Personal Web
 
 **Candidate documentary route:** Dated personal homepage collections and web history archives. **Claim-level check:** Distinguish capture date from publication date and survivorship. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S02 — Historical ring services
+### MWR-S02 — Historical Ring Services
 
 **Candidate documentary route:** Archived operator documentation and contemporary ring help pages. **Claim-level check:** Identify actual navigation and membership arrangements. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S03 — Craft ring histories
+### MWR-S03 — Craft Ring Histories
 
 **Candidate documentary route:** Archived craft community indexes and participant accounts. **Claim-level check:** Corroborate membership and dates across independent records. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S04 — Blogrolls and directories
+### MWR-S04 — Blogrolls And Directories
 
 **Candidate documentary route:** Archived specialist blogrolls and catalogue pages. **Claim-level check:** Distinguish editorial links from managed ring membership. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S05 — Service closure
+### MWR-S05 — Service Closure
 
 **Candidate documentary route:** Archived service announcements and migration accounts. **Claim-level check:** Identify affected resources and evidence of continuity or loss. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S06 — Graph theory
+### MWR-S06 — Graph Theory
 
 **Candidate documentary route:** Textbooks on directed graphs and connectivity. **Claim-level check:** Verify definitions and finite-cycle derivations. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S07 — Network reliability
+### MWR-S07 — Network Reliability
 
 **Candidate documentary route:** Research on graph resilience and shared-component failure. **Claim-level check:** Check assumptions about correlated failures. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
@@ -867,43 +869,43 @@ exit_record:
 
 **Candidate documentary route:** Published specifications and operational case studies for federation. **Claim-level check:** Identify governance and interoperability requirements. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S09 — Static manifests
+### MWR-S09 — Static Manifests
 
 **Candidate documentary route:** Documentation of structured data and static-site publication. **Claim-level check:** Check supported representation, versioning and export. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S10 — Server navigation
+### MWR-S10 — Server Navigation
 
 **Candidate documentary route:** Web architecture and HTTP documentation. **Claim-level check:** Verify redirect, caching and failure semantics. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S11 — Client navigation
+### MWR-S11 — Client Navigation
 
 **Candidate documentary route:** Browser platform and accessible scripting documentation. **Claim-level check:** Verify progressive enhancement and script-free access. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S12 — Feed exchange
+### MWR-S12 — Feed Exchange
 
 **Candidate documentary route:** RSS and Atom specification routes. **Claim-level check:** Verify identifiers, update ordering and extension semantics. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S13 — Metadata privacy
+### MWR-S13 — Metadata Privacy
 
 **Candidate documentary route:** Privacy engineering and data minimisation literature. **Claim-level check:** Assess inference from public field combinations. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S14 — Membership governance
+### MWR-S14 — Membership Governance
 
 **Candidate documentary route:** Community organisation bylaws and cooperative governance studies. **Claim-level check:** Identify decision rights, appeals and limits of authority. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S15 — Admission bias
+### MWR-S15 — Admission Bias
 
 **Candidate documentary route:** Research on community participation and exclusion. **Claim-level check:** Assess sampling, context and alternative explanations. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S16 — Resource attribution
+### MWR-S16 — Resource Attribution
 
 **Candidate documentary route:** Provenance metadata specifications and practitioner guidance. **Claim-level check:** Distinguish authorship, publisher and validation roles. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S17 — Multilingual classification
+### MWR-S17 — Multilingual Classification
 
 **Candidate documentary route:** Terminology management and multilingual thesaurus standards. **Claim-level check:** Verify mappings, language tags and uncertainty. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S18 — Regional craft knowledge
+### MWR-S18 — Regional Craft Knowledge
 
 **Candidate documentary route:** Practitioner-authored regional and linguistic collections. **Claim-level check:** Establish local authority and permission to use descriptions. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
@@ -911,11 +913,11 @@ exit_record:
 
 **Candidate documentary route:** Web accessibility standards and evaluation guidance. **Claim-level check:** Verify applicable criteria and actual task tests. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S20 — Link integrity
+### MWR-S20 — Link Integrity
 
 **Candidate documentary route:** Studies of link rot and content drift. **Claim-level check:** Separate unavailability, redirection and changed content. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S21 — Versioned correction
+### MWR-S21 — Versioned Correction
 
 **Candidate documentary route:** Documentation of persistent identifiers and correction practices. **Claim-level check:** Verify version-specific relationships and provenance. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
@@ -923,7 +925,7 @@ exit_record:
 
 **Candidate documentary route:** Distributed systems literature on replication and conflicts. **Claim-level check:** Check consistency assumptions and limitations. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S23 — Security maintenance
+### MWR-S23 — Security Maintenance
 
 **Candidate documentary route:** Web application security and dependency maintenance guidance. **Claim-level check:** Verify threat-specific safeguards and maintenance scope. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
@@ -931,31 +933,31 @@ exit_record:
 
 **Candidate documentary route:** Digital preservation and community stewardship guidance. **Claim-level check:** Distinguish archive custody from continuing editorial authority. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S25 — Maintenance labour
+### MWR-S25 — Maintenance Labour
 
 **Candidate documentary route:** Research on open-source and community infrastructure maintenance. **Claim-level check:** Identify time measures and unpaid work distribution. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S26 — Discovery economics
+### MWR-S26 — Discovery Economics
 
 **Candidate documentary route:** Studies of information retrieval costs and navigation. **Claim-level check:** Check comparable tasks, cost measures and confounders. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S27 — Link manipulation
+### MWR-S27 — Link Manipulation
 
 **Candidate documentary route:** Search provider documentation on link spam and legitimate navigation. **Claim-level check:** Verify current wording without assuming compliance or benefit. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S28 — Resource endorsement
+### MWR-S28 — Resource Endorsement
 
 **Candidate documentary route:** Consumer protection and advertising disclosure guidance. **Claim-level check:** Determine jurisdiction, applicability and limits. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S29 — Portability and exit
+### MWR-S29 — Portability And Exit
 
 **Candidate documentary route:** Interoperability and data portability documentation. **Claim-level check:** Verify independent import and permissions continuity. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-### MWR-S30 — Pilot methodology
+### MWR-S30 — Pilot Methodology
 
 **Candidate documentary route:** Usability and comparative information retrieval evaluation literature. **Claim-level check:** Check baseline, sampling, consent and adverse outcome design. **Verification:** SV00; exact bibliography and full text not established. No source is cited as verified by this register.
 
-## 📚 Local Research Obligations — MWRR001–MWRR060
+## 📙 Local Research Obligations — MWRR001–MWRR060
 
 ### MWRR001 — Independent Publication And Collective Discovery
 
@@ -1199,59 +1201,59 @@ exit_record:
 
 ## 🛠️ Infrastructure Requirements — Candidate Acceptance Conditions
 
-### MWRREQ01 — Voluntary membership
+### MWRREQ01 — Voluntary Membership
 
 **Requirement:** Joining, declining and leaving remain separate from unrelated resource access. **Proposed acceptance test:** Exercise decline and exit without losing independently held resources. **Inheritance route:** IOD01–IOD20; WSRREQ20. **Status:** untested. A critical failure cannot be offset by popularity or low expenditure.
 
-### MWRREQ02 — Continuing custody
+### MWRREQ02 — Continuing Custody
 
 **Requirement:** Ring operation does not require transfer of underlying resources. **Proposed acceptance test:** Inspect public manifest and verify navigation using links alone. **Inheritance route:** LCREQ09; INDREQ19. **Status:** untested. A critical failure cannot be offset by popularity or low expenditure.
 
-### MWRREQ03 — Stable identity
+### MWRREQ03 — Stable Identity
 
 **Requirement:** Membership, site and resource identifiers are distinguishable. **Proposed acceptance test:** Round-trip a multi-ring site and two resource versions without merging identities. **Inheritance route:** LCREQ01–02; INDREQ09. **Status:** untested. A critical failure cannot be offset by popularity or low expenditure.
 
-### MWRREQ04 — Transparent navigation
+### MWRREQ04 — Transparent Navigation
 
 **Requirement:** Declared routes and topology are understandable. **Proposed acceptance test:** Compare declared next/previous links against fixture graph. **Inheritance route:** RILREQ17; INDREQ11. **Status:** untested. A critical failure cannot be offset by popularity or low expenditure.
 
-### MWRREQ05 — Fallback access
+### MWRREQ05 — Fallback Access
 
 **Requirement:** Critical navigation has a documented alternative where feasible. **Proposed acceptance test:** Disable one adjacency and shared navigation service separately; record fallback outcomes. **Inheritance route:** INDREQ11–14. **Status:** untested. A critical failure cannot be offset by popularity or low expenditure.
 
-### MWRREQ06 — Portable manifest
+### MWRREQ06 — Portable Manifest
 
 **Requirement:** Authorised metadata can be exported and independently imported. **Proposed acceptance test:** Reconstruct ordering, identities and permitted fields in another fixture. **Inheritance route:** LCREQ06; INDREQ07,24. **Status:** untested. A critical failure cannot be offset by popularity or low expenditure.
 
-### MWRREQ07 — Version continuity
+### MWRREQ07 — Version Continuity
 
 **Requirement:** Updates preserve applicable version and correction relationships. **Proposed acceptance test:** Replay an update and verify old references remain intelligible. **Inheritance route:** LCREQ02,11; INDREQ10. **Status:** untested. A critical failure cannot be offset by popularity or low expenditure.
 
-### MWRREQ08 — Metadata minimisation
+### MWRREQ08 — Metadata Minimisation
 
 **Requirement:** Public fields are necessary and within agreed disclosure scope. **Proposed acceptance test:** Compare public export with approved field profile and inspect inference risks. **Inheritance route:** LCREQ08–09; RILREQ20; INDREQ19. **Status:** untested. A critical failure cannot be offset by popularity or low expenditure.
 
-### MWRREQ09 — Accessible navigation
+### MWRREQ09 — Accessible Navigation
 
 **Requirement:** Intended reader tasks have accessible routes. **Proposed acceptance test:** Test keyboard, focus, labels and script-free alternatives against defined tasks. **Inheritance route:** LCREQ12; INDREQ12–14. **Status:** untested. A critical failure cannot be offset by popularity or low expenditure.
 
-### MWRREQ10 — Plural classification
+### MWRREQ10 — Plural Classification
 
 **Requirement:** Original terminology and qualified mappings are retained. **Proposed acceptance test:** Round-trip disputed and non-equivalent terms without collapsing distinctions. **Inheritance route:** LCREQ10; IOD01–IOD20. **Status:** untested. A critical failure cannot be offset by popularity or low expenditure.
 
-### MWRREQ11 — Admission transparency
+### MWRREQ11 — Admission Transparency
 
 **Requirement:** Published criteria and reasons support consistent contestable decisions. **Proposed acceptance test:** Review contrasting fixture applications and conflicts. **Inheritance route:** RILREQ21; WSRREQ15–18. **Status:** untested. A critical failure cannot be offset by popularity or low expenditure.
 
-### MWRREQ12 — Correction and appeal
+### MWRREQ12 — Correction And Appeal
 
 **Requirement:** Members can challenge inaccurate descriptions or governance decisions. **Proposed acceptance test:** Exercise correction, appeal, revision and notification. **Inheritance route:** RILREQ21,23; INDREQ10. **Status:** untested. A critical failure cannot be offset by popularity or low expenditure.
 
-### MWRREQ13 — Non-endorsement
+### MWRREQ13 — Non-Endorsement
 
 **Requirement:** Membership claims do not imply technical certification. **Proposed acceptance test:** Inspect labels and evaluate interpretation against actual evidence. **Inheritance route:** RILREQ19; WSRREQ06–11. **Status:** untested. A critical failure cannot be offset by popularity or low expenditure.
 
-### MWRREQ14 — Link health
+### MWRREQ14 — Link Health
 
 **Requirement:** Temporary errors, moves and withdrawals are recorded distinctly. **Proposed acceptance test:** Test timeout, redirect, changed identity and confirmed withdrawal. **Inheritance route:** LCREQ01–02; INDREQ09. **Status:** untested. A critical failure cannot be offset by popularity or low expenditure.
 
@@ -1259,23 +1261,23 @@ exit_record:
 
 **Requirement:** Manifest changes and conflicts are traceable. **Proposed acceptance test:** Replay duplicate and concurrent events; verify resolution and audit history. **Inheritance route:** LCREQ11; RILREQ23. **Status:** untested. A critical failure cannot be offset by popularity or low expenditure.
 
-### MWRREQ16 — Security maintenance
+### MWRREQ16 — Security Maintenance
 
 **Requirement:** Critical components have documented responsible stewards. **Proposed acceptance test:** Inspect dependency inventory and rehearse update and recovery in fixture. **Inheritance route:** LCREQ13; INDREQ17–18. **Status:** untested. A critical failure cannot be offset by popularity or low expenditure.
 
-### MWRREQ17 — Absence and succession
+### MWRREQ17 — Absence And Succession
 
 **Requirement:** Temporary absence does not confer unauthorised editorial control. **Proposed acceptance test:** Rehearse bounded delegation, expiry and handback. **Inheritance route:** LCREQ15–16; INDREQ22. **Status:** untested. A critical failure cannot be offset by popularity or low expenditure.
 
-### MWRREQ18 — Sustainable labour
+### MWRREQ18 — Sustainable Labour
 
 **Requirement:** Continuing costs and responsibilities remain visible and voluntary. **Proposed acceptance test:** Review role-specific workload and stress-test absence or funding loss. **Inheritance route:** RILREQ22; INDREQ15–16. **Status:** untested. A critical failure cannot be offset by popularity or low expenditure.
 
-### MWRREQ19 — Evaluation and stopping
+### MWRREQ19 — Evaluation And Stopping
 
 **Requirement:** Adequacy, adverse effects and stopping criteria are defined before deployment. **Proposed acceptance test:** Review baseline protocol and synthetic failure cases; stop on critical unresolved failures. **Inheritance route:** RILREQ18–19; WSRREQ19. **Status:** untested. A critical failure cannot be offset by popularity or low expenditure.
 
-### MWRREQ20 — Independent exit
+### MWRREQ20 — Independent Exit
 
 **Requirement:** Withdrawal and provider substitution preserve independent custody and authorised export. **Proposed acceptance test:** Exercise removal, export and independent import; record unresolved external copies. **Inheritance route:** LCREQ06,16; RILREQ24; INDREQ24. **Status:** untested. A critical failure cannot be offset by popularity or low expenditure.
 
@@ -1320,4 +1322,4 @@ information commons, independent publication, craft communities, webrings, distr
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-31_
+_Last updated: 2027-01-01_

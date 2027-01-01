@@ -1,5 +1,5 @@
 # 🔍 Reclaiming The Indexing Layer
-**First created:** Unverified (original placeholder predates manuscript) | **Last updated:** 2026-12-31  
+**First created:** Unverified (original placeholder predates manuscript) | **Last updated:** 2027-01-01  
 *Independent discovery, practitioner-directed classification and reliable retrieval as continuing productive infrastructure.*
 
 ---
@@ -38,6 +38,8 @@ Consider a hypothetical list of three independently published instructions for r
 Classification requires decisions about what distinctions matter. A catalogue of yarns organised only by colour may be adequate for a visual browsing task but insufficient for identifying a substitute with comparable behaviour under tension, laundering or abrasion. Adding fibre composition, construction, dimensions and observed performance changes the practical questions that the catalogue can support. Recording the basis for these classifications introduces further work, including distinguishing manufacturer descriptions from practitioner observations.
 
 This labour is easily obscured when the finished interface presents a short list of apparently natural categories. The categories themselves may represent extensive negotiation, correction and accumulated experience. Classification can also be mistaken: distinctions may be imposed from outside a practice, carried forward after their usefulness has declined or applied inconsistently across languages. Accordingly, the proposed indexing methodology should record the provenance of consequential classifications, allow alternatives where useful and provide an intelligible correction route. Recognition of classificatory labour should not require freezing a vocabulary or making its authors the permanent gatekeepers of ordinary technical communication. The labour matters precisely because it enables other people to act.
+
+An account of classificatory labour should distinguish the cost of developing a distinction from the cost of applying it to another record. The experimental development account in *Personalised Maker Data*, §13.2, separates active labour, materials, waiting periods, failed trials and validation. Applied here, a catalogue entry for a yarn substitution could reference the comparison that justified the classification without requiring publication of every swatch or a personal timesheet. A proposed accounting instrument would record the type of contribution, the basis of the distinction and the conditions under which it was tested. It would not infer a monetary valuation from the number of entries or treat drying time as continuous labour. The distribution of these costs and any benefit obtained by subsequent users remain empirical questions.
 
 ### 04. The Distribution Of Discoverability
 
@@ -653,7 +655,7 @@ The programme should therefore judge success by continuing productive practice: 
 
 All equations are proposed analytical definitions, not fitted or validated models. Missing observations remain missing; illustrative values are not measurements.
 
-### RIL-M01 — Resource identity and representation graph
+### RIL-M01 — Resource Identity And Representation Graph
 
 **Definition:** G=(V,E), with typed vertices for work, version, representation, location and correction; edges carry provenance and validity interval.
 
@@ -663,7 +665,7 @@ All equations are proposed analytical definitions, not fitted or validated model
 
 **Counterexample / limit:** A changed address must not create a new work by default; identical text may belong to distinct authorised editions.
 
-### RIL-M02 — Operation separation
+### RIL-M02 — Operation Separation
 
 **Definition:** For resource r and task q, define I(r), A(r,q), rank(r,q) and U(r,q) separately: index membership, access, observed rank and technical usability. Unknown values are not zero.
 
@@ -673,7 +675,7 @@ All equations are proposed analytical definitions, not fitted or validated model
 
 **Counterexample / limit:** An accessible direct URL may be absent from results; no inference about secret ranking weights follows.
 
-### RIL-M03 — Effective discovery
+### RIL-M03 — Effective Discovery
 
 **Definition:** D_k = sum of task successes within k inspected results / N eligible attempted tasks; report unresolved tasks and N separately. Success requires an adequate resource and required dependencies under the task rubric.
 
@@ -693,7 +695,7 @@ All equations are proposed analytical definitions, not fitted or validated model
 
 **Counterexample / limit:** A moved resource may reduce retrieval success without loss of knowledge.
 
-### RIL-M05 — Distributed labour
+### RIL-M05 — Distributed Labour
 
 **Definition:** L = sum over actors and events of active minutes in search, classification, verification, correction and maintenance; monetised cost C = sum of hours times declared rates plus non-labour costs.
 
@@ -703,7 +705,7 @@ All equations are proposed analytical definitions, not fitted or validated model
 
 **Counterexample / limit:** A faster interface can transfer checking work to practitioners rather than reduce total effort.
 
-### RIL-M06 — Sustainability and migration
+### RIL-M06 — Sustainability And Migration
 
 **Definition:** C_H = setup + sum of recurring cost_t over horizon H + exit cost; migration coverage M = successfully restored required records / required records, with essential failures reported separately.
 
@@ -713,11 +715,11 @@ All equations are proposed analytical definitions, not fitted or validated model
 
 **Counterexample / limit:** Cheap hosting with unusable exports can have greater exit cost than a more expensive portable system.
 
-## 🧵 Worked Applications
+## 🧶 Worked Applications
 
 All fourteen cases are hypothetical; no actual resource or participant is represented.
 
-### RIL-W01 — Knitting pattern
+### RIL-W01 — Knitting Pattern
 
 **Scenario:** A chart and written instructions survive at different addresses; an erratum corrects row 18.
 
@@ -727,7 +729,7 @@ All fourteen cases are hypothetical; no actual resource or participant is repres
 
 **Inheritance:** LCREQ02,03,04,11. **Evidence status:** hypothetical; validation outstanding.
 
-### RIL-W02 — Crochet terminology
+### RIL-W02 — Crochet Terminology
 
 **Scenario:** A US double crochet is confused with UK double crochet.
 
@@ -737,7 +739,7 @@ All fourteen cases are hypothetical; no actual resource or participant is repres
 
 **Inheritance:** LCREQ10. **Evidence status:** hypothetical; validation outstanding.
 
-### RIL-W03 — Sewing instructions
+### RIL-W03 — Sewing Instructions
 
 **Scenario:** A PDF omits seam allowance while its companion notes specify it.
 
@@ -747,7 +749,7 @@ All fourteen cases are hypothetical; no actual resource or participant is repres
 
 **Inheritance:** LCREQ03,04. **Evidence status:** hypothetical; validation outstanding.
 
-### RIL-W04 — Weaving resources
+### RIL-W04 — Weaving Resources
 
 **Scenario:** A draft requires threading and tie-up not included in a screenshot.
 
@@ -757,7 +759,7 @@ All fourteen cases are hypothetical; no actual resource or participant is repres
 
 **Inheritance:** LCREQ04. **Evidence status:** hypothetical; validation outstanding.
 
-### RIL-W05 — Woodworking plans
+### RIL-W05 — Woodworking Plans
 
 **Scenario:** Two editions use different stock thicknesses.
 
@@ -767,7 +769,7 @@ All fourteen cases are hypothetical; no actual resource or participant is repres
 
 **Inheritance:** LCREQ02. **Evidence status:** hypothetical; validation outstanding.
 
-### RIL-W06 — Electronics repair
+### RIL-W06 — Electronics Repair
 
 **Scenario:** A board revision differs from a visually similar model.
 
@@ -777,7 +779,7 @@ All fourteen cases are hypothetical; no actual resource or participant is repres
 
 **Inheritance:** LCREQ01,02. **Evidence status:** hypothetical; validation outstanding.
 
-### RIL-W07 — Open hardware
+### RIL-W07 — Open Hardware
 
 **Scenario:** A project exports design files but not build dependencies.
 
@@ -787,7 +789,7 @@ All fourteen cases are hypothetical; no actual resource or participant is repres
 
 **Inheritance:** LCREQ06,14. **Evidence status:** hypothetical; validation outstanding.
 
-### RIL-W08 — Multilingual notation
+### RIL-W08 — Multilingual Notation
 
 **Scenario:** Two regional names identify overlapping but non-identical stitches.
 
@@ -797,7 +799,7 @@ All fourteen cases are hypothetical; no actual resource or participant is repres
 
 **Inheritance:** LCREQ10. **Evidence status:** hypothetical; validation outstanding.
 
-### RIL-W09 — Missing errata
+### RIL-W09 — Missing Errata
 
 **Scenario:** A popular copy predates a correction.
 
@@ -807,7 +809,7 @@ All fourteen cases are hypothetical; no actual resource or participant is repres
 
 **Inheritance:** LCREQ11. **Evidence status:** hypothetical; validation outstanding.
 
-### RIL-W10 — Discontinued materials
+### RIL-W10 — Discontinued Materials
 
 **Scenario:** A yarn is unavailable and alternatives share nominal weight.
 
@@ -817,7 +819,7 @@ All fourteen cases are hypothetical; no actual resource or participant is repres
 
 **Inheritance:** LCREQ02,10. **Evidence status:** hypothetical; validation outstanding.
 
-### RIL-W11 — Historical websites
+### RIL-W11 — Historical Websites
 
 **Scenario:** An old tutorial link resolves to unrelated content.
 
@@ -827,7 +829,7 @@ All fourteen cases are hypothetical; no actual resource or participant is repres
 
 **Inheritance:** LCREQ01,07,08. **Evidence status:** hypothetical; validation outstanding.
 
-### RIL-W12 — Comparative search
+### RIL-W12 — Comparative Search
 
 **Scenario:** Two interfaces return different results for the same set of tasks.
 
@@ -837,7 +839,7 @@ All fourteen cases are hypothetical; no actual resource or participant is repres
 
 **Inheritance:** LCREQ12. **Evidence status:** hypothetical; validation outstanding.
 
-### RIL-W13 — Selective metadata publication
+### RIL-W13 — Selective Metadata Publication
 
 **Scenario:** A maker permits title and technique tags but withholds detailed instructions.
 
@@ -847,7 +849,7 @@ All fourteen cases are hypothetical; no actual resource or participant is repres
 
 **Inheritance:** LCREQ08,09,16. **Evidence status:** hypothetical; validation outstanding.
 
-### RIL-W14 — Community directory migration
+### RIL-W14 — Community Directory Migration
 
 **Scenario:** A volunteer steward retires and another group imports a permitted export.
 
@@ -859,55 +861,55 @@ All fourteen cases are hypothetical; no actual resource or participant is repres
 
 ## ⚖️ Counterexamples
 
-### RIL-C01 — Historical survival bias
+### RIL-C01 — Historical Survival Bias
 
 **Hypothetical challenge:** A well-preserved directory serves only one affluent region. **Required response:** Compare contemporaneous missing or inaccessible collections; qualify representativeness. **Status:** untested counterexample; retain against preferred hypothesis.
 
-### RIL-C02 — Useful derivative material
+### RIL-C02 — Useful Derivative Material
 
 **Hypothetical challenge:** A translated tutorial makes a difficult technique accessible. **Required response:** Record additional function and attribution instead of penalising repetition. **Status:** untested counterexample; retain against preferred hypothesis.
 
-### RIL-C03 — Commercial search success
+### RIL-C03 — Commercial Search Success
 
 **Hypothetical challenge:** A commercial search returns a complete corrected resource immediately. **Required response:** Retain success in matched comparisons; reject universal deterioration claim. **Status:** untested counterexample; retain against preferred hypothesis.
 
-### RIL-C04 — Human curator error
+### RIL-C04 — Human Curator Error
 
 **Hypothetical challenge:** An expert labels two distinct stitches as equivalent. **Required response:** Permit correction and independent review; compare operational definitions. **Status:** untested counterexample; retain against preferred hypothesis.
 
-### RIL-C05 — Small index disadvantage
+### RIL-C05 — Small Index Disadvantage
 
 **Hypothetical challenge:** A narrow directory omits a rare repair technique. **Required response:** Measure coverage and route to alternative indexes. **Status:** untested counterexample; retain against preferred hypothesis.
 
-### RIL-C06 — Metadata privacy
+### RIL-C06 — Metadata Privacy
 
 **Hypothetical challenge:** A title and locality disclose a private group membership. **Required response:** Minimise fields and evaluate linkage risk before publication. **Status:** untested counterexample; retain against preferred hypothesis.
 
-### RIL-C07 — Export illusion
+### RIL-C07 — Export Illusion
 
 **Hypothetical challenge:** A JSON export omits version history and permissions. **Required response:** Test restoration, not merely download availability. **Status:** untested counterexample; retain against preferred hypothesis.
 
-### RIL-C08 — Popularity and quality divergence
+### RIL-C08 — Popularity And Quality Divergence
 
 **Hypothetical challenge:** An obscure resource is technically wrong while a popular one is correct. **Required response:** Assess both with claim-specific rubric, not inverse popularity. **Status:** untested counterexample; retain against preferred hypothesis.
 
-### RIL-C09 — Correction propagation failure
+### RIL-C09 — Correction Propagation Failure
 
 **Hypothetical challenge:** A federated copy retains an outdated correction status. **Required response:** Record update acknowledgement and stale state; do not promise global removal. **Status:** untested counterexample; retain against preferred hypothesis.
 
-### RIL-C10 — Volunteer exhaustion
+### RIL-C10 — Volunteer Exhaustion
 
 **Hypothetical challenge:** A free directory becomes unmaintained. **Required response:** Include succession and labour capacity in feasibility decisions. **Status:** untested counterexample; retain against preferred hypothesis.
 
-### RIL-C11 — Exclusion through vocabulary
+### RIL-C11 — Exclusion Through Vocabulary
 
 **Hypothetical challenge:** A controlled taxonomy removes regional terms. **Required response:** Maintain aliases and contestability without forcing equivalence. **Status:** untested counterexample; retain against preferred hypothesis.
 
-### RIL-C12 — No marginal benefit
+### RIL-C12 — No Marginal Benefit
 
 **Hypothetical challenge:** A new index duplicates a reliable existing directory with extra maintenance. **Required response:** Compare incremental task success and labour; favour reuse if adequate. **Status:** untested counterexample; retain against preferred hypothesis.
 
-## 🗃️ Machine-Readable Templates
+## 🧰 Machine-Readable Templates
 
 Null denotes unresolved or uncollected information; fields do not imply authority to collect. Templates are conceptual, not executable schemas.
 
@@ -1112,7 +1114,7 @@ pilot_evaluation:
   limitations: null
 ```
 
-## 🔎 Candidate Source Routes — RIL-S01–S42
+## 🛰️ Candidate Source Routes — RIL-S01–S42
 
 All routes are SV00. These are proposed retrieval targets, not assertions that the relevant records exist or support a claim. No external source was opened for this pass.
 
@@ -1200,7 +1202,7 @@ All routes are SV00. These are proposed retrieval targets, not assertions that t
 
 - **RIL-S42 — Independent index case studies.** Retrieval objective: Seek both successful and unsuccessful examples with maintenance evidence. SV00; exact bibliographic identity and claim verification outstanding.
 
-## 📚 Local Research Obligations — RILR001–RILR084
+## 📙 Local Research Obligations — RILR001–RILR084
 
 One obligation per original numbered section; local denominator 84, not programme-deduplicated. All outstanding. Primary routes 5.1–5.3 are retained separately; supplementary Phase V connections do not enlarge the original denominator.
 
@@ -1629,4 +1631,4 @@ information commons, independent indexing, craft knowledge, discoverability, pra
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-31_
+_Last updated: 2027-01-01_

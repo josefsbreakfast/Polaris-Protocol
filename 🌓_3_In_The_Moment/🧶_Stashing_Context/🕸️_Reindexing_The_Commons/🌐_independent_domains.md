@@ -1,5 +1,5 @@
 # 🌐 Independent Domains
-**First created:** Unverified (original placeholder predates manuscript) | **Last updated:** 2026-12-31  
+**First created:** Unverified (original placeholder predates manuscript) | **Last updated:** 2027-01-01  
 *Independent publication infrastructure, substitutable dependencies and continuing practitioner stewardship.*
 
 ---
@@ -184,6 +184,8 @@ Consider a hypothetical sewing tutorial in which coloured marks identify differe
 The availability of a documented format can reduce dependence upon a particular application, but format openness and usable export are different properties. A publication may be exported in a widely interpretable format while losing important identifiers, relationships or revision information. Conversely, a format that requires conversion may preserve a richer account of the original resource than a superficially convenient alternative. The comparative question concerns both interpretability and completeness.
 
 The proposed portability test should use a representative collection rather than a single uncomplicated article. It should include media, corrections, linked prerequisites, multilingual descriptions and any structured technical records relevant to the publication. An independent reader should be able to interpret the permitted export, identify omissions and reconstruct the relationships needed for practical use. The test should also record the labour required for conversion and restoration. An export function that requires extensive manual reconstruction may satisfy a narrow account of file retrieval while remaining inadequate for a practitioner with limited maintenance capacity. RILREQ06 supplies the inherited acceptance principle; actual format suitability and tool interoperability remain matters for specialist verification.
+
+The independent continuity criterion in *Personalised Maker Data*, §7.6, extends this test beyond export and import. A representative restoration exercise should require an authorised reader to retrieve a technical record, interpret its units and relationships, apply a correction and publish a revised version without compulsory synchronisation to the former service. The exercise should distinguish missing data from data deliberately withheld under applicable permissions. Record the restoration effort, unresolved dependencies and any loss of interpretability; a successful file transfer alone is not a pass. This is a proposed acceptance procedure, not evidence that any particular format or hosting arrangement meets it.
 
 ### 27. Resource Identity And Persistent References
 
@@ -481,97 +483,97 @@ The programme does not require every practitioner to register a domain, administ
 
 ## 🛠️ Analytical Instruments
 
-### IND01 — Editorial authority inventory
+### IND01 — Editorial Authority Inventory
 
 **Sections:** 01–06. **Inputs:** Resource versions, roles, contractual terms. **Procedure:** Map each publish, amend and withdraw operation to its authorised actor; record separately rights in content and administrative access. **Output:** Operation-authority matrix. **Boundary:** Control is not proof of copyright.
 
-### IND02 — Historical comparison worksheet
+### IND02 — Historical Comparison Worksheet
 
 **Sections:** 07–12. **Inputs:** Dated archived sites, contemporary accounts, missing records. **Procedure:** Sample surviving and failed sites by period and resource type; record unavailable evidence and distinguish survival from prevalence. **Output:** Comparable historical inventory. **Boundary:** Do not infer historic rates from survivors.
 
-### IND03 — Naming dependency map
+### IND03 — Naming Dependency Map
 
 **Sections:** 13–18. **Inputs:** Registration records, renewal terms, DNS configuration. **Procedure:** Identify registrant, registrar, registry, DNS host and authorised contacts; model loss of each service separately. **Output:** Naming dependency graph. **Boundary:** Do not disclose private registration data.
 
-### IND04 — Transfer readiness audit
+### IND04 — Transfer Readiness Audit
 
 **Sections:** 17–18. **Inputs:** Provider terms, transfer prerequisites, expiry dates. **Procedure:** Check applicable restrictions and recovery routes; simulate transfer in a test environment before scheduling a live change. **Output:** Transfer readiness record. **Boundary:** No actual transfer authorised.
 
-### IND05 — Hosting responsibility matrix
+### IND05 — Hosting Responsibility Matrix
 
 **Sections:** 19–24. **Inputs:** Service descriptions, architecture, maintenance agreements. **Procedure:** Assign patching, backup, monitoring and incident recovery to named roles; identify unassigned tasks. **Output:** Responsibility and escalation map. **Boundary:** Managed does not mean every task is managed.
 
-### IND06 — Architecture selection rubric
+### IND06 — Architecture Selection Rubric
 
 **Sections:** 20–24, 69. **Inputs:** Task requirements, skill, budget, export options. **Procedure:** Eliminate options failing critical constraints, then compare lifecycle burden and usability of remaining options. **Output:** Documented selection decision. **Boundary:** Self-hosting is not the default winner.
 
-### IND07 — Representation inventory
+### IND07 — Representation Inventory
 
 **Sections:** 25–28. **Inputs:** Source files, rendered pages, media, licences. **Procedure:** Record source-to-render relationships, editable formats, required assets and permitted transformations. **Output:** Versioned resource manifest. **Boundary:** A rendered page may omit editable sources.
 
-### IND08 — Export integrity test
+### IND08 — Export Integrity Test
 
 **Sections:** 26–30. **Inputs:** Export, original inventory, independent reader. **Procedure:** Import into a neutral test environment and compare relationships, metadata, assets and technical tasks. **Output:** Loss and recovery report. **Boundary:** File count alone is inadequate.
 
-### IND09 — Persistent reference audit
+### IND09 — Persistent Reference Audit
 
 **Sections:** 27–30. **Inputs:** Resource identifiers, URLs, redirects, corrections. **Procedure:** Check identifier uniqueness and resolve old references to correct versions; preserve distinctions where replacement is not equivalent. **Output:** Reference continuity map. **Boundary:** Redirects cannot prove semantic equivalence.
 
-### IND10 — Discovery route test
+### IND10 — Discovery Route Test
 
 **Sections:** 31–36. **Inputs:** Representative tasks, search routes, dated queries. **Procedure:** Compare direct, directory, internal and commercial search under equivalent time budgets; record failures and permission boundaries. **Output:** Route-specific retrieval report. **Boundary:** Known URLs are not ordinary discovery.
 
-### IND11 — Accessibility task audit
+### IND11 — Accessibility Task Audit
 
 **Sections:** 37–42. **Inputs:** Representative tasks, assistive modes, consented observations. **Procedure:** Test locating, reading, navigating and publishing with relevant interaction modes; record blockers and alternatives. **Output:** Task accessibility matrix. **Boundary:** No compliance certification implied.
 
-### IND12 — Bandwidth and representation audit
+### IND12 — Bandwidth And Representation Audit
 
 **Sections:** 38–40. **Inputs:** Page weights, offline variants, task dependencies. **Procedure:** Measure transfers and task completion under defined connection profiles; check version parity of lighter variants. **Output:** Resource constraint assessment. **Boundary:** Compression must not erase essential instructions.
 
-### IND13 — Lifecycle cost ledger
+### IND13 — Lifecycle Cost Ledger
 
 **Sections:** 43–48. **Inputs:** Invoices, time records, renewal and exit scenarios. **Procedure:** Separate cash, labour and contingent costs; run sensitivity analysis for demand and maintenance capacity. **Output:** Annual and lifecycle cost ranges. **Boundary:** No current prices assumed.
 
-### IND14 — Shared cost allocation worksheet
+### IND14 — Shared Cost Allocation Worksheet
 
 **Sections:** 46–48. **Inputs:** Shared services, member usage, governance terms. **Procedure:** Compare flat, usage-based and capacity-based contributions; identify uncompensated labour and exclusion risk. **Output:** Transparent allocation alternatives. **Boundary:** No mandatory participation inferred.
 
-### IND15 — Administrative authority review
+### IND15 — Administrative Authority Review
 
 **Sections:** 49–50. **Inputs:** Role inventory, recovery procedures, account dependencies. **Procedure:** Check least privilege, authorised recovery and continuity using dummy accounts or controlled test arrangements. **Output:** Authority and recovery gap report. **Boundary:** Never collect passwords or recovery secrets.
 
-### IND16 — Security maintenance inventory
+### IND16 — Security Maintenance Inventory
 
 **Sections:** 51. **Inputs:** Software versions, dependencies, responsibility records. **Procedure:** Identify update owners, support windows and incident handling; document exceptions and remediation deadlines. **Output:** Maintenance queue. **Boundary:** No vulnerability exploitation or live testing authorised.
 
-### IND17 — Disclosure boundary review
+### IND17 — Disclosure Boundary Review
 
 **Sections:** 52–54. **Inputs:** Public fields, permissions, intended audience. **Procedure:** Identify sensitive contextual combinations, minimise public fields and separate publication from reuse permission. **Output:** Disclosure decision record. **Boundary:** Technical preferences do not guarantee compliance.
 
-### IND18 — Backup completeness audit
+### IND18 — Backup Completeness Audit
 
 **Sections:** 55–56. **Inputs:** Resource manifest, backup manifest, restoration environment. **Procedure:** Compare required components and relationships; restore authorised copies in isolation and test representative tasks. **Output:** Restoration evidence record. **Boundary:** Successful backup job is not recovery proof.
 
-### IND19 — Succession readiness review
+### IND19 — Succession Readiness Review
 
 **Sections:** 57–60. **Inputs:** Role agreements, contact routes, archival permissions. **Procedure:** Specify temporary and permanent delegation, expiry, handback and scope; rehearse using non-sensitive material. **Output:** Succession and handback plan. **Boundary:** Absence is not abandonment or consent.
 
-### IND20 — Failure and stopping review
+### IND20 — Failure And Stopping Review
 
 **Sections:** 61–66. **Inputs:** Cost, accessibility, failures, alternatives. **Procedure:** Identify critical failures and compare simpler options; set review thresholds and documented stopping conditions. **Output:** Continue, revise or retire decision. **Boundary:** Sunk cost does not justify continuation.
 
-### IND21 — Substitution drill
+### IND21 — Substitution Drill
 
 **Sections:** 67–70. **Inputs:** Dependency graph, alternative services, export and restore evidence. **Procedure:** Simulate loss of one provider and compare time, authority and resource loss against limits. **Output:** Substitution feasibility record. **Boundary:** A proposed substitute is not an available substitute.
 
-### IND22 — Federation and exit audit
+### IND22 — Federation And Exit Audit
 
 **Sections:** 71–72. **Inputs:** Metadata exchange format, correction records, exit terms. **Procedure:** Test reversible import, version-specific corrections and independent withdrawal; document residual copies. **Output:** Interoperability and exit report. **Boundary:** Exit cannot guarantee deletion of third-party copies.
 
 ## 🧮 Formal Models
 
-### IND-M01 — Dependency and control graph
+### IND-M01 — Dependency And Control Graph
 
 **Expression:** `G=(V,E), A(o,v) ∈ {authorised, unauthorised, unknown}`.
 
@@ -579,7 +581,7 @@ Vertices represent services, resources and actors; edges represent necessary dep
 
 **Assumptions:** A path counts only when all required edges and authorities are evidenced; unknown edges do not pass. **Validation:** Compare graph predictions with an isolated substitution drill; distinguish shared upstream dependencies. **Limitations:** Graph reachability alone cannot demonstrate provider availability or legal authority.
 
-### IND-M02 — Lifecycle cost
+### IND-M02 — Lifecycle Cost
 
 **Expression:** `C = C_setup + Σ(F_t + w_t H_t) + C_exit`.
 
@@ -587,7 +589,7 @@ F is recurring cash expenditure, H active labour hours, w an explicit valuation,
 
 **Assumptions:** Use consistent currency, period and scope; discount only if explicitly modelled. **Validation:** Compare forecasts with dated invoices and consented time logs; vary renewal rates and workload. **Limitations:** No universal wage or current price assumed; uncertainty in rare incidents may dominate.
 
-### IND-M03 — Substitution and migration
+### IND-M03 — Substitution And Migration
 
 **Expression:** `M_j = (c_j,h_j,d_j,l_j), feasible_j = AND(g_jk)`.
 
@@ -595,7 +597,7 @@ For alternative j record cash, active hours, downtime and lost required relation
 
 **Assumptions:** Do not treat unknown gates as passed; distinguish test from live migration. **Validation:** Run representative exports and imports in a separate environment and verify redirects and corrections. **Limitations:** Providers may share infrastructure; contractual constraints require separate review.
 
-### IND-M04 — Restoration completeness
+### IND-M04 — Restoration Completeness
 
 **Expression:** `R = Σ w_i r_i / Σ w_i; pass = AND(r_i for critical i)`.
 
@@ -603,7 +605,7 @@ r_i is verified recovery of component or relationship i, with weights fixed befo
 
 **Assumptions:** Manifest and intended tasks defined before restoration; unknowns reported separately. **Validation:** Restore authorised backup to isolated environment and test actual resource use. **Limitations:** Matching checksums do not establish task usability; weights are normative.
 
-### IND-M05 — Accessible participation
+### IND-M05 — Accessible Participation
 
 **Expression:** `P_g = completed eligible tasks_g / attempted eligible tasks_g; report time and blockers separately`.
 
@@ -611,7 +613,7 @@ Compare reader and editor tasks across specified interaction and connectivity co
 
 **Assumptions:** Tasks and comparison conditions fixed; no compulsory participation; small samples not population estimates. **Validation:** Use consented task evaluation and specialist accessibility review; compare alternative representations. **Limitations:** A high aggregate cannot offset a critical barrier for a particular group.
 
-### IND-M06 — Stewardship capacity
+### IND-M06 — Stewardship Capacity
 
 **Expression:** `B_t = B_(t−1) + D_t − K_t; slack_t = A_t − H_t`.
 
@@ -619,107 +621,107 @@ B is funds, D receipts, K cash costs; A is available authorised labour, H requir
 
 **Assumptions:** Cash cannot automatically substitute for scarce skills; temporary absence must not imply consent to succession. **Validation:** Compare forecast with actual records and rehearse authorised handover using test resources. **Limitations:** Future contributions and availability are uncertain; no labour commitment is presumed.
 
-## 🧵 Worked Applications — Hypothetical
+## 🧶 Worked Applications — Hypothetical
 
-### IND-W01 — Independent knitting pattern site
+### IND-W01 — Independent Knitting Pattern Site
 
 **Hypothetical setting:** A designer publishes editable source and PDF with separate errata. **Procedure:** Inventory version identifiers, chart assets and correction links; test export and independent restoration. **Expected decision criterion:** A PDF-only export fails if chart sources are required for continuing authorised editing. **Routes:** IND07–09, IND-M04. No observed outcome is asserted.
 
-### IND-W02 — Sewing tutorial archive
+### IND-W02 — Sewing Tutorial Archive
 
 **Hypothetical setting:** A tutorial depends on photographs and a downloadable cutting template. **Procedure:** Map dependencies and permissions for each representation; test a restored tutorial without contacting original host. **Expected decision criterion:** Missing template is a critical failure even if every article loads. **Routes:** IND07–08, IND18. No observed outcome is asserted.
 
-### IND-W03 — Multilingual resource site
+### IND-W03 — Multilingual Resource Site
 
 **Hypothetical setting:** A weaving resource has regional terminology and two translations. **Procedure:** Preserve language tags, translator attribution and source-version relation; test search by local synonym. **Expected decision criterion:** A translation linked to an obsolete source requires a visible warning and review. **Routes:** IND09–12. No observed outcome is asserted.
 
-### IND-W04 — Electronics repair documentation
+### IND-W04 — Electronics Repair Documentation
 
 **Hypothetical setting:** A repair guide has board-specific revisions and diagrams. **Procedure:** Preserve revision-specific applicability and corrections during export; test navigation to the correct board revision. **Expected decision criterion:** A redirect to a different revision cannot count as successful technical recovery. **Routes:** IND08–10. No observed outcome is asserted.
 
-### IND-W05 — Local guild website
+### IND-W05 — Local Guild Website
 
 **Hypothetical setting:** A volunteer administers the guild domain through a personal account. **Procedure:** Separate editorial rights, registration authority and recovery procedures; propose authorised delegation. **Expected decision criterion:** A shared password is not an adequate succession plan. **Routes:** IND03, IND15, IND19. No observed outcome is asserted.
 
-### IND-W06 — Shared hosting cooperative
+### IND-W06 — Shared Hosting Cooperative
 
 **Hypothetical setting:** Four hypothetical groups share a service costing £120 annually; administration takes 24 hours. **Procedure:** At £20/hour illustrative labour value, combined annual cost is £600, or £150 each under equal allocation; compare usage-based alternatives. **Expected decision criterion:** £30 cash per group obscures £120 valued labour per group; actual terms and participation require agreement. **Routes:** IND13–14, IND-M02. No observed outcome is asserted.
 
-### IND-W07 — Domain migration
+### IND-W07 — Domain Migration
 
 **Hypothetical setting:** A practitioner needs to replace a hosting provider while keeping the address. **Procedure:** Test export and restoration, map old URLs and DNS authority; specify rollback and downtime limits. **Expected decision criterion:** Migration remains unverified until a representative isolated rehearsal succeeds. **Routes:** IND04, IND09, IND21. No observed outcome is asserted.
 
-### IND-W08 — CMS export
+### IND-W08 — CMS Export
 
 **Hypothetical setting:** An export contains posts but omits custom fields and attachment relations. **Procedure:** Compare manifest with original and reconstruct only authorised relationships in a neutral importer. **Expected decision criterion:** Successful parsing is insufficient; missing technical dependencies block acceptance. **Routes:** IND08, IND-M04. No observed outcome is asserted.
 
-### IND-W09 — Static publication
+### IND-W09 — Static Publication
 
 **Hypothetical setting:** A maker has limited time and publishes a collection of downloadable instructions. **Procedure:** Compare static build requirements with managed editing and accessible update workflows; retain editable source. **Expected decision criterion:** Static architecture is unsuitable if the steward cannot reliably publish corrections. **Routes:** IND05–06, IND11. No observed outcome is asserted.
 
-### IND-W10 — Abandoned resource recovery
+### IND-W10 — Abandoned Resource Recovery
 
 **Hypothetical setting:** A publicly accessible historical website becomes unavailable. **Procedure:** Locate candidate archives and ascertain permissions; distinguish metadata recovery from republication. **Expected decision criterion:** An archived copy is not automatically authorised for redistribution. **Routes:** IND02, IND17–18. No observed outcome is asserted.
 
-### IND-W11 — Practitioner incapacity
+### IND-W11 — Practitioner Incapacity
 
 **Hypothetical setting:** A steward needs a six-month break. **Procedure:** Use explicitly authorised temporary delegation and renewal reserve; define handback and limit publication changes. **Expected decision criterion:** No response is not permission to transfer ownership or publish restricted drafts. **Routes:** IND19, IND-M06. No observed outcome is asserted.
 
-### IND-W12 — Community succession
+### IND-W12 — Community Succession
 
 **Hypothetical setting:** A directory operator wishes to retire while members retain distinct permissions. **Procedure:** Export permitted records, test successor import and correction routing, review governance and withdrawal terms. **Expected decision criterion:** Continuity is conditional on demonstrable authority, not merely possession of backup files. **Routes:** IND19, IND22. No observed outcome is asserted.
 
 ## ⚖️ Counterexamples — Hypothetical
 
-### IND-C01 — Custom domain without export
+### IND-C01 — Custom Domain Without Export
 
 **Hypothetical counterexample:** The address belongs to the practitioner but the platform cannot export required attachments. **Invalid inference:** Naming control is insufficient. **Required response:** Test neutral restoration before describing the site as portable.
 
-### IND-C02 — Self-hosting without maintenance
+### IND-C02 — Self-Hosting Without Maintenance
 
 **Hypothetical counterexample:** A technically configurable server has no available update steward. **Invalid inference:** Configuration authority does not ensure sustainable independence. **Required response:** Compare managed service with explicit responsibility terms.
 
-### IND-C03 — Low cash price with high labour
+### IND-C03 — Low Cash Price With High Labour
 
 **Hypothetical counterexample:** A free host requires repeated manual repairs. **Invalid inference:** Cash expenditure understates lifecycle cost. **Required response:** Log active labour and compare feasible alternatives.
 
-### IND-C04 — Backup without recovery
+### IND-C04 — Backup Without Recovery
 
 **Hypothetical counterexample:** Nightly archives omit the database schema. **Invalid inference:** Backup success is not restoration success. **Required response:** Test an isolated restore of required relationships.
 
-### IND-C05 — Accessible reader interface but inaccessible editor
+### IND-C05 — Accessible Reader Interface But Inaccessible Editor
 
 **Hypothetical counterexample:** A screen-reader user can read but cannot publish corrections. **Invalid inference:** Reader accessibility cannot proxy contributor accessibility. **Required response:** Test authoring and revision tasks separately.
 
-### IND-C06 — Domain continuity without reference continuity
+### IND-C06 — Domain Continuity Without Reference Continuity
 
 **Hypothetical counterexample:** Old URLs redirect to a generic homepage. **Invalid inference:** Address retention does not preserve resource identity. **Required response:** Test representative historical links and version applicability.
 
-### IND-C07 — Federation with common upstream
+### IND-C07 — Federation With Common Upstream
 
 **Hypothetical counterexample:** Multiple interfaces rely on one unreplaceable API. **Invalid inference:** Apparent diversity may conceal shared dependency. **Required response:** Map transitive dependencies and simulate upstream loss.
 
-### IND-C08 — Community hosting with coercive terms
+### IND-C08 — Community Hosting With Coercive Terms
 
 **Hypothetical counterexample:** A shared host requires unrelated data contributions. **Invalid inference:** Collective provision may undermine contextual sovereignty. **Required response:** Require operation-specific permission and practical exit.
 
-### IND-C09 — Privacy controls without permission compliance
+### IND-C09 — Privacy Controls Without Permission Compliance
 
 **Hypothetical counterexample:** A crawler ignores declared preferences. **Invalid inference:** Machine-readable preferences cannot guarantee observed behaviour. **Required response:** Separate access controls, declared policies and legal assessment.
 
-### IND-C10 — Successful migration with lost translation provenance
+### IND-C10 — Successful Migration With Lost Translation Provenance
 
 **Hypothetical counterexample:** Translated pages survive but source revision associations disappear. **Invalid inference:** Representation survival does not establish contextual integrity. **Required response:** Check language and revision relations after import.
 
-### IND-C11 — Unnecessary independent site
+### IND-C11 — Unnecessary Independent Site
 
 **Hypothetical counterexample:** A practitioner has no need for persistent publication and uses an accessible hosted service. **Invalid inference:** Independent domain registration is not always proportionate. **Required response:** Compare against actual tasks and capacity.
 
-### IND-C12 — Succession without authority
+### IND-C12 — Succession Without Authority
 
 **Hypothetical counterexample:** A volunteer obtains backup files during an absence and publishes private drafts. **Invalid inference:** Technical possession cannot establish publication authority. **Required response:** Require bounded delegation and review of each resource permission.
 
-## 🗃️ Machine-Readable Templates
+## 🧰 Machine-Readable Templates
 
 ### IND-T01 — Publication Authority
 
@@ -956,139 +958,139 @@ architecture_decision:
   review_date: null
 ```
 
-## 🔎 Candidate Source Routes — SV00
+## 🛰️ Candidate Source Routes — SV00
 
 The following are proposed search routes, not inspected documents or confirmed bibliographic identities. Dates, versions, applicability and access conditions must be established before promotion.
 
-### IND-S01 — Historical personal publishing
+### IND-S01 — Historical Personal Publishing
 
 **Candidate route:** Web archives and contemporary accounts of personal homepage services. **Section scope:** 07–09. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S02 — Craft website histories
+### IND-S02 — Craft Website Histories
 
 **Candidate route:** Practitioner histories and archived resource collections. **Section scope:** 08–09. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S03 — Shared hosting histories
+### IND-S03 — Shared Hosting Histories
 
 **Candidate route:** Historical hosting service documentation and user accounts. **Section scope:** 10. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S04 — Platform migration
+### IND-S04 — Platform Migration
 
 **Candidate route:** Longitudinal community accounts and archived platform policies. **Section scope:** 11–12. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S05 — Domain registration
+### IND-S05 — Domain Registration
 
 **Candidate route:** ICANN and relevant registry registration policy documentation. **Section scope:** 13–14. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S06 — Registrar obligations
+### IND-S06 — Registrar Obligations
 
 **Candidate route:** Applicable registrar agreements and registry rules. **Section scope:** 14. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S07 — DNS resolution
+### IND-S07 — DNS Resolution
 
 **Candidate route:** IETF DNS architecture and operational documentation. **Section scope:** 15. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S08 — Domain expiry
+### IND-S08 — Domain Expiry
 
 **Candidate route:** Registry and registrar renewal and redemption terms. **Section scope:** 16. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S09 — Domain transfer
+### IND-S09 — Domain Transfer
 
 **Candidate route:** Applicable ICANN or country-code transfer policy and provider terms. **Section scope:** 17–18. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S10 — Hosting service responsibility
+### IND-S10 — Hosting Service Responsibility
 
 **Candidate route:** Provider service descriptions, support terms and responsibility matrices. **Section scope:** 19. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S11 — Static publication
+### IND-S11 — Static Publication
 
 **Candidate route:** Static site generator documentation and archival build examples. **Section scope:** 20. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S12 — CMS publication
+### IND-S12 — CMS Publication
 
 **Candidate route:** CMS documentation, export specifications and maintenance guidance. **Section scope:** 21. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S13 — Managed and self-hosted comparisons
+### IND-S13 — Managed And Self-Hosted Comparisons
 
 **Candidate route:** Comparable service agreements and maintenance case records. **Section scope:** 22–24. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S14 — Distributed publication
+### IND-S14 — Distributed Publication
 
 **Candidate route:** Federated publishing specifications and deployment reports. **Section scope:** 23. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S15 — Open document formats
+### IND-S15 — Open Document Formats
 
 **Candidate route:** Format specifications and independent implementation evidence. **Section scope:** 25–26. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S16 — Persistent identification
+### IND-S16 — Persistent Identification
 
 **Candidate route:** Identifier and URI persistence guidance. **Section scope:** 27. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S17 — Compound resources
+### IND-S17 — Compound Resources
 
 **Candidate route:** Digital preservation packaging and manifest specifications. **Section scope:** 28. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S18 — Revision and correction
+### IND-S18 — Revision And Correction
 
 **Candidate route:** Version control and scholarly correction guidance. **Section scope:** 29. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S19 — Migration evidence
+### IND-S19 — Migration Evidence
 
 **Candidate route:** Documented migration case reports with loss inventories. **Section scope:** 30. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S20 — Search inclusion
+### IND-S20 — Search Inclusion
 
 **Candidate route:** Search engine public crawling and indexing documentation. **Section scope:** 31–36. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S21 — Structured descriptions
+### IND-S21 — Structured Descriptions
 
 **Candidate route:** Metadata vocabulary specifications and supported fields. **Section scope:** 32. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S22 — Internal discovery
+### IND-S22 — Internal Discovery
 
 **Candidate route:** Information retrieval evaluation and site navigation studies. **Section scope:** 33–35. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S23 — Web accessibility
+### IND-S23 — Web Accessibility
 
 **Candidate route:** W3C accessibility standards and evaluation methodology. **Section scope:** 37–42. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S24 — Low bandwidth
+### IND-S24 — Low Bandwidth
 
 **Candidate route:** Performance measurement guidance and resource-constrained user studies. **Section scope:** 38–39. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S25 — Language metadata
+### IND-S25 — Language Metadata
 
 **Candidate route:** Language tagging and multilingual accessibility guidance. **Section scope:** 40. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S26 — Authoring accessibility
+### IND-S26 — Authoring Accessibility
 
 **Candidate route:** Accessible authoring tool guidance and empirical studies. **Section scope:** 41–42. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S27 — Hosting and domain costs
+### IND-S27 — Hosting And Domain Costs
 
 **Candidate route:** Dated fee schedules, renewal and transfer terms. **Section scope:** 43. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S28 — Development labour
+### IND-S28 — Development Labour
 
 **Candidate route:** Project accounting and documented small-site build logs. **Section scope:** 44–45. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S29 — Shared provision
+### IND-S29 — Shared Provision
 
 **Candidate route:** Cooperative hosting governance and audited cost accounts. **Section scope:** 46–48. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S30 — Administrative recovery
+### IND-S30 — Administrative Recovery
 
 **Candidate route:** Provider account recovery and role-management documentation. **Section scope:** 49–50. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S31 — Security maintenance
+### IND-S31 — Security Maintenance
 
 **Candidate route:** Software support policies and public security maintenance guidance. **Section scope:** 51. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S32 — Privacy and reuse
+### IND-S32 — Privacy And Reuse
 
 **Candidate route:** Applicable data protection guidance, licence terms and crawler documentation. **Section scope:** 52–54. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S33 — Backup and restoration
+### IND-S33 — Backup And Restoration
 
 **Candidate route:** Digital preservation and recovery testing guidance. **Section scope:** 55–56. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
@@ -1096,15 +1098,15 @@ The following are proposed search routes, not inspected documents or confirmed b
 
 **Candidate route:** Provider succession policies and applicable legal guidance. **Section scope:** 57–60. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S35 — Comparative architecture failures
+### IND-S35 — Comparative Architecture Failures
 
 **Candidate route:** Documented hosting discontinuity, inaccessible workflows and export failures. **Section scope:** 61–66. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-### IND-S36 — Sustainable infrastructure
+### IND-S36 — Sustainable Infrastructure
 
 **Candidate route:** Community infrastructure evaluation and maintenance research. **Section scope:** 67–72. **Verification task:** Establish documentary identity, date and version; inspect relevant passages, assess applicability and record contrary evidence. **Status:** SV00.
 
-## 📚 Local Research Obligations — INDR001–INDR072
+## 📙 Local Research Obligations — INDR001–INDR072
 
 Each obligation maps to the actual numbered section in RC03-A or RC03-B. These are local, undeduplicated requirements; they neither replace nor close earlier registers.
 
@@ -1400,99 +1402,99 @@ Each obligation maps to the actual numbered section in RC03-A or RC03-B. These a
 
 Acceptance conditions are proposed, not performed. Failure or unknown status on a critical gate must not be offset by unrelated strengths.
 
-### INDREQ01 — Editorial authority
+### INDREQ01 — Editorial Authority
 
 **Proposed acceptance condition:** Demonstrate authorised publication, correction and withdrawal for representative versions. **Instrument route:** IND01. **Inheritance:** RILREQ16. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
-### INDREQ02 — Rights and roles
+### INDREQ02 — Rights And Roles
 
 **Proposed acceptance condition:** Record distinct rights, account permissions and service relationships for each critical operation. **Instrument route:** IND01,15. **Inheritance:** LCREQ16. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
-### INDREQ03 — Naming continuity
+### INDREQ03 — Naming Continuity
 
 **Proposed acceptance condition:** Document registration, renewal and authorised recovery with tested reminders and role access. **Instrument route:** IND03. **Inheritance:** LCREQ01. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
-### INDREQ04 — Domain transfer readiness
+### INDREQ04 — Domain Transfer Readiness
 
 **Proposed acceptance condition:** Confirm applicable transfer terms and demonstrate a controlled transfer or equivalent rehearsal. **Instrument route:** IND04. **Inheritance:** RILREQ24. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
-### INDREQ05 — Dependency transparency
+### INDREQ05 — Dependency Transparency
 
 **Proposed acceptance condition:** Inventory critical and transitive service dependencies and identify unresolved single points of failure. **Instrument route:** IND03,05. **Inheritance:** LCREQ03. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
-### INDREQ06 — Proportionate architecture
+### INDREQ06 — Proportionate Architecture
 
 **Proposed acceptance condition:** Compare feasible alternatives against critical task, capacity and permission gates. **Instrument route:** IND06. **Inheritance:** WSRREQ14. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
-### INDREQ07 — Portable source
+### INDREQ07 — Portable Source
 
 **Proposed acceptance condition:** Export editable authorised source in a format usable by an independent tool. **Instrument route:** IND07,08. **Inheritance:** RILREQ06. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
-### INDREQ08 — Compound resource integrity
+### INDREQ08 — Compound Resource Integrity
 
 **Proposed acceptance condition:** Restore all critical assets and technical relationships from a representative export. **Instrument route:** IND08. **Inheritance:** LCREQ04. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
-### INDREQ09 — Persistent references
+### INDREQ09 — Persistent References
 
 **Proposed acceptance condition:** Resolve representative old references to the correct resource and version after test migration. **Instrument route:** IND09. **Inheritance:** LCREQ01,LCREQ02. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
-### INDREQ10 — Correction continuity
+### INDREQ10 — Correction Continuity
 
 **Proposed acceptance condition:** Preserve errata and version applicability through export and restoration. **Instrument route:** IND09. **Inheritance:** LCREQ11. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
-### INDREQ11 — Independent discovery
+### INDREQ11 — Independent Discovery
 
 **Proposed acceptance condition:** Demonstrate at least one usable discovery route not dependent on a selected commercial platform. **Instrument route:** IND10. **Inheritance:** RILREQ18. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
-### INDREQ12 — Accessible reader tasks
+### INDREQ12 — Accessible Reader Tasks
 
 **Proposed acceptance condition:** Test critical retrieval and reading tasks with relevant interaction modes; retain unresolved barriers. **Instrument route:** IND11. **Inheritance:** LCREQ12. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
-### INDREQ13 — Accessible contributor tasks
+### INDREQ13 — Accessible Contributor Tasks
 
 **Proposed acceptance condition:** Demonstrate authorised correction and publication workflows under relevant access conditions. **Instrument route:** IND11. **Inheritance:** LCREQ12. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
-### INDREQ14 — Resource constrained access
+### INDREQ14 — Resource Constrained Access
 
 **Proposed acceptance condition:** Provide and test appropriate low-bandwidth or offline representations without losing essential details. **Instrument route:** IND12. **Inheritance:** LCREQ12. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
-### INDREQ15 — Lifecycle cost disclosure
+### INDREQ15 — Lifecycle Cost Disclosure
 
 **Proposed acceptance condition:** Record setup, recurring and exit cash and labour separately with assumptions and uncertainty. **Instrument route:** IND13. **Inheritance:** RILREQ22,WSRREQ13. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
-### INDREQ16 — Shared stewardship
+### INDREQ16 — Shared Stewardship
 
 **Proposed acceptance condition:** Document voluntary roles, workload limits, decision authority and exit conditions. **Instrument route:** IND14. **Inheritance:** WSRREQ14. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
-### INDREQ17 — Authorised account recovery
+### INDREQ17 — Authorised Account Recovery
 
 **Proposed acceptance condition:** Demonstrate recovery using controlled test arrangements without collecting credentials. **Instrument route:** IND15. **Inheritance:** LCREQ08. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
-### INDREQ18 — Security maintenance
+### INDREQ18 — Security Maintenance
 
 **Proposed acceptance condition:** Assign update, review and incident responsibilities and record exceptions. **Instrument route:** IND16. **Inheritance:** RILREQ13. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
-### INDREQ19 — Selective disclosure
+### INDREQ19 — Selective Disclosure
 
 **Proposed acceptance condition:** Verify public metadata fields against permission and privacy decisions; record unresolved inference risks. **Instrument route:** IND17. **Inheritance:** RILREQ20. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
-### INDREQ20 — Independent backup
+### INDREQ20 — Independent Backup
 
 **Proposed acceptance condition:** Retain authorised backup independent of the primary provider and compare against manifest. **Instrument route:** IND18. **Inheritance:** RILREQ07. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
-### INDREQ21 — Restoration validation
+### INDREQ21 — Restoration Validation
 
 **Proposed acceptance condition:** Restore authorised material in isolation and complete critical reader and steward tasks. **Instrument route:** IND18. **Inheritance:** RILREQ14. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
-### INDREQ22 — Succession and handback
+### INDREQ22 — Succession And Handback
 
 **Proposed acceptance condition:** Document bounded authority, absence arrangements, expiry and handback; test with non-sensitive resources. **Instrument route:** IND19. **Inheritance:** RILREQ15. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
-### INDREQ23 — Substitution and stopping
+### INDREQ23 — Substitution And Stopping
 
 **Proposed acceptance condition:** Rehearse provider loss and record cost, downtime, limitations and stopping thresholds. **Instrument route:** IND20,21. **Inheritance:** RILREQ24,WSRREQ19. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
-### INDREQ24 — Federated portability and exit
+### INDREQ24 — Federated Portability And Exit
 
 **Proposed acceptance condition:** Test reversible permitted metadata exchange, correction routing and independent exit without assuming deletion of third-party copies. **Instrument route:** IND22. **Inheritance:** RILREQ23,WSRREQ20. **Test status:** not performed. Record the evidence, responsible authorised role, test date, failure conditions and residual risk before claiming acceptance.
 
@@ -1539,4 +1541,4 @@ information commons, independent publication, craft knowledge, domain registrati
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-31_
+_Last updated: 2027-01-01_

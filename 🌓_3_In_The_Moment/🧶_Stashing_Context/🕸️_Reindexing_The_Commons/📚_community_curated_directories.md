@@ -1,5 +1,5 @@
 # 📚 Community Curated Directories
-**First created:** Unverified | **Last updated:** 2026-12-31  
+**First created:** Unverified | **Last updated:** 2027-01-01  
 *Practitioner-directed retrieval, independent resource custody and continuing curatorial stewardship.*
 
 ---
@@ -50,6 +50,8 @@ Contextual value also arises from relationships between records. A correction ca
 A directory may operate through links and selected descriptions, through authorised copies, or through a combination of these arrangements. These architectures must not be treated as interchangeable. Recording a location does not itself establish permission to reproduce the resource found there. Equally, permission to reproduce an extract for a particular purpose does not establish permission for unrelated computational operations. The relevant authorisation and legal basis require separate examination.
 
 The directory should record which material it holds, which material remains under independent custody and which transformations it performs. A curator may need to inspect an instruction to describe it accurately without needing to retain a complete copy. Where preservation requires a copy, the preservation arrangement should be separately specified. This extends the Context Sovereignty distinction between discoverability and utilisation. The fact that acquisition might make a service more convenient does not establish that acquisition is necessary or authorised.
+
+The bounded contribution model in *Community Governed Datasets*, CGD-F02, represents a contribution as a selected subset of a practitioner resource, rather than as a transfer of the entire resource. Applied to directory governance, the curator should identify the selected representation, its intended operation, relevant dependencies and any third-party interests before accepting it. A hypothetical listing could retain a title, link and authorised technical summary while leaving the underlying pattern and testing notes under independent custody. The selection relationship establishes neither ownership nor permission for further processing. A proposed review should compare the directory’s actual retained material with the agreed contribution boundary and identify any additional operation requiring separate authority.
 
 ### 06. Defining A Community-Curated Directory
 
@@ -581,107 +583,107 @@ The framework developed here provides a basis for subsequent research and implem
 
 All instruments are proposed; examples are hypothetical; source routes remain SV00. No acceptance test has been performed. E1–E5 remain distinct.
 
-### CCD01 — Custody boundary
+### CCD01 — Custody Boundary
 
 Compare canonical publication location with directory storage; inventory copies separately; flag any unexplained custody transfer. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD02 — Attribution audit
+### CCD02 — Attribution Audit
 
 Compare creator and curator fields against their respective source statements; retain disagreements rather than merge identities. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD03 — Version audit
+### CCD03 — Version Audit
 
 Resolve edition and revision identifiers; sample correction links; mark ambiguous editions as unresolved. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD04 — Relationship audit
+### CCD04 — Relationship Audit
 
 Record relationship type, asserting party and scope; test whether a prerequisite is incorrectly represented as a replacement. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD05 — Duplicate assessment
+### CCD05 — Duplicate Assessment
 
 Compare content identity and contribution identity separately; retain independent adaptations and translations. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD06 — Taxonomy coverage
+### CCD06 — Taxonomy Coverage
 
 Sample practitioner tasks across techniques; record missing concepts and inappropriate conflations. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD07 — Terminology contestability
+### CCD07 — Terminology Contestability
 
 Record disputed terms, competing definitions and affected records; require a review route without compulsory renaming. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD08 — Selection review
+### CCD08 — Selection Review
 
 Apply published inclusion criteria to a sample of accepted and rejected records; record reasons and exceptions. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD09 — Technical adequacy
+### CCD09 — Technical Adequacy
 
 Specify task, version, materials and constraints; record whether the resource supports the task without unrecorded assumptions. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD10 — Verification scope
+### CCD10 — Verification Scope
 
 Compare each assessment label with its evidence and tested conditions; reject unsupported generalisation. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD11 — Ranking audit
+### CCD11 — Ranking Audit
 
 Repeat representative queries under fixed settings; record ordering factors and paid placement separately. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD12 — Retrieval task audit
+### CCD12 — Retrieval Task Audit
 
 Record intended task before searching; compare relevant results with an independently assessed reference set. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD13 — Translation review
+### CCD13 — Translation Review
 
 Ask competent speakers to assess technical equivalence; preserve source-language labels and uncertain mappings. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD14 — Accessibility review
+### CCD14 — Accessibility Review
 
 Test keyboard navigation, text alternatives and task completion with relevant assistive technologies; record barriers. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD15 — Connectivity review
+### CCD15 — Connectivity Review
 
 Measure transfer size and task completion under specified constrained connections; test offline export separately. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD16 — Delegation audit
+### CCD16 — Delegation Audit
 
 Compare decisions with role scope, expiry and revocation records; flag actions beyond delegated authority. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD17 — Appeal audit
+### CCD17 — Appeal Audit
 
 Trace a contested record through acknowledgement, review and reasoned disposition; preserve independent publication rights. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD18 — Permission audit
+### CCD18 — Permission Audit
 
 Record operation, resource, asserted basis and scope; do not infer training permission from discovery permission. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD19 — Exposure audit
+### CCD19 — Exposure Audit
 
 Compare public fields with task necessity; assess linkage risks and remove unnecessary personal data. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD20 — Correction audit
+### CCD20 — Correction Audit
 
 Trace a version-specific correction to dependent records; distinguish acknowledged from merely transmitted notices. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD21 — Availability audit
+### CCD21 — Availability Audit
 
 Test canonical and alternative links; distinguish transient failure from confirmed withdrawal. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD22 — Stewardship audit
+### CCD22 — Stewardship Audit
 
 Identify temporary custodians and handback conditions; do not infer abandonment from absence. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD23 — Labour audit
+### CCD23 — Labour Audit
 
 Record time by task and contributor role, including unpaid review and dispute resolution. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD24 — Benefit audit
+### CCD24 — Benefit Audit
 
 Compare task outcomes and maintenance burden across participant groups; report unequal distributions. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD25 — Portability audit
+### CCD25 — Portability Audit
 
 Export records, relationships and permission metadata; test restoration without the original provider. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
-### CCD26 — Discontinuation audit
+### CCD26 — Discontinuation Audit
 
 Test notice, export, withdrawal and unresolved correction handling before closing a service. Record the sample, assessor, date, evidence reference and limitations. Status: proposed; no results recorded.
 
@@ -1553,115 +1555,115 @@ Inherited section 83; allocation 5.6. Proposition to examine: Directories, webri
 
 Inherited section 84; allocation 5.6. Proposition to examine: Community curation can support productive capacity by making existing knowledge easier to locate, interpret and apply. Required evidence: documented cases or technical records addressing this proposition, with scope, provenance and contrary evidence recorded; where normative, distinguish justification from empirical performance. Closure requires an explicit assessment of applicability and limitations. Status: outstanding; undeduplicated.
 
-### CCDREQ01 — Custody boundary
+### CCDREQ01 — Custody Boundary
 
 Proposed acceptance condition: Compare canonical publication location with directory storage; inventory copies separately; flag any unexplained custody transfer. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ02 — Attribution audit
+### CCDREQ02 — Attribution Audit
 
 Proposed acceptance condition: Compare creator and curator fields against their respective source statements; retain disagreements rather than merge identities. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ03 — Version audit
+### CCDREQ03 — Version Audit
 
 Proposed acceptance condition: Resolve edition and revision identifiers; sample correction links; mark ambiguous editions as unresolved. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ04 — Relationship audit
+### CCDREQ04 — Relationship Audit
 
 Proposed acceptance condition: Record relationship type, asserting party and scope; test whether a prerequisite is incorrectly represented as a replacement. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ05 — Duplicate assessment
+### CCDREQ05 — Duplicate Assessment
 
 Proposed acceptance condition: Compare content identity and contribution identity separately; retain independent adaptations and translations. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ06 — Taxonomy coverage
+### CCDREQ06 — Taxonomy Coverage
 
 Proposed acceptance condition: Sample practitioner tasks across techniques; record missing concepts and inappropriate conflations. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ07 — Terminology contestability
+### CCDREQ07 — Terminology Contestability
 
 Proposed acceptance condition: Record disputed terms, competing definitions and affected records; require a review route without compulsory renaming. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ08 — Selection review
+### CCDREQ08 — Selection Review
 
 Proposed acceptance condition: Apply published inclusion criteria to a sample of accepted and rejected records; record reasons and exceptions. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ09 — Technical adequacy
+### CCDREQ09 — Technical Adequacy
 
 Proposed acceptance condition: Specify task, version, materials and constraints; record whether the resource supports the task without unrecorded assumptions. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ10 — Verification scope
+### CCDREQ10 — Verification Scope
 
 Proposed acceptance condition: Compare each assessment label with its evidence and tested conditions; reject unsupported generalisation. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ11 — Ranking audit
+### CCDREQ11 — Ranking Audit
 
 Proposed acceptance condition: Repeat representative queries under fixed settings; record ordering factors and paid placement separately. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ12 — Retrieval task audit
+### CCDREQ12 — Retrieval Task Audit
 
 Proposed acceptance condition: Record intended task before searching; compare relevant results with an independently assessed reference set. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ13 — Translation review
+### CCDREQ13 — Translation Review
 
 Proposed acceptance condition: Ask competent speakers to assess technical equivalence; preserve source-language labels and uncertain mappings. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ14 — Accessibility review
+### CCDREQ14 — Accessibility Review
 
 Proposed acceptance condition: Test keyboard navigation, text alternatives and task completion with relevant assistive technologies; record barriers. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ15 — Connectivity review
+### CCDREQ15 — Connectivity Review
 
 Proposed acceptance condition: Measure transfer size and task completion under specified constrained connections; test offline export separately. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ16 — Delegation audit
+### CCDREQ16 — Delegation Audit
 
 Proposed acceptance condition: Compare decisions with role scope, expiry and revocation records; flag actions beyond delegated authority. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ17 — Appeal audit
+### CCDREQ17 — Appeal Audit
 
 Proposed acceptance condition: Trace a contested record through acknowledgement, review and reasoned disposition; preserve independent publication rights. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ18 — Permission audit
+### CCDREQ18 — Permission Audit
 
 Proposed acceptance condition: Record operation, resource, asserted basis and scope; do not infer training permission from discovery permission. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ19 — Exposure audit
+### CCDREQ19 — Exposure Audit
 
 Proposed acceptance condition: Compare public fields with task necessity; assess linkage risks and remove unnecessary personal data. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ20 — Correction audit
+### CCDREQ20 — Correction Audit
 
 Proposed acceptance condition: Trace a version-specific correction to dependent records; distinguish acknowledged from merely transmitted notices. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ21 — Availability audit
+### CCDREQ21 — Availability Audit
 
 Proposed acceptance condition: Test canonical and alternative links; distinguish transient failure from confirmed withdrawal. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ22 — Stewardship audit
+### CCDREQ22 — Stewardship Audit
 
 Proposed acceptance condition: Identify temporary custodians and handback conditions; do not infer abandonment from absence. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ23 — Labour audit
+### CCDREQ23 — Labour Audit
 
 Proposed acceptance condition: Record time by task and contributor role, including unpaid review and dispute resolution. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ24 — Benefit audit
+### CCDREQ24 — Benefit Audit
 
 Proposed acceptance condition: Compare task outcomes and maintenance burden across participant groups; report unequal distributions. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ25 — Portability audit
+### CCDREQ25 — Portability Audit
 
 Proposed acceptance condition: Export records, relationships and permission metadata; test restoration without the original provider. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ26 — Discontinuation audit
+### CCDREQ26 — Discontinuation Audit
 
 Proposed acceptance condition: Test notice, export, withdrawal and unresolved correction handling before closing a service. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ27 — Independent publication
+### CCDREQ27 — Independent Publication
 
 Proposed acceptance condition: Demonstrate that an author can continue publishing and change host without directory approval. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
-### CCDREQ28 — Independent exit
+### CCDREQ28 — Independent Exit
 
 Proposed acceptance condition: Demonstrate withdrawal and export without forfeiting independent resource custody. Retain evidence of the test and unresolved exceptions; do not mark accepted on the basis of a policy statement alone. Status: untested.
 
@@ -1669,7 +1671,7 @@ Proposed acceptance condition: Demonstrate withdrawal and export without forfeit
 ---
 
 ## 🌌 Constellations
-📚 🧶 🧿 🛠️ ♻️ — practitioner curation, contextual discovery, technical adequacy and continuing independent stewardship.
+📙 🧶 🧿 🛠️ ♻️ — practitioner curation, contextual discovery, technical adequacy and continuing independent stewardship.
 
 ---
 
@@ -1701,4 +1703,4 @@ information commons, community curated directories, craft indexing, resource pro
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-31_
+_Last updated: 2027-01-01_

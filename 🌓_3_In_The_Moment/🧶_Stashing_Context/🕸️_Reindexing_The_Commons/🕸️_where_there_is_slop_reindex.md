@@ -1,5 +1,5 @@
 # 🕸️ Where There Is Slop, Reindex
-**First created:** Unverified (original placeholder predates manuscript) | **Last updated:** 2026-12-31  
+**First created:** Unverified (original placeholder predates manuscript) | **Last updated:** 2027-01-01  
 *Constructive reindexing as a practitioner-directed response to unreliable discovery, repeated correction and avoidable verification labour.*
 
 ---
@@ -70,6 +70,8 @@ A proposed evaluation should record the task, starting knowledge, elapsed search
 Evaluating an instruction requires knowledge that is rarely visible in the interface through which it was obtained. A practitioner may compare dimensions, check whether a sequence is internally coherent, identify a material incompatibility or reconstruct an omitted dependency. Such activities can produce valuable corrective information even when no finished object results. The fact that the practitioner is undertaking this work for their own purposes does not make the intellectual contribution disappear.
 
 A constructive directory should provide means to record a correction with appropriate attribution and conditions of use, without requiring the person who supplied it to grant every subsequent permission. The distinction between contribution and authorisation inherited from Context Sovereignty is particularly important here. A contributor may be willing to describe a flaw publicly while retaining detailed testing notes or photographs. The proposed infrastructure should accommodate that decision rather than make maximal disclosure a condition of recognition. The research question is whether a durable correction record can reduce duplicated verification effort, and how its maintenance costs compare with the work it displaces.
+
+The distinction between observation, diagnosis and correction developed in *Personalised Maker Data*, §2.5, supplies a useful structure for a directory correction record. A hypothetical report of a failed substitution should retain the relevant material and measurement conditions, identify the observed discrepancy, mark any proposed explanation as tentative and link the separately tested revision. A successful revision does not retrospectively prove the diagnosis. Search interfaces should permit retrieval of consequential negative findings without presenting every abandoned trial as an established defect. The proposed acceptance test is whether another practitioner can identify the applicability boundary and distinguish the original instruction from its correction. Any claim about avoided labour requires separate observation.
 
 ### 09. Repeated Correction And Emotional Exhaustion
 
@@ -481,89 +483,89 @@ The objective is not to establish an immaculate information environment, nor to 
 
 ## 🛠️ Analytical Instruments
 
-### WSR01 — Defect classification
+### WSR01 — Defect Classification
 
 **Sections:** 01–06. **Inputs:** resource version, intended task, expected result, observed mismatch. **Procedure:** Separate aesthetic preference, unfamiliar notation, missing context and demonstrable error; seek a second competent interpretation before assigning a defect. **Output:** task-specific defect record. **Boundary:** Unfamiliarity or synthetic origin alone cannot establish inadequacy.
 
-### WSR02 — Verification burden diary
+### WSR02 — Verification Burden Diary
 
 **Sections:** 07–12. **Inputs:** consented time logs, task, material loss, alternative route. **Procedure:** Record searching, cross-checking, correction and rework as separate activities; distinguish elapsed time from active labour. **Output:** minutes by role and task. **Boundary:** No inferred psychological state or compulsory logging.
 
-### WSR03 — Baseline design audit
+### WSR03 — Baseline Design Audit
 
 **Sections:** 13–18. **Inputs:** query frame, dates, devices, language, eligibility criteria. **Procedure:** Freeze task and sampling rules before comparison; retain zero-result queries and failed searches. **Output:** dated comparison protocol. **Boundary:** A single poor result cannot establish deterioration.
 
-### WSR04 — Correction durability trace
+### WSR04 — Correction Durability Trace
 
 **Sections:** 19–22. **Inputs:** original correction, affected version, permitted downstream links. **Procedure:** Trace whether the correction remains findable and attached to the relevant version; record broken propagation routes. **Output:** version-specific correction map. **Boundary:** No inference about deliberate concealment from missing links.
 
-### WSR05 — Response selection matrix
+### WSR05 — Response Selection Matrix
 
 **Sections:** 23–25, 68. **Inputs:** severity, evidential confidence, available alternatives, cost. **Procedure:** Select warning, correction, metadata improvement, research or no action; record why rejected options are unsuitable. **Output:** decision and review date. **Boundary:** Immediate hazards cannot be traded for future discoverability gains.
 
-### WSR06 — Alternative discovery audit
+### WSR06 — Alternative Discovery Audit
 
 **Sections:** 26–27. **Inputs:** known reliable candidate, task, access conditions. **Procedure:** Compare ordinary discovery with authorised index routes under equivalent budgets; preserve direct navigation as a separate condition. **Output:** task completion and friction record. **Boundary:** A known URL is not evidence of ordinary findability.
 
-### WSR07 — Metadata repair worksheet
+### WSR07 — Metadata Repair Worksheet
 
 **Sections:** 28. **Inputs:** existing description, practitioner vocabulary, version. **Procedure:** Identify ambiguous terms, add supported synonyms and distinguish resource type; compare retrieval before and after. **Output:** reversible metadata patch. **Boundary:** Do not imply permissions or qualifications absent evidence.
 
-### WSR08 — Dependency recovery map
+### WSR08 — Dependency Recovery Map
 
 **Sections:** 29–30. **Inputs:** instructions, diagrams, errata, referenced materials. **Procedure:** Map necessary components and mark missing or restricted links; distinguish a complete graph from usable access. **Output:** dependency graph and residual gaps. **Boundary:** Do not reproduce restricted components to fill gaps.
 
-### WSR09 — Technical adequacy screen
+### WSR09 — Technical Adequacy Screen
 
 **Sections:** 31–34. **Inputs:** claim, conditions, construction report, reviewer competence. **Procedure:** Separate authorship, demonstration, independent reproduction and unresolved claims; score only defined tasks. **Output:** claim-level evidence profile. **Boundary:** No general certification from one successful construction.
 
-### WSR10 — Language and access audit
+### WSR10 — Language And Access Audit
 
 **Sections:** 35–36. **Inputs:** language variants, notation, assistive technology needs. **Procedure:** Compare equivalent tasks with local terminology; retain differences and disputed translations. **Output:** accessibility and equivalence report. **Boundary:** Do not erase legitimate regional methods.
 
-### WSR11 — Consumer warning record
+### WSR11 — Consumer Warning Record
 
 **Sections:** 37–40. **Inputs:** version, observed defect, evidence, correction status. **Procedure:** Record experience separately from general claims; include proportionate warning and appropriate reporting route. **Output:** dated warning with scope and revision history. **Boundary:** Do not require unsafe reproduction or publish unnecessary personal data.
 
-### WSR12 — Anti-harassment check
+### WSR12 — Anti-Harassment Check
 
 **Sections:** 41–42. **Inputs:** proposed public action, purpose, audience, identifiers. **Procedure:** Remove unnecessary personal targeting; assess proportionality and route complaints through appropriate channels. **Output:** action boundary and rationale. **Boundary:** No brigading, contact campaigns or punitive ranking manipulation.
 
-### WSR13 — Cost comparison ledger
+### WSR13 — Cost Comparison Ledger
 
 **Sections:** 43–45. **Inputs:** labour minutes, paid rates, material costs, maintenance forecast. **Procedure:** Compare equivalent service periods and include transition, opportunity and ongoing costs; vary assumptions. **Output:** scenario cost table. **Boundary:** Projected savings are not realised savings.
 
-### WSR14 — Maintenance capacity audit
+### WSR14 — Maintenance Capacity Audit
 
 **Sections:** 46–48. **Inputs:** roles, availability, review interval, funding. **Procedure:** Assign workload ceilings and substitution arrangements; identify deferred tasks and funding gaps. **Output:** capacity and continuity plan. **Boundary:** Volunteer exhaustion cannot be treated as free capacity.
 
-### WSR15 — Consent and exit check
+### WSR15 — Consent And Exit Check
 
 **Sections:** 49–50. **Inputs:** contribution scope, decision rights, withdrawal terms. **Procedure:** Record separate permission for listing, copying and onward use; test how contributors leave. **Output:** permission and exit register. **Boundary:** Membership is not blanket authorisation.
 
-### WSR16 — Distributed correction protocol
+### WSR16 — Distributed Correction Protocol
 
 **Sections:** 51–53. **Inputs:** independent indexes, resource identifiers, version references. **Procedure:** Share permitted correction notices; require acknowledgements and retain dissent and unresolved replicas. **Output:** propagation ledger. **Boundary:** Do not promise universal downstream compliance.
 
-### WSR17 — Gatekeeping audit
+### WSR17 — Gatekeeping Audit
 
 **Sections:** 54, 63. **Inputs:** inclusion criteria, rejection reasons, appeal routes. **Procedure:** Compare decisions across languages and experience levels; invite independent review within agreed boundaries. **Output:** exclusion and appeal report. **Boundary:** No obligation to disclose sensitive identity attributes.
 
-### WSR18 — Pilot comparison sheet
+### WSR18 — Pilot Comparison Sheet
 
 **Sections:** 55–60. **Inputs:** registered protocol, comparison arm, outcome measures. **Procedure:** Retain task denominators, attrition, time budgets and adverse outcomes; report uncertainty and independent review. **Output:** pilot evaluation record. **Boundary:** Do not interpret an uncontrolled pilot as causal proof.
 
-### WSR19 — Stopping condition audit
+### WSR19 — Stopping Condition Audit
 
 **Sections:** 61–66. **Inputs:** benefits, errors, fragmentation, warning needs, budget. **Procedure:** Test whether baseline already suffices, harms emerge or costs exceed approved capacity; record suspension or no-action decisions. **Output:** stop, revise or continue recommendation. **Boundary:** Resource count is not a success criterion.
 
-### WSR20 — Stewardship handover
+### WSR20 — Stewardship Handover
 
 **Sections:** 67–72. **Inputs:** export, permissions, corrections, named roles, review schedule. **Procedure:** Test authorised restoration and independent migration; record residual holds and responsible successor. **Output:** handover and maintenance plan. **Boundary:** No assumption that export guarantees operational continuity.
 
 ## 🧮 Formal Models
 
-### WSR-M01 — Intervention eligibility
+### WSR-M01 — Intervention Eligibility
 
 **Specification:** Define a task-specific defect indicator d in {0,1,unknown}, consequence class h and evidence sufficiency e. Let admissible actions A(d,h,e) exclude actions lacking authority or necessary expertise. If h indicates immediate serious danger, prioritise appropriate warning or professional referral; otherwise choose the least burdensome admissible action expected to address the defect. Unknown d is a reason to investigate, not an automatic eligibility score.
 
@@ -571,7 +573,7 @@ The objective is not to establish an immaculate information environment, nor to 
 
 **Limitations:** Ordinal severity is not a probability; a weighted average cannot override safety or permission boundaries.
 
-### WSR-M02 — Repeated correction versus infrastructure
+### WSR-M02 — Repeated Correction Versus Infrastructure
 
 **Specification:** For horizon T, compare C_reactive = sum over t of n_t × c_t and C_index = F + sum over t of (m_t + r_t + g_t), where n_t is repeated correction count, c_t cost per correction, F setup, m maintenance, r residual correction, g migration or governance costs. Use the same currency and horizon; include unpaid time at an explicitly chosen valuation. Hypothetically 40 corrections at £8 cost £320; setup £120 plus maintenance £100 and residual corrections £60 cost £280, a projected £40 difference.
 
@@ -579,7 +581,7 @@ The objective is not to establish an immaculate information environment, nor to 
 
 **Limitations:** Equal technical adequacy is not guaranteed; do not count labour displaced to another group as eliminated.
 
-### WSR-M03 — Retrieved technical adequacy
+### WSR-M03 — Retrieved Technical Adequacy
 
 **Specification:** For N eligible task attempts, let a_i = 1 only when the retrieved resource satisfies predeclared task-critical criteria within the time budget; otherwise 0, with unknowns separately counted U. Report known successes S, N and U, and bounds S/N to (S+U)/N. For hypothetical N=20, S=12, U=3, bounds are 60–75%. Compare strata and matched task conditions.
 
@@ -587,7 +589,7 @@ The objective is not to establish an immaculate information environment, nor to 
 
 **Limitations:** A binary task endpoint hides partial utility; retain defect and accessibility profiles. No claim of population representativeness.
 
-### WSR-M04 — Distribution of verification labour
+### WSR-M04 — Distribution Of Verification Labour
 
 **Specification:** For group g and activity k record active minutes L_gk, task attempts N_g and optional material cost M_g. Report L_gk/N_g when N_g>0, alongside absolute totals and unpaid versus paid categories. Compare changes across groups rather than only pooled totals. A hypothetical saving of 60 user minutes accompanied by 90 additional curator minutes is redistribution, not net saving.
 
@@ -595,7 +597,7 @@ The objective is not to establish an immaculate information environment, nor to 
 
 **Limitations:** Time is not interchangeable across expertise, disability, or discretionary and compulsory labour; avoid monetising without stated assumptions.
 
-### WSR-M05 — Intervention effectiveness and sustainability
+### WSR-M05 — Intervention Effectiveness And Sustainability
 
 **Specification:** For matched eligible tasks calculate Δ = success proportion under index minus comparison. Report denominator, uncertainty and attrition; separately record maintenance demand D_t and authorised capacity K_t. Continue only if safety and consent conditions hold, benefits justify burden and D_t≤K_t over the agreed review horizon. A negative Δ is an admissible outcome.
 
@@ -603,109 +605,109 @@ The objective is not to establish an immaculate information environment, nor to 
 
 **Limitations:** Observed change is not necessarily causal; novelty, learning and selection effects may explain it. No universal threshold is proposed.
 
-## 🧵 Worked Applications — Hypothetical
+## 🧶 Worked Applications — Hypothetical
 
-### WSR-W01 — Knitting pattern erratum
+### WSR-W01 — Knitting Pattern Erratum
 
 **Hypothetical scenario:** A pattern has two editions and a corrected stitch count is hard to find. **Intervention:** Link the authorised erratum to the affected edition, not the author generally. **Proposed evaluation:** Compare discovery of the corrected version using identical garment tasks. **Boundary:** If the edition cannot be identified, retain uncertainty rather than claim a fix.
 
-### WSR-W02 — Crochet notation
+### WSR-W02 — Crochet Notation
 
 **Hypothetical scenario:** A US and UK stitch term appears identical but denotes different operations. **Intervention:** Add notation system and region fields with a reviewed glossary. **Proposed evaluation:** Check whether users select the correct operation without extra searching. **Boundary:** A glossary is not evidence that every translation is equivalent.
 
-### WSR-W03 — Synthetic sewing instructions
+### WSR-W03 — Synthetic Sewing Instructions
 
 **Hypothetical scenario:** A visually convincing image lacks seam allowance and assembly order. **Intervention:** Classify as inspiration and index independently documented construction resources. **Proposed evaluation:** Assess retrieval of actual construction instructions against the same project brief. **Boundary:** Do not infer author intent or dismiss all generated resources.
 
-### WSR-W04 — Woodworking measurements
+### WSR-W04 — Woodworking Measurements
 
 **Hypothetical scenario:** A cut list uses ambiguous dimensions. **Intervention:** Index the applicable drawing version and documented unit convention; flag unresolved ambiguity. **Proposed evaluation:** Compare correct identification of dimensions on a safe paper task. **Boundary:** Do not require physical cutting to establish a documentation concern.
 
-### WSR-W05 — Electronics repair
+### WSR-W05 — Electronics Repair
 
 **Hypothetical scenario:** A guide omits a safety-relevant qualification. **Intervention:** Suspend affirmative recommendation and route to competent guidance; preserve scoped warning. **Proposed evaluation:** Assess whether users find authoritative safety information without hazardous experimentation. **Boundary:** An alternative listing does not discharge urgent reporting needs.
 
-### WSR-W06 — Material substitution
+### WSR-W06 — Material Substitution
 
 **Hypothetical scenario:** A yarn substitution claim omits gauge and fibre behaviour. **Intervention:** Index swatch conditions and explicitly distinguish tested and suggested substitutes. **Proposed evaluation:** Compare retrieval of conditions needed to assess suitability. **Boundary:** A successful swatch cannot guarantee garment performance.
 
-### WSR-W07 — Missing errata
+### WSR-W07 — Missing Errata
 
 **Hypothetical scenario:** A tutorial links to a deleted correction page. **Intervention:** Locate authorised surviving correction metadata and preserve unresolved components. **Proposed evaluation:** Measure correct version-specific discovery and missing dependency visibility. **Boundary:** Do not reconstruct restricted or missing text as fact.
 
-### WSR-W08 — Multilingual terminology
+### WSR-W08 — Multilingual Terminology
 
 **Hypothetical scenario:** A regional weaving term has no exact English equivalent. **Intervention:** Keep original term, explanatory gloss and disputed mappings separately. **Proposed evaluation:** Compare retrieval by native and translated queries. **Boundary:** Do not impose a single English taxonomy.
 
-### WSR-W09 — Duplicated tutorials
+### WSR-W09 — Duplicated Tutorials
 
 **Hypothetical scenario:** Several copies circulate without clear version attribution. **Intervention:** Record representation relationships and provenance confidence, retaining variants. **Proposed evaluation:** Assess whether users can locate an attributable and current source. **Boundary:** Similarity alone does not establish copying or common authorship.
 
-### WSR-W10 — Safety-critical advice
+### WSR-W10 — Safety-Critical Advice
 
 **Hypothetical scenario:** A hazardous workshop recommendation circulates. **Intervention:** Prioritise evidence-based warning and qualified reporting; index safer alternatives only as supplementary action. **Proposed evaluation:** Review visibility of warning without soliciting hazardous tests. **Boundary:** Do not amplify harmful details or target individuals.
 
-### WSR-W11 — Practitioner directory
+### WSR-W11 — Practitioner Directory
 
 **Hypothetical scenario:** A small group proposes a resource directory for beginners. **Intervention:** Use opt-in stewardship, transparent inclusion and correction routes. **Proposed evaluation:** Assess task completion, accessibility, exclusion and curator burden. **Boundary:** No actual recruitment or permission is presumed.
 
-### WSR-W12 — Independent indexing pilot
+### WSR-W12 — Independent Indexing Pilot
 
 **Hypothetical scenario:** A community considers an exportable metadata-only index. **Intervention:** Specify a matched comparison, fixed budget, export test and stopping criteria. **Proposed evaluation:** Measure adequacy, time, missing outcomes and maintenance capacity. **Boundary:** A small pilot is not proof of general superiority.
 
 ## ⚖️ Counterexamples — Hypothetical
 
-### WSR-C01 — Adequate existing search
+### WSR-C01 — Adequate Existing Search
 
 **Counterexample:** A specialist search reliably retrieves the correct edition. **Required response:** Do not build a competing index merely to increase independence metrics; consider portability separately. **Analytical implication:** A constructive intervention is conditional on evidence, authority, adequacy and continuing capacity; this scenario is not an observed finding.
 
-### WSR-C02 — Inherited error
+### WSR-C02 — Inherited Error
 
 **Counterexample:** A curator copies an outdated correction. **Required response:** Suspend the erroneous record, attach version evidence and propagate a correction. **Analytical implication:** A constructive intervention is conditional on evidence, authority, adequacy and continuing capacity; this scenario is not an observed finding.
 
-### WSR-C03 — Regional exclusion
+### WSR-C03 — Regional Exclusion
 
 **Counterexample:** A directory rejects unfamiliar regional terminology. **Required response:** Retain original terms and route appeal to relevant expertise. **Analytical implication:** A constructive intervention is conditional on evidence, authority, adequacy and continuing capacity; this scenario is not an observed finding.
 
-### WSR-C04 — Fragmented discovery
+### WSR-C04 — Fragmented Discovery
 
 **Counterexample:** Three new directories disagree on identifiers. **Required response:** Test interoperable identity mapping before expanding resource counts. **Analytical implication:** A constructive intervention is conditional on evidence, authority, adequacy and continuing capacity; this scenario is not an observed finding.
 
-### WSR-C05 — Urgent warning
+### WSR-C05 — Urgent Warning
 
 **Counterexample:** A credible serious hazard requires immediate notice. **Required response:** Prioritise proportionate warning and appropriate reporting; do not wait for a directory. **Analytical implication:** A constructive intervention is conditional on evidence, authority, adequacy and continuing capacity; this scenario is not an observed finding.
 
-### WSR-C06 — Maintenance collapse
+### WSR-C06 — Maintenance Collapse
 
 **Counterexample:** A single volunteer can no longer maintain the index. **Required response:** Reduce scope, arrange authorised succession or close with a portable export. **Analytical implication:** A constructive intervention is conditional on evidence, authority, adequacy and continuing capacity; this scenario is not an observed finding.
 
-### WSR-C07 — Misclassified inspiration
+### WSR-C07 — Misclassified Inspiration
 
 **Counterexample:** A decorative image is indexed as instructions. **Required response:** Correct resource type; avoid moral judgement of the creator. **Analytical implication:** A constructive intervention is conditional on evidence, authority, adequacy and continuing capacity; this scenario is not an observed finding.
 
-### WSR-C08 — Unjustified criticism
+### WSR-C08 — Unjustified Criticism
 
 **Counterexample:** A failed construction reflects incompatible materials rather than faulty instructions. **Required response:** Correct the complaint record and preserve the conditions of the attempt. **Analytical implication:** A constructive intervention is conditional on evidence, authority, adequacy and continuing capacity; this scenario is not an observed finding.
 
-### WSR-C09 — Privacy leakage
+### WSR-C09 — Privacy Leakage
 
 **Counterexample:** Metadata reveals a restricted workshop's membership. **Required response:** Remove unnecessary identifying fields and review disclosure permissions. **Analytical implication:** A constructive intervention is conditional on evidence, authority, adequacy and continuing capacity; this scenario is not an observed finding.
 
-### WSR-C10 — Unequal access
+### WSR-C10 — Unequal Access
 
 **Counterexample:** A directory improves desktop search but fails screen-reader navigation. **Required response:** Treat accessibility as a separate outcome; fix or suspend the affected route. **Analytical implication:** A constructive intervention is conditional on evidence, authority, adequacy and continuing capacity; this scenario is not an observed finding.
 
-### WSR-C11 — Labour displacement
+### WSR-C11 — Labour Displacement
 
 **Counterexample:** Users save time while unpaid curators bear growing correction costs. **Required response:** Report distribution, negotiate capacity and reassess sustainability. **Analytical implication:** A constructive intervention is conditional on evidence, authority, adequacy and continuing capacity; this scenario is not an observed finding.
 
-### WSR-C12 — No reliable alternative
+### WSR-C12 — No Reliable Alternative
 
 **Counterexample:** All candidate resources lack an essential dependency. **Required response:** Record a research gap; do not fabricate a substitute or imply completion. **Analytical implication:** A constructive intervention is conditional on evidence, authority, adequacy and continuing capacity; this scenario is not an observed finding.
 
-## 🗃️ Machine-Readable Templates
+## 🧰 Machine-Readable Templates
 
-### WSR-T01 — Defect assessment
+### WSR-T01 — Defect Assessment
 
 Empty fields are unknown, not negative findings. Populate only under appropriate authority.
 
@@ -725,7 +727,7 @@ defect_assessment:
   verification_level: SV00
 ```
 
-### WSR-T02 — Labour diary
+### WSR-T02 — Labour Diary
 
 Empty fields are unknown, not negative findings. Populate only under appropriate authority.
 
@@ -745,7 +747,7 @@ labour_diary:
   verification_level: SV00
 ```
 
-### WSR-T03 — Baseline protocol
+### WSR-T03 — Baseline Protocol
 
 Empty fields are unknown, not negative findings. Populate only under appropriate authority.
 
@@ -765,7 +767,7 @@ baseline_protocol:
   verification_level: SV00
 ```
 
-### WSR-T04 — Intervention decision
+### WSR-T04 — Intervention Decision
 
 Empty fields are unknown, not negative findings. Populate only under appropriate authority.
 
@@ -783,7 +785,7 @@ intervention_decision:
   verification_level: SV00
 ```
 
-### WSR-T05 — Alternative resource
+### WSR-T05 — Alternative Resource
 
 Empty fields are unknown, not negative findings. Populate only under appropriate authority.
 
@@ -803,7 +805,7 @@ alternative_resource:
   verification_level: SV00
 ```
 
-### WSR-T06 — Correction notice
+### WSR-T06 — Correction Notice
 
 Empty fields are unknown, not negative findings. Populate only under appropriate authority.
 
@@ -821,7 +823,7 @@ correction_notice:
   verification_level: SV00
 ```
 
-### WSR-T07 — Consumer warning
+### WSR-T07 — Consumer Warning
 
 Empty fields are unknown, not negative findings. Populate only under appropriate authority.
 
@@ -839,7 +841,7 @@ consumer_warning:
   verification_level: SV00
 ```
 
-### WSR-T08 — Cost comparison
+### WSR-T08 — Cost Comparison
 
 Empty fields are unknown, not negative findings. Populate only under appropriate authority.
 
@@ -858,7 +860,7 @@ cost_comparison:
   verification_level: SV00
 ```
 
-### WSR-T09 — Community governance
+### WSR-T09 — Community Governance
 
 Empty fields are unknown, not negative findings. Populate only under appropriate authority.
 
@@ -876,7 +878,7 @@ community_governance:
   verification_level: SV00
 ```
 
-### WSR-T10 — Pilot evaluation
+### WSR-T10 — Pilot Evaluation
 
 Empty fields are unknown, not negative findings. Populate only under appropriate authority.
 
@@ -896,7 +898,7 @@ pilot_evaluation:
   verification_level: SV00
 ```
 
-### WSR-T11 — Maintenance and exit
+### WSR-T11 — Maintenance And Exit
 
 Empty fields are unknown, not negative findings. Populate only under appropriate authority.
 
@@ -914,7 +916,7 @@ maintenance_and_exit:
   verification_level: SV00
 ```
 
-### WSR-T12 — Research obligation
+### WSR-T12 — Research Obligation
 
 Empty fields are unknown, not negative findings. Populate only under appropriate authority.
 
@@ -932,153 +934,153 @@ research_obligation:
   record_status: proposed_template
 ```
 
-## 🔎 Candidate Source Routes — SV00
+## 🛰️ Candidate Source Routes — SV00
 
-### WSR-S01 — Information retrieval evaluation literature
+### WSR-S01 — Information Retrieval Evaluation Literature
 
 **Candidate scope:** Task-based relevance and retrieval measures. **Recovery task:** Inspect definitions and suitability for technical tasks; distinguish ranked relevance from successful making. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S02 — Information quality research
+### WSR-S02 — Information Quality Research
 
 **Candidate scope:** Accuracy, completeness and contextual fitness. **Recovery task:** Recover competing operational definitions and assessment reliability. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S03 — Human factors and error analysis
+### WSR-S03 — Human Factors And Error Analysis
 
 **Candidate scope:** Technical error and contextual conditions. **Recovery task:** Identify evidence requirements without assuming all failures reflect instructions. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S04 — Research on generated technical content
+### WSR-S04 — Research On Generated Technical Content
 
 **Candidate scope:** Reliability by task and production method. **Recovery task:** Seek controlled comparisons including human-authored controls; avoid prevalence extrapolation. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S05 — Craft notation manuals and glossaries
+### WSR-S05 — Craft Notation Manuals And Glossaries
 
 **Candidate scope:** Regional interpretation. **Recovery task:** Locate authoritative practitioner sources and document scope. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S06 — Technical documentation standards
+### WSR-S06 — Technical Documentation Standards
 
 **Candidate scope:** Dependencies and revision control. **Recovery task:** Identify applicability and edition; standards are not assumed verified. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S07 — Search usability studies
+### WSR-S07 — Search Usability Studies
 
 **Candidate scope:** Search time and friction. **Recovery task:** Recover methods, sampling and measurement limitations. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S08 — Time-use research
+### WSR-S08 — Time-Use Research
 
 **Candidate scope:** Active labour versus elapsed time. **Recovery task:** Inspect diary validity, missing data and burden on participants. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S09 — Maintenance and care labour scholarship
+### WSR-S09 — Maintenance And Care Labour Scholarship
 
 **Candidate scope:** Unrecognised corrective work. **Recovery task:** Distinguish conceptual argument from measured effects in craft communities. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S10 — Material waste and repair research
+### WSR-S10 — Material Waste And Repair Research
 
 **Candidate scope:** Consequences of failed construction. **Recovery task:** Seek task-specific denominators and alternative explanations. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S11 — Accessibility evaluation guidance
+### WSR-S11 — Accessibility Evaluation Guidance
 
 **Candidate scope:** Assistive technology and task access. **Recovery task:** Recover applicable criteria and testing methods. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S12 — Research design texts
+### WSR-S12 — Research Design Texts
 
 **Candidate scope:** Sampling, comparability and bias. **Recovery task:** Identify reproducible task frames and uncertainty methods. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S13 — Search provider documentation
+### WSR-S13 — Search Provider Documentation
 
 **Candidate scope:** Index inclusion and ranking. **Recovery task:** Inspect dated documents; do not infer undisclosed weights. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S14 — Web archive policies
+### WSR-S14 — Web Archive Policies
 
 **Candidate scope:** Historical resource survival. **Recovery task:** Verify scope, consent and capture limitations. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S15 — Correction and errata policies
+### WSR-S15 — Correction And Errata Policies
 
 **Candidate scope:** Version-specific correction. **Recovery task:** Compare publishing practices and correction discoverability. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S16 — Platform governance research
+### WSR-S16 — Platform Governance Research
 
 **Candidate scope:** Correction visibility and incentives. **Recovery task:** Seek evidence distinguishing observed outcomes from inferred intent. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S17 — Attribution and contributor recognition literature
+### WSR-S17 — Attribution And Contributor Recognition Literature
 
 **Candidate scope:** Corrective intellectual labour. **Recovery task:** Recover definitions and counterexamples to ownership inference. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S18 — Consumer complaint guidance
+### WSR-S18 — Consumer Complaint Guidance
 
 **Candidate scope:** Proportionate complaint routes. **Recovery task:** Verify jurisdiction and current official procedures before advice. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S19 — Consumer protection legislation and regulators
+### WSR-S19 — Consumer Protection Legislation And Regulators
 
 **Candidate scope:** Material defects and warnings. **Recovery task:** Recover exact provisions and applicability; specialist review required. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S20 — Product safety regulator guidance
+### WSR-S20 — Product Safety Regulator Guidance
 
 **Candidate scope:** Immediate hazard reporting. **Recovery task:** Identify official escalation channels and applicable scope. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S21 — Harassment and online safety guidance
+### WSR-S21 — Harassment And Online Safety Guidance
 
 **Candidate scope:** Public criticism boundaries. **Recovery task:** Verify jurisdiction-specific distinctions and avoid legal conclusions. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S22 — Independent publishing histories
+### WSR-S22 — Independent Publishing Histories
 
 **Candidate scope:** Community-maintained alternatives. **Recovery task:** Locate documented precedents and failures. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S23 — Library and specialist directory practice
+### WSR-S23 — Library And Specialist Directory Practice
 
 **Candidate scope:** Curated resource selection. **Recovery task:** Compare inclusion, appeals and maintenance methods. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S24 — Metadata interoperability specifications
+### WSR-S24 — Metadata Interoperability Specifications
 
 **Candidate scope:** Portable descriptions and identifiers. **Recovery task:** Inspect versions, implementation requirements and compatibility. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S25 — Provenance specifications
+### WSR-S25 — Provenance Specifications
 
 **Candidate scope:** Representation and claim relationships. **Recovery task:** Assess suitability for version-specific attribution. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S26 — Multilingual vocabulary standards
+### WSR-S26 — Multilingual Vocabulary Standards
 
 **Candidate scope:** Terminology mappings. **Recovery task:** Recover treatment of non-equivalence and language tags. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S27 — Craft community correction histories
+### WSR-S27 — Craft Community Correction Histories
 
 **Candidate scope:** Practitioner precedents. **Recovery task:** Seek authorised public documentation; avoid restricted spaces. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S28 — Economic evaluation methods
+### WSR-S28 — Economic Evaluation Methods
 
 **Candidate scope:** Comparable cost horizons. **Recovery task:** Recover sensitivity analysis and opportunity-cost methods. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S29 — Volunteer governance research
+### WSR-S29 — Volunteer Governance Research
 
 **Candidate scope:** Capacity and succession. **Recovery task:** Seek evidence of sustainability and distributional costs. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S30 — Cooperative stewardship literature
+### WSR-S30 — Cooperative Stewardship Literature
 
 **Candidate scope:** Collective selection and individual authority. **Recovery task:** Assess exit, appeal and minority protections. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S31 — Privacy and data protection authorities
+### WSR-S31 — Privacy And Data Protection Authorities
 
 **Candidate scope:** Metadata and consent. **Recovery task:** Verify applicable law and technical limitations separately. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S32 — Open-source maintenance case studies
+### WSR-S32 — Open-Source Maintenance Case Studies
 
 **Candidate scope:** Distributed corrections and migration. **Recovery task:** Recover documented costs and failure modes. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S33 — Pilot study methodology
+### WSR-S33 — Pilot Study Methodology
 
 **Candidate scope:** Feasibility and comparison design. **Recovery task:** Distinguish exploratory findings from causal inference. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S34 — Reproducibility guidance
+### WSR-S34 — Reproducibility Guidance
 
 **Candidate scope:** Protocol and evidence retention. **Recovery task:** Recover methods compatible with privacy and restricted data. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S35 — Digital preservation and export guidance
+### WSR-S35 — Digital Preservation And Export Guidance
 
 **Candidate scope:** Continuity and restoration. **Recovery task:** Distinguish syntactic export from functional recovery. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-### WSR-S36 — Community archive governance precedents
+### WSR-S36 — Community Archive Governance Precedents
 
 **Candidate scope:** Consent and withdrawal. **Recovery task:** Identify operational constraints and actual enforcement evidence. **Status:** SV00; bibliographic identity and relevant contents not established in this pass.
 
-## 📚 Local Research Obligations — WSRR001–WSRR072
+## 📙 Local Research Obligations — WSRR001–WSRR072
 
 ### WSRR001 — Information Deterioration As An Operational Problem
 
@@ -1370,71 +1372,71 @@ research_obligation:
 
 ## 🛠️ Intervention Requirements — WSRREQ01–WSRREQ20
 
-### WSRREQ01 — Task-specific defect definition
+### WSRREQ01 — Task-Specific Defect Definition
 
 **Inheritance route:** RILREQ19. **Proposed acceptance condition:** A reviewer can identify task, resource version, conditions and alleged defect without relying on aesthetic judgement. **Status:** untested conceptual requirement; no implementation or compliance claim.
 
-### WSRREQ02 — Production-neutral assessment
+### WSRREQ02 — Production-Neutral Assessment
 
 **Inheritance route:** RILREQ19. **Proposed acceptance condition:** Comparable human and generated resources are assessed against the same technical criteria, while provenance remains visible. **Status:** untested conceptual requirement; no implementation or compliance claim.
 
-### WSRREQ03 — Baseline comparability
+### WSRREQ03 — Baseline Comparability
 
 **Inheritance route:** RILREQ18. **Proposed acceptance condition:** Protocol retains dated queries, eligible attempts, missing results and fixed comparison conditions. **Status:** untested conceptual requirement; no implementation or compliance claim.
 
-### WSRREQ04 — Severity and escalation
+### WSRREQ04 — Severity And Escalation
 
 **Inheritance route:** RILREQ19. **Proposed acceptance condition:** Immediate credible hazards route to appropriate warning or qualified assistance without requiring unsafe testing. **Status:** untested conceptual requirement; no implementation or compliance claim.
 
-### WSRREQ05 — Proportionate action
+### WSRREQ05 — Proportionate Action
 
 **Inheritance route:** RILREQ21. **Proposed acceptance condition:** Decision record explains why selected intervention is preferable to simpler alternatives or no action. **Status:** untested conceptual requirement; no implementation or compliance claim.
 
-### WSRREQ06 — Version-specific correction
+### WSRREQ06 — Version-Specific Correction
 
 **Inheritance route:** LCREQ02, LCREQ11. **Proposed acceptance condition:** Correction resolves to applicable version and preserves previous status and unresolved uncertainty. **Status:** untested conceptual requirement; no implementation or compliance claim.
 
-### WSRREQ07 — Independent discovery
+### WSRREQ07 — Independent Discovery
 
 **Inheritance route:** RILREQ24, LCREQ07. **Proposed acceptance condition:** Authorised resource metadata can be retrieved without mandatory reliance on a single commercial provider. **Status:** untested conceptual requirement; no implementation or compliance claim.
 
-### WSRREQ08 — Dependency integrity
+### WSRREQ08 — Dependency Integrity
 
 **Inheritance route:** LCREQ03, LCREQ04. **Proposed acceptance condition:** Required components and unavailable dependencies are distinguishable in retrieval results. **Status:** untested conceptual requirement; no implementation or compliance claim.
 
-### WSRREQ09 — Accessible multilingual discovery
+### WSRREQ09 — Accessible Multilingual Discovery
 
 **Inheritance route:** LCREQ10, LCREQ12. **Proposed acceptance condition:** Equivalent tasks are assessed across selected languages and access needs without forcing false terminology equivalence. **Status:** untested conceptual requirement; no implementation or compliance claim.
 
-### WSRREQ10 — Attribution and claim provenance
+### WSRREQ10 — Attribution And Claim Provenance
 
 **Inheritance route:** LCREQ01, LCREQ02. **Proposed acceptance condition:** Record separates authorship, technical contribution, demonstration and independent validation. **Status:** untested conceptual requirement; no implementation or compliance claim.
 
-### WSRREQ11 — Consumer warning retention
+### WSRREQ11 — Consumer Warning Retention
 
 **Inheritance route:** RILREQ21, LCREQ11. **Proposed acceptance condition:** Scoped warnings remain findable and updated when corrections occur. **Status:** untested conceptual requirement; no implementation or compliance claim.
 
-### WSRREQ12 — Anti-harassment boundary
+### WSRREQ12 — Anti-Harassment Boundary
 
 **Inheritance route:** RILREQ21. **Proposed acceptance condition:** Review excludes unnecessary personal targeting, coercive contact and deceptive manipulation. **Status:** untested conceptual requirement; no implementation or compliance claim.
 
-### WSRREQ13 — Labour accounting
+### WSRREQ13 — Labour Accounting
 
 **Inheritance route:** RILREQ22. **Proposed acceptance condition:** Active search, verification, correction and maintenance effort are recorded separately under consented conditions. **Status:** untested conceptual requirement; no implementation or compliance claim.
 
-### WSRREQ14 — Capacity and sustainability
+### WSRREQ14 — Capacity And Sustainability
 
 **Inheritance route:** RILREQ22, LCREQ15. **Proposed acceptance condition:** Maintenance demand is compared with agreed capacity and documented stopping conditions. **Status:** untested conceptual requirement; no implementation or compliance claim.
 
-### WSRREQ15 — Voluntary participation
+### WSRREQ15 — Voluntary Participation
 
 **Inheritance route:** LCREQ08, LCREQ16. **Proposed acceptance condition:** Permissions are operation-specific; membership or contribution does not authorise unrelated utilisation. **Status:** untested conceptual requirement; no implementation or compliance claim.
 
-### WSRREQ16 — Metadata privacy
+### WSRREQ16 — Metadata Privacy
 
 **Inheritance route:** RILREQ20, LCREQ09. **Proposed acceptance condition:** Disclosure review minimises unnecessary contextual exposure without claiming guaranteed crawler compliance. **Status:** untested conceptual requirement; no implementation or compliance claim.
 
-### WSRREQ17 — Correction propagation
+### WSRREQ17 — Correction Propagation
 
 **Inheritance route:** RILREQ23. **Proposed acceptance condition:** Authorised version-specific notices and acknowledgements can be exchanged while unreachable replicas remain marked. **Status:** untested conceptual requirement; no implementation or compliance claim.
 
@@ -1442,11 +1444,11 @@ research_obligation:
 
 **Inheritance route:** RILREQ21. **Proposed acceptance condition:** Inclusion and correction decisions have transparent criteria and an independent or appropriately separated appeal route. **Status:** untested conceptual requirement; no implementation or compliance claim.
 
-### WSRREQ19 — Evaluation and adverse outcomes
+### WSRREQ19 — Evaluation And Adverse Outcomes
 
 **Inheritance route:** RILREQ18, RILREQ19. **Proposed acceptance condition:** Pilot report preserves comparison denominators, missing outcomes, accessibility and adverse effects; implementation separately authorised. **Status:** untested conceptual requirement; no implementation or compliance claim.
 
-### WSRREQ20 — Portability and exit
+### WSRREQ20 — Portability And Exit
 
 **Inheritance route:** RILREQ24, LCREQ05, LCREQ06, LCREQ13, LCREQ14, LCREQ15. **Proposed acceptance condition:** Authorised export and restoration preserve relevant identities, permissions, corrections and dependencies; gaps and succession costs remain visible. **Status:** untested conceptual requirement; no implementation or compliance claim.
 
@@ -1490,4 +1492,4 @@ information commons, constructive reindexing, craft knowledge, technical adequac
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-31_
+_Last updated: 2027-01-01_
