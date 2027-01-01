@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2027-01-01 05:43:47 UTC_
+_Generated on 2027-01-01 13:55:26 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -4861,9 +4861,13 @@ _Generated on 2027-01-01 05:43:47 UTC_
           - [`🧵_historical_continuity_and_contemporary_distinctions.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⛓️‍💥_Liberation/🧵_historical_continuity_and_contemporary_distinctions.md)
           - [`🫂_children_parents_families_and_communities.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⛓️‍💥_Liberation/🫂_children_parents_families_and_communities.md)
         - [**🌱_Renewal/**](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/🌱_Renewal/)
+          - [**🗺️_Constructive_Civic_Technology/**](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/🌱_Renewal/🗺️_Constructive_Civic_Technology/)
+            - [`notes.txt`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/🌱_Renewal/🗺️_Constructive_Civic_Technology/notes.txt)
           - [**🤖_Feed_Your_Robot/**](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/🌱_Renewal/🤖_Feed_Your_Robot/)
             - [`README.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/🌱_Renewal/🤖_Feed_Your_Robot/README.md)
             - [`notes.txt`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/🌱_Renewal/🤖_Feed_Your_Robot/notes.txt)
+          - [**🧬_Emerging_Criminal_And_Technological_Risks/**](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/🌱_Renewal/🧬_Emerging_Criminal_And_Technological_Risks/)
+            - [`notes.txt`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/🌱_Renewal/🧬_Emerging_Criminal_And_Technological_Risks/notes.txt)
           - [`notes.txt`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/🌱_Renewal/notes.txt)
           - [`📹_visibility_detection_and_intervention.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/🌱_Renewal/📹_visibility_detection_and_intervention.md)
           - [`📼_blm_response_and_proxy_fracture.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/🌱_Renewal/📼_blm_response_and_proxy_fracture.md)
