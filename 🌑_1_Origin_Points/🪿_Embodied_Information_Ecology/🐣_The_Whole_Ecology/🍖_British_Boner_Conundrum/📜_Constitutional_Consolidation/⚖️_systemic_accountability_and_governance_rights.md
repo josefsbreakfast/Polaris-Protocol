@@ -1,46 +1,112 @@
-# ⚖️ Systemic accountability and governance rights
-**First created:** 2026-12-27 | **Last updated:** 2026-12-27
-*CP26–CP29 — provisional manuscript integration.*
+# ⚖️ Systemic Accountability And Governance Rights
+**First created:** 2026-12-27 | **Last updated:** 2027-01-01
+*CP26–CP29 — complaints, institutional learning and the boundaries of public governance rights.*
 
 ---
 
 ## 🛰️ Orientation
-Condensed from the recorded research batches. Source-specific findings are research leads pending inspection of original documents; earlier claims of direct authentication are not independently confirmed here.
+
+Accountability is not exhausted by answering individual complaints. A public institution must also be capable of recognising recurring problems, investigating their causes and learning from the consequences of its decisions. This manuscript develops that proposition without assuming that the BBC has failed to perform those functions.
+
+The original repository manuscript has been recovered for revision. Its numerical and legal findings remain inherited research leads where primary-source authentication is outstanding. CC-R04 and CC-R05 supply the bounded analytical framework; neither constitutes certification of the underlying evidence.
 
 ## 🧿 Complaints And Regulatory Remit
-BBC First generally provides internal consideration before qualifying escalation to Ofcom; exceptions and deadlines depend on the complaint category. Fairness/privacy complaints may follow a different route. Check Framework Agreement clauses 56–57, current complaints framework and Ofcom procedures. Own-initiative regulatory investigation is not general jurisdiction over institutional strategy.
+
+BBC First generally requires internal consideration before qualifying escalation to Ofcom. Fairness and privacy complaints may follow different procedures. The applicable category, deadline, escalation conditions and exceptions must be established from the operative instruments, rather than inferred from the existence of a complaints service.
+
+Framework Agreement clauses 56–57 and Charter Articles 44–49 and 51 are source leads for the regulatory architecture. A duty to have regard to public interests is not necessarily an independently enforceable regulatory requirement. Own-initiative investigation does not confer unrestricted jurisdiction over institutional strategy.
+
+| Domain | Accountability question | Boundary |
+|---|---|---|
+| Editorial | Were applicable content standards met? | No direction of journalistic conclusions |
+| Administrative | Was the process accessible, fair and timely? | Distinguish handling from substantive findings |
+| Strategic | Were public consequences considered? | Board judgement and applicable duties |
+| Commercial | Were relevant trading and competition rules met? | Operative regulatory scope |
+| Constitutional | Were powers exercised consistently with obligations? | Case-specific legal routes |
+
+These domains overlap. Referral between them should preserve the substance of a concern rather than require a complainant to determine the correct legal classification unaided. This is a proposed design principle, not an assertion of an existing duty to provide such referrals.
 
 ## 🔬 Independent Sampling
-Batch F reported a December 2025 amendment requiring sampling of final ECU complaints not escalated to Ofcom, a protocol dated 2 July 2026 and a first review of April–June 2026. Reported sample: 25%, nine cases (six accuracy/impartiality, three harm/offence), none warranting further investigation. Reported exclusions: fairness/privacy, World Service, already escalated cases and initially online material. Verify the instrument, protocol, denominator and annex. Preserve the negative result if confirmed; substantive review is distinct from administrative handling and does not cover earlier attrition.
 
-## 📊 Performance Leads
-Reported 2024/25 and 2025/26 Stage 1 volumes: 160,465 and 193,207 (+20.4%); Stage 1a timeliness 95% and 94% (target 93%); Stage 2 timeliness 89% and 85% (target 80%). Reported ECU cases 691 and breaches 48 (simple ratio 6.9%, not necessarily case-level uphold rate). Verify definitions. These are not linked cohorts; volume does not establish deterioration.
+Batch F recorded a December 2025 amendment concerning sampling of final ECU complaints not escalated to Ofcom, a protocol dated 2 July 2026 and a first review covering April–June 2026. The reported sample was 25%, comprising nine cases: six accuracy or impartiality cases and three harm or offence cases. None reportedly warranted further investigation.
 
-## ⚖️ Funding And Governance
-Charter Article 1(2) identifies Board members as corporate members; Article 10 includes licence fee payers; Communications Act 2003 s365 concerns fees. Compulsory funding does not confer shares, Board votes or veto rights. Accountability operates through financial audit, constitutional duties, regulatory oversight, engagement, transparency and applicable remedies.
+Reported exclusions include fairness and privacy, World Service, already escalated cases and material initially published online. The instrument, protocol, eligible population, sampling method and annex require authentication. Preserve the negative finding if confirmed. A review of eligible final complaints cannot by itself measure earlier attrition, barriers to access or administrative handling across all complaint categories.
+
+## 📊 Performance And Measurement
+
+| Inherited measure | 2024/25 | 2025/26 | Interpretation boundary |
+|---|---:|---:|---|
+| Stage 1 volumes | 160,465 | 193,207 | Approximately 20.4% increase; not unique people |
+| Stage 1a timeliness | 95% | 94% | Reported target 93% |
+| Stage 2 timeliness | 89% | 85% | Reported target 80% |
+
+The original manuscript also records 691 ECU cases and 48 breaches. Their simple ratio is approximately 6.9%; it is not necessarily a case-level uphold rate. All figures require verification of scope, period and unit. The tables do not represent linked cohorts. Do not divide successive stages to estimate attrition without evidence that the numerator belongs to the denominator.
+
+A rise in complaints may reflect dissatisfaction, increased awareness, changing access, organised campaigns or changes in recording practice. A fall may reflect improvement, withdrawal, inaccessible procedures or changes in demand. Neither direction alone establishes institutional performance.
+
+A proposed linked-cohort schedule would record entry category, eligible population, accessibility needs where voluntarily disclosed, processing time, disposition, escalation eligibility, escalation outcome, remedy and subsequent recurrence. Use privacy-preserving aggregation, suppress unsafe small cells and distinguish missing data from negative findings. Do not require unnecessary disclosure of sensitive personal information.
+
+## ⚖️ Funding And Governance Rights
+
+Charter Article 1(2) identifies Board members as corporate members; Article 10 includes licence fee payers in the public-interest architecture; Communications Act 2003 section 365 concerns fees. Exact operative provisions remain protected verification tasks.
+
+Compulsory funding does not itself confer individual shares, Board votes, proprietary interests or veto rights. Equally, the absence of individual ownership does not eliminate the democratic interest in stewardship of public resources. Distinguish legal title, funding obligations, public purpose, participation, enforceable rights and proposed governance powers.
+
+Existing accountability routes include financial audit, constitutional duties, applicable regulatory oversight, engagement, transparency and legal remedies. Their effectiveness requires evidence of actual operation. Proposed representative councils, deliberative assemblies and an administrative ombudsman are examined in the participatory governance node; they are not existing statutory entitlements.
 
 ## 🛠️ Systemic Learning
-Aggregate credible recurring concerns, assess severity, disproportionality, persistence, common causes and alternative explanations; distinguish individual remedy from prevention and verify outcomes. Complaint volume alone is not evidence of breach. The reported White Paper public-trust intervention threshold and direct commercial complaint handling are proposals, not current law. Route CP-E045, 046, 055, 056, 057, 171, 196–198. Recover linked cohorts and precise enforceable requirements.
+
+A proposed systemic review procedure should:
+
+1. Identify recurring concerns while retaining the original complaint categories and provenance.
+2. Assess severity, persistence, disproportionality and credible corroboration, including serious isolated concerns.
+3. Examine common mechanisms and alternative explanations; organised volume alone is insufficient.
+4. Establish jurisdiction and refer matters outside it without claiming authority that does not exist.
+5. Separate individual redress from preventive institutional change.
+6. Record reasons, responsible decision-makers, proportionate remedies and implementation dates.
+7. Evaluate recurrence and unintended consequences, including effects on editorial independence.
+
+A complaint may be resolved individually while a wider problem persists. Conversely, recurring complaints need not establish a common defect. Systemic findings require evidence of the mechanism, affected population and relevant obligations. Protect complainants and staff against unnecessary disclosure, and provide fair opportunities to respond to material findings.
+
+## 🏛️ Reform And Evidence Boundaries
+
+The inherited December 2026 White Paper leads include a public-trust intervention threshold and direct commercial complaint handling. These remain proposals pending authentication and implementation. Their eventual wording, jurisdiction, commencement, procedural protections and interaction with existing remedies require separate assessment.
+
+Preserve CP-E045, E046, E055, E056, E057, E171 and E196–198. E198 is an annex-level reference within the E055 source family, not necessarily an independent publication. Retain the eight CC-R04 and ten CC-R05 holds in the outstanding research register, especially operative licence requirements, Article 10 enforceability, sampling and linked cohorts, accessibility, alternative redress and decision-level influence. No finding of systemic complaint suppression, unlawful conduct or deliberate exclusion is established by this pass.
 
 ---
 
 ## 🌌 Constellations
-🏛️ ⚖️ 🧿 🛰️ — constitutional accountability and public information.
+🏛️ ⚖️ 🧿 🛰️ — constitutional accountability, institutional learning and public information.
+
+---
 
 ## ✨ Stardust
-public broadcasting, constitutional governance, public value, institutional accountability, CP26–CP29
+public broadcasting, constitutional governance, systemic complaints, institutional learning, public value, governance rights
+
+---
 
 ## 🏮 Footer
-*⚖️ Systemic accountability and governance rights* is a living node of the **Polaris Protocol**.
+*⚖️ Systemic Accountability And Governance Rights* is a living node of the **Polaris Protocol**. It contributes to the archive through constitutional analysis and evidence routing.
 
 > 📡 Cross-references:
 >
-> - [Constitutional parent](./📜_the_constitutional_position_of_the_bbc.md)
-> - [Evidence register](./📚_constitutional_evidence_register.md)
-> - [Outstanding research](./📋_outstanding_constitutional_research.md)
+> - [📜 The Constitutional Position Of The BBC](./📜_the_constitutional_position_of_the_bbc.md) — *Constitutional synthesis.*
+> - [👥 Public Engagement And Audience Representation](./👥_public_engagement_and_audience_representation.md) — *Participation and influence.*
+> - [🏛️ Participatory Governance And Editorial Independence](./🏛️_participatory_governance_and_editorial_independence.md) — *Proposed accountability mechanisms.*
+> - [⚖️ Transaction Validity And Legal Remedies](./⚖️_transaction_validity_and_legal_remedies.md) — *Legal boundaries and remedies.*
+> - [📚 Constitutional Evidence Register](./📚_constitutional_evidence_register.md) — *Source provenance.*
+> - [📋 Outstanding Constitutional Research](./📋_outstanding_constitutional_research.md) — *Protected obligations.*
 >
-> 🏮 Return To: [Constitutional parent](./📜_the_constitutional_position_of_the_bbc.md)
+> 🏮 Return To:
+>
+> - [Constitutional Consolidation](./README.md) — *1up*
+> - [British Boner Conundrum](../README.md) — *2up*
+> - [The Whole Ecology](../../README.md) — *3up*
+> - [Embodied Information Ecology](../../../README.md) — *4up*
+> - [Origin Points](../../../../README.md) — *5up*
+> - [Polaris Protocol — Root](../../../../../README.md) — *root*
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-27_
+_Last updated: 2027-01-01_

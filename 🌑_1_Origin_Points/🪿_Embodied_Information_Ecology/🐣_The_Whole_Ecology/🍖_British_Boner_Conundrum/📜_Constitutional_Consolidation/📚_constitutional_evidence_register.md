@@ -1,16 +1,29 @@
-# 📚 Constitutional evidence register  
-**First created:** 2026-12-27 | **Last updated:** 2026-12-27  
-*Provisional source routing and legacy identifier preservation.*
+# 📚 Constitutional Evidence Register
+**First created:** 2026-12-27 | **Last updated:** 2027-01-01
+*Permanent identifier preservation, source provenance and claim-level verification across CP01–CP35.*
 
 ---
 
 ## 🛰️ Orientation
-Provisional foundation manuscript prepared from the recorded research checkpoint. Original source records and existing repository files were not available for full comparison. Earlier findings are retained as research leads where direct authentication is outstanding; this draft must not be treated as a verified replacement for existing material.
 
----
+This register consolidates the inherited constitutional evidence allocations and the bounded CC-R01–R07 editorial programme. The original repository register has been recovered and inspected. Recovery of the register is not recovery or authentication of every document to which it refers. Earlier reports of source inspection are not treated as independent verification where the underlying retrieval record is unavailable.
 
-## 🧿 Register status
-187 identifiers were allocated in earlier research. This is not a count of authenticated or unique sources. The original CP-E001–044 records are unavailable; no identifiers are retired. Earlier citation handles are not independently verified in this checkpoint.
+## 🧿 Current Register Status
+
+| Measure | Disposition |
+|---|---|
+| Permanent allocations | CP-E001–207 |
+| Missing original records | CP-E001–044 |
+| Candidate aliases | 24 |
+| Confirmed retired identifiers | 0 |
+| Next available identifier | CP-E208 |
+| Certified historical task closures | 0 |
+
+The 207 allocations are neither a unique-document count nor an authenticated-source count. No new identifiers are allocated in this pass. The historical counts of 187 and 192 are superseded for allocation purposes, not erased from the provenance history.
+
+## 🗝️ Candidate Canonical Records
+
+All identifiers below carry the CP- prefix. Canonical status remains provisional until edition and passage comparison.
 
 | Candidate canonical ID | Document | Candidate aliases |
 |---|---|---|
@@ -24,12 +37,13 @@ Provisional foundation manuscript prepared from the recorded research checkpoint
 | E066 | NAO savings and reinvestment | E116, E165, E168, E169 |
 | E067 | NAO departmental overview | E166 |
 
-The table contains 24 candidate aliases. Preserve provision-level provenance; verify editions and supporting documents before merging.
+Preserve provision-level provenance, publication dates and edition-specific amendments. A common title does not establish identical content. E198 is a child record of E055, not an additional candidate alias. E205 is explanatory material, not the statutory text.
 
-## 🛰️ Remaining identifier ranges
+## 📋 Allocation History
+
 | Range | Recorded subject |
 |---|---|
-| E001–044 | Initial constitutional research; recover original register |
+| E001–044 | Initial constitutional research; original records unavailable |
 | E045–056 | Public functions |
 | E057–070 | Funding and independence |
 | E071–086 | Semantic interference and law |
@@ -42,28 +56,24 @@ The table contains 24 candidate aliases. Preserve provision-level provenance; ve
 | E174–179 | Democratic and cultural gap check |
 | E180–186 | Digital regulation and empirical toolkit |
 | E187 | Public dialogue on funding models |
+| E188–192 | Commercial regulation and separation |
+| E193–207 | Engagement, complaints, public value and participation |
 
-Next available identifier: CP-E188. Recover exact titles, URLs, dates, page/section locators and source copies before final closure. No new evidence identifiers allocated here.
+### Capital Protection Addendum
 
----
+| ID | Provisional source lead |
+|---|---|
+| CP-E188 | Ofcom commercial overview |
+| CP-E189 | Ofcom materiality |
+| CP-E190 | Consolidated trading and separation |
+| CP-E191 | Updated guidance |
+| CP-E192 | Merger commitments |
 
-## 🛰️ Checkpoint 02 — Capital Protection
+These descriptions preserve the inherited sequence; exact titles, versions, URLs and correspondence to individual identifiers require recovery. Article 52(6), clauses 69 and 72, statutory remedies, clause 53, case law and actual transaction contracts remain verification obligations.
 
-CP12–CP22 have received initial passes; no final closures are claimed. CP-E188–192 are provisional Ofcom source leads (commercial overview, materiality, consolidated trading and separation, updated guidance, merger commitments); exact versions and URLs require recovery. CP-E193 remains next. Article 52(6), clauses 69 and 72, and statutory remedies require publication-level verification; case law, clause 53, actual contracts and cumulative indicators remain outstanding. Next: Batch E, CP23–25.
+### Engagement And Accountability Addendum
 
-- [⚖️ Corporate powers and commercialisation](./⚖️_corporate_powers_and_commercialisation.md) — CP12–CP14.
-- [🧬 Institutional capital and capability transfers](./🧬_institutional_capital_and_capability_transfers.md) — CP13, CP15–CP16, CP19.
-- [⚖️ Transaction validity and legal remedies](./⚖️_transaction_validity_and_legal_remedies.md) — CP17, CP21.
-- [📉 Cumulative depletion and practical irreversibility](./📉_cumulative_depletion_and_practical_irreversibility.md) — CP18, CP15.
-- [🛠️ Preventative constitutional safeguards](./🛠️_preventative_constitutional_safeguards.md) — CP20, CP22.
-
----
-
-## 📚 Checkpoint 03 — Evidence Addendum
-
-207 allocated identifiers; next CP-E208. All entries below are provisional leads, not newly authenticated sources. Recover exact editions, URLs and passages; no IDs retired. Earlier checkpoint counts are historical.
-
-| ID | Source lead |
+| ID | Provisional source lead |
 |---|---|
 | CP-E193 | BBC Trust Audience Councils Protocol 2016 |
 | CP-E194 | BBC annual report 2006/07 pp25,35 |
@@ -81,31 +91,70 @@ CP12–CP22 have received initial passes; no final closures are claimed. CP-E188
 | CP-E206 | Welsh Ombudsman stand-alone own-initiative investigations |
 | CP-E207 | Cwm Taf Morgannwg investigation 202509422 |
 
-Existing IDs E045, E046, E047, E055, E056, E057, E066, E167 and E171 reused. E198 is a child of E055; E205 is not the statutory text.
+Existing IDs E045, E046, E047, E055, E056, E057, E066, E167 and E171 remain reusable. E195 is the engagement-page lead, not independent corroboration of complaint figures.
+
+## ⚖️ Claim-Level Routing
+
+| Family | Claim boundary | Principal inherited leads |
+|---|---|---|
+| CF01 | Corporate existence versus individual ownership | E045, E046, E057 |
+| CF02 | Public purposes versus demonstrated outcomes | E045, E049, E052, E201 |
+| CF03 | Formal independence versus financial dependence | E045, E046, E066, E067 |
+| CF04 | Corporate capacity versus compliance and competition | E045, E046, E188–192 |
+| CF05 | Savings versus cumulative depletion | E066, E167, transaction dossiers |
+| CF06 | Breach versus validity, remedy and restoration | E045, E046, statutory and case-law leads |
+| CF07 | Semantic coexistence versus causal interference | E071–086, E180–186, SI register |
+| CF08 | Reach versus representation and influence | E055, E193–195, E199–203 |
+| CF09 | Accountability versus editorial direction | E045, E046, E196–198, E202–207 |
+| CF10 | Permanent existence versus functional continuity | E056, E105–136, IS and NV registers |
+
+These are editorial routing families, not new evidence allocations. Source references identify where verification should begin; they do not certify every proposition in the corresponding manuscript.
+
+## 🔬 Verification Protocol
+
+For each recovered record retain its permanent ID, exact title, issuing body, publication and effective dates, edition, original locator, passage or table reference, retrieval date, preserved copy or hash where available, supported claim, limitations and relationships to other records. Record amendments and commencement separately. For empirical claims retain the population, denominator, measurement period, unit, method and uncertainty. Preserve negative findings and competing explanations.
+
+Use the following proposed record states independently of historical task completion:
+
+| State | Meaning |
+|---|---|
+| Missing | Original allocation exists but its record is unavailable |
+| Lead | Source description or locator survives |
+| Recovered | Exact document or edition has been obtained |
+| Passage Checked | Relevant text or data has been inspected and located |
+| Claim Assessed | Support, limitations and contrary evidence have been evaluated |
+
+Do not promote a record solely because a previous manuscript reported authentication. No blanket promotion is made here. The current Charter, Agreement and successor-policy leads require edition-specific confirmation; proposed reform is not operative law. Comparative material is not domestic authority. Constructed semantic tests are not observed platform behaviour.
+
+## 🛰️ Checkpoint 04 — Bounded Consolidation
+
+The previous checkpoints recorded 187 allocations, then five commercial leads through E192, then fifteen engagement and accountability leads through E207. CC-R01–R07 addressed 28 editorial requirements without creating additional evidence IDs or certifying historical closures. The 51 numbered holds remain undeduplicated and are routed through the outstanding research register. Original CP02 coverage remains partial. Cross-programme evidence must retain its originating identifiers and must not be added to the constitutional total as if independently acquired.
 
 ---
 
 ## 🌌 Constellations
 🏛️ ⚖️ 🧿 🛰️ — public information, institutional continuity and evidential integrity.
 
----
-
 ## ✨ Stardust
 public broadcasting, constitutional governance, public value, institutional continuity, evidence verification
 
----
-
 ## 🏮 Footer
-*📚 Constitutional evidence register* is a living node of the **Polaris Protocol**. It consolidates constitutional research while preserving unresolved verification obligations.
+*📚 Constitutional Evidence Register* is a living node of the **Polaris Protocol**. It consolidates constitutional research while preserving unresolved verification obligations.
 
 > 📡 Cross-references:
 >
-> - [📜 The constitutional position of the BBC](./📜_the_constitutional_position_of_the_bbc.md) — *CP01–CP11 and CP-GC01–08: provisional constitutional synthesis.*
-> - [📋 Outstanding constitutional research](./📋_outstanding_constitutional_research.md) — *Bounded task register and next execution checkpoint.*
+> - [📜 The Constitutional Position Of The BBC](./📜_the_constitutional_position_of_the_bbc.md)
+> - [📋 Outstanding Constitutional Research](./📋_outstanding_constitutional_research.md)
+> - [🧿 Constitutional Position Assessment](./🧿_constitutional_position_assessment.md)
+> - [⚖️ Corporate Powers And Commercialisation](./⚖️_corporate_powers_and_commercialisation.md)
+> - [🧬 Institutional Capital And Capability Transfers](./🧬_institutional_capital_and_capability_transfers.md)
+> - [⚖️ Transaction Validity And Legal Remedies](./⚖️_transaction_validity_and_legal_remedies.md)
+> - [📉 Cumulative Depletion And Practical Irreversibility](./📉_cumulative_depletion_and_practical_irreversibility.md)
+> - [🛠️ Preventative Constitutional Safeguards](./🛠️_preventative_constitutional_safeguards.md)
 >
 > 🏮 Return To:
 >
-> - [Constitutional cluster](./README.md) — *1up*
+> - [Constitutional Consolidation](./README.md) — *1up*
 > - [British Boner Conundrum](../README.md) — *2up*
 > - [The Whole Ecology](../../README.md) — *3up*
 > - [Embodied Information Ecology](../../../README.md) — *4up*
@@ -114,4 +163,4 @@ public broadcasting, constitutional governance, public value, institutional cont
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-27_
+_Last updated: 2027-01-01_
