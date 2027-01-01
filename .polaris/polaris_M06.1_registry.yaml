@@ -1,0 +1,2984 @@
+allocation: M06.1
+status: verified_explicit_holds
+sources:
+- id: HS
+  file: _house_style.md.txt
+  version: '1.9'
+  updated: '2026-09-07'
+  sha256: a2c5449e238213bd66e77a94c709b67c57c22e4a05750a748bc162015c3e7521
+  bytes: 9861
+  path: 🏮_Admin_Nest/🏮_Admin_Kit/🔮_house_style.md
+  blob_sha: abaf35e13829c58e04df8110dac792dd5427ad9d
+  revision: 752b45462893ece0fc09802806e11d7272e09d63
+  byte_match: true
+- id: TN
+  file: _template_node.md.txt
+  updated: '2026-09-07'
+  sha256: 12576882d6a98425d9b8386c546cbe6b21cc6276f11e94f4babab37a9ac9c782
+  bytes: 1486
+  path: 🏮_Admin_Nest/🏮_Admin_Kit/🐝_template_node.md
+  blob_sha: 8c13437ca68ef439c475adf1f8fc5d176ae3c70d
+  revision: 752b45462893ece0fc09802806e11d7272e09d63
+  byte_match: true
+- id: VP
+  file: _visual_palette.md.txt
+  updated: '2026-02-22'
+  sha256: 1ead8321d12992f0d84a25fa7c632e8909f3d0c751fc99ccf7843644a5f681a8
+  bytes: 1417
+  path: 🏮_Admin_Nest/🏮_Admin_Kit/🧿_visual_palette.md
+  blob_sha: f9f1d1cbefa483e1039ac0af9e0e6dfa1e90b39b
+  revision: 752b45462893ece0fc09802806e11d7272e09d63
+  byte_match: true
+- id: SOP
+  file: ️_protocol_integrity_sop.md.txt
+  updated: '2026-02-22'
+  sha256: 1a98390f043a52fb3d8786be0a338b73cda8d747be83f23ca618eb906126d346
+  bytes: 4016
+  path: 🏮_Admin_Nest/🏮_Admin_Kit/☔️_protocol_integrity_sop.md
+  blob_sha: ef3c9a28044d9e3b3c419b514c21fd9195b879e0
+  revision: 752b45462893ece0fc09802806e11d7272e09d63
+  byte_match: true
+- id: VF
+  file: ️_polaris_drafting_rules_survivor_voice_fidelity.md.txt
+  updated: '2026-02-22'
+  sha256: 01d7dbc44edbf683a694bf49dc5810888be880211008ceb9bb5e9e2af8b34144
+  bytes: 2175
+  path: 🏮_Admin_Nest/🏮_Admin_Kit/🎛️_polaris_drafting_rules_survivor_voice_fidelity.md
+  blob_sha: dfdd72f964581fbf1e1f84bbbcef4f8c9a78747b
+  revision: 752b45462893ece0fc09802806e11d7272e09d63
+  byte_match: true
+- id: WTG
+  path: 🏮_Admin_Nest/🏮_Admin_Kit/🏮_where_to_go.md
+  blob_sha: b928dc4faf7e68c46e8a2e1a838a91322b4c2111
+  revision: 752b45462893ece0fc09802806e11d7272e09d63
+  coverage: full connector text inspected; raw bytes not retained
+- id: BUG
+  path: 🏮_Admin_Nest/🏮_Admin_Kit/🪄_branding_usage_guide.md
+  blob_sha: 6dda97c74ca1226819f649073a36d5989f274685
+  revision: 752b45462893ece0fc09802806e11d7272e09d63
+  coverage: full connector text inspected; raw bytes not retained
+- id: SCF
+  path: 🏮_Admin_Nest/🏮_Admin_Kit/🪜_scaffolding_mode_for_low_energy_writing.md
+  blob_sha: 6aac6d6b4a948500e2de3f91729d7eeca1a5fa64
+  revision: 752b45462893ece0fc09802806e11d7272e09d63
+  coverage: full connector text inspected; raw bytes not retained
+records:
+- id: HS-NAME-01
+  source: HS
+  lines:
+  - 10
+  - 20
+  force: mandatory
+  assessment: deterministic
+  obligation: Emoji prefix, snake_case, lowercase, .md extension
+  source_excerpt: "All filenames must follow the pattern:\n\n```text\nEMOJI_snake_case.md\n\
+    ```\n\n### Rules  \n- Begin with an **emoji prefix** for category.  \n- Use a\
+    \ short descriptive title in **snake_case**.  \n- Use lowercase only.  \n- End\
+    \ with the `.md` extension.  "
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-NAME-02
+  source: HS
+  lines:
+  - 17
+  - 18
+  force: mandatory
+  assessment: contextual
+  obligation: Category prefix and short descriptive title
+  source_excerpt: "- Begin with an **emoji prefix** for category.  \n- Use a short\
+    \ descriptive title in **snake_case**.  "
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-NAME-03
+  source: HS
+  lines:
+  - 22
+  - 26
+  force: mandatory
+  assessment: deterministic
+  obligation: No spaces, extra punctuation, random capitals or decorative symbols
+    beyond prefix
+  source_excerpt: "### Restrictions  \n- No spaces.  \n- No extra punctuation other\
+    \ than underscores.  \n- No random capitals.  \n- No decorative symbols beyond\
+    \ the emoji prefix.  "
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-NAME-04
+  source: HS
+  lines:
+  - 28
+  - 32
+  force: conditional
+  assessment: contextual
+  obligation: Dates only for dated Field Logs or evidence sequences
+  source_excerpt: "### Dates  \nDo not include dates in filenames unless:\n\n- the\
+    \ file is a Field Log tied to a specific date, or  \n- the filename itself denotes\
+    \ a dated evidence sequence."
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-NAME-05
+  source: HS
+  lines:
+  - 34
+  - 42
+  force: example
+  assessment: deterministic
+  obligation: Retain filename examples including hyphenated date
+  source_excerpt: "### Examples  \n\n```text\n\U0001F9EC_cloneproof.md\n\U0001F6F0\
+    ️_metadata_ghosts_2025-08-12.md\n⚖️_containment_contract_trace.md\n```\n\n---"
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-ROUTE-01
+  source: HS
+  lines:
+  - 48
+  - 49
+  force: expected
+  assessment: contextual
+  obligation: 'Big Picture Protocols: systemic analysis'
+  source_excerpt: "- **Big_Picture_Protocols/**  \n  Structural / systemic analysis,\
+    \ diagnostics, governance theory, pattern mapping."
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-ROUTE-02
+  source: HS
+  lines:
+  - 51
+  - 52
+  force: expected
+  assessment: contextual
+  obligation: 'Survivor Tools: practical guidance'
+  source_excerpt: "- **Survivor_Tools/**  \n  Practical guidance, countermeasures,\
+    \ navigation aids, resilience tooling."
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-ROUTE-03
+  source: HS
+  lines:
+  - 54
+  - 55
+  force: expected
+  assessment: contextual
+  obligation: 'Field Logs: dated evidence'
+  source_excerpt: "- **Field_Logs/**  \n  Dated evidence logs, forensic documentation,\
+    \ screenshots, CSVs, plots."
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-ROUTE-04
+  source: HS
+  lines:
+  - 57
+  - 58
+  force: expected
+  assessment: contextual
+  obligation: 'Containment Scripts: suppression patterns'
+  source_excerpt: "- **Containment_Scripts/**  \n  Platform suppression patterns,\
+    \ visibility manipulation methods, behavioural governance."
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-ROUTE-05
+  source: HS
+  lines:
+  - 60
+  - 61
+  force: expected
+  assessment: contextual
+  obligation: 'SCP-VoiceX Casefiles: testimony and archive'
+  source_excerpt: "- **SCP-VoiceX_Casefiles/**  \n  Personal testimony, filings, chronology,\
+    \ archive material."
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-ROUTE-06
+  source: HS
+  lines:
+  - 63
+  - 64
+  force: expected
+  assessment: contextual
+  obligation: 'Admin Kit: governance infrastructure'
+  source_excerpt: "- **Admin_Kit/**  \n  House style, templates, trackers, routing\
+    \ logic, scaffolding infrastructure."
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-STRUCT-01
+  source: HS
+  lines:
+  - 68
+  - 71
+  force: expected
+  assessment: deterministic
+  obligation: Modular multiple H2 sections
+  source_excerpt: "## 3. **Document Structure**  \n\nPolaris nodes are modular documents.\
+    \  \nFiles are expected to use multiple H2 sections to organise material clearly."
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-STRUCT-02
+  source: HS
+  lines:
+  - 77
+  - 81
+  force: mandatory
+  assessment: deterministic
+  obligation: Opening H1, metadata, one-line italic summary
+  source_excerpt: 'Each file begins with:
+
+
+    - an H1 title,
+
+    - metadata,
+
+    - and a one-line italic summary.'
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-STRUCT-03
+  source: HS
+  lines:
+  - 85
+  - 87
+  force: mandatory
+  assessment: deterministic
+  obligation: H1 emoji prefix
+  source_excerpt: "- H1 must contain:\n  - emoji prefix,\n  - title in Sentence Case."
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-STRUCT-04
+  source: HS
+  lines:
+  - 85
+  - 87
+  force: mandatory
+  assessment: contextual
+  obligation: Sentence Case title
+  source_excerpt: "- H1 must contain:\n  - emoji prefix,\n  - title in Sentence Case."
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-STRUCT-05
+  source: HS
+  lines:
+  - 89
+  - 96
+  force: mandatory
+  assessment: deterministic
+  obligation: Exact metadata format and single italic scope line
+  source_excerpt: "- Metadata line format:\n\n```markdown\n**First created:** YYYY-MM-DD\
+    \ | **Last updated:** YYYY-MM-DD\n```\n\n- Follow with:\n  - a single italic one-line\
+    \ scope summary."
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-STRUCT-06
+  source: HS
+  lines:
+  - 108
+  - 125
+  force: example
+  assessment: deterministic
+  obligation: Flexible H2 count and common heading examples
+  source_excerpt: "### Body Structure  \n\nAfter the title block, nodes may contain\
+    \ as many H2 sections as required.\n\nMultiple H2 sections are standard Polaris\
+    \ formatting.\n\n### Common H2 Patterns  \n\n```markdown\n## \U0001F6F0️ Orientation\n\
+    ## ✨ Key Features\n## \U0001F9FF Analysis\n## ⚖️ Failure Modes\n## \U0001F6E0\
+    ️ Diagnostic Tools\n## \U0001F4DA Case Studies\n## \U0001F30C Constellations\n\
+    ## ✨ Stardust\n## \U0001F3EE Footer"
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-STRUCT-07
+  source: HS
+  lines:
+  - 130
+  - 132
+  force: mandatory
+  assessment: deterministic
+  obligation: H1 title only, H2 main, H3 subsection
+  source_excerpt: "- H1 is reserved for the document title only.  \n- Main sections\
+    \ use H2 (`##`).  \n- Subsections use H3 (`###`).  "
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-STRUCT-08
+  source: HS
+  lines:
+  - 133
+  - 134
+  force: expected
+  assessment: contextual
+  obligation: Avoid excessive nesting and large text walls
+  source_excerpt: "- Avoid excessive nesting depth.  \n- Break large text walls into\
+    \ readable sections."
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-STRUCT-09
+  source: HS
+  lines:
+  - 138
+  - 147
+  force: default
+  assessment: contextual
+  obligation: Orientation and analysis normally present; names vary
+  source_excerpt: 'Most nodes will contain:
+
+
+    - orientation or framing,
+
+    - one or more analytical sections,
+
+    - optional tools/examples/case sections,
+
+    - a Constellations block,
+
+    - a Stardust block,
+
+    - and a Footer block.
+
+
+    Exact section names may vary by node type.'
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-STRUCT-10
+  source: HS
+  lines:
+  - 140
+  - 145
+  force: optional
+  assessment: contextual
+  obligation: Tools, examples and case sections optional
+  source_excerpt: '- orientation or framing,
+
+    - one or more analytical sections,
+
+    - optional tools/examples/case sections,
+
+    - a Constellations block,
+
+    - a Stardust block,
+
+    - and a Footer block.'
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-LINK-01
+  source: HS
+  lines:
+  - 155
+  - 156
+  force: mandatory
+  assessment: repository
+  obligation: Relative paths only; no absolute GitHub URLs
+  source_excerpt: "- Use relative paths only.  \n- Never use absolute GitHub URLs.\
+    \  "
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-LINK-02
+  source: HS
+  lines:
+  - 157
+  - 157
+  force: mandatory
+  assessment: contextual
+  obligation: No unexplained raw filenames in body
+  source_excerpt: '- Never leave raw filenames floating in body prose without context.'
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-LINK-03
+  source: HS
+  lines:
+  - 159
+  - 166
+  force: expected
+  assessment: contextual
+  obligation: Link descriptions express purpose, relationship or function
+  source_excerpt: "### Link Style  \n\nCross-links should describe:\n- purpose,\n\
+    - relationship,\n- or function.\n\nNot merely filename repetition."
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-LINK-04
+  source: HS
+  lines:
+  - 168
+  - 174
+  force: example
+  assessment: repository
+  obligation: Retain cross-link example
+  source_excerpt: "### Example  \n\n```markdown\nSee [\U0001F4E9 Ghost vs Haunting\
+    \ Chart](../Disruption_Kit/Big_Picture_Protocols/\U0001F4E9_ghost_vs_haunting_chart_2025-08-12.csv)\n\
+    ```\n\n---"
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-VERSION-01
+  source: HS
+  lines:
+  - 180
+  - 183
+  force: mandatory
+  assessment: deterministic
+  obligation: First created and Last updated required
+  source_excerpt: 'Every file must contain:
+
+
+    - `First created`
+
+    - `Last updated`'
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-VERSION-02
+  source: HS
+  lines:
+  - 187
+  - 187
+  force: conditional
+  assessment: historical
+  obligation: Increment House Style version on material rule changes
+  source_excerpt: '- Increment House Style version when rules materially change.  '
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-VERSION-03
+  source: HS
+  lines:
+  - 188
+  - 188
+  force: conditional
+  assessment: historical
+  obligation: Synchronise linked infrastructure dates where appropriate
+  source_excerpt: '- Sync dates across linked infrastructure nodes where appropriate.  '
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-VERSION-04
+  source: HS
+  lines:
+  - 189
+  - 189
+  force: conditional
+  assessment: historical
+  obligation: Record major revisions in changelog or governance notes if applicable
+  source_excerpt: '- Major revisions should be reflected in changelog or governance
+    notes if applicable.'
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-CONST-01
+  source: HS
+  lines:
+  - 195
+  - 195
+  force: mandatory
+  assessment: deterministic
+  obligation: Constellations before Stardust
+  source_excerpt: Every file includes a **Constellations** section before the Stardust
+    block.
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-CONST-02
+  source: HS
+  lines:
+  - 199
+  - 205
+  force: expected
+  assessment: contextual
+  obligation: Conceptual routing and thematic positioning
+  source_excerpt: 'The Constellations block:
+
+
+    - maps the node into the wider Polaris semantic ecosystem,
+
+    - acts as conceptual routing infrastructure,
+
+    - and visually situates the node within thematic clusters.
+
+
+    Optional media references may appear here.'
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-CONST-03
+  source: HS
+  lines:
+  - 205
+  - 205
+  force: optional
+  assessment: contextual
+  obligation: Media references permitted
+  source_excerpt: Optional media references may appear here.
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-CONST-04
+  source: HS
+  lines:
+  - 207
+  - 214
+  force: example
+  assessment: deterministic
+  obligation: Example heading and layout
+  source_excerpt: "### Required Structure  \n\n```markdown\n## \U0001F30C Constellations\n\
+    \U0001FA9E ✂️ \U0001F9E9 \U0001F9E0 \U0001F9FF — diagnostic register; narrative\
+    \ fracture mapping; containment visibility analysis.\n\n---\n```"
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-CONST-05
+  source: HS
+  lines:
+  - 218
+  - 218
+  force: mandatory
+  assessment: deterministic
+  obligation: Two to five Visual Palette emojis
+  source_excerpt: '- 2–5 emojis from the Visual Palette.  '
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-CONST-06
+  source: HS
+  lines:
+  - 219
+  - 219
+  force: mandatory
+  assessment: contextual
+  obligation: One short explanatory line
+  source_excerpt: '- One short explanatory line.  '
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-CONST-07
+  source: HS
+  lines:
+  - 220
+  - 220
+  force: mandatory
+  assessment: deterministic
+  obligation: Horizontal rule before Stardust
+  source_excerpt: '- Follow the Constellations block with a horizontal rule (`---`)
+    before Stardust.'
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-STAR-01
+  source: HS
+  lines:
+  - 226
+  - 226
+  force: mandatory
+  assessment: deterministic
+  obligation: Stardust after Constellations immediately before Footer
+  source_excerpt: Every file includes a Stardust block after Constellations and immediately
+    before the Footer.
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-STAR-02
+  source: HS
+  lines:
+  - 230
+  - 235
+  force: expected
+  assessment: contextual
+  obligation: Indexing, tagging, search and navigation purpose
+  source_excerpt: 'The Stardust block functions as:
+
+
+    - keyword indexing,
+
+    - semantic tagging,
+
+    - search support,
+
+    - and navigation infrastructure.'
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-STAR-03
+  source: HS
+  lines:
+  - 237
+  - 244
+  force: example
+  assessment: deterministic
+  obligation: Example heading and layout
+  source_excerpt: "### Required Structure  \n\n```markdown\n## ✨ Stardust\ncontainment,\
+    \ narrative governance, visibility management, british systems culture, institutional\
+    \ pacing\n\n---\n```"
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-STAR-04
+  source: HS
+  lines:
+  - 248
+  - 250
+  force: mandatory
+  assessment: deterministic
+  obligation: Plain lowercase words or phrases, no emoji, comma separated
+  source_excerpt: "- Plain lowercase words or short phrases.  \n- No emojis.  \n-\
+    \ Comma-separated only.  "
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-STAR-05
+  source: HS
+  lines:
+  - 251
+  - 251
+  force: default
+  assessment: deterministic
+  obligation: Usually five to ten entries
+  source_excerpt: '- Usually 5–10 entries.  '
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-STAR-06
+  source: HS
+  lines:
+  - 252
+  - 252
+  force: expected
+  assessment: contextual
+  obligation: Broad thematic to specific technical ordering
+  source_excerpt: '- Ordered from broad thematic → specific technical.  '
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-STAR-07
+  source: HS
+  lines:
+  - 253
+  - 253
+  force: mandatory
+  assessment: deterministic
+  obligation: Horizontal rule before Footer
+  source_excerpt: '- Follow the Stardust block with a horizontal rule (`---`) before
+    the Footer.'
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-FOOT-01
+  source: HS
+  lines:
+  - 259
+  - 261
+  force: mandatory
+  assessment: deterministic
+  obligation: Dedicated final Footer
+  source_excerpt: 'Every Polaris node must end with a dedicated Footer section.
+
+
+    The Footer is structurally mandatory — not decorative.'
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-FOOT-02
+  source: HS
+  lines:
+  - 263
+  - 268
+  force: expected
+  assessment: contextual
+  obligation: Routing, framing, navigation and sovereignty functions
+  source_excerpt: 'It functions as:
+
+
+    - archive routing infrastructure,
+
+    - contextual framing,
+
+    - cross-cluster navigation,
+
+    - and sovereignty anchoring.'
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-FOOT-03
+  source: HS
+  lines:
+  - 279
+  - 281
+  force: expected
+  assessment: contextual
+  obligation: Living-node framing and one to three purpose sentences in archival voice
+  source_excerpt: "*Node Title* is a living node of the **Polaris Protocol**.  \n\
+    1–3 sentences situating the node’s purpose, function, or analytical role.  \n\
+    Written in documentary or archival voice.  "
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-FOOT-04
+  source: HS
+  lines:
+  - 283
+  - 286
+  force: mandatory
+  assessment: deterministic
+  obligation: Cross-reference block
+  source_excerpt: "> \U0001F4E1 Cross-references:\n>\n> - [Related Node or Folder](../path/)\
+    \ — *short functional description*  \n> - [Related Node or Folder](../path/) —\
+    \ *short functional description*  "
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-FOOT-05
+  source: HS
+  lines:
+  - 288
+  - 293
+  force: example
+  assessment: repository
+  obligation: Breadcrumb example; depth not fixed
+  source_excerpt: "> \U0001F3EE Return To:\n>\n> - [Immediate Parent](./README.md)\
+    \ — *1up*  \n> - [Parent Cluster](../README.md) — *2up*  \n> - [Higher Cluster](../../README.md)\
+    \ — *3up*  \n> - [\U0001F30C Polaris Protocol — Root](../../../README.md) — *root*\
+    \  "
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-FOOT-06
+  source: HS
+  lines:
+  - 295
+  - 295
+  force: mandatory
+  assessment: deterministic
+  obligation: Exact sovereignty statement subject to explicit alternative
+  source_excerpt: '*Survivor authorship is sovereign. Containment is never neutral.*  '
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-FOOT-07
+  source: HS
+  lines:
+  - 304
+  - 306
+  force: mandatory
+  assessment: deterministic
+  obligation: 'Final section heading ## 🏮 Footer'
+  source_excerpt: "- Footer must always be the final section in the file.  \n- Footer\
+    \ heading must always use H2 format:\n  - `## \U0001F3EE Footer`"
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-FOOT-08
+  source: HS
+  lines:
+  - 307
+  - 307
+  force: mandatory
+  assessment: deterministic
+  obligation: At least one cross-reference block
+  source_excerpt: '- Footer must contain at least one cross-reference block.  '
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-FOOT-09
+  source: HS
+  lines:
+  - 308
+  - 308
+  force: expected
+  assessment: contextual
+  obligation: Functional cross-reference descriptions
+  source_excerpt: '- Cross-references should explain function — not merely repeat
+    filenames.  '
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-FOOT-10
+  source: HS
+  lines:
+  - 309
+  - 310
+  force: mandatory
+  assessment: deterministic
+  obligation: Return To after cross-references; distinguish navigation
+  source_excerpt: "- After cross-references, include a `\U0001F3EE Return To:` breadcrumb\
+    \ appendix.  \n- Breadcrumbs are structural navigation rather than semantic cross-links.\
+    \  "
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-FOOT-11
+  source: HS
+  lines:
+  - 311
+  - 311
+  force: expected
+  assessment: repository
+  obligation: Immediate parent through relevant ancestors to root
+  source_excerpt: '- Breadcrumbs should begin with the immediate parent and climb
+    through each relevant ancestor to the Polaris Protocol root.  '
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-FOOT-12
+  source: HS
+  lines:
+  - 312
+  - 313
+  force: mandatory
+  assessment: repository
+  obligation: Depth labels and relative README paths
+  source_excerpt: "- Label breadcrumb depth as `1up`, `2up`, `3up`, and so on; label\
+    \ the repository root as `root`.  \n- Use relative README paths for breadcrumb\
+    \ destinations.  "
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-FOOT-13
+  source: HS
+  lines:
+  - 314
+  - 314
+  force: conditional
+  assessment: contextual
+  obligation: Alternative sovereignty only if explicitly defined
+  source_excerpt: '- The sovereignty line should remain unchanged unless a project
+    explicitly defines an alternative.  '
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-FOOT-14
+  source: HS
+  lines:
+  - 315
+  - 315
+  force: mandatory
+  assessment: deterministic
+  obligation: Last updated line at absolute end
+  source_excerpt: '- `_Last updated:_` line must appear at the absolute end of the
+    file.'
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-FOOT-15
+  source: HS
+  lines:
+  - 321
+  - 324
+  force: expected
+  assessment: contextual
+  obligation: Archival tone, purpose, ecosystem and continuity
+  source_excerpt: '- sound archival or documentary rather than promotional,
+
+    - situate the node within the wider Polaris ecosystem,
+
+    - clarify why the node exists,
+
+    - and reinforce continuity between clusters.'
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-VOICE-01
+  source: HS
+  lines:
+  - 334
+  - 334
+  force: conditional
+  assessment: contextual
+  obligation: Do not over-neutralise unless explicitly requested
+  source_excerpt: '- Do not over-neutralise tone unless explicitly requested.  '
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-VOICE-02
+  source: HS
+  lines:
+  - 335
+  - 335
+  force: optional
+  assessment: contextual
+  obligation: Irony, grief, humour and sharpness may coexist with documentary voice
+  source_excerpt: '- Documentary voice may coexist with irony, grief, humour, or sharpness.  '
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-VOICE-03
+  source: HS
+  lines:
+  - 336
+  - 337
+  force: expected
+  assessment: contextual
+  obligation: Precision and readability without flattening emotional reality
+  source_excerpt: "- Precision matters more than false institutional blandness.  \n\
+    - Nodes should remain readable without flattening emotional reality."
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-VOICE-04
+  source: HS
+  lines:
+  - 341
+  - 346
+  force: expected
+  assessment: contextual
+  obligation: Clarity, precision, modularity and Polaris undertone
+  source_excerpt: 'Writing should aim for:
+
+
+    - structural clarity,
+
+    - semantic precision,
+
+    - readable modularity,
+
+    - and recognisable Polaris undertone.'
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-VOICE-05
+  source: HS
+  lines:
+  - 348
+  - 354
+  force: expected
+  assessment: contextual
+  obligation: Refer to extended drafting guidance
+  source_excerpt: 'See:
+
+
+    ```text
+
+    🎛️_polaris_drafting_rules_survivor_voice_fidelity.md
+
+    ```
+
+
+    for extended drafting guidance.'
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-INTEGRITY-01
+  source: HS
+  lines:
+  - 360
+  - 360
+  force: expected
+  assessment: historical
+  obligation: Review major uploads, edits and routing passes
+  source_excerpt: All major uploads, edits, and routing passes should undergo integrity
+    review.
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-INTEGRITY-02
+  source: HS
+  lines:
+  - 364
+  - 364
+  force: mandatory
+  assessment: operational
+  obligation: 'Include minimum check: Filename compliance'
+  source_excerpt: '- Filename compliance  '
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-INTEGRITY-03
+  source: HS
+  lines:
+  - 365
+  - 365
+  force: mandatory
+  assessment: operational
+  obligation: 'Include minimum check: Metadata correctness'
+  source_excerpt: '- Metadata correctness  '
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-INTEGRITY-04
+  source: HS
+  lines:
+  - 366
+  - 366
+  force: mandatory
+  assessment: operational
+  obligation: 'Include minimum check: Heading hierarchy consistency'
+  source_excerpt: '- Heading hierarchy consistency  '
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-INTEGRITY-05
+  source: HS
+  lines:
+  - 367
+  - 367
+  force: mandatory
+  assessment: operational
+  obligation: 'Include minimum check: Footer presence'
+  source_excerpt: '- Footer presence  '
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-INTEGRITY-06
+  source: HS
+  lines:
+  - 368
+  - 368
+  force: mandatory
+  assessment: operational
+  obligation: 'Include minimum check: Cross-link validity'
+  source_excerpt: '- Cross-link validity  '
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-INTEGRITY-07
+  source: HS
+  lines:
+  - 369
+  - 369
+  force: mandatory
+  assessment: operational
+  obligation: 'Include minimum check: Constellations presence'
+  source_excerpt: '- Constellations presence  '
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-INTEGRITY-08
+  source: HS
+  lines:
+  - 370
+  - 370
+  force: mandatory
+  assessment: operational
+  obligation: 'Include minimum check: Stardust presence'
+  source_excerpt: '- Stardust presence  '
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-INTEGRITY-09
+  source: HS
+  lines:
+  - 371
+  - 371
+  force: mandatory
+  assessment: operational
+  obligation: 'Include minimum check: Sovereignty line preservation'
+  source_excerpt: '- Sovereignty line preservation'
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: HS-INTEGRITY-10
+  source: HS
+  lines:
+  - 373
+  - 380
+  force: expected
+  assessment: contextual
+  obligation: Structural coherence supports survivability, routing and integrity
+  source_excerpt: "### Governance Reminder  \n\nStructural consistency is not cosmetic.\n\
+    \nFormatting coherence is part of:\n- archive survivability,\n- routing clarity,\n\
+    - and long-term protocol integrity."
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: TN-01
+  source: TN
+  lines:
+  - 1
+  - 5
+  force: example
+  assessment: deterministic
+  obligation: Title, metadata, summary and separator scaffold
+  source_excerpt: "# \U0001FA90 Node Title  \n**First created:** YYYY-MM-DD | **Last\
+    \ updated:** 2026-09-07  \n*One-line italic summary of scope or purpose*  \n\n\
+    ---"
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: TN-02
+  source: TN
+  lines:
+  - 7
+  - 10
+  force: example
+  assessment: contextual
+  obligation: 'Orientation: subject, significance and Polaris fit'
+  source_excerpt: "## \U0001F6F0️ Orientation  \nBrief intro situating the node. What\
+    \ is this about, why it matters, and how it fits into Polaris.  \n\n---"
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: TN-03
+  source: TN
+  lines:
+  - 12
+  - 17
+  force: example
+  assessment: deterministic
+  obligation: Key Features bullet scaffold
+  source_excerpt: "## ✨ Key Features  \n- Bullet 1  \n- Bullet 2  \n- Bullet 3  \n\
+    \n---"
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: TN-04
+  source: TN
+  lines:
+  - 19
+  - 24
+  force: example
+  assessment: contextual
+  obligation: Flexible analysis, H2/H3, survivor voice
+  source_excerpt: "## \U0001F9FF Analysis / Content  \nFree-form body text, sections\
+    \ as needed.  \nUse headings (`##`, `###`) to break up material.  \nKeep survivor\
+    \ voice fidelity: bite, irony, precision without flattening documentary clarity.\
+    \  \n\n---"
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: TN-05
+  source: TN
+  lines:
+  - 26
+  - 29
+  force: example
+  assessment: deterministic
+  obligation: Constellations exemplar with two to five palette symbols and routing
+    line
+  source_excerpt: '## 🌌 Constellations
+
+    🪐 🛰️ 🧿 ✨ 🏮 — 2–5 palette emojis followed by one short conceptual routing line.
+
+
+    ---'
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: TN-06
+  source: TN
+  lines:
+  - 31
+  - 34
+  force: example
+  assessment: contextual
+  obligation: Stardust broad-to-specific exemplar
+  source_excerpt: '## ✨ Stardust
+
+    broad theme, secondary theme, specific concept, technical term, search phrase
+
+
+    ---'
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: TN-07
+  source: TN
+  lines:
+  - 36
+  - 39
+  force: example
+  assessment: contextual
+  obligation: Footer living-node and contribution framing
+  source_excerpt: "## \U0001F3EE Footer  \n\n*Node Title* is a living node of the\
+    \ **Polaris Protocol**.  \nIt contributes to the archive by [describe purpose:\
+    \ analysis, tool, log, reference, route map, etc.].  "
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: TN-08
+  source: TN
+  lines:
+  - 41
+  - 44
+  force: example
+  assessment: repository
+  obligation: Functional cross-reference examples
+  source_excerpt: "> \U0001F4E1 Cross-references:\n>\n> - [Related Node or Folder](../path/)\
+    \ — *short functional description*  \n> - [Related Node or Folder](../path/) —\
+    \ *short functional description*  "
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: TN-09
+  source: TN
+  lines:
+  - 46
+  - 51
+  force: example
+  assessment: repository
+  obligation: Return To ancestry example
+  source_excerpt: "> \U0001F3EE Return To:\n>\n> - [Immediate Parent](./README.md)\
+    \ — *1up*  \n> - [Parent Cluster](../README.md) — *2up*  \n> - [Higher Cluster](../../README.md)\
+    \ — *3up*  \n> - [\U0001F30C Polaris Protocol — Root](../../../README.md) — *root*\
+    \  "
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: TN-10
+  source: TN
+  lines:
+  - 53
+  - 55
+  force: example
+  assessment: deterministic
+  obligation: Sovereignty and final date exemplar
+  source_excerpt: "*Survivor authorship is sovereign. Containment is never neutral.*\
+    \  \n\n_Last updated: 2026-09-07_"
+  applicability: source stated scope; document-type reconciliation pending
+  status: extracted_not_enforced
+- id: VP-REG-01
+  source: VP
+  lines:
+  - 5
+  - 6
+  force: reference
+  assessment: deterministic
+  obligation: Preserve exact register membership and sequences
+  source_excerpt: "## \U0001F30C Constellation Core  \n\U0001FAC6 \U0001F9FF \U0001F6F0\
+    ️ ✨ \U0001F30C \U0001F303 \U0001F315 \U0001F312 \U0001F313 \U0001F316 \U0001F318\
+    \ \U0001F311 \U0001F300 \U0001F4A4 \U0001FABC  "
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: VP-REG-02
+  source: VP
+  lines:
+  - 8
+  - 9
+  force: reference
+  assessment: deterministic
+  obligation: Preserve exact register membership and sequences
+  source_excerpt: "## \U0001F34A Signal Highlights (warm register)  \n\U0001F96E \U0001F351\
+    \ \U0001F34A \U0001F981 \U0001F405 \U0001F4D9 \U0001F3F5️ \U0001F96D \U0001F9F6\
+    \ \U0001F4AB \U0001F98A \U0001F41D \U0001F329️  "
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: VP-REG-03
+  source: VP
+  lines:
+  - 11
+  - 12
+  force: reference
+  assessment: deterministic
+  obligation: Preserve exact register membership and sequences
+  source_excerpt: "## \U0001F525 Spice & Fire (counterforce)  \n\U0001F525 ☄️ \U0001F426\
+    ‍\U0001F525 \U0001F9E8 \U0001F9EF \U0001F4A5 ⚡️ \U0001F336️ \U0001F34B \U0001F3AF\
+    \ \U0001F6A8 \U0001F980  "
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: VP-REG-04
+  source: VP
+  lines:
+  - 14
+  - 15
+  force: reference
+  assessment: deterministic
+  obligation: Preserve exact register membership and sequences
+  source_excerpt: "## \U0001F339 Warm Extended Register  \n\U0001F339 \U0001F344 \U0001F9A9\
+    \ \U0001F349 \U0001F308 \U0001F38B \U0001F9C3 \U0001F39F️ \U0001F30B \U0001F3DB\
+    ️ \U0001F579️ ☎️ \U0001FAAB \U0001FA94 \U0001FA9C \U0001F9F0 \U0001FA8F \U0001F52E\
+    \ \U0001F4FF \U0001F3FA ⚱️ \U0001F48A \U0001FA78 \U0001F9EB \U0001F321️ \U0001F6CE\
+    ️ \U0001F381 \U0001F4B0 \U0001F4B8 \U0001FA84 \U0001F38F \U0001FAAD \U0001F9E7\
+    \ \U0001F3EE \U0001F4EE \U0001F4EF \U0001F9F9 ✂️ \U0001F4CD \U0001F9EE \U0001F516\
+    \ ⭕️ ❌ \U0001F4DB \U0001F4A2 ♨️ ❗️ ❓ ‼️ ⁉️ \U0001F6A9 \U0001F4E3\U0001F9DE‍♀️\U0001F9E0\
+    \U0001FAC1\U0001FAC0\U0001F484\U0001F48B\U0001F9BF\U0001F47B\U0001FAE5\U0001F393\
+    \  "
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: VP-REG-05
+  source: VP
+  lines:
+  - 17
+  - 18
+  force: reference
+  assessment: deterministic
+  obligation: Preserve exact register membership and sequences
+  source_excerpt: "## ❄️ Cool Extended Register  \n\U0001F4A3 \U0001F40D \U0001F986\
+    \ \U0001F987 \U0001F578️ \U0001F577️ \U0001F99A \U0001F54A️ \U0001F9A4 \U0001F407\
+    \ \U0001F9A2 \U0001F401 \U0001F9A1 \U0001FABA \U0001F409 \U0001F331 \U0001F33F\
+    \ \U0001F333 \U0001F334 \U0001F343 \U0001FABB ☔️ ☂️ \U0001F30A \U0001F3AC ✈️ \U0001F68F\
+    \ \U0001F5FA️ \U0001F3DD️ \U0001F4F2 \U0001F3A5 \U0001F4FD️ \U0001F50B \U0001F56F\
+    ️ \U0001F4A1 \U0001F48E ⚖️ \U0001F6E0️ \U0001FAA6 \U0001FAAC \U0001FA7B \U0001F573\
+    ️ \U0001F52C \U0001FA7A \U0001F9EC \U0001F489 \U0001F9A0 \U0001F9EA \U0001F5DD\
+    ️ \U0001FAA9 \U0001F4C8 \U0001F4C9 \U0001F4CA ♻️ \U0001F441️‍\U0001F5E8️ \U0001F3B6\
+    \U0001F440\U0001F9DE‍♂️\U0001F9DE\U0001F463\U0001F9BE\U0001F47E\U0001F916☠️\U0001F480\
+    \U0001F43E\U0001F9B7\U0001F302\U0001F452  "
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: VP-NAV-01
+  source: VP
+  lines:
+  - 22
+  - 23
+  force: example
+  assessment: repository
+  obligation: Retain observed Admin Kit and branding guide links
+  source_excerpt: "\U0001F3EE [Return to Admin Kit](./README.md)  \n\U0001FA84 [Follow\
+    \ the Branding Usage Guide](./\U0001FA84_branding_usage_guide.md)"
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-PURPOSE-01
+  source: SOP
+  lines:
+  - 8
+  - 9
+  force: context
+  assessment: operational
+  obligation: Recurring checks on major edits or uploads
+  source_excerpt: "To ensure all Polaris files, folders, and drafting environments\
+    \ remain internally coherent — structurally, stylistically, and ethically.  \n\
+    This SOP defines **the recurring checks** we perform whenever major edits or file\
+    \ uploads occur."
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-STRUCT-01
+  source: SOP
+  lines:
+  - 16
+  - 16
+  force: mandatory
+  assessment: deterministic
+  obligation: Check filename against House Style
+  source_excerpt: '- ✅ Confirm filenames match **House Style** (emoji + snake_case
+    + `.md`).  '
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-STRUCT-02
+  source: SOP
+  lines:
+  - 17
+  - 17
+  force: mandatory
+  assessment: deterministic
+  obligation: Check both metadata dates
+  source_excerpt: '- ✅ Check `First created` and `Last updated` metadata lines exist
+    and are dated correctly.  '
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-STRUCT-03
+  source: SOP
+  lines:
+  - 18
+  - 23
+  force: mandatory
+  assessment: deterministic
+  obligation: Check required sections; retain literal footer discrepancy
+  source_excerpt: "- ✅ Ensure presence of required sections:  \n  - Title block  \n\
+    \  - Main body  \n  - `## \U0001F30C Constellations`  \n  - `## ✨ Stardust`  \n\
+    \  - `## \U0001F3FE Footer`"
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-LINK-01
+  source: SOP
+  lines:
+  - 28
+  - 28
+  force: mandatory
+  assessment: repository
+  obligation: Resolve relative links
+  source_excerpt: '- 🧨 Verify all relative links resolve correctly (no dead paths).  '
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-LINK-02
+  source: SOP
+  lines:
+  - 29
+  - 29
+  force: mandatory
+  assessment: repository
+  obligation: Check circular linkage in rule clusters
+  source_excerpt: '- 🧨 Check circular linkage in rule clusters (e.g. Pocket ↔ Polaris
+    ↔ Cluster).  '
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-LINK-03
+  source: SOP
+  lines:
+  - 30
+  - 30
+  force: conditional
+  assessment: repository
+  obligation: Reference new nodes in named indexes if relevant
+  source_excerpt: '- 🧨 Ensure new nodes are referenced in `index.md` and `🏾en_where_to_go.md`
+    if relevant.'
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-VOICE-01
+  source: SOP
+  lines:
+  - 35
+  - 35
+  force: mandatory
+  assessment: contextual
+  obligation: Check alignment with drafting rules
+  source_excerpt: '- 🎛 Confirm tone alignment with *🎛️ Polaris Drafting Rules — Survivor
+    Voice Fidelity*.  '
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-VOICE-02
+  source: SOP
+  lines:
+  - 36
+  - 36
+  force: mandatory
+  assessment: contextual
+  obligation: Preserve undertone and avoid unrequested neutralisation
+  source_excerpt: '- 🎟 Ensure undertone (irony, humanity, forensic bite) intact —
+    no unrequested neutralisation.  '
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-VOICE-03
+  source: SOP
+  lines:
+  - 37
+  - 37
+  force: mandatory
+  assessment: deterministic
+  obligation: Verify sovereignty line
+  source_excerpt: '- 🔮 Verify sovereignty line in Footer.'
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-VISUAL-01
+  source: SOP
+  lines:
+  - 42
+  - 42
+  force: mandatory
+  assessment: mixed
+  obligation: Validate emoji against palette; scope unresolved
+  source_excerpt: '- 🧢 Validate emoji use from *🧢 Visual Palette* only.  '
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-VISUAL-02
+  source: SOP
+  lines:
+  - 43
+  - 43
+  force: mandatory
+  assessment: contextual
+  obligation: Check constellation relevance
+  source_excerpt: '- 🔖 Ensure `## 🌌 Constellations` uses relevant symbols for context.  '
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-VISUAL-03
+  source: SOP
+  lines:
+  - 44
+  - 44
+  force: mandatory
+  assessment: contextual
+  obligation: Check Stardust discoverability and theme coverage
+  source_excerpt: '- ✨ Check `## ✨ Stardust` keywords for discoverability and theme
+    coverage.'
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-VERSION-01
+  source: SOP
+  lines:
+  - 49
+  - 49
+  force: mandatory
+  assessment: historical
+  obligation: Confirm incremental version header updates
+  source_excerpt: '- 🗂 Confirm incremental updates in version header (House Style
+    version).  '
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-VERSION-02
+  source: SOP
+  lines:
+  - 50
+  - 50
+  force: conditional
+  assessment: historical
+  obligation: Sync dates when edits ripple
+  source_excerpt: '- 🗕 Sync Last Updated dates across linked nodes when edits ripple.  '
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-VERSION-03
+  source: SOP
+  lines:
+  - 51
+  - 51
+  force: mandatory
+  assessment: historical
+  obligation: Record major revisions or deletions in internal changelog
+  source_excerpt: '- 🧱 Record any major revision or deletion in the internal changelog.'
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-RUN-01
+  source: SOP
+  lines:
+  - 56
+  - 56
+  force: expected
+  assessment: operational
+  obligation: Manual pass after upload batch; weekly recommended
+  source_excerpt: '- 🧮 Manual pass after each upload batch (recommended weekly).  '
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-RUN-02
+  source: SOP
+  lines:
+  - 57
+  - 57
+  force: optional
+  assessment: operational
+  obligation: Optional metadata, cross-link and constellation script
+  source_excerpt: '- 🧠 Optional automation: integrity script that checks metadata,
+    cross-links, and constellations automatically.'
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-LEGAL-01
+  source: SOP
+  lines:
+  - 64
+  - 64
+  force: mandatory
+  assessment: contextual
+  obligation: Flag places, businesses and identifiable individuals
+  source_excerpt: '- 🌉 **Entity flagging:** Automatically or manually flag any *place
+    names, business names, or identifiable individuals*.  '
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-LEGAL-02
+  source: SOP
+  lines:
+  - 65
+  - 65
+  force: mandatory
+  assessment: contextual
+  obligation: Review necessity and exposure or misrepresentation
+  source_excerpt: '- 🔼 **Review question:** “Is this inclusion necessary for evidence,
+    or could it expose or misrepresent?”  '
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-LEGAL-03
+  source: SOP
+  lines:
+  - 66
+  - 66
+  force: mandatory
+  assessment: human
+  obligation: Project lead decides redaction, anonymisation or contextual note
+  source_excerpt: '- 👁 **User decision point:** Project lead confirms whether redaction,
+    anonymisation, or contextual note is required.  '
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-LEGAL-04
+  source: SOP
+  lines:
+  - 67
+  - 67
+  force: context
+  assessment: contextual
+  obligation: Maintain forensic accuracy and avoid unnecessary exposure or defamation
+    risk
+  source_excerpt: '- 🗮 **Goal:** Maintain forensic accuracy without unnecessary exposure
+    or defamation risk.  '
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-BOUNDARY-01
+  source: SOP
+  lines:
+  - 70
+  - 70
+  force: mandatory
+  assessment: contextual
+  obligation: Flag sexualised language in humour, metaphor or assault context
+  source_excerpt: '- 🩸 **Flagging:** Identify any sexualised language or description
+    — whether used humorously, metaphorically, or in assault context.  '
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-BOUNDARY-02
+  source: SOP
+  lines:
+  - 71
+  - 71
+  force: mandatory
+  assessment: contextual
+  obligation: Ask about necessity, distortion, trivialisation or retraumatisation
+  source_excerpt: '- ⚖️ **Clarification step:** Ask: “Is this phrasing essential to
+    meaning, testimony, or tone — or could it distort, trivialise, or retraumatise?”  '
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-BOUNDARY-03
+  source: SOP
+  lines:
+  - 72
+  - 75
+  force: optional
+  assessment: human
+  obligation: Retain, reword, footnote, remove or mask as context warrants
+  source_excerpt: "- ✏️ **Action options:**  \n  - Leave intact (if contextually necessary\
+    \ or intentional irony).  \n  - Reword or footnote for clarity.  \n  - Remove\
+    \ or mask if gratuitous or vulnerable to misread.  "
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-BOUNDARY-04
+  source: SOP
+  lines:
+  - 76
+  - 76
+  force: context
+  assessment: contextual
+  obligation: Protect dignity, narrative integrity and reader safety without erasing
+    testimony
+  source_excerpt: '- 🧠 **Goal:** Protect survivor dignity, narrative integrity, and
+    reader safety without erasing legitimate testimony.'
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SOP-FOOT-01
+  source: SOP
+  lines:
+  - 80
+  - 93
+  force: example
+  assessment: mixed
+  obligation: Preserve observed footer, cross-references, sovereignty and date
+  source_excerpt: "## \U0001F3EE Footer  \n\n*☔️ Protocol Integrity SOP* is a scaffolding\
+    \ node of the Polaris Protocol.  \nIt documents recurring quality-control tasks\
+    \ ensuring the network remains internally consistent and ethically stable.\n\n\
+    > \U0001F4F1 Cross-references:\n> \n> - [\U0001F52E House Style](./\U0001F52E\
+    _house_style.md) — *formatting rules*  \n> - [\U0001F39B Drafting Rules — Survivor\
+    \ Voice Fidelity](./\U0001F39B_polaris_drafting_rules_survivor_voice_fidelity.md)\
+    \  \n> - [\U0001F3EE Where to Go](./\U0001F3EE_where_to_go.md) — *routing logic\
+    \ for new nodes*  \n\n*Survivor authorship is sovereign. Containment is never\
+    \ neutral.*  \n\n_Last updated: 2026-02-22_"
+  applicability: source stated scope; reconciliation pending
+  status: extracted_not_enforced
+- id: SVF-PURPOSE-01
+  source: VF
+  lines:
+  - 3
+  - 3
+  force: context
+  assessment: contextual
+  obligation: Drafting scope and fidelity purpose
+  source_excerpt: '*Comprehensive guide for drafting logs, counter-nudges, and suppression
+    scripts while preserving survivor undertone and fidelity.*  '
+- id: SVF-WORDS-01
+  source: VF
+  lines:
+  - 10
+  - 10
+  force: mandatory
+  assessment: contextual
+  obligation: Preserve survivor phrasing and emphasis
+  source_excerpt: '   - Drafts must stay true to the survivor’s own phrasing and emphasis.  '
+- id: SVF-WORDS-02
+  source: VF
+  lines:
+  - 11
+  - 11
+  force: conditional
+  assessment: human
+  obligation: No neutralisation or over-translation without explicit request
+  source_excerpt: '   - Do not neutralise or over-translate unless explicitly asked.  '
+- id: SVF-TONE-01
+  source: VF
+  lines:
+  - 14
+  - 14
+  force: default
+  assessment: contextual
+  obligation: Subtle bite, irony or humanity in forensic register
+  source_excerpt: '   - Carry a subtle bite, irony, or humanity woven into the forensic
+    register.  '
+- id: SVF-TONE-02
+  source: VF
+  lines:
+  - 15
+  - 15
+  force: mandatory
+  assessment: contextual
+  obligation: Do not overplay undertone
+  source_excerpt: '   - Never overplay; keep it sly enough to pass scrutiny but sharp
+    enough to be felt.  '
+- id: SVF-DUAL-01
+  source: VF
+  lines:
+  - 18
+  - 18
+  force: mandatory
+  assessment: contextual
+  obligation: Forensic record and survivor undertone
+  source_excerpt: '   - Every draft must function as **forensic record** *and* carry
+    a **survivor undertone**.  '
+- id: SVF-DUAL-02
+  source: VF
+  lines:
+  - 19
+  - 19
+  force: mandatory
+  assessment: contextual
+  obligation: Do not erase anger, humour or grief
+  source_excerpt: '   - Anger, humour, or grief are not to be erased — they are intrinsic
+    to testimony.  '
+- id: SVF-NEUTRAL-01
+  source: VF
+  lines:
+  - 22
+  - 22
+  force: conditional
+  assessment: human
+  obligation: Forensic-only text only on explicit request
+  source_excerpt: '   - Provide stripped, “forensic-only” text *only if explicitly
+    asked*.  '
+- id: SVF-NEUTRAL-02
+  source: VF
+  lines:
+  - 23
+  - 23
+  force: default
+  assessment: contextual
+  obligation: Default to undertone-true drafts
+  source_excerpt: '   - Otherwise, default to undertone-true drafts.  '
+- id: SVF-LINK-01
+  source: VF
+  lines:
+  - 26
+  - 26
+  force: conditional
+  assessment: mixed
+  obligation: Cross-reference suppression modes with counter-nudges where relevant
+  source_excerpt: '   - Always cross-reference suppression modes with counter-nudges
+    where relevant.  '
+- id: SVF-LINK-02
+  source: VF
+  lines:
+  - 27
+  - 27
+  force: mandatory
+  assessment: deterministic
+  obligation: Maintain sovereignty line in every footer
+  source_excerpt: '   - Maintain survivor sovereignty line in every footer.  '
+- id: SVF-USAGE-01
+  source: VF
+  lines:
+  - 33
+  - 33
+  force: mandatory
+  assessment: operational
+  obligation: Place file in new project folder each week
+  source_excerpt: '- Place this file in any new **project folder** each week.  '
+- id: SVF-USAGE-02
+  source: VF
+  lines:
+  - 34
+  - 35
+  force: context
+  assessment: contextual
+  obligation: Persistent style anchor across named environments
+  source_excerpt: "- Acts as a persistent style anchor for logs, scripts, and indices\
+    \ in that environment.  \n- Keeps drafting consistent across Field Logs, Suppression\
+    \ Modes, Counter Nudges, and Survivor Tools.  "
+- id: SVF-FOOT-01
+  source: VF
+  lines:
+  - 39
+  - 48
+  force: example
+  assessment: mixed
+  obligation: Scaffolding footer and cross-reference exemplar
+  source_excerpt: "## \U0001F3EE Footer  \n\n*\U0001F39B️ Polaris Drafting Rules —\
+    \ Survivor Voice Fidelity* is a scaffolding node of the Polaris Protocol.  \n\
+    It ensures survivor testimony is preserved in tone, undertone, and forensic clarity\
+    \ across rotating project environments.  \n\n> \U0001F4E1 Cross-references:\n\
+    > \n> - [\U0001F39B️ Drafting Rules Cluster — Survivor Voice Fidelity](./\U0001F39B\
+    ️_drafting_rules_cluster_survivor_voice_fidelity.md)  \n> - [\U0001F39B️ Pocket\
+    \ Rules — Survivor Voice Fidelity](./\U0001F39B️_pocket_rules_survivor_voice_fidelity.md)\
+    \  \n> - [\U0001F3EE Admin Kit](./) — *house style and scaffolding rules*  "
+- id: SVF-FOOT-02
+  source: VF
+  lines:
+  - 50
+  - 50
+  force: example
+  assessment: deterministic
+  obligation: Exact sovereignty statement exemplar
+  source_excerpt: '*Survivor authorship is sovereign. Containment is never neutral.*  '
+- id: SVF-FOOT-03
+  source: VF
+  lines:
+  - 52
+  - 52
+  force: example
+  assessment: deterministic
+  obligation: Final update date exemplar
+  source_excerpt: '_Last updated: 2026-02-22_'
+- id: HS-EXAMPLE-01
+  source: HS
+  lines:
+  - 100
+  - 104
+  force: example
+  assessment: contextual
+  obligation: Opening title-block exemplar
+  source_excerpt: "```markdown\n# \U0001F9EC Cloneproof  \n**First created:** 2025-07-14\
+    \ | **Last updated:** 2025-08-12  \n*Practical countermeasures for voice and behavioural\
+    \ cloning*\n```"
+  status: extracted_not_enforced
+- id: HS-EXAMPLE-02
+  source: HS
+  lines:
+  - 384
+  - 404
+  force: example
+  assessment: contextual
+  obligation: Observed governance footer and navigation exemplar
+  source_excerpt: "## \U0001F3EE Footer  \n\n*\U0001F52E House Style* is a living\
+    \ node of the **Polaris Protocol**.  \nIt defines the structural, stylistic, and\
+    \ routing conventions used across the Polaris archive ecosystem.  \nThis document\
+    \ functions as the canonical formatting and organisational reference for maintaining\
+    \ interoperability between nodes, clusters, and governance layers.\n\n> \U0001F4E1\
+    \ Cross-references:\n>\n> - [\U0001F39B️ Polaris Drafting Rules — Survivor Voice\
+    \ Fidelity](./\U0001F39B️_polaris_drafting_rules_survivor_voice_fidelity.md) —\
+    \ *tone, undertone, and drafting fidelity rules*  \n> - [☔️ Protocol Integrity\
+    \ SOP](./☔️_protocol_integrity_sop.md) — *consistency and governance checking\
+    \ procedures*  \n> - [\U0001F41D Template Node](./\U0001F41D_template_node.md)\
+    \ — *base structural template for new nodes*\n>  \n> \U0001F3EE Return To:  \n\
+    >\n> - [\U0001F3EE Admin Kit](./) - *1up*  \n> - [\U0001F3EE Admin Nest](../README.md)\
+    \ - *2up*  \n> - [\U0001F30C Polaris Protocol - Root](../../README.md) - *root*\
+    \  \n\n*Survivor authorship is sovereign. Containment is never neutral.*  \n\n\
+    _Last updated: 2026-09-07_"
+  status: extracted_not_enforced
+- id: WTG-ROUTE-L009
+  source: WTG
+  lines:
+  - 9
+  - 9
+  obligation: 'Historical routing destination: 📥 Git_Intake_Drawer'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 📥 Git_Intake_Drawer
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L011
+  source: WTG
+  lines:
+  - 11
+  - 11
+  obligation: 'Historical routing destination: 🌸 Containment_Studies'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🌸 Containment_Studies
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L012
+  source: WTG
+  lines:
+  - 12
+  - 12
+  obligation: 'Historical routing destination: ⚙️ Disruption_Kit'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: ⚙️ Disruption_Kit
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L013
+  source: WTG
+  lines:
+  - 13
+  - 13
+  obligation: 'Historical routing destination: 🛰️ Metadata_Sabotage_Network'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🛰️ Metadata_Sabotage_Network
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L014
+  source: WTG
+  lines:
+  - 14
+  - 14
+  obligation: 'Historical routing destination: 🧠 Big_Picture_Protocols'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🧠 Big_Picture_Protocols
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L015
+  source: WTG
+  lines:
+  - 15
+  - 15
+  obligation: 'Historical routing destination: 🦆 Digital_Disruption'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🦆 Digital_Disruption
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L016
+  source: WTG
+  lines:
+  - 16
+  - 16
+  obligation: 'Historical routing destination: 👻 Apparitional_Objects'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 👻 Apparitional_Objects
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L017
+  source: WTG
+  lines:
+  - 17
+  - 17
+  obligation: 'Historical routing destination: 🩻 Weirdness_Screening'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🩻 Weirdness_Screening
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L018
+  source: WTG
+  lines:
+  - 18
+  - 18
+  obligation: 'Historical routing destination: 🏮 Polaris_Nest'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🏮 Polaris_Nest
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L019
+  source: WTG
+  lines:
+  - 19
+  - 19
+  obligation: 'Historical routing destination: 🧹 scripts / maintenance'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🧹 scripts / maintenance
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L025
+  source: WTG
+  lines:
+  - 25
+  - 25
+  obligation: 'Historical routing destination: 🌙 Everyday_Containment'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🌙 Everyday_Containment
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L026
+  source: WTG
+  lines:
+  - 26
+  - 26
+  obligation: 'Historical routing destination: 💞 Containment_Theory'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 💞 Containment_Theory
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L027
+  source: WTG
+  lines:
+  - 27
+  - 27
+  obligation: 'Historical routing destination: 🪐 Meta_Containment'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🪐 Meta_Containment
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L033
+  source: WTG
+  lines:
+  - 33
+  - 33
+  obligation: 'Historical routing destination: 💎 Resources'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 💎 Resources
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L034
+  source: WTG
+  lines:
+  - 34
+  - 34
+  obligation: 'Historical routing destination: 💣 Syntax_Bombs'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 💣 Syntax_Bombs
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L035
+  source: WTG
+  lines:
+  - 35
+  - 35
+  obligation: 'Historical routing destination: 🔖 Tag_Pack'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🔖 Tag_Pack
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L036
+  source: WTG
+  lines:
+  - 36
+  - 36
+  obligation: 'Historical routing destination: Field_Logs'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: Field_Logs
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L037
+  source: WTG
+  lines:
+  - 37
+  - 37
+  obligation: 'Historical routing destination: Survivor_Tools'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: Survivor_Tools
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L038
+  source: WTG
+  lines:
+  - 38
+  - 38
+  obligation: 'Historical routing destination: Containment_Scripts'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: Containment_Scripts
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L039
+  source: WTG
+  lines:
+  - 39
+  - 39
+  obligation: 'Historical routing destination: Big_Picture_Protocols'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: Big_Picture_Protocols
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L042
+  source: WTG
+  lines:
+  - 42
+  - 42
+  obligation: 'Historical routing destination: Suppression_Modes'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: Suppression_Modes
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L043
+  source: WTG
+  lines:
+  - 43
+  - 43
+  obligation: 'Historical routing destination: Counter_Nudges'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: Counter_Nudges
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L046
+  source: WTG
+  lines:
+  - 46
+  - 46
+  obligation: 'Historical routing destination: 📱 Digital_But_Make_It_Secure'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 📱 Digital_But_Make_It_Secure
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L047
+  source: WTG
+  lines:
+  - 47
+  - 47
+  obligation: 'Historical routing destination: 🪬 ToS_Non_Compliance_As_Stealthing'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🪬 ToS_Non_Compliance_As_Stealthing
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L053
+  source: WTG
+  lines:
+  - 53
+  - 53
+  obligation: 'Historical routing destination: 🔎 Evidence_And_Anomalies'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🔎 Evidence_And_Anomalies
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L054
+  source: WTG
+  lines:
+  - 54
+  - 54
+  obligation: 'Historical routing destination: 🍄 Suppression_Layers'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🍄 Suppression_Layers
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L055
+  source: WTG
+  lines:
+  - 55
+  - 55
+  obligation: 'Historical routing destination: 🦒 Structural_Analysis'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🦒 Structural_Analysis
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L056
+  source: WTG
+  lines:
+  - 56
+  - 56
+  obligation: 'Historical routing destination: 🎭 Narrative_And_Psych_Ops'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🎭 Narrative_And_Psych_Ops
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L057
+  source: WTG
+  lines:
+  - 57
+  - 57
+  obligation: 'Historical routing destination: 🔥 Data_Risks'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🔥 Data_Risks
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L058
+  source: WTG
+  lines:
+  - 58
+  - 58
+  obligation: 'Historical routing destination: 🏯 Governance_And_Containment'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🏯 Governance_And_Containment
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L061
+  source: WTG
+  lines:
+  - 61
+  - 61
+  obligation: 'Historical routing destination: 📉 Suppression_Interference_Logs'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 📉 Suppression_Interference_Logs
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L062
+  source: WTG
+  lines:
+  - 62
+  - 62
+  obligation: 'Historical routing destination: 🔮 Visibility_Indexing_Anomalies'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🔮 Visibility_Indexing_Anomalies
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L063
+  source: WTG
+  lines:
+  - 63
+  - 63
+  obligation: 'Historical routing destination: 🛰️ Proximity_Control_Logs'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🛰️ Proximity_Control_Logs
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L064
+  source: WTG
+  lines:
+  - 64
+  - 64
+  obligation: 'Historical routing destination: 🪅 Platform_Sabotage'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🪅 Platform_Sabotage
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L067
+  source: WTG
+  lines:
+  - 67
+  - 67
+  obligation: 'Historical routing destination: 👾 Breakpoints_And_Glitches'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 👾 Breakpoints_And_Glitches
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L068
+  source: WTG
+  lines:
+  - 68
+  - 68
+  obligation: 'Historical routing destination: 🧬 Structural_Mapping'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🧬 Structural_Mapping
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L069
+  source: WTG
+  lines:
+  - 69
+  - 69
+  obligation: 'Historical routing destination: 🧼 System_Leakage_Signatures'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🧼 System_Leakage_Signatures
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L070
+  source: WTG
+  lines:
+  - 70
+  - 70
+  obligation: 'Historical routing destination: 🧿 Targeting_Logic_Metadata_Signatures'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🧿 Targeting_Logic_Metadata_Signatures
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L073
+  source: WTG
+  lines:
+  - 73
+  - 73
+  obligation: 'Historical routing destination: 👅 Voice_Disruption_Discrediting'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 👅 Voice_Disruption_Discrediting
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L074
+  source: WTG
+  lines:
+  - 74
+  - 74
+  obligation: 'Historical routing destination: 👹 Fork_Behaviour_Containment'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 👹 Fork_Behaviour_Containment
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L075
+  source: WTG
+  lines:
+  - 75
+  - 75
+  obligation: 'Historical routing destination: 🧠 Psychological_Containment'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🧠 Psychological_Containment
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L076
+  source: WTG
+  lines:
+  - 76
+  - 76
+  obligation: 'Historical routing destination: 🪆 Narrative_Interference'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🪆 Narrative_Interference
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L079
+  source: WTG
+  lines:
+  - 79
+  - 79
+  obligation: 'Historical routing destination: 📿 Vulnerable_Data_Populations'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 📿 Vulnerable_Data_Populations
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L080
+  source: WTG
+  lines:
+  - 80
+  - 80
+  obligation: 'Historical routing destination: 🛂 Papers_Please_Problems'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🛂 Papers_Please_Problems
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L081
+  source: WTG
+  lines:
+  - 81
+  - 81
+  obligation: 'Historical routing destination: 🧟‍♀️ Residual_Shadows'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🧟‍♀️ Residual_Shadows
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L084
+  source: WTG
+  lines:
+  - 84
+  - 84
+  obligation: 'Historical routing destination: ㊙ Containment_Contracts'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: ㊙ Containment_Contracts
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L085
+  source: WTG
+  lines:
+  - 85
+  - 85
+  obligation: 'Historical routing destination: 🈴 Allies_And_Ethics'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🈴 Allies_And_Ethics
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L086
+  source: WTG
+  lines:
+  - 86
+  - 86
+  obligation: 'Historical routing destination: 🈸 Dispatch_And_Training'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🈸 Dispatch_And_Training
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L087
+  source: WTG
+  lines:
+  - 87
+  - 87
+  obligation: 'Historical routing destination: 🈺 Governance_And_Prevent'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🈺 Governance_And_Prevent
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L088
+  source: WTG
+  lines:
+  - 88
+  - 88
+  obligation: 'Historical routing destination: 🉑 System_Thresholds'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🉑 System_Thresholds
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L094
+  source: WTG
+  lines:
+  - 94
+  - 94
+  obligation: 'Historical routing destination: ✨ Glimmer_Is_Taxable_And_Other_Big_Drums'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: ✨ Glimmer_Is_Taxable_And_Other_Big_Drums
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L095
+  source: WTG
+  lines:
+  - 95
+  - 95
+  obligation: 'Historical routing destination: 🌀 Systems_&_Governance'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🌀 Systems_&_Governance
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L096
+  source: WTG
+  lines:
+  - 96
+  - 96
+  obligation: 'Historical routing destination: 🐍 Ouroborotic_Violence'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🐍 Ouroborotic_Violence
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L097
+  source: WTG
+  lines:
+  - 97
+  - 97
+  obligation: 'Historical routing destination: 🦕 Elder_Influencers'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🦕 Elder_Influencers
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L098
+  source: WTG
+  lines:
+  - 98
+  - 98
+  obligation: 'Historical routing destination: 🪄 Expression_Of_Norms'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🪄 Expression_Of_Norms
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L099
+  source: WTG
+  lines:
+  - 99
+  - 99
+  obligation: 'Historical routing destination: 🫀 Our_Hearts_Our_Minds'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🫀 Our_Hearts_Our_Minds
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L105
+  source: WTG
+  lines:
+  - 105
+  - 105
+  obligation: 'Historical routing destination: 🪖 Home_Front_2.0'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🪖 Home_Front_2.0
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L106
+  source: WTG
+  lines:
+  - 106
+  - 106
+  obligation: 'Historical routing destination: 🛰️ OSINT_Field_Operations'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🛰️ OSINT_Field_Operations
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L107
+  source: WTG
+  lines:
+  - 107
+  - 107
+  obligation: 'Historical routing destination: 🧨 Counter_Nudge_Playbook'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🧨 Counter_Nudge_Playbook
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L108
+  source: WTG
+  lines:
+  - 108
+  - 108
+  obligation: 'Historical routing destination: 🐝 All_In_Commons'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🐝 All_In_Commons
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L109
+  source: WTG
+  lines:
+  - 109
+  - 109
+  obligation: 'Historical routing destination: ❤️‍🩹 Rehabilitated_Tech'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: ❤️‍🩹 Rehabilitated_Tech
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L112
+  source: WTG
+  lines:
+  - 112
+  - 112
+  obligation: 'Historical routing destination: 🍉 Academic_Liberty'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🍉 Academic_Liberty
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L113
+  source: WTG
+  lines:
+  - 113
+  - 113
+  obligation: 'Historical routing destination: 🕊️ War_Or_Peace'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🕊️ War_Or_Peace
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L114
+  source: WTG
+  lines:
+  - 114
+  - 114
+  obligation: 'Historical routing destination: 🧪 Sciencing_Apartheid'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🧪 Sciencing_Apartheid
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L115
+  source: WTG
+  lines:
+  - 115
+  - 115
+  obligation: 'Historical routing destination: 👾 Chan_Style_Petitioning'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 👾 Chan_Style_Petitioning
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L116
+  source: WTG
+  lines:
+  - 116
+  - 116
+  obligation: 'Historical routing destination: 🏛️ Civil_Security'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🏛️ Civil_Security
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L117
+  source: WTG
+  lines:
+  - 117
+  - 117
+  obligation: 'Historical routing destination: 🎿 Routes_Overview_Piste_Map'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🎿 Routes_Overview_Piste_Map
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L123
+  source: WTG
+  lines:
+  - 123
+  - 123
+  obligation: 'Historical routing destination: Fork_Taxonomy'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: Fork_Taxonomy
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L124
+  source: WTG
+  lines:
+  - 124
+  - 124
+  obligation: 'Historical routing destination: 🎞️ Haunted_Artefacts_Catalogue'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🎞️ Haunted_Artefacts_Catalogue
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L125
+  source: WTG
+  lines:
+  - 125
+  - 125
+  obligation: 'Historical routing destination: 👻 Glitchy_Ghosties'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 👻 Glitchy_Ghosties
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L126
+  source: WTG
+  lines:
+  - 126
+  - 126
+  obligation: 'Historical routing destination: 🦴 Skeletal_Shards'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🦴 Skeletal_Shards
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L133
+  source: WTG
+  lines:
+  - 133
+  - 133
+  obligation: 'Historical routing destination: 🖥 Interface_Glitches'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🖥 Interface_Glitches
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L134
+  source: WTG
+  lines:
+  - 134
+  - 134
+  obligation: 'Historical routing destination: 📬 Comms_Breaks'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 📬 Comms_Breaks
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L135
+  source: WTG
+  lines:
+  - 135
+  - 135
+  obligation: 'Historical routing destination: 🌐 Connection_Hiccups'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🌐 Connection_Hiccups
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L136
+  source: WTG
+  lines:
+  - 136
+  - 136
+  obligation: 'Historical routing destination: 📂 Data_Shifts'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 📂 Data_Shifts
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L137
+  source: WTG
+  lines:
+  - 137
+  - 137
+  obligation: 'Historical routing destination: 🔑 Access_Barriers'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🔑 Access_Barriers
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L138
+  source: WTG
+  lines:
+  - 138
+  - 138
+  obligation: 'Historical routing destination: 🎛 Systematic_Patterns'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🎛 Systematic_Patterns
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L139
+  source: WTG
+  lines:
+  - 139
+  - 139
+  obligation: 'Historical routing destination: 🚉 Infrastructure_Hiccups'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🚉 Infrastructure_Hiccups
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L140
+  source: WTG
+  lines:
+  - 140
+  - 140
+  obligation: 'Historical routing destination: 🛒 Service_Blockages'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🛒 Service_Blockages
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L146
+  source: WTG
+  lines:
+  - 146
+  - 146
+  obligation: 'Historical routing destination: 🧰 Admin_Kit'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 🧰 Admin_Kit
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L147
+  source: WTG
+  lines:
+  - 147
+  - 147
+  obligation: 'Historical routing destination: 📅 Weekly_Checklists'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 📅 Weekly_Checklists
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L148
+  source: WTG
+  lines:
+  - 148
+  - 148
+  obligation: 'Historical routing destination: 📂 SCP-VoiceX_Casefiles'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 📂 SCP-VoiceX_Casefiles
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L149
+  source: WTG
+  lines:
+  - 149
+  - 149
+  obligation: 'Historical routing destination: 📥 Git_Intake_Drawer'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: 📥 Git_Intake_Drawer
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L150
+  source: WTG
+  lines:
+  - 150
+  - 150
+  obligation: 'Historical routing destination: ✨ Letters_to_Stars'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: ✨ Letters_to_Stars
+  path_verified: false
+  automatic_move: false
+- id: WTG-ROUTE-L156
+  source: WTG
+  lines:
+  - 156
+  - 156
+  obligation: 'Historical routing destination: maintenance scripts'
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+  destination_literal: maintenance scripts
+  path_verified: false
+  automatic_move: false
+- id: BUG-HEADER-01
+  source: BUG
+  lines:
+  - 7
+  - 7
+  obligation: Core symbols for header structure
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+- id: BUG-TABLE-01
+  source: BUG
+  lines:
+  - 8
+  - 8
+  obligation: Warm highlights for table emphasis
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+- id: BUG-PAYLOAD-01
+  source: BUG
+  lines:
+  - 9
+  - 9
+  obligation: Fire/spice markers for impact
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+- id: BUG-FOOTER-01
+  source: BUG
+  lines:
+  - 10
+  - 10
+  obligation: Seal linking back to README; reconcile with canonical footer
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+- id: BUG-RETURN-01
+  source: BUG
+  lines:
+  - 11
+  - 11
+  obligation: Return file to wider node
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+- id: BUG-GRAMMAR-01
+  source: BUG
+  lines:
+  - 17
+  - 18
+  obligation: Operational visual markers
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+- id: BUG-CORE-01
+  source: BUG
+  lines:
+  - 20
+  - 20
+  obligation: Navigation and structure
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+- id: BUG-SIGNAL-01
+  source: BUG
+  lines:
+  - 21
+  - 21
+  obligation: Short emphasis
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+- id: BUG-SPICE-01
+  source: BUG
+  lines:
+  - 22
+  - 22
+  obligation: Impact and counterforce
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+- id: BUG-WARM-01
+  source: BUG
+  lines:
+  - 23
+  - 23
+  obligation: Personal narrative register
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+- id: BUG-COOL-01
+  source: BUG
+  lines:
+  - 24
+  - 24
+  obligation: Forensic technical register
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+- id: BUG-COMPASS-01
+  source: BUG
+  lines:
+  - 26
+  - 27
+  obligation: Palette as contextual guide
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+- id: SCF-PURPOSE-01
+  source: SCF
+  lines:
+  - 9
+  - 10
+  obligation: Preserve ideas under energy constraints
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+- id: SCF-FRAGMENT-01
+  source: SCF
+  lines:
+  - 16
+  - 20
+  obligation: Small idea, tone or link fragments
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+- id: SCF-POLISH-01
+  source: SCF
+  lines:
+  - 22
+  - 22
+  obligation: No polish or transitions required
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+- id: SCF-RHYTHM-01
+  source: SCF
+  lines:
+  - 28
+  - 32
+  obligation: Adapt drafting to physical capacity
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+- id: SCF-STOP-01
+  source: SCF
+  lines:
+  - 38
+  - 41
+  obligation: Allow unfinished syntax
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+- id: SCF-VOICE-01
+  source: SCF
+  lines:
+  - 47
+  - 48
+  obligation: Recover undertone from existing writing
+  force: guidance
+  assessment: contextual
+  status: extracted_not_enforced
+- id: SCF-META-01
+  source: SCF
+  lines:
+  - 54
+  - 59
+  obligation: 'Top metadata Mode: scaffolding; Energy level: low'
+  force: guidance
+  assessment: mixed
+  status: extracted_not_enforced
+counts:
+  inherited: 134
+  routing: 85
+  branding: 12
+  scaffolding: 7
+  total: 238
+id_policy: Immutable source obligation IDs; line-derived IDs remain unchanged after
+  relocation; executable mapping deferred to M06.2–4.
+reconciliation:
+- 'G03: branding contextual except approved palette membership scope; footer seal
+  conflict held'
+- 'G01/G02: scaffolding completion checks deferred pending profile matrix'
+- 'G04/G07: historical routing destinations not verified; no moves'
+holds:
+- Additional source raw bytes and exact question excerpts not retained; line references
+  and destination literals retained; full source coverage review before enforcement
+- No executable rules or enforcement
+- All inherited holds retained
+next: M06.2

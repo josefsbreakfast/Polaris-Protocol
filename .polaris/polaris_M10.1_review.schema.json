@@ -1,0 +1,105 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "content_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "repository_write": {
+      "const": false
+    },
+    "publication_authorised": {
+      "const": false
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "rule_id": {
+            "enum": [
+              "POL-META-002",
+              "POL-CONST-002",
+              "POL-STAR-001",
+              "POL-STAR-002",
+              "POL-FOOT-001",
+              "POL-FOOT-002",
+              "POL-LINK-002",
+              "POL-ROUTE-001"
+            ]
+          },
+          "status": {
+            "enum": [
+              "review_required",
+              "not_evaluated"
+            ]
+          },
+          "evidence_ranges": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "prefixItems": [
+                {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              ],
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "maxItems": 100
+          },
+          "observation": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4000
+          },
+          "uncertainty": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4000
+          },
+          "options": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "retain",
+                "clarify",
+                "seek_context",
+                "defer"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "rule_id",
+          "status",
+          "evidence_ranges",
+          "observation",
+          "uncertainty",
+          "options"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 8
+    }
+  },
+  "required": [
+    "schema_version",
+    "content_sha256",
+    "repository_write",
+    "publication_authorised",
+    "findings"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

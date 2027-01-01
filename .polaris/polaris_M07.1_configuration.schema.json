@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:polaris:configuration:1.0.0",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "mode": {
+      "enum": [
+        "audit_only",
+        "propose_patch"
+      ]
+    },
+    "repository": {
+      "type": "string",
+      "minLength": 1
+    },
+    "commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "repository_write": {
+      "const": false
+    },
+    "external_fetch": {
+      "const": false
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "POL-NAME-001",
+          "POL-META-001",
+          "POL-META-002",
+          "POL-STRUCT-001",
+          "POL-STRUCT-002",
+          "POL-STRUCT-003",
+          "POL-CONST-001",
+          "POL-CONST-002",
+          "POL-STAR-001",
+          "POL-STAR-002",
+          "POL-STRUCT-004",
+          "POL-FOOT-001",
+          "POL-FOOT-002",
+          "POL-FOOT-003",
+          "POL-FOOT-004",
+          "POL-FOOT-005",
+          "POL-FOOT-006",
+          "POL-LINK-001",
+          "POL-LINK-002",
+          "POL-LINK-003",
+          "POL-INDEX-001",
+          "POL-ROUTE-001",
+          "POL-VERSION-001",
+          "POL-DRAFT-001",
+          "POL-VOICE-001",
+          "POL-VOICE-002",
+          "POL-VOICE-003",
+          "POL-ETHICS-001",
+          "POL-ETHICS-002",
+          "POL-OPS-001",
+          "POL-OPS-002"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "created": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": [
+    "schema_version",
+    "mode",
+    "repository",
+    "commit",
+    "repository_write",
+    "external_fetch",
+    "rules",
+    "created"
+  ],
+  "additionalProperties": false
+}

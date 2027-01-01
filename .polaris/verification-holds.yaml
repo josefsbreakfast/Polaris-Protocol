@@ -1,0 +1,151 @@
+release_version: 0.1.0-rc.1
+source_checkpoint: M14.3
+source_checkpoint_sha256: 219cee790425ed3d9592cae177d2c9344635fc88025f4a20f5f6a90af99c0454
+interpretation: Historical verification statements, not executable policy; later verified
+  checkpoints qualify earlier statements. No hold cleared by staging.
+hold_reconciliation:
+  M13.2_partial_coverage: superseded by full nine-document audit; other coverage holds
+    remain
+  G01_G07: design approved only; historical pending statements retained
+  historical_holds: preserved verbatim; later verified checkpoints qualify earlier
+    statements
+holds:
+- No repository writes or workflow enablement.
+- Rule conflicts remain for M03.
+- No tool selection until M05
+- No dependency licensing or security evaluation completed
+- No external rules adopted as Polaris policy
+- No repository modifications
+- No final parser selection; no dependency installation; GFM parity unverified.
+- 'M01.3: live path inventory, GitHub anchor parity, symlinks and external checking
+  untested; ftfy and Lychee documentation only.'
+- 'M01.4: YAML 1.2 scalar parity, resource limits, CI execution and dependency review
+  outstanding.'
+- 'M01.5: recommendations provisional; all original register holds and limitations
+  retained in inheritance register.'
+- README, non-Markdown, governance and template applicability unresolved
+- Dated example uses hyphens despite punctuation restriction
+- Historic routing names require live reconciliation
+- Relative-only wording versus external evidential citations
+- House Style own footer uses ./ instead of README and omits Constellations/Stardust
+- Template placeholders and fixed example dates/depth not production values
+- Palette membership of template symbols requires M02.2
+- Exact heading names versus flexible section names; distinguish body and reserved
+  blocks
+- Meaning of absolute end with trailing newline, date equality and severity not yet
+  defined
+- SOP line 23 literal 🏾 Footer conflicts with own line 80 and House Style 🏮 Footer
+- SOP line 42 names 🧢 Visual Palette; canonical source title 🧿 Visual Palette
+- SOP line 30 literal 🏾en_where_to_go.md differs from own line 89 🏮_where_to_go.md;
+  verify actual path
+- 'Palette-only scope unresolved: SOP itself uses symbols absent from palette; distinguish
+  structural headings, filenames, quotations and constellation selection'
+- Template H1 🪐 absent from palette; no automatic substitution
+- Circular linkage and relevant index membership need live inventory and applicability
+  decisions
+- Ethical flags are review prompts, not findings of wrongdoing; no automatic redaction
+- Manual weekly recommendation versus upload trigger and major edit trigger needs
+  reconciliation
+- 'V01: Explicit neutral-pass scope, duration and evidence of authorisation not defined
+  in source.'
+- 'V02: Dual-register obligation versus explicitly requested forensic-only exception;
+  reconcile precedence.'
+- 'V03: Weekly project-folder placement and rotating environment applicability require
+  operational definition.'
+- 'V04: Drafting Rules own footer uses directory link and lacks Constellations/Stardust;
+  inherited applicability hold.'
+- 'V05: Contextual voice assessments cannot objectively certify fidelity; proposed
+  review boundary.'
+- 'V06: Relevant suppression-mode/counter-nudge links require contextual and repository
+  verification.'
+- 'M02.4: family mapping is not rule deduplication; resolve precedence in M03.'
+- M03.1 recommendations not approved; all 23 holds retained; three additional observations.
+- 'M03.2: all seven packages and proposed precedence awaiting explicit approval; no
+  enforcement.'
+- No commit pinned; branch may change.
+- Declared index paths not exhaustive directory inventory.
+- All eight governance file contents need live verification; three additional sources
+  require coverage review.
+- G01–G07 remain provisional.
+- No writes.
+- Evidence assets and machine infrastructure not sampled; carry to M04.3 or M13.
+- Additional source full rule extraction and precedence reconciliation outstanding
+  before M06.
+- No exhaustive directory inventory, HEAD confirmation, or project/live byte comparison.
+- No live enforcement or writes.
+- Only aggregate tree results retained, not complete path manifest
+- No actual interrupted traversal recovery test
+- No symlink, anchor, binary content, or external link validation
+- Evidence and machine infrastructure content sampling outstanding
+- Additional governance extraction and source byte equality outstanding
+- Versions observed are not production lockfile or security approval
+- Python 3.12 compatibility and OS portability untested
+- Dependency license and vulnerability review pending
+- GFM parity, YAML 1.2 parity, resource limits and recovery tests pending
+- No implementation or installation performed in this allocation
+- Controls are design only; no implementation or adversarial testing performed
+- Retention duration, encryption and access controls depend on deployment and require
+  review
+- Dependency security, CI permissions, resource limits and recovery tests remain outstanding
+- Architecture approval pending; M05.3 acceptance not yet met
+- Dependency metadata inspected only; security, license text and transitive/platform
+  closure not verified
+- No production lockfile, implementation, or installation
+- All inherited holds preserved
+- Additional source raw bytes and exact question excerpts not retained; line references
+  and destination literals retained; full source coverage review before enforcement
+- No executable rules or enforcement
+- All inherited holds retained
+- 'M06.2: assertions are declarative, not executable; profile matrix, severity, schema,
+  source coverage and anchor parity pending.'
+- Profile matrix provisional; candidate is not enabled; non-Markdown exclusions conditional
+  on confirmed profile and format.
+- No exception authorisations created.
+- Palette discrepancies and all inherited holds retained.
+- Full source coverage and live applicability still outstanding.
+- 'M07.2: restricted YAML subset, not full YAML 1.2 parity; authorisation, path safety,
+  expiry, schema provenance, profile integration and production resource isolation
+  remain unimplemented.'
+- 'M08.1: prototype observations only; GFM parity, exact emoji title grammar, heading
+  hierarchy, profile/exception integration, audit schema adapter and broader fixtures
+  outstanding. No enforcement.'
+- 'M08.2: structural observations only; exact markers in blockquotes, standalone sovereignty/date
+  paragraphs, strict terminal whitespace; contextual framing, functional descriptions,
+  breadcrumb resolution, exceptions, audit adapter and GFM parity outstanding.'
+- 'M08.3: ASCII filename stem and dated suffix are provisional; non-ASCII titles,
+  other date forms, semantic indexing and optional media require review. Unicode diagnostics
+  are not correction instructions.'
+- 'M09.1: synthetic inventories only; live inventory completeness, fragment anchors,
+  raw href lexical offsets, breadcrumb applicability, symlink handling and retrieval
+  adapter execution outstanding. Possum Springs fallback plan retained, not live-tested
+  here.'
+- 'M09.2: synthetic graph observations only; caller supplies revision, inventory completeness,
+  scanned scope and explicit obligations; unresolved observations conservatively suppress
+  negative coverage claims; live graph, profile integration and anchor verification
+  outstanding.'
+- 'M10.1: review packet and schema only; semantic judgement not executed, linked context
+  and audit adapter pending; line ranges verify bounds, not truth. No automatic edits.'
+- Semantic review schema and packet tests only; no actual semantic judgement or external
+  model execution verified. Revision provenance and integrated audit checks remain
+  outstanding.
+- 'M10.2: review-only prototype; entity detection, semantic quality, scoped permission
+  authentication and integrated audit/profile handling unverified; no editing authority.'
+- 'M11.1: proposal only; authentication, live revision checks, grapheme-boundary review
+  and resource limits outstanding.'
+- 'M11.2: approval consistency only; trusted provenance, authentication, atomic remote
+  compare-and-write, replay protection and live revision verification outstanding'
+- 'M12.2: synthetic local SQLite queue only; no live retrieval, remote write recovery,
+  authenticated provenance, power-loss or multi-worker stress testing. Result hashes
+  detect accidental corruption, not malicious coordinated changes.'
+- 'M12.3: canonical packet reconstructed using separately supplied profile and lifecycle;
+  trusted provenance of those inputs and schema remains unverified.'
+- Four direct Markdown files not byte-audited; descendants excluded; no full repository
+  inventory; profile provisional; no anchor or external verification.
+- Descendants excluded; no full repository inventory; profile provisional; no anchor
+  or external verification.
+- M13.3 live correction and post-edit audit held pending explicit scoped authorisation;
+  local proposal verified only.
+- 'M14.1: fresh dependency installation, wheel hashes, platform portability, dependency
+  security/licence review unverified; CLI limited to single-node observations.'
+- 'M14.2: action SHA review, dependency hash lock, trusted branch controls, hosted
+  execution and explicit installation approval outstanding'
