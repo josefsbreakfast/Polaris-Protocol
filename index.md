@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2027-01-01 03:33:10 UTC_
+_Generated on 2027-01-01 03:36:33 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -4850,6 +4850,11 @@ _Generated on 2027-01-01 03:33:10 UTC_
           - [`🫥_premature_closure.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⚖️_Justice/🫥_premature_closure.md)
         - [**⛓️‍💥_Liberation/**](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⛓️‍💥_Liberation/)
           - [`notes.txt`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⛓️‍💥_Liberation/notes.txt)
+          - [`⚖️_structural_violence_and_unequal_protection.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⛓️‍💥_Liberation/⚖️_structural_violence_and_unequal_protection.md)
+          - [`🌫️_ambient_fear_and_terror_through_omission.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⛓️‍💥_Liberation/🌫️_ambient_fear_and_terror_through_omission.md)
+          - [`🏛️_institutional_complicity_and_omission.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⛓️‍💥_Liberation/🏛️_institutional_complicity_and_omission.md)
+          - [`🕯️_when_the_image_has_a_history.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⛓️‍💥_Liberation/🕯️_when_the_image_has_a_history.md)
+          - [`🕰️_historical_racial_terror.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/⛓️‍💥_Liberation/🕰️_historical_racial_terror.md)
         - [**🌱_Renewal/**](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/🌱_Renewal/)
           - [**🤖_Feed_Your_Robot/**](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/🌱_Renewal/🤖_Feed_Your_Robot/)
             - [`README.md`](🌓_3_In_The_Moment/📲_Press_Matters/📰_Responsible_Reporting/🕯️_Rising_Black_Deaths_In_Public/🌱_Renewal/🤖_Feed_Your_Robot/README.md)
