@@ -26,3 +26,7 @@ it’s a Douglas C-47 Dakota, and it’s part of the BoB Memorial Flight.
 
 https://flic.kr/p/eEvA4r  
 
+oh here’s a clearer one:  
+
+https://www.memorialflightclub.com/blog/c-47-dakota-za947-%E2%80%93-25-years-bbmf  
+
