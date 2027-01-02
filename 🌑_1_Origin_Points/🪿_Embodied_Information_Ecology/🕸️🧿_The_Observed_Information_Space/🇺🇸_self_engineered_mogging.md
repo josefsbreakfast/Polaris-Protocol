@@ -11,3 +11,11 @@ The Dakota? Lovely aircraft. Mysterious provenance. Arrived one day. Terribly us
 America, please stop telling people we're cousins. We've never met.  
 
 alternatively: stop trying to make “ww3” happen, Gretchen.  
+
+there is an interesting thing here, which is that it is possible for the American executive level to genuinely believe that they can push for more white supremacy and more ethnic nationalism, if they make European living standards worse, and the cost of living worse.  
+
+To do so would be an incredibly interesting contravention of nato.  
+
+However, this is how far right parties and far political movements have sometimes managed to cling on to power, or deliberately assert themselves.  
+
+I understand that other nations are currently working around this, in a variety of different ways, but sometimes you need to think really hard about whether or not you’re prepared to appease someone, even if you have the same enemies.  
