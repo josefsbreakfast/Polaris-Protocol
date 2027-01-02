@@ -313,6 +313,16 @@ A safer internet should not require a disposable class of people to look at hell
 
 ---
 
+### A Moderation Metric Is Not A Safety Outcome
+
+Consider an invented population of 10,000 items, of which 200 meet a specified harmful-content definition. A classifier with 95% sensitivity and 95% specificity would identify 190 true positives, miss 10, and flag 490 non-target items while correctly leaving 9,310 unflagged. Only about 28% of its flags would be true positives under these assumptions. These are illustrative numbers, not Meta performance data.
+
+Evaluate errors by language, context and harm category rather than relying on one aggregate score. Distinguish a policy recommendation, its acceptance, implementation and measured consequences. A changed policy announcement does not establish a changed experience.
+
+Occupational safety also belongs in the evaluation: reduce unnecessary exposure, design safer review tools, provide adequate staffing and recovery time, ensure confidential clinical support, protect worker representation, and provide accountable remediation. Record who bears the cost of each intervention, including subcontracted workers. Moving exposure out of sight is not eliminating it.
+
+---
+
 ## 🧪 Foreseeability Is Only The First Test
 
 Technology companies cannot reasonably predict every possible misuse of a new system.
@@ -777,6 +787,14 @@ And:
 
 ---
 
+### Six Dimensions Of Independent Discovery
+
+Independence is not a single property of a search provider. Examine ownership, collection, indexing, ranking, presentation and telemetry separately. A different presentation layer can share an upstream index; an independent crawler can coexist with commercial ranking dependencies. Privacy and infrastructural independence answer different questions.
+
+A supplementary known-answer experiment should distinguish direct URL access, exact title, distinctive phrase, author plus title, topic, related terminology and alternative provider. Record the query, date, locale, settings, provider, result position and whether the expected document was independently reachable. Define the expected document before testing. Report hit rate and reciprocal rank (zero for a missing result), with mean reciprocal rank across a declared query set. Repeat under comparable conditions and retain unsuccessful searches. This measures retrieval performance under specified conditions, not the intentions of a search operator.
+
+---
+
 ## 👒 Normal F***ing Sunglasses
 
 Once the reader understands DuckDuckGo, the sunglasses become an extremely obvious DuckDuckGo joke.
@@ -1102,6 +1120,14 @@ Poverty and inequality can create exploitable conditions, but they should not be
 
 This is why **“the harmful configuration happened to win the market”** is not the same thing as **“the harmful configuration was necessary.”**
 
+### A Control-Point Assessment
+
+A proposed review can distinguish collection, transmission, storage, indexing, ranking, presentation, monetisation, enforcement and redress. For each point identify the responsible actor, jurisdiction, available intervention, evidence of harm, foreseeable displacement, privacy costs and route of appeal. These are analytical locations, not a presumption that every actor has authority over every other layer.
+
+A safeguarding intervention should be evaluated against the harm it actually reduces, including unintended consequences for lawful confidential communication. Privacy adaptation is not itself evidence of offending. Collect only what is necessary for the stated protective function, and distinguish detection from successful protection.
+
+---
+
 ## 🍎 Child Exploitation As A Control-Point Stress Test
 
 Child sexual exploitation is especially useful for demonstrating why this matters because the underlying harm is extremely serious while the possible interventions have radically different implications for privacy and security.
@@ -1312,6 +1338,16 @@ That is precisely why the triangle exists.
 
 ---
 
+### Counting Events Without Inventing People
+
+The inherited fourteen-day totals yield 8.27 clones per reported unique cloner and 241.79 views per reported unique visitor. The daily views-to-visitor quotients for 15, 16 and 17 August are respectively 54.78, 305 and 376.67. These are arithmetic ratios of reported aggregates, not individual behavioural profiles. The original exports and applicable metric definitions still require authentication.
+
+Do not assume that unique identifiers in separate counters describe disjoint populations, that daily unique counts sum to window-level unique counts, or that clone counts describe every kind of fetch. Without compatible definitions and overlap information, the number of people represented cannot be recovered from these totals. Neither automation nor deliberate intervention is established by the ratios.
+
+A proposed preservation record should retain repository identifier, collection timestamp, reporting window, timezone, endpoint or dashboard, metric definitions and version, raw aggregate values, missing intervals, source checksum and derivation method. Preserve the original export separately. Do not collect visitor identities merely to make the graph easier to explain.
+
+---
+
 ## 🧪 What The Evidence Does And Does Not Establish
 
 ### Observed
@@ -1367,6 +1403,16 @@ Then, if the question is regulatory, add:
 8. **Feedback:** How will we know whether it worked, and who can challenge it when it does not?
 
 That keeps the analysis useful without mistaking a dashboard for God.
+
+---
+
+### Five Evidential Levels
+
+Separate the recorded observation, arithmetic derivation, proposed mechanism, demonstrated causal relationship and attribution to a responsible actor. Evidence at one level does not automatically establish the next. The existing known-answer exercise tests discovery; the triangle questions distinguish layers; the regulatory questions assess possible interventions. None is an actor-identification instrument.
+
+For a proposed explanation, specify what observation would distinguish it from ordinary indexing variation, caching, scheduled retrieval, accounting changes or other alternatives. Where the available records cannot distinguish explanations, retain that uncertainty. A person can report harm and seek appropriate protection without first proving a technical attribution.
+
+The design objective is not to make every mammal more observable. It is to make the relevant institutional decisions more accountable while collecting less unnecessary information about the mammal.
 
 ---
 
