@@ -7,3 +7,7 @@ Because this doesn’t start in British governance history. It also has a very i
 Why Elon Musk Is Still Desperate For Mithril Daddy’s Approval, And Why He Does What He Does To Everyone In The Widest Possible Blast Radius.  
 
 Because bro I am so tired of this and I’m just here eating the popcorn, babes.  
+
+Side series: The Donald Elon Vladimir love triangle, starring Bibi and Udi for legacy reasons.  
+
+No one so thirsty as homophobic “straight” men, mad a guy who likes guys isn’t hitting on them, fr.  
