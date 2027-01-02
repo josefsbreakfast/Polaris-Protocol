@@ -1,5 +1,5 @@
 # 🚨 Removing The Wanted Stars
-**First created:** 2026-12-17 | **Last updated:** 2027-01-02
+**First created:** 2026-12-17 | **Last updated:** 2027-01-02  
 *Prevention, interruption, fair accountability and restoration of independent human life.*
 
 ---
