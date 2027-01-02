@@ -1,0 +1,81 @@
+name: Repository Age Audit
+on:
+  workflow_dispatch:
+    inputs:
+      count:
+        description: Oldest files per ranking (positive integer or all)
+        default: '100'
+        type: string
+      scope:
+        description: Repository-relative directory (blank for entire repository)
+        default: ''
+        type: string
+      basis:
+        description: Date source
+        type: choice
+        options: [both, git, metadata]
+        default: both
+      separate_readmes:
+        description: Rank READMEs separately
+        type: boolean
+        default: true
+      csv:
+        description: CSV reports
+        type: boolean
+        default: true
+      markdown:
+        description: Markdown reports
+        type: boolean
+        default: true
+      json:
+        description: JSON reports
+        type: boolean
+        default: true
+  pull_request:
+    paths:
+      - '.github/workflows/repository_age_audit.yml'
+      - 'scripts/repository_age_audit.py'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout full history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - name: Run read-only audit
+        env:
+          EVENT: ${{ github.event_name }}
+          COUNT: ${{ inputs.count }}
+          SCOPE: ${{ inputs.scope }}
+          BASIS: ${{ inputs.basis }}
+          READMES: ${{ inputs.separate_readmes }}
+          CSV: ${{ inputs.csv }}
+          MARKDOWN: ${{ inputs.markdown }}
+          JSON: ${{ inputs.json }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          args=(--output age-audit-output --github-repository "$GITHUB_REPOSITORY")
+          if [[ "$EVENT" == workflow_dispatch ]]; then
+            args+=(--count "$COUNT" --scope "$SCOPE" --basis "$BASIS")
+            [[ "$READMES" == true ]] || args+=(--no-separate-readmes)
+            [[ "$CSV" == true ]] || args+=(--no-csv)
+            [[ "$MARKDOWN" == true ]] || args+=(--no-markdown)
+            [[ "$JSON" == true ]] || args+=(--no-json)
+          fi
+          python3 scripts/repository_age_audit.py "${args[@]}"
+          git diff --exit-code HEAD --
+      - name: Upload audit reports
+        if: github.event_name != 'workflow_dispatch' || inputs.csv || inputs.markdown || inputs.json
+        uses: actions/upload-artifact@v4
+        with:
+          name: repository-age-audit-${{ github.run_id }}
+          path: age-audit-output/
+          if-no-files-found: error
+          retention-days: 30
