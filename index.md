@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2027-01-02 09:51:05 UTC_
+_Generated on 2027-01-02 15:09:19 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -2027,7 +2027,13 @@ _Generated on 2027-01-02 09:51:05 UTC_
           - [`📋_outstanding_information_sovereignty_research.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🕸️_Information_Sovereignty/📋_outstanding_information_sovereignty_research.md)
           - [`📚_information_sovereignty_evidence_register.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🕸️_Information_Sovereignty/📚_information_sovereignty_evidence_register.md)
           - [`🕸️_information_sovereignty.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🕸️_Information_Sovereignty/🕸️_information_sovereignty.md)
+          - [`🗝️_control_of_the_information_estate.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🕸️_Information_Sovereignty/🗝️_control_of_the_information_estate.md)
+          - [`🛠️_portability_and_replacement_capability.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🕸️_Information_Sovereignty/🛠️_portability_and_replacement_capability.md)
           - [`🛰️_distribution_and_enterprise_infrastructure.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🕸️_Information_Sovereignty/🛰️_distribution_and_enterprise_infrastructure.md)
+          - [`🧠_institutional_technical_memory.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🕸️_Information_Sovereignty/🧠_institutional_technical_memory.md)
+          - [`🧬_semantic_and_metadata_infrastructure.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🕸️_Information_Sovereignty/🧬_semantic_and_metadata_infrastructure.md)
+          - [`🧮_assessing_information_sovereignty.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🕸️_Information_Sovereignty/🧮_assessing_information_sovereignty.md)
+          - [`🪫_strategic_continuity.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🕸️_Information_Sovereignty/🪫_strategic_continuity.md)
         - [**🧬_Institutional_Anatomy_And_Independence/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧬_Institutional_Anatomy_And_Independence/)
           - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧬_Institutional_Anatomy_And_Independence/README.md)
           - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧬_Institutional_Anatomy_And_Independence/notes.txt)
