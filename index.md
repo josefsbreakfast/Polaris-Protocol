@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2027-01-02 16:31:37 UTC_
+_Generated on 2027-01-02 16:36:31 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -624,6 +624,8 @@ _Generated on 2027-01-02 16:31:37 UTC_
         - [`🧬_recycling_violence_through_governance.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/⚖️_Legal_State_Governance/🧬_recycling_violence_through_governance.md)
         - [`🪻_lavender_fields_uk_transplant_legal_overview.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/⚖️_Legal_State_Governance/🪻_lavender_fields_uk_transplant_legal_overview.md)
         - [`🫖_tea_minister.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/⚖️_Legal_State_Governance/🫖_tea_minister.md)
+      - [**➰_Magic_Roundabouts/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/➰_Magic_Roundabouts/)
+        - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/➰_Magic_Roundabouts/notes.txt)
       - [**👑_Ownership_Control/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/👑_Ownership_Control/)
         - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/👑_Ownership_Control/README.md)
         - [`bottleneck_mapping_log_template.csv`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/👑_Ownership_Control/bottleneck_mapping_log_template.csv)
@@ -1048,6 +1050,10 @@ _Generated on 2027-01-02 16:31:37 UTC_
         - [`🪭_austen_cybernetics_101.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🧬_Start_Here/🪭_austen_cybernetics_101.md)
         - [`🪭_austen_cybernetics_102.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🧬_Start_Here/🪭_austen_cybernetics_102.md)
         - [`🪭_austen_cybernetics_103.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🧬_Start_Here/🪭_austen_cybernetics_103.md)
+      - [**🩸_Bleeding_For_Gold/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🩸_Bleeding_For_Gold/)
+        - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🩸_Bleeding_For_Gold/notes.txt)
+      - [**🪢_Tied_In_Knots/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🪢_Tied_In_Knots/)
+        - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🪢_Tied_In_Knots/notes.txt)
       - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/README.md)
       - [`➰_psychonetic_loop.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/➰_psychonetic_loop.md)
       - [`🇺🇸_what_if_the_orange_wants_to_get_impeached.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🇺🇸_what_if_the_orange_wants_to_get_impeached.md)
