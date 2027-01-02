@@ -1,5 +1,5 @@
 # 📥 Chattering Chatbots
-**First created:** 2026-08-25 | **Last updated:** 2026-08-25  
+**First created:** 2026-08-25 | **Last updated:** 2027-01-02  
 *What happens when every participant in an administrative feedback environment acquires cheaper information-production capacity at once.*
 
 ---
@@ -82,6 +82,14 @@ Generative AI changes that environment because it can partially commoditise admi
 It does not merely give people more words.
 
 > **It can give people access to the register in which the institution expects to be addressed.**
+
+---
+
+### Administrative Fluency Is Not Administrative Need
+
+A rise in correspondence can represent previously excluded demand becoming visible, repeated attempts to resolve existing demand, or genuinely additional demand. These are different populations of work. A service that counts letters without distinguishing them cannot tell whether access has improved or whether its own failures are generating another round of letters.
+
+Nor should an institution infer the seriousness of a problem from the polish of its description. The person who cannot write a council letter still needs their bin collected. The person who can write twenty-seven pages does not thereby acquire twenty-seven times the entitlement to a service.
 
 ---
 
@@ -239,11 +247,25 @@ It is not automatically evidence of lower total administrative workload.
 
 ---
 
+### Five Boundaries Of Productivity
+
+Production, verification, processing, resolution and whole-system workload are separate measurement boundaries. A drafting trial can establish a saving at the first boundary without measuring the other four. A projected saving is also different from an observed saving in routine operation.
+
+For a deliberately simplified illustration, let N be the number of correspondence items in a period, and let tp, tv and td be average production, verification and downstream processing time per item. Then:
+
+```text
+W = N × (tp + tv + td)
+```
+
+This is an illustrative accounting identity under fixed average times, not an estimated model of government. If the average total falls from ten minutes to six but volume doubles from 100 to 200 items, measured work rises from 1,000 to 1,200 minutes. Conversely, if resolution improves sufficiently to reduce repeat contact, both volume and workload may fall. Neither outcome is inevitable. The model excludes fixed costs, case complexity, parallel work and the time needed to implement remedies; these require separate measurement.
+
+---
+
 ## 🏥 NHS And Healthcare
 
 Healthcare contains several overlapping feedback loops.
 
-### Patient messaging
+### Patient Messaging
 
 Digital patient messaging provides a useful pre-generative-AI comparator.
 
@@ -251,7 +273,7 @@ Reducing the friction involved in contacting healthcare services can increase me
 
 This is an important warning against assuming that making each interaction cheaper leaves the number of interactions unchanged.
 
-### Clinical documentation
+### Clinical Documentation
 
 Ambient and generative systems can reduce the effort required to produce:
 
@@ -271,7 +293,7 @@ A longer clinical record still needs to be navigated.
 
 A generated response may still require checking.
 
-### Verification and downstream load
+### Verification And Downstream Load
 
 Research on AI-assisted patient messaging shows why the distinction matters. Drafting assistance can reduce perceived cognitive burden, while editing, factual checking and responsibility for the final message remain with clinicians.
 
@@ -491,7 +513,7 @@ The table deliberately separates task-level evidence from system-level inference
 
 The evidence should not be made to carry more than it can.
 
-### Well supported
+### Well Supported
 
 There is good evidence that:
 
@@ -516,6 +538,14 @@ There is a strong basis for investigating, but not yet universally asserting:
 These are research questions.
 
 They should remain labelled as such.
+
+---
+
+### Evidence At The Boundary Of The Claim
+
+The departmental examples and sector comparisons above are inherited research leads. Before comparing their effects, recover the original transparency records, evaluation dates, populations, denominators and definitions of time saved. Distinguish a departmental projection from a measured trial, a trial from routine deployment, and perceived cognitive burden from measured total work.
+
+The healthcare examples require particular care: drafting assistance, clinician editing, patient outcomes and treatment capacity are different endpoints. Likewise, a change in inspection-document production cannot establish a change in educational quality. The original Ofsted and healthcare study details remain subject to documentary verification. The comparison is a proposed research architecture, not a pooled estimate of effect.
 
 ---
 
@@ -617,6 +647,18 @@ If the numerator rises dramatically while the denominator barely moves, the syst
 
 ---
 
+### Closing A Record Is Not Closing A Feedback Loop
+
+A proposed case-state register distinguishes seven events: received, acknowledged, processed, decided, implemented, verified and administratively closed. These are not necessarily a linear sequence. A case can return for correction, and a lawful refusal may be a completed decision without supplying the remedy requested. Record the reason for refusal separately from implementation of an agreed remedy.
+
+A supplementary evaluation should identify the underlying problem, case identifier, observation period, baseline demand, new demand, repeat contacts, case complexity, production time, verification time, downstream time, citizen effort, staff effort, accessibility barriers, corrective action and verified outcome. These fifteen fields are a proposed minimum, not a validated instrument. Aggregate or minimise personal data wherever possible; evaluating the service does not require creating another unnecessary surveillance system.
+
+Compare like cases across periods and account for changes in staffing, eligibility, seasonal demand and service capacity. Report missing outcomes rather than treating them as successful resolutions. Include people who abandon the process, where this can be assessed without imposing further burdens. Silence is not a satisfaction survey.
+
+The purpose of this register is to make the original question answerable: has the institution acquired a cheaper way to talk about the bin, or a better way to collect it?
+
+---
+
 ## 🪞 The Chatter Is Not The Problem By Definition
 
 An information-rich feedback environment is not necessarily dysfunctional.
@@ -648,7 +690,7 @@ A system that cannot do those things may experience AI not as labour saving, but
 
 ## 🌌 Constellations
 
-📥 ♻️ 🕸️ 🧮 🧿 — reciprocal automation; administrative feedback; access, volume and resolution across information environments.
+♻️ 🕸️ 🧮 🧿 🌀 — reciprocal automation; administrative feedback; access, volume and resolution across information environments.
 
 ---
 
@@ -669,6 +711,17 @@ It tracks what happens when information-production capacity rises on multiple si
 > - [♻️ Cybernetics](../♻️_Cybernetics/) — *general feedback, control and system-adaptation framework*  
 > - [♻️🕸️ The Feedback Environment](./) — *ecological analysis of interacting signals, responses and adaptive participants*  
 
+> - [👗 La Camarilla De L’Orange](./👗_la_camarilla_de_l_orange.md) — *institutional correction and independent scrutiny*
+> - [💸 The Cost Of Good Grace](./💸_the_cost_of_good_grace.md) — *public participation and displaced administrative costs*
+> - [🛢️ Drilling For Souls](./🛢️_drilling_for_souls.md) — *externalities and displaced labour*
+>
+> 🏮 Return To:
+>
+> - [The Feedback Environment](./README.md) — *1up*
+> - [Embodied Information Ecology](../README.md) — *2up*
+> - [Origin Points](../../README.md) — *3up*
+> - [Polaris Protocol](../../../README.md) — *root*
+
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-08-25_
+_Last updated: 2027-01-02_

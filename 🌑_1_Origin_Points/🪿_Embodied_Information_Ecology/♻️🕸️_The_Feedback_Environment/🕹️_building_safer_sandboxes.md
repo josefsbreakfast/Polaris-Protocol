@@ -1,11 +1,10 @@
 # 🕹️ Building Safer Sandboxes
-
-**First created:** 2026-08-18 \| **Last updated:** 2026-08-18\
+**First created:** 2026-08-18 | **Last updated:** 2027-01-02  
 *Games can create low-stakes spaces for practising difficult systems,
 unfamiliar situations, and better responses without pretending the
 simulation is reality.*
 
-------------------------------------------------------------------------
+---
 
 ## 🛰️ Orientation
 
@@ -63,7 +62,7 @@ This node turns the question around.
 If interaction creates rehearsal, what might be worth rehearsing on
 purpose?
 
-------------------------------------------------------------------------
+---
 
 ## 🧪 The Sandbox Is Valuable Because It Is Not Reality
 
@@ -109,7 +108,25 @@ Abstraction is not automatically a defect.
 Sometimes abstraction is what makes a difficult system safe enough to
 inspect.
 
-------------------------------------------------------------------------
+---
+
+## 🧪 Fidelity Is A Design Choice
+
+The useful question is not how much realism the developer can afford. It is which relationship P1 needs to encounter.
+
+| Dimension | What The Model Might Preserve |
+| --- | --- |
+| Physical | Material and spatial constraints |
+| Procedural | Order and dependencies of actions |
+| Functional | Relationships between decisions and outcomes |
+| Informational | What can be known, when and by whom |
+| Social | Negotiation, cooperation and competing obligations |
+| Temporal | Delay, urgency and opportunities to reconsider |
+| Experiential | Selected conditions of perception and engagement |
+
+These are proposed design dimensions, not a fidelity score. A model can be excellent in one dimension and deliberately abstract in another. Experiential fidelity does not confer ownership of lived experience.
+
+---
 
 ## 🧠 Practising Difficult Things Before They Are Real
 
@@ -182,7 +199,7 @@ REASSESS
 
 That is a different kind of learning.
 
-------------------------------------------------------------------------
+---
 
 ## 🎭 Mechanics Can Carry Meaning
 
@@ -230,7 +247,7 @@ It makes the representation **procedural**.
 
 That is something we can examine.
 
-------------------------------------------------------------------------
+---
 
 ## 🔁 Retry Changes The Learning Environment
 
@@ -276,7 +293,17 @@ That is not trivial.
 Many real systems provide extremely poor environments for learning
 because mistakes are punished before the person understands the rule.
 
-------------------------------------------------------------------------
+---
+
+## 🧭 Retry Is Not A Requirement To Continue
+
+A rehearsal environment should distinguish the opportunity to repeat from an obligation to repeat. A mastery-oriented design might offer feedback, another attempt and a different explanation. Whether it improves learning requires assessment beyond completion of the exercise itself.
+
+P1 should be able to enter, participate, pause, retry and leave. These are different affordances. A pause that costs progress, a retry that demands payment and an exit that punishes the player socially are not equivalent to freely available alternatives.
+
+Temporal sovereignty belongs inside the design question. Can P1 stop without losing access to the thing they were trying to learn? Can a child or an adult return later without having to explain their absence? The sandbox should not require P1 to demonstrate endurance when endurance is not the skill being practised.
+
+---
 
 ## 🧿 Perspective Is Not The Same As Possession
 
@@ -325,7 +352,7 @@ experiential distance.
 Sometimes the ethical design choice is precisely to preserve that
 distance.
 
-------------------------------------------------------------------------
+---
 
 ## 🧯 Therapeutic-Adjacent Is Not Therapy
 
@@ -374,7 +401,7 @@ A therapeutic claim requires evidence appropriate to the claim.
 
 This is an area where enthusiasm can outrun governance very quickly.
 
-------------------------------------------------------------------------
+---
 
 ## ⚖️ Quality Control Matters
 
@@ -431,7 +458,17 @@ The key is not to turn every meaningful game into a medical device.
 It is to stop pretending that **entertainment**, **education**, and
 **treatment** are the same evidentiary category.
 
-------------------------------------------------------------------------
+---
+
+## 🧾 Evidence Belongs To The Claim
+
+A useful assessment separates enjoyment, engagement, immediate performance, retained learning and transfer to another setting. None automatically establishes the next. A clinically informed design also needs a separate assessment of benefit, adverse effects and suitability before any therapeutic efficacy claim is made.
+
+Participation in design should include relevant practitioners and people whose experiences are represented, without requiring them to disclose personal histories or repeatedly encounter distressing material. Consultation is not a substitute for testing, and testing is not a substitute for consent.
+
+For children's environments, autonomy, competence, relationships, emotional experience, safety, inclusion, creativity and identity provide useful questions for design review. These are proposed review topics here; their measurement and relationship to published child-wellbeing frameworks require documentary verification.
+
+---
 
 ## 🧵 A Simulation Can Show Its Seams
 
@@ -471,7 +508,7 @@ USABLE MODEL
 A simulation does not have to pretend to be seamless in order to remain
 meaningful.
 
-------------------------------------------------------------------------
+---
 
 ## 🐇 Cole Was A Guest Today
 
@@ -576,7 +613,7 @@ Players are capable of understanding this.
 
 They already understand that the game is a constructed system.
 
-------------------------------------------------------------------------
+---
 
 ## 🦈 Thirty Great White Sharks Fit In Your Pocket
 
@@ -624,7 +661,7 @@ Sometimes telling P1:
 is considerably better than contorting the entire system to conceal the
 join.
 
-------------------------------------------------------------------------
+---
 
 ## 📣 Signal The Compromise Before P1 Finds It
 
@@ -662,7 +699,7 @@ A system does not become more trustworthy by hiding every approximation.
 Sometimes trust comes from knowing which approximation you are looking
 at.
 
-------------------------------------------------------------------------
+---
 
 ## 🗳️ Sometimes You Can Just Ask P1
 
@@ -713,7 +750,7 @@ release.
 That changes the informational conditions under which the feature
 arrives.
 
-------------------------------------------------------------------------
+---
 
 ## 🧒 Children Can Understand That Games Have Rules
 
@@ -759,7 +796,7 @@ In fact, exposing manageable seams can teach a useful general principle:
 Once P1 understands that, imperfection does not automatically destroy
 meaning.
 
-------------------------------------------------------------------------
+---
 
 ## 🛠️ A Safer Sandbox Design Tool
 
@@ -827,7 +864,28 @@ doing:
 
 **letting people practise inside systems.**
 
-------------------------------------------------------------------------
+---
+
+## 🔖 Supplementary Design Review
+
+The preceding instruments remain intact. This supplementary review is intended to make the proposed design decisions inspectable, not to award a safety certificate.
+
+| Domain | Review Question |
+| --- | --- |
+| Purpose | Is the intended rehearsal specified? |
+| Fidelity | Which relationships are preserved or omitted? |
+| Feedback | Can P1 understand the consequence and its limits? |
+| Transfer | Is learning assessed outside the rehearsed task? |
+| Autonomy | Can P1 pause, retry or leave without disproportionate cost? |
+| Accessibility | Are alternative ways of participating available? |
+| Representation | Who contributed to the model and on what terms? |
+| Safeguarding | Are distress, adverse outcomes and support addressed? |
+| Continuity | Are version-dependent state changes and seams disclosed? |
+| Evaluation | Are claims, observations and unresolved uncertainties recorded separately? |
+
+The Cole example remains a design illustration. The precise game version and continuity behaviour require independent reproduction before being treated as a verified account of implementation. The research obligations concerning simulation, learning, child wellbeing and clinical claims remain open. No composite score is proposed.
+
+---
 
 ## 🚦 What This Node Does Not Claim
 
@@ -861,12 +919,14 @@ The point is narrower:
 > practising, what the model preserves, what it cannot preserve, and how
 > clearly those limits are communicated.**
 
-------------------------------------------------------------------------
+---
 
 ## 🌌 Constellations
 
-♻️ 🕸️ 🕹️ 🧠 🧩 --- designed feedback; rehearsal environments; simulation
+♻️ 🕸️ 🕹️ 🧠 🧬 — designed feedback; rehearsal environments; simulation
 boundaries; systems literacy; legible model limits.
+
+---
 
 ## ✨ Stardust
 
@@ -874,7 +934,7 @@ information ecology, game design, simulation, rehearsal, learning
 environments, psychoeducation, systems literacy, model boundaries,
 player consultation, safer sandboxes
 
-------------------------------------------------------------------------
+---
 
 ## 🏮 Footer
 
@@ -907,6 +967,8 @@ trustworthy design.
 >     systems, communities, institutions, embodiment, and wider
 >     environments interact recursively*
 >
+> - [🐺 Dickwolves Survivors Guild](./🐺_dickwolves_survivors_guild.md) — *community participation and the governance of safer shared environments*
+>
 > 🏮 Return To:
 >
 > -   [♻️🕸️ The Feedback Environment](./README.md) --- *1up*\
@@ -916,4 +978,4 @@ trustworthy design.
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-*Last updated: 2026-08-18*
+_Last updated: 2027-01-02_

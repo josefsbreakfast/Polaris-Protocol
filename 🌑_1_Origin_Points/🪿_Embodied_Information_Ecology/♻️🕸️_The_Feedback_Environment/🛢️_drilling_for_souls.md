@@ -1,5 +1,5 @@
 # 🛢️ Drilling For Souls
-**First created:** 2026-09-20 | **Last updated:** 2026-09-20  
+**First created:** 2026-09-20 | **Last updated:** 2027-01-02  
 *Human beings became extraordinarily valuable information deposits. Unfortunately for the extraction industry, the deposits are alive, adaptive, political, tired, and capable of noticing the drill.*
 
 ---
@@ -495,6 +495,27 @@ As explored in [🤖 The Great Plausible Deniability Machine](../🫀🕸️_Inf
 
 ---
 
+### 🧮 Follow The Value And The Cost
+
+A useful accounting exercise would distinguish the following rather than putting everything into a single estimate of the value of data.
+
+| Account | Question |
+|---|---|
+| Revenue | What receipts can be attributed to the activity? |
+| Operating Expenditure | What does the operator spend providing it? |
+| Remuneration | What reaches the people contributing the work? |
+| Displaced Labour | Which tasks have moved to another participant? |
+| Opportunity Cost | What other activity has become harder to undertake? |
+| External Expenditure | Who pays for prevention, correction and recovery? |
+| Nonmarket Harm | What happens to privacy, autonomy and wellbeing? |
+| Public Benefit | What useful capabilities become available, and to whom? |
+
+These accounts are not automatically additive. Remuneration may already appear within operating expenditure; an opportunity cost is not necessarily a cash payment. A sector-wide employment or revenue estimate does not establish the income of an individual creator.
+
+The point is to follow the distribution, not manufacture an impressive total. A useful service and an unfair distribution of its costs can coexist.
+
+---
+
 ## 7. ⚖️ Why Doesn't The Company Just Stop Drilling?
 
 Sometimes it does.
@@ -571,6 +592,21 @@ It is:
 And where preventing harm materially conflicts with commercial advantage, voluntary restraint has a structural reliability problem.
 
 Sometimes the rules exist precisely so that the person who wants to behave responsibly does not have to lose to the person who does not.
+
+---
+
+### ⚖️ Making Restraint A Viable Strategy
+
+Consider two hypothetical operators choosing whether to restrain a harmful extraction practice. The numbers below are invented preference payoffs, not measured profits or estimates of social welfare.
+
+| Operator A / Operator B | Restrain | Extract |
+|---|---|---|
+| Restrain | 3, 3 | 1, 4 |
+| Extract | 4, 1 | 2, 2 |
+
+Under these assumptions, each operator has an incentive to extract regardless of the other's choice, even though both would prefer mutual restraint to mutual extraction. This is an illustration of one possible incentive structure, not a claim that every market behaves this way.
+
+Enforceable common standards, credible monitoring, liability and collective bargaining may alter those payoffs. Their effectiveness depends on implementation, coverage and the ability to challenge failures. Data minimisation is one possible design constraint; its precise legal application depends on jurisdiction and purpose.
 
 ---
 
@@ -942,6 +978,16 @@ Perhaps because the geologist keeps arresting the oil.
 
 ---
 
+### 👀 Observability Is Not Knowledge
+
+An operator may have more records while understanding less about the people producing them. A decline in complaints might reflect improvement, exhaustion, fear, a broken reporting channel or departure. It is not possible to choose between those explanations from the complaint count alone.
+
+A proposed assessment should therefore examine reporting access, the cost of reporting, independent routes for correction, the population that has left and the consequences of raising unwelcome information. It should distinguish technical capability, institutional objective, economic incentive and governance constraint.
+
+A quiet oil field is not necessarily a happy oil field.
+
+---
+
 ## 13. 🦅🐉 Congratulations, You're Both In The Loop
 
 The United States and China have substantially different political systems, legal environments, information regimes and relationships between state and citizen.
@@ -1046,6 +1092,16 @@ Some of us will hold your fucking hand through this.
 But, guys.
 
 You do actually need to start playing ball.
+
+---
+
+### 🌍 Reciprocity Without Equivalence
+
+International comparison needs separate accounts of legal authority, oversight, remedies, commercial incentives and the actual deployment of technology. Similar capabilities do not demonstrate similar uses. Shared strategic pressure does not establish coordination or identical motives.
+
+A reciprocal governance arrangement might include independently assessable commitments, defined exceptions, reporting of failures and a route for affected populations to challenge outcomes. International AI governance initiatives are candidate material for evaluating such arrangements, not evidence that commitments have already been implemented.
+
+Allied criticism is itself potentially useful information. It need not be interpreted as a rejection of the alliance.
 
 ---
 
@@ -1208,6 +1264,16 @@ The resource is not merely being acted upon.
 
 ---
 
+### 🧾 Measuring The Living Deposit
+
+A proposed evaluation of extraction should record not only the operator's output but also participant remuneration, time spent maintaining visibility, unpaid correction work, access to independent alternatives, ability to refuse collection and ability to leave without disproportionate loss. Changes in participation need a baseline, a defined population, an observation period and plausible alternative explanations.
+
+The empirical work remains outstanding. Commercial surveillance reports, creator-labour surveys, privacy rules and international governance documents are candidate evidence families requiring authentication and jurisdiction-specific interpretation. The metaphor, accounting ledger and competitive model are analytical proposals rather than measured findings.
+
+The deposit's response is information too. That does not mean every response was deliberately elicited by the drill.
+
+---
+
 ## 🪶 Maybe Stop Treating People Like A Seam Of Coal
 
 Industrial civilisation became extremely good at asking:
@@ -1290,11 +1356,11 @@ And eventually the people running around demanding ever-better drilling technolo
 
 ---
 
-## 🦑 On Embittered Cephalopods  
+## 🦑 On Embittered Cephalopods
 
 This brings us back to a longstanding meme:  
 
-The sensory folkloric feminine-coded presence that emergences every once in a Blue Moon, usually stationed somewhere in British general ambiance, one assumes in the North Sea.  
+The sensory folkloric feminine-coded presence that emerges every once in a Blue Moon, usually stationed somewhere in British general ambiance, one assumes in the North Sea.  
 
 The islands have centuries of telling all sorts of stories about power and unpredictability and the respect of the tension which exists between unexplainable and explainable forces.  
 
@@ -1312,7 +1378,7 @@ Personally, I think we ought not to disturb her further.
 
 ## 🌌 Constellations
 
-♻️ 🕸️ 🛢️ 🤖 🧿 ⚖️ — extraction incentives; adaptive information environments; platform and AI political economy; observation; regulation; international coordination.
+♻️ 🕸️ 🤖 🧿 ⚖️ — extraction incentives; adaptive information environments; platform and AI political economy; observation; regulation; international coordination.
 
 ---
 
@@ -1336,6 +1402,10 @@ It maps the feedback environment created when human information becomes economic
 > - [♻️🕸️ The Feedback Environment](./README.md) — *parent interface for informational conditions that participate in recursive feedback*  
 > - [🪿 Embodied Information Ecology](../README.md) — *wider ecological framework for bodies, information, observation and feedback*
 
+> - [📈 $SEO](./📈_$seo.md) — *commercial visibility and information-market feedback*  
+> - [📚👀 AA Vs AI](./📚👀_aa_vs_ai.md) — *intellectual contribution, remuneration and enclosure*  
+> - [📥 Chattering Chatbots](./📥_chattering_chatbots.md) — *displaced administrative labour and system costs*
+
 > 🏮 Return To:
 >
 > - [♻️🕸️ The Feedback Environment](./README.md) — *1up*  
@@ -1345,4 +1415,4 @@ It maps the feedback environment created when human information becomes economic
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-09-20_
+_Last updated: 2027-01-02_

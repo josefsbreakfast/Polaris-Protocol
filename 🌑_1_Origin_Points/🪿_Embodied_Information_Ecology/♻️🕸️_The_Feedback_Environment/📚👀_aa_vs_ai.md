@@ -1,5 +1,5 @@
-# 📚👀 AA vs AI  
-**First created:** 2026-12-18 | **Last updated:** 2026-12-26  
+# 📚👀 AA Vs AI  
+**First created:** 2026-12-18 | **Last updated:** 2027-01-02  
 *Knowledge, labour and the commercial enclosure of the information commons.*
 <!-- There are several jokes in this that I am too tired to make because we are honestly enduring the most widespread ransacking of the commons and burning of libraries and books in our lifetimes. And yet: yes, after the ending, the them for The Young Ones is in my head.-->
 ---
@@ -92,6 +92,14 @@ The June 2025 order in *Bartz v Anthropic*, No. 3:24-cv-05417, distinguishes mod
 December 2026 reporting describes new allegations that Meta downloaded and redistributed substantial quantities of material through Anna’s Archive using AWS infrastructure [7]. These allegations require the complaint, exhibits and defence response before quantitative adoption. Hosting, investment and customer relationships do not themselves establish knowledge or participation in infringement.
 
 The full *Kadrey v Meta* order, Anthropic settlement and 2026 publisher/music judgments remain primary-document retrieval priorities. Distinguish copying, retention, training, redistribution and model outputs in each jurisdiction.
+
+---
+
+### Separate Acts, Separate Legal Questions
+
+The legal unit of analysis must be the particular act, not the fashionable name of the technology. Acquisition, copying, retention, training, retrieval, redistribution and commercial deployment can involve different rights, exceptions, parties and remedies. A finding concerning one act cannot simply be transferred to the others.
+
+For comparative research, UK Copyright, Designs and Patents Act section 29A and Articles 3–4 of the EU Digital Single Market Directive are candidate statutory anchors. Their current wording, territorial application, lawful-access conditions and applicable exceptions require independent review. The US cases above cannot substitute for that work. Nor does a licence to use a collection necessarily confer ownership of it.
 
 ---
 
@@ -317,6 +325,14 @@ The event date is provisional pending verification of the underlying announcemen
 
 ---
 
+### Event Study Versus Distributional Accounting
+
+The proposed event study must preserve the date of the original announcement separately from subsequent reporting, legal orders and implementation. Record the trading calendar, security identifiers, benchmark, adjusted price convention, missing observations and competing announcements before calculating returns. The inherited windows are proposed specifications, not completed calculations; their availability must be reassessed at execution.
+
+A change in market capitalisation is not a cash receipt. A judgment is not a payment. A licence headline is not necessarily recognised revenue. A holding reported by an investment manager is not necessarily beneficial ownership. Each observation needs its own entity, period, currency, accounting basis and source locator. Do not aggregate these categories into a single measure of wealth transferred.
+
+---
+
 ## 🔥 11 — Alexandria After Extraction
 
 The Library of Alexandria is a powerful cultural reference, but its historical decline cannot be reduced confidently to a single fire destroying all ancient knowledge. The modern analogy concerns archival grief: the loss of independent access to accumulated intellectual work. It does not establish that Anna’s Archive has been permanently destroyed.
@@ -475,6 +491,22 @@ Sources: [Hachette v Internet Archive, Second Circuit](https://law.justia.com/ca
 
 ---
 
+### The Library Is A Capability Stack
+
+| Capability | Question For An Alternative Service |
+|---|---|
+| Discovery | Can readers locate works without knowing their exact titles? |
+| Access | Can they actually obtain and use the works lawfully? |
+| Accessibility | Are formats usable across disability, language and device constraints? |
+| Preservation | Can collections survive supplier withdrawal and technical change? |
+| Confidentiality | Can readers investigate sensitive subjects without unnecessary disclosure? |
+| Professional assistance | Is there accountable help with discovery, interpretation and correction? |
+| Continuity | Can institutions retain their functions across funding and ownership changes? |
+
+A federated library proposal should be evaluated against these functions, not merely the number of digitised objects. The IFLA–UNESCO Public Library Manifesto is a candidate comparative policy anchor requiring source review. Federation does not itself resolve territorial rights, remuneration or preservation funding.
+
+---
+
 ## 🌳 21 — Intergenerational Stewardship Of The Internet
 
 The internet is a collective inheritance produced through international public investment, private innovation, voluntary labour and cultural participation. American jurisdiction over particular companies does not make the global information commons exclusively American in authorship or interest.
@@ -533,6 +565,14 @@ Source anchors: [cDc publications](https://cultdeadcow.com/); [W3C Semantic Web]
 
 ---
 
+### The Cost Of Independent Intellectual Participation
+
+A reader's effective access budget includes subscription charges, equipment, connectivity, travel, time, language assistance and the labour of navigating institutional requirements. A creator's effective remuneration must likewise distinguish gross receipts from distribution costs, fees and actual payments. Neither ledger should treat unpaid labour as costless.
+
+The proposed institutional alternatives should be compared on access, creator remuneration, privacy, independent governance, correction, portability and continuity. A service that makes knowledge available only through its own interpretive interface may improve convenience without preserving the reader's ability to examine the underlying record. These are separate capabilities, and both deserve protection.
+
+---
+
 ## 🌱 23 — Concluding Synthesis
 
 We can recognise the achievements of the academy without treating it as infallible. We can recognise commercial innovation without treating private accumulation as the ultimate purpose of technological development. We can recognise the intellectual freedom afforded by the early internet without overlooking its failures.
@@ -564,6 +604,12 @@ The two recovered drafts are the documentary basis for the inherited contemporar
 | R20 | Intellectual pluralism and future Web; original writings and standards review incomplete |
 
 These limitations are recorded as evidence status, not assignments to the author. The original research identifiers are preserved at stream level; the detailed task ledger remains in the planning conversation. No unsupported quantitative result has been invented to close a gap.
+
+### Supplementary Research Boundaries
+
+The AA and PE source namespaces are retained separately. Bare numerical citations in the inherited synthesis require a section-by-section reconciliation against their originating drafts; no ambiguous citation is silently reassigned here. Candidate legal and policy anchors introduced in this development pass are not newly authenticated sources.
+
+R09.E remains an inherited event-study stream, not a completed result. Preserve all 21 stream identifiers and the separate eight reconciliation requirements. The original granular task ledger has not been recovered. Service disappearance, operator statements, legal enforcement, custody, backup completeness and permanent loss remain distinct propositions. No new attribution or quantitative closure is asserted.
 
 ### AA — Original Source Register
 
@@ -624,6 +670,10 @@ anna’s archive, artificial intelligence, copyright, information commons, intel
 
 > 📡 Cross-references:
 >
+> - [📈 $SEO](./📈_$seo.md) — discovery, semantic integrity and information markets.
+> - [🛢️ Drilling For Souls](./🛢️_drilling_for_souls.md) — extraction and distribution of value.
+> - [🧿 The Visibility Triangle](./🧿_the_visibility_triangle.md) — independent discovery and access.
+>
 > - The Feedback Machine — reinforcing informational mechanisms (path unverified).
 > - Stashing Context / Our Context Our Choice — collective bargaining and participation (path unverified).
 > - Before The Normies — telecommunications history and labour (path unverified).
@@ -640,4 +690,4 @@ Breadcrumbs follow the supplied canonical path; repository resolution has not be
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-12-26_
+_Last updated: 2027-01-02_

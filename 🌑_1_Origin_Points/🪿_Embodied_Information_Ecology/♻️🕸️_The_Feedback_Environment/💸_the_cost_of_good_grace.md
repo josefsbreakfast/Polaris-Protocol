@@ -1,5 +1,5 @@
-# 💸 The Cost of Good Grace
-**First created:** 2026-10-09 | **Last updated:** 2026-10-09  
+# 💸 The Cost Of Good Grace
+**First created:** 2026-10-09 | **Last updated:** 2027-01-02  
 *Protest, counter-protest, the cost of accommodation, and the democratic inconvenience of asking the public what it thinks.*
 
 ---
@@ -56,7 +56,7 @@ Occasionally it is a machine in which several people are upset, all have rights,
 
 ---
 
-## 🧭 2. A Small Translation Guide to Northern Ireland
+## 🧭 2. A Small Translation Guide To Northern Ireland
 
 International readers may reasonably hear *nationalist* and assume someone wants more British flags and a stronger United Kingdom. In Northern Ireland, the term usually points in almost the opposite constitutional direction.
 
@@ -80,7 +80,7 @@ If an individual committed an act of terrorism, describe the act and the evidenc
 
 ---
 
-## 💸 3. The Invoice Nobody Wants to Open
+## 💸 3. The Invoice Nobody Wants To Open
 
 Good grace means extending consideration beyond what the law strictly requires. It can mean allowing time for a negotiation, moving a march, avoiding a painful anniversary, accepting a difficult decision or refusing to escalate a provocation.
 
@@ -107,7 +107,7 @@ When a government asks the public for good grace, it has a bill of its own to se
 
 ---
 
-## 🏘️ 4. Garvaghy Road: A Road Is Never Just a Road
+## 🏘️ 4. Garvaghy Road: A Road Is Never Just A Road
 
 Garvaghy Road and Drumcree illustrate what happens when public space becomes a repository of historical conflict.
 
@@ -150,7 +150,17 @@ The state cannot resolve every grievance. It can, however, explain its decisions
 
 ---
 
-## 🗣️ 5. “Calm Down” Is Not a Government Programme
+## ⚖️ A Judgment Is Not An Accommodation Programme
+
+The documentary sequence matters: the original determination, the grounds of challenge, the judgment, the operative order and subsequent administrative decisions are separate records. A successful challenge to a decision does not necessarily authorise every activity previously restricted by it. The precise effect of the 2026 proceedings remains a verification obligation.
+
+The Belfast Agreement supplies a wider constitutional context for consent, rights and accommodation. Constitutional consent is not the same question as consent to an individual procession. Neither can be inferred from the other.
+
+Political communication should distinguish a legal change from its implementation, the capacity of the police to manage an event from the desirability of holding it, and a risk assessment from a finding of unlawful conduct. A minister's vocabulary is evidence of public communication; it is not evidence of the contents of a classified briefing.
+
+---
+
+## 🗣️ 5. “Calm Down” Is Not A Government Programme
 
 There is a familiar political instinct when a dispute becomes frightening: tell everyone to calm down.
 
@@ -184,7 +194,7 @@ And it gives people fewer reasons to conclude that the government has decided th
 
 ---
 
-## 🕯️ 6. October 7: The Same Date Does Not Mean the Same Thing to Everyone
+## 🕯️ 6. October 7: The Same Date Does Not Mean The Same Thing To Everyone
 
 The anniversary of 7 October 2023 carries acute grief for those connected to the people killed or taken hostage in the Hamas-led attacks, including many Jewish and Israeli families and communities.
 
@@ -214,7 +224,7 @@ And an outside actor benefiting politically from the resulting argument is not e
 
 ---
 
-## 🎟️ 7. Who Is the Organiser, and Who Is the Audience?
+## 🎟️ 7. Who Is The Organiser, And Who Is The Audience?
 
 A modern protest may have formal organisers, informal promoters, participants who arrived independently, journalists, counter-protesters and people resharing footage from another country.
 
@@ -236,7 +246,7 @@ It is whether the democratic system can provide a workable route for negotiation
 
 ---
 
-## 🎭 8. Dover: The Mask Is Not the Offence
+## 🎭 8. Dover: The Mask Is Not The Offence
 
 Reports of masked anti-migrant demonstrators, alleged intimidation around Dover and concerns involving RNLI personnel or local residents raise a different version of the problem.
 
@@ -260,7 +270,19 @@ This is not a reason to ignore real threats. It is a reason to establish a basel
 
 ---
 
-## 📰 9. Being Notified Is Not the Same as Being Informed
+## 🧭 Negotiation Without Compulsory Agreement
+
+The comparison requires separate records of organiser identity, proposed activity, actual activity, restrictions, reasons, and outcomes. The October 2026 source note is a historical record of what was known when this manuscript was written. A subsequent report cannot silently become something the author knew on 9 October.
+
+For England and Wales, the Public Order Act 1986 provides distinct frameworks for processions and assemblies. Any proposed liaison requirement needs examination against the applicable statutory provisions, exceptions and current amendments. Northern Ireland has its own parading framework. Do not transplant a rule between jurisdictions because the activity looks similar.
+
+Articles 10 and 11 of the European Convention on Human Rights provide relevant protections for expression and assembly. Restrictions require a lawful basis and justification under the applicable tests. The existence of a possible public benefit does not settle necessity or proportionality.
+
+In Dover, a record of a complaint, an allegation, a police investigation and a judicial finding must remain distinguishable. Similar clothing is not evidence of common procurement; a report of intimidation should be assessed on its own evidence. The original Rowley quotation, organiser identities and Dover chronology remain open research tasks.
+
+---
+
+## 📰 9. Being Notified Is Not The Same As Being Informed
 
 There is a difference between a news report and an invitation to understand.
 
@@ -284,7 +306,17 @@ Which is a rather poor arrangement when the state is asking everyone to find a p
 
 ---
 
-## 🪄 10. Cups, Balls, Behavioural Nudges and a Competent PA
+## 📰 A Comparative Reporting Protocol
+
+Compare coverage of the same event within a defined publication window. Preserve original publication and correction dates, headline, source selection, historical context, legal explanation, images and the distinction between allegations and findings. Record missing information without assuming why it is missing.
+
+Syndicated reports should not be counted as independent corroboration merely because they appear under several mastheads. Differences in coverage can reflect access, deadlines, editorial remit or audience as well as commercial incentives. Testing an engagement explanation requires evidence beyond the headline itself.
+
+The proposed comparison is a method, not a completed media study. Its purpose is to distinguish notification from explanation without making every journalist answerable for a mechanism that has not been demonstrated.
+
+---
+
+## 🪄 10. Cups, Balls, Behavioural Nudges And A Competent PA
 
 Discussions of digital manipulation can make influence operations sound like sorcery.
 
@@ -310,7 +342,7 @@ That distinction is foundational to this node.
 
 ---
 
-## 🕸️ 11. The Fracture Is the Attack Surface
+## 🕸️ 11. The Fracture Is The Attack Surface
 
 An external actor seeking to destabilise a democracy need not agree with either side of a local conflict.
 
@@ -365,7 +397,7 @@ There is no magical exchange rate at which five units of freedom purchase seven 
 
 ---
 
-## 🇬🇧🇺🇸 13. Five Eyes, Fairford and the Question of Reciprocal Security
+## 🇬🇧🇺🇸 13. Five Eyes, Fairford And The Question Of Reciprocal Security
 
 The United Kingdom's intelligence relationship with the United States, including GCHQ–NSA cooperation, creates a further question: what happens when capabilities affecting British security are partly dependent on foreign partners?
 
@@ -393,7 +425,17 @@ Sometimes that is how it becomes a partnership rather than an expensive family h
 
 ---
 
-## 🗳️ 14. Welcome to Democracy, Boys
+## 🛡️ Reciprocal Security Requires Separate Accounts
+
+Publicly documented intelligence-sharing arrangements establish a relationship, not the contents of individual exchanges. A useful review separates technical capability, lawful authority, collection, assessment, dissemination and oversight. Each requires its own evidence.
+
+An early-warning system should be assessed against its defined remit, the quality of its signals, false alarms, missed harms and the consequences of intervention. Lawful political organisation must not become a proxy for a security threat. Public-order policing, cyber defence and installation protection have different purposes and legal boundaries.
+
+The proposed review concerns publicly accountable governance. It does not require identifying confidential sources or inferring undisclosed warnings from public events. A security partnership can be evaluated without pretending that the public record reveals every operational decision.
+
+---
+
+## 🗳️ 14. Welcome To Democracy, Boys
 
 Here is the thing about developing technical capacity to manage population-level risk.
 
@@ -446,7 +488,7 @@ That is not ingratitude. That is the arrangement.
 
 ---
 
-## 🫀 15. The Public Has Been Doing Quite a Lot of the Admin
+## 🫀 15. The Public Has Been Doing Quite A Lot Of The Admin
 
 There is another invoice, and it often arrives at the homes of people already carrying plenty.
 
@@ -465,6 +507,18 @@ A fair question. Also, sometimes the men are listening, which is encouraging. Go
 The analytical point is that **public vigilance is labour**. If institutions rely on it, they need to take it seriously, respond to it and avoid treating its existence as proof that their own accountability systems are adequate.
 
 Good grace can be replenished by being heard. It can also be depleted by repeatedly being asked to explain why hearing people matters.
+
+---
+
+## 🧮 Accommodation Has A Distribution
+
+The eight existing cost dimensions are not eight interchangeable quantities. Historical injury cannot simply be priced against administrative convenience. Nor does one participant's willingness to accommodate establish that everyone similarly situated can afford to do so.
+
+A proposed accommodation record should identify the requesting institution, affected participants, alternatives, duration, expected benefit, distribution of burdens, available safeguards and arrangements for review. It should distinguish voluntary concessions from legal requirements, and prospective expectations from observed outcomes.
+
+Public vigilance belongs in that account too. Record the time spent supplying evidence, correcting records and pursuing remedies, including work displaced from institutions onto residents. Do not treat an unanswered complaint as costless merely because the institution has finished processing it.
+
+This is a proposed qualitative assessment framework, not a validated index of trust or a monetary valuation of grief. The question is whether the arrangement remains workable for the people expected to sustain it.
 
 ---
 
@@ -530,7 +584,7 @@ But it must be earned.
 
 ---
 
-## 🏛️ 18. The State Is Not Required to Prevent Every Upsetting Protest
+## 🏛️ 18. The State Is Not Required To Prevent Every Upsetting Protest
 
 This boundary matters.
 
@@ -584,7 +638,7 @@ And a state that keeps spending other people's good grace should not be surprise
 
 ---
 
-## 🌌 Constellations
+## 🧭 Research Routing Notes
 
 - **Parent:** `🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/`
 - **Cybernetics:** Feedback, legitimacy and reciprocal adaptation.
@@ -597,11 +651,7 @@ And a state that keeps spending other people's good grace should not be surprise
 
 *Exact relative links should be inserted after confirming the existing node paths; do not invent them.*
 
-## ✨ Stardust
-
-good grace · democratic legitimacy · protest · counter-protest · Garvaghy Road · Drumcree · Orange Order · Parades Commission · unionist · loyalist · nationalist · republican · political language · 7 October · Palestinian solidarity · Jewish grief · Dover · RNLI · anonymity · Mark Rowley · public-order law · surveillance · intelligence sharing · GCHQ · NSA · Five Eyes · RAF Fairford · media framing · behavioural nudging · foreign interference · institutional trust · democratic consent · feedback environments
-
-### 📚 Source verification queue
+### 📚 Source Verification Queue
 
 The following are **research tasks, not citations asserting completed verification**:
 
@@ -619,9 +669,38 @@ No specific allegation of foreign direction, intelligence failure, coordinated m
 
 ---
 
-## 🏾 Footer
+## 🌌 Constellations
+
+💸 ⚖️ ♻️ 🧿 🕸️ — democratic accommodation, reciprocal security and institutional feedback.
+
+---
+
+## ✨ Stardust
+
+good grace, democratic legitimacy, protest, counter-protest, garvaghy road, drumcree, orange order, parades commission, unionist, loyalist, nationalist, republican, political language, 7 october, palestinian solidarity, jewish grief, dover, rnli, anonymity, mark rowley, public-order law, surveillance, intelligence sharing, gchq, nsa, five eyes, raf fairford, media framing, behavioural nudging, foreign interference, institutional trust, democratic consent, feedback environments
+
+---
+
+## 🏮 Footer
 
 **Location:** `🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️🕸️_The_Feedback_Environment/💸_the_cost_of_good_grace.md`  
-**First created:** 2026-10-09 | **Last updated:** 2026-10-09
+**First created:** 2026-10-09 | **Last updated:** 2027-01-02
+
+*💸 The Cost Of Good Grace* is a living node of the **Polaris Protocol**. It examines democratic accommodation, the distribution of its costs and the feedback relationships between public institutions and the people they serve.
+
+> 📡 Cross-references:
+>
+> - [👗 La Camarilla De L’Orange](./👗_la_camarilla_de_l_orange.md) — *institutional correction and political trust*
+> - [📥 Chattering Chatbots](./📥_chattering_chatbots.md) — *administrative burden and resolution*
+> - [🧿 The Visibility Triangle](./🧿_the_visibility_triangle.md) — *privacy, observability and governance*
+>
+> 🏮 Return To:
+>
+> - [♻️🕸️ The Feedback Environment](./README.md) — *1up*
+> - [🪿 Embodied Information Ecology](../README.md) — *2up*
+> - [🌑 Origin Points](../../README.md) — *3up*
+> - [🌌 Polaris Protocol — Root](../../../README.md) — *root*
 
 *Survivor authorship is sovereign. Containment is never neutral.*
+
+_Last updated: 2027-01-02_

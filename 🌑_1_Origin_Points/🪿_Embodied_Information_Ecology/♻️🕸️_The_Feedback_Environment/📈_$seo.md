@@ -1,5 +1,5 @@
 # 📈 $SEO  
-**First created:** 2026-08-14 | **Last updated:** 2026-08-24  
+**First created:** 2026-08-14 | **Last updated:** 2027-01-02  
 *How interventions in information systems can leak into markets, and
 market behaviour can leak back into information systems.*
 
@@ -144,7 +144,7 @@ while searching for another, not because the underlying objects are
 causally related, but because the indexing system treats their shared
 token as relevant routing information.
 
-### The ticker is also a keyword
+### The Ticker Is Also A Keyword
 
 This is particularly obvious with short, word-like financial
 identifiers.
@@ -368,44 +368,23 @@ tomorrow's control observation.
 
 ---
 
-### 📊 An observation window: YETI Holdings
+### 📊 An Observation Window: YETI Holdings
 
 The teaching case became useful enough to preserve a real market
 baseline. The table below records the observation without treating the
 coincidence as attribution.
 
-  ---------------------------------------------------------------------------
-  Date             Close (USD)      Daily move          Volume Note
-  ------------ --------------- --------------- --------------- --------------
-  2026-08-12           \$50.84          +0.10%           2.51M Pre-earnings
-                                                               reference
-                                                               close
-
-  2026-08-13           \$45.47         -10.56%           7.46M Q2 earnings;
-                                                               major
-                                                               repricing
-
-  2026-08-14           \$44.56          -2.00%           3.48M Baseline
-                                                               adopted during
-                                                               discussion
-
-  2026-08-17           \$43.00          -3.50%           2.45M Selling
-                                                               continues
-
-  2026-08-18           \$43.24          +0.56%           1.70M Small recovery
-
-  2026-08-19           \$44.08          +1.94%           1.57M Partial
-                                                               recovery
-
-  2026-08-20           \$44.00          -0.18%           1.83M Broadly flat
-
-  2026-08-21           \$43.76          -0.55%           1.90M Last completed
-                                                               session before
-                                                               24 Aug
-
-  2026-08-24       \~\$43.37\*      \~-0.90%\*        intraday Observation
-                                                               continuing
-  ---------------------------------------------------------------------------
+| Date | Close (USD) | Daily Move | Volume | Note |
+|---|---:|---:|---:|---|
+| 2026-08-12 | \$50.84 | +0.10% | 2.51M | Pre-earnings reference close |
+| 2026-08-13 | \$45.47 | -10.56% | 7.46M | Q2 earnings; major repricing |
+| 2026-08-14 | \$44.56 | -2.00% | 3.48M | Baseline adopted during discussion |
+| 2026-08-17 | \$43.00 | -3.50% | 2.45M | Selling continues |
+| 2026-08-18 | \$43.24 | +0.56% | 1.70M | Small recovery |
+| 2026-08-19 | \$44.08 | +1.94% | 1.57M | Partial recovery |
+| 2026-08-20 | \$44.00 | -0.18% | 1.83M | Broadly flat |
+| 2026-08-21 | \$43.76 | -0.55% | 1.90M | Last completed session before 24 Aug |
+| 2026-08-24 | \~\$43.37\* | \~-0.90%\* | intraday | Observation continuing |
 
 \* Intraday observation, recorded 2026-08-24; do not treat as closing
 data.
@@ -431,6 +410,16 @@ The baseline was adopted after the initial earnings shock but before the
 subsequent observation window had unfolded. It is therefore useful as a
 contemporaneous observation rather than a threshold selected
 retrospectively to fit the later movement.
+
+---
+
+## 🧾 A Market Baseline Is Not An Event Study
+
+The preserved YETI table is an inherited observation record. Its prices, volumes, earnings chronology and source versions require independent authentication. The intraday entry must remain distinct from completed sessions. The arithmetic implied by the recorded endpoints is approximately −13.93%; that checks the calculation, not the underlying prices.
+
+A financial evidence register should distinguish the issuer, security identifier, trading venue, currency, session, adjusted or unadjusted price, volume definition, source timestamp and retrieval date. An earnings release and a regulatory filing may describe the same reporting period without being identical documents. Reported accounting measures, adjusted measures and management explanations should be recorded separately. Tariff exposure, distribution channels and changes in expectations remain candidate explanations requiring evidence.
+
+A proposed event study would specify its event and estimation windows, benchmark, expected-return model, competing announcements and uncertainty before evaluating abnormal returns. The existing observation window is not such a study. It cannot identify traders or their motives, and it contains no matched search-exposure measurements. Organic discovery, paid advertising, retailer distribution and direct traffic require separate observations before any economic transmission claim can be tested.
 
 ---
 
@@ -482,7 +471,7 @@ behaviour propagates toward the market.
 Every additional causal hop introduces another place where the intended
 effect can weaken, reverse, mutate or disappear entirely.
 
-### Distance from the target
+### Distance From The Target
 
 A rough conceptual ordering might be:
 
@@ -523,15 +512,15 @@ system.**
 For defensive analysis, an intervention can be considered across
 competing dimensions:
 
-  Dimension                    Lower end         Higher end
-  ---------------------------- ----------------- -----------------------
-  **Distance from target**     direct            highly mediated
-  **Control**                  uncertain         predictable
-  **Traceability**             difficult         comparatively visible
-  **Cost**                     cheap/probeable   resource-intensive
-  **Latency**                  slow              immediate
-  **Attribution confidence**   weak              stronger
-  **Potential deniability**    high              low
+| Dimension | Lower End | Higher End |
+|---|---|---|
+| **Distance from target** | direct | highly mediated |
+| **Control** | uncertain | predictable |
+| **Traceability** | difficult | comparatively visible |
+| **Cost** | cheap/probeable | resource-intensive |
+| **Latency** | slow | immediate |
+| **Attribution confidence** | weak | stronger |
+| **Potential deniability** | high | low |
 
 These are not fixed laws. The model exists to prevent:
 
@@ -762,7 +751,7 @@ The analytical question should be:
 
 Those propositions are not equivalent.
 
-### Three different mechanisms
+### Three Different Mechanisms
 
 Analysts should distinguish at least three superficially similar cases.
 
@@ -797,7 +786,7 @@ This creates an important rule:
 A very large-looking footprint can be produced by a boring rule
 operating through highly connected infrastructure.
 
-### Apparent coordination without coordinated intent
+### Apparent Coordination Without Coordinated Intent
 
 The problem becomes more difficult where multiple institutions rely
 upon:
@@ -948,6 +937,24 @@ It is a **lineage and propagation** question.
 
 ---
 
+## 🧾 A Proposed Semantic Lineage Record
+
+A shared string is not a resolved entity. A useful audit record preserves the distinction between the original token and the object to which a system assigned it.
+
+| Field | Purpose |
+|---|---|
+| Original token and source locator | Preserve the actual input |
+| Entity identifier and namespace | Identify the proposed referent |
+| Resolution method and alternatives | Record ambiguity rather than discard it |
+| Source and model versions | Make the transformation reproducible |
+| Confidence and review status | Separate uncertainty from approval |
+| Decision and downstream recipients | Trace the consequences of classification |
+| Correction and acknowledgement | Establish whether recipients received a correction |
+
+A legal-entity identifier can assist with identifying a legal entity; it does not establish that every mention of its name concerns that entity. The proposed record is an analytical design, not a claim about the implementation of any particular bank or vendor.
+
+---
+
 ## 🕸️ When Automation Amplifies A Small Semantic Error
 
 In a highly connected institution, a very small upstream error can
@@ -989,6 +996,20 @@ The feedback failure arises because the evidence is not independent.
 
 This is a provenance problem, a model-governance problem and a
 cybernetic feedback problem at the same time.
+
+---
+
+## 🧬 Three Architectures Of Apparent Corroboration
+
+| Architecture | Relationship Between Observations |
+|---|---|
+| Independent | Separately acquired evidence supports the same proposition |
+| Common source | Multiple records derive from one underlying observation |
+| Feedback-generated | Later observations partly record consequences of earlier decisions |
+
+Ten documents can be ten documents and still contain only one originating observation. Independence must be examined at the level of the proposition being supported, not merely the number of publishers or databases.
+
+The distinction also applies to this manuscript's market example: an automated price page, a news report repeating the price and a summary of that report are not three independent demonstrations of a causal mechanism.
 
 ---
 
@@ -1093,6 +1114,16 @@ decision-makers understand its semantic assumptions.
 
 ---
 
+## 🛡️ Correction Is Not Merely Review
+
+A review can conclude that a classification was mistaken without changing any downstream state. Correction requires identifying affected records, determining which actions can lawfully be reversed, communicating amendments where appropriate and checking whether dependent systems actually incorporated them.
+
+A proposed review should distinguish model performance, data quality, operational controls and aggregate dependency risk. Applicable supervisory guidance and its effective dates must be authenticated before describing a particular obligation as binding. Risk-data aggregation principles and model-risk guidance are research leads, not interchangeable legal duties across jurisdictions.
+
+The spongy-bone model is useful here because resilience does not require a premature allegation. Data-quality checks, ordinary service restoration, independent review and proportionate correction can be evaluated against observable outcomes. Any attribution or coercive response requires its own evidential and legal basis.
+
+---
+
 ## 🛠️ Audit Questions For High-Amplification Systems
 
 When an automated classification appears capable of producing broad
@@ -1129,15 +1160,23 @@ reality or recursively observing itself.
 
 ---
 
-## 🌌 Constellations  
+## 🔖 Supplementary Evidence Boundaries
+
+The existing diagnostic, defence and high-amplification audit instruments contain 10, 10 and 12 numbered questions respectively. These 32 questions are complementary, not a validated composite score. A completed questionnaire is not evidence that a suspected intervention occurred.
+
+The outstanding research includes authentication of the YETI records and issuer disclosures; financial measurement conventions; event-study design; retrieval comparisons; entity identifiers; model-risk and risk-data governance; and independent evidence of correction propagation. Preserve missing observations as missing. Do not substitute plausible mechanisms for measured causal edges.
+
+---
+
+## 🌌 Constellations
+
 📈 🕸️ 🧮 🔖 🌀 — information-market coupling; semantic collision; feedback loops; anomaly detection; distributed instrumentation.
 
 ---
 
 ## ✨ Stardust
 
-cybernetics, information ecology, search systems, markets, semantic
-collision, seo, feedback loops, anomaly detection, instrumentation,
+cybernetics, information ecology, search systems, markets, semantic collision, seo, feedback loops, anomaly detection, instrumentation,
 causation
 
 ---
@@ -1155,7 +1194,17 @@ the distinction between observation, inference and attribution.
 > -   [🕸️ Information Ecosystems](../) — *wider routing context for attention, amplification and information behaviour*
 > -   [🧭 How To Read The System](../) — *mechanism-first analysis and evidentiary separation*
 > -   [🧱 Dependency As Attack Surface](../) — *how shared infrastructure can transmit effects without requiring a single controlling actor*  
+> - [🧿 The Visibility Triangle](./🧿_the_visibility_triangle.md) — *retrieval and observability*
+> - [🌹 Digital Romeo Spy Stories](./🌹_digital_romeo_spy_stories.md) — *provenance and attribution*
+> - [🛢️ Drilling For Souls](./🛢️_drilling_for_souls.md) — *commercial information incentives*
+>
+> 🏮 Return To:
+>
+> - [♻️🕸️ The Feedback Environment](./README.md) — *1up*
+> - [🪿 Embodied Information Ecology](../README.md) — *2up*
+> - [🌑 Origin Points](../../README.md) — *3up*
+> - [🌌 Polaris Protocol — Root](../../../README.md) — *root*
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-08-24_
+_Last updated: 2027-01-02_
