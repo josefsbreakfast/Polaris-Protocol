@@ -19,3 +19,7 @@ To do so would be an incredibly interesting contravention of nato.
 However, this is how far right parties and far political movements have sometimes managed to cling on to power, or deliberately assert themselves.  
 
 I understand that other nations are currently working around this, in a variety of different ways, but sometimes you need to think really hard about whether or not you’re prepared to appease someone, even if you have the same enemies.  
+
+Stephen Miller can come round for tea himself, if he wants to try and advertise communism; it’s very interesting to watch this political theory play out, as if there is never a reason for anyone to join a far left centre challenge to the status quo of power; you are making it more attractive for people to become more extreme, and so really if not political ignorance, is this just a way to get more money out of the federal budget, for all of the communist witch hunts?  
+
+I’m not sure there is an “end goal” anymore here.  
