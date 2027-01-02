@@ -1,5 +1,5 @@
-# 🌀 Absorption and Selective Sacrifice  
-**First created:** 2026-08-23 | **Last updated:** 2026-08-23  
+# 🌀 Absorption And Selective Sacrifice
+**First created:** 2026-08-23 | **Last updated:** 2027-01-02  
 *How systems can receive corrective pressure, visibly respond to it, and nevertheless prevent the correction from reaching the structures reproducing the original problem.*
 
 ---
@@ -21,8 +21,6 @@ The feedback loop appears to be functioning.
 
 But the relevant question is not simply whether the system responded.
 
-It is:
-
 > **Did the response alter the conditions reproducing the original harm?**
 
 If not, accountability may have functioned partly as **absorption**.
@@ -32,8 +30,6 @@ At its most developed, this can produce **selective sacrifice**: one sufficientl
 The sacrifice may be entirely deserved.
 
 That is precisely why it can work.
-
----
 
 ## ♻️ Receiving Feedback Is Not The Same As Correcting
 
@@ -67,7 +63,7 @@ flowchart LR
 
 The presence of **visible action** is not evidence that the reproducing mechanism changed.
 
----
+Ashby's cybernetics supplies a foundation for distinguishing feedback from effective regulation [CY03-S01]. Bovens's accountability framework distinguishes democratic, constitutional and learning perspectives [CY03-S02]. Corrective transmission is a proposed Polaris extension: does the response reach the causal conditions of the harm? Accountability and correction are related but not identical achievements.
 
 ## 📡 Signal, Transmission, Correction
 
@@ -75,20 +71,7 @@ Three stages need separating.
 
 ### Signal
 
-Information that something is wrong becomes available.
-
-It may arrive through:
-
-- litigation;
-- journalism;
-- protest;
-- boycott;
-- whistleblowing;
-- elections;
-- professional criticism;
-- market pressure;
-- regulatory findings;
-- internal governance.
+Information that something is wrong becomes available through litigation, journalism, protest, boycott, whistleblowing, elections, professional criticism, market pressure, regulatory findings or internal governance.
 
 ### Transmission
 
@@ -98,9 +81,7 @@ The signal reaches actors or structures capable of altering the process producin
 
 The relevant behaviour, incentive or dependency actually changes.
 
-A system can therefore possess very high **signal visibility** and very low **corrective transmission**.
-
----
+A system can therefore possess very high **signal visibility** and very low **corrective transmission**. Transmission itself is not sufficient: the recipient must have the capacity and authority to act, and the intervention must be evaluated against the original outcome.
 
 ## 🧽 Criticism Absorption
 
@@ -130,17 +111,7 @@ flowchart TD
     I --> J[Original incentives persist]
 ```
 
-An **absorptive target** is particularly capable of performing this function.
-
-It may be:
-
-- highly recognisable;
-- already controversial;
-- narratively simple;
-- politically legible;
-- institutionally separable;
-- robust enough to withstand reputational damage;
-- or useful enough that criticism does not materially threaten its place inside the system.
+An **absorptive target** may be highly recognisable, already controversial, narratively simple, politically legible, institutionally separable, robust enough to withstand reputational damage, or useful enough that criticism does not materially threaten its place inside the system.
 
 That last category matters.
 
@@ -148,7 +119,7 @@ Some targets do not merely **take the hit** because they are expendable.
 
 They can take the hit because their institutional integration makes them unusually criticism-resistant.
 
----
+Institutional decoupling provides a neighbouring explanation [CY03-S03]. Means–ends decoupling is particularly relevant: activities may actually be implemented without delivering their intended outcomes [CY03-S04]. Selective sacrifice is a proposed accountability-specific configuration, not a synonym for all decoupling.
 
 ## 🎯 Selective Salience
 
@@ -187,11 +158,7 @@ flowchart TD
 
 Nothing about this pattern alone proves that B is being deliberately protected.
 
-It does create a legitimate analytical question:
-
 > **Why did the accountability environment diverge?**
-
----
 
 ## 🧮 The Accountability Set
 
@@ -209,27 +176,11 @@ After public processing:
 
 The analytical problem is the contraction.
 
-Sometimes the contraction is justified.
+Sometimes the contraction is justified: evidence exonerates the others; jurisdiction reaches only A; responsibility genuinely concentrates in A; or the legal event materially changes the evidential position.
 
-Perhaps:
+But sometimes the contraction reflects institutional convenience, legal tractability, political acceptability, media legibility, commercial dependency, reputational management, unequal power or the availability of an actor capable of absorbing the load.
 
-- evidence exonerates the others;
-- jurisdiction reaches only A;
-- responsibility genuinely concentrates in A;
-- the legal event materially changes the evidential position.
-
-But sometimes the contraction reflects:
-
-- institutional convenience;
-- legal tractability;
-- political acceptability;
-- media legibility;
-- commercial dependency;
-- reputational management;
-- unequal power;
-- or the availability of an actor capable of absorbing the load.
-
----
+The initial set is a set of investigative questions, not a declaration of culpability. Record why each element enters or leaves it.
 
 ## ⚖️ Selective Legitimation
 
@@ -243,11 +194,7 @@ This produces **selective legitimation**:
 
 > criticism of one component becomes institutionally safe while comparable criticism of adjacent components remains costly or marginal.
 
-The question then becomes:
-
-**does permission to criticise A expand the accountability set, or define its boundary?**
-
----
+**Does permission to criticise A expand the accountability set, or define its boundary?**
 
 ## 🩸 Selective Sacrifice
 
@@ -269,7 +216,7 @@ At that point, accountability can perform a paradoxical function:
 
 > **punishing one component can help restore the legitimacy of the system containing it.**
 
----
+The progression is conditional, not inevitable. Legitimacy repair can accompany genuine reform; the concern is when confidence recovers without sufficient corrective capacity [CY03-S05].
 
 ## 🪞 Scapegoating Is Not Selective Sacrifice
 
@@ -305,8 +252,6 @@ flowchart TD
 
 Selective sacrifice can therefore be harder to detect than scapegoating because the criticism itself may be completely accurate.
 
----
-
 ## 🧪 Abstract Worked Example
 
 A useful diagnostic model is:
@@ -327,19 +272,9 @@ The analysis should not leap straight to:
 
 > *B is being protected.*
 
-Instead ask:
-
-- Did the legal event genuinely distinguish A from B?
-- Did evidence concerning B change?
-- Did jurisdiction differ?
-- Was A simply more narratively legible?
-- Did B remain commercially or politically harder to challenge?
-- Did criticism of A create an appearance that the broader issue had now been addressed?
-- Could removing A leave the underlying system almost unchanged?
+Instead ask whether the legal event genuinely distinguished A from B, whether evidence concerning B changed, whether jurisdiction differed, whether A was more narratively legible, whether B remained commercially or politically harder to challenge, whether criticism of A created an appearance that the broader issue had been addressed, and whether removing A could leave the underlying system almost unchanged.
 
 That is the selective-sacrifice test in miniature.
-
----
 
 ## 🪫 Means–Ends Inversion
 
@@ -371,7 +306,7 @@ flowchart LR
 
 The means becomes the end.
 
----
+Merton's account of bureaucratic goal displacement supplies a related theoretical mechanism [CY03-S06]. Strategic concentration, however, is not inherently goal displacement: a limited intervention may remain explicitly connected to a wider objective and be followed by further correction.
 
 ## 🕸️ No Conspiracy Required
 
@@ -395,23 +330,13 @@ The emergent result can still be:
 
 > **concentrated accountability and distributed protection.**
 
----
+Hood's work on blame avoidance offers a framework for investigating presentational strategies, institutional architecture and routines [CY03-S12–13]. Neither distributed incentives nor uneven attention establish coordination. The actual interactions must be evidenced.
 
 ## 🧬 Why Systems Do This
 
-Deep correction can require:
+Deep correction can require admitting previous decisions were wrong, abandoning sunk costs, changing procurement, redistributing resources, exposing additional liability, challenging powerful constituencies, accepting transition risk, surrendering prestige and rebuilding institutional capacity.
 
-- admitting previous decisions were wrong;
-- abandoning sunk costs;
-- changing procurement;
-- redistributing resources;
-- exposing additional liability;
-- challenging powerful constituencies;
-- accepting transition risk;
-- surrendering prestige;
-- rebuilding institutional capacity.
-
-Selective correction is cheaper.
+Selective correction is cheaper — in some settings and over some time horizons. The costs of recurrence may reverse that comparison.
 
 The distinction is whether the intervention becomes:
 
@@ -420,8 +345,6 @@ The distinction is whether the intervention becomes:
 or
 
 **the point at which the problem is declared solved.**
-
----
 
 ## ♻️ Accountability Can Become Part Of System Preservation
 
@@ -444,33 +367,32 @@ The system has not eliminated feedback.
 
 It has learned to metabolise it.
 
----
+### Two Regulated Variables
+
+```mermaid
+flowchart TD
+    H[Harm detected] --> C[Causal conditions examined] --> S[Structural intervention] --> O[Harm reassessed] --> H
+    P[Criticism detected] --> R[Reputational pressure] --> V[Visible intervention] --> L[Confidence reassessed] --> P
+    S -. may contribute .-> L
+    V -. may contribute .-> O
+```
+
+Both loops may function. Improvement in legitimacy is not proof of improvement in harm. This dual-loop diagram is a proposed analytical extension, not an empirically estimated model.
 
 ## 🔬 Diagnostic Questions
 
-- What was the original harm?
-- What was the original accountability set?
-- What changed the salience of particular actors?
-- What criticism became newly legitimate?
-- What remained difficult to say?
-- Was the criticised actor genuinely responsible?
-- What responsibility remained elsewhere?
-- Did incentives change?
-- Did contracts change?
-- Did dependencies change?
-- Did governance change?
+- What was the original harm and accountability set?
+- What changed the salience of particular actors? What criticism became newly legitimate? What remained difficult to say?
+- Was the criticised actor genuinely responsible? What responsibility remained elsewhere?
+- Did incentives, contracts, dependencies or governance change?
 - Could a substitute actor reproduce substantially the same outcome?
 - Did removing one actor become synonymous with solving the problem?
 - Who benefits from drawing the accountability boundary here?
 - What would deeper corrective transmission have required?
 
-And:
-
 > **Could the system reproduce substantially the same harm tomorrow using different people or organisations?**
 
-If yes, the correction probably has not reached the deepest relevant layer.
-
----
+If yes, the correction probably has not reached the deepest relevant layer. Test functional equivalence, continuity of incentives and authority, and actual recurrence; do not assume equivalence simply because a successor exists.
 
 ## 🧭 Correction Versus Performance Of Correction
 
@@ -495,8 +417,6 @@ The two branches can coexist.
 
 Visibility is simply not a proxy for depth.
 
----
-
 ## 🌊 Follow The Flow
 
 Follow:
@@ -512,7 +432,18 @@ the outcome.**
 
 If A disappears and all eight routes reconnect through B, the correction has probably been shallow.
 
----
+| Pathway | Evidence | Corrective Question |
+|---|---|---|
+| Money | Accounts and expenditure | Did relevant financial flows change? |
+| Contract | Tender and contract records | Did obligations change? |
+| Incentive | Rewards and penalties | Did harmful conduct become less advantageous? |
+| Dependency | Supply and institutional relationships | Were harmful dependencies mitigated? |
+| Information | Reporting and audit records | Did actionable evidence reach decision-makers? |
+| Authority | Statutes and delegations | Did decision rights change? |
+| Replacement | Successor records | Can the same harm recur? |
+| Outcome | Longitudinal measurements | Did harm decrease? |
+
+Assess accountability coverage, incentives, authority, dependencies, substitution resistance and outcomes separately. An aggregate score is not a validated measure of correction. Not every pathway must change; the causal ones must be addressed.
 
 ## 🧠 The Information-Ecology Problem
 
@@ -536,61 +467,112 @@ Selective sacrifice is powerful partly because it produces narrative closure:
 
 Systems do not have to obey narrative structure.
 
----
+## 🌍 Comparative Research
+
+### Medical Non-Cooperation During Apartheid
+
+Mbali's study of the World Medical Association (WMA) describes the South African association's withdrawal in 1976, readmission in 1981, subsequent international opposition and governance changes [CY03-S07]. WHO discontinued official relations in 1982; the planned 1985 Cape Town assembly moved to Brussels. The WMA did not ultimately expel the South African association. Stewart's study documents a different outcome in the Commonwealth Medical Association, where South Africa and Rhodesia were expelled in 1970 [CY03-S08]. The contemporary UN document [CY03-S09] is a further research lead requiring direct inspection.
+
+Failure to remove a target does not necessarily mean failure to transmit correction. Equally, expulsion does not establish improvement in healthcare or independently isolate a contribution to ending apartheid. Original association minutes and comparative outcome evidence remain outstanding.
+
+### Strategic Targeting And BDS
+
+The movement's published campaigning guidance describes selective targeting according to alleged complicity, coalition-building, recognisability and prospects of meaningful change [CY03-S10–11]. This is evidence of stated strategy, not independent proof of allegations or effectiveness. A leverage point need not become the destination. Strategic concentration retains a wider objective; accountability contraction prematurely closes the inquiry. Compare campaign objectives with independently documented contracts, dependencies and outcomes.
+
+### Pharmaceutical Procurement And Clinical Safeguarding
+
+Institutional purchasing, pharmaceutical regulation and individual clinical care are distinct decision environments. Evaluate therapeutic suitability, supply continuity, clinical independence, distributional impact, replacement integrity and patient outcomes. These are proposed safeguards, not a clinical substitution protocol. Patients should not stop or change necessary medication on account of a corporate campaign without appropriate professional advice. No Teva-specific purchasing or culpability finding is made here.
+
+### A Positive Comparator — The Montreal Protocol
+
+UNEP reports a phase-out of approximately 99% of controlled ozone-depleting substances measured by ozone-depletion potential [CY03-S14]. This is not a claim of complete atmospheric recovery. The regulatory commitments, changes in substances and technologies, and long-term atmospheric monitoring provide a comparator for substantive corrective transmission. Replacement impacts and geographical differences still matter. The machine must be capable of returning a positive result.
+
+## 🧪 Falsifiability And Evidential Thresholds
+
+| Rival Explanation | Distinguishing Evidence |
+|---|---|
+| Legitimate concentration | Responsibility genuinely rests with the sanctioned actor |
+| Jurisdictional limitation | Other actors are outside the body's authority |
+| Sequential correction | Evidenced wider reform follows the initial intervention |
+| Strategic targeting | Limited intervention remains tied to a wider objective |
+| Implementation delay | Reform is underway; outcome measurement needs time |
+| External change | Outcomes change for independent reasons |
+| Criticism absorption | Pressure subsides while causal conditions persist |
+| Selective sacrifice | Genuine sanctions coexist with insufficient wider accountability and persistent mechanisms |
+
+Require documented harm, supported causal architecture, genuine accountability, evidence of insufficient wider correction, continuing or reproducible harmful conditions, and examination of rival explanations. Deliberate coordination requires separate evidence. The model is a proposed diagnostic framework, not a finding about any particular institution.
+
+## 📚 Bibliographic Register
+
+The following records carry forward passes 04–05. Full-text review and independent authentication remain incomplete; links and claims require verification before publication.
+
+- CY03-S01 — Ashby, W. R. (1956), *An Introduction to Cybernetics*.
+- CY03-S02 — Bovens, M. (2007), *Analysing and Assessing Accountability*. https://doi.org/10.1111/j.1468-0386.2007.00378.x
+- CY03-S03 — Meyer, J. W. and Rowan, B. (1977), *Institutionalized Organizations: Formal Structure as Myth and Ceremony*. https://doi.org/10.1086/226550
+- CY03-S04 — Bromley, P. and Powell, W. W. (2012), *From Smoke and Mirrors to Walking the Talk*. https://doi.org/10.5465/19416520.2012.684462
+- CY03-S05 — Suchman, M. C. (1995), *Managing Legitimacy*. https://doi.org/10.5465/AMR.1995.9508080331
+- CY03-S06 — Merton, R. K. (1940), *Bureaucratic Structure and Personality* (later reprint consulted in preceding pass).
+- CY03-S07 — Mbali, M. (2014), *A Matter of Conscience*. https://doi.org/10.1017/mdh.2014.8
+- CY03-S08 — Stewart, J. (2017), *The Expulsion of South Africa and Rhodesia from the Commonwealth Medical Association, 1947–70*.
+- CY03-S09 — UN Commission on Human Rights, E/CN.4/1983/10. https://digitallibrary.un.org/record/42791/files/E_CN.4_1983_10-EN.pdf
+- CY03-S10 — BDS, [Guide to Strategic Campaigning](https://www.bdsmovement.net/BDS-Guide-Strategic-Campaigning).
+- CY03-S11 — BDS, Corporate Priority Targeting Guide, November 2024.
+- CY03-S12 — Hood, C. (2011), [The Blame Game](https://press.princeton.edu/books/hardcover/9780691129952/the-blame-game).
+- CY03-S13 — Hood, C. (2014), *Accountability and Blame-Avoidance*. https://doi.org/10.1093/oxfordhb/9780199641253.013.0007
+- CY03-S14 — UNEP, [Facts and Figures on Ozone Protection](https://ozone.unep.org/facts-and-figures-ozone-protection).
 
 ## 🌌 Constellations
 
-🌀 ♻️ 🧿 🕸️ 🪫 — feedback architecture; criticism absorption; selective accountability; narrative closure; systemic preservation.  
+🌀 ♻️ 🧿 🕸️ 🪫 — feedback architecture; criticism absorption; selective accountability; narrative closure; systemic preservation.
 
-*Follow the evidence:*  
+*Follow the evidence:*
 
 ### 🇵🇸 BDS Movement
-- [BDS Movement](https://bdsmovement.net/) — Palestinian-led boycott, divestment and sanctions movement; useful for the movement’s stated objectives, campaign logic, target guidance and strategic framing.
-- [What Is BDS?](https://bdsmovement.net/what-bds) — overview of the movement’s aims, origins and relationship to the South African anti-apartheid precedent.
+- [BDS Movement](https://bdsmovement.net/) — stated objectives and campaign logic.
+- [What Is BDS?](https://bdsmovement.net/what-bds) — movement's account of aims and origins.
 
 ### 💊 Boycott Teva
-- [Boycott Teva](https://boycottteva.org/) — medicine-focused campaign materials, including practical work around identifying Teva products and possible alternatives.
+- [Boycott Teva](https://boycottteva.org/) — campaign materials; not clinical advice.
 
 ### 🩺 Medact
-- [Medact](https://www.medact.org/) — UK health-worker organisation working across health justice, militarism, economic justice and related structural issues.
-- [Medact — Palestine](https://www.medact.org/project/palestine/) — Palestine-specific health-worker campaigning, resources and organising, including material on BDS and NHS procurement.
+- [Medact](https://www.medact.org/) — health-worker organisation.
+- [Medact — Palestine](https://www.medact.org/project/palestine/) — campaigning and resources.
 
 ### 🩻 Doctors Against Genocide
-- [Doctors Against Genocide](https://www.doctorsagainstgenocide.org/) — international coalition of healthcare professionals working on atrocity prevention, medical ethics, advocacy and protection of healthcare workers and systems.
+- [Doctors Against Genocide](https://www.doctorsagainstgenocide.org/) — healthcare advocacy.
 
-### ✡️ Jewish Voice for Peace — Health Advisory Council
-- [Jewish Voice for Peace — Health Advisory Council](https://www.jewishvoiceforpeace.org/health-advisory-council/) — JVP network of physicians, nurses, mental-health workers, public-health professionals and other health workers addressing health, healthcare and human rights in Palestine/Israel.
-- [JVP Health Advisory Council](https://www.jvphealth.org/) — dedicated JVP-HAC site, including healthcare-focused resources, campaigns and events.
+### ✡️ Jewish Voice For Peace — Health Advisory Council
+- [Jewish Voice for Peace — Health Advisory Council](https://www.jewishvoiceforpeace.org/health-advisory-council/) — health-worker network.
+- [JVP Health Advisory Council](https://www.jvphealth.org/) — dedicated resources.
 
 ### 🧭 Research Pathways
-- **Medical and professional boycotts of apartheid South Africa** — historical precedent to develop with primary medical-association and professional-body sources.
-- **Anti-apartheid professional non-cooperation** — comparative material on the use of institutional, academic, medical, trade-union and professional pressure as part of wider behavioural and economic deincentivisation.
-
----
+- **Medical and professional boycotts of apartheid South Africa** — primary association records outstanding.
+- **Anti-apartheid professional non-cooperation** — comparative institutional, academic, medical, trade-union and professional pressure; causal attribution outstanding.
 
 ## ✨ Stardust
 
-systems theory, feedback, criticism absorption, selective salience, selective legitimation, asymmetric accountability, selective sacrifice, systemic preservation, means ends inversion
+systems theory, feedback, criticism absorption, selective salience, selective legitimation, asymmetric accountability, selective sacrifice, systemic preservation, means ends inversion, corrective transmission
 
 ---
 
 ## 🏮 Footer
 
-*🌀 Absorption and Selective Sacrifice* is a living node of the **Polaris Protocol**.  
+*🌀 Absorption And Selective Sacrifice* is a living node of the **Polaris Protocol**.  
 It develops a cybernetic framework for distinguishing visible accountability from corrective transmission and for identifying circumstances in which one legitimate accountability target can absorb pressure that would otherwise propagate through a wider system.
 
 > 📡 Cross-references:
 >
-> - [🎯 What Was BDS Supposed To Do?](../../../🌓_3_In_The_Moment/📲_Press_Matters/🇵🇸_Palestine_Factchecking/🌍_Global_Powers/🎯_what_was_bds_supposed_to_do.md) — *case analysis of intended behavioural feedback and subsequent narrative transformation*
-> - [💸 Making Harm Too Expensive To Continue](../../../🌕_5_Long_Strategies/💸_Business_Is_Tooling/💸_making_harm_too_expensive_to_continue.md) — *designing economic feedback that reaches the decision point rather than terminating at symbolic accountability*
+> - [🎯 What Was BDS Supposed To Do?](../../../../🌓_3_In_The_Moment/📲_Press_Matters/🇵🇸_Palestine_Factchecking/🌍_Global_Powers/🎯_what_was_bds_supposed_to_do.md) — *case analysis of intended behavioural feedback and subsequent narrative transformation*
+> - [💸 Making Harm Too Expensive To Continue](../../../../🌕_5_Long_Strategies/💸_Business_Is_Tooling/💸_making_harm_too_expensive_to_continue.md) — *designing economic feedback that reaches the decision point rather than terminating at symbolic accountability*
 >
 > 🏮 Return To:
 >
-> - [♻️ Cybernetics](./README.md) — *1up*
-> - [🪿 Embodied Information Ecology](../README.md) — *2up*
-> - [🌑 Origin Points](../../README.md) — *3up*
-> - [🌌 Polaris Protocol - Root](../../../README.md) — *root*
+> - [➰ Magic Roundabouts](./README.md) — *1up*
+> - [♻️ Cybernetics](../README.md) — *2up*
+> - [🪿 Embodied Information Ecology](../../README.md) — *3up*
+> - [🌑 Origin Points](../../../README.md) — *4up*
+> - [🌌 Polaris Protocol — Root](../../../../README.md) — *root*
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-08-23_
+_Last updated: 2027-01-02_
