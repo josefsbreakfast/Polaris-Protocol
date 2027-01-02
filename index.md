@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2027-01-02 17:45:03 UTC_
+_Generated on 2027-01-02 18:28:11 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -6549,6 +6549,8 @@ _Generated on 2027-01-02 17:45:03 UTC_
     - [`notes.md`](🌖_6_Learning_The_Skies/🕷️_Transforming_Antisemitism_Knowledge/notes.md)
   - [**🦑_The_Great_Kraken_Disturbance/**](🌖_6_Learning_The_Skies/🦑_The_Great_Kraken_Disturbance/)
     - [**⚔️_The_Battle_Of_Waterloo_Place/**](🌖_6_Learning_The_Skies/🦑_The_Great_Kraken_Disturbance/⚔️_The_Battle_Of_Waterloo_Place/)
+      - [**📚_Background_Lore/**](🌖_6_Learning_The_Skies/🦑_The_Great_Kraken_Disturbance/⚔️_The_Battle_Of_Waterloo_Place/📚_Background_Lore/)
+        - [`README.md`](🌖_6_Learning_The_Skies/🦑_The_Great_Kraken_Disturbance/⚔️_The_Battle_Of_Waterloo_Place/📚_Background_Lore/README.md)
       - [`README.md`](🌖_6_Learning_The_Skies/🦑_The_Great_Kraken_Disturbance/⚔️_The_Battle_Of_Waterloo_Place/README.md)
       - [`notes.txt`](🌖_6_Learning_The_Skies/🦑_The_Great_Kraken_Disturbance/⚔️_The_Battle_Of_Waterloo_Place/notes.txt)
       - [`🌙_imagining_athena_nike.md`](🌖_6_Learning_The_Skies/🦑_The_Great_Kraken_Disturbance/⚔️_The_Battle_Of_Waterloo_Place/🌙_imagining_athena_nike.md)
