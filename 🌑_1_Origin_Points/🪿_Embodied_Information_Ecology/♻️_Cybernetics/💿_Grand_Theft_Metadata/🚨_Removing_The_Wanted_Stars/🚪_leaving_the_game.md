@@ -1,5 +1,5 @@
 # 🚪 Leaving The Game
-**First created:** 2026-12-17 | **Last updated:** 2027-01-02
+**First created:** 2026-12-17 | **Last updated:** 2027-01-02  
 *Meaningful exit, residual consequences, restorative access and independent future choices.*
 
 ---
