@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2027-01-02 15:30:00 UTC_
+_Generated on 2027-01-02 15:44:13 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -8,6 +8,7 @@ _Generated on 2027-01-02 15:30:00 UTC_
   - [**workflows/**](.github/workflows/)
     - [`generate-index.yml`](.github/workflows/generate-index.yml)
     - [`repo-wordcount.yml`](.github/workflows/repo-wordcount.yml)
+    - [`repository_age_audit.yml`](.github/workflows/repository_age_audit.yml)
 - [**.obsidian/**](.obsidian/)
   - [`app.json`](.obsidian/app.json)
   - [`appearance.json`](.obsidian/appearance.json)
@@ -60,6 +61,8 @@ _Generated on 2027-01-02 15:30:00 UTC_
   - [`verification-holds.yaml`](.polaris/verification-holds.yaml)
   - [`️_polaris_drafting_rules_survivor_voice_fidelity.md.txt`](.polaris/️_polaris_drafting_rules_survivor_voice_fidelity.md.txt)
   - [`️_protocol_integrity_sop.md.txt`](.polaris/️_protocol_integrity_sop.md.txt)
+- [**scripts/**](scripts/)
+  - [`repository_age_audit.py`](scripts/repository_age_audit.py)
 - [**🌑_1_Origin_Points/**](🌑_1_Origin_Points/)
   - [**.🌱_Still_Growing/**](🌑_1_Origin_Points/.🌱_Still_Growing/)
     - [`README.md`](🌑_1_Origin_Points/.🌱_Still_Growing/README.md)
