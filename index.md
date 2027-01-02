@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2027-01-02 09:37:25 UTC_
+_Generated on 2027-01-02 09:40:57 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -864,7 +864,6 @@ _Generated on 2027-01-02 09:37:25 UTC_
           - [`🪩_performative_criminality.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🔥_The_Lulzfarming_Industrial_Complex/🪩_performative_criminality.md)
         - [**🚨_Removing_The_Wanted_Stars/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🚨_Removing_The_Wanted_Stars/)
           - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🚨_Removing_The_Wanted_Stars/README.md)
-          - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🚨_Removing_The_Wanted_Stars/notes.txt)
           - [`⚖️_evidence_is_not_a_high_score.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🚨_Removing_The_Wanted_Stars/⚖️_evidence_is_not_a_high_score.md)
           - [`🚨_removing_the_wanted_stars.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🚨_Removing_The_Wanted_Stars/🚨_removing_the_wanted_stars.md)
           - [`🚪_leaving_the_game.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/💿_Grand_Theft_Metadata/🚨_Removing_The_Wanted_Stars/🚪_leaving_the_game.md)
