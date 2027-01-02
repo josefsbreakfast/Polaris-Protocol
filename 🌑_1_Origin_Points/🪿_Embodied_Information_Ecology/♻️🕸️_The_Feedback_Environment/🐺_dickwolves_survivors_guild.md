@@ -1,5 +1,5 @@
 # 🐺 Dickwolves Survivors Guild
-**First created:** 2025-11-19 | **Last updated:** 2026-09-05  
+**First created:** 2025-11-19 | **Last updated:** 2027-01-02  
 *A survivor-led reconstruction of an early rupture in networked nerd culture—and what the response taught the communities watching.*
 
 ---
@@ -35,7 +35,7 @@ Penny Arcade published a comic about the arbitrary morality of game quests: once
 
 The wording is reproduced once here because the dispute cannot be documented precisely while hiding the object of the dispute. It is historical evidence, not decorative shock.
 
-### 🕸️ The Response Becomes the Story
+### 🕸️ The Response Becomes The Story
 
 Readers—including survivors—criticised the rape joke. Penny Arcade responded with another comic, *Breaking It Down*, which treated the criticism as though readers had accused the strip of increasing actual rape rather than objected to its use of rape as a disposable punchline.
 
@@ -50,6 +50,30 @@ On 28 January 2011, Penny Arcade announced that it would remove the shirt from i
 ### ♻️ The Loop Reopens
 
 At PAX in September 2013, Mike Krahulik said that removing the merchandise had been a mistake; part of the audience cheered. The moment reopened the controversy and demonstrated the feedback loop plainly: a prominent creator’s refusal, audience approval, renewed criticism, and further insider solidarity each reinforced the next turn.
+
+---
+
+## 🕰️ The Event Has More Than One Date
+
+The original comic, response, merchandise, removal and reopening are distinct historical events. Treating them as one incident obscures the opportunities for institutional correction between them.
+
+| Recorded Date | Event In The Existing Record |
+|---|---|
+| 11 August 2010 | The Sixth Slave |
+| 13 August 2010 | Breaking It Down |
+| 28 January 2011 | Merchandise-removal statement |
+| 21 June 2013 | Fullbright's published explanation of withdrawal |
+| September 2013 | Renewed controversy following PAX remarks |
+
+These dates are inherited from the existing manuscript and bibliography, pending independent authentication. At each stage the institution had another opportunity to decide what to do with the information it had received.
+
+### 💸 When Affiliation Becomes Merchandise
+
+Merchandise can generate revenue, express affiliation and carry a dispute into physical spaces where others did not choose to participate in it. Documented sales do not establish profitability or the motivations of every purchaser.
+
+For the person wearing it, it may be a joke.
+
+For the person deciding whether to enter the room, it may be information about the room.
 
 ---
 
@@ -73,7 +97,7 @@ Jokes about “fucking fruit” start to look rather less like we are all laughi
 
 ---
 
-## 🦚 Why the Response Was the Breach
+## 🦚 Why The Response Was The Breach
 
 The controversy exposed a repeatable sequence:
 
@@ -92,7 +116,21 @@ This is why “it was only a joke” is analytically insufficient. The joke was 
 
 ---
 
-## 🕹️ PAX and the Problem of Institutional Scale
+## 🦚 Boundary Policing Is A Feedback Mechanism
+
+Communities communicate their boundaries through what happens when somebody disagrees. Who receives support? Whose criticism is useful information, and whose is treated as disloyalty?
+
+```text
+criticism → institutional response
+    → corrective pathway: participation remains possible
+    → defensive pathway: speaking becomes costly
+```
+
+These are illustrative pathways, not measured historical outcomes. The apparent disappearance of disagreement may be mistaken for resolution. It may simply mean fewer people consider it worthwhile to speak.
+
+---
+
+## 🕹️ PAX And The Problem Of Institutional Scale
 
 PAX turned a webcomic dispute into a governance problem.
 
@@ -106,7 +144,19 @@ Not every woman left; not every attendee agreed; critics and defenders both repo
 
 ---
 
-## 🐦‍🔥 The Survivors Guild as Counter-Signal
+## 🕹️ Withdrawal Is Institutional Information
+
+Not attending a convention is not necessarily a rejection of gaming culture. It may be a decision about a particular event or its participation conditions.
+
+The existing bibliography includes an individual's explanation of departure and a developer's explanation of withdrawal. Neither represents everybody who stopped attending. The reasons and chronology require source-specific appraisal.
+
+An institution counting attendance can observe who arrived. It cannot necessarily observe everybody who decided not to come. Nor does attendance establish acceptance of the conditions.
+
+Attendance is not a complete measure of belonging.
+
+---
+
+## 🐦‍🔥 The Survivors Guild As Counter-Signal
 
 The name *Dickwolves Survivors Guild* is deliberate. Survivor counter-speech inverted the original alignment: the survivor was not a silent object in somebody else’s joke, but an agent capable of collective identification, refusal, humour, and response.
 
@@ -121,7 +171,15 @@ The Guild answer was not “survivors cannot take a joke.” It was: survivors a
 
 ---
 
-## 🧬 The Bridge to Gamergate
+## 🐦‍🔥 The Guild Is Not Merely A Reaction
+
+Understanding the Guild exclusively through the behaviour to which it responded would reproduce the original allocation of agency. Survivor counter-speech can establish shared language, preserve historical memory, create alternative affiliations and articulate participation conditions.
+
+Survivors are participants in the production of culture, not external observers petitioning for admission. The right to answer a joke does not depend upon proving an inability to understand humour.
+
+---
+
+## 🧬 The Bridge To Gamergate
 
 Dickwolves should be treated as a precursor, not a monocausal origin story.
 
@@ -139,7 +197,24 @@ The continuity is not that precisely the same people performed every later actio
 
 ---
 
-## 🕸️ From Community Norms to Platform Governance
+## 🧬 Four Different Forms Of Inheritance
+
+| Form | Relevant Evidence |
+|---|---|
+| Cultural | Language, humour, conventions and social practices |
+| Institutional | Governance decisions and organisational practices |
+| Technical | Software, interfaces and documented design relationships |
+| Dataset | Identifiable records collected or incorporated into datasets |
+
+Evidence of one form does not independently establish another. Recurring cultural practices do not establish common participants. Institutional continuity does not establish technical continuity. Historical online material does not establish inclusion in a particular training dataset.
+
+### 🧿 Similarity Is Not A Complete Historical Explanation
+
+Comparative history must identify discontinuities as well as recurring patterns. Compare participants, language, institutions, infrastructure, scale and counter-speech. Seek counterexamples, including communities responding constructively to criticism. The objective is not to establish uniform hostility but to understand the conditions under which particular practices become sustainable.
+
+---
+
+## 🕸️ From Community Norms To Platform Governance
 
 The defensible claim is not that Dickwolves “contaminated AI training data” in a direct, traceable line.
 
@@ -155,7 +230,7 @@ Nerd culture ceased to be niche because its platforms, norms, founders, and tech
 
 ---
 
-## 🫀 Safety, Comfort, and Belonging
+## 🫀 Safety, Comfort, And Belonging
 
 A core conversation kept failing to happen:
 
@@ -174,6 +249,25 @@ Humans are pack animals. Mixed communities are ordinary. Packs fracture when som
 
 ---
 
+## 🫀 The Participation Ledger
+
+Participation has costs that need not appear in institutional accounts.
+
+| Cost | Possible Consequence |
+|---|---|
+| Temporal | Preparation or recovery time |
+| Financial | Travel, cancellation or alternatives |
+| Professional | Lost exhibition or networking opportunities |
+| Social | Loss of established relationships |
+| Informational | Reduced access to shared knowledge |
+| Psychological | Additional emotional labour |
+| Privacy | Pressure to disclose personal experiences |
+| Opportunity | Activities forgone |
+
+This is a proposed accounting framework, not an estimate of historical costs. A convention can continue operating while some participants become less able or willing to attend.
+
+---
+
 ## 🧿 Evidence Discipline
 
 This node carries three kinds of material:
@@ -186,7 +280,13 @@ The first can be checked against the historical record. The second must not be f
 
 ---
 
-## 🧿 Sources and Further Reading
+## 🔬 Supplementary Evidence Registers
+
+The three original registers remain distinct. Comparative hypotheses require systematic historical comparison; governance proposals require evaluation. Neither converts testimony into a population-level claim. No quantitative concentration, revenue or dataset-lineage finding is established here.
+
+---
+
+## 🧿 Sources And Further Reading
 
 - [Penny Arcade: “The Sixth Slave”](https://www.penny-arcade.com/comic/2010/08/11/the-sixth-slave) — *the original comic, published 11 August 2010.*
 - [Penny Arcade: “Breaking It Down”](https://www.penny-arcade.com/comic/2010/08/13/breaking-it-down) — *the follow-up comic responding to criticism.*
@@ -218,7 +318,11 @@ It preserves a survivor-led account of how a joke became a community alignment t
 > 📡 Cross-references:
 >
 > - [🧵 Community Vulnerability and Early Canaries](../♻️🧿_Observation_Becomes_Intervention/🧵_community_vulnerability_and_early_canaries.md) — *how marginalised communities reveal observation, classification, and containment mechanisms before wider normalisation*  
-- [🪞 The Backlash Was Also Networked](../../../🌓_3_In_The_Moment/📲_Press_Matters/🌱_Prosocial_Roots/🌸_Digitally_Women/📖_Previously_On_The_Internet/🪞_the_backlash_was_also_networked.md) — *how misogynistic backlash itself developed through networked communities, platforms, and participatory culture*  
+> - [🪞 The Backlash Was Also Networked](../../../🌓_3_In_The_Moment/📲_Press_Matters/🌱_Prosocial_Roots/🌸_Digitally_Women/📖_Previously_On_The_Internet/🪞_the_backlash_was_also_networked.md) — *how misogynistic backlash itself developed through networked communities, platforms, and participatory culture*  
+>
+> - [🎮 P1 Is Practising](./🎮_p1_is_practising.md) — *community participation as rehearsal*
+> - [🕹️ Building Safer Sandboxes](./🕹️_building_safer_sandboxes.md) — *constructive participation conditions*
+> - [🛢️ Drilling For Souls](./🛢️_drilling_for_souls.md) — *distribution of benefits and costs*
 >
 > 🏮 Return To:
 >
@@ -229,4 +333,4 @@ It preserves a survivor-led account of how a joke became a community alignment t
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-09-05_
+_Last updated: 2027-01-02_

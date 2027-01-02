@@ -1,5 +1,5 @@
 # 🌹 Digital Romeo Spy Stories
-**First created:** 2026-08-22 | **Last updated:** 2026-08-22  
+**First created:** 2026-08-22 | **Last updated:** 2027-01-02  
 *Romance as social engineering: access, influence, attribution contamination, and the problem of the person left carrying the consequences.*
 
 ---
@@ -17,6 +17,16 @@ That history matters to digital environments because the underlying mechanism do
 It depends upon **social engineering**.
 
 And digital systems are very, very good at social engineering.
+
+---
+
+## 🔖 Historical Tradecraft Is Not Contemporary Attribution
+
+An intelligence agency's retrospective public history is an institutional account. It may provide useful historical evidence while remaining selective in its presentation. Archival inventories, contemporaneous records, judicial material and independent historical scholarship can provide different forms of corroboration.
+
+The surviving archival record may itself be incomplete. Distinguish what an institution reports, what surviving records independently establish, what historians reconstruct and what remains uncertain. Research into the population of operatives, targets and affected families must not treat selected examples as representative without evidence.
+
+The historical mechanism is the starting point of the comparison. It is not a shortcut through the contemporary evidential problem.
 
 ---
 
@@ -109,6 +119,16 @@ That ambiguity is itself part of the damage.
 
 ---
 
+## 🎭 Identity, Authenticity And Authority
+
+Is the account authentic? Is the person controlling it the person represented by it? Is the communication an accurate representation of that person's intentions? Is the person acting independently? Does the person possess the authority they claim?
+
+These are different questions. An authenticated account can communicate something false. A pseudonymous account can communicate something true. A sincere communication can be redistributed without its author's knowledge.
+
+Authentication does not establish sincerity. Sincerity does not establish authorisation.
+
+---
+
 ## 🪞 Digital Romeos Do Not Need To Be One Man
 
 The digital analogue becomes stranger because the apparent social agent does not necessarily have to map neatly onto one human being.
@@ -142,6 +162,18 @@ Digital environments permit personas, narratives and apparent relationships to b
 The old spy needed a false biography.
 
 The digital environment can manufacture **context**.
+
+---
+
+## 🧿 Trust Is Not A Universal Access Credential
+
+Trust is contextual. A person may trust somebody with an emotionally significant disclosure without trusting them to make financial decisions, distribute private correspondence or represent their interests to an institution.
+
+Information is technically transferable between contexts even when the permission under which it was originally disclosed is not.
+
+The existence of access is insufficient evidence of permission. Permission for one purpose is insufficient evidence of permission for another.
+
+A relationship does not create a general licence over the person participating in it.
 
 ---
 
@@ -189,6 +221,36 @@ That is a much harder forensic problem.
 
 ---
 
+## 🧬 Provenance Is Not Truth
+
+| Object | Relevant Question |
+|---|---|
+| Identity | Who or what produced the communication? |
+| Content | What does the communication contain? |
+| Provenance | Through which transformations did it pass? |
+| Authority | What permissions governed its production and use? |
+
+A technically authenticated record may establish that a particular account produced a particular message. It may not establish that the message was truthful, independently authored or appropriately authorised. An incomplete provenance record does not establish deliberate concealment.
+
+The purpose of provenance analysis is to reduce uncertainty where evidence permits it, not to manufacture certainty where evidence is missing.
+
+## 🔬 Three Architectures Of Apparent Coordination
+
+```mermaid
+flowchart TD
+    A[Independent participants] --> B[Similar observable behaviour]
+    C[Shared informational environment] --> D[Separate responses to common inputs]
+    D --> B
+    E[Documented coordination] --> F[Communicated or agreed actions]
+    F --> B
+```
+
+Shared cultural references, recommendation systems, common news events and ordinary interpersonal conventions can generate correlated behaviour without requiring central direction. Documented coordination requires additional evidence of a relationship between the participants' actions.
+
+The narrative may be coherent. The causal explanation may nevertheless be wrong.
+
+---
+
 ## 👣 Whose Tracks Are You Trying To Cover?
 
 This is not a conclusion.
@@ -213,7 +275,7 @@ Possible answers include nothing sinister at all:
 
 But where deliberate social engineering is independently evidenced, the attribution question becomes legitimate:
 
-### If the stated objective could have been achieved through a simpler route, what function did the complexity perform?
+### If The Stated Objective Could Have Been Achieved Through A Simpler Route, What Function Did The Complexity Perform?
 
 Did it:
 
@@ -316,6 +378,16 @@ It can, however, help identify which explanations fit poorly.
 
 ---
 
+## ⚖️ The Difference Between An Inadequate Outcome And An Established Objective
+
+Repeated harmful consequences can provide legitimate grounds for examining whether an intervention is suitable, proportionate or effective. They cannot independently identify its intended objective.
+
+An adverse outcome may arise through poor judgement, conflicting objectives, inadequate safeguards, organisational fragmentation, unintended consequences or deliberate misconduct. Distinguishing these possibilities requires evidence beyond the outcome itself.
+
+Whether something caused harm can be investigated separately from whether somebody intended that harm. Neither question should depend upon prematurely answering the other.
+
+---
+
 ## 🧩 When The Operation Becomes Real
 
 The Romeo history also carries an important warning against neat villain stories.
@@ -384,6 +456,20 @@ The epistemic asymmetry is part of the structure.
 
 ---
 
+## 🫂 Support Does Not Require Completed Attribution
+
+A person experiencing distress, uncertainty, harassment or a loss of interpersonal safety should not have to reconstruct an entire causal architecture before receiving appropriate support.
+
+Support can respond to documented circumstances, expressed needs and observable consequences while leaving unresolved questions of mechanism and responsibility open.
+
+A safeguarding assessment is not necessarily a criminal investigation. A clinical assessment is not an intelligence attribution exercise. Different institutional functions have different evidential responsibilities.
+
+Making every form of assistance conditional upon completing the most difficult evidential task can create an additional administrative burden for the person seeking help.
+
+And that burden is itself consequential.
+
+---
+
 ## 🔬 What Would Actually Need Evidence?
 
 Historical tradecraft provides an analogue.
@@ -405,6 +491,22 @@ A serious investigation would need to distinguish at least:
 The existence of Romeo tradecraft makes the mechanism **historically intelligible**.
 
 It does not make any individual contemporary allegation true by analogy alone.
+
+---
+
+## 🔬 Evidential And Legal Classification Boundaries
+
+| Established Observation | What It Does Not Independently Establish |
+|---|---|
+| A message was received | Its ultimate authorship |
+| An account was authenticated | The truth of its claims |
+| Similar communications occurred | Coordination |
+| Information was redistributed | The identity of every recipient |
+| A relationship caused distress | Deliberate operational intent |
+| A person obtained a benefit | Responsibility for producing the circumstances |
+| Historical precedent exists | Contemporary attribution |
+
+Impersonation, fraud, harassment, coercive control, information misuse and intelligence activity are distinct categories requiring different evidence and, where applicable, jurisdiction-specific legal assessment. No contemporary incident is legally classified by this framework. Detailed statutory appraisal remains outstanding.
 
 ---
 
@@ -487,6 +589,15 @@ The second question is where the spy story actually begins.
 
 ---
 
+## 📚 Sources
+
+[^1]: Central Intelligence Agency, “Romeo Spies,” 4 June 2018. https://www.cia.gov/stories/story/romeo-spies/  
+Pianists that can play [Die Forelle](https://vm.tiktok.com/ZN8LKgBVA/).  
+
+<!-- Udi. Please. Who is winning this. Sort my meds or we will be doing washing machines all evening. You do not live in Cali. Please stop. --> 
+
+---
+
 ## 🌌 Constellations
 
 🌹 🕸️ 🪞 ♟️ 🧿 — social engineering; romantic influence; proxy signalling; provenance and attribution analysis.
@@ -499,15 +610,6 @@ social engineering, intelligence tradecraft, romantic manipulation, romeo spies,
 
 ---
 
-## 📚 Sources
-
-[^1]: Central Intelligence Agency, “Romeo Spies,” 4 June 2018. https://www.cia.gov/stories/story/romeo-spies/  
-Pianists that can play [Die Forelle](https://vm.tiktok.com/ZN8LKgBVA/).  
-
-<!-- Udi. Please. Who is winning this. Sort my meds or we will be doing washing machines all evening. You do not live in Cali. Please stop. --> 
-
----
-
 ## 🏮 Footer
 
 *Digital Romeo Spy Stories* is a living node of the **Polaris Protocol**.  
@@ -516,8 +618,18 @@ It uses documented historical Romeo tradecraft as an analogue for analysing how 
 > 📡 Cross-references:
 >
 > - [Containment Studies](../) — *wider analysis of systems that alter agency, information and behavioural conditions*
-> - [Polaris Protocol root](../../README.md) — *archive-level routing and wider analytical context*
+> - [Polaris Protocol root](../../../README.md) — *archive-level routing and wider analytical context*
+
+> - [🧿 The Visibility Triangle](./🧿_the_visibility_triangle.md) — *observation, provenance and attribution*
+> - [📈 $SEO](./📈_$seo.md) — *correlated signals and causal mechanisms*
+> - [📥 Chattering Chatbots](./📥_chattering_chatbots.md) — *administrative burden and institutional assistance*
+
+> 🧭 Return To:
+> - [♻️🕸️ The Feedback Environment](./README.md)
+> - [🪿 Embodied Information Ecology](../README.md)
+> - [🌑 Origin Points](../../README.md)
+> - [Polaris Protocol](../../../README.md)
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-_Last updated: 2026-08-22_
+_Last updated: 2027-01-02_

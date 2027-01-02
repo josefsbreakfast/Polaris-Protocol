@@ -1,10 +1,9 @@
 # 🎮 P1 Is Practising
-
-**First created:** 2026-08-18 \| **Last updated:** 2026-08-18\
+**First created:** 2026-08-18 | **Last updated:** 2027-01-02  
 *Interactive systems do not only show players things: they repeatedly
 ask players to notice, decide, act, adapt, and practise.*
 
-------------------------------------------------------------------------
+---
 
 ## 🛰️ Orientation
 
@@ -78,7 +77,7 @@ P1 is practising.
 
 The question is what.
 
-------------------------------------------------------------------------
+---
 
 ## ♻️ Why This Is A Feedback Question
 
@@ -138,7 +137,7 @@ A static rule can still create a feedback loop.
 The important point is that P1 acts, receives information about the
 consequence, and can alter subsequent behaviour.
 
-------------------------------------------------------------------------
+---
 
 ## 🎯 Mechanics Are Rehearsal
 
@@ -207,7 +206,28 @@ The surface genre does not tell us the whole cognitive story.
 Mechanics matter because mechanics determine what P1 must repeatedly do
 in order to continue.
 
-------------------------------------------------------------------------
+---
+
+## 🎯 Practice, Performance, Learning And Transfer
+
+There are four different things we might mean when we say P1 is getting better.
+
+| Process | Governing Question |
+|---|---|
+| Practice | What operation is P1 repeatedly performing? |
+| Performance | Is P1 becoming better at the immediate task? |
+| Learning | Does that improvement persist beyond the immediate conditions? |
+| Transfer | Can P1 apply what was learned somewhere else? |
+
+These are related processes. They are not interchangeable measurements.
+
+P1 may perform better because the interface has become familiar, because the system has provided additional assistance, because the particular problem has been memorised, or because a more general competency has developed.
+
+Repetition, improved performance, durable learning and demonstrated transfer each require distinct evidence.
+
+We can examine what P1 repeatedly does without pretending that we already know everything P1 has learned.
+
+---
 
 ## 🧠 Cognitive Skills Are Not Neutral By Default
 
@@ -260,7 +280,17 @@ The environment gives the skill a context.
 
 That context is part of what P1 is learning.
 
-------------------------------------------------------------------------
+---
+
+## 🌱 P1 Is Not A Standardised Participant
+
+Age, prior experience, disability, accessibility, available time, language competence and familiarity with the interface can change what participation requires.
+
+A task that rehearses strategic planning for one player may primarily rehearse interface navigation for another. A mechanic that provides enjoyable challenge for one person may create an unnecessary access barrier for somebody else.
+
+The analytical object is the relationship between the mechanic, the participant and the conditions of participation.
+
+---
 
 ## 🕳️ Missing Skills Are Also Design Information
 
@@ -329,7 +359,7 @@ Absence is not proof of harm.
 
 But absence can still describe the environment.
 
-------------------------------------------------------------------------
+---
 
 ## 💰 Retention Also Creates Rehearsal
 
@@ -382,7 +412,25 @@ Intent and effect should not be collapsed.
 
 Neither should commercial purpose and cognitive consequence.
 
-------------------------------------------------------------------------
+---
+
+## 💰 Retention, Motivation And Reinforcement
+
+Retention is an observable pattern of continued participation. Motivation concerns why somebody participates. Reinforcement concerns how consequences affect subsequent behaviour.
+
+P1 might return because the game is enjoyable, because friends are playing, because a problem remains interesting, because a reward is available, or because stopping would mean losing something.
+
+```text
+P1 RETURNED
+        ≠
+P1 ENJOYED RETURNING
+        ≠
+P1 FELT FREE NOT TO RETURN
+```
+
+This is not an argument against rewards. It is an argument against using continued participation as a complete account of the participant's experience.
+
+---
 
 ## 🪖 Games, Militaries, And The Bad Causality Problem
 
@@ -433,7 +481,7 @@ Do not blame the controller for the whole ecology.
 
 Do not pretend the controller is irrelevant either.
 
-------------------------------------------------------------------------
+---
 
 ## 🕸️ The Manosphere Question Is Not "Did Videogames Cause This?"
 
@@ -514,7 +562,25 @@ That is a systems question.
 
 It is not a moral panic.
 
-------------------------------------------------------------------------
+---
+
+## 🕸️ The Community Is Another Rehearsal Environment
+
+The skills required to participate in a game are not necessarily the skills required to participate in its surrounding community.
+
+A player may practise spatial reasoning inside the game while practising humour, negotiation, technical instruction, conflict management or status competition outside it. The surrounding community may introduce its own rewards, sanctions, hierarchies and opportunities for belonging.
+
+```text
+GAME MECHANICS
+        ↕
+PLAYER PARTICIPATION
+        ↕
+COMMUNITY PRACTICES
+```
+
+Neither environment should be used as a complete explanation for the other. This distinction belongs alongside the historical community-governance analysis in [🐺 Dickwolves Survivors Guild](./🐺_dickwolves_survivors_guild.md).
+
+---
 
 ## 🧿 Narrative And Mechanics Can Disagree
 
@@ -559,7 +625,27 @@ Those layers may align.
 
 They may also pull in different directions.
 
-------------------------------------------------------------------------
+---
+
+## 🧿 Five Layers, Five Different Questions
+
+| Layer | Analytical Object |
+|---|---|
+| Narrative | What the system says |
+| Interface | What the system makes legible |
+| Mechanics | What the system requires |
+| Feedback | What the system reinforces |
+| Community | What other participants value |
+
+The layers can reinforce one another. They can also contradict one another.
+
+A community may develop cooperative conventions around a competitive game. Players may reject a narrative's apparent values. Modders may reconstruct the mechanics. A technically rewarded behaviour may be socially unacceptable.
+
+P1 is not merely the recipient of the system.
+
+P1 is also one of the people making it.
+
+---
 
 ## 🧪 Transfer Is An Empirical Question
 
@@ -607,7 +693,34 @@ radicalisation, mental health, education, or social behaviour.
 
 The stronger the real-world claim, the stronger the evidence required.
 
-------------------------------------------------------------------------
+---
+
+## 🧠 The Distance Between Practice And Application
+
+Transfer is not a single destination. A player may apply a familiar operation to a slightly different problem inside the same game, another game with comparable mechanics, or a substantially different environment.
+
+These are illustrative distances, not a compulsory progression. Success in the original environment may depend upon cues, assistance, conventions and feedback that do not exist elsewhere.
+
+P1 might know exactly when to press the button.
+
+That does not necessarily mean P1 understands why the button exists.
+
+## 🧪 Measuring The Right Thing
+
+A credible evaluation of learning should distinguish the activity being practised from the outcome being measured.
+
+- Was the relevant competency measured before practice?
+- Was improvement measured independently of the game's progression system?
+- Was the improvement retained after an appropriate interval?
+- Could P1 perform under changed conditions?
+- Were prior experience, selection effects and alternative explanations considered?
+- Was the measured outcome relevant to the claim being made?
+
+A progression bar is evidence that a progression bar has moved.
+
+It may also provide useful information about performance. It is not automatically an independent measure of learning.
+
+---
 
 ## 🚪 P1 Also Practises Stopping --- Or Does Not
 
@@ -666,7 +779,25 @@ time perception, attention, or reflective self-experience, the analysis
 crosses towards **🫥 Experiential Saturation** in
 `🫀🕸️ Information Is Experienced`.
 
-------------------------------------------------------------------------
+---
+
+## 🚪 Temporal Sovereignty
+
+A participant's control over time is part of their control over participation. That includes the practical ability to enter, participate, pause, resume and leave.
+
+Leaving need not require completion.
+
+The player who can stop without unnecessary penalty has a different relationship with the system from the player whose departure is continually represented as loss.
+
+Long participation does not independently establish impaired autonomy. Short participation does not independently establish meaningful control.
+
+The relevant question is whether P1 possesses a practical choice.
+
+Sometimes the correct action is to put the controller down.
+
+A well-designed system can accommodate that too.
+
+---
 
 ## 🛠️ The P1 Practice Audit
 
@@ -731,7 +862,28 @@ skill.
 
 The purpose is to make the rehearsal structure visible.
 
-------------------------------------------------------------------------
+---
+
+## 🛠️ Supplementary Empirical Assessment
+
+The original practice audit is a diagnostic reading tool, not a validated psychological instrument. For empirical applications, the following additional fields are proposed.
+
+| ID | Assessment Domain |
+|---|---|
+| P1-A01 | Define the operation being rehearsed |
+| P1-A02 | Identify the relevant participant population |
+| P1-A03 | Record the conditions of practice |
+| P1-A04 | Distinguish assistance from independent performance |
+| P1-A05 | Identify the feedback mechanism |
+| P1-A06 | Record the measured outcome |
+| P1-A07 | Assess persistence of improvement |
+| P1-A08 | Assess transfer under changed conditions |
+| P1-A09 | Record alternative explanations |
+| P1-A10 | Assess participation and exit autonomy |
+
+These fields supplement the original questions. They do not produce a morality score.
+
+---
 
 ## 🕹️ From Diagnosis To Design
 
@@ -768,7 +920,7 @@ The first is diagnostic.
 
 The second is constructive.
 
-------------------------------------------------------------------------
+---
 
 ## 🚦 What This Node Does Not Claim
 
@@ -800,19 +952,21 @@ The point is simpler:
 
 That question should come before the causal grand theory.
 
-------------------------------------------------------------------------
+---
 
 ## 🌌 Constellations
 
 ♻️ 🕸️ 🎮 🧠 🎯 --- interactive feedback; procedural rehearsal; cognitive
 practice; reward architecture; player adaptation.
 
+---
+
 ## ✨ Stardust
 
 information ecology, cybernetics, games, feedback, procedural learning,
 rehearsal, player behaviour, reward systems, retention, systems literacy
 
-------------------------------------------------------------------------
+---
 
 ## 🏮 Footer
 
@@ -851,4 +1005,4 @@ rehearsal automatically transfers into belief or offline behaviour.
 
 *Survivor authorship is sovereign. Containment is never neutral.*
 
-*Last updated: 2026-08-18*
+_Last updated: 2027-01-02_
