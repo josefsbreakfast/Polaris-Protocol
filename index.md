@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2027-01-02 16:36:31 UTC_
+_Generated on 2027-01-02 16:38:25 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -626,6 +626,8 @@ _Generated on 2027-01-02 16:36:31 UTC_
         - [`🫖_tea_minister.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/⚖️_Legal_State_Governance/🫖_tea_minister.md)
       - [**➰_Magic_Roundabouts/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/➰_Magic_Roundabouts/)
         - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/➰_Magic_Roundabouts/notes.txt)
+      - [**🎪_Our_Circuses/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🎪_Our_Circuses/)
+        - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🎪_Our_Circuses/notes.txt)
       - [**👑_Ownership_Control/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/👑_Ownership_Control/)
         - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/👑_Ownership_Control/README.md)
         - [`bottleneck_mapping_log_template.csv`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/👑_Ownership_Control/bottleneck_mapping_log_template.csv)
