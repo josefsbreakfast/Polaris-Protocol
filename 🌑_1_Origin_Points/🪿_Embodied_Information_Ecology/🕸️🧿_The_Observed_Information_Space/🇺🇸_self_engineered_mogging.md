@@ -10,3 +10,4 @@ The Dakota? Lovely aircraft. Mysterious provenance. Arrived one day. Terribly us
 
 America, please stop telling people we're cousins. We've never met.  
 
+alternatively: stop trying to make “ww3” happen, Gretchen.  
