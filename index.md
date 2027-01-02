@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2027-01-02 16:07:48 UTC_
+_Generated on 2027-01-02 16:31:37 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -5716,6 +5716,7 @@ _Generated on 2027-01-02 16:07:48 UTC_
       - [`💎_context_as_collective_bargaining_power.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/💎_context_as_collective_bargaining_power.md)
       - [`💰_compensation_for_technical_knowledge.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/💰_compensation_for_technical_knowledge.md)
       - [`📜_commercial_knowledge_transfer.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/📜_commercial_knowledge_transfer.md)
+      - [`🔐_the_right_to_withhold_context.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/🔐_the_right_to_withhold_context.md)
       - [`🕸️_protections_for_marginalised_practitioners.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/🕸️_protections_for_marginalised_practitioners.md)
       - [`🧠_recognising_domain_engineering.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/🧠_recognising_domain_engineering.md)
       - [`🧪_fair_wages_for_quality_workers.md`](🌓_3_In_The_Moment/🧶_Stashing_Context/⚖️_Our_Context_Our_Choice/🧪_fair_wages_for_quality_workers.md)
