@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2027-01-02 15:09:19 UTC_
+_Generated on 2027-01-02 15:17:39 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -2021,7 +2021,6 @@ _Generated on 2027-01-02 15:09:19 UTC_
           - [`🧿_semantic_integrity_assessment.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🔤_Semantic_Integrity_Consolidation/🧿_semantic_integrity_assessment.md)
         - [**🕸️_Information_Sovereignty/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🕸️_Information_Sovereignty/)
           - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🕸️_Information_Sovereignty/README.md)
-          - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🕸️_Information_Sovereignty/notes.txt)
           - [`⚖️_cloud_competition_and_data_jurisdiction.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🕸️_Information_Sovereignty/⚖️_cloud_competition_and_data_jurisdiction.md)
           - [`💎_archival_cloud_migration.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🕸️_Information_Sovereignty/💎_archival_cloud_migration.md)
           - [`📋_outstanding_information_sovereignty_research.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🕸️_Information_Sovereignty/📋_outstanding_information_sovereignty_research.md)
