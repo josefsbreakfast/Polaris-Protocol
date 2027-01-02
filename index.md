@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2027-01-02 15:22:07 UTC_
+_Generated on 2027-01-02 15:30:00 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -2035,7 +2035,6 @@ _Generated on 2027-01-02 15:22:07 UTC_
           - [`🪫_strategic_continuity.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🕸️_Information_Sovereignty/🪫_strategic_continuity.md)
         - [**🧬_Institutional_Anatomy_And_Independence/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧬_Institutional_Anatomy_And_Independence/)
           - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧬_Institutional_Anatomy_And_Independence/README.md)
-          - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧬_Institutional_Anatomy_And_Independence/notes.txt)
           - [`⚖️_institutional_independence.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧬_Institutional_Anatomy_And_Independence/⚖️_institutional_independence.md)
           - [`💎_commercial_structure_and_rights.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧬_Institutional_Anatomy_And_Independence/💎_commercial_structure_and_rights.md)
           - [`📋_outstanding_anatomy_and_independence_research.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/🐣_The_Whole_Ecology/🍖_British_Boner_Conundrum/🧬_Institutional_Anatomy_And_Independence/📋_outstanding_anatomy_and_independence_research.md)
