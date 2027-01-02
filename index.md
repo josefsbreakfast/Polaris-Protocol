@@ -1,6 +1,6 @@
 # Repository Index
 
-_Generated on 2027-01-02 18:29:45 UTC_
+_Generated on 2027-01-02 19:08:19 UTC_
 
 > Folders are bold; items are clickable.
 
@@ -625,7 +625,11 @@ _Generated on 2027-01-02 18:29:45 UTC_
         - [`🪻_lavender_fields_uk_transplant_legal_overview.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/⚖️_Legal_State_Governance/🪻_lavender_fields_uk_transplant_legal_overview.md)
         - [`🫖_tea_minister.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/⚖️_Legal_State_Governance/🫖_tea_minister.md)
       - [**➰_Magic_Roundabouts/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/➰_Magic_Roundabouts/)
+        - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/➰_Magic_Roundabouts/README.md)
         - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/➰_Magic_Roundabouts/notes.txt)
+        - [`➰_psychonetic_loop.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/➰_Magic_Roundabouts/➰_psychonetic_loop.md)
+        - [`🌀_absorption_and_selective_sacrifice.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/➰_Magic_Roundabouts/🌀_absorption_and_selective_sacrifice.md)
+        - [`📥_ai_vs_work.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/➰_Magic_Roundabouts/📥_ai_vs_work.md)
       - [**🎪_Our_Circuses/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🎪_Our_Circuses/)
         - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🎪_Our_Circuses/notes.txt)
       - [**👑_Ownership_Control/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/👑_Ownership_Control/)
@@ -1057,14 +1061,11 @@ _Generated on 2027-01-02 18:29:45 UTC_
       - [**🪢_Tied_In_Knots/**](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🪢_Tied_In_Knots/)
         - [`notes.txt`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🪢_Tied_In_Knots/notes.txt)
       - [`README.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/README.md)
-      - [`➰_psychonetic_loop.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/➰_psychonetic_loop.md)
       - [`🇺🇸_what_if_the_orange_wants_to_get_impeached.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🇺🇸_what_if_the_orange_wants_to_get_impeached.md)
-      - [`🌀_absorption_and_selective_sacrifice.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🌀_absorption_and_selective_sacrifice.md)
       - [`🌙_draining_the_high_priestess.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🌙_draining_the_high_priestess.md)
       - [`🍄_mouldbug_2_0.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🍄_mouldbug_2_0.md)
       - [`🎩_why_men_with_swords_dont_tip.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🎩_why_men_with_swords_dont_tip.md)
       - [`📌_mutually_assured_pains_in_arses.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/📌_mutually_assured_pains_in_arses.md)
-      - [`📥_ai_vs_work.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/📥_ai_vs_work.md)
       - [`🔥_trauma_cycling_ai.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🔥_trauma_cycling_ai.md)
       - [`🗑️_the_case_for_binface.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🗑️_the_case_for_binface.md)
       - [`🧢_big_daddy_nato.md`](🌑_1_Origin_Points/🪿_Embodied_Information_Ecology/♻️_Cybernetics/🧢_big_daddy_nato.md)
